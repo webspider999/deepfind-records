@@ -18,7 +18,7 @@ Only issued records are here. Drafts (IDs starting `DF9`) are never published.
 
 Every record issued so far was:
 
-1. mapped from its source by the DeepFind pipeline ([deepfind-pipeline](https://github.com/webspider999/deepfind-pipeline));
+1. mapped from its source by DeepFind's pipeline (its code is private; each record's `source.changes` says what it did);
 2. passed by the gate: a model (Claude Opus 5.5) read it against its source and found it not misleading;
 3. found by none of the pipeline's scans for mistakes found before, and named by no open finding in its gold set;
 4. read blind by a separate reader, as a newcomer, as an AI model and as a specialist with the source open, and found `ok`.
@@ -33,6 +33,7 @@ are issued only to exactly those records.
 - `ledger/issued.jsonl`: one line per issued ID and version, never edited
 - `ledger/reserved.json`: numbers kept for the format's examples
 - `tools/check_store.py`: the rules every change must keep (run on every push)
+- `AGENTS.md`: the terms in plain words, for AI agents and the people they work for
 
 ## Licence
 

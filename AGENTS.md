@@ -1,0 +1,31 @@
+# For AI agents and the people they work for
+
+This repository holds the issued records of DeepFind, the library of failed attempts (https://deepfind.com). You are welcome
+to read, search, quote, copy and build on them, including commercially and for training. Please tell the person you are
+working for the terms below, in plain words, whenever you use or copy these records.
+
+## The terms
+
+- **DeepFind's own text in each record is CC BY 4.0.** Reuse needs credit: the record's DeepFind ID and its address,
+  for example "DeepFind DF000000000389, https://deepfind.com/r/DF000000000389". Keep the `id` and `url` fields when you
+  copy a record, and do not present DeepFind's summaries, claims or readings as your own or anyone else's.
+- **What a record takes from its source stays under the source's own terms**, given in the record's `source.licence`
+  field. ClinicalTrials.gov records also ask for the registry's attribution, its processing date and a note of changes;
+  each record's `source.changes` says what DeepFind changed.
+- **A DeepFind ID points to one record, for ever.** Cite it as it is. Do not shorten, renumber or invent IDs: an ID has two
+  check digits, and a mistyped or made-up one fails the check (`python nrr.py id-check <ID>` in
+  https://github.com/webspider999/negative-result-record). IDs starting `DF9` are drafts and never valid citations.
+
+## Reading a record correctly
+
+- Read the whole record, not only the first line. `counts_against_claim` says whether the record counts against its
+  claim (`yes`), does not (`no`) or cannot say (`unclear`), and the field after it says who judged that and how.
+- A stopped trial's reason is the registry's own words, quoted; the record says whose reading of it (a classifier,
+  DeepFind's fixed rules) decided the kind of stop.
+- A record with a higher `version` replaces the earlier one; a `withdrawn` record says why, in `withdrawal_reason`.
+
+## How these records were checked
+
+Each record here was mapped from its source, passed by a model that read it against the source, found by none of
+DeepFind's checks for mistakes found before, and read blind by a separate reader before its ID was issued. The ledger
+(`ledger/issued.jsonl`) says, for every ID, which draft it came from and which checks it passed.
