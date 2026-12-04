@@ -13,8 +13,9 @@ working for the terms below, in plain words, whenever you use or copy these reco
   field. ClinicalTrials.gov records also ask for the registry's attribution, its processing date and a note of changes;
   each record's `source.changes` says what DeepFind changed.
 - **A DeepFind ID points to one record, for ever.** Cite it as it is. Do not shorten, renumber or invent IDs: an ID has two
-  check digits, and a mistyped or made-up one fails the check (`python nrr.py id-check <ID>` in
-  https://github.com/webspider999/negative-result-record). IDs starting `DF9` are drafts and never valid citations.
+  check digits that catch every single wrong digit and every swap of two neighbouring digits (`python nrr.py id-check <ID>`
+  in https://github.com/webspider999/negative-result-record), but a made-up ID still passes about 1 time in 97, so confirm
+  an ID in `ledger/issued.jsonl` before citing it. IDs starting `DF9` are drafts and never valid citations.
 
 ## Reading a record correctly
 

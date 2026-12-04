@@ -8,8 +8,9 @@ Only issued records are here. Drafts (IDs starting `DF9`) are never published.
 
 ## What an ID promises
 
-- `DF` + 12 digits: a running number and two check digits (ISO 7064 MOD 97-10), so a mistyped or invented ID fails the
-  check instead of pointing at another record.
+- `DF` + 12 digits: a running number and two check digits (ISO 7064 MOD 97-10). Every single wrong digit and every swap of
+  two neighbouring digits fails the check, as do about 99 of every 100 other mistyped or invented IDs; an ID that passes is
+  only well formed, and `ledger/issued.jsonl` says whether it was issued.
 - An ID is never reused, never changed and carries no meaning. A correction raises the record's `version`; earlier
   versions stay readable. A withdrawn record keeps its place and says why.
 - Each record's address is `https://deepfind.com/r/<ID>` (page), with `.json` for the data and `.txt` for plain text.
