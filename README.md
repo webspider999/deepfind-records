@@ -1,8 +1,9 @@
 # DeepFind records
 
-The issued records of [DeepFind](https://deepfind.com), the library of failed attempts: each one a stopped trial, a failed
-replication or a dead end, written in the open [Negative Result Record](https://github.com/webspider999/negative-result-record)
-format 0.1, with a permanent ID.
+The issued records of [DeepFind](https://deepfind.com), the library of failed attempts: each one an attempt that failed,
+written in the open [Negative Result Record](https://github.com/webspider999/negative-result-record) format 0.1, with a
+permanent ID. The first issue (4 December 2026, UTC) is 240 clinical trials stopped early, all from ClinicalTrials.gov;
+`ledger/issued.jsonl` lists every record issued since.
 
 Only issued records are here. Drafts (IDs starting `DF9`) are never published.
 
