@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000006306",
+  "url": "https://deepfind.com/r/DF000000006306",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Reduced Intensity AlloTransplant For Osteopetrosis\" (3 enrolled), measuring Number of Patients Achieving Donor Cell Engraftment, was terminated; reason given: \"Excess toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Reduced Intensity AlloTransplant For Osteopetrosis\", Stem Cell or Umbilical Cord Blood Transplantation, \"Campath, Busulfan, Clofarabine\" and Total Lymphoid Irradiation can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Osteopetrosis",
+    "sample_size": 3,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Stem Cell or Umbilical Cord Blood Transplantation (procedure); Campath, Busulfan, Clofarabine (drug); Total Lymphoid Irradiation (procedure)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Excess toxicity\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Number of Patients Achieving Donor Cell Engraftment\"; number; Participants): Patients With Osteopetrosis Who Received Transplant (n=3): 2."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Osteopetrosis",
+    "Stem Cell or Umbilical Cord Blood Transplantation",
+    "Campath, Busulfan, Clofarabine",
+    "Total Lymphoid Irradiation"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Osteopetrosis",
+      "id": "MeSH:D010022"
+    },
+    {
+      "type": "method",
+      "name": "Stem Cell or Umbilical Cord Blood Transplantation",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Campath, Busulfan, Clofarabine",
+      "id": null
+    },
+    {
+      "type": "method",
+      "name": "Total Lymphoid Irradiation",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00638820"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00638820",
+    "url": "https://clinicaltrials.gov/study/NCT00638820",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Excess toxicity",
+      "briefTitle": "Reduced Intensity AlloTransplant For Osteopetrosis",
+      "officialTitle": "Reduced Intensity Allogeneic Transplantation For Severe Osteopetrosis Incorporating A Second Cd34 Selected Graft",
+      "briefSummary": "We believe that hematopoietic stem cell transplantation (HSCT) will help subjects with Osteopetrosis generate functioning osteoclasts, and by so doing assist in the resolution of the abnormal bone architecture, and the anemia and bone marrow failure that is also characteristic of this disease. However, we have found in past studies that approximately 30% of Osteopetrosis patients do not engraft. Therefore, in this study, we plan to use a different combination of pre-transplant drugs to try to make transplants safer for this disease, as well as to provide a second infusion of stem cells in patients with matched related or unrelated donors. The purpose of this research is to find a safer and more effective means of performing stem cell transplantation in patients with Osteopetrosis, using chemotherapy and radiation designed to bring about engraftment and lessen transplant mortality.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-12-28"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2008-05"
+  },
+  "content_hash": "sha256:f524806065dc3319d4caf1c5bdb4ad740469319b58b4312c94ae5e7cad0d3cc1"
+}

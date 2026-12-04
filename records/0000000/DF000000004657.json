@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000004657",
+  "url": "https://deepfind.com/r/DF000000004657",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Pemetrexed and Cisplatin as Treatment in Small Cell Lung Cancer\" (5 enrolled), measuring Overall Response Rate, was terminated; reason given: \"Terminated due to lack of efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Pemetrexed and Cisplatin as Treatment in Small Cell Lung Cancer\", pemetrexed and cisplatin meets this trial's primary outcome: Overall Response Rate.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Small Cell Lung Cancer",
+    "sample_size": 5,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: pemetrexed (drug); cisplatin (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Terminated due to lack of efficacy\". Results posted on ClinicalTrials.gov: yes, with no participants analysed for the first primary outcome."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Small Cell Lung Cancer",
+    "pemetrexed",
+    "cisplatin"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Small Cell Lung Carcinoma",
+      "id": "MeSH:D055752"
+    },
+    {
+      "type": "drug",
+      "name": "pemetrexed",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "cisplatin",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00475657"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00475657",
+    "url": "https://clinicaltrials.gov/study/NCT00475657",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Terminated due to lack of efficacy",
+      "briefTitle": "Pemetrexed and Cisplatin as Treatment in Small Cell Lung Cancer",
+      "officialTitle": "Phase II Study of Pemetrexed Plus Cisplatin in the Treatment of Patients With Extensive Small Cell Lung Cancer",
+      "briefSummary": "The purpose of this study is to determine if cisplatin and pemetrexed are effective in the treatment of patients with Small Cell Lung Cancer, extended disease.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 5,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2009-05-29"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2008-04"
+  },
+  "content_hash": "sha256:a74700b2dc43ca1a35bcc03dee27a24587b7e2bb3abd27fd283c48ab702e625e"
+}

@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000023572",
+  "url": "https://deepfind.com/r/DF000000023572",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Phase III Trial to Investigate Efficacy and Safety of Vilobelimab in Ulcerative Pyoderma Gangrenosum\", measuring Proportion of Participants Achieving…, was terminated; reason given: \"Study stopped for futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Phase III Trial to Investigate Efficacy and Safety of Vilobelimab in Ulcerative Pyoderma Gangrenosum\", vilobelimab meets this trial's primary outcome: Proportion of Participants Achieving Complete Closure of the Target Ulcer up to and Including End of Treatment (EOT) Visit.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pyoderma Gangrenosum",
+    "sample_size": 55,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: vilobelimab (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study stopped for futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Proportion of Participants Achieving Complete Closure of the Target Ulcer up to and Including End of Treatment (EOT)…\"; number of participants; Participants): Vilobelimab Arm 1 (n=24): 5; Placebo Arm 2 (n=18): 3."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pyoderma Gangrenosum",
+    "vilobelimab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pyoderma Gangrenosum",
+      "id": "MeSH:D017511"
+    },
+    {
+      "type": "drug",
+      "name": "vilobelimab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05964413"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05964413",
+    "url": "https://clinicaltrials.gov/study/NCT05964413",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study stopped for futility",
+      "briefTitle": "Phase III Trial to Investigate Efficacy and Safety of Vilobelimab in Ulcerative Pyoderma Gangrenosum",
+      "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Multicenter, Adaptive Phase III Trial to Investigate Efficacy and Safety of Vilobelimab in the Treatment of Ulcerative Pyoderma Gangrenosum",
+      "briefSummary": "A randomized, double-blind, placebo-controlled, multicenter, adaptive phase III trial to investigate efficacy and safety of vilobelimab in the treatment of ulcerative pyoderma gangrenosum",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 55,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-12-01"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2025-07-11"
+  },
+  "content_hash": "sha256:cbcf8a14856239fb7f448093c579cf3a14914da107da9751eed93e5aeb4de8d7"
+}

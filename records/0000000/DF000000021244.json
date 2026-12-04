@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000021244",
+  "url": "https://deepfind.com/r/DF000000021244",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Refractory Ascites in Patients With Liver Cirrhosis, and the Potential Treatment With 48 Hours Infusion of Ularitide\" (17 enrolled), was terminated; reason given: \"Interim analysis showing safety concerns\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Refractory Ascites in Patients With Liver Cirrhosis, and the Potential Treatment With 48 Hours Infusion of Ularitide\", Ularitide can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Cirrhosis, Liver; Ascites Hepatic",
+    "sample_size": 17,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: Ularitide (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Interim analysis showing safety concerns\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Cirrhosis, Liver",
+    "Ascites Hepatic",
+    "Ularitide"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Liver Cirrhosis",
+      "id": "MeSH:D008103"
+    },
+    {
+      "type": "condition",
+      "name": "Ascites",
+      "id": "MeSH:D001201"
+    },
+    {
+      "type": "drug",
+      "name": "Ularitide",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04311489"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04311489",
+    "url": "https://clinicaltrials.gov/study/NCT04311489",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Interim analysis showing safety concerns",
+      "briefTitle": "Refractory Ascites in Patients With Liver Cirrhosis, and the Potential Treatment With 48 Hours Infusion of Ularitide.",
+      "officialTitle": "Single-center, Randomized, Double-blind, Placebo-controlled Clinical Trial for the Safety, Tolerability and Efficacy of Ularitide in Cirrhosis Patients With Refractory Ascites.",
+      "briefSummary": "This clinical trial intends to investigate the safety, tolerability and efficacy of ularitide on the renal response in patients with liver cirrhosis and refractory ascites for a maximum exposure duration of 48 hours, through a randomized, placebo-controlled, double-blind, single-center trial.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 17,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2023-05-18"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2022-11-30"
+  },
+  "content_hash": "sha256:5110d9b643a4e474bc0894363839e4a2a22ffa62f99e83d1dbb4bc50f7e67564"
+}

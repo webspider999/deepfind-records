@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000022505",
+  "url": "https://deepfind.com/r/DF000000022505",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"A Safety Study Adding Niraparib and Dostarlimab to Radiation Therapy for Rectal Cancers\", measuring Determination of recommended phase 2 niraparib dose, was terminated; reason given: \"Toxicity in phase 1\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Safety Study Adding Niraparib and Dostarlimab to Radiation Therapy for Rectal Cancers\", Niraparib, Dostarlimab and Short course radiation can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Rectal Neoplasms; Rectal Neoplasm Malignant",
+    "sample_size": 3,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; non-randomised; sequential; open label; primary purpose: treatment. Interventions: Niraparib (drug); Dostarlimab (drug); Short course radiation (radiation)",
+    "design": "non-randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Toxicity in phase 1\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Rectal Neoplasms",
+    "Rectal Neoplasm Malignant",
+    "Niraparib",
+    "Dostarlimab",
+    "Short course radiation"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Rectal Neoplasms",
+      "id": "MeSH:D012004"
+    },
+    {
+      "type": "drug",
+      "name": "Niraparib",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Dostarlimab",
+      "id": null
+    },
+    {
+      "type": "method",
+      "name": "Short course radiation",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04926324"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04926324",
+    "url": "https://clinicaltrials.gov/study/NCT04926324",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Toxicity in phase 1",
+      "briefTitle": "A Safety Study Adding Niraparib and Dostarlimab to Radiation Therapy for Rectal Cancers",
+      "officialTitle": "A Phase 1b/2 Trial of Preoperative Niraparib, Dostarlimab, and Hypofractionated Radiotherapy for the Treatment of Locally-advanced Rectal Cancers.",
+      "briefSummary": "This clinical trial is designed to determine the maximum tolerated dose of niraparib when combined with dostarlimab and hypofractionated radiation for locally advanced rectal cancer. Once this is determined, this dose will be tested to identify what impact it has on the tumor as well as patient reported outcome measures.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-06-29"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2025-11-24"
+  },
+  "content_hash": "sha256:93616df4958149e6748aa76ac0c713a56220557cc3fe52eb96682fd5b5eff7f8"
+}

@@ -1,0 +1,118 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000003202",
+  "url": "https://deepfind.com/r/DF000000003202",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Allogeneic Natural Killer (NK) Cells in Patients With Advanced Metastatic Breast Cancer\" (6 enrolled), measuring Number of Patients Who Had Expansion of…, was terminated; reason given: \"Withdrawn due to toxicity\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Allogeneic Natural Killer (NK) Cells in Patients With Advanced Metastatic Breast Cancer\", Natural killer cell infusion, Fludarabine and Cyclophosphamide (and 2 more interventions) can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Breast Cancer",
+    "sample_size": 6,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Fludarabine (drug); Cyclophosphamide (drug); Total body irradiation (radiation); Natural killer cell infusion (other); Interleukin-2 (biological)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Withdrawn due to toxicity\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Number of Patients Who Had Expansion of Natural Killer Cells\"; number; Participants): NK Cells With or Without Total Body Irradiation (n=6): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Breast Cancer",
+    "Natural killer cell infusion",
+    "Fludarabine",
+    "Cyclophosphamide",
+    "Total body irradiation",
+    "Interleukin-2"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms",
+      "id": "MeSH:D001943"
+    },
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms, Male",
+      "id": "MeSH:D018567"
+    },
+    {
+      "type": "drug",
+      "name": "Fludarabine",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Cyclophosphamide",
+      "id": null
+    },
+    {
+      "type": "method",
+      "name": "Total body irradiation",
+      "id": null
+    },
+    {
+      "type": "other",
+      "name": "Natural killer cell infusion",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Interleukin-2",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00376805"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00376805",
+    "url": "https://clinicaltrials.gov/study/NCT00376805",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Withdrawn due to toxicity",
+      "briefTitle": "Allogeneic Natural Killer (NK) Cells in Patients With Advanced Metastatic Breast Cancer",
+      "officialTitle": "Allogeneic Natural Killer Cells in Patients With Advanced Metastatic Breast Cancer",
+      "briefSummary": "RATIONALE: Giving chemotherapy before a donor natural killer (NK) cell infusion helps stop the growth of tumor cells. It also helps stop the patient's immune system from rejecting the donor's cells. Giving NK cells from a related donor may kill the tumor cells.\n\nPURPOSE: This study furthers the research of previous studies (MT2003-01 and MT2004-25) which were to determine a specific preparatory regimen (cyclophosphamide and fludarabine) could create an environment in which infused NK cells can grow and effectively treat patients with relapsed AML. This study will test the previous regimen in patients with breast cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-12-28"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2010-01"
+  },
+  "content_hash": "sha256:5c6277ccdf4a4f5438c135460c841cee8c27396b07399c1ab34bb78dc0c0f2e1"
+}

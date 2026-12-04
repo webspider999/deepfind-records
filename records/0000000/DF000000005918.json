@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000005918",
+  "url": "https://deepfind.com/r/DF000000005918",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Pilot Study of Pentoxifylline for Hepatopulmonary Syndrome\" (9 enrolled), measuring change in arterial oxygenation, was terminated; reason given: \"Poor tolerability of drug and side effects\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Pilot Study of Pentoxifylline for Hepatopulmonary Syndrome\", pentoxifylline can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Hepatopulmonary Syndrome",
+    "sample_size": 9,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: pentoxifylline (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Poor tolerability of drug and side effects\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Hepatopulmonary Syndrome",
+    "pentoxifylline"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Hepatopulmonary Syndrome",
+      "id": "MeSH:D020065"
+    },
+    {
+      "type": "drug",
+      "name": "pentoxifylline",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00593658"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00593658",
+    "url": "https://clinicaltrials.gov/study/NCT00593658",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Poor tolerability of drug and side effects",
+      "briefTitle": "Pilot Study of Pentoxifylline for Hepatopulmonary Syndrome",
+      "officialTitle": "Open Label Single Arm Pilot Study of Pentoxifylline in Advanced Hepatopulmonary Syndrome",
+      "briefSummary": "The Hepatopulmonary syndrome (HPS) results from intrapulmonary microvascular dilatation that impairs arterial oxygenation in the setting of cirrhosis or portal hypertension. As many as 10-20% of cirrhotics being evaluated for orthotopic liver transplantation (OLT) have advanced HPS and mortality is greater in those with HPS than in those without HPS. Currently, OLT is the only effective treatment, although post-operative mortality in HPS is increased relative to cirrhotic patients without HPS, with a one-year survival of between 68-80 %. Therefore, an effective medical therapy for advanced HPS could improve both pre-operative and post-operative mortality.\n\nRecent work in experimental models of HPS has revealed that both nitric oxide synthase-derived nitric oxide and heme oxygenase-derived carbon monoxide cause intrapulmonary vasodilatation. These alterations appear to be driven in part by TNF-α modulation of pulmonary blood flow and intravascular monocyte accumulation. Pentoxifylline is a nonspecific phosphodiesterase inhibitor with inhibitory effects on TNF-α and has recently been shown to be beneficial in patients with severe alcoholic hepatitis where TNF-α overproduction contributes to liver injury. In experimental HPS, pentoxifylline administration also decreases the severity of oxygenation abnormalities. However, pentoxifylline therapy has been associated with dose limiting side effects in patients with liver disease and the tolerability of pentoxifylline in cirrhotic patients with advanced HPS is unknown. Therefore, this open label single arm clinical trial was designed to evaluate the efficacy and tolerability of 8 weeks of pentoxifylline in cirrhotic patients with advanced HPS being considered for OLT.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 9,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2015-03-09"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2006-10"
+  },
+  "content_hash": "sha256:ab9d0229b685fbf45483b8f1eb41a06d38ddbdf3d2334e8ca2e6dd79e8a2900c"
+}

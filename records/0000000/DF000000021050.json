@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000021050",
+  "url": "https://deepfind.com/r/DF000000021050",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"An Efficacy and Safety Study of Ravulizumab in ALS Participants\", measuring Change From Baseline In Amyotrophic Lateral Sclerosis…, was terminated; reason given: \"…discontinued due to lack of efficacy with ravulizumab\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"An Efficacy and Safety Study of Ravulizumab in ALS Participants\", Ravulizumab meets this trial's primary outcome: Change From Baseline In Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised (ALSFRS-R) Total Score.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Amyotrophic Lateral Sclerosis; ALS",
+    "sample_size": 382,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Placebo (drug); Ravulizumab (biological)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The IDMC recommended the study be discontinued due to lack of efficacy with ravulizumab.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Change From Baseline In Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised (ALSFRS-R) Total Score\"; mean; units on a scale): Ravulizumab (n=32): -11.9; Placebo (n=14): -10.6."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Amyotrophic Lateral Sclerosis",
+    "ALS",
+    "Ravulizumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Amyotrophic Lateral Sclerosis",
+      "id": "MeSH:D000690"
+    },
+    {
+      "type": "condition",
+      "name": "Motor Neuron Disease",
+      "id": "MeSH:D016472"
+    },
+    {
+      "type": "drug",
+      "name": "Ravulizumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04248465"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04248465",
+    "url": "https://clinicaltrials.gov/study/NCT04248465",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The IDMC recommended the study be discontinued due to lack of efficacy with ravulizumab.",
+      "briefTitle": "An Efficacy and Safety Study of Ravulizumab in ALS Participants",
+      "officialTitle": "A Phase 3, Double-Blind, Randomized, Placebo-Controlled, Parallel Group, Multicenter Study With an Open-Label Extension to Evaluate the Efficacy and Safety of Ravulizumab in Patients With Amyotrophic Lateral Sclerosis (ALS)",
+      "briefSummary": "The purpose of the study is to assess the efficacy and safety of ravulizumab for the treatment of adult participants with ALS.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 382,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-01-10"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2021-10-17"
+  },
+  "content_hash": "sha256:45165a67c6547dcf6239949b55042116f5b1d6a427b06333e66d398d7d3975c5"
+}

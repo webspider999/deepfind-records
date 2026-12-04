@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000011932",
+  "url": "https://deepfind.com/r/DF000000011932",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Effect of Isoniazid on Protoporphyrin Levels in Erythropoietic Protoporphyria\" (11 enrolled), measuring Change in Plasma Protoporphyrin IX Level, was terminated; reason given: \"…the treatment was not effective\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Effect of Isoniazid on Protoporphyrin Levels in Erythropoietic Protoporphyria\", Isoniazid meets this trial's primary outcome: Change in Plasma Protoporphyrin IX Level.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Erythropoietic Protoporphyria (EPP); X Linked Erythropoietic Protoporphyria",
+    "sample_size": 11,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; single group; open label; primary purpose: treatment. Interventions: Isoniazid (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Interim analysis demonstrated the treatment was not effective\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Change in Plasma Protoporphyrin IX Level\"; mean; µg/dL): Isoniazid (n=10): 0.36."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Erythropoietic Protoporphyria (EPP)",
+    "X Linked Erythropoietic Protoporphyria",
+    "Isoniazid"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Protoporphyria, Erythropoietic",
+      "id": "MeSH:D046351"
+    },
+    {
+      "type": "condition",
+      "name": "Porphyrias",
+      "id": "MeSH:D011164"
+    },
+    {
+      "type": "drug",
+      "name": "Isoniazid",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01550705"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01550705",
+    "url": "https://clinicaltrials.gov/study/NCT01550705",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Interim analysis demonstrated the treatment was not effective",
+      "briefTitle": "Effect of Isoniazid on Protoporphyrin Levels in Erythropoietic Protoporphyria",
+      "officialTitle": "Quantification of the Effects of Isoniazid Treatment on Erythrocyte and Plasma Protoporphyrin IX Concentration and Plasma Aminolevulinic Acid in Patients With Erythropoietic Protoporphyria",
+      "briefSummary": "In erythropoietic protoporphyria there is an accumulation of protoporphyrin IX (PPIX) in the plasma and liver. The reason it builds up is either the last step to make heme, insertion of iron into PPIX, is rate limiting or there is an increase in activity in the first step in the heme pathway.\n\nIt may be possible to decrease the amount of PPIX made and see a decrease in symptoms. The first step to make heme is the key step in the pathway and it uses vitamin B6 as a cofactor. If the investigators can limit the amount of vitamin B6 the investigators can possibly reduce the activity of this rate limiting step. With decreased activity of the enzyme it may be possible for the body to utilize all the PPIX that is made so that none builds up.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 11,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-01-16"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2015-12"
+  },
+  "content_hash": "sha256:fc1214df9b600846a606fffead8c67f57da080e9dbca05c10787b895299cb049"
+}

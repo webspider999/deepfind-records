@@ -1,0 +1,132 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000017946",
+  "url": "https://deepfind.com/r/DF000000017946",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Nivolumab in Treating Patients With Relapsed or Refractory Peripheral T-cell Lymphoma\", measuring Response Rate for Participants Who Achieve a CR or PR…, was terminated; reason given: \"due to poor response\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Nivolumab in Treating Patients With Relapsed or Refractory Peripheral T-cell Lymphoma\", Nivolumab meets this trial's primary outcome: Response Rate for Participants Who Achieve a CR or PR [CT-based Response].",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Blastic Plasmacytoid Dendritic Cell Neoplasm; Hepatosplenic T-Cell Lymphoma; HTLV-1 Infection; NK-Cell Lymphoma, Unclassifiable; Primary Systemic Anaplastic Large Cell Lymphoma, ALK-Negative; Recurrent Adult T-Cell Leukemia/Lymphoma; Recurrent Anaplastic Large Cell Lymphoma; Recurrent Angioimmunoblastic T-cell Lymphoma; Recurrent Enteropathy-Associated T-Cell Lymphoma; Recurrent Mycosis Fungoides; Refractory Adult T-Cell Leukemia/Lymphoma; Refractory Anaplastic Large Cell Lymphoma; Refractory Angioimmunoblastic T-cell Lymphoma; Refractory Enteropathy-Associated T-Cell Lymphoma; Refractory Mycosis Fungoides; Refractory Nasal Type Extranodal NK/T-Cell Lymphoma; Refractory Peripheral T-Cell Lymphoma, Not Otherwise Specified",
+    "sample_size": 12,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Laboratory Biomarker Analysis (other); Nivolumab (biological)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"due to poor response\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Response Rate for Participants Who Achieve a CR or PR [CT-based Response]\"; number; percentage of participants): Treatment (Nivolumab) (n=12): 33.3."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Blastic Plasmacytoid Dendritic Cell Neoplasm",
+    "Hepatosplenic T-Cell Lymphoma",
+    "HTLV-1 Infection",
+    "NK-Cell Lymphoma, Unclassifiable",
+    "Primary Systemic Anaplastic Large Cell Lymphoma, ALK-Negative",
+    "Recurrent Adult T-Cell Leukemia/Lymphoma",
+    "Recurrent Anaplastic Large Cell Lymphoma",
+    "Recurrent Angioimmunoblastic T-cell Lymphoma",
+    "Recurrent Enteropathy-Associated T-Cell Lymphoma",
+    "Recurrent Mycosis Fungoides"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Blastic Plasmacytoid Dendritic Cell Neoplasm",
+      "id": "MeSH:D000099067"
+    },
+    {
+      "type": "condition",
+      "name": "HTLV-I Infections",
+      "id": "MeSH:D015490"
+    },
+    {
+      "type": "condition",
+      "name": "Precursor T-Cell Lymphoblastic Leukemia-Lymphoma",
+      "id": "MeSH:D054218"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, Large-Cell, Anaplastic",
+      "id": "MeSH:D017728"
+    },
+    {
+      "type": "condition",
+      "name": "Enteropathy-Associated T-Cell Lymphoma",
+      "id": "MeSH:D058527"
+    },
+    {
+      "type": "condition",
+      "name": "Mycosis Fungoides",
+      "id": "MeSH:D009182"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, Extranodal NK-T-Cell",
+      "id": "MeSH:D054391"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, T-Cell",
+      "id": "MeSH:D016399"
+    },
+    {
+      "type": "drug",
+      "name": "Nivolumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03075553"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03075553",
+    "url": "https://clinicaltrials.gov/study/NCT03075553",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "due to poor response",
+      "briefTitle": "Nivolumab in Treating Patients With Relapsed or Refractory Peripheral T-cell Lymphoma",
+      "officialTitle": "Phase 2 Single-Arm, Open-Label Study of Nivolumab in Patients With Relapsed or Refractory Peripheral T-Cell Lymphoma (PTCL)",
+      "briefSummary": "This phase II trial studies how well nivolumab works in treating patients with peripheral T-cell lymphoma that has come back after a period of improvement or that does not respond to treatment. Monoclonal antibodies, such as nivolumab, may block cancer growth in different ways by targeting certain cells.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 12,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2020-04-21"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2019-05-29"
+  },
+  "content_hash": "sha256:31f3bd1ba2ab2489539b76f4c5b904353a0fa1fda217bb6ab472b79dd48f9f0c"
+}

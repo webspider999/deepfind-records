@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000006209",
+  "url": "https://deepfind.com/r/DF000000006209",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Phase II Study of Bevacizumab + Sorafenib in Metastatic Breast Cancer\" (18 enrolled), measuring Progression-Free Survival, was terminated; reason given: \"Significant Toxicities Experienced\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Phase II Study of Bevacizumab + Sorafenib in Metastatic Breast Cancer\", Bevacizumab and Sorafenib can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Metastatic Breast Cancer",
+    "sample_size": 18,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Sorafenib (drug); Bevacizumab (drug); Imaging (other)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Significant Toxicities Experienced\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Progression-Free Survival\"; median; months): Single Arm A (n=18): 2.8."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Metastatic Breast Cancer",
+    "Bevacizumab",
+    "Sorafenib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms",
+      "id": "MeSH:D001943"
+    },
+    {
+      "type": "drug",
+      "name": "Sorafenib",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Bevacizumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00632541"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00632541",
+    "url": "https://clinicaltrials.gov/study/NCT00632541",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Significant Toxicities Experienced",
+      "briefTitle": "A Phase II Study of Bevacizumab + Sorafenib in Metastatic Breast Cancer",
+      "officialTitle": "A Phase II Study of Combined VEGF Inhibitor (Bevacizumab + Sorafenib) in Patients With Metastatic Breast Cancer: Hoosier Oncology Group BRE06-109",
+      "briefSummary": "Prior clinical trials involving bevacizumab and sorafenib have demonstrated single agent activity in previously treated advanced breast cancer. This trial will test combined VEGF inhibition with sorafenib and bevacizumab in less heavily pre-treated patients with advanced breast cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 18,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2018-02-14",
+      "resultReferencePmids": [
+        "23812905"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2009-03"
+  },
+  "content_hash": "sha256:6bbfddfd255342f13edb027b6bf0fd6d20a34612fe900e06daeb282e719efedb"
+}

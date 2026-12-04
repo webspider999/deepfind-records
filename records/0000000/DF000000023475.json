@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000023475",
+  "url": "https://deepfind.com/r/DF000000023475",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Trial to Evaluate Safety and Efficacy of KPI-012 Ophthalmic Solution in Participants With PCED\" (103 enrolled), measuring Response status, was terminated; reason given: \"Lack of efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Trial to Evaluate Safety and Efficacy of KPI-012 Ophthalmic Solution in Participants With PCED\", KPI-012 meets this trial's primary outcome: Response status.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Persistent Corneal Epithelial Defect",
+    "sample_size": 103,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: KPI-012 (drug); KPI-012 Vehicle (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Persistent Corneal Epithelial Defect",
+    "KPI-012"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "KPI-012",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05727878"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05727878",
+    "url": "https://clinicaltrials.gov/study/NCT05727878",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy",
+      "briefTitle": "Trial to Evaluate Safety and Efficacy of KPI-012 Ophthalmic Solution in Participants With PCED",
+      "officialTitle": "A Study to Evaluate Safety and Efficacy of KPI-012 Ophthalmic Solution in Participants With Persistent Corneal Epithelial Defect (PCED)",
+      "briefSummary": "The primary objective of the study is to investigate the safety and efficacy of KPI-012 compared to vehicle in participants who have a documented clinical diagnosis of PCED.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 103,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2025-10-22"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2025-10-19"
+  },
+  "content_hash": "sha256:dfb6e7314d6bd09861ce5986e3587bd7ef6ab6c61fe06dab979764c97b1657ad"
+}

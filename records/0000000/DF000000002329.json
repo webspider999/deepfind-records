@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000002329",
+  "url": "https://deepfind.com/r/DF000000002329",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Efficacy of 851B Gel for Treating High-Risk Cervical Human Papillomavirus Infection in Women\", measuring Time to clearance of high-risk human…, was terminated; reason given: \"Lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry NCT00312286).",
+  "claim": "In the trial \"Efficacy of 851B Gel for Treating High-Risk Cervical Human Papillomavirus Infection in Women\", 851B meets this trial's primary outcome: Time to clearance of high-risk human papillomavirus infection.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Papillomavirus Infections",
+    "sample_size": 538,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: 851B (drug); 851B (drug); 851B (drug); 851B (drug); 851B (drug); 851B (drug); 851B (drug); 851B (drug); 851B (drug); 851B (drug); 851B (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Papillomavirus Infections",
+    "851B"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Papillomavirus Infections",
+      "id": "MeSH:D030361"
+    },
+    {
+      "type": "condition",
+      "name": "Uterine Cervical Neoplasms",
+      "id": "MeSH:D002583"
+    },
+    {
+      "type": "condition",
+      "name": "Uterine Cervical Dysplasia",
+      "id": "MeSH:D002578"
+    },
+    {
+      "type": "condition",
+      "name": "Atypical Squamous Cells of the Cervix",
+      "id": "MeSH:D065309"
+    },
+    {
+      "type": "drug",
+      "name": "851B",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00312286"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00312286",
+    "url": "https://clinicaltrials.gov/study/NCT00312286",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy",
+      "briefTitle": "Efficacy of 851B Gel for Treating High-Risk Cervical Human Papillomavirus Infection in Women.",
+      "officialTitle": "A Randomized, Placebo-Controlled Phase II Study of Multiple Dosing Regimens of Intravaginally Administered 851B Gel for the Treatment of Cervical High Risk HPV Infection",
+      "briefSummary": "The purpose of this study was to evaluate efficacy of 851B gel over a range of concentrations and dosing regimens on high-risk cervical human papillomavirus infection in women.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 538,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2016-09-23"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2008-06"
+  },
+  "content_hash": "sha256:9850fc1d5a74fb7fd03f33b0ce7995fe6dd4ddf9facd32ed5b14d108df1aaa76"
+}

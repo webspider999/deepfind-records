@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000005336",
+  "url": "https://deepfind.com/r/DF000000005336",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Dasatinib in Polycythemia Vera\" (10 enrolled), measuring Effect of Dasatinib on the Platelet Count and the…, was terminated; reason given: \"This study was terminated due to lack of efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Dasatinib in Polycythemia Vera\", Dasatinib meets this trial's primary outcome: Effect of Dasatinib on the Platelet Count and the Stabilization of Hematocrit When Restored by Phlebotomy to Normal Range (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Polycythemia Vera",
+    "sample_size": 10,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Dasatinib (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"This study was terminated due to lack of efficacy.\". Results posted on ClinicalTrials.gov: yes, with no participants analysed for the first primary outcome."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Polycythemia Vera",
+    "Dasatinib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Polycythemia Vera",
+      "id": "MeSH:D011087"
+    },
+    {
+      "type": "drug",
+      "name": "Dasatinib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00538980"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00538980",
+    "url": "https://clinicaltrials.gov/study/NCT00538980",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "This study was terminated due to lack of efficacy.",
+      "briefTitle": "Dasatinib in Polycythemia Vera",
+      "officialTitle": "A Phase II, Non-Randomized Study of the Use of Desatinib (Sprycel) in Treating Patients With Polycythemia Vera (PV) BMS Protocol Number: CA180-104",
+      "briefSummary": "The purpose for conducting this research study is to determine the feasibility of using dasatinib as a treatment for polycythemia vera and to determine the optimum treatment regimen.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 10,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-06-20"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2010-08-27"
+  },
+  "content_hash": "sha256:c39268ffad27cccf3534092bd063791d311b92c405745b0f0727b92b0b8c5765"
+}

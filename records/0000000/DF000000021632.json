@@ -1,0 +1,109 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000021632",
+  "url": "https://deepfind.com/r/DF000000021632",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Glycine Supplement for Severe COVID-19\", measuring Mortality, was terminated; reason given: \"An interim analysis showed no difference in major outcomes (n=35 glycine and n=24 control participants)\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Glycine Supplement for Severe COVID-19\", Glycine meets this trial's primary outcome: Mortality.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: COVID-19; SARS-CoV Infection; SARS (Severe Acute Respiratory Syndrome); SARS Pneumonia; ARDS, Human; Pneumonia, Viral",
+    "sample_size": 59,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: Glycine (dietary supplement)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"An interim analysis showed no difference in major outcomes (n=35 glycine and n=24 control participants)\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "COVID-19",
+    "SARS-CoV Infection",
+    "SARS (Severe Acute Respiratory Syndrome)",
+    "SARS Pneumonia",
+    "ARDS, Human",
+    "Pneumonia, Viral",
+    "Glycine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "COVID-19",
+      "id": "MeSH:D000086382"
+    },
+    {
+      "type": "condition",
+      "name": "Severe Acute Respiratory Syndrome",
+      "id": "MeSH:D045169"
+    },
+    {
+      "type": "condition",
+      "name": "Respiratory Distress Syndrome",
+      "id": "MeSH:D012128"
+    },
+    {
+      "type": "condition",
+      "name": "Pneumonia, Viral",
+      "id": "MeSH:D011024"
+    },
+    {
+      "type": "other",
+      "name": "Glycine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04443673"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04443673",
+    "url": "https://clinicaltrials.gov/study/NCT04443673",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "An interim analysis showed no difference in major outcomes (n=35 glycine and n=24 control participants)",
+      "briefTitle": "Glycine Supplement for Severe COVID-19",
+      "officialTitle": "Controlled and Randomized Clinical Trial for Evaluating the Effect of a Supplement of Glycine as Adjuvant in the Treatment of COVID-19 Pneumonia in Patients Initiating Mechanical Ventilation",
+      "briefSummary": "This study will explore whether a daily supplement of glycine, a substance that has antiinflammatory, cytoprotective, and endothelium-protecting effects, can improve mortality, as well as clinical and biochemical parameters, in patients with severe COVID-19 who initiate mechanical ventilatory support.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 59,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2022-08-04"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2021-06-14"
+  },
+  "content_hash": "sha256:01a03de7d624463fdc84cddae099a20fe1133ce86ede1e5af0fcaf5268d13d71"
+}

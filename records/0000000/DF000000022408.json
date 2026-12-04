@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000022408",
+  "url": "https://deepfind.com/r/DF000000022408",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Pilot Trial of Nabilone for the Treatment of Obesity\" (18 enrolled), measuring Number of Dropouts Per Treatment Arm, was terminated; reason given: \"Poor tolerability of medication and no preliminary efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Pilot Trial of Nabilone for the Treatment of Obesity\", Nabilone meets this trial's primary outcome: Number of Dropouts Per Treatment Arm (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Obesity",
+    "sample_size": 18,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Placebo (drug); Nabilone (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Poor tolerability of medication and no preliminary efficacy\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Number of SAEs Per Treatment Arm\"; number of participants; Participants): Placebo (n=6): 0; Low-Dose Nabilone (n=5): 0; High-Dose Nabilone (n=4): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Obesity",
+    "Nabilone"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Obesity",
+      "id": "MeSH:D009765"
+    },
+    {
+      "type": "drug",
+      "name": "Nabilone",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04801641"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04801641",
+    "url": "https://clinicaltrials.gov/study/NCT04801641",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Poor tolerability of medication and no preliminary efficacy",
+      "briefTitle": "A Pilot Trial of Nabilone for the Treatment of Obesity",
+      "officialTitle": "Impact of Chronic Nabilone Self-administration on Body Weight, Metabolic Markers, Gut Microbiota, and Neural Circuitry in Human Obesity",
+      "briefSummary": "Obesity is a serious health problem which increases the likelihood of developing other life-changing medical conditions. Despite increasing knowledge about the neural and metabolic basis of obesity, the development of effective anti-obesity treatment strategies has been a challenge. Evidence shows an association between cannabis consumption and body weight. However, to date, no human trials have assessed the potential of cannabis-like compounds to reduce body weight in individuals who are obese. This pilot trial aims to determine the safety and feasibility of administering nabilone (a cannabinoid drug similar to the active component of cannabis) to patients who are obese. Our secondary aims are to determine if nabilone is effective in reducing weight in this population, and to probe potential mechanisms of the weight-loss-promoting effects of nabilone, such as neural reactivity to food stimuli, changes in gut bacteria, and changes in metabolic biomarkers.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 18,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-04-09"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2023-08-14"
+  },
+  "content_hash": "sha256:26037ff2ea53eb192d7b7b774fc2575bbfd4293d45bfc28ba2d22282fe40b3e5"
+}

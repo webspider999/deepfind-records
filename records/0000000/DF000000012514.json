@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000012514",
+  "url": "https://deepfind.com/r/DF000000012514",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1/2 trial, \"A Multicenter Phase I/II Trial of Abiraterone Acetate + BEZ235 in Metastatic, Castration-Resistant Prostate Cancer\" (6 enrolled), was terminated; reason given: \"Dose limiting toxicities on lowest dose level\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Multicenter Phase I/II Trial of Abiraterone Acetate + BEZ235 in Metastatic, Castration-Resistant Prostate Cancer\", Abiraterone acetate, BEZ235 and Prednisone can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Castrate-resistant Prostate Cancer",
+    "sample_size": 6,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1/2 interventional study; single group; open label; primary purpose: treatment. Interventions: BEZ235 (drug); Prednisone (drug); Abiraterone acetate (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Dose limiting toxicities on lowest dose level\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Number of Reported Dose Limiting Toxicities When Combining BEZ235 With Abiraterone Acetate (Phase I).\"; number of participants; Participants): Phase I: BEZ235 200 mg (n=6): 3; Phase I: BEZ235 300 mg (n=0): 0; Phase I: BEZ235 400 mg (n=0): 0; Phase II (n=0): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Castrate-resistant Prostate Cancer",
+    "Abiraterone acetate",
+    "BEZ235",
+    "Prednisone"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "BEZ235",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Prednisone",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Abiraterone acetate",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01717898"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01717898",
+    "url": "https://clinicaltrials.gov/study/NCT01717898",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Dose limiting toxicities on lowest dose level",
+      "briefTitle": "A Multicenter Phase I/II Trial of Abiraterone Acetate + BEZ235 in Metastatic, Castration-Resistant Prostate Cancer",
+      "officialTitle": "A Multicenter Phase I/II Trial of Abiraterone Acetate + BEZ235 in Metastatic, Castration-Resistant Prostate Cancer",
+      "briefSummary": "There will be two parts to this clinical research study. The purpose of each part is:\n\n* Phase 1: This part of the study will determine what dose of BEZ235 is safe to give with a standard dose of abiraterone acetate and prednisone by administering different doses of BEZ235. This will help to find out what effects, good and/or bad, this combination has on CRPC.\n* Phase 2: This part of the study will measure the treatment effect of the combination of BEZ235 and abiraterone acetate/prednisone on CRPC.",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2018-03-27"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2016-08-29"
+  },
+  "content_hash": "sha256:3f4a16a2fd2e24b6f0982d96e8b813385e6ca4f690cb2b8054ba948395d742e7"
+}

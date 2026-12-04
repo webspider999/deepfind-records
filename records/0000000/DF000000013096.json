@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000013096",
+  "url": "https://deepfind.com/r/DF000000013096",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1/2 trial, \"Efficacy and Safety Trial of Topical Resiquimod Gel (0.06%) in Patients With Nodular Basal Cell Carcinoma\", measuring Histological Cure Rate, was terminated; reason given: \"safety issues\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Efficacy and Safety Trial of Topical Resiquimod Gel (0.06%) in Patients With Nodular Basal Cell Carcinoma\", 0.06% Resiquimod Gel - A, 0.06% Resiquimod Gel - B and 0.06% Resiquimod Gel - C (each in arms of its own) can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Nodular Basal Cell Carcinoma",
+    "sample_size": 4,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1/2 interventional study; non-randomised; parallel groups; open label; primary purpose: basic science. Interventions: 0.06% Resiquimod Gel - A (drug); 0.06% Resiquimod Gel - B (drug); 0.06% Resiquimod Gel - C (drug)",
+    "design": "non-randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"safety issues\". Results posted on ClinicalTrials.gov: yes, with no participants analysed for the first primary outcome."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Nodular Basal Cell Carcinoma",
+    "0.06% Resiquimod Gel - A",
+    "0.06% Resiquimod Gel - B",
+    "0.06% Resiquimod Gel - C"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "0.06% Resiquimod Gel - A",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "0.06% Resiquimod Gel - B",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "0.06% Resiquimod Gel - C",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01808950"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01808950",
+    "url": "https://clinicaltrials.gov/study/NCT01808950",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "safety issues",
+      "briefTitle": "Efficacy and Safety Trial of Topical Resiquimod Gel (0.06%) in Patients With Nodular Basal Cell Carcinoma",
+      "officialTitle": "Bi-center, Open Label, Non-comparative Trial Exploring Efficacy and Safety of Topical Resiquimod Gel (0.06%) in Patients With Nodular Basal Cell Carcinoma (nBCC)",
+      "briefSummary": "The primary objective is the observation and description of the preliminary efficacy of resiquimod gel 0.06% on a single nodular basal cell carcinoma (nBCC) in a small group of patients.",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2016-06-22"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2013-08"
+  },
+  "content_hash": "sha256:df5972a6b6000fc57cc2e793cd2f29535b8a2eb09e399f181bba51b3bfeb5e39"
+}

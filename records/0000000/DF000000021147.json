@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000021147",
+  "url": "https://deepfind.com/r/DF000000021147",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Ipilimumab, Nivolumab, Tocilizumab and Radiation in Pretreated Patients With Advanced Pancreatic Cancer\", measuring Objective response rate (ORR), was terminated; reason given: \"primary endpoint was not met\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Ipilimumab, Nivolumab, Tocilizumab and Radiation in Pretreated Patients With Advanced Pancreatic Cancer\", Ipilimumab, Nivolumab and Tocilizumab (and 1 more intervention) meets this trial's primary outcome: Objective response rate (ORR).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pancreatic Cancer",
+    "sample_size": 26,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Nivolumab (drug); Ipilimumab (drug); Tocilizumab (drug); SBRT (radiation)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"primary endpoint was not met\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pancreatic Cancer",
+    "Ipilimumab",
+    "Nivolumab",
+    "Tocilizumab",
+    "SBRT"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pancreatic Neoplasms",
+      "id": "MeSH:D010190"
+    },
+    {
+      "type": "drug",
+      "name": "Nivolumab",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Ipilimumab",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Tocilizumab",
+      "id": null
+    },
+    {
+      "type": "method",
+      "name": "SBRT",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04258150"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04258150",
+    "url": "https://clinicaltrials.gov/study/NCT04258150",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "primary endpoint was not met",
+      "briefTitle": "Ipilimumab, Nivolumab, Tocilizumab and Radiation in Pretreated Patients With Advanced Pancreatic Cancer",
+      "officialTitle": "TRIPPLE-R: Phase 2 Study in Pretreated Patients With Advanced Pancreatic Cancer to Assess Efficacy of Ipilimumab, Nivolumab and Tocilizumab in Combination With Radiation",
+      "briefSummary": "Pancreatic cancer (PC) remains a dreadful disease due to its often advanced stage at diagnosis and poor sensitivity to chemotherapy. Progression after 1. line chemotherapy is inevitable in patients with advanced PC, and treatment options for patients who progress after 1. line chemotherapy are limited. Considering the emerging role of the tumor microenvironment (TME), the combination of checkpoint blocking antibodies with agents that target the inhibitory effects of the TME could lead to better responses in tumor historically resistant to checkpoint blocking antibody approaches. Inflammation is one of the hallmarks of cancer, and contributes to PC initiation, enhanced invasiveness and metastasis. The immune-modulating cytokine interleukin-6 (IL-6) facilitates the inflammation cascade and key pathways within the respective TME, among others promotion of tumor-induced immunosuppression and facilitation of metastasis. Thus, IL-6 inhibition approach can potentially directly affect the immunosuppressive TME compartment.\n\nTo explore the synergy of the proposed combinatorial approach, participants with locally advanced/metastatic pancreatic tumors who have progressed during or after at least 1 line of systemic chemotherapy in the metastatic setting will receive nivolumab and ipilimumab administered in combination with radiotherapy and tocilizumab. It is anticipated that this clinical study will inform the use of this 3-drug combination for further phase II and/or phase III clinical testing.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 26,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2022-03-31"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2021-11-23"
+  },
+  "content_hash": "sha256:e8afc6ba40fbbf3d58d3edd179c936fff3fc08f6867e894d12b918061974d488"
+}

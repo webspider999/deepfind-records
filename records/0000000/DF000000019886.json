@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000019886",
+  "url": "https://deepfind.com/r/DF000000019886",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Cabozantinib in Advanced Salivary Gland Cancer Patients\" (25 enrolled), measuring overall response rate, was terminated; reason given: \"safety issues\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Cabozantinib in Advanced Salivary Gland Cancer Patients\", Cabozantinib can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Salivary Gland Cancer",
+    "sample_size": 25,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Cabozantinib (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"safety issues\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Salivary Gland Cancer",
+    "Cabozantinib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Salivary Gland Neoplasms",
+      "id": "MeSH:D012468"
+    },
+    {
+      "type": "condition",
+      "name": "Carcinoma, Adenoid Cystic",
+      "id": "MeSH:D003528"
+    },
+    {
+      "type": "drug",
+      "name": "Cabozantinib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03729297"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03729297",
+    "url": "https://clinicaltrials.gov/study/NCT03729297",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "safety issues",
+      "briefTitle": "Cabozantinib in Advanced Salivary Gland Cancer Patients",
+      "officialTitle": "The Efficacy of Cabozantinib in Advanced SAlivary Gland Cancer Patients, a Phase II Clinical Trial",
+      "briefSummary": "Phase 2 clinical trial on the efficacy of cabozantinib in locally advanced, recurrent and/or metastatic salivary gland cancer patients.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 25,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2021-03-12"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2019-11-06"
+  },
+  "content_hash": "sha256:77c8d44f54f1837806ce7643b1a286c348408113e55adff241e537aecac63c99"
+}

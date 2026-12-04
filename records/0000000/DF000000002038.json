@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000002038",
+  "url": "https://deepfind.com/r/DF000000002038",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"ASTIC Autologous Stem Cell Transplantation for Crohn's Disease\", measuring Proportion patients in sustained disease remission, was terminated; reason given: \"For safety reasons the recruitment was halted prematurely…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"ASTIC Autologous Stem Cell Transplantation for Crohn's Disease\", Autologous haematopoietic stem cell transplant can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Crohn Disease",
+    "sample_size": 45,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: Autologous haematopoietic stem cell transplant (procedure)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"For safety reasons the recruitment was halted prematurely. Patients on the trial continute to receive treatment and are being followed up as part the protocol.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Crohn Disease",
+    "Autologous haematopoietic stem cell transplant"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Crohn Disease",
+      "id": "MeSH:D003424"
+    },
+    {
+      "type": "method",
+      "name": "Autologous haematopoietic stem cell transplant",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00297193"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00297193",
+    "url": "https://clinicaltrials.gov/study/NCT00297193",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "For safety reasons the recruitment was halted prematurely. Patients on the trial continute to receive treatment and are being followed up as part the protocol.",
+      "briefTitle": "ASTIC Autologous Stem Cell Transplantation for Crohn's Disease",
+      "officialTitle": "Autologous Stem Cell Transplantation for Crohn's Disease: ASTIC",
+      "briefSummary": "Transplant study for patients with relapsing Crohn's disease demonstrating clear intolerance or toxicity to conventional treatment.\n\nThe purpose of this study is to determine whether there is a potential clinical benefit of hematopoietic stem cell mobilisation followed by high dose immuno-ablation and autologous stem cell transplantation versus hematopoietic stem cell mobilisation only followed by best clinical practice.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 45,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2020-12-22"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2017-03"
+  },
+  "content_hash": "sha256:1cfe371df039f8f211e39a5e4d3a3588229688e5045eea820db86a5ea37db0e5"
+}

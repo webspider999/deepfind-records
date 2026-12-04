@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000009507",
+  "url": "https://deepfind.com/r/DF000000009507",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Basiliximab Maintenance in Ulcerative Colitis\" (88 enrolled), measuring only safety, was terminated; reason given: \"lack of efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Basiliximab Maintenance in Ulcerative Colitis\", Basiliximab shows a benefit (this trial's primary outcomes measure only safety).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Ulcerative Colitis",
+    "sample_size": 88,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Basiliximab (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"lack of efficacy\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Ulcerative Colitis",
+    "Basiliximab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Colitis, Ulcerative",
+      "id": "MeSH:D003093"
+    },
+    {
+      "type": "drug",
+      "name": "Basiliximab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01061996"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01061996",
+    "url": "https://clinicaltrials.gov/study/NCT01061996",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "lack of efficacy",
+      "briefTitle": "Basiliximab Maintenance in Ulcerative Colitis",
+      "officialTitle": "An Open Label Evaluation of the Safety and Efficacy of Basiliximab Maintenance in Ulcerative Colitis",
+      "briefSummary": "Primary Objective Safety: assess the safety of basiliximab 40 mg, given every 4 weeks, in subjects with ulcerative colitis who completed previous basiliximab studies.\n\nSecondary Objectives: evaluate the efficacy and assess the immunogenicity of this multiple-dose maintenance regimen in this population",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 88,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2010-02-04"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2008-12"
+  },
+  "content_hash": "sha256:518109cc2e34636954b7af75f75f47135655a1839d339cf5c6f9f54b57f855fb"
+}

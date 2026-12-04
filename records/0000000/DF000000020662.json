@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000020662",
+  "url": "https://deepfind.com/r/DF000000020662",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Microdosed Atropine 0.1% and 0.01% Ophthalmic Solutions for Reduction of Pediatric Myopia Progression\" (438 enrolled), measuring Myopia progression, was terminated; reason given: \"…Committee indicated futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Microdosed Atropine 0.1% and 0.01% Ophthalmic Solutions for Reduction of Pediatric Myopia Progression\", Atropine 0.1% Ophthalmic Solution and Atropine 0.01% Ophthalmic Solution (each in arms of its own) meets this trial's primary outcome: Myopia progression.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Myopia",
+    "sample_size": 438,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Atropine 0.1% Ophthalmic Solution (drug); Atropine 0.01% Ophthalmic Solution (drug); Placebo Ophthalmic Solution (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Interim Analysis reviewed by Data Monitoring Committee indicated futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Myopia",
+    "Atropine 0.1% Ophthalmic Solution",
+    "Atropine 0.01% Ophthalmic Solution"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Myopia",
+      "id": "MeSH:D009216"
+    },
+    {
+      "type": "drug",
+      "name": "Atropine 0.1% Ophthalmic Solution",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Atropine 0.01% Ophthalmic Solution",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03942419"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03942419",
+    "url": "https://clinicaltrials.gov/study/NCT03942419",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Interim Analysis reviewed by Data Monitoring Committee indicated futility",
+      "briefTitle": "Microdosed Atropine 0.1% and 0.01% Ophthalmic Solutions for Reduction of Pediatric Myopia Progression",
+      "officialTitle": "A Multicenter, Double-Masked, Randomized, Placebo-Controlled Phase 3 Study of the Safety and Efficacy of Atropine 0.1% and 0.01% Ophthalmic Solutions Administered With a Microdose Dispenser for the Reduction of Pediatric Myopia Progression (The CHAPERONE Study)",
+      "briefSummary": "This study evaluates the progression of myopia in participants using microdosed atropine 0.01%, atropine 0.1%, or placebo ophthalmic solution. Eligible subjects will administer study medication daily in each eye for 48 months. Efficacy and safety assessments will be performed at visits scheduled for 1, 6, 12, 18, 24, 30 and 36 months after initiation of medication use. Subjects will be re-randomized at the 36 month visit, then followed at 6 month intervals for an additional year.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 438,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2025-01-06"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2024-11-20"
+  },
+  "content_hash": "sha256:4cc4626663867b657c1d1a2f6b2859c9c7efa16a6a77c1f2d1f571bfbb9d7822"
+}

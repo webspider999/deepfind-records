@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000001359",
+  "url": "https://deepfind.com/r/DF000000001359",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"A Study of a Monoclonal Antibody, KW-2871, in Patients With Advanced Melanoma\", measuring only safety, was terminated; reason given: \"Occurrence of 2 dose-limiting toxicities at the initial dose level (60 mg/m2) in Part I\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Study of a Monoclonal Antibody, KW-2871, in Patients With Advanced Melanoma\", KW-2871 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Stage IV Melanoma",
+    "sample_size": 5,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1/2 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: KW-2871 (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Occurrence of 2 dose-limiting toxicities at the initial dose level (60 mg/m2) in Part I.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Stage IV Melanoma",
+    "KW-2871"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Melanoma",
+      "id": "MeSH:D008545"
+    },
+    {
+      "type": "drug",
+      "name": "KW-2871",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00199342"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00199342",
+    "url": "https://clinicaltrials.gov/study/NCT00199342",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Occurrence of 2 dose-limiting toxicities at the initial dose level (60 mg/m2) in Part I.",
+      "briefTitle": "A Study of a Monoclonal Antibody, KW-2871, in Patients With Advanced Melanoma",
+      "officialTitle": "An Open-Label Study of KW-2871 Administered With a Premedication Regimen in Patients With Advanced Stage IV Melanoma",
+      "briefSummary": "This is a dose escalating cohort study to determine the maximum tolerated dose (MTD) of KW-2871 (in dose cohorts of 60, 80, and 100 mg/m2) when administered with a specified premedication regimen (ranitidine, diphenhydramine, and dexamethasone). KW-2871 will be administered at 14-day intervals.",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 5,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2024-05-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04"
+  },
+  "content_hash": "sha256:4cb490603bfc7bc5b6b41834c7d433a4f8c481352cb356fed171151a087ea438"
+}

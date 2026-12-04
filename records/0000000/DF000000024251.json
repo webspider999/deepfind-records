@@ -1,0 +1,85 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000024251",
+  "url": "https://deepfind.com/r/DF000000024251",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1/2 trial, \"Linaclotide for Colonoscopy Bowel Prep\" (4 enrolled), measuring BBPS a cutoff 6 or greater, was terminated; reason given: \"terminated early due to futility/ineffectiveness\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Linaclotide for Colonoscopy Bowel Prep\", Use of Linaclotide as a single agent Colonoscopy prep meets this trial's primary outcome: BBPS a cutoff 6 or greater.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Patients Scheduled for Colonoscopy",
+    "sample_size": 4,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1/2 interventional study; single group; open label; primary purpose: prevention. Interventions: Use of Linaclotide as a single agent Colonoscopy prep (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"terminated early due to futility/ineffectiveness\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Patients Scheduled for Colonoscopy",
+    "Use of Linaclotide as a single agent Colonoscopy prep"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Use of Linaclotide as a single agent Colonoscopy prep",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT06692673"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT06692673",
+    "url": "https://clinicaltrials.gov/study/NCT06692673",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "terminated early due to futility/ineffectiveness",
+      "briefTitle": "Linaclotide for Colonoscopy Bowel Prep",
+      "officialTitle": "Use of Linaclotide as a Single Agent Colonoscopy Bowel Preparation Regimen; A Pilot Trial",
+      "briefSummary": "The goal of this clinical trial is to learn if drug Linaclotide can be used as a single agent regimen to adequately prepare bowel for colonoscopy.\n\nThe main question it aims to answer is:\n\nDoes drug Linaclotide with Gatorade provide adequate bowel preparation for colonoscopy instead of the standard 4 Liters of Polyethylene glycol (PEG)?\n\nParticipants will:\n\nTake one 290mg dose of Linaclotide 36 hours before the procedure and One 290mg dose of Linaclotide 8 hours before the procedure + 2 Liters of Gatorade and a clear liquid diet 24 hours before the procedure. As per standard of care, all patients will be made Nil Per Oral (NPO) starting midnight before the procedure.\n\nThe colonoscopy report will then be reviewed for Boston Bowel Preparation Score (BBPS) as a marker of bowel preparation quality, insertion time as a marker of procedure difficulty as well as noted pathology and any complications or physician noted comments.",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-11-10"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2026-04-07"
+  },
+  "content_hash": "sha256:a330676bf39a838898ae55e2e715ac864f86ec90ad3b5a649f362fe5bb3e55f0"
+}

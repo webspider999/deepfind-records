@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000012708",
+  "url": "https://deepfind.com/r/DF000000012708",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 4 trial, \"The Use of Intranasal Ketoralac for Pain Management (Sprix)\", measuring Post-operative Opioid Requirements, was terminated; reason given: \"Interim analysis showed futility of primary endpoint\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"The Use of Intranasal Ketoralac for Pain Management (Sprix)\", Intranasal Ketoralac meets this trial's primary outcome: Post-operative Opioid Requirements.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Postoperative Pain Management; Urolithiasis",
+    "sample_size": 50,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 4 interventional study; randomised; parallel groups; double-blind; primary purpose: supportive care. Interventions: Intranasal Ketoralac (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Interim analysis showed futility of primary endpoint\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Post-operative Opioid Requirements\"; median; mg): Intranasal Ketoralac (n=20): 27.43; Placebo (n=23): 30."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Postoperative Pain Management",
+    "Urolithiasis",
+    "Intranasal Ketoralac"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Urolithiasis",
+      "id": "MeSH:D052878"
+    },
+    {
+      "type": "condition",
+      "name": "Kidney Calculi",
+      "id": "MeSH:D007669"
+    },
+    {
+      "type": "condition",
+      "name": "Pain",
+      "id": "MeSH:D010146"
+    },
+    {
+      "type": "drug",
+      "name": "Intranasal Ketoralac",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01736358"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01736358",
+    "url": "https://clinicaltrials.gov/study/NCT01736358",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Interim analysis showed futility of primary endpoint",
+      "briefTitle": "The Use of Intranasal Ketoralac for Pain Management (Sprix)",
+      "officialTitle": "Evaluating Post-operative Pain Management Efficacy of Intra Nasal Ketorolac in Ambulatory Urological Surgeries-A Randomized Double-blinded Placebo Controlled Study",
+      "briefSummary": "Despite an overall reduction in the perioperative complication rate, post operative pain management after ureteroscopic removal of stones (URS) remains a major factor delaying discharge of patients. The investigators hypothesize that perioperative usage of intranasal ketorolac will provide a reduction in post operative opioid requirements, better post operative pain control, higher anesthesia satisfaction and faster recovery.",
+      "phases": [
+        "PHASE4"
+      ],
+      "enrollmentInfo": {
+        "count": 50,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2020-02-13"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-06"
+  },
+  "content_hash": "sha256:ac21f0c13c0bc96314de31e6fe7217c41fd75ffe6efbd2ab82bbe0f338e1c8e9"
+}

@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000010089",
+  "url": "https://deepfind.com/r/DF000000010089",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2/3 trial, \"Hydroxyurea in Primary Progressive Multiple Sclerosis\" (33 enrolled), measuring only safety, was terminated; reason given: \"No efficacy (interim.analysis)\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Hydroxyurea in Primary Progressive Multiple Sclerosis\", Hydroxyurea shows a benefit (this trial's primary outcomes measure only safety).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Multiple Sclerosis",
+    "sample_size": 33,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2/3 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Hydroxyurea (drug); placebo (other)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"No efficacy (interim.analysis)\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Multiple Sclerosis",
+    "Hydroxyurea"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Multiple Sclerosis",
+      "id": "MeSH:D009103"
+    },
+    {
+      "type": "drug",
+      "name": "Hydroxyurea",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01103583"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01103583",
+    "url": "https://clinicaltrials.gov/study/NCT01103583",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "No efficacy (interim.analysis)",
+      "briefTitle": "Hydroxyurea in Primary Progressive Multiple Sclerosis",
+      "briefSummary": "The pathogenesis of MS remain elusive, however some studies have linked the disease with infection by Epstein-Barr virus; therefore the use of drugs with immunosuppressive or immunomodulating action alone may be less suitable for primary progressive MS.This study will evaluate treatment with hydroxyurea (HU) in primary progressive MS. Hydroxyurea act by inhibiting the synthesis of deoxynucleotides essential for viral transcription,HU has recently been used in combination with antiretroviral drugs in HIV and has been shown to limit immune activation and suppress viral load by both antiviral and cytostatic activities. Furthermore has been demonstrated experimentally that HU suppressed the expression of EBV. For these reasons HU could be useful in primary progressive MS with cytostatic and antiviral action , confirming the role of EBV in the pathogenesis of MS.",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 33,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2014-02-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04"
+  },
+  "content_hash": "sha256:9860bd4444f3adc3583d98280875c19532da4248e2de6576fdd7576f4b6144ed"
+}

@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000018916",
+  "url": "https://deepfind.com/r/DF000000018916",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"PARCT: Trial of Atezolizumab in Relapsed/Refractory Cutaneous T Cell Lymphoma (CTCL)\", measuring Best overall response, was terminated; reason given: \"Following an urgent safety measure due to toxicity…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"PARCT: Trial of Atezolizumab in Relapsed/Refractory Cutaneous T Cell Lymphoma (CTCL)\", Atezolizumab can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Lymphoma, T-Cell, Cutaneous; Mycosis Fungoides/Sezary Syndrome",
+    "sample_size": 26,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Atezolizumab (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Following an urgent safety measure due to toxicity recruitment has been closed prematurely.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Lymphoma, T-Cell, Cutaneous",
+    "Mycosis Fungoides/Sezary Syndrome",
+    "Atezolizumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Lymphoma, T-Cell, Cutaneous",
+      "id": "MeSH:D016410"
+    },
+    {
+      "type": "condition",
+      "name": "Mycosis Fungoides",
+      "id": "MeSH:D009182"
+    },
+    {
+      "type": "condition",
+      "name": "Sezary Syndrome",
+      "id": "MeSH:D012751"
+    },
+    {
+      "type": "drug",
+      "name": "Atezolizumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03357224"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03357224",
+    "url": "https://clinicaltrials.gov/study/NCT03357224",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Following an urgent safety measure due to toxicity recruitment has been closed prematurely.",
+      "briefTitle": "PARCT: Trial of Atezolizumab in Relapsed/Refractory Cutaneous T Cell Lymphoma (CTCL)",
+      "officialTitle": "Phase II Trial of Atezolizumab (Anti-PD-L1) in the Treatment of Stage IIb-IV Mycosis Fungoides/Sezary Syndrome Patients Relapsed/Refractory After a Previous Systemic Treatment",
+      "briefSummary": "Trial assessing atezolizumab (anti-PD-L1) as treatment option for patients with mycosis fungoides/sezary syndrome having progressed under or after previous therapy\n\nFor this study, we invite patients suffering from mycosis fungoides and Sézary syndrome who have progressed after initial therapy or have failed to respond to previous therapy.\n\nMycosis fungoides and Sézary syndrome are cancers in which lymphocytes* become malignant (cancerous) and affect the skin. In mycosis fungoides, the disease is generally limited to the skin, and people develop flat or raised areas on their skin where the lymphocytes have accumulated. Sometimes even larger aggregations of lymphocytes occur in the skin or lymph nodes, resulting in tumors. In Sézary syndrome, the skin is often reddened or itchy, and some abnormal lymphocytes circulate in the blood.\n\n* Lymphocytes are a type of immune cells that is made in the bone marrow and is found in the blood. Lymphocytes have a number of roles in the immune system, including the production of antibodies and other substances that fight infections and other diseases.\n\nIn standard practice, the disease will be treated with conventional chemotherapy that unfortunately has a limited lasting benefit. In this study, we want to see if a new treatment option can optimize and improve response and make benefit last as long as possible. This new treatment option is immunotherapy, using atezolizumab (Tecentriq).\n\nImmunotherapy is a cancer treatment that uses antibodies made in the laboratory from a single type of immune system cell. These antibodies can identify substances on cancer cells or normal cells that may help cancer cell grow. The antibodies attach to the substances and kill the cancer cells, block their growth, or keep them from spreading. Atezolizumab blocks a protein called PD-L1 (programmed death-ligand 1) from binding to its receptor found on the surface of lymphocytes. It helps to restore the immune activity of the body against the cancer.\n\nAtezolizumab is already used to treat adults with a cancer that affects the bladder and the urinary system, called urothelial carcinoma, and a cancer that affects the lungs, called non-small cell lung cancer.\n\nIn this trial, patients will receive atezolizumab for one year unless the tumor starts growing again or this is not considered suitable for them anymore or they wish to stop the treatment.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 26,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2024-02-22"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2022-08-18"
+  },
+  "content_hash": "sha256:a493cb72bec9dcbbb6ef59ecf61db9ce2ee07e17cca44214a9a7025906a1e740"
+}

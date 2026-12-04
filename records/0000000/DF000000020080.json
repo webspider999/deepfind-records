@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000020080",
+  "url": "https://deepfind.com/r/DF000000020080",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Efficacy and Safety of SYN-010 in IBS-C\" (59 enrolled), measuring Change From Baseline in the Weekly Average Number of…, was terminated; reason given: \"Interim Futility Analysis\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Efficacy and Safety of SYN-010 in IBS-C\", SYN-010 meets this trial's primary outcome: Change From Baseline in the Weekly Average Number of Completely Spontaneous Bowel Movements (CSBM) Compared to the 12-week Treatment Period.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Irritable Bowel Syndrome With Constipation",
+    "sample_size": 59,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: SYN-010 21 mg (drug); SYN-010 42 mg (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Interim Futility Analysis\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Change From Baseline in the Weekly Average Number of Completely Spontaneous Bowel Movements (CSBM) Compared to the…\"; least-squares mean; Weekly average CSBMs): SYN-010 21 mg (n=20): 1.53; SYN-010 42 mg (n=19): 0.32; Placebo (n=20): 0.51."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Irritable Bowel Syndrome With Constipation",
+    "SYN-010"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "SYN-010 21 mg",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "SYN-010 42 mg",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03763175"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03763175",
+    "url": "https://clinicaltrials.gov/study/NCT03763175",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Interim Futility Analysis",
+      "briefTitle": "Efficacy and Safety of SYN-010 in IBS-C",
+      "officialTitle": "Evaluation of the Efficacy and Safety of Single, Daily Oral Doses of SYN-010 Compared to Placebo in Adult Patients With Irritable Bowel Syndrome With Constipation (EASE-DO)",
+      "briefSummary": "Irritable bowel syndrome (IBS) is a gastrointestinal (GI) syndrome characterized by chronic abdominal pain and altered bowel habits in the absence of any organic cause. The symptoms of IBS not only adversely affect a patient's health-related quality of life (QoL), but also place a significant financial burden on society due to reduced work productivity and increased use of healthcare-related resources. Patients with IBS frequently complain of abdominal bloating and increased gas production in the form of flatulence or belching. The prevalence in North America and Europe is approximately 10-15%. Irritable bowel syndrome affects all ages and genders however there is a 2:1 female predominance in North America. Irritable bowel syndrome is classified into 4 subtypes based on stool pattern: IBS with constipation (IBS-C), IBS with diarrhea, mixed IBS, and un-subtyped IBS. Irritable bowel syndrome with constipation is defined as the presence of hard or lumpy stools with ≥ 25 percent of bowel movements and loose or watery stools with < 25% of bowel movements.\n\nSYN-010 is a modified release, oral formulation of lovastatin being developed for the treatment of IBS-C. The SYN-010 program is based predominantly on research by Dr. Mark Pimentel and collaborators hypothesizing that reduction in intestinal methane (methane) production can reverse constipation and improve global symptoms in IBS-C. Methane production in humans is due to methanogenic archaea in the intestine, predominantly Methanobrevibacter smithii (M. smithii). Methane, the key product of anaerobic respiration of methanogens, had been perceived to produce no ill effects in humans aside from gaseous distention. However, several research groups worldwide have shown that a significant percentage of patients with IBS-C excrete methane, and elevated methane production by methanogens correlates with constipation and related symptoms in both IBS-C and chronic idiopathic constipation. A direct causative role for methane in IBS-C was demonstrated in a recent case report, wherein a woman undergoing fecal microbiota transplantation (FMT) for C. difficile infection unknowingly received stool containing a high concentration of methanogens. The FMT recipient rapidly developed severe symptoms of IBS-C that were subsequently reversed by ablation of methane production.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 59,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-07-13"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2020-10-09"
+  },
+  "content_hash": "sha256:3601a6ed31b74a254dee2b842fe4fb5f59139946c5f1e2e660ad4bcfe66f0ee7"
+}

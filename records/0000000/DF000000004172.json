@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000004172",
+  "url": "https://deepfind.com/r/DF000000004172",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"A Study of Sunitinib in Combination With Bevacizumab and Paclitaxel in Previously Untreated Patients With Metastatic Breast Cancer (SABRE-B)\", was terminated; reason given: \"…the combination appeared to be poorly tolearated\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Study of Sunitinib in Combination With Bevacizumab and Paclitaxel in Previously Untreated Patients With Metastatic Breast Cancer (SABRE-B)\", sunitinib added to bevacizumab and paclitaxel can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Metastatic Breast Cancer",
+    "sample_size": 46,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: bevacizumab (drug); sunitinib (drug); paclitaxel (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Based on data collected, the combination appeared to be poorly tolearated.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Best Response\"; number; participants; 6 rows): Bevacizumab + Paclitaxel + Sunitinib (n=17): \"Complete Response\" 0, \"Partial Response\" 12, \"Stable Disease\" 3, \"Progressive Disease\" 2, \"Unable to Evaluate\" 0, \"Missing\" 0; Bevacizumab + Paclitaxel (n=18): \"Complete Response\" 0, \"Partial Response\" 11, \"Stable Disease\" 4, \"Progressive Disease\" 2, \"Unable to Evaluate\" 1, \"Missing\" 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Metastatic Breast Cancer",
+    "sunitinib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms",
+      "id": "MeSH:D001943"
+    },
+    {
+      "type": "drug",
+      "name": "sunitinib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00434356"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00434356",
+    "url": "https://clinicaltrials.gov/study/NCT00434356",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Based on data collected, the combination appeared to be poorly tolearated.",
+      "briefTitle": "A Study of Sunitinib in Combination With Bevacizumab and Paclitaxel in Previously Untreated Patients With Metastatic Breast Cancer (SABRE-B)",
+      "officialTitle": "A Multicenter, Phase II, Randomized, Controlled Trial Evaluating the Efficacy and Safety of Sunitinib in Combination With Bevacizumab and Paclitaxel in Previously Untreated Patients With Metastatic Breast Cancer",
+      "briefSummary": "This is a multicenter, Phase II, randomized, controlled, open label trial designed to provide a preliminary assessment of the safety and efficacy of sunitinib when combined with bevacizumab and paclitaxel in patients who have not previously received chemotherapy for locally recurrent or metastatic breast cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 46,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2009-12-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04"
+  },
+  "content_hash": "sha256:807b17d0a3fb10ff493a834a32c6ef7d6b1622da1aea240579e0c0fe2121c7a3"
+}

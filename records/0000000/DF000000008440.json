@@ -1,0 +1,112 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000008440",
+  "url": "https://deepfind.com/r/DF000000008440",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1/2 trial, \"Vorinostat, Carboplatin and Gemcitabine in Women With Recurrent, Platinum-Sensitive Ovarian Cancer\", measuring only safety, was terminated; reason given: \"Terminated due to unacceptable toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Vorinostat, Carboplatin and Gemcitabine in Women With Recurrent, Platinum-Sensitive Ovarian Cancer\", Vorinostat, Carboplatin and Gemcitabine can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Ovarian Cancer; Fallopian Tube Cancer; Peritoneal Cancer",
+    "sample_size": 15,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1/2 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: Vorinostat (drug); Carboplatin (drug); Gemcitabine (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Terminated due to unacceptable toxicity\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Vorinostat Maximum Tolerated Dose (MTD) [Phase Ib]\"; number; mg/day): All Phase Ib Participants (n=15): not estimable (NA in the registry)."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Ovarian Cancer",
+    "Fallopian Tube Cancer",
+    "Peritoneal Cancer",
+    "Vorinostat",
+    "Carboplatin",
+    "Gemcitabine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Ovarian Neoplasms",
+      "id": "MeSH:D010051"
+    },
+    {
+      "type": "condition",
+      "name": "Fallopian Tube Neoplasms",
+      "id": "MeSH:D005185"
+    },
+    {
+      "type": "drug",
+      "name": "Vorinostat",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Carboplatin",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Gemcitabine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00910000"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00910000",
+    "url": "https://clinicaltrials.gov/study/NCT00910000",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Terminated due to unacceptable toxicity",
+      "briefTitle": "Vorinostat, Carboplatin and Gemcitabine in Women With Recurrent, Platinum-Sensitive Ovarian Cancer",
+      "officialTitle": "Phase Ib/II Study of Combination of Vorinostat, Carboplatin and Gemcitabine + Vorinostat Maintenance in Women With Recurrent, Platinum-Sensitive Epithelial Ovarian, Fallopian Tube, or Peritoneal Cancer",
+      "briefSummary": "This trial is a Phase Ib/II study of carboplatin/gemcitabine/vorinostat for the treatment of platinum sensitive recurrent ovarian cancer. The carboplatin and gemcitabine combination is an FDA approved regimen for platinum-sensitive recurrent ovarian cancer. Vorinostat is a type of drug called a histone deacetylase inhibitor (HDAC inhibitor). HDAC inhibitors interact with chromosomes in the cancer cell and cause cancer cells to stop growing. Vorinostat has shown a decrease in the amount of ovarian cancer cells growing in the laboratory and also may enhance the anti-cancer effects of carboplatin.The purpose of the Phase Ib study is to determine the highest dose of the drug vorinostat that can be given safely in combination with carboplatin and gemcitabine. Not everyone who participates in this research study will receive the same dose of the study drug, vorinostat, but carboplatin and gemcitabine doses are held constant. Vorinostat doses depend on previous enrollment and tolerability. The expansion Phase II study uses the vorinostat dose found in the Phase Ib study in combination with carboplatin/gemcitabine and as a single agent maintenance therapy to better understand toxicity and efficacy.",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 15,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2018-09-10",
+      "resultReferencePmids": [
+        "26119093"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2015-10"
+  },
+  "content_hash": "sha256:305be0527be5e46ed901ef6a70de4390f591eebe91430cd12647a994968a127a"
+}

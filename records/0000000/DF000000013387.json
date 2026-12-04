@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000013387",
+  "url": "https://deepfind.com/r/DF000000013387",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Safety and Efficacy of Sodium Polystyrene Sulfonate in Hyperkalemia\", measuring Change in Serum Potassium Levels, was terminated; reason given: \"Risk/benefit determination showed study revealed negative safety issues\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Safety and Efficacy of Sodium Polystyrene Sulfonate in Hyperkalemia\", Sodium polystyrene sulfonate can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Hyperkalemia",
+    "sample_size": 32,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 4 interventional study; randomised; parallel groups; triple-blind; primary purpose: supportive care. Interventions: Sodium polystyrene sulfonate (drug); Silicified microcrystalline cellulose (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Risk/benefit determination showed study revealed negative safety issues.\". Results posted on ClinicalTrials.gov: yes, with no participants analysed for the first primary outcome."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Hyperkalemia",
+    "Sodium polystyrene sulfonate"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Hyperkalemia",
+      "id": "MeSH:D006947"
+    },
+    {
+      "type": "drug",
+      "name": "Sodium polystyrene sulfonate",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01866709"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01866709",
+    "url": "https://clinicaltrials.gov/study/NCT01866709",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Risk/benefit determination showed study revealed negative safety issues.",
+      "briefTitle": "Safety and Efficacy of Sodium Polystyrene Sulfonate in Hyperkalemia",
+      "officialTitle": "A Phase 4, Single-center, Prospective, Double-blind, Placebo-controlled, Randomized Study to Investigate the Safety and Efficacy of Sodium Polystyrene Sulfonate (SPS) in Subjects With Hyperkalemia.",
+      "briefSummary": "It is hypothesized that SPS is more effective than placebo control (alternative hypothesis) in lowering i-STAT potassium levels in subjects with i-STAT potassium levels between 5.0 - 6.5 mmol/l versus no difference between SPS and placebo control (null hypothesis).",
+      "phases": [
+        "PHASE4"
+      ],
+      "enrollmentInfo": {
+        "count": 32,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2014-09-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2013-08"
+  },
+  "content_hash": "sha256:bd919cc6027a1277d36bee27ea1d31c86066300a4c271655073cbf3525c3b9d6"
+}

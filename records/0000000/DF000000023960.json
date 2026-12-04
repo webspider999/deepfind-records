@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000023960",
+  "url": "https://deepfind.com/r/DF000000023960",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Erector Spinae Plane Block With Bupivacaine for Medical Thoracoscopy\" (33 enrolled), measuring Visual Analog Scale (VAS) for Pain, was terminated; reason given: \"interim, lack of obvious benefit\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Erector Spinae Plane Block With Bupivacaine for Medical Thoracoscopy\", Bupivacaine injection added to Monitored Anesthesia Care meets this trial's primary outcome: Visual Analog Scale (VAS) for Pain.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pleural Disease; Postoperative Pain",
+    "sample_size": 33,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: Bupivacaine injection (drug); Placebo (drug); Monitored Anesthesia Care (other)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"interim, lack of obvious benefit\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pleural Disease",
+    "Postoperative Pain",
+    "Bupivacaine injection"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pleural Diseases",
+      "id": "MeSH:D010995"
+    },
+    {
+      "type": "condition",
+      "name": "Pain, Postoperative",
+      "id": "MeSH:D010149"
+    },
+    {
+      "type": "drug",
+      "name": "Bupivacaine injection",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT06313632"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT06313632",
+    "url": "https://clinicaltrials.gov/study/NCT06313632",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "interim, lack of obvious benefit",
+      "briefTitle": "Erector Spinae Plane Block With Bupivacaine for Medical Thoracoscopy",
+      "officialTitle": "A Triple-Blind Randomized Controlled Trial of Erector Spinae Plane Block With Bupivacaine Versus Placebo in Patients Undergoing Medical Thoracoscopy",
+      "briefSummary": "PlAcebo versus erector spINae pLane block for mEdical ThoracoScopy Study (PAINLESS). This is a prospective triple-blind, randomized controlled trial that evaluates the efficacy of erector spinae plane block (ESPB) with Bupivacaine in reducing pain after medical thoracoscopy (MT) in addition to monitored anesthesia care vs monitored anesthesia care alone.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 33,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2025-05-01"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2025-03-20"
+  },
+  "content_hash": "sha256:08df9b7778075a56e31d953a591100705e0fab52fddf8caca36799e5522e49c8"
+}

@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000010380",
+  "url": "https://deepfind.com/r/DF000000010380",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Efficacy, Safety, Tolerability and Pharmacokinetics (PK) of Nilotinib (AMN107) in Pulmonary Arterial Hypertension (PAH)\", was terminated; reason given: \"Study was terminated due to serious adverse event (SAE)\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Efficacy, Safety, Tolerability and Pharmacokinetics (PK) of Nilotinib (AMN107) in Pulmonary Arterial Hypertension (PAH)\", Nilotinib can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pulmonary Arterial Hypertension",
+    "sample_size": 23,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Nilotinib (drug); Placebo to nilotinib (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was terminated due to serious adverse event (SAE)\". Results posted on ClinicalTrials.gov: yes, with no participants analysed for the first primary outcome."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pulmonary Arterial Hypertension",
+    "Nilotinib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pulmonary Arterial Hypertension",
+      "id": "MeSH:D000081029"
+    },
+    {
+      "type": "condition",
+      "name": "Hypertension, Pulmonary",
+      "id": "MeSH:D006976"
+    },
+    {
+      "type": "drug",
+      "name": "Nilotinib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01179737"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01179737",
+    "url": "https://clinicaltrials.gov/study/NCT01179737",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study was terminated due to serious adverse event (SAE)",
+      "briefTitle": "Efficacy, Safety, Tolerability and Pharmacokinetics (PK) of Nilotinib (AMN107) in Pulmonary Arterial Hypertension (PAH)",
+      "officialTitle": "A 24 Week, Randomized, Double Blind, Multicenter, Placebocontrolled Efficacy, Safety, Tolerability and PK Trial of Nilotinib (Tasigna®, AMN107) in Pulmonary Arterial Hypertension (PAH)",
+      "briefSummary": "The purpose of this trial was to establish the safety, tolerability and PK of nilotinib in this population and to test the hypothesis that 6 months treatment with nilotinib will significantly reduce pulmonary artery resistance.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 23,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2014-05-01"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2013-01"
+  },
+  "content_hash": "sha256:db7d1ca7bb2e0bcad8ff455523100ac0654b1c2215d794c149230ab96e480bef"
+}

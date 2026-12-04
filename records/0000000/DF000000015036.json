@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000015036",
+  "url": "https://deepfind.com/r/DF000000015036",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2/3 trial, \"Treatment of Severe Secondary TRIcuspid Regurgitation in Patients With Advance Heart Failure With CAval Vein Implantation of the Edwards Sapien XT VALve (TRICAVAL)\", was terminated; reason given: \"Safety concerns\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Treatment of Severe Secondary TRIcuspid Regurgitation in Patients With Advance Heart Failure With CAval Vein Implantation of the Edwards Sapien XT VALve (TRICAVAL)\", Edwards Sapien XT Valve can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Severe Tricuspid Regurgitation",
+    "sample_size": 28,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2/3 interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: Edwards Sapien XT Valve (device)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Safety concerns\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Severe Tricuspid Regurgitation",
+    "Edwards Sapien XT Valve"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Tricuspid Valve Insufficiency",
+      "id": "MeSH:D014262"
+    },
+    {
+      "type": "other",
+      "name": "Edwards Sapien XT Valve",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02387697"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02387697",
+    "url": "https://clinicaltrials.gov/study/NCT02387697",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Safety concerns",
+      "briefTitle": "Treatment of Severe Secondary TRIcuspid Regurgitation in Patients With Advance Heart Failure With CAval Vein Implantation of the Edwards Sapien XT VALve (TRICAVAL)",
+      "officialTitle": "Treatment of Severe Secondary TRIcuspid Regurgitation in Patients With Advance Heart Failure With CAval Vein Implantation of the Edwards Sapien XT VALve",
+      "briefSummary": "The purpose of this study is to assess the efficacy and safety of implanting an Edwards Sapien XT Valve into the vena cava inferior (VCI; between right atrium and the hepatic vein) on clinical variables, exercise tolerance and well being in patients with severe tricuspid regurgitation and signs of right heart failure.",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 28,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2018-09-18"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2018-05"
+  },
+  "content_hash": "sha256:f269c021b7bcb254824c4fb355c81193ac247f559925ffe171b9cfe4c6a6aecc"
+}

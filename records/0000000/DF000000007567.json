@@ -1,0 +1,109 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000007567",
+  "url": "https://deepfind.com/r/DF000000007567",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Safety Study of TAK-559 in Treating Subjects With Type 2 Diabetes Mellitus\" (316 enrolled), measuring mainly safety, was terminated; reason given: \"Hepatic safety signal identified\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Safety Study of TAK-559 in Treating Subjects With Type 2 Diabetes Mellitus\", TAK-559 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Diabetes Mellitus",
+    "sample_size": 316,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: TAK-559 (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Hepatic safety signal identified.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Diabetes Mellitus",
+    "TAK-559"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus",
+      "id": "MeSH:D003920"
+    },
+    {
+      "type": "condition",
+      "name": "Glucose Metabolism Disorders",
+      "id": "MeSH:D044882"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Type 2",
+      "id": "MeSH:D003924"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Lipoatrophic",
+      "id": "MeSH:D003923"
+    },
+    {
+      "type": "condition",
+      "name": "Dyslipidemias",
+      "id": "MeSH:D050171"
+    },
+    {
+      "type": "drug",
+      "name": "TAK-559",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00762112"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00762112",
+    "url": "https://clinicaltrials.gov/study/NCT00762112",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Hepatic safety signal identified.",
+      "briefTitle": "Safety Study of TAK-559 in Treating Subjects With Type 2 Diabetes Mellitus",
+      "officialTitle": "A Long-Term, Open-Label, Phase 3a Safety Study of Oral TAK-559 (32 mg QD) in the Treatment of Patients With Type 2 Diabetes Mellitus",
+      "briefSummary": "The purpose of this study was to determine the long-term safety of TAK-559, once daily (QD), in subjects with Type 2 Diabetes.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 316,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2012-11-12"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2004-12"
+  },
+  "content_hash": "sha256:8424eb1945a9fe10c2942ec6102037e936bab16553ba33e567940ed9b2b535ea"
+}

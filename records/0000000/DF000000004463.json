@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000004463",
+  "url": "https://deepfind.com/r/DF000000004463",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Trial of Chemotherapy and Avastin as Treatment for Women With Breast Cancer at High Risk for Relapse\", measuring only safety, was terminated; reason given: \"DSMB determined toxicity of regimen more than originally…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Trial of Chemotherapy and Avastin as Treatment for Women With Breast Cancer at High Risk for Relapse\", Gemcitabine and Capecitabine and Avastin can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Breast Cancer",
+    "sample_size": 18,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Gemcitabine and Capecitabine and Avastin (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"DSMB determined toxicity of regimen more than originally thought. Slow accrual.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Toxicity Related to Treatment\"; number; participants): Gemcitabine, Capectiabine, Avastin (n=17): 6."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Breast Cancer",
+    "Gemcitabine and Capecitabine and Avastin"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms",
+      "id": "MeSH:D001943"
+    },
+    {
+      "type": "drug",
+      "name": "Gemcitabine and Capecitabine and Avastin",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00462865"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00462865",
+    "url": "https://clinicaltrials.gov/study/NCT00462865",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "DSMB determined toxicity of regimen more than originally thought. Slow accrual.",
+      "briefTitle": "Trial of Chemotherapy and Avastin as Treatment for Women With Breast Cancer at High Risk for Relapse",
+      "officialTitle": "A Phase II Study of Adjuvant Gemcitabine/Capecitabine and Bevacizumab for Patients Treated Neoadjuvantly Chemotherapy for Early Stage Breast Cancer With High Risk for Relapse",
+      "briefSummary": "Women with breast cancer who are not eligible for breast conserving surgery or who have node-involvement are sometimes treated with chemotherapy up front, in hopes of allowing for a woman to keep her breast and decreasing the size of the excision for her breast cancer. While current research has shown that survival is the same whether women are treated with chemotherapy first or surgery first for breast cancer, the investigators do not yet know how to treat women with persistent breast cancer after she has received primary chemotherapy. This study looks at the use of a combination regimen of two agents (gemcitabine and capecitabine), both of which are active in breast cancer, and using Avastin to see if this regimen can be given to women treated with primary chemotherapy and then surgery, considered to be at high risk of relapse.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 18,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2019-04-09"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-01"
+  },
+  "content_hash": "sha256:006611d4d4073abe636df18e06c695674952871c8178c0b9b0bcc86bdd026597"
+}

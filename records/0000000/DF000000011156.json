@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000011156",
+  "url": "https://deepfind.com/r/DF000000011156",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Pazopanib in Imatinib Refractory or Intolerant Gastrointestinal Stromal Tumors (GIST)\", measuring Non-progression Rate Based on RECIST 1.0…, was terminated; reason given: \"Lack of efficacy - Futility endpoint reached\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Pazopanib in Imatinib Refractory or Intolerant Gastrointestinal Stromal Tumors (GIST)\", Pazopanib meets this trial's primary outcome: Non-progression Rate Based on RECIST 1.0 Criteria (CR+PR+SD).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Gastrointestinal Stromal Tumor (GIST)",
+    "sample_size": 25,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Pazopanib (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy - Futility endpoint reached\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Non-progression Rate Based on RECIST 1.0 Criteria (CR+PR+SD)\"; median; months): Pazopanib Arm (n=25): 1.9."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Gastrointestinal Stromal Tumor (GIST)",
+    "Pazopanib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Gastrointestinal Stromal Tumors",
+      "id": "MeSH:D046152"
+    },
+    {
+      "type": "drug",
+      "name": "Pazopanib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01391611"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01391611",
+    "url": "https://clinicaltrials.gov/study/NCT01391611",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy - Futility endpoint reached",
+      "briefTitle": "Pazopanib in Imatinib Refractory or Intolerant Gastrointestinal Stromal Tumors (GIST)",
+      "officialTitle": "A Phase II Study of Pazopanib in Patients With Imatinib Refractory or Intolerant Gastrointestinal Stromal Tumors (GIST)",
+      "briefSummary": "This study is being done to gather information about the safety (any harmful effects) and effectiveness (usefulness) of Pazopanib in the treatment of Gastrointestinal Stroma Tumors (GIST) that cannot be treated by surgery or has spread to other organs. The Food and Drug Administration (FDA) have approved Pazopanib for the treatment of advanced kidney cancer but it is not approved for the treatment of GIST. The investigators hope to learn about the safety and usefulness (effectiveness) of Pazopanib for patients with GIST.\n\nPrimary Objective:\n\nNon-progression rate based on RECIST criteria (CR+PR+SD)\n\nSecondary Objectives:\n\n* Response per Choi criteria\n* 6 month progression-free survival\n* Safety and tolerability",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 25,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-04-07"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2013-12"
+  },
+  "content_hash": "sha256:903938c4d9f39a49690fbf25a7afc7b26bd6b5400d2f76e08601ab1a1c2d41b3"
+}

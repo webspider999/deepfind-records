@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000017655",
+  "url": "https://deepfind.com/r/DF000000017655",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Single Agent Decitabine in TP53 Mutated Relapsed/Refractory Acute Myeloid Leukemia\", measuring Overall Survival of Participants With TP53 Mutation, was terminated; reason given: \"Futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Single Agent Decitabine in TP53 Mutated Relapsed/Refractory Acute Myeloid Leukemia\", Decitabine meets this trial's primary outcome: Overall Survival of Participants With TP53 Mutation.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Acute Myeloid Leukemia; Acute Myeloid Leukemia, Relapsed, Adult",
+    "sample_size": 17,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Decitabine (drug); Bone marrow biopsy/aspirate (procedure); Peripheral blood draw (procedure); Skin biopsy (procedure); Buccal swab (procedure)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Overall Survival of Participants With TP53 Mutation\"; median; days): Decitabine (n=17): 244."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Acute Myeloid Leukemia",
+    "Acute Myeloid Leukemia, Relapsed, Adult",
+    "Decitabine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Leukemia, Myeloid, Acute",
+      "id": "MeSH:D015470"
+    },
+    {
+      "type": "drug",
+      "name": "Decitabine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03063203"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03063203",
+    "url": "https://clinicaltrials.gov/study/NCT03063203",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "Single Agent Decitabine in TP53 Mutated Relapsed/Refractory Acute Myeloid Leukemia",
+      "officialTitle": "An Open Label, Multicenter, Phase II Trial Testing Single Agent Decitabine in TP53 Mutated Relapsed/Refractory Acute Myeloid Leukemia",
+      "briefSummary": "In this study, the investigators seek to determine whether decitabine therapy can improve outcomes, specifically overall survival this selected subset of acute myeloid leukemia (AML) patients with the poorest prognosis based on refractoriness to induction treatment and high risk genetic mutations.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 17,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-06-02"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2022-03-16"
+  },
+  "content_hash": "sha256:d87c5bc1422514f9318f14c2b953adf247bbbd2127e02318de931a8c4c2b6ed2"
+}

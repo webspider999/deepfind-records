@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000013969",
+  "url": "https://deepfind.com/r/DF000000013969",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Phase 0 Biodistribution of Novel Imaging for Resectable Pancreatic Cancer\", measuring Ability of PTP-01 to detect pancreatic ductal adenocarcinoma, was terminated; reason given: \"…the study was stopped due to futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Phase 0 Biodistribution of Novel Imaging for Resectable Pancreatic Cancer\", PTP-01 meets this trial's primary outcome: Ability of PTP-01 to detect pancreatic ductal adenocarcinoma.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pancreatic Ductal Adenocarcinoma",
+    "sample_size": 3,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Early phase 1 interventional study; single group; open label; primary purpose: diagnostic. Interventions: PTP-01 (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"From preliminary imaging data, the study was stopped due to futility.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pancreatic Ductal Adenocarcinoma",
+    "PTP-01"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "PTP-01",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01962909"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01962909",
+    "url": "https://clinicaltrials.gov/study/NCT01962909",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "From preliminary imaging data, the study was stopped due to futility.",
+      "briefTitle": "Phase 0 Biodistribution of Novel Imaging for Resectable Pancreatic Cancer",
+      "officialTitle": "A Phase 0, Open Label Study to Evaluate the Biodistribution and Pharmacokinetics of a Single Intravenous Bolus Dose of PTP-01 in Subjects With Resectable Pancreatic Ductal Adenocarcinoma",
+      "briefSummary": "The purpose of this clinical trial is to study an experimental drug called PTP-01 that is being used as an imaging agent to diagnosis pancreatic cancer. Currently, pancreatic cancer is diagnosed using CT or MRI scans which miss small pancreatic cancers, particularly early stage disease. Researchers at the University of Virginia have identified a biomarker for pancreatic cancer called plectin, which is very specific for pancreatic cancer and not other, non-cancerous conditions involving the pancreas. These researchers have also developed PTP-01, an experimental drug that may be used with SPECT imaging to detect pancreatic cancer cells in humans.",
+      "phases": [
+        "EARLY_PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2016-03-18"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2016-01"
+  },
+  "content_hash": "sha256:7769223e2ea6348caaeb15f38632d4fab1c46c5cd852c6e95337621f2271f6b0"
+}

@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000018528",
+  "url": "https://deepfind.com/r/DF000000018528",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 4 trial, \"Does IV Ondansetron Prevent Pruritus After Intrathecal Morphine in Pediatric Patients?\", measuring Incidence of Pruritus, was terminated; reason given: \"Interim analysis showed no difference between groups\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Does IV Ondansetron Prevent Pruritus After Intrathecal Morphine in Pediatric Patients?\", Ondansetron meets this trial's primary outcome: Incidence of Pruritus (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pruritus; Nausea/Vomiting",
+    "sample_size": 46,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 4 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: prevention. Interventions: Ondansetron (drug); Placebo Comparator (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Interim analysis showed no difference between groups\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Incidence of Pruritus\"; number of participants; Participants): Ondansetron IV (n=18): 14; Placebo (n=27): 24."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pruritus",
+    "Nausea/Vomiting",
+    "Ondansetron"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pruritus",
+      "id": "MeSH:D011537"
+    },
+    {
+      "type": "condition",
+      "name": "Nausea",
+      "id": "MeSH:D009325"
+    },
+    {
+      "type": "condition",
+      "name": "Vomiting",
+      "id": "MeSH:D014839"
+    },
+    {
+      "type": "drug",
+      "name": "Ondansetron",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03262038"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03262038",
+    "url": "https://clinicaltrials.gov/study/NCT03262038",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Interim analysis showed no difference between groups",
+      "briefTitle": "Does IV Ondansetron Prevent Pruritus After Intrathecal Morphine in Pediatric Patients?",
+      "officialTitle": "A Randomized Double Blinded, Placebo-controlled Trial of IV Ondansetron to Prevent Pruritus in Children Who Receive Intrathecal Morphine",
+      "briefSummary": "This is a prospective randomized, double-blind, placebo-controlled study to compare the incidence and intensity of ITM-induced pruritus and nausea/vomiting using pre-emptive IV ondansetron, followed by scheduled Around The Clock (ATC) ondansetron vs. our control group, where pruritus and PONV are treated with PRN only medications.",
+      "phases": [
+        "PHASE4"
+      ],
+      "enrollmentInfo": {
+        "count": 46,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-01-19"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2019-08-20"
+  },
+  "content_hash": "sha256:b770d9947838d27d20de2dfdc79160ef9357ab2273302c28116505c0fbb98e53"
+}

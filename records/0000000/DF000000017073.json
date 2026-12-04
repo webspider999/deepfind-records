@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000017073",
+  "url": "https://deepfind.com/r/DF000000017073",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"PEGPH20 Plus Gemcitabine With Radiotherapy in Patients With Localized, Unresectable Pancreatic Cancer\" (4 enrolled), measuring only safety, was terminated; reason given: \"Safety\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"PEGPH20 Plus Gemcitabine With Radiotherapy in Patients With Localized, Unresectable Pancreatic Cancer\", PEGylated Recombinant Human Hyaluronidase (PEGPH20), Gemcitabine and Radiation can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pancreatic Adenocarcinoma Non-resectable",
+    "sample_size": 4,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: PEGylated Recombinant Human Hyaluronidase (PEGPH20) (drug); Gemcitabine (drug); Radiation (radiation)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Safety\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pancreatic Adenocarcinoma Non-resectable",
+    "PEGylated Recombinant Human Hyaluronidase (PEGPH20)",
+    "Gemcitabine",
+    "Radiation"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pancreatic Neoplasms",
+      "id": "MeSH:D010190"
+    },
+    {
+      "type": "drug",
+      "name": "PEGylated Recombinant Human Hyaluronidase (PEGPH20)",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Gemcitabine",
+      "id": null
+    },
+    {
+      "type": "method",
+      "name": "Radiation",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02910882"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02910882",
+    "url": "https://clinicaltrials.gov/study/NCT02910882",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Safety",
+      "briefTitle": "PEGPH20 Plus Gemcitabine With Radiotherapy in Patients With Localized, Unresectable Pancreatic Cancer",
+      "officialTitle": "A Phase II Study Combining PEGPH20 With Concurrent Gemcitabine and Radiotherapy in Patients With Localized, Unresectable Pancreatic Adenocarcinoma",
+      "briefSummary": "This is a single arm phase II trial assessing the potential activity of combination PEGPH20 plus Gemcitabine with radiotherapy in ten patients with localized, unresectable pancreatic adenocarcinoma.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2019-04-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2018-08-31"
+  },
+  "content_hash": "sha256:c1449c936d9d5db102221f46dbdf3ec17b9ec730f3928a3775d6c3103caa8fb9"
+}

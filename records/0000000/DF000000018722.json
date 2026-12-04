@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000018722",
+  "url": "https://deepfind.com/r/DF000000018722",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Trial of Taselisib in Overgrowth\", measuring only safety, was terminated; reason given: \"In accordance with the protocol, following the occurrence of two SUSARs, the TOTEM trial was stopped early for safety reasons\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Trial of Taselisib in Overgrowth\", Taselisib (GDC0032) can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: PIK3CA-Related Overgrowth",
+    "sample_size": 19,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1/2 interventional study; single group; open label; primary purpose: treatment. Interventions: Taselisib (GDC0032) (drug); Taselisib (GDC0032) (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"In accordance with the protocol, following the occurrence of two SUSARs, the TOTEM trial was stopped early for safety reasons.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "PIK3CA-Related Overgrowth",
+    "Taselisib (GDC0032)"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Taselisib (GDC0032)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03290092"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03290092",
+    "url": "https://clinicaltrials.gov/study/NCT03290092",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "In accordance with the protocol, following the occurrence of two SUSARs, the TOTEM trial was stopped early for safety reasons.",
+      "briefTitle": "Trial of Taselisib in Overgrowth",
+      "officialTitle": "A Multi-Centre, Open Label, Single Arm, Phase IB/IIA, Trial of Taselisib (GDC0032) in PIK3CA-Related Overgrowth",
+      "briefSummary": "Segmental overgrowth disorders are rare conditions characterised by abnormal growth which is usually asymmetric and confined to discrete parts of the body. We and others have identified mosaic activating mutations in the p110α catalytic subunit of phosphatidylinositol-3-kinase (PI3K; encoded by the PIK3CA gene) in a subset of overgrowth disorders. The PI3K-AKT-mTOR is a critical signalling pathway, which regulates cellular growth, proliferation and survival. Activating mutations in PIK3CA lead to increased activation of the PI3K-AKT-mTORC1 axis, which in turn promotes excessive growth in affected tissue.\n\nThe PIK3CA-related overgrowth spectrum is wide, and depends upon the timing of the founder mutation in embryogenesis, and potentially upon the exact mutation. Clinical presentation ranges from isolated enlargement of a digit, to extensive overgrowth of limbs, abdomen and in some cases the brain, and may be accompanied by vascular or lymphatic malformations. Associated morbidity can be profound, with functional impairment, debilitating haemorrhages and thromboses, coupled with neurological sequelae and, in some cases, death. At present, serial debulking surgery is the only available therapeutic option.\n\nThe identification of gain-of-function mutations in PI3K has raised the possibility of treatment with drugs that inhibit PIK3CA (the p110 alpha catalytic subunit of PI3K). Taselisib is a selective inhibitor of class I PI3Ks and has direct inhibitory activity of the p110α isoform with a Kiapp value of 0.29 nmol/l.",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 19,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-02-04",
+      "resultReferencePmids": [
+        "34385668"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2019-11-04"
+  },
+  "content_hash": "sha256:0a1b9beec7d6e9f4173eaa14883dc289e0146a0a3cc52ed478847c24a93ed1a1"
+}

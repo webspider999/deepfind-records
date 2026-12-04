@@ -1,0 +1,13 @@
+DeepFind records
+
+DeepFind's own text in the records in this repository (summary sentences, claims, readings and the structure around
+them) is licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Credit: the record's DeepFind ID and its address, https://deepfind.com/r/<ID>.
+
+What a record quotes or takes from its source (a registry's text, a dataset's values) stays under that source's own
+terms, which each record states in its `source.licence` field. Nothing here relicenses a source's content.
+
+The tools in `tools/` are dedicated to the public domain (CC0 1.0):
+https://creativecommons.org/publicdomain/zero/1.0/

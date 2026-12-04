@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000002911",
+  "url": "https://deepfind.com/r/DF000000002911",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Vorinostat in Treating Patients With Locally Recurrent or Metastatic Cancer of the Urothelium\", measuring Objective Tumor Response Rate, was terminated; reason given: \"Trial stopped early for futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Vorinostat in Treating Patients With Locally Recurrent or Metastatic Cancer of the Urothelium\", vorinostat meets this trial's primary outcome: Objective Tumor Response Rate.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Localized Transitional Cell Cancer of the Renal Pelvis and Ureter; Metastatic Transitional Cell Cancer of the Renal Pelvis and Ureter; Recurrent Transitional Cell Cancer of the Renal Pelvis and Ureter; Regional Transitional Cell Cancer of the Renal Pelvis and Ureter; Transitional Cell Carcinoma of the Bladder",
+    "sample_size": 14,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: vorinostat (drug); laboratory biomarker analysis (other)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Trial stopped early for futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Objective Tumor Response Rate\"; number; percentage of patients): Treatment (Vorinostat) (n=14): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Localized Transitional Cell Cancer of the Renal Pelvis and Ureter",
+    "Metastatic Transitional Cell Cancer of the Renal Pelvis and Ureter",
+    "Recurrent Transitional Cell Cancer of the Renal Pelvis and Ureter",
+    "Regional Transitional Cell Cancer of the Renal Pelvis and Ureter",
+    "Transitional Cell Carcinoma of the Bladder",
+    "vorinostat"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "vorinostat",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00363883"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00363883",
+    "url": "https://clinicaltrials.gov/study/NCT00363883",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Trial stopped early for futility",
+      "briefTitle": "Vorinostat in Treating Patients With Locally Recurrent or Metastatic Cancer of the Urothelium",
+      "officialTitle": "Phase II Study of Oral Suberoylanilide Hydroxamic Acid (SAHA) in Recurrent or Metastatic Transitional Cell Carcinoma of the Urothelium",
+      "briefSummary": "Vorinostat may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth. This phase II trial is studying how well vorinostat works in treating patients with locally recurrent or metastatic cancer of the urothelium.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 14,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2015-02-13"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2010-12"
+  },
+  "content_hash": "sha256:65699191c5a3a80fc83823f8a78ce63175266a5d06673705796d17a81adda37b"
+}

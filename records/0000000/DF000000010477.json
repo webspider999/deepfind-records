@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000010477",
+  "url": "https://deepfind.com/r/DF000000010477",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Study of ADI-PEG 20 in Patients With Relapsed Sensitive or Refractory Small Cell Lung Cancer\", measuring Best Overall Response, was terminated; reason given: \"Lack of efficacy in Cohort 2; slow enrollment in Cohort 1\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Study of ADI-PEG 20 in Patients With Relapsed Sensitive or Refractory Small Cell Lung Cancer\", ADI-PEG 20 (Arginine deiminase pegylated) meets this trial's primary outcome: Best Overall Response.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Small Cell Lung Cancer",
+    "sample_size": 22,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: ADI-PEG 20 (Arginine deiminase pegylated) (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy in Cohort 2; slow enrollment in Cohort 1\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Best Overall Response\"; number; participants; 2 rows): Cohort 1: Sensitive Disease (n=8): \"Stable disease\" 2, \"Progressive disease\" 6; Cohort 2: Refractory Disease (n=12): \"Stable disease\" 2, \"Progressive disease\" 10."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Small Cell Lung Cancer",
+    "ADI-PEG 20 (Arginine deiminase pegylated)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Small Cell Lung Carcinoma",
+      "id": "MeSH:D055752"
+    },
+    {
+      "type": "drug",
+      "name": "ADI-PEG 20 (Arginine deiminase pegylated)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01266018"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01266018",
+    "url": "https://clinicaltrials.gov/study/NCT01266018",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy in Cohort 2; slow enrollment in Cohort 1",
+      "briefTitle": "Study of ADI-PEG 20 in Patients With Relapsed Sensitive or Refractory Small Cell Lung Cancer",
+      "officialTitle": "Phase II Study of ADI-PEG 20 in Patients With Relapsed Sensitive or Refractory Small Cell Lung Cancer",
+      "briefSummary": "This was a 2-arm, open-label, phase 2 study of pegylated arginine deiminase (ADI-PEG) 20 in subjects with relapsed sensitive or refractory small cell lung cancer (SCLC). ADI-PEG 20 was administered intramuscularly (IM) at a fixed dose of 320 IU/m^2 once weekly for a 4-week cycle. The primary objective was to assess clinical efficacy with a primary endpoint of tumor response by Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1 after 4 weeks. Secondary objectives were to assess the safety, pharmacodynamics, and immunogenicity of ADI-PEG 20, as well as clinical efficacy with a secondary endpoint of overall survival.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 22,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-10-25"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-01"
+  },
+  "content_hash": "sha256:5813cb3052758a57363644ae84c5a1ba7d499abb650cc986e16b949b61503966"
+}

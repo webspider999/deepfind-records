@@ -1,0 +1,122 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000003687",
+  "url": "https://deepfind.com/r/DF000000003687",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Chemotherapy, Radiotherapy and Bevacizumab in Patients With Unresectable Stage III Non-Small-Cell Lung Cancer\", was terminated; reason given: \"Terminated due to bevacizumab and chemoradiotherapy toxicity\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Chemotherapy, Radiotherapy and Bevacizumab in Patients With Unresectable Stage III Non-Small-Cell Lung Cancer\", Radiotherapy, Bevacizumab and Pemetrexed (and 3 more interventions) can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Lung Cancer",
+    "sample_size": 5,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Bevacizumab (drug); Pemetrexed (drug); Radiotherapy (procedure); Folic Acid (other); vitamin B12 (other); carboplatin (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Terminated due to bevacizumab and chemoradiotherapy toxicity\". Results posted on ClinicalTrials.gov: yes, with no participants analysed for the first primary outcome."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Lung Cancer",
+    "Radiotherapy",
+    "Bevacizumab",
+    "Pemetrexed",
+    "carboplatin",
+    "Folic Acid",
+    "vitamin B12"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Lung Neoplasms",
+      "id": "MeSH:D008175"
+    },
+    {
+      "type": "drug",
+      "name": "Bevacizumab",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Pemetrexed",
+      "id": null
+    },
+    {
+      "type": "method",
+      "name": "Radiotherapy",
+      "id": null
+    },
+    {
+      "type": "other",
+      "name": "Folic Acid",
+      "id": null
+    },
+    {
+      "type": "other",
+      "name": "vitamin B12",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "carboplatin",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00402883"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00402883",
+    "url": "https://clinicaltrials.gov/study/NCT00402883",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Terminated due to bevacizumab and chemoradiotherapy toxicity",
+      "briefTitle": "Chemotherapy, Radiotherapy and Bevacizumab in Patients With Unresectable Stage III Non-Small-Cell Lung Cancer",
+      "officialTitle": "A Phase II Study of Pemetrexed/Carboplatin/Radiotherapy and Bevacizumab in Patients With Unresectable Stage III Non-Small-Cell Lung Cancer",
+      "briefSummary": "The purpose of this study is to see if this combination of chemotherapy plus radiation therapy and immunotherapy (with bevacizumab) expands treatment options for patients with non-small cell lung cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 5,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-11-09",
+      "resultReferencePmids": [
+        "19901100"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2009-01"
+  },
+  "content_hash": "sha256:f5d50f8012fc7dc456a3e00a987e51ed3b79a0bbd3313dd99d157240a28712d6"
+}

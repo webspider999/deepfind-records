@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000006985",
+  "url": "https://deepfind.com/r/DF000000006985",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Safety and Efficacy Study of Angiotensin Therapeutic Vaccine in Subjects With Mild to Moderate Hypertension\", measuring Change From Baseline to Week 8 in Mean…, was terminated; reason given: \"Dose limiting adverse effects\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Safety and Efficacy Study of Angiotensin Therapeutic Vaccine in Subjects With Mild to Moderate Hypertension\", Angiotensin Therapeutic Vaccine added to CoVaccine HT™ adjuvant can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Hypertension; Cardiovascular Disease",
+    "sample_size": 20,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Angiotensin Therapeutic Vaccine plus CoVaccine HT™ adjuvant (biological); CoVaccine HT™ adjuvant (biological)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Dose limiting adverse effects\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Change From Baseline to Week 8 in Mean Daytime Diastolic Blood Pressure (DBP) Measured by Ambulatory Blood Pressure…\"; mean; mmHg): Angiotensin Therapeutic Vaccine + CoVaccine HT™ Adjuvant (n=6): -7.18; CoVaccine HT™ Adjuvant Alone (Control) (n=7): -3.68."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Hypertension",
+    "Cardiovascular Disease",
+    "Angiotensin Therapeutic Vaccine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Hypertension",
+      "id": "MeSH:D006973"
+    },
+    {
+      "type": "condition",
+      "name": "Cardiovascular Diseases",
+      "id": "MeSH:D002318"
+    },
+    {
+      "type": "drug",
+      "name": "Angiotensin Therapeutic Vaccine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00702221"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00702221",
+    "url": "https://clinicaltrials.gov/study/NCT00702221",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Dose limiting adverse effects",
+      "briefTitle": "Safety and Efficacy Study of Angiotensin Therapeutic Vaccine in Subjects With Mild to Moderate Hypertension",
+      "officialTitle": "A Randomised, Double Blind, Placebo Controlled Study of the Efficacy and Safety of Angiotensin Therapeutic Vaccine (ATV) in Subjects With Mild to Moderate Hypertension",
+      "briefSummary": "Angiotensin Therapeutic Vaccine (ATV), which contains the novel adjuvant, CoVaccine HT™ , is being developed for the treatment of high blood pressure (hypertension), a major risk factor for serious diseases such as heart attacks and strokes. Many patients with high blood pressure fail to take their medicines as prescribed because they generally feel well, which often results in poor control of the condition. As a result, it is estimated that about 70% patients with hypertension do not have their blood pressure adequately controlled despite advances in the treatment of high blood pressure.\n\nThe main aim of this study is to find out if an injection of ATV given in the arm once every 3 weeks on 3 occasions results in lowering overall blood pressure measurements throughout the day. The other aims are to find out if ATV is safe and to see how well it is tolerated",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2016-07-29"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2010-09"
+  },
+  "content_hash": "sha256:ea10fb0b22dbe266f58c9cda792d01fd2f92d692c4bcacbb59d68d027f22d104"
+}

@@ -1,0 +1,85 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000016685",
+  "url": "https://deepfind.com/r/DF000000016685",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Tissue Adhesive vs. Sterile Strips After Cesarean Delivery\", measuring Number of Participants With Wound…, was terminated; reason given: \"Based on results of an interim analysis, the study was halted for futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Tissue Adhesive vs. Sterile Strips After Cesarean Delivery\", Tissue Adhesive meets this trial's primary outcome: Number of Participants With Wound Complication.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Wound Complication; Complications; Cesarean Section",
+    "sample_size": 504,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; randomised; parallel groups; open label; primary purpose: prevention. Interventions: Tissue Adhesive (device); Sterile strips (device)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Based on results of an interim analysis, the study was halted for futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Number of Participants With Wound Complication\"; number of participants; Participants): Tissue Adhesive (n=238): 18; Sterile Strips (n=241): 19."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Wound Complication",
+    "Complications; Cesarean Section",
+    "Tissue Adhesive"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Tissue Adhesive",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02838017"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02838017",
+    "url": "https://clinicaltrials.gov/study/NCT02838017",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Based on results of an interim analysis, the study was halted for futility",
+      "briefTitle": "Tissue Adhesive vs. Sterile Strips After Cesarean Delivery",
+      "officialTitle": "Tissue Adhesive Compared to Sterile Strips After Cesarean Delivery: A Randomized Controlled Trial",
+      "briefSummary": "The goal of this project is to identify a strategy to reduce wound complications in women who undergo cesarean delivery by Pfannenstiel skin incision. Currently, many Pfannenstiel skin incisions are closed by subcuticular sutures followed by either placement of sterile strips or tissue A\\adhesive. Either sterile strips or tissue adhesive can be placed over the wound as a covering but it is unclear which may reduce wound complication rates. The hypothesis of this study is that tissue adhesive will result in a reduction in wound complication rates when compared to sterile strips. Previously published studies in non-obstetric populations have identified tissue adhesive as a potential intervention to reduce wound complications. The eligible population for this study will include women at NorthShore University HealthSystem Evanston Hospital and University of Chicago Hospital who will undergo primary or repeat cesarean delivery via Pfannenstiel skin incision. Women in the study will be randomized to receive either sterile strips or tissue adhesive. The primary outcome to be evaluated will be a composite of wound complication which will include drainage, cellulitis, hematoma, seroma and/or wound separation (partial or complete). Secondary endpoints to be investigated include cosmetic outcome, patient satisfaction, cost comparison, and difference in operative times.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 504,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2019-08-14"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2018-06"
+  },
+  "content_hash": "sha256:8e1891f2c4dbf86839727123e246bc279a7169839c4b9eed772c0dadd65b8566"
+}

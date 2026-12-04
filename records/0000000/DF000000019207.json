@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000019207",
+  "url": "https://deepfind.com/r/DF000000019207",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"A Study of TAS0728 in Patients With Solid Tumors With HER2 or HER3 Abnormalities\" (19 enrolled), measuring mainly safety, was terminated; reason given: \"The study was stopped due to unacceptable toxicity during…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Study of TAS0728 in Patients With Solid Tumors With HER2 or HER3 Abnormalities\", TAS0728 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Advanced Solid Tumors With HER2 Abnormalities; Advanced Solid Tumors With HER3 Abnormalities",
+    "sample_size": 19,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; sequential; open label; primary purpose: treatment. Interventions: TAS0728 (drug)",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was stopped due to unacceptable toxicity during the dose-escalation portion (Phase 1) of the study and did not progress to Phase 2\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Advanced Solid Tumors With HER2 Abnormalities",
+    "Advanced Solid Tumors With HER3 Abnormalities",
+    "TAS0728"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "TAS0728",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03410927"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03410927",
+    "url": "https://clinicaltrials.gov/study/NCT03410927",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was stopped due to unacceptable toxicity during the dose-escalation portion (Phase 1) of the study and did not progress to Phase 2",
+      "briefTitle": "A Study of TAS0728 in Patients With Solid Tumors With HER2 or HER3 Abnormalities",
+      "officialTitle": "A Phase 1/2, Open Label, Multicenter Study to Investigate the Safety, Pharmacokinetics, and Efficacy of TAS0728, an Oral Covalent Binding Inhibitor of HER2, in Subjects With Advanced Solid Tumors With HER2 or HER3 Abnormalities",
+      "briefSummary": "This is a First-in-Human (FIH), 2-part, Phase 1/2, open-label, multicenter study design to evaluate the safety, tolerability, PK, pharmacodynamics, PGx, and efficacy of TAS0728. This study consists of Phase 1 and Phase 2 components in subjects with advanced solid tumors with HER2 or HER3 overexpression, amplification, or mutation who have progressed despite standard therapy or for which no standard therapy exists, particularly urothelial cancer, biliary tract cancer, metastatic breast cancer, non-small cell lung cancer and colorectal cancer.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 19,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2024-09-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2022-06-09"
+  },
+  "content_hash": "sha256:979a377546c3df7569469a0198ac4045f02fe64946065ce82749b9bc9aad71c4"
+}

@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000019789",
+  "url": "https://deepfind.com/r/DF000000019789",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Stellate Ganglion Block in Head and Neck Cancer Surgery\", measuring Brief Pain Inventory, was terminated; reason given: \"Slow accrual, lack of benefit between intervention and control arms on interim analysis\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Stellate Ganglion Block in Head and Neck Cancer Surgery\", Stellate ganglion block meets this trial's primary outcome: Brief Pain Inventory.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Head and Neck Cancer; Pain, Postoperative",
+    "sample_size": 22,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: Stellate ganglion block (procedure)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Slow accrual, lack of benefit between intervention and control arms on interim analysis\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Head and Neck Cancer",
+    "Pain, Postoperative",
+    "Stellate ganglion block"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Head and Neck Neoplasms",
+      "id": "MeSH:D006258"
+    },
+    {
+      "type": "condition",
+      "name": "Pain, Postoperative",
+      "id": "MeSH:D010149"
+    },
+    {
+      "type": "condition",
+      "name": "Pain",
+      "id": "MeSH:D010146"
+    },
+    {
+      "type": "method",
+      "name": "Stellate ganglion block",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03714906"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03714906",
+    "url": "https://clinicaltrials.gov/study/NCT03714906",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Slow accrual, lack of benefit between intervention and control arms on interim analysis",
+      "briefTitle": "Stellate Ganglion Block in Head and Neck Cancer Surgery",
+      "officialTitle": "Utility of Pre-Operative Stellate Ganglion Blockade for Pain Control in Unilateral Head and Neck Cancer Surgery",
+      "briefSummary": "The purpose of this study is to evaluate and reduce pain and improve quality of life in patients being treated for head and neck cancer with unilateral surgery. In this study, patients will be randomly assigned to receive either pre-operative stellate ganglion block or no pre-operative treatment. Blocks will be placed by a trained anesthesiologist using ultrasound guidance in the preoperative holding area prior to surgery. All patients will receive the same post-operative pain medication regimen with appropriate pain treatment as needed. Patients will be asked to fill out surveys prior to surgery, while in the hospital after surgery, and at each follow-up appointment for up to 24 months.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 22,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2023-08-29"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2022-09-15"
+  },
+  "content_hash": "sha256:0b109377e0499be8fe98d41e0eda18812a08025d6facfeee23f4e23d2cbd7b26"
+}

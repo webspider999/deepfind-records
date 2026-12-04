@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000010574",
+  "url": "https://deepfind.com/r/DF000000010574",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Study of Rifampicin in Multiple System Atrophy\", measuring Rate of Change From Baseline to 12 Months in the Total…, was terminated; reason given: \"…endpoint revealed that futility criteria were met\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Study of Rifampicin in Multiple System Atrophy\", Rifampicin meets this trial's primary outcome: Rate of Change From Baseline to 12 Months in the Total Unified Multiple System Atrophy Rating Scale (UMSARS) Part I Score (Minus Question 11).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Multiple System Atrophy",
+    "sample_size": 100,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Rifampicin (drug); placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"DSMB recommended stopping the study after an interim analysis of the primary endpoint revealed that futility criteria were met.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Rate of Change From Baseline to 12 Months in the Total Unified Multiple System Atrophy Rating Scale (UMSARS) Part I…\"; mean; units on a scale per month): Rifampicin (n=49): 0.5; Placebo (n=50): 0.5."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Multiple System Atrophy",
+    "Rifampicin"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Multiple System Atrophy",
+      "id": "MeSH:D019578"
+    },
+    {
+      "type": "drug",
+      "name": "Rifampicin",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01287221"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01287221",
+    "url": "https://clinicaltrials.gov/study/NCT01287221",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "DSMB recommended stopping the study after an interim analysis of the primary endpoint revealed that futility criteria were met.",
+      "briefTitle": "Study of Rifampicin in Multiple System Atrophy",
+      "officialTitle": "Double-Blind, Placebo-Controlled Study of Rifampicin in Multiple System Atrophy",
+      "briefSummary": "The purpose of this study was to determine whether Rifampicin was effective in slowing or reversing the progression of multiple system atrophy (MSA). Research studies indicate that there is an abnormality in protein synthesis and structure in parts of the brain responsible for MSA (protein misfolding) and the drug Rifampicin could potentially prevent or reverse this protein alteration. The study was done on participants with early MSA. The study consisted of taking the drug 2 times a day for 12 months. Participants underwent an evaluation of symptoms and function and will underwent a neurologic examination at the beginning of the study, at 6 months and at 12 months. They were also be contacted at 3 and 9 months by telephone. Studies were done at 10 participating sites.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 100,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2014-03-28",
+      "resultReferencePmids": [
+        "24507091"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2013-01"
+  },
+  "content_hash": "sha256:9f8b5d6c42128dcc86b219cb3f726b7837fa1828653114e4cfad444f7fa12fe9"
+}

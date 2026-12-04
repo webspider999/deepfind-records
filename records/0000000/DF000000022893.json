@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000022893",
+  "url": "https://deepfind.com/r/DF000000022893",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"A Multiple Dose Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of SRK-001 in Healthy Participants\", measuring only safety, was terminated; reason given: \"Due to occurrence of eye related adverse events\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Multiple Dose Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of SRK-001 in Healthy Participants\", SRK-001 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Healthy Participants",
+    "sample_size": 16,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: SRK-001 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Due to occurrence of eye related adverse events.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Healthy Participants",
+    "SRK-001"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "SRK-001",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05156034"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05156034",
+    "url": "https://clinicaltrials.gov/study/NCT05156034",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Due to occurrence of eye related adverse events.",
+      "briefTitle": "A Multiple Dose Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of SRK-001 in Healthy Participants",
+      "officialTitle": "A Randomized, Placebo-Controlled, Double-blind, Multiple Dose, Phase 1 Study to Evaluate the Safety, Tolerability, and Pharmacokinetics Following Intravenous Administration of SRK-001 in Healthy Participants",
+      "briefSummary": "The purpose of the study is to evaluate safety, tolerability, and pharmacokinetics (PK) of SRK-001 in Healthy Participants.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 16,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2023-03-13"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2022-09-05"
+  },
+  "content_hash": "sha256:dda02543bbdce6f76b16212b78371c431dc239d1dbae450766e0b97fc0a6a1a2"
+}

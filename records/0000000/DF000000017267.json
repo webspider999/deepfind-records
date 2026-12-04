@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000017267",
+  "url": "https://deepfind.com/r/DF000000017267",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"A Dose Escalation Study to Assess the Safety and Tolerability of HMPL-453 in Patients With Advanced Solid Malignancies\", was terminated; reason given: \"The study was terminated on 23AUG2018 for safety reasons\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Dose Escalation Study to Assess the Safety and Tolerability of HMPL-453 in Patients With Advanced Solid Malignancies\", HMPL-453 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Solid Tumor",
+    "sample_size": 14,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: HMPL-453 (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was terminated on 23AUG2018 for safety reasons.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Solid Tumor",
+    "HMPL-453"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "HMPL-453",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02966171"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02966171",
+    "url": "https://clinicaltrials.gov/study/NCT02966171",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was terminated on 23AUG2018 for safety reasons.",
+      "briefTitle": "A Dose Escalation Study to Assess the Safety and Tolerability of HMPL-453 in Patients With Advanced Solid Malignancies",
+      "officialTitle": "A Phase I, Open-label, Multi-center, Dose Escalation Study to Assess the Safety, Tolerability, Pharmacokinetics and Preliminary Anti-tumor Activity of HMPL-453 in Patients With Advanced Solid Malignancies",
+      "briefSummary": "This is a first-time-in-human, phase I, open-label, dose-escalation study of HMPL-453 in patients with advanced or metastatic solid malignancies who have failed or are intolerable to standard therapies or for whom no standard therapies exist. There are preliminary two stages in this study: a dose-escalation stage (stage 1) and a dose-expansion stage (stage 2). We will decide whether to conduct stage 2 or not one month after the last patient included in stage 1.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 14,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2018-11-21"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2018-08-23"
+  },
+  "content_hash": "sha256:786b17e481f413b2e6b505cea10fd685d2368327424e596edc66cb693388c62c"
+}

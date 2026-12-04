@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000019304",
+  "url": "https://deepfind.com/r/DF000000019304",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"A Study of Poziotinib in Combination With T-DM1 in HER2-Positive Breast Cancer\" (6 enrolled), measuring Objective Response Rate (ORR), was terminated; reason given: \"Dose limiting toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Study of Poziotinib in Combination With T-DM1 in HER2-Positive Breast Cancer\", Poziotinib and T-DM1 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Breast Cancer",
+    "sample_size": 6,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Poziotinib (drug); T-DM1 (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Dose limiting toxicity\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Breast Cancer",
+    "Poziotinib",
+    "T-DM1"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms",
+      "id": "MeSH:D001943"
+    },
+    {
+      "type": "drug",
+      "name": "Poziotinib",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "T-DM1",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03429101"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03429101",
+    "url": "https://clinicaltrials.gov/study/NCT03429101",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Dose limiting toxicity",
+      "briefTitle": "A Study of Poziotinib in Combination With T-DM1 in HER2-Positive Breast Cancer",
+      "officialTitle": "A Phase 1b Study of Poziotinib in Combination With T-DM1 in Women With Advanced or Metastatic HER2-Positive Breast Cancer",
+      "briefSummary": "This is a Phase 1b, open-label, multicenter study to determine the Maximum Tolerated Dose (MTD) or Maximum Administered Dose (MAD) of poziotinib when administered with standard dosing of T-DM1 (3.6 mg/kg IV on Day 1 of each 21-day cycle) in women with advanced or metastatic HER2+ breast cancer. The poziotinib dose identified in Part 1 of the study will be used in combination with standard dose of T-DM1 in Part 2 of the study to confirm the poziotinib dose and evaluate the preliminary efficacy of the combination therapy.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2021-01-15"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2019-04-17"
+  },
+  "content_hash": "sha256:803e8d75f6848f9ab8da6da11b7bb6f1919bd454d9b7cc3e69c05d629211cd93"
+}

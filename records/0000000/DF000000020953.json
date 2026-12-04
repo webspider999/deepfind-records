@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000020953",
+  "url": "https://deepfind.com/r/DF000000020953",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Study of the Beacon Aqueous Microshunt in Patients With Refractory Glaucoma\", measuring Effectiveness via Intraocular Pressure…, was terminated; reason given: \"Significant risks (e.g., infection, endothelial cell loss)…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Study of the Beacon Aqueous Microshunt in Patients With Refractory Glaucoma\", Beacon Aqueous Microshunt can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Glaucoma",
+    "sample_size": 10,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; single group; open label; primary purpose: treatment. Interventions: Beacon Aqueous Microshunt (device)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Significant risks (e.g., infection, endothelial cell loss) and high rate of channel plugging associated with product use.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Glaucoma",
+    "Beacon Aqueous Microshunt"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Glaucoma",
+      "id": "MeSH:D005901"
+    },
+    {
+      "type": "other",
+      "name": "Beacon Aqueous Microshunt",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04072016"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04072016",
+    "url": "https://clinicaltrials.gov/study/NCT04072016",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Significant risks (e.g., infection, endothelial cell loss) and high rate of channel plugging associated with product use.",
+      "briefTitle": "Study of the Beacon Aqueous Microshunt in Patients With Refractory Glaucoma",
+      "officialTitle": "The Beacon Study: A Prospective, Multicenter Study to Evaluate the Safety and Effectiveness of Beacon Aqueous Microshunt for Refractory Glaucoma",
+      "briefSummary": "This is a prospective, multicenter, single-arm clinical study to evaluate the safety and effectiveness of Beacon Aqueous Microshunt in patients with refractory glaucoma.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 10,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2023-01-10"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2022-11-30"
+  },
+  "content_hash": "sha256:2ea0a62427f33f490fc55387188caef0185e860b47e0c72a8bf4a544e37ec933"
+}

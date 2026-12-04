@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000014260",
+  "url": "https://deepfind.com/r/DF000000014260",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Single Session Percutaneous Mechanical Thrombectomy for the Treatment of Ilio-femoral Deep Vein Thrombosis: A Preliminary Evaluation\", was terminated; reason given: \"…recurrent DVT in 3/4 participants who…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Single Session Percutaneous Mechanical Thrombectomy for the Treatment of Ilio-femoral Deep Vein Thrombosis: A Preliminary Evaluation\", Thrombectomy can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Deep Vein Thrombosis; Venous Thromboembolism",
+    "sample_size": 26,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Thrombectomy (device)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Recommendation from the DSMB following recurrent DVT in 3/4 participants who underwent the thrombectomy procedure.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Deep Vein Thrombosis",
+    "Venous Thromboembolism",
+    "Thrombectomy"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Venous Thrombosis",
+      "id": "MeSH:D020246"
+    },
+    {
+      "type": "condition",
+      "name": "Venous Thromboembolism",
+      "id": "MeSH:D054556"
+    },
+    {
+      "type": "other",
+      "name": "Thrombectomy",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02066597"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02066597",
+    "url": "https://clinicaltrials.gov/study/NCT02066597",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Recommendation from the DSMB following recurrent DVT in 3/4 participants who underwent the thrombectomy procedure.",
+      "briefTitle": "Single Session Percutaneous Mechanical Thrombectomy for the Treatment of Ilio-femoral Deep Vein Thrombosis: A Preliminary Evaluation",
+      "officialTitle": "Single Session Percutaneous Mechanical Thrombectomy for the Treatment of Ilio-femoral Deep Vein Thrombosis: A Preliminary Evaluation",
+      "briefSummary": "Venous thromboembolism (VTE) is a common condition that occurs when a clot develops in one of your veins. It affects 5% of the population and is the third most common circulatory condition after heart attack and stroke. People who experience a clot in their vein can have significant long term problems with swelling and discomfort. The investigators call this post thrombotic syndrome (PTS). They can also be at increased risk of having another clot occur. People who have ilio-femoral clots are more likely to have more severe leg swelling and pain than those who have clots in smaller veins. They are also more likely to have problems returning to their normal daily routines and may need more hospital visits.\n\nThe current standard of care involves treating patients with anticoagulants (blood thinners) because it has a low risk of bleeding risk and is inexpensive. Blood thinners prevent the clot from growing bigger while your own body dissolves the clot over time.\n\nThe type of clot you have is the most severe form of DVT. Some experts advise early removal of the clot - resulting in symptom relief sooner and possibly reducing the risk of PTS. This is in addition to the standard treatment with blood thinners.\n\nThere are currently two options for physically removing these clots. One method involves placing an intravenous catheter into your leg and injecting medication directly where the clot is situated. This dissolves the clot. This method is called Catheter Directed Thrombolysis (CDT). The second method, Percutaneous Mechanical Thrombectomy (PMT), involves placing an intravenous catheter into your leg and breaking down the clot mechanically and suctioning it out of the vein - creating good blood flow again to your leg. Both methods require injection of contrast dye and a special x-ray machine to see where the clot is and ensure that the entire clot is removed.\n\nCDT is very expensive and has an increased risk of major bleeding. PMT is much less expensive and has a lower risk of bleeding. The doctors at The Ottawa Hospital do not typically recommend CDT, nor do we commonly perform PMT for this patient population here.\n\nThe investigators would like to enroll 26 participants with ilio-femoral DVTs and perform PMT to see if they can achieve better outcomes than for those who have just had our routine treatment of blood thinners. The investigators are only conducting this study here at The Ottawa Hospital, General Campus. They will follow the progress of participants for 6 months. The device the investigators are using (Angiojet Ultra Thrombectomy System) is already approved by Health Canada for this procedure.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 26,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2015-04-17"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04"
+  },
+  "content_hash": "sha256:2a4d405e690b5341946a30f8748bbc8d19d23a21b1cce63042111b090dc9953f"
+}

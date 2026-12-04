@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000007179",
+  "url": "https://deepfind.com/r/DF000000007179",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"A Study of the Safety, Pharmacokinetics, and Pharmacodynamics of MTRX1011A in Patients With Rheumatoid Arthritis\", measuring only safety, was terminated; reason given: \"…halted due to an unacceptable incidence of rash\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Study of the Safety, Pharmacokinetics, and Pharmacodynamics of MTRX1011A in Patients With Rheumatoid Arthritis\", MTRX1011A can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Rheumatoid Arthritis",
+    "sample_size": 66,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: MTRX1011A (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study had completed enrollment but drug injection was halted due to an unacceptable incidence of rash.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Rheumatoid Arthritis",
+    "MTRX1011A"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Arthritis, Rheumatoid",
+      "id": "MeSH:D001172"
+    },
+    {
+      "type": "drug",
+      "name": "MTRX1011A",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00718588"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00718588",
+    "url": "https://clinicaltrials.gov/study/NCT00718588",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study had completed enrollment but drug injection was halted due to an unacceptable incidence of rash.",
+      "briefTitle": "A Study of the Safety, Pharmacokinetics, and Pharmacodynamics of MTRX1011A in Patients With Rheumatoid Arthritis",
+      "officialTitle": "A Phase I, Multicenter, Randomized, Double-Blind, Placebo-Controlled Trial, With a Single Ascending-Dose Stage Followed by a Multiple Ascending-Dose Stage, of the Safety, Pharmacokinetics, and Pharmacodynamics of Intravenous and Subcutaneous MTRX1011A in Patients With Rheumatoid Arthritis",
+      "briefSummary": "This is a Phase I multicenter study that will be conducted in the United States and consists of a double-blind, placebo-controlled, SAD stage, followed by a double-blind, placebo controlled MAD stage. The study will be conducted in approximately 65 adult patients between 18 and 80 years old who have RA.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 66,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2012-03-07"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04"
+  },
+  "content_hash": "sha256:5fd1ad9eb68308d046d0abc3c23ab99ed80aeb8f580d0b831eb57054747322c4"
+}

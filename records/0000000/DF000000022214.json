@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000022214",
+  "url": "https://deepfind.com/r/DF000000022214",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Safety, Tolerability, and Pharmacokinetics of AB-836 in Healthy Subjects and Subjects With Chronic HBV Infection\" (110 enrolled), measuring mainly safety, was terminated; reason given: \"Safety\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Safety, Tolerability, and Pharmacokinetics of AB-836 in Healthy Subjects and Subjects With Chronic HBV Infection\", AB-836 with or without Nucleos(t)ide Analogue can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Chronic Hepatitis",
+    "sample_size": 110,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: AB-836 (drug); Placebo (drug); AB-836 (drug); Placebo (drug); Nucleos(t)ide Analogue (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Safety\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Chronic Hepatitis",
+    "AB-836",
+    "Nucleos(t)ide Analogue"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Hepatitis, Chronic",
+      "id": "MeSH:D006521"
+    },
+    {
+      "type": "drug",
+      "name": "AB-836",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Nucleos(t)ide Analogue",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04775797"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04775797",
+    "url": "https://clinicaltrials.gov/study/NCT04775797",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; the arms under test give the same treatments, one alone and the others with something added, and the registry does not say which is new, so the claim names them as \"with or without\"); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Safety",
+      "briefTitle": "Safety, Tolerability, and Pharmacokinetics of AB-836 in Healthy Subjects and Subjects With Chronic HBV Infection",
+      "officialTitle": "A Double-Blind, Randomized, Placebo-Controlled, Single and Multiple Dose Study Evaluating the Safety, Tolerability, and Pharmacokinetics of AB-836, an HBV Capsid Inhibitor, in Healthy Subjects and Subjects With Chronic HBV Infection",
+      "briefSummary": "This three-part, Phase 1 protocol will be the first clinical study of AB-836. Parts 1 and 2a/b will be a Phase 1a SAD/MAD of AB-836 in healthy adult subjects. Part 3 will be a Phase 1b dose-ranging assessment of AB-836 in non-cirrhotic Chronic Hepatitis B (CHB) subjects.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 110,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2022-11-21"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2022-11-17"
+  },
+  "content_hash": "sha256:b306cf6b0448d772415f5ef9c7086e830f244e31e334515a94cb86c29b7b9dc8"
+}

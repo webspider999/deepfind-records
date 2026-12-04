@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000018334",
+  "url": "https://deepfind.com/r/DF000000018334",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Safety and Efficacy of Diacerein 1% Ointment for Subjects With Epidermolysis Bullosa Simplex (EBS)\", measuring Proportion of Subjects Who Achieved ≥ 60% Reduction in Body…, was terminated; reason given: \"Futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Safety and Efficacy of Diacerein 1% Ointment for Subjects With Epidermolysis Bullosa Simplex (EBS)\", diacerein 1% ointment meets this trial's primary outcome: Proportion of Subjects Who Achieved ≥ 60% Reduction in Body Surface Area (BSA) of EBS Lesions Within Assessment Area.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Epidermolysis Bullosa Simplex",
+    "sample_size": 54,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: diacerein 1% ointment (drug); A placebo ointment (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Proportion of Subjects Who Achieved ≥ 60% Reduction in Body Surface Area (BSA) of EBS Lesions Within Assessment Area\"; number of participants; Participants): Diacerein 1% Ointment (n=28): 16; Vehicle Ointment (n=26): 14."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Epidermolysis Bullosa Simplex",
+    "diacerein 1% ointment"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Epidermolysis Bullosa Simplex",
+      "id": "MeSH:D016110"
+    },
+    {
+      "type": "drug",
+      "name": "diacerein 1% ointment",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03154333"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03154333",
+    "url": "https://clinicaltrials.gov/study/NCT03154333",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "Safety and Efficacy of Diacerein 1% Ointment for Subjects With Epidermolysis Bullosa Simplex (EBS)",
+      "officialTitle": "An International, Multicenter, Randomized, Double-Blind, Parallel-Group Phase 2 Study Evaluating the Safety and Efficacy of Diacerein 1% Ointment Topical Formulation in Subjects With Epidermolysis Bullosa Simplex",
+      "briefSummary": "Epidermolysis bullosa simplex (EBS) is a rare genetic skin disease characterized by fragility of the skin and mucous membranes resulting in painful blisters and erosions after minor trauma. The purpose of this study is to compare the efficacy of diacerein 1% ointment to vehicle ointment when applied once-daily for 8 weeks in subjects with EBS.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 54,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2019-11-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2018-10-31"
+  },
+  "content_hash": "sha256:f1383321f58f075a3a8e8fccfd0d6587c2d20925ff98d0015067d72eeeba9430"
+}

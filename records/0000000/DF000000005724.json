@@ -1,0 +1,124 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000005724",
+  "url": "https://deepfind.com/r/DF000000005724",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Chemotherapy, Radiation Therapy, and Cetuximab Followed by Surgery, Docetaxel, and Cetuximab in Treating Patients With Esophageal Cancer or…\", was terminated; reason given: \"…the study was terminated due to excess toxicity\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Chemotherapy, Radiation Therapy, and Cetuximab Followed by Surgery, Docetaxel, and Cetuximab in Treating Patients With Esophageal Cancer or Gastroesophageal Junction Cancer\", Cetuximab, Docetaxel and Oxaliplatin (and 3 more interventions) can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Esophageal Cancer",
+    "sample_size": 22,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: 5-Fluorouracil (drug); Oxaliplatin (drug); Cetuximab (drug); Docetaxel (drug); Surgery (procedure); Radiotherapy (radiation)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study used a two-stage design. After stage one, the study was terminated due to excess toxicity.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Proportion of Patients With Pathologic Complete Response\"; number; Proportion of patients): Neoadjuvant Therapy, Surgery, Adjuvant Therapy (n=21): 0.33."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Esophageal Cancer",
+    "Cetuximab",
+    "Docetaxel",
+    "Oxaliplatin",
+    "5-Fluorouracil",
+    "Surgery",
+    "Radiotherapy"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Esophageal Neoplasms",
+      "id": "MeSH:D004938"
+    },
+    {
+      "type": "condition",
+      "name": "Adenocarcinoma Of Esophagus",
+      "id": "MeSH:C562730"
+    },
+    {
+      "type": "drug",
+      "name": "5-Fluorouracil",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Oxaliplatin",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Cetuximab",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Docetaxel",
+      "id": null
+    },
+    {
+      "type": "method",
+      "name": "Surgery",
+      "id": null
+    },
+    {
+      "type": "method",
+      "name": "Radiotherapy",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00551759"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00551759",
+    "url": "https://clinicaltrials.gov/study/NCT00551759",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study used a two-stage design. After stage one, the study was terminated due to excess toxicity.",
+      "briefTitle": "Chemotherapy, Radiation Therapy, and Cetuximab Followed by Surgery, Docetaxel, and Cetuximab in Treating Patients With Esophageal Cancer or Gastroesophageal Junction Cancer",
+      "officialTitle": "A Phase II Study to Measure Response Rate and Toxicity of Neo-adjuvant Chemoradiotherapy With Oxaliplatin (OX) and Infusional 5-Fluorouracil (5-FU) Plus Cetuximab Followed by Post-Operative Docetaxel and Cetuximab in Patients With Operable Adenocarcinoma of the Esophagus",
+      "briefSummary": "RATIONALE: Drugs used in chemotherapy, such as oxaliplatin, fluorouracil, and docetaxel, work in different ways to stop the growth of tumor cells, either by killing the cells or by stopping them from dividing. Radiation therapy uses high-energy x-rays to kill tumor cells. Monoclonal antibodies, such as cetuximab, can block tumor growth in different ways. Some block the ability of tumor cells to grow and spread. Others find tumor cells and help kill them or carry tumor-killing substances to them. Giving these treatments before surgery may make the tumor smaller and reduce the amount of normal tissue that needs to be removed. Giving docetaxel and cetuximab after surgery may kill any tumor cells that remain after surgery.\n\nPURPOSE: This phase II trial is studying how well giving chemotherapy and radiation therapy together with cetuximab followed by surgery, docetaxel and cetuximab works in treating patients with esophageal cancer or gastroesophageal junction cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 22,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-07-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-02"
+  },
+  "content_hash": "sha256:de156406320e579841e47076791a4a7d09b1c0cf89fb08dec7420fa2de49d4b8"
+}

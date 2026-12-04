@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000017558",
+  "url": "https://deepfind.com/r/DF000000017558",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Safety and Tolerability of PF-06818883 in Healthy Subjects\" (30 enrolled), measuring mainly safety, was terminated; reason given: \"The study was terminated on 16JUN2017 for safety reasons\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Safety and Tolerability of PF-06818883 in Healthy Subjects\", PF-06818883 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Healthy",
+    "sample_size": 30,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; randomised; double-blind; primary purpose: treatment. Interventions: Placebo (drug); PF-06818883 (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was terminated on 16JUN2017 for safety reasons\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Healthy",
+    "PF-06818883"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "PF-06818883",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03020784"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03020784",
+    "url": "https://clinicaltrials.gov/study/NCT03020784",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was terminated on 16JUN2017 for safety reasons",
+      "briefTitle": "Safety and Tolerability of PF-06818883 in Healthy Subjects",
+      "officialTitle": "A Phase 1, Randomized, Double-blind, Sponsor-open, Placebo-controlled, Single-ascending Dose Study To Evaluate The Safety, Tolerability And Pharmacokinetics Of Pf-06818883 Following Single Intravenous Administration In Healthy Subjects",
+      "briefSummary": "Safety, Tolerability and Pharmacokinetics of PF-06818883",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2017-12-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2017-06-13"
+  },
+  "content_hash": "sha256:e071d2db6e50940d7ba14c247f6fe5664f13c1678f03d5a4668c20eb794858a6"
+}

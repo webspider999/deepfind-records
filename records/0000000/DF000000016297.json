@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000016297",
+  "url": "https://deepfind.com/r/DF000000016297",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Study of TKI 258 in Combination With Xeloda and Oxaliplatin in Advanced Colorectal and Gastric Cancer\", measuring only safety, was terminated; reason given: \"Unafavourable toxicity profile\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Study of TKI 258 in Combination With Xeloda and Oxaliplatin in Advanced Colorectal and Gastric Cancer\", Xeloda, Oxaliplatin and TKI258 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Colorectal Cancer; Gastric Cancer",
+    "sample_size": 3,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Xeloda, (drug); Oxaliplatin (drug); TKI258 (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Unafavourable toxicity profile\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Colorectal Cancer",
+    "Gastric Cancer",
+    "Xeloda,",
+    "Oxaliplatin",
+    "TKI258"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Colorectal Neoplasms",
+      "id": "MeSH:D015179"
+    },
+    {
+      "type": "condition",
+      "name": "Stomach Neoplasms",
+      "id": "MeSH:D013274"
+    },
+    {
+      "type": "drug",
+      "name": "Xeloda,",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Oxaliplatin",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "TKI258",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02720926"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02720926",
+    "url": "https://clinicaltrials.gov/study/NCT02720926",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Unafavourable toxicity profile",
+      "briefTitle": "Study of TKI 258 in Combination With Xeloda and Oxaliplatin in Advanced Colorectal and Gastric Cancer",
+      "officialTitle": "A Phase 1 Study of TKI 258 in Combination With Xeloda and Oxaliplatin in Upfront Treatment of Advanced Colorectal and Gastric Cancer With a Dose Expansion Cohort in Advanced Gastric Cancer",
+      "briefSummary": "Standard \"3+3\" dose escalation design of TKI258/XELOX in advanced gastric/gastro-oesophageal and colorectal cancer.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2016-03-28"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2012-01"
+  },
+  "content_hash": "sha256:027bd8e8ec664f64cb43842346924f0f06a5c673473f1cfe1094101dd425a2dd"
+}

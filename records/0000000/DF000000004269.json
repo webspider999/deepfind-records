@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000004269",
+  "url": "https://deepfind.com/r/DF000000004269",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Efficacy and Safety of AVE1625 as a Co-treatment With Antipsychotic Therapy in Schizophrenia\", measuring Change from baseline in the MATRICS…, was terminated; reason given: \"…due to insufficient level of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Efficacy and Safety of AVE1625 as a Co-treatment With Antipsychotic Therapy in Schizophrenia\", AVE1625 (Drinabant) meets this trial's primary outcome: Change from baseline in the MATRICS Cognitive Battery composite standardized score.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Schizophrenia",
+    "sample_size": 873,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: AVE1625 (drug); placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Following a pre-specified interim analysis and Data Monitoring Committee recommendation due to insufficient level of efficacy\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Schizophrenia",
+    "AVE1625 (Drinabant)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Schizophrenia",
+      "id": "MeSH:D012559"
+    },
+    {
+      "type": "drug",
+      "name": "AVE1625",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00439634"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00439634",
+    "url": "https://clinicaltrials.gov/study/NCT00439634",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Following a pre-specified interim analysis and Data Monitoring Committee recommendation due to insufficient level of efficacy",
+      "briefTitle": "Efficacy and Safety of AVE1625 as a Co-treatment With Antipsychotic Therapy in Schizophrenia",
+      "officialTitle": "A 24-Week, Multicenter, Double-Blind, Randomized, Parallel-Group, Dose Ranging Study of the Efficacy and Safety of 3 Oral Doses of AVE1625 and Placebo on Top of Either Olanzapine, Risperidone/Paliperidone, Quetiapine or Aripiprazole in the Treatment of Cognitive Impairment in Schizophrenia.",
+      "briefSummary": "AVE1625 is a new potent and selective cannabinoid 1 (CB1) antagonist in clinical development for the treatment of cognitive impairment in patients diagnosed with schizophrenia.\n\nThe main objective of this study is to evaluate the efficacy on cognitive impairment of 3 doses of AVE1625 using a new cognitive battery called Measurement and Treatment Research to Improve Cognition in Schizophrenia (MATRICS) in schizophrenic patients.\n\nThe secondary objectives are to measure the efficacy of AVE1625 on functional capacity of the patients using a specific scale called University of California San Diego Performance-based Skills Assessment 2 (UPSA2) and to assess the safety of the compound.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 873,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2016-05-18"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2009-09"
+  },
+  "content_hash": "sha256:ab111c7887ef41be06862e3d908aefbf8fa505d592a5fcc68edf9ac2b72393f0"
+}

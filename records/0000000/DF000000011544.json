@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000011544",
+  "url": "https://deepfind.com/r/DF000000011544",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"BIIB023 Proof-of-Concept Study in Participants With Lupus Nephritis\", measuring Percentage of Participants Who Achieve a…, was terminated; reason given: \"Results from pre-specified criteria did not demonstrate…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"BIIB023 Proof-of-Concept Study in Participants With Lupus Nephritis\", BIIB023 added to mycophenolate mofetil and oral corticosteroids meets this trial's primary outcome: Percentage of Participants Who Achieve a Complete or Partial Renal Response at Week 52.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Lupus Nephritis",
+    "sample_size": 276,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: BIIB023 (biological); Placebo (biological); mycophenolate mofetil (drug); oral corticosteroids (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Results from pre-specified criteria did not demonstrate sufficient efficacy to warrant continuation of the study.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Percentage of Participants Who Achieve a Complete or Partial Renal Response at Week 52\"; number; percentage of participants): Placebo (n=48): 25; BIIB023 3 mg/kg (n=49): 16; BIIB023 20 mg/kg (n=48): 31."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Lupus Nephritis",
+    "BIIB023"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Lupus Nephritis",
+      "id": "MeSH:D008181"
+    },
+    {
+      "type": "drug",
+      "name": "BIIB023",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01499355"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01499355",
+    "url": "https://clinicaltrials.gov/study/NCT01499355",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Results from pre-specified criteria did not demonstrate sufficient efficacy to warrant continuation of the study.",
+      "briefTitle": "BIIB023 Proof-of-Concept Study in Participants With Lupus Nephritis",
+      "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy, Safety, and Tolerability of BIIB023 in Subjects With Lupus Nephritis",
+      "briefSummary": "The primary objective of the study is to assess the efficacy of BIIB023 as an add-on treatment to background therapy compared with placebo in combination with background therapy in the treatment of participants with active, biopsy-proven lupus nephritis. The secondary objectives of this study are to assess the safety and tolerability of BIIB023 compared with placebo in this study population.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 276,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-01-18"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2015-12"
+  },
+  "content_hash": "sha256:81e33fe9ff252a58b1610297e903e6d7842b6c2eb81ddb1c7739803de0394c67"
+}

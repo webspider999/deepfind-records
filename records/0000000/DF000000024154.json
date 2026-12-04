@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000024154",
+  "url": "https://deepfind.com/r/DF000000024154",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"A Study of the Efficacy and Safety of Brensocatib in Adults With Moderate to Severe Hidradenitis Suppurativa (HS)\", measuring Percent Change From Baseline in Total…, was terminated; reason given: \"Lack of Efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Study of the Efficacy and Safety of Brensocatib in Adults With Moderate to Severe Hidradenitis Suppurativa (HS)\", Brensocatib meets this trial's primary outcome: Percent Change From Baseline in Total Abscess and Inflammatory Nodule (AN) Count at Week 16.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Hidradenitis Suppurativa",
+    "sample_size": 214,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Brensocatib (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of Efficacy\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Hidradenitis Suppurativa",
+    "Brensocatib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Hidradenitis Suppurativa",
+      "id": "MeSH:D017497"
+    },
+    {
+      "type": "drug",
+      "name": "Brensocatib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT06685835"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT06685835",
+    "url": "https://clinicaltrials.gov/study/NCT06685835",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of Efficacy",
+      "briefTitle": "A Study of the Efficacy and Safety of Brensocatib in Adults With Moderate to Severe Hidradenitis Suppurativa (HS)",
+      "officialTitle": "A Phase 2b, Randomized, Double-Blind, Placebo-Controlled, Multicenter Study of the Efficacy and Safety of Brensocatib in Adults With Moderate to Severe Hidradenitis Suppurativa - The CEDAR Study",
+      "briefSummary": "The primary purpose of the study is to evaluate the effect of brensocatib compared with placebo.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 214,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-06-29"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2026-06-08"
+  },
+  "content_hash": "sha256:364ce0418a4854c8e1ea5e74bf633d2087e3cb17cc8ac7f3271ece43a52dfd28"
+}

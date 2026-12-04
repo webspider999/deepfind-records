@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000007373",
+  "url": "https://deepfind.com/r/DF000000007373",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Prevention of Unexplained Recurrent Abortion by Enoxaparine\" (258 enrolled), measuring Alive and Viable Births, was terminated; reason given: \"Stopped for futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Prevention of Unexplained Recurrent Abortion by Enoxaparine\", enoxaparine 40 mg daily meets this trial's primary outcome: Alive and Viable Births.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Alive and Viable Births",
+    "sample_size": 258,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: enoxaparine 40 mg daily (drug); placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Stopped for futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alive and Viable Births",
+    "enoxaparine 40 mg daily"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "enoxaparine 40 mg daily",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00740545"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00740545",
+    "url": "https://clinicaltrials.gov/study/NCT00740545",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Stopped for futility",
+      "briefTitle": "Prevention of Unexplained Recurrent Abortion by Enoxaparine",
+      "officialTitle": "Essai thérapeutique randomisé Multicentrique en Double Insu, Comparant l'énoxaparine 40mg Versus Placebo, en Une Injection Sous-cutanée Quotidienne, Dans Les Fausses Couches spontanées récurrentes inexpliquées",
+      "briefSummary": "Standard investigations fail to reveal any apparent cause in 50% of the cases of recurrent spontaneous abortion. Prothrombotic mechanisms were initially evoked. Factor V Leiden, Prothrombin G20210A mutation and protein S deficiency are implicated in the meta-analysis of Rey (Lancet).However, they do not account for a large number of miscarriages.Gris JC and coworkers (Blood 2004)carried out an open trial, low-molecular-weight heparin versus low-dose aspirin, in women with one fetal loss and with a constitutional thrombophilic disorder. They conclude for a benefit action of Low-molecular-weight heparin. There is actually no trials concerning women with unexplained recurrent abortions and without known thrombophilia. Nevertheless,aspirin or enoxaparin are often prescribed. It is time to assess these practices. We therefore initiate a multisite, double blind randomized study, enoxaparine versus placebo, in women without known thrombophilia, which experienced unexplained recurrent abortions.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 258,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2015-03-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-09"
+  },
+  "content_hash": "sha256:190e2b6380669ac47f2f26a87ae0b4fe430802a84d7023d5513bde3496ca1b13"
+}

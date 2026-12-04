@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000005239",
+  "url": "https://deepfind.com/r/DF000000005239",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Safety Study of Bevacizumab (Avastin) With Thoracic Radiation in Non-small Cell Cell Lung Cancer\" (6 enrolled), measuring only safety, was terminated; reason given: \"Study terminated due to toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Safety Study of Bevacizumab (Avastin) With Thoracic Radiation in Non-small Cell Cell Lung Cancer\", bevacizumab can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Toxicity",
+    "sample_size": 6,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: bevacizumab (biological)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study terminated due to toxicity\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Toxicity",
+    "bevacizumab"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "bevacizumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00531076"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00531076",
+    "url": "https://clinicaltrials.gov/study/NCT00531076",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study terminated due to toxicity",
+      "briefTitle": "Safety Study of Bevacizumab (Avastin) With Thoracic Radiation in Non-small Cell Cell Lung Cancer",
+      "officialTitle": "Phase I Study of Concurrent Bevacizumab (Avastin) With Involved-field Thoracic Radiotherapy for Inoperable Non-squamous Non-small Cell Lung Cancer, Followed by Both Concurrent and Maintenance Bevacizumab",
+      "briefSummary": "In spite of the use of radiation combined with conventional chemotherapy, the long-term survival prognosis for most patients with locally advanced non-small cell lung cancer is disappointing. Much effort is currently focussed on exploring new molecular targeted agents that may improve upon survival. The addition of an agent that targets blood vessel formation in tumors, bevacizumab or Avastin, to conventional chemotherapy has been shown to improve survival in metastatic non-small cell lung cancer. Data from animal studies have shown that bevacizumab and related agents also increase tumor cure rates when administered both during and after radiotherapy. This suggests that combined bevacizumab and chemo-radiation may improve survival in local-advanced disease as well. Before such clinical studies can commence, the safety and normal tissue toxicity profile of bevacizumab with thoracic radiotherapy must first be established. In this study, escalating doses of bevacizumab will be administered during radiotherapy, followed by maintenance bevacizumab.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2011-04-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2010-01"
+  },
+  "content_hash": "sha256:78a93bfa0b28b998d9a4beb9694d38a85dfa1fd1d8a2779751af92aacb796bd4"
+}

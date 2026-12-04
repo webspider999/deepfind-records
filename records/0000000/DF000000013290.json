@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000013290",
+  "url": "https://deepfind.com/r/DF000000013290",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"A Study Into the Effect of Seprafilm in Open Total Thyroidectomy\" (19 enrolled), measuring Cricoid elevation, was terminated; reason given: \"safety issue\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Study Into the Effect of Seprafilm in Open Total Thyroidectomy\", \"Seprafilm (Sanofi, USA)\" can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Thyroid Carcinoma",
+    "sample_size": 19,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; randomised; parallel groups; quadruple-blind; primary purpose: prevention. Interventions: Seprafilm (Sanofi, USA) (device)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"safety issue\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Thyroid Carcinoma",
+    "Seprafilm (Sanofi, USA)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Thyroid Neoplasms",
+      "id": "MeSH:D013964"
+    },
+    {
+      "type": "other",
+      "name": "Seprafilm (Sanofi, USA)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01865838"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01865838",
+    "url": "https://clinicaltrials.gov/study/NCT01865838",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "safety issue",
+      "briefTitle": "A Study Into the Effect of Seprafilm in Open Total Thyroidectomy",
+      "officialTitle": "A Study Into the Effect of Seprafilm on Post Operative Adhesions After Open Total Thyroidectomy.",
+      "briefSummary": "The investigators intend to determine the role of Seprafilm, a popular anti-adhesive agent in minimising internal adhesion formation in the neck after thyroid surgery and therefore reduce swallowing discomfort experienced by patients after surgery.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 19,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2017-04-12"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-09"
+  },
+  "content_hash": "sha256:45b607471bde632aea5630e4a9ac9fcedbb0bb6d11f203e22b17b764c504cb9d"
+}

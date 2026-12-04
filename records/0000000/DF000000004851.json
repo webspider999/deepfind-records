@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000004851",
+  "url": "https://deepfind.com/r/DF000000004851",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Safety Study of XL999 in Adults With Non-Small-Cell Lung Cancer\" (2 enrolled), measuring only safety, was terminated; reason given: \"The study was stopped due to safety concerns\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Safety Study of XL999 in Adults With Non-Small-Cell Lung Cancer\", XL999 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Non-Small-Cell Lung Cancer",
+    "sample_size": 2,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: XL999 (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was stopped due to safety concerns\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Non-Small-Cell Lung Cancer",
+    "XL999"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Carcinoma, Non-Small-Cell Lung",
+      "id": "MeSH:D002289"
+    },
+    {
+      "type": "drug",
+      "name": "XL999",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00491699"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00491699",
+    "url": "https://clinicaltrials.gov/study/NCT00491699",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was stopped due to safety concerns",
+      "briefTitle": "Safety Study of XL999 in Adults With Non-Small-Cell Lung Cancer",
+      "officialTitle": "A Phase 1 Dose Escalation Study of the Safety, Pharmacokinetics, and Pharmacodynamics of XL999 Administered Intravenously to Subjects With Non-Small-Cell Lung Cancer (NSCLC)",
+      "briefSummary": "The purpose of this study is to determine the safest dose of XL999 and how well subjects with Non-Small-Cell Lung Cancer tolerate XL999. XL999 is a small molecule inhibitor of multiple kinases including VEGFR, PDGFR, FGFR, FLT-3, and Src, which are involved in tumor cell growth, formation of new blood vessels (angiogenesis), and metastasis.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 2,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2010-02-19"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2008-05"
+  },
+  "content_hash": "sha256:a728515ad64bbed00c52ae485059d48c84cb6b6b1e5abe11a6f91e9126f1c35a"
+}

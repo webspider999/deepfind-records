@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000014163",
+  "url": "https://deepfind.com/r/DF000000014163",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Impact of Epidural Morphine on Shoulder Pain Following Thoracotomy\" (22 enrolled), measuring Intensity of pain, was terminated; reason given: \"Increased incidence of respiratory depression in the morphine group\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Impact of Epidural Morphine on Shoulder Pain Following Thoracotomy\", Morphine can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Postoperative Pain; Shoulder Pain",
+    "sample_size": 22,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Fentanyl (drug); Morphine (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Increased incidence of respiratory depression in the morphine group\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Postoperative Pain",
+    "Shoulder Pain",
+    "Morphine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pain, Postoperative",
+      "id": "MeSH:D010149"
+    },
+    {
+      "type": "condition",
+      "name": "Shoulder Pain",
+      "id": "MeSH:D020069"
+    },
+    {
+      "type": "drug",
+      "name": "Morphine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01984463"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01984463",
+    "url": "https://clinicaltrials.gov/study/NCT01984463",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Increased incidence of respiratory depression in the morphine group",
+      "briefTitle": "Impact of Epidural Morphine on Shoulder Pain Following Thoracotomy.",
+      "officialTitle": "Impact of Epidural Morphine on the Incidence and Severity of Shoulder Pain Following Thoracotomy.",
+      "briefSummary": "This study is designed to assess the impact of epidural morphine on:\n\n* The incidence and severity of shoulder pain following a thoracotomy.\n* The need for additional analgesics, such as opioids for the relief of shoulder pain.\n* Its safety profile compared to epidural fentanyl following a thoracotomy.\n\nThe basic hypothesis of this study is that an infusion of epidural bupivacaine and morphine initiated after the induction of anesthesia and continued until 72 hours postoperatively will reduce the incidence and severity of shoulder pain following a thoracotomy when compared to an epidural infusion of bupivacaine and fentanyl.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 22,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2014-05-12"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-05"
+  },
+  "content_hash": "sha256:5164ebe2ba802ddaafa4054dc3927438f3d4a1450b68137a9e1b1678c00f7e13"
+}

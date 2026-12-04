@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000000680",
+  "url": "https://deepfind.com/r/DF000000000680",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Prevention of the Graft-Versus-Host-Disease in Patients After Stem Cell Transplantation With Tacrolimus and Everolimus\", measuring Incidence of acute GvHD grade III and IV, was terminated; reason given: \"safety reasons\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Prevention of the Graft-Versus-Host-Disease in Patients After Stem Cell Transplantation With Tacrolimus and Everolimus\", Tacrolimus and Everolimus can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Graft vs Host Disease",
+    "sample_size": 24,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2/3 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: Tacrolimus (drug); Everolimus (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"safety reasons\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Graft vs Host Disease",
+    "Tacrolimus",
+    "Everolimus"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Graft vs Host Disease",
+      "id": "MeSH:D006086"
+    },
+    {
+      "type": "drug",
+      "name": "Tacrolimus",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Everolimus",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00117702"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00117702",
+    "url": "https://clinicaltrials.gov/study/NCT00117702",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "safety reasons",
+      "briefTitle": "Prevention of the Graft-Versus-Host-Disease in Patients After Stem Cell Transplantation With Tacrolimus and Everolimus",
+      "officialTitle": "Prophylaxis of the Graft-Versus-Host-Disease in Patients After Allogeneic Stem Cell Transplantation With a Combination of Tacrolimus and Everolimus",
+      "briefSummary": "The purpose of this pilot study is to provide preliminary data about the efficacy and the safety of the combination of tacrolimus with everolimus in the prophylaxis of the graft-versus-host-disease (GvHD) in patients after allogeneic stem cell transplantation.",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2009-06-18"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2008-05"
+  },
+  "content_hash": "sha256:a7c5d3a3dad91174ccf839bfeafb0a9f7f3e3296620f94921fcdcabe93e58e9a"
+}

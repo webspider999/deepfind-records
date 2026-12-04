@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000020371",
+  "url": "https://deepfind.com/r/DF000000020371",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Study to Assess the Safety, Tolerability and Effectiveness of MT-0814 for the Treatment of Age-related Macular Degeneration\" (13 enrolled), was terminated; reason given: \"The study terminated for safety reasons\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Study to Assess the Safety, Tolerability and Effectiveness of MT-0814 for the Treatment of Age-related Macular Degeneration\", MT-0814 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Age-related Macular Degeneration",
+    "sample_size": 13,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: MT-0814 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study terminated for safety reasons\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Change in Best-corrected Visual Acuity (BCVA) : Study Eye\"; least-squares mean; letters): Placebo (n=3): 0.4; MT-0814 Low Dose (n=5): 0.3; MT-0814 High Dose (n=5): 0.1."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Age-related Macular Degeneration",
+    "MT-0814"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Macular Degeneration",
+      "id": "MeSH:D008268"
+    },
+    {
+      "type": "drug",
+      "name": "MT-0814",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03869684"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03869684",
+    "url": "https://clinicaltrials.gov/study/NCT03869684",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study terminated for safety reasons",
+      "briefTitle": "A Study to Assess the Safety, Tolerability and Effectiveness of MT-0814 for the Treatment of Age-related Macular Degeneration",
+      "officialTitle": "A Double-Masked, Randomized, Multicenter, Placebo-Controlled, Parallel-Group Study to Assess the Safety, Tolerability, and Efficacy of MT-0814 for the Treatment of Patients With Age-Related Macular Degeneration",
+      "briefSummary": "Age-related macular degeneration (AMD) is the leading cause of blindness among adults in North America. The current standard of care for patients with exudative (\"wet\") AMD is anti-vascular endothelial growth factor (anti-VEGF) therapy which must be administered by an injection into the eye every 4-8 weeks. MT-0814 is being developed for the treatment of patients with exudative AMD, and could offer an alternative, safer and less burdensome therapy.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 13,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-04-20"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2020-04-24"
+  },
+  "content_hash": "sha256:8b275495f854aecb0a23f9cf6da96f4270642d4a94bdc3c2e81301e886765871"
+}

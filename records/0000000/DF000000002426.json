@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000002426",
+  "url": "https://deepfind.com/r/DF000000002426",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Study of XL999 in Patients With Acute Myeloid Leukemia (AML)\", measuring Hematologic and cytogenetic response rate, was terminated; reason given: \"Study was terminated due to cardiac toxicities\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Study of XL999 in Patients With Acute Myeloid Leukemia (AML)\", XL999 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Acute Myeloid Leukemia; AML",
+    "sample_size": 14,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: XL999 (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was terminated due to cardiac toxicities\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Acute Myeloid Leukemia",
+    "AML",
+    "XL999"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Leukemia, Myeloid, Acute",
+      "id": "MeSH:D015470"
+    },
+    {
+      "type": "drug",
+      "name": "XL999",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00322673"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00322673",
+    "url": "https://clinicaltrials.gov/study/NCT00322673",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study was terminated due to cardiac toxicities",
+      "briefTitle": "Study of XL999 in Patients With Acute Myeloid Leukemia (AML)",
+      "officialTitle": "A Phase 2 Study of XL999 Administered Intravenously to Subjects With Acute Myeloid Leukemia",
+      "briefSummary": "This clinical study is being conducted at multiple sites to determine the activity, safety and tolerability of XL999 when given weekly to patients with relapsed or newly-diagnosed AML. XL999 is a small molecule inhibitor against Flk1/kinase insert domain receptor (KDR), PDGFR, c-Kit, FLT3 and SRC. c-Kit and FLT3 are receptors commonly expressed on AML blasts.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 14,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2010-02-22"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2007-05"
+  },
+  "content_hash": "sha256:357bedf016c29038e68ad4e9f742ca35ea3860f36ff571129212cd46c9286331"
+}

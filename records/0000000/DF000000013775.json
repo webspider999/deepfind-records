@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000013775",
+  "url": "https://deepfind.com/r/DF000000013775",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Efficacy Study of Trichuris Suis Ova to Treat Chronic Plaque Psoriasis\" (3 enrolled), measuring Physician's area and severity index (PASI), was terminated; reason given: \"lack of efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Efficacy Study of Trichuris Suis Ova to Treat Chronic Plaque Psoriasis\", Trichuris Suis Ova meets this trial's primary outcome: Physician's area and severity index (PASI).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Psoriasis",
+    "sample_size": 3,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Trichuris Suis Ova (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"lack of efficacy\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Psoriasis",
+    "Trichuris Suis Ova"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Psoriasis",
+      "id": "MeSH:D011565"
+    },
+    {
+      "type": "drug",
+      "name": "Trichuris Suis Ova",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01948271"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01948271",
+    "url": "https://clinicaltrials.gov/study/NCT01948271",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "lack of efficacy",
+      "briefTitle": "Efficacy Study of Trichuris Suis Ova to Treat Chronic Plaque Psoriasis",
+      "officialTitle": "An Open-label Pilot Study to Assess the Safety and Efficacy of Trichuris Suis Ova for the Treatment of Moderate to Severe Chronic Plaque Psoriasis",
+      "briefSummary": "The purpose of this research study is to better understand whether trichuris suis ova (TSO) ingested orally may be safe and effective in the treatment of psoriasis.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2016-09-15"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-09"
+  },
+  "content_hash": "sha256:ab550406c6a819d8e2ba5ab099c6193a94a18b7cb78faca8022d6ca470cd4b2b"
+}

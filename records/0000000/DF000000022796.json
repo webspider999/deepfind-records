@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000022796",
+  "url": "https://deepfind.com/r/DF000000022796",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Chemotherapy in Patients With Relapsed Small Cell Lung Cancer in Combination With Allopurinol and MycoPhenolate (CLAMP Trial)\", measuring mainly safety, was terminated; reason given: \"Futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Chemotherapy in Patients With Relapsed Small Cell Lung Cancer in Combination With Allopurinol and MycoPhenolate (CLAMP Trial)\", Allopurinol, Mycophenolate Mofetil and Irinotecan meets this trial's primary outcome: Overall response rate (ORR) (Phase II and phase I patients who receive the MTD) (and 4 more primary outcomes).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Small-cell Lung Cancer; Small Cell Lung Carcinoma",
+    "sample_size": 17,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; non-randomised; sequential; open label; primary purpose: treatment. Interventions: Mycophenolate Mofetil (drug); Allopurinol (drug); Irinotecan (drug)",
+    "design": "non-randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Small-cell Lung Cancer",
+    "Small Cell Lung Carcinoma",
+    "Allopurinol",
+    "Mycophenolate Mofetil",
+    "Irinotecan"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Small Cell Lung Carcinoma",
+      "id": "MeSH:D055752"
+    },
+    {
+      "type": "drug",
+      "name": "Mycophenolate Mofetil",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Allopurinol",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Irinotecan",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05049863"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05049863",
+    "url": "https://clinicaltrials.gov/study/NCT05049863",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "Chemotherapy in Patients With Relapsed Small Cell Lung Cancer in Combination With Allopurinol and MycoPhenolate (CLAMP Trial)",
+      "officialTitle": "Evaluating the Safety and Efficacy of Chemotherapy in Patients With Relapsed Small Cell Lung Cancer in Combination With Allopurinol and MycoPhenolate (CLAMP Trial)",
+      "briefSummary": "The hypothesis is that the addition of mycophenolate mofetil (MMF) and allopurinol to chemotherapy in patients with relapsed small cell lung cancer (SCLC) will be safely tolerated and improve outcomes, as measured by response rate and progression-free survival in patients compared to other single agent chemotherapy drugs used in historical controls.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 17,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2024-12-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2024-11-17"
+  },
+  "content_hash": "sha256:fafb74dbd7856e2dddec825e24753c3c0971b00baeb499b1d879c3d8dc400b57"
+}

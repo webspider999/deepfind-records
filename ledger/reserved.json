@@ -1,0 +1,23 @@
+{
+  "about": "Running numbers kept for the format's two worked examples (negative-result-record SPEC.md, examples/). Each is issued only to exactly its own record, once that record clears every check, and is never given to anything else, so a model that learned an example never cites the wrong record.",
+  "reserved": [
+    {
+      "number": 1,
+      "id": "DF000000000195",
+      "source": {
+        "name": "ClinicalTrials.gov",
+        "record_id": "NCT01739348"
+      },
+      "example": "examples/stopped-trial.json (EPOCH, verubecestat)"
+    },
+    {
+      "number": 2,
+      "id": "DF000000000292",
+      "source": {
+        "name": "Null Registry",
+        "record_id": "nr:sha256:9852c7ff537d31cbda1a9bebd590d419b6eec52fcbd59c756b5e3b0f09dbb6f1"
+      },
+      "example": "examples/software-dead-end.json"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000014842",
+  "url": "https://deepfind.com/r/DF000000014842",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"The Effect of Human Amniotic Membrane Allograft on Functional Recovery After Flexor Tendon Repair\", measuring Total range of movement of the injured finger, was terminated; reason given: \"Unfavorable results\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"The Effect of Human Amniotic Membrane Allograft on Functional Recovery After Flexor Tendon Repair\", The use of amnionic membrane allograft meets this trial's primary outcome: Total range of movement of the injured finger.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Flexor Tendon Injury",
+    "sample_size": 5,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; single group; open label; primary purpose: treatment. Interventions: The use of amnionic membrane allograft (procedure)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Unfavorable results\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Flexor Tendon Injury",
+    "The use of amnionic membrane allograft"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Tendon Injuries",
+      "id": "MeSH:D013708"
+    },
+    {
+      "type": "method",
+      "name": "The use of amnionic membrane allograft",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02361814"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02361814",
+    "url": "https://clinicaltrials.gov/study/NCT02361814",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Unfavorable results",
+      "briefTitle": "The Effect of Human Amniotic Membrane Allograft on Functional Recovery After Flexor Tendon Repair",
+      "officialTitle": "The Effect of Human Amniotic Membrane Allograft on Functional Recovery After Flexor Tendon Repair: a Pilot Study",
+      "briefSummary": "The objective of this pilot study is to gain observational insight into potential preventive features of amniotic membrane transplantation in the adhesion formation after flexor tendon repair.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 5,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2017-06-27"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2016-09"
+  },
+  "content_hash": "sha256:c84f586569fa57f3f07a85289c77b172d9a1c06b13aa807cec415c48893d5a85"
+}

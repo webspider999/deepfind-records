@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000011447",
+  "url": "https://deepfind.com/r/DF000000011447",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Dasatinib in Advanced Squamous Cell Lung Cancer\" (5 enrolled), measuring Response Rate, was terminated; reason given: \"Safety issues/concerns per DF/HCC PI\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Dasatinib in Advanced Squamous Cell Lung Cancer\", Dasatinib can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Squamous Cell Lung Cancer",
+    "sample_size": 5,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Dasatinib (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Safety issues/concerns per DF/HCC PI\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Response Rate\"; number; percent): Dasatinib (n=5): not estimable (NA in the registry)."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Squamous Cell Lung Cancer",
+    "Dasatinib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Lung Neoplasms",
+      "id": "MeSH:D008175"
+    },
+    {
+      "type": "drug",
+      "name": "Dasatinib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01491633"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01491633",
+    "url": "https://clinicaltrials.gov/study/NCT01491633",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Safety issues/concerns per DF/HCC PI",
+      "briefTitle": "Dasatinib in Advanced Squamous Cell Lung Cancer",
+      "officialTitle": "Phase II Trial of Dasatinib in Advanced (Stage IIIB/IV) Squamous Cell Lung Cancer",
+      "briefSummary": "Dasatinib is a drug that has been shown to stop some cancer cells from growing. This drug has been used in treatment for other types of cancer and information from other research studies suggests that dasatinib may help to stop squamous cell lung cancer from growing, especially in individuals whose tumor has a mutation in the DDR2 gene.\n\nAdvanced squamous cell lung cancer (SqCC) carries a poor prognosis and new therapeutic targets are needed. Several studies have examined dasatinib in NSCLC; these report significant toxicities, but also responses in patients found to harbor mutations in DDR2 or BRAF.\n\nAn open-label phase II trial with dasatinib was carried out to determine the response rates in patients with SqCC who had previously failed standard chemotherapy and to correlate responses with patient genotype.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 5,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2014-07-15",
+      "resultReferencePmids": [
+        "24128713"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2013-05"
+  },
+  "content_hash": "sha256:dc49569cef4fa4bd5d45dc35fe8a3d6ba04c5200e50c93e69b1fdb58629c2f9b"
+}

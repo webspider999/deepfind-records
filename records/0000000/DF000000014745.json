@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000014745",
+  "url": "https://deepfind.com/r/DF000000014745",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Venous Occlusion and Limb Swelling\" (1 enrolled), measuring Leg Swelling, was terminated; reason given: \"Safety concerns\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Venous Occlusion and Limb Swelling\", \"Venous occlusion (leg tourniquet, made in-house)\" can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Venous Occlusion",
+    "sample_size": 1,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; single group; open label; primary purpose: basic science. Interventions: Venous occlusion (leg tourniquet, made in-house) (device)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Safety concerns\". Results posted on ClinicalTrials.gov: yes, with no participants analysed for the first primary outcome."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Venous Occlusion",
+    "Venous occlusion (leg tourniquet, made in-house)"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Venous occlusion (leg tourniquet, made in-house)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02241343"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02241343",
+    "url": "https://clinicaltrials.gov/study/NCT02241343",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Safety concerns",
+      "briefTitle": "Venous Occlusion and Limb Swelling",
+      "officialTitle": "Venous Occlusion and Limb Swelling",
+      "briefSummary": "Problems affecting the veins in the legs can cause discomfort and swelling. We want to see how artificially and reversibly blocking the leg veins affects swelling in the lower limb.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 1,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2020-11-24"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-06"
+  },
+  "content_hash": "sha256:3dd334b9fe782cd23fbb39349629d7cf8f14c3190a60dab500c7c6bd873fb4c3"
+}

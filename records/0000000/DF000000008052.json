@@ -1,0 +1,247 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000008052",
+  "url": "https://deepfind.com/r/DF000000008052",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Umbilical Cord Blood (UCB) Transplant, Fludarabine, Melphalan, and Anti-thymocyte Globulin (ATG) in Treating Patients With Hematologic Cancer\", was terminated; reason given: \"Unacceptable morbidity & mortality\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Umbilical Cord Blood (UCB) Transplant, Fludarabine, Melphalan, and Anti-thymocyte Globulin (ATG) in Treating Patients With Hematologic Cancer\", umbilical cord blood transplantation, fludarabine phosphate and Melphalan (and 3 more interventions) can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Myeloproliferative Disorders; Leukemia; Lymphoma; Multiple Myeloma and Plasma Cell Neoplasm; Myelodysplastic Syndromes",
+    "sample_size": 5,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: anti-thymocyte globulin (biological); fludarabine phosphate (drug); Melphalan (drug); mycophenolate mofetil (drug); tacrolimus (drug); umbilical cord blood transplantation (procedure)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Unacceptable morbidity & mortality\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Number of Participants With 100 Day Transplant-related Mortality (TRM)\"; number; participants): Umbilical Cord Blood Transplant (n=5): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Myeloproliferative Disorders",
+    "Leukemia",
+    "Lymphoma",
+    "Multiple Myeloma and Plasma Cell Neoplasm",
+    "Myelodysplastic Syndromes",
+    "umbilical cord blood transplantation",
+    "fludarabine phosphate",
+    "Melphalan",
+    "anti-thymocyte globulin",
+    "mycophenolate mofetil"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Myeloproliferative Disorders",
+      "id": "MeSH:D009196"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia",
+      "id": "MeSH:D007938"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma",
+      "id": "MeSH:D008223"
+    },
+    {
+      "type": "condition",
+      "name": "Multiple Myeloma",
+      "id": "MeSH:D009101"
+    },
+    {
+      "type": "condition",
+      "name": "Neoplasms, Plasma Cell",
+      "id": "MeSH:D054219"
+    },
+    {
+      "type": "condition",
+      "name": "Myelodysplastic Syndromes",
+      "id": "MeSH:D009190"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia, Myeloid, Accelerated Phase",
+      "id": "MeSH:D015465"
+    },
+    {
+      "type": "condition",
+      "name": "Congenital Abnormalities",
+      "id": "MeSH:D000013"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia, Myelomonocytic, Chronic",
+      "id": "MeSH:D015477"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia, Myeloid, Chronic-Phase",
+      "id": "MeSH:D015466"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia, Prolymphocytic",
+      "id": "MeSH:D015463"
+    },
+    {
+      "type": "condition",
+      "name": "Precursor T-Cell Lymphoblastic Leukemia-Lymphoma",
+      "id": "MeSH:D054218"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia, Lymphocytic, Chronic, B-Cell",
+      "id": "MeSH:D015451"
+    },
+    {
+      "type": "condition",
+      "name": "Hodgkin Disease",
+      "id": "MeSH:D006689"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, Large-Cell, Anaplastic",
+      "id": "MeSH:D017728"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, T-Cell, Cutaneous",
+      "id": "MeSH:D016410"
+    },
+    {
+      "type": "condition",
+      "name": "Mycosis Fungoides",
+      "id": "MeSH:D009182"
+    },
+    {
+      "type": "condition",
+      "name": "Sezary Syndrome",
+      "id": "MeSH:D012751"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, Extranodal NK-T-Cell",
+      "id": "MeSH:D054391"
+    },
+    {
+      "type": "condition",
+      "name": "Waldenstrom Macroglobulinemia",
+      "id": "MeSH:D008258"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, B-Cell, Marginal Zone",
+      "id": "MeSH:D018442"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, Large B-Cell, Diffuse",
+      "id": "MeSH:D016403"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, Non-Hodgkin",
+      "id": "MeSH:D008228"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, Follicular",
+      "id": "MeSH:D008224"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, Mantle-Cell",
+      "id": "MeSH:D020522"
+    },
+    {
+      "type": "condition",
+      "name": "Primary Myelofibrosis",
+      "id": "MeSH:D055728"
+    },
+    {
+      "type": "drug",
+      "name": "anti-thymocyte globulin",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "fludarabine phosphate",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Melphalan",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "mycophenolate mofetil",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "tacrolimus",
+      "id": null
+    },
+    {
+      "type": "method",
+      "name": "umbilical cord blood transplantation",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00827099"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00827099",
+    "url": "https://clinicaltrials.gov/study/NCT00827099",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Unacceptable morbidity & mortality",
+      "briefTitle": "Umbilical Cord Blood (UCB) Transplant, Fludarabine, Melphalan, and Anti-thymocyte Globulin (ATG) in Treating Patients With Hematologic Cancer",
+      "officialTitle": "Transplantation of Two Partially Matched Umbilical Cord Blood Units Following Reduced Intensity Conditioning to Enhance Engraftment and Limit Transplant-Related Mortality in Adults With Hematologic Malignancies",
+      "briefSummary": "RATIONALE: Giving low doses of chemotherapy before a donor umbilical cord blood transplant helps stop the growth of cancer cells. It may also stop the patient's immune system from rejecting the donor's stem cells. The donated stem cells may replace the patient's immune cells and help destroy any remaining cancer cells (graft-versus-tumor effect). Sometimes the transplanted cells from a donor can also make an immune response against the body's normal cells. Giving tacrolimus and mycophenolate mofetil after the transplant may stop this from happening.\n\nPURPOSE: This phase II trial is studying how well giving umbilical cord blood transplant together with fludarabine, melphalan, and antithymocyte globulin works in treating patients with hematologic cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 5,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2012-03-23"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2009-11"
+  },
+  "content_hash": "sha256:9a73ec5b8712cbd7aa43362e70ec4ab0fa961404ffea79d695a8b4a6edd06d63"
+}

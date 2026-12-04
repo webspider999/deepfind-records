@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000023378",
+  "url": "https://deepfind.com/r/DF000000023378",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Study to Evaluate the Clinical Safety and Performance of the CorNeat KPro for Treatment of Corneal Blindness\", measuring only safety, was terminated; reason given: \"…following emerging safety findings, including device…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Study to Evaluate the Clinical Safety and Performance of the CorNeat KPro for Treatment of Corneal Blindness\", CorNeat KPro can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Corneal Disease; Corneal Opacity; Corneal Injuries",
+    "sample_size": 15,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; single group; open label; primary purpose: treatment. Interventions: CorNeat KPro (device)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was voluntarily terminated by the sponsor following emerging safety findings, including device exposure associated with conjunctival retraction. Enrollment was halted to allow further evaluation and optimization of the device and procedure.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Corneal Disease",
+    "Corneal Opacity",
+    "Corneal Injuries",
+    "CorNeat KPro"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Corneal Diseases",
+      "id": "MeSH:D003316"
+    },
+    {
+      "type": "condition",
+      "name": "Corneal Opacity",
+      "id": "MeSH:D003318"
+    },
+    {
+      "type": "condition",
+      "name": "Corneal Injuries",
+      "id": "MeSH:D065306"
+    },
+    {
+      "type": "other",
+      "name": "CorNeat KPro",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05694247"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05694247",
+    "url": "https://clinicaltrials.gov/study/NCT05694247",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was voluntarily terminated by the sponsor following emerging safety findings, including device exposure associated with conjunctival retraction. Enrollment was halted to allow further evaluation and optimization of the device and procedure.",
+      "briefTitle": "Study to Evaluate the Clinical Safety and Performance of the CorNeat KPro for Treatment of Corneal Blindness",
+      "officialTitle": "A Single Arm, Open Label, Multicenter Clinical Investigation to Evaluate the Clinical Safety and Performance of the CorNeat Keratoprosthesis, for Treatment of Corneal Blindness",
+      "briefSummary": "A Single Arm, Pivotal, Open Label, Multicenter Clinical Investigation to Evaluate the Clinical Safety and Performance of the CorNeat Keratoprosthesis, for Treatment of Corneal Blindness",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 15,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-05-07"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2026-05-04"
+  },
+  "content_hash": "sha256:b54244afb54e9f99b4e1ac4fcaf87a440fc1dbf9ca891c0078f523ec18d00c23"
+}

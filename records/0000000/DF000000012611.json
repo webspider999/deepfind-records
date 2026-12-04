@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000012611",
+  "url": "https://deepfind.com/r/DF000000012611",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Phase 2a Desipramine in Small Cell Lung Cancer and Other High-Grade Neuroendocrine Tumors\" (6 enrolled), measuring Overall Response Rate (ORR), was terminated; reason given: \"Lack of efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Phase 2a Desipramine in Small Cell Lung Cancer and Other High-Grade Neuroendocrine Tumors\", Desipramine HCL meets this trial's primary outcome: Overall Response Rate (ORR).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Small Cell Lung Cancer (SCLC); Neuroendocrine Tumors",
+    "sample_size": 6,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Desipramine HCL (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Overall Response Rate (ORR)\"; number; percentage of participants): Desipramine HCl 25 mg (n=6): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Small Cell Lung Cancer (SCLC)",
+    "Neuroendocrine Tumors",
+    "Desipramine HCL"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Small Cell Lung Carcinoma",
+      "id": "MeSH:D055752"
+    },
+    {
+      "type": "condition",
+      "name": "Neuroendocrine Tumors",
+      "id": "MeSH:D018358"
+    },
+    {
+      "type": "drug",
+      "name": "Desipramine HCL",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01719861"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01719861",
+    "url": "https://clinicaltrials.gov/study/NCT01719861",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy",
+      "briefTitle": "Phase 2a Desipramine in Small Cell Lung Cancer and Other High-Grade Neuroendocrine Tumors",
+      "officialTitle": "A Phase 2a Intrapatient Dose Escalation Study of Desipramine in Small Cell Lung Cancer and Other High-Grade Neuroendocrine Tumors",
+      "briefSummary": "Intrapatient dose escalation study of desipramine in subjects with small cell lung cancer (SCLC) and other high-grade neuroendocrine tumors.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-04-17"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2015-05"
+  },
+  "content_hash": "sha256:32fbbb4e610b153448dac6750ed269bfbc0c79d9928f67b015ee818c0f976970"
+}

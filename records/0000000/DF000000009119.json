@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000009119",
+  "url": "https://deepfind.com/r/DF000000009119",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Seneca Valley Virus-001 After Chemotherapy in Treating Patients With Extensive-Stage Small Cell Lung Cancer\", measuring Progression-free Survival, was terminated; reason given: \"Interim analysis declared futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Seneca Valley Virus-001 After Chemotherapy in Treating Patients With Extensive-Stage Small Cell Lung Cancer\", Seneca Valley virus-001 meets this trial's primary outcome: Progression-free Survival.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Lung Cancer",
+    "sample_size": 59,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Seneca Valley virus-001 (biological); placebo (other)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Interim analysis declared futility.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Progression-free Survival\"; median; months): Arm I (NTX-010) (n=26): 1.7; Arm II (Placebo) (n=24): 1.7."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Lung Cancer",
+    "Seneca Valley virus-001"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Lung Neoplasms",
+      "id": "MeSH:D008175"
+    },
+    {
+      "type": "drug",
+      "name": "Seneca Valley virus-001",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01017601"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01017601",
+    "url": "https://clinicaltrials.gov/study/NCT01017601",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Interim analysis declared futility.",
+      "briefTitle": "Seneca Valley Virus-001 After Chemotherapy in Treating Patients With Extensive-Stage Small Cell Lung Cancer",
+      "officialTitle": "A Randomized Double-Blinded Phase II Study of NTX-010, a Replication-Competent Picornavirus, After Standard Platinum-Containing Cytoreductive Induction Chemotherapy in Patients With Extensive Stage Small Cell Lung Cancer",
+      "briefSummary": "RATIONALE: A virus called Seneca Valley virus-001 (NTX-010) may be able to kill tumor cells without damaging normal cells. It is not yet known whether NTX-010 is more effective than a placebo in treating small cell lung cancer.\n\nPURPOSE: This randomized phase II trial is studying NTX-010 to see how well it works compared with a placebo when given after chemotherapy in treating patients with extensive-stage small cell lung cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 59,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-05-08"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-11-15"
+  },
+  "content_hash": "sha256:a862848d95cd28e8a0f37e39b5319784f31ed2312c8effdc6a586b231c1ba114"
+}

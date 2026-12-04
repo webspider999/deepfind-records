@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000004075",
+  "url": "https://deepfind.com/r/DF000000004075",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Study of Sunitinib in Combination With Bevacizumab, Carboplatin, and Paclitaxel in Patients With Advanced Non-Small Cell Lung Cancer (SABRE-L)\", was terminated; reason given: \"…appeared to be poorly tolearated\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Study of Sunitinib in Combination With Bevacizumab, Carboplatin, and Paclitaxel in Patients With Advanced Non-Small Cell Lung Cancer (SABRE-L)\", sunitinib added to bevacizumab, carboplatin and paclitaxel can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Non-Small Cell Lung Cancer",
+    "sample_size": 56,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: bevacizumab (drug); sunitinib (drug); carboplatin (drug); paclitaxel (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Based on data collected, the combination appeared to be poorly tolearated.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Best Response\"; number; participants; 6 rows): Bevacizumab + Carboplatin/Paclitaxel + Sunitinib (n=25): \"Complete Response\" 0, \"Partial Response\" 12, \"Stable Disease\" 10, \"Progressive Disease\" 2, \"Unable to Evaluate\" 0, \"Missing\" 1; Bevacizumab + Carboplatin/Paclitaxel (n=19): \"Complete Response\" 0, \"Partial Response\" 9, \"Stable Disease\" 9, \"Progressive Disease\" 1, \"Unable to Evaluate\" 0, \"Missing\" 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Non-Small Cell Lung Cancer",
+    "sunitinib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Carcinoma, Non-Small-Cell Lung",
+      "id": "MeSH:D002289"
+    },
+    {
+      "type": "drug",
+      "name": "sunitinib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00434226"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00434226",
+    "url": "https://clinicaltrials.gov/study/NCT00434226",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Based on data collected, the combination appeared to be poorly tolearated.",
+      "briefTitle": "A Study of Sunitinib in Combination With Bevacizumab, Carboplatin, and Paclitaxel in Patients With Advanced Non-Small Cell Lung Cancer (SABRE-L)",
+      "officialTitle": "A Randomized, Controlled, Open-Label, Multicenter, Phase II Study of the Safety and Efficacy of Sunitinib in Combination With Bevacizumab, Carboplatin, and Paclitaxel in Previously Untreated Patients With Advanced Non-Small Cell Lung Cancer",
+      "briefSummary": "This is a Phase II, randomized, controlled, open-label, multicenter trial designed to provide a preliminary assessment of the safety and efficacy of sunitinib when combined with carboplatin and paclitaxel chemotherapy and bevacizumab in patients with locally advanced, recurrent or metastatic NSCLC who have not received prior systemic therapy for NSCLC. All patients will have advanced, histologically or cytologically confirmed NSCLC (Stage IIIb with pleural effusions, Stage IV, or recurrent).",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 56,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-11-17"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2008-04-29"
+  },
+  "content_hash": "sha256:da16c26436a5224c58c2bc17d46d47baccccf75f507ecb1704479767ddbc0111"
+}

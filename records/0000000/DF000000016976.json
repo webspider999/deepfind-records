@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000016976",
+  "url": "https://deepfind.com/r/DF000000016976",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Oxidative Phosphorylation Inhibitor IACS-010759 in Treating Patients With Relapsed or Refractory Acute Myeloid Leukemia\", measuring only safety, was terminated; reason given: \"…for apparent lack of effectiveness\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Oxidative Phosphorylation Inhibitor IACS-010759 in Treating Patients With Relapsed or Refractory Acute Myeloid Leukemia\", Oxidative Phosphorylation Inhibitor IACS-010759 shows a benefit (this trial's primary outcomes measure only safety).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Recurrent Acute Myeloid Leukemia; Refractory Acute Myeloid Leukemia",
+    "sample_size": 17,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; non-randomised; parallel groups; open label; primary purpose: treatment. Interventions: Oxidative Phosphorylation Inhibitor IACS-010759 (drug); Pharmacological Study (other)",
+    "design": "non-randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was terminated by the Sponsor for apparent lack of effectiveness.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Maximum Tolerated Dose (MTD) Defined as the Highest Dose Studied for Which the Observed Incidence of Dose Limiting…\"; number; Milligrams (MG)): Phase I (Cohorts 1-4) (n=17): not estimable (NA in the registry)."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Recurrent Acute Myeloid Leukemia",
+    "Refractory Acute Myeloid Leukemia",
+    "Oxidative Phosphorylation Inhibitor IACS-010759"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Leukemia, Myeloid, Acute",
+      "id": "MeSH:D015470"
+    },
+    {
+      "type": "drug",
+      "name": "Oxidative Phosphorylation Inhibitor IACS-010759",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02882321"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02882321",
+    "url": "https://clinicaltrials.gov/study/NCT02882321",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was terminated by the Sponsor for apparent lack of effectiveness.",
+      "briefTitle": "Oxidative Phosphorylation Inhibitor IACS-010759 in Treating Patients With Relapsed or Refractory Acute Myeloid Leukemia",
+      "officialTitle": "Phase 1 Study of IACS-010759 in Subjects With Relapsed or Refractory AML",
+      "briefSummary": "This phase I trial studies the side effects and best dose of oxidative phosphorylation inhibitor IACS-010759 in treating patients with acute myeloid leukemia that has come back or does not respond to treatment. Oxidative phosphorylation inhibitor IACS-010759 may stop the growth of cancer cells by blocking some of the enzymes needed for cell growth.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 17,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-06-15"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2022-04-15"
+  },
+  "content_hash": "sha256:26c5bed5afc8b943abbbdc66d626c7e5c680a1337c96c6e02ed5d12ec47b506a"
+}

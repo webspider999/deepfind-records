@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000014648",
+  "url": "https://deepfind.com/r/DF000000014648",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"A Study In Healthy Elderly People To Evaluate Safety, Toleration, Pharmacokinetics and Pharmacodynamics of Multiple Oral Doses Of PF-06743649\", was terminated; reason given: \"…17th December 2014 due to safety concerns\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Study In Healthy Elderly People To Evaluate Safety, Toleration, Pharmacokinetics and Pharmacodynamics of Multiple Oral Doses Of PF-06743649\", PF-06743649 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Healthy Elderly",
+    "sample_size": 24,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; randomised; parallel groups; double-blind; primary purpose: basic science. Interventions: PF-06743649 (drug); Placebo (drug); PF-06743649 (drug); Placebo (drug); PF-06743649 (drug); Placebo (drug); PF-06743649 (drug); Placebo (drug); PF-06743649 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was prematurely terminated on 17th December 2014 due to safety concerns.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Healthy Elderly",
+    "PF-06743649"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "PF-06743649",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02170012"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02170012",
+    "url": "https://clinicaltrials.gov/study/NCT02170012",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was prematurely terminated on 17th December 2014 due to safety concerns.",
+      "briefTitle": "A Study In Healthy Elderly People To Evaluate Safety, Toleration, Pharmacokinetics and Pharmacodynamics of Multiple Oral Doses Of PF-06743649",
+      "officialTitle": "A Phase 1 Double Blind (3rd Party Open) Randomized, Placebo Controlled, Dose Escalation Study To Investigate The Safety, Tolerability, Pharmacokinetics And Pharmacodynamics Of Repeat Doses Of Pf-06743649 In Healthy Elderly Subjects",
+      "briefSummary": "The purpose of this study in healthy elderly people is to evaluate safety, toleration and time course of plasma concentration of multiple oral doses of PF-06743649- The pharmacodynamic activity of PF-06743649 will also be assessed.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2015-03-17"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-09"
+  },
+  "content_hash": "sha256:f260d828aa1dbdf971036f620eb8a2e937ed29b8ea2293e74bf7abf2ea610cfa"
+}

@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000014551",
+  "url": "https://deepfind.com/r/DF000000014551",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"A Study of Lapatinib in Combination With Caelyx in Patients With Advanced HER2 Positive Pretreated Breast Cancer\" (11 enrolled), measuring only safety, was terminated; reason given: \"Safety reasons\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Study of Lapatinib in Combination With Caelyx in Patients With Advanced HER2 Positive Pretreated Breast Cancer\", \"Lapatinib, Caelyx\" can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: HER-2 Positive Breast Cancer; Malignant Neoplasm of Breast",
+    "sample_size": 11,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Lapatinib, Caelyx (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Safety reasons\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "HER-2 Positive Breast Cancer",
+    "Malignant Neoplasm of Breast",
+    "Lapatinib, Caelyx"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms",
+      "id": "MeSH:D001943"
+    },
+    {
+      "type": "drug",
+      "name": "Lapatinib, Caelyx",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02131506"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02131506",
+    "url": "https://clinicaltrials.gov/study/NCT02131506",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Safety reasons",
+      "briefTitle": "A Study of Lapatinib in Combination With Caelyx in Patients With Advanced HER2 Positive Pretreated Breast Cancer",
+      "officialTitle": "A Phase Ib Study of Lapatinib in Combination With Caelyx in Patients With Advanced HER2 Positive Pretreated Breast Cancer",
+      "briefSummary": "A Phase Ib Study of Lapatinib in Combination with Caelyx in Patients with Advanced HER2 positive pretreated Breast Cancer.\n\nTreatment Plan:\n\nLapatinib is given at escalating doses orally and continuously on days 1-21. Caelyx is administered at escalating doses in a 60-minute i.v. infusion on day 1. Each cycle is defined as 21 days. Four dose levels are planned. Dose level -1, Caelyx 30 mg/mq & Lapatinib 1000 mg die; dose level 1, Caelyx 30 mg/mq & Lapatinib 1250 mg die; dose level 2, Caelyx 30 mg/mq & Lapatinib 1500 mg die; dose level 3, Caelyx 40 mg/mq & Lapatinib 1500 mg die. Three patients will be initially enrolled in each dose level starting from level 1. If none of the first triplet of patients will develop DLT, the dose will be escalated to the next level for the subsequent three patients. If one of the first triplets of patients will develop first-course DLT, a maximum of 3 additional patients will be entered at the same dose level. The MTD is defined as the dose below that at which two patients have experienced DLT. Lapatinib will be self-administered by the patient in an outpatient setting at the dose of the assigned step. Patients will take the drug daily by mouth on days 1 to 21 of each cycle. Caelyx will be administered by intravenous infusion over an exact period of 1 hour (preferably by a pump to guarantee a constant speed of infusion) on day\n\n1 of each cycle repeated every 21 days.\n\nSTATISTICAL METHODOLOGY:\n\nEvaluation of toxicity: all patients will be evaluable for toxicity from the time of their first treatment with Caelyx and Lapatinib.\n\nEvaluation of response: all patients included in the study must be assessed for response to treatment, even if there are major protocol treatment deviations or if they are ineligible.\n\nAll conclusions should be based on all eligible patients. Subanalyses may then be performed on the basis of a subset of patients, excluding those for whom major protocol deviations have been identified .However, these subanalyses may not serve as the basis for drawing conclusions concerning treatment efficacy, and the reasons for excluding patients from the analysis should be clearly reported. The 95% confidence intervals should also be provided.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 11,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2016-02-02"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2016-01"
+  },
+  "content_hash": "sha256:31762cb518cc7a58f09f933127d22bb093bc69e6b9025e243dec7ceabb4ad43f"
+}

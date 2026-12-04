@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000008828",
+  "url": "https://deepfind.com/r/DF000000008828",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"An Efficacy and Safety Study of JNJ-38518168 in Adult Participants With Rheumatoid Arthritis\" (86 enrolled), was terminated; reason given: \"Due to a single, unexpected serious event, the trial was stopped\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"An Efficacy and Safety Study of JNJ-38518168 in Adult Participants With Rheumatoid Arthritis\", JNJ 38518168 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Rheumatoid Arthritis",
+    "sample_size": 86,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: JNJ 38518168 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Due to a single, unexpected serious event, the trial was stopped.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Rheumatoid Arthritis",
+    "JNJ 38518168"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Arthritis, Rheumatoid",
+      "id": "MeSH:D001172"
+    },
+    {
+      "type": "drug",
+      "name": "JNJ 38518168",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00941707"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00941707",
+    "url": "https://clinicaltrials.gov/study/NCT00941707",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Due to a single, unexpected serious event, the trial was stopped.",
+      "briefTitle": "An Efficacy and Safety Study of JNJ-38518168 in Adult Participants With Rheumatoid Arthritis",
+      "officialTitle": "A Phase IIa Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel Group Study of JNJ-38518168 in Patients With Active Rheumatoid Arthritis Despite Methotrexate Therapy With Synovial Biopsy Substudy",
+      "briefSummary": "The purpose of this study is to evaluate the efficacy, tolerability and safety of JNJ-38518168 compared with placebo in adult participants with active rheumatoid arthritis (long time systemic disease of the joints, marked by inflammatory changes in the synovial membranes and bones) despite methotrexate (MTX) therapy.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 86,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2013-04-23"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2010-11"
+  },
+  "content_hash": "sha256:cfa70d9ee6baee66a0b8a91e1161980132e95166044cd9308c8f74b159f7140b"
+}

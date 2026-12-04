@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000018043",
+  "url": "https://deepfind.com/r/DF000000018043",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Treatment of Central Sleep Apnoea in Patients With Heart Failure With Nasal High Flow Therapy (nHFT)\" (6 enrolled), measuring Reduction of apnea/hypopnea index, was terminated; reason given: \"Side effects\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Treatment of Central Sleep Apnoea in Patients With Heart Failure With Nasal High Flow Therapy (nHFT)\", Nasal high flow oxygen therapy can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Central Sleep Apnea; Cheyne-Stokes Respiration",
+    "sample_size": 6,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; single group; open label; primary purpose: treatment. Interventions: Nasal high flow oxygen therapy (device)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Side effects\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Central Sleep Apnea",
+    "Cheyne-Stokes Respiration",
+    "Nasal high flow oxygen therapy"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Sleep Apnea, Central",
+      "id": "MeSH:D020182"
+    },
+    {
+      "type": "condition",
+      "name": "Cheyne-Stokes Respiration",
+      "id": "MeSH:D002639"
+    },
+    {
+      "type": "other",
+      "name": "Nasal high flow oxygen therapy",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03085641"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03085641",
+    "url": "https://clinicaltrials.gov/study/NCT03085641",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Side effects",
+      "briefTitle": "Treatment of Central Sleep Apnoea in Patients With Heart Failure With Nasal High Flow Therapy (nHFT)",
+      "officialTitle": "Treatment of Central Sleep Apnoea and Cheyne Stokes Respiration in Patients With Heart Failure: Nasal High-flow Oxygen Therapy?",
+      "briefSummary": "To investigate whether nHFT is an effective treatment for patients with Chronic Heart Failure (CHF) and central sleep apnea (CSA).\n\nThis study is a prospective one armed uncontrolled intervention pilot study investigating 4 weeks of nHFT at home in 10 patients with CHF and CSA.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2018-12-17"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2018-10-18"
+  },
+  "content_hash": "sha256:259099bb906be1b4b924160ee131c3d4423ff2f769dbcf6e1590a9812f954071"
+}

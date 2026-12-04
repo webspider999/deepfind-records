@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000023281",
+  "url": "https://deepfind.com/r/DF000000023281",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"FibroFix Cartilage P Knee Implant Study\" (2 enrolled), measuring Change in Knee injury and Osteoarthritis Outcome score, was terminated; reason given: \"Safety issues\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"FibroFix Cartilage P Knee Implant Study\", FibroFix Cartilage P Knee Implantation can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Osteoarthritis, Knee",
+    "sample_size": 2,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; single group; open label; primary purpose: treatment. Interventions: FibroFix Cartilage P Knee Implantation (device)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Safety issues\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Osteoarthritis, Knee",
+    "FibroFix Cartilage P Knee Implantation"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Osteoarthritis, Knee",
+      "id": "MeSH:D020370"
+    },
+    {
+      "type": "other",
+      "name": "FibroFix Cartilage P Knee Implantation",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05560490"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05560490",
+    "url": "https://clinicaltrials.gov/study/NCT05560490",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Safety issues",
+      "briefTitle": "FibroFix Cartilage P Knee Implant Study",
+      "officialTitle": "Safety and Performance of FibroFix™ Cartilage P Implant and Drill Set for Articular Cartilage Repair Within the Knee Joint",
+      "briefSummary": "This is a multi-center first-in-human prospective clinical investigation to evaluate the safety and performance of the FibroFix™ Cartilage P Implant and Drill Set. The Implant is a medical device designed by Orthox Ltd. to repair a damaged area of cartilage within the knee joint.\n\nThe aim is to 75 participants over two Stages:\n\nIn STAGE I, up to a total of 6 subjects will be recruited and safety assessed after 6 months of follow-up.\n\nIn Stage II an additional 69 subjects. The subjects will be followed up for 2 years with MRI imaging, then a further 8 years with patient outcome questionnaires.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 2,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2023-07-24"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2023-07-07"
+  },
+  "content_hash": "sha256:8f00dec58588cd17fe5b99a40c455e01d0467e2ea635a2cba446f83afd382868"
+}

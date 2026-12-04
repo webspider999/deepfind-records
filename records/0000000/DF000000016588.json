@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000016588",
+  "url": "https://deepfind.com/r/DF000000016588",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Tolerability and Analgesic Efficacy of Loxapine in Patients With Refractory, Chemotherapy-induced Neuropathic Pain\" (4 enrolled), was terminated; reason given: \"Intolerable high amount of adverse events\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Tolerability and Analgesic Efficacy of Loxapine in Patients With Refractory, Chemotherapy-induced Neuropathic Pain\", Loxapine can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Neuropathic Pain",
+    "sample_size": 4,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Loxapine (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Intolerable high amount of adverse events\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Neuropathic Pain",
+    "Loxapine"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Loxapine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02820519"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02820519",
+    "url": "https://clinicaltrials.gov/study/NCT02820519",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Intolerable high amount of adverse events",
+      "briefTitle": "Tolerability and Analgesic Efficacy of Loxapine in Patients With Refractory, Chemotherapy-induced Neuropathic Pain",
+      "officialTitle": "Tolerability and Analgesic Efficacy of Loxapine in Patients With Refractory, Chemotherapy-induced Neuropathic Pain",
+      "briefSummary": "Loxapine is an antipsychotic drug approved for the treatment of schizophrenia in several countries including the United States. In animal studies in mice, loxapine reduced neuropathic pain. Hence, in a proof-of-principle and dose-escalating study the tolerability and analgesic efficacy of loxapine will be evaluated in patients with neuropathic pain.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2022-07-01"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2017-05-04"
+  },
+  "content_hash": "sha256:a10df99d2e5bba0adf2abb5df56ce18750fba0aa93beea3d680f64e1a92a1705"
+}

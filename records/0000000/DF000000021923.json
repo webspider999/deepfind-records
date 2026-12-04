@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000021923",
+  "url": "https://deepfind.com/r/DF000000021923",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"COVID-FIS: Pilot in COVID-19 (SARS-CoV-2) of Fisetin in Older Adults in Nursing Homes\" (20 enrolled), measuring Change in COVID-19 Severity, was terminated; reason given: \"…be stopped due to futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"COVID-FIS: Pilot in COVID-19 (SARS-CoV-2) of Fisetin in Older Adults in Nursing Homes\", Fisetin meets this trial's primary outcome: Change in COVID-19 Severity.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Covid19; SARS-CoV Infection",
+    "sample_size": 20,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Fisetin (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The DSMB and NIA determined the study should be stopped due to futility.\". Results posted on ClinicalTrials.gov: yes."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Covid19",
+    "SARS-CoV Infection",
+    "Fisetin"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "COVID-19",
+      "id": "MeSH:D000086382"
+    },
+    {
+      "type": "drug",
+      "name": "Fisetin",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04537299"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04537299",
+    "url": "https://clinicaltrials.gov/study/NCT04537299",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The DSMB and NIA determined the study should be stopped due to futility.",
+      "briefTitle": "COVID-FIS: Pilot in COVID-19 (SARS-CoV-2) of Fisetin in Older Adults in Nursing Homes",
+      "officialTitle": "COVID-FIS: A Phase 2 Placebo-Controlled Pilot Study in COVID-19 of Fisetin to Alleviate Dysfunction and Excessive Inflammatory Response in Older Adults in Nursing Homes",
+      "briefSummary": "The purpose of this study is to test whether Fisetin, a senolytic drug, can assist in preventing an increase in the disease's progression and alleviate complications of coronavirus due to an excessive inflammatory reaction.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-08-26"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2024-11-30"
+  },
+  "content_hash": "sha256:3f44a885bc9a7e78130136d71245366144468fd141cfe19dd041e9078874a3e3"
+}

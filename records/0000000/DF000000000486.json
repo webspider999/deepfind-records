@@ -1,0 +1,86 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000000486",
+  "url": "https://deepfind.com/r/DF000000000486",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Safety and Antiviral Study of ACH126, 433 (b-L-Fd4C) in Adults With Lamivudine-resistant Chronic Hepatitis B\", was terminated; reason given: \"Safety concerns\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Safety and Antiviral Study of ACH126, 433 (b-L-Fd4C) in Adults With Lamivudine-resistant Chronic Hepatitis B\", \"ACH126, 433\" can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Chronic Hepatitis B (planned enrolment 85, an estimate; not the number actually enrolled)"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: ACH126, 433 (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Safety concerns\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Chronic Hepatitis B",
+    "ACH126, 433"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Hepatitis B, Chronic",
+      "id": "MeSH:D019694"
+    },
+    {
+      "type": "drug",
+      "name": "ACH126, 433",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00040144"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00040144",
+    "url": "https://clinicaltrials.gov/study/NCT00040144",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Safety concerns",
+      "briefTitle": "Safety and Antiviral Study of ACH126, 433 (b-L-Fd4C) in Adults With Lamivudine-resistant Chronic Hepatitis B",
+      "officialTitle": "A Double-blind, Randomized, Placebo-controlled Trial to Evaluate the Safety and Efficacy of 12 Weeks Oral Treatment With ACH126, 433 (b-L-Fd4C) in Adults With Lamivudine-resistant Chronic Hepatitis B",
+      "briefSummary": "The purpose of this study was to determine the safety and antiviral hepatitis B virus (HBV) activity of ACH126, 433 in the treatment of adults with lamivudine-resistant chronic hepatitis B.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 85
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2021-02-18"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2003-05"
+  },
+  "content_hash": "sha256:70daf49bc06e8be8e1f98f98fdd34c09b1813ac18ff79b728074427bc95d1f66"
+}

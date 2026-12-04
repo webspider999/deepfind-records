@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000022602",
+  "url": "https://deepfind.com/r/DF000000022602",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"A Study of Danicopan in Participants With Geographic Atrophy Secondary to Age-Related Macular Degeneration\", measuring Rate of Change From Baseline to Week 52 in…, was terminated; reason given: \"Lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Study of Danicopan in Participants With Geographic Atrophy Secondary to Age-Related Macular Degeneration\", Danicopan meets this trial's primary outcome: Rate of Change From Baseline to Week 52 in the Square Root (Sqrt) of Total Geographic Atrophy (GA) Lesion Area in the Study Eye as Measured by Fundus Autofluorescence (FAF).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Geographic Atrophy",
+    "sample_size": 365,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Danicopan (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Rate of Change From Baseline to Week 52 in the Square Root (Sqrt) of Total Geographic Atrophy (GA) Lesion Area in the…\"; least-squares mean; mm/year): Danicopan 100 mg BID (n=65): 0.465; Danicopan 200 mg BID (n=62): 0.391; Danicopan 400 mg QD (n=70): 0.443; Placebo (n=66): 0.406."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Geographic Atrophy",
+    "Danicopan"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Geographic Atrophy",
+      "id": "MeSH:D057092"
+    },
+    {
+      "type": "drug",
+      "name": "Danicopan",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05019521"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05019521",
+    "url": "https://clinicaltrials.gov/study/NCT05019521",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy.",
+      "briefTitle": "A Study of Danicopan in Participants With Geographic Atrophy Secondary to Age-Related Macular Degeneration",
+      "officialTitle": "A Phase 2, Double-Masked, Placebo-Controlled, Dose Range Finding Study of Danicopan (ALXN2040) in Patients With Geographic Atrophy (GA) Secondary to Age-Related Macular Degeneration (AMD)",
+      "briefSummary": "This is a dose finding study designed to evaluate the efficacy, safety, and pharmacokinetics of danicopan in participants with GA secondary to AMD. The study consists of a Screening Period of up to 6 weeks, a 104-week masked Treatment Period, followed by a 30-day Follow-up after the last dose. This study will have 4 treatments arms: 100 milligrams (mg) twice daily (bid), 200 mg bid, 400 mg once daily (qd), and matching placebo.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 365,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-09-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2025-01-21"
+  },
+  "content_hash": "sha256:0fc4127dbb8e0c7b6fc1a8036c4b4c3dc3c853376110130eb44d766186cfdbf1"
+}

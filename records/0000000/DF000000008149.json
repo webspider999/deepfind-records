@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000008149",
+  "url": "https://deepfind.com/r/DF000000008149",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Neoadjuvant Cisplatin, Gemcitabine, Sunitinib Malate + Radical Cystectomy for TCC\" (9 enrolled), measuring Pathological Complete Response (pCR) Rate, was terminated; reason given: \"Patient Toxicities\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Neoadjuvant Cisplatin, Gemcitabine, Sunitinib Malate + Radical Cystectomy for TCC\", Cisplatin, Gemcitabine and Sunitinib Malate (and 1 more intervention) can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Transitional Cell Carcinoma of the Bladder",
+    "sample_size": 9,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Gemcitabine (drug); Cisplatin (drug); Sunitinib Malate (drug); Radical Cystectomy (procedure)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Patient Toxicities\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Pathological Complete Response (pCR) Rate.\"; number; particpants with pCR): CGS + Radical Cystectomy (n=8): 2."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Transitional Cell Carcinoma of the Bladder",
+    "Cisplatin",
+    "Gemcitabine",
+    "Sunitinib Malate",
+    "Radical Cystectomy"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Gemcitabine",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Cisplatin",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Sunitinib Malate",
+      "id": null
+    },
+    {
+      "type": "method",
+      "name": "Radical Cystectomy",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00859339"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00859339",
+    "url": "https://clinicaltrials.gov/study/NCT00859339",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Patient Toxicities",
+      "briefTitle": "Neoadjuvant Cisplatin, Gemcitabine, Sunitinib Malate + Radical Cystectomy for TCC",
+      "officialTitle": "A Phase II Trial of Neoadjuvant Cisplatin, Gemcitabine and Sunitinib Malate Followed by Radical Cystectomy for Transitional Cell Carcinoma (TCC) of the Bladder: Hoosier Oncology Group GU07-123",
+      "briefSummary": "This trial will investigate the activity of sunitinib combined with cisplatin and gemcitabine followed by radical cystectomy in patients with Transitional Cell Carcinoma (TCC) of the Bladder.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 9,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2016-04-14"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2011-04"
+  },
+  "content_hash": "sha256:30ac36677f3dc76cca065d25fb752143fca2d84dbe3f10f140ac97a970237575"
+}

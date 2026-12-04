@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000013581",
+  "url": "https://deepfind.com/r/DF000000013581",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Phase I Trial of Brentuximab Vedotin for Refractory Chronic Graft-vs.-Host Disease (GVHD)\" (19 enrolled), measuring only safety, was terminated; reason given: \"Toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Phase I Trial of Brentuximab Vedotin for Refractory Chronic Graft-vs.-Host Disease (GVHD)\", Brentuximab Vedotin can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Graft-vs-Host Disease; GVHD",
+    "sample_size": 19,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Brentuximab Vedotin (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Toxicity\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Graft-vs-Host Disease",
+    "GVHD",
+    "Brentuximab Vedotin"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Graft vs Host Disease",
+      "id": "MeSH:D006086"
+    },
+    {
+      "type": "drug",
+      "name": "Brentuximab Vedotin",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01940796"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01940796",
+    "url": "https://clinicaltrials.gov/study/NCT01940796",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Toxicity",
+      "briefTitle": "Phase I Trial of Brentuximab Vedotin for Refractory Chronic Graft-vs.-Host Disease (GVHD)",
+      "officialTitle": "Phase I Trial of Brentuximab Vedotin for Refractory Chronic Graft-vs.-Host Disease (GVHD)",
+      "briefSummary": "This research study is trying to determine the safest dose of Brentuximab Vedotin that can be given to patients with chronic GVHD and see if chronic GVHD improves.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 19,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2018-07-26"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2016-12"
+  },
+  "content_hash": "sha256:866585a3f801738fbd9ec07e39e7d266839ec08ba64102aac76ba495b6fc775f"
+}

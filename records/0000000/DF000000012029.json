@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000012029",
+  "url": "https://deepfind.com/r/DF000000012029",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"20101299: Study to Evaluate the Effect of AMG 747 on Schizophrenia Negative Symptoms\", measuring Change from baseline to week 12 in negative symptoms, was terminated; reason given: \"Toxic Epidermal Necrolysis\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"20101299: Study to Evaluate the Effect of AMG 747 on Schizophrenia Negative Symptoms\", AMG 747 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Schizophrenia",
+    "sample_size": 121,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: AMG 747 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Toxic Epidermal Necrolysis\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Schizophrenia",
+    "AMG 747"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Schizophrenia",
+      "id": "MeSH:D012559"
+    },
+    {
+      "type": "drug",
+      "name": "AMG 747",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01568216"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01568216",
+    "url": "https://clinicaltrials.gov/study/NCT01568216",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Toxic Epidermal Necrolysis",
+      "briefTitle": "20101299: Study to Evaluate the Effect of AMG 747 on Schizophrenia Negative Symptoms",
+      "officialTitle": "\"A Phase 2, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Effect of Add-on AMG 747 on Schizophrenia Negative Symptoms\"",
+      "briefSummary": "The purpose of this study is to evaluate the effect of AMG 747 on negative symptoms of schizophrenia in patients who are stable on current antipsychotic treatment. After a run-in period on their current antipsychotic treatment, patients will be randomized to one of the four treatment arms as add-on therapy for a treatment duration of up to 3 months.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 121,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2015-07-30"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2013-06"
+  },
+  "content_hash": "sha256:ae0578438df84a1f0dddb785f47875af074d844240e1126b4a747f51eed73c50"
+}

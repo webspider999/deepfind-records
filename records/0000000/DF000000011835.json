@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000011835",
+  "url": "https://deepfind.com/r/DF000000011835",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Comparison of Fasiglifam (TAK-875) to Placebo and Sitagliptin in Combination With Metformin in Participants With Type 2 Diabetes\", was terminated; reason given: \"Due to concerns about potential liver safety (See Detailed)…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Comparison of Fasiglifam (TAK-875) to Placebo and Sitagliptin in Combination With Metformin in Participants With Type 2 Diabetes\", Fasiglifam (TAK-875) can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Glycemic Control",
+    "sample_size": 916,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Fasiglifam (TAK-875) (drug); Sitagliptin (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Due to concerns about potential liver safety (See Detailed Description)\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Change From Baseline in Glycosylated Hemoglobin (HbA1c)\"; least-squares mean; Percent): Placebo (n=67): -0.19; Sitagliptin 100 mg (n=145): -1.07; Fasiglifam 25 mg (n=144): -0.75; Fasiglifam 50 mg (n=138): -1.01."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Glycemic Control",
+    "Fasiglifam (TAK-875)"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Fasiglifam (TAK-875)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01549964"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01549964",
+    "url": "https://clinicaltrials.gov/study/NCT01549964",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Due to concerns about potential liver safety (See Detailed Description)",
+      "briefTitle": "Comparison of Fasiglifam (TAK-875) to Placebo and Sitagliptin in Combination With Metformin in Participants With Type 2 Diabetes",
+      "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo- and Active-Controlled, Phase 3 Study to Evaluate the Efficacy and Safety of TAK-875 25 mg and 50 mg Compared to Placebo and Sitagliptin 100 mg When Used in Combination With Metformin in Subjects With Type 2 Diabetes",
+      "briefSummary": "The purpose of this study is to evaluate the efficacy of 2 doses of TAK-875 (25 mg and 50 mg), once daily (QD), plus metformin compared to placebo plus metformin and sitagliptin plus metformin on lowering blood sugar.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 916,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2016-06-02"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-03"
+  },
+  "content_hash": "sha256:825b5f2e6d7f7db12b15cd649e5f166e2287f51d7e1c4f8846728ed8ce40cc9a"
+}

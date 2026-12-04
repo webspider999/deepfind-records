@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000005821",
+  "url": "https://deepfind.com/r/DF000000005821",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2/3 trial, \"The Efficacy and Safety of Atacicept in Combination With Mycophenolate Mofetil Used to Treat Lupus Nephritis\", was terminated; reason given: \"The study was terminated due to unanticipated safety issues\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"The Efficacy and Safety of Atacicept in Combination With Mycophenolate Mofetil Used to Treat Lupus Nephritis\", Atacicept added to Mycophenolate mofetil and Corticosteroids can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Lupus Nephritis",
+    "sample_size": 6,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2/3 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Atacicept (drug); Mycophenolate mofetil (drug); Placebo (drug); Corticosteroids (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was terminated due to unanticipated safety issues\". Results posted on ClinicalTrials.gov: yes, with no participants analysed for the first primary outcome."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Lupus Nephritis",
+    "Atacicept"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Lupus Nephritis",
+      "id": "MeSH:D008181"
+    },
+    {
+      "type": "condition",
+      "name": "Nephritis",
+      "id": "MeSH:D009393"
+    },
+    {
+      "type": "drug",
+      "name": "Atacicept",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00573157"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00573157",
+    "url": "https://clinicaltrials.gov/study/NCT00573157",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was terminated due to unanticipated safety issues",
+      "briefTitle": "The Efficacy and Safety of Atacicept in Combination With Mycophenolate Mofetil Used to Treat Lupus Nephritis",
+      "officialTitle": "A Phase 2/3, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Safety and Efficacy of Atacicept in Subjects With Lupus Nephritis in Combination With Mycophenolate Mofetil Therapy.",
+      "briefSummary": "The purpose of this study is to learn whether atacicept treatment leads to improvement in kidney function in subjects with active lupus nephritis in combination with mycophenolate mofetil (MMF) and corticosteroids. The study was sponsored by Merck Serono International; operational oversight was provided by ZymoGenetics.",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2016-03-23"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2009-04"
+  },
+  "content_hash": "sha256:5d21e549ba852fba011969d72442527b3a05f3eb5324dd136d114e7a516ae2e0"
+}

@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000013872",
+  "url": "https://deepfind.com/r/DF000000013872",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1/2 trial, \"Study of Aflibercept as Maintenance Therapy Following Induction With Aflibercept in Combination With XELOX, as First-Line Treatment for Metastatic…\", was terminated; reason given: \"…halted due to safety reasons\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Study of Aflibercept as Maintenance Therapy Following Induction With Aflibercept in Combination With XELOX, as First-Line Treatment for Metastatic Colorectal Cancer Patient\", Aflibercept AVE0005, Oxaliplatin and Capecitabine can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Colorectal Cancer Metastatic",
+    "sample_size": 4,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1/2 interventional study; single group; open label; primary purpose: treatment. Interventions: Aflibercept AVE0005 (drug); Oxaliplatin (drug); Capecitabine (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study enrollment was prematurely halted due to safety reasons.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Part 1: Number of Participants With Dose Limiting Toxicities (DLTs)\"; number; Participants): Aflibercept + XELOX (Oxaliplatin and Capecitabine) (n=4): 1."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Colorectal Cancer Metastatic",
+    "Aflibercept AVE0005",
+    "Oxaliplatin",
+    "Capecitabine"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Aflibercept AVE0005",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Oxaliplatin",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Capecitabine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01955629"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01955629",
+    "url": "https://clinicaltrials.gov/study/NCT01955629",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study enrollment was prematurely halted due to safety reasons.",
+      "briefTitle": "Study of Aflibercept as Maintenance Therapy Following Induction With Aflibercept in Combination With XELOX, as First-Line Treatment for Metastatic Colorectal Cancer Patient",
+      "officialTitle": "A Single-Arm, Open Label Study of Aflibercept as Maintenance Therapy Following Induction With Aflibercept in Combination With XELOX, as First-Line Treatment for Metastatic Colorectal Cancer Patient",
+      "briefSummary": "Primary Objectives:\n\nStudy Part 1: To determine the recommended dose for the aflibercept, oxaliplatin and capecitabine (XELOX) combination to be used in the Part 2 of the study.\n\nStudy Part 2: To assess the percentage of participants without progression of the disease at 6 months after the start of maintenance therapy with aflibercept single-agent, following the first-line induction therapy with XELOX and aflibercept combination in participants with previously untreated metastatic colorectal cancer.\n\nSecondary Objective:\n\nStudy Part 2: Include the evaluation of progression free survival, overall survival, response to treatment, the overall safety (during induction and maintenance therapy) and the assessment of aflibercept pharmacodynamics and biomarkers parameters.",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2016-04-18"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2015-03"
+  },
+  "content_hash": "sha256:f09b553a09b4f1e4a3e1d8add60e3466264cc65c6c81b0e93f3c5e2f543d0fde"
+}

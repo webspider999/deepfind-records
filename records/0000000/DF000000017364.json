@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000017364",
+  "url": "https://deepfind.com/r/DF000000017364",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Durvalumab in Combination With Docetaxel, Cisplatin and 5-FU for Locally Advanced Head and Neck Squamous Cell Carcinoma\", was terminated; reason given: \"Toxicities due to the treatment, stop of enrollment\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Durvalumab in Combination With Docetaxel, Cisplatin and 5-FU for Locally Advanced Head and Neck Squamous Cell Carcinoma\", Durvalumab, Docetaxel and Cisplatin (and 1 more intervention) can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Head and Neck Cancers",
+    "sample_size": 14,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Durvalumab (drug); Docetaxel (drug); Cisplatin (drug); 5 Fluorouracil (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Toxicities due to the treatment, stop of enrollment\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Head and Neck Cancers",
+    "Durvalumab",
+    "Docetaxel",
+    "Cisplatin",
+    "5 Fluorouracil"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Head and Neck Neoplasms",
+      "id": "MeSH:D006258"
+    },
+    {
+      "type": "drug",
+      "name": "Durvalumab",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Docetaxel",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Cisplatin",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "5 Fluorouracil",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02997332"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02997332",
+    "url": "https://clinicaltrials.gov/study/NCT02997332",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Toxicities due to the treatment, stop of enrollment",
+      "briefTitle": "Durvalumab in Combination With Docetaxel, Cisplatin and 5-FU for Locally Advanced Head and Neck Squamous Cell Carcinoma",
+      "officialTitle": "Phase I Trial Evaluating the Safety of Durvalumab in Combination With Docetaxel, Cisplatin and 5-FU in Induction for Locally Advanced Head and Neck Squamous Cell Carcinoma",
+      "briefSummary": "The prognosis of patients with locally advanced SCCHN is poor. Results of recent randomized trials evaluating induction chemotherapy by docetaxel, cisplatin, 5 fluorouracil are conflicting, and benefit on overall survival is uncertain. Improve efficacy of induction chemotherapy is important without increase toxicities. Durvalumab is a promising agent in SSCHN. The safety of combination of docetaxel, cisplatin, 5 fluorouracil with durvalumab is unknown.\n\nThe aim of the study is to evaluate the feasibility and the safety of the association of DCF (standard regimen for induction in SSCCHN) and durvalumab. The safety profile of DCF and durvalumab are different, so the expected toxicities should not be additive. The addition of durvalumab to DCF could improve the efficacy of induction chemotherapy and the prognostic of patients with SSCCHN.\n\nConcerning the translational research, the aim will be to explore the relationships between immune capacity, specificity, activation state and clinical outcome to help elucidate the determinants of response to immunotherapy.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 14,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-03-23"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2022-12-01"
+  },
+  "content_hash": "sha256:ebfe8be4261759da521a2f739f9192285c3ed029fcc63e6906d92ac291fc493b"
+}

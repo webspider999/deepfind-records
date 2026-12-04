@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000009216",
+  "url": "https://deepfind.com/r/DF000000009216",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Desensitization With Belimumab in Sensitized Patients Awaiting Kidney Transplant\", measuring Effectiveness of Belimumab to Normalize…, was terminated; reason given: \"has not demonstrated efficacy in primary goal\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Desensitization With Belimumab in Sensitized Patients Awaiting Kidney Transplant\", Belimumab meets this trial's primary outcome: Effectiveness of Belimumab to Normalize Allo-antibody Levels in Sensitized Patients Awaiting Kidney Transplantation (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Desensitization",
+    "sample_size": 8,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Belimumab (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"has not demonstrated efficacy in primary goal\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Effectiveness of Belimumab to Normalize Allo-antibody Levels in Sensitized Patients Awaiting Kidney Transplantation.\"; number of participants; Participants; 2 rows): Belimumab (n=8): \"Patients not experiencing a decrease…\" 8, \"Patients experiencing a decrease in…\" 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Desensitization",
+    "Belimumab"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Belimumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01025193"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01025193",
+    "url": "https://clinicaltrials.gov/study/NCT01025193",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "has not demonstrated efficacy in primary goal",
+      "briefTitle": "Desensitization With Belimumab in Sensitized Patients Awaiting Kidney Transplant",
+      "officialTitle": "One Year Exploratory Study to Evaluate the Efficacy and Safety of Belimumab for Normalization of Alloantibody Levels in Sensitized Patients Awaiting Kidney Transplantation",
+      "briefSummary": "If subjects are listed for kidney transplant and are considered sensitized, this means they have a high amount of antibodies in their blood that could react to a kidney transplant offered for them. Antibodies are protein substances made by the body that fight anything that the body considers as a threat to it, such as infection or a kidney transplant. Sensitization may be due to prior transplants, pregnancy, or blood transfusions. Being sensitized can increase the subject's kidney transplant waiting time as it is more difficult to find a suitable kidney transplant for them that their antibodies will not react to. The purpose of this research study is to see if giving the investigational drug belimumab up to one year pre-transplant can de-sensitize the subjects, or decrease the amount of antibodies in their blood. This may help make the subjects eligible to receive a kidney transplant more quickly. If after receiving belimumab, the subjects are compatible with a donor kidney offered and are medically suitable for transplant at that time, a kidney transplant will be performed.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 8,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-06-12"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2011-11"
+  },
+  "content_hash": "sha256:b49aeb55d6528a4a9a8072328028266151247b680e850417d3cf9a9780812454"
+}

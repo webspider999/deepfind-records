@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000006015",
+  "url": "https://deepfind.com/r/DF000000006015",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Effect of Rimonabant on Weight Gain and Body Composition in Adults With Prader Willi Syndrome\", measuring Body Weight and Body fat mass, was terminated; reason given: \"Drug side effects leading to premature stop\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Effect of Rimonabant on Weight Gain and Body Composition in Adults With Prader Willi Syndrome\", rimonabant can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Prader-willi Syndrome",
+    "sample_size": 10,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: rimonabant (drug); placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Drug side effects leading to premature stop\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Prader-willi Syndrome",
+    "rimonabant"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Prader-Willi Syndrome",
+      "id": "MeSH:D011218"
+    },
+    {
+      "type": "condition",
+      "name": "Body Weight",
+      "id": "MeSH:D001835"
+    },
+    {
+      "type": "drug",
+      "name": "rimonabant",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00603109"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00603109",
+    "url": "https://clinicaltrials.gov/study/NCT00603109",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Drug side effects leading to premature stop",
+      "briefTitle": "Effect of Rimonabant on Weight Gain and Body Composition in Adults With Prader Willi Syndrome",
+      "officialTitle": "Effect of Rimonabant, a Cannabinoid Receptor 1 Antagonist on Weight Gain and Body Composition in Adults With Prader Willi Syndrome.",
+      "briefSummary": "The purpose of this study is to evaluate the effect of rimonabant, a cannabinoid receptor-1 blocking drug, on the appetite, body weight, body fat and growth hormone level of subjects with Prader-Willi Syndrome (PWS). This will be a double blind placebo controlled clinical trial involving a total of 18 young adults aged 18 to 35 years with PWS. Patients will be divided in to the two groups of control and intervention, and treated with either placebo (inactive drug), or rimonabant 20 mg once a day for a total duration of 6 months. Body weight, fat distribution, objective and subjective assessment of the hunger, fasting blood sample for measurement of ghrelin and leptin (two hormones regulating appetite), serum lipids , IGF-1(growth hormone related protein), insulin and glucose concentrations will be measured upon enrollment, at 3 months, and at the end of the study. The proportion of body fat to muscle will be determined using a radiological technique, whole body dual-energy x-ray absorptiometry (DEXA) scan, and also by measurement of skin fold thickness, waist and hip circumference at the enrollment prior to the intervention, and at the end of the study.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 10,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2023-03-20",
+      "resultReferencePmids": [
+        "20965292"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2009-01"
+  },
+  "content_hash": "sha256:30f6ce8729ec9b406a33393f6be728e8d78d89254ac845dcceccf2837c854a8e"
+}

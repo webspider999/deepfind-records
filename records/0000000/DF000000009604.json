@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000009604",
+  "url": "https://deepfind.com/r/DF000000009604",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Feasibility Study of Laser Treatment of the Crystalline Lens to Correct Presbyopia\", measuring Increased objective amplitude of accommodation, was terminated; reason given: \"No improvement in near vision was detected\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Feasibility Study of Laser Treatment of the Crystalline Lens to Correct Presbyopia\", LensAR Laser System meets this trial's primary outcome: Increased objective amplitude of accommodation.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Presbyopia; Cataract",
+    "sample_size": 80,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: LensAR Laser System (device)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"No improvement in near vision was detected\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Presbyopia",
+    "Cataract",
+    "LensAR Laser System"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Presbyopia",
+      "id": "MeSH:D011305"
+    },
+    {
+      "type": "condition",
+      "name": "Cataract",
+      "id": "MeSH:D002386"
+    },
+    {
+      "type": "other",
+      "name": "LensAR Laser System",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01062412"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01062412",
+    "url": "https://clinicaltrials.gov/study/NCT01062412",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "No improvement in near vision was detected",
+      "briefTitle": "Feasibility Study of Laser Treatment of the Crystalline Lens to Correct Presbyopia",
+      "officialTitle": "A Single Center, Prospective Clinical Trial to Evaluate the Feasibility of Laser Treatment of the Crystalline Lens to Correct Presbyopia: Philippines",
+      "briefSummary": "The study will evaluate whether the LensAR laser system can be used in the lens of the eye to increase the ability to read and/or see near objects",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 80,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2022-03-21"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2011-10-04"
+  },
+  "content_hash": "sha256:50c5eae898a43fedf5954b6584cb28223e21e7dbb57c494e3363b9a9c2cca06e"
+}

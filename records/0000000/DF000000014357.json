@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000014357",
+  "url": "https://deepfind.com/r/DF000000014357",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Safety and Tolerability of SOBI002 in Healthy Volunteers Following Single and Repeated Administration\", measuring only safety, was terminated; reason given: \"Transient adverse events observed\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Safety and Tolerability of SOBI002 in Healthy Volunteers Following Single and Repeated Administration\", SOBI002 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Healthy",
+    "sample_size": 24,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: SOBI002 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Transient adverse events observed\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Healthy",
+    "SOBI002"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "SOBI002",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02083666"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02083666",
+    "url": "https://clinicaltrials.gov/study/NCT02083666",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Transient adverse events observed",
+      "briefTitle": "Safety and Tolerability of SOBI002 in Healthy Volunteers Following Single and Repeated Administration",
+      "officialTitle": "Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of SOBI002 Following Subcutaneous and Intravenous Administration. A Double-blind, Placebo-controlled, Randomized Within Dose Cohort, Single and Repeated Dose-escalation Study in Healthy Volunteers",
+      "briefSummary": "The main purpose of this study is to assess the safety and tolerability of SOBI002 in healthy volunteers following single and repeated administration.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2015-07-28"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2015-02"
+  },
+  "content_hash": "sha256:264fe3b43f485f220ffdb83db41a32c23bc2abb0f82a90b48735702cc91d9801"
+}

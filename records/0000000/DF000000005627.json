@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000005627",
+  "url": "https://deepfind.com/r/DF000000005627",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"LBH589 and Gemcitabine in the Treatment of Solid Tumors\" (17 enrolled), measuring only safety, was terminated; reason given: \"Study terminated due to LBH589 toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"LBH589 and Gemcitabine in the Treatment of Solid Tumors\", \"LBH589, Gemcitabine\" can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Solid Tumors",
+    "sample_size": 17,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: LBH589, Gemcitabine (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study terminated due to LBH589 toxicity.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Solid Tumors",
+    "LBH589, Gemcitabine"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "LBH589, Gemcitabine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00550199"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00550199",
+    "url": "https://clinicaltrials.gov/study/NCT00550199",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study terminated due to LBH589 toxicity.",
+      "briefTitle": "LBH589 and Gemcitabine in the Treatment of Solid Tumors",
+      "officialTitle": "A Phase I Study of LBH589 in Combination With Gemcitabine in the Treatment of Solid Tumors",
+      "briefSummary": "This will be a single center phase I dose escalation trial. LBH589 will be administered orally twice weekly. Gemcitabine will be administered intravenously over 30 minutes on days 1, 8, and 15 every 28 days. Dose escalation will begin at Dose Level 1. Three patients will be enrolled at each dose level. If 1/3 patients experiences dose-limiting toxicity, the dose level will be expanded to 6 patients. If 2/6 patients experience dose-limiting toxicity at a specific dose level, then the previous dose level will be considered the recommended phase II dose. Dose escalation will continue until the maximum tolerated dose is determined or until all dose levels outlined in the protocol have been completed. A total of 10 patients will be treated at the dose that is recommended for further phase II evaluation to further assess the safety of the combination regimen. Toxicity assessments will be ongoing and disease assessments will be repeated every 2 treatment cycles. Patients will be allowed to continue on study until disease progression unless toxicity warrants drug discontinuation.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 17,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2013-08-19"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2010-02"
+  },
+  "content_hash": "sha256:1806ddc2f30b0554a482b786c352777263e061262999e851df07dcd299fd3a82"
+}

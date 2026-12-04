@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000003493",
+  "url": "https://deepfind.com/r/DF000000003493",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Antiviral Activity of ACH-0137171 in Participants With Chronic Hepatitis C Infection\", was terminated; reason given: \"Nephrotoxicity\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Antiviral Activity of ACH-0137171 in Participants With Chronic Hepatitis C Infection\", ACH-0137171 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: HCV Infection (planned enrolment 30, an estimate; not the number actually enrolled)"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; single group; double-blind; primary purpose: treatment. Interventions: ACH-0137171 (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Nephrotoxicity\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "HCV Infection",
+    "ACH-0137171"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Hepatitis C",
+      "id": "MeSH:D006526"
+    },
+    {
+      "type": "condition",
+      "name": "Hepatitis",
+      "id": "MeSH:D006505"
+    },
+    {
+      "type": "drug",
+      "name": "ACH-0137171",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00401947"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00401947",
+    "url": "https://clinicaltrials.gov/study/NCT00401947",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Nephrotoxicity",
+      "briefTitle": "A Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Antiviral Activity of ACH-0137171 in Participants With Chronic Hepatitis C Infection",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Dose-Escalation Study to Investigate the Safety, Tolerability, Pharmacokinetics and Antiviral Activity of Multiple Doses of ACH-0137171 in Subjects With Chronic Hepatitis C Infection",
+      "briefSummary": "The purpose of this study was to investigate the safety, tolerability, pharmacokinetics (PK), and antiviral activity of multiple doses of ACH-0137171 in participants with chronic hepatitis C virus (HCV) infection.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ESTIMATED"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2022-09-15"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2007-03-31"
+  },
+  "content_hash": "sha256:02bfcc0ef880ff02ea02bef3c7f3fc0e17df9e06b1f90ea88d8c32bcd41ed894"
+}

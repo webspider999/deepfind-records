@@ -1,0 +1,109 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000007470",
+  "url": "https://deepfind.com/r/DF000000007470",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Efficacy and Safety of TAK-559 Combined With Glyburide in Treating Subjects With Type 2 Diabetes Mellitus\", measuring Change from Baseline in Glycosylated…, was terminated; reason given: \"Potential hepatic safety signal\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Efficacy and Safety of TAK-559 Combined With Glyburide in Treating Subjects With Type 2 Diabetes Mellitus\", TAK-559 added to glyburide can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Diabetes Mellitus",
+    "sample_size": 447,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: TAK-559 and glyburide (drug); TAK-559 and glyburide (drug); Glyburide (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Potential hepatic safety signal\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Diabetes Mellitus",
+    "TAK-559"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus",
+      "id": "MeSH:D003920"
+    },
+    {
+      "type": "condition",
+      "name": "Glucose Metabolism Disorders",
+      "id": "MeSH:D044882"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Type 2",
+      "id": "MeSH:D003924"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Lipoatrophic",
+      "id": "MeSH:D003923"
+    },
+    {
+      "type": "condition",
+      "name": "Dyslipidemias",
+      "id": "MeSH:D050171"
+    },
+    {
+      "type": "drug",
+      "name": "TAK-559",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00759720"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00759720",
+    "url": "https://clinicaltrials.gov/study/NCT00759720",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Potential hepatic safety signal",
+      "briefTitle": "Efficacy and Safety of TAK-559 Combined With Glyburide in Treating Subjects With Type 2 Diabetes Mellitus.",
+      "officialTitle": "A Multicenter, Double-Blind, Randomized, Placebo-Controlled, Parallel Study of the Safety and Efficacy of a Combination of TAK-559 and Glyburide Compared to Placebo and Glyburide in the Treatment of Patients With Type 2 Diabetes Mellitus",
+      "briefSummary": "The purpose of this study is to determine the safety and efficacy of TAK-559, once daily (QD), combined with glyburide in treating Type 2 Diabetes.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 447,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2012-02-02"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2004-12"
+  },
+  "content_hash": "sha256:333790e7f38f827abcc0a4e937c76f9d1f80908a979db2a969283db007cbb5d4"
+}

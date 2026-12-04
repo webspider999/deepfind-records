@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000006403",
+  "url": "https://deepfind.com/r/DF000000006403",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Memantine Therapy for Multiple Sclerosis\", measuring to assess the efficacy of Memantine in improving memory…, was terminated; reason given: \"Unexpected side-effects: reversible and mild to moderate neurological impairment\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Memantine Therapy for Multiple Sclerosis\", Memantine can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Multiple Sclerosis",
+    "sample_size": 20,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; crossover; double-blind; primary purpose: treatment. Interventions: Memantine (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Unexpected side-effects: reversible and mild to moderate neurological impairment\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Multiple Sclerosis",
+    "Memantine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Multiple Sclerosis",
+      "id": "MeSH:D009103"
+    },
+    {
+      "type": "drug",
+      "name": "Memantine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00638833"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00638833",
+    "url": "https://clinicaltrials.gov/study/NCT00638833",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Unexpected side-effects: reversible and mild to moderate neurological impairment",
+      "briefTitle": "Memantine Therapy for Multiple Sclerosis",
+      "officialTitle": "Pilot Clinical Trial With Memantine for Cognitive Deficits in Patients With Multiple Sclerosis",
+      "briefSummary": "To assess the efficacy of Memantine in improving the cognitive impairment in patients with Multiple Sclerosis (MS)",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2012-06-08"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2008-03"
+  },
+  "content_hash": "sha256:d51c23d38df73da404c7e8854cf446b1762ce5f9fb2326eeb4c2b196abe74c24"
+}

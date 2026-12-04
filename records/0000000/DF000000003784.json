@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000003784",
+  "url": "https://deepfind.com/r/DF000000003784",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Efficacy of SU 011248 in Head And Neck Carcinoma\" (54 enrolled), measuring Determine the efficacy of SU011248 alone, was terminated; reason given: \"Too frequent grade 3-4 toxicities\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Efficacy of SU 011248 in Head And Neck Carcinoma\", SU011248 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Recurrent Disease; Squamous Cell Head and Neck Carcinoma; Palliative Treatment",
+    "sample_size": 54,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: biopsies (other); SU011248 (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Too frequent grade 3-4 toxicities\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Recurrent Disease",
+    "Squamous Cell Head and Neck Carcinoma",
+    "Palliative Treatment",
+    "SU011248"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Recurrence",
+      "id": "MeSH:D012008"
+    },
+    {
+      "type": "condition",
+      "name": "Squamous Cell Carcinoma of Head and Neck",
+      "id": "MeSH:D000077195"
+    },
+    {
+      "type": "drug",
+      "name": "SU011248",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00408252"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00408252",
+    "url": "https://clinicaltrials.gov/study/NCT00408252",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Too frequent grade 3-4 toxicities",
+      "briefTitle": "Efficacy of SU 011248 in Head And Neck Carcinoma",
+      "officialTitle": "A Phase II Study Of Su011248 In Patients With Recurrent And/Or Metastatic Squamous Head And Neck Carcinoma.",
+      "briefSummary": "Preclinical studies as well as phase I and II trials have demonstrated that SU11248 has antitumor activity in renal cell carcinoma, breast cancer, neuroendocrine tumor and GIST. So at the light of these pre-clinical and clinical data, it seems interesting and promising to test SU011248 in these poor prognosis patients.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 54,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2019-09-19"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2011-12"
+  },
+  "content_hash": "sha256:c34d8f6335403c2617b13dc57e1b0d42e267903bc2c7c19bc89dce47878c58a0"
+}

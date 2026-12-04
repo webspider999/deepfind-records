@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000020856",
+  "url": "https://deepfind.com/r/DF000000020856",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Evaluating the Safety and Efficacy of Inarigivir in Non-cirrhotic, Hepatitis B e Antigen-negative Subjects Infected With HBV Virus and Receiving or…\" (64 enrolled), was terminated; reason given: \"Safety\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Evaluating the Safety and Efficacy of Inarigivir in Non-cirrhotic, Hepatitis B e Antigen-negative Subjects Infected With HBV Virus and Receiving or Stopping Treatment With a NUC Inhibitor\", Inarigivir soproxil with or without Nucleoside/nucleotide (NUC) analogue inhibitors can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Hepatitis B; HBV; Hepatitis B, Chronic",
+    "sample_size": 64,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: Inarigivir soproxil (drug); Nucleoside/nucleotide (NUC) analogue inhibitors (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Safety\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Hepatitis B",
+    "HBV",
+    "Hepatitis B, Chronic",
+    "Inarigivir soproxil",
+    "Nucleoside/nucleotide (NUC) analogue inhibitors"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Hepatitis B",
+      "id": "MeSH:D006509"
+    },
+    {
+      "type": "condition",
+      "name": "Hepatitis B, Chronic",
+      "id": "MeSH:D019694"
+    },
+    {
+      "type": "drug",
+      "name": "Inarigivir soproxil",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Nucleoside/nucleotide (NUC) analogue inhibitors",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04023721"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04023721",
+    "url": "https://clinicaltrials.gov/study/NCT04023721",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; the arms under test give the same treatments, one alone and the others with something added, and the registry does not say which is new, so the claim names them as \"with or without\"); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Safety",
+      "briefTitle": "Evaluating the Safety and Efficacy of Inarigivir in Non-cirrhotic, Hepatitis B e Antigen-negative Subjects Infected With HBV Virus and Receiving or Stopping Treatment With a NUC Inhibitor",
+      "officialTitle": "A Phase 2, Exploratory Study Evaluating the Safety and Antiviral Efficacy of Inarigivir Soproxil in Non-cirrhotic, Hepatitis B e Antigen-negative Subjects Infected With Chronic Hepatitis B Virus and Receiving or Stopping Treatment With a Nucleoside/Nucleotide Inhibitor",
+      "briefSummary": "An open-label, Phase 2, exploratory study to examine the safety and efficacy of inarigivir in non-cirrhotic, hepatitis B e antigen (HBeAg)-negative subjects with chronic HBV infection.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 64,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2020-07-22"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2020-07-16"
+  },
+  "content_hash": "sha256:54a94b2778d33155fe0ac10982cf768a8b78c268c718cc2e1a8e0899934854a6"
+}

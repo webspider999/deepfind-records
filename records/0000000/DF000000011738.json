@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000011738",
+  "url": "https://deepfind.com/r/DF000000011738",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Pharmacokinetic and Pharmacodynamic Study of Bardoxolone Methyl in Patients With Chronic Kidney Disease and Type 2 Diabetes\" (24 enrolled), was terminated; reason given: \"IDMC recommendation for safety concerns\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Pharmacokinetic and Pharmacodynamic Study of Bardoxolone Methyl in Patients With Chronic Kidney Disease and Type 2 Diabetes\", Bardoxolone Methyl can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Renal Insufficiency, Chronic; Diabetes Mellitus, Type 2",
+    "sample_size": 24,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Bardoxolone Methyl (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"IDMC recommendation for safety concerns\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Renal Insufficiency, Chronic",
+    "Diabetes Mellitus, Type 2",
+    "Bardoxolone Methyl"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Renal Insufficiency, Chronic",
+      "id": "MeSH:D051436"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Type 2",
+      "id": "MeSH:D003924"
+    },
+    {
+      "type": "drug",
+      "name": "Bardoxolone Methyl",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01549769"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01549769",
+    "url": "https://clinicaltrials.gov/study/NCT01549769",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "IDMC recommendation for safety concerns",
+      "briefTitle": "Pharmacokinetic and Pharmacodynamic Study of Bardoxolone Methyl in Patients With Chronic Kidney Disease and Type 2 Diabetes",
+      "officialTitle": "A Multiple-Dose, Open-Label Pharmakokinetic and Pharmacodynamic Study of Bardoxolone Methyl in Patients With Chronic Kidney Disease and Type 2 Diabetes",
+      "briefSummary": "This study is to evaluate the pharmacokinetics and pharmacodynamics of bardoxolone methyl in patients with chronic kidney disease and type 2 diabetes.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2025-05-29"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2013-10-31"
+  },
+  "content_hash": "sha256:9ea86add29c36377a1dcc8d9480e0d46b4219eadbb26d65027c80b679bad9925"
+}

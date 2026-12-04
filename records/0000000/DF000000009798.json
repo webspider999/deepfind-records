@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000009798",
+  "url": "https://deepfind.com/r/DF000000009798",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"A Phase I Study of TPI 287 - Temozolomide Combination in Melanoma\" (21 enrolled), measuring only safety, was terminated; reason given: \"Phase I/II study halted as Phase I, Low Response Rate\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Phase I Study of TPI 287 - Temozolomide Combination in Melanoma\", Temodar (Temozolomide) and TPI 287 shows a benefit (this trial's primary outcomes measure only safety).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Melanoma",
+    "sample_size": 21,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: TPI 287 (drug); Temodar (Temozolomide) (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Phase I/II study halted as Phase I, Low Response Rate\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Melanoma",
+    "Temodar (Temozolomide)",
+    "TPI 287"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Melanoma",
+      "id": "MeSH:D008545"
+    },
+    {
+      "type": "drug",
+      "name": "TPI 287",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Temodar (Temozolomide)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01067066"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01067066",
+    "url": "https://clinicaltrials.gov/study/NCT01067066",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Phase I/II study halted as Phase I, Low Response Rate",
+      "briefTitle": "A Phase I Study of TPI 287 - Temozolomide Combination in Melanoma",
+      "officialTitle": "A Phase I/II Open-Label Study TPI 287 in Combination With Temozolomide in Patients With Metastatic Melanoma",
+      "briefSummary": "The goal of the Phase I portion of this study is to find the highest tolerable dose of TPI 287 that can be given in combination with Temodar (temozolomide) to patients with metastatic melanoma.\n\nThe goal of the Phase II portion of this study is to learn if TPI 287, given in combination with temozolomide, can control metastatic melanoma. The safety of this combination will also be studied. NOTE: Study stopped before progressing to Phase II portion.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 21,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2017-07-21"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2016-07-06"
+  },
+  "content_hash": "sha256:75cdbf4aef424eebea58242ed2b243c6f89bd41c77f7e7aea37c9b6c196e6ff1"
+}

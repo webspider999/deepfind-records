@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000016006",
+  "url": "https://deepfind.com/r/DF000000016006",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Ibrutinib, Idarubicin and Cytarabine in Treating Patients With Relapsed or Refractory Acute Myeloid Leukemia\" (2 enrolled), measuring Induction Response Rate, was terminated; reason given: \"safety\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Ibrutinib, Idarubicin and Cytarabine in Treating Patients With Relapsed or Refractory Acute Myeloid Leukemia\", Ibrutinib, Idarubicin and Cytarabine can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Recurrent Adult Acute Myeloid Leukemia",
+    "sample_size": 2,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Cytarabine (drug); Ibrutinib (drug); Idarubicin (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"safety\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Recurrent Adult Acute Myeloid Leukemia",
+    "Ibrutinib",
+    "Idarubicin",
+    "Cytarabine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Leukemia, Myeloid, Acute",
+      "id": "MeSH:D015470"
+    },
+    {
+      "type": "drug",
+      "name": "Cytarabine",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Ibrutinib",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Idarubicin",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02635074"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02635074",
+    "url": "https://clinicaltrials.gov/study/NCT02635074",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "safety",
+      "briefTitle": "Ibrutinib, Idarubicin and Cytarabine in Treating Patients With Relapsed or Refractory Acute Myeloid Leukemia",
+      "officialTitle": "A Phase I Dose Escalation Study of Ibrutinib With Idarubicin/Cytarabine for Relapsed/Refractory Acute Myeloid Leukemia",
+      "briefSummary": "This phase I trial studies the side effects and best dose of ibrutinib when given together with idarubicin and cytarabine in treating patients with acute myeloid leukemia that has returned after a period of improvement or has not responded to previous treatment. Ibrutinib may stop the growth of cancer cells by blocking some of the enzymes needed for cell growth. Drugs used in chemotherapy, such as idarubicin and cytarabine, work in different ways to stop the growth of tumor cells, either by killing the cells, by stopping them from dividing, or by stopping them from spreading. Giving ibrutinib together with idarubicin and cytarabine may kill more cancer cells.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 2,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2018-05-14"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2017-11-10"
+  },
+  "content_hash": "sha256:05db2dc41b726a2faf6368314c46ec03fe30cdf934152ab77f4e956a9071a9c3"
+}

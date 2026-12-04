@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000012417",
+  "url": "https://deepfind.com/r/DF000000012417",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Diabetic Gastroparesis Efficacy/Safety Study of TZP-102\", measuring Change from baseline in symptoms associated with diabetic…, was terminated; reason given: \"Insufficient efficacy in planned interim futility analysis\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Diabetic Gastroparesis Efficacy/Safety Study of TZP-102\", 10 mg TZP-102 meets this trial's primary outcome: Change from baseline in symptoms associated with diabetic gastroparesis.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Diabetic Gastroparesis (planned enrolment 120, an estimate; not the number actually enrolled)"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: 10 mg TZP-102 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Insufficient efficacy in planned interim futility analysis\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Diabetic Gastroparesis",
+    "10 mg TZP-102"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Gastroparesis",
+      "id": "MeSH:D018589"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Type 1",
+      "id": "MeSH:D003922"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Type 2",
+      "id": "MeSH:D003924"
+    },
+    {
+      "type": "drug",
+      "name": "10 mg TZP-102",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01664637"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01664637",
+    "url": "https://clinicaltrials.gov/study/NCT01664637",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Insufficient efficacy in planned interim futility analysis",
+      "briefTitle": "Diabetic Gastroparesis Efficacy/Safety Study of TZP-102",
+      "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Evaluation of the Efficacy and Safety of TZP-102 Given Orally Three Times a Day for the Treatment of Symptoms Associated With Diabetic Gastroparesis",
+      "briefSummary": "The purpose of this study is to test the safety and effectiveness of 10 mg TZP-102 given prior to meals three times a day compared to placebo (capsule that looks like active study drug but contains no active drug), administered for 12 weeks, in diabetic subjects with symptoms associated with gastroparesis.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 120,
+        "type": "ESTIMATED"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2012-12-20"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04"
+  },
+  "content_hash": "sha256:8c376e5ed382861194e88075be82d802e5f32d12248222eee8a2d3aae8cb010e"
+}

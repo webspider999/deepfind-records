@@ -1,0 +1,175 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000006597",
+  "url": "https://deepfind.com/r/DF000000006597",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Everolimus and Bortezomib in Treating Patients With Relapsed or Refractory Lymphoma\" (30 enrolled), measuring only safety, was terminated; reason given: \"Treatment ineffective\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Everolimus and Bortezomib in Treating Patients With Relapsed or Refractory Lymphoma\", Everolimus and Bortezomib shows a benefit (this trial's primary outcomes measure only safety).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: 714leukemia; Lymphoma",
+    "sample_size": 30,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Bortezomib (drug); Everolimus (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Treatment ineffective\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "714leukemia",
+    "Lymphoma",
+    "Everolimus",
+    "Bortezomib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Lymphoma",
+      "id": "MeSH:D008223"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, Follicular",
+      "id": "MeSH:D008224"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, Mantle-Cell",
+      "id": "MeSH:D020522"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, B-Cell, Marginal Zone",
+      "id": "MeSH:D018442"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia, Lymphocytic, Chronic, B-Cell",
+      "id": "MeSH:D015451"
+    },
+    {
+      "type": "condition",
+      "name": "Waldenstrom Macroglobulinemia",
+      "id": "MeSH:D008258"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia, Hairy Cell",
+      "id": "MeSH:D007943"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, T-Cell",
+      "id": "MeSH:D016399"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, T-Cell, Cutaneous",
+      "id": "MeSH:D016410"
+    },
+    {
+      "type": "condition",
+      "name": "Recurrence",
+      "id": "MeSH:D012008"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, Large B-Cell, Diffuse",
+      "id": "MeSH:D016403"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, Large-Cell, Anaplastic",
+      "id": "MeSH:D017728"
+    },
+    {
+      "type": "condition",
+      "name": "Enteropathy-Associated T-Cell Lymphoma",
+      "id": "MeSH:D058527"
+    },
+    {
+      "type": "condition",
+      "name": "Subcutaneous panniculitis-like T-cell lymphoma",
+      "id": "MeSH:C537503"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia, Prolymphocytic, T-Cell",
+      "id": "MeSH:D015461"
+    },
+    {
+      "type": "condition",
+      "name": "Precursor T-Cell Lymphoblastic Leukemia-Lymphoma",
+      "id": "MeSH:D054218"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia, Large Granular Lymphocytic",
+      "id": "MeSH:D054066"
+    },
+    {
+      "type": "drug",
+      "name": "Bortezomib",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Everolimus",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00671112"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00671112",
+    "url": "https://clinicaltrials.gov/study/NCT00671112",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Treatment ineffective",
+      "briefTitle": "Everolimus and Bortezomib in Treating Patients With Relapsed or Refractory Lymphoma",
+      "officialTitle": "A Phase 1 Trial of the Combination of Everolimus (RAD001) and Bortezomib (VELCADE) for Relapsed or Refractory Lymphoma",
+      "briefSummary": "RATIONALE: Everolimus and bortezomib may stop the growth of cancer cells by blocking some of the enzymes needed for cell growth.\n\nPURPOSE: This phase I trial is studying the side effects and best dose of everolimus when given together with bortezomib in treating patients with relapsed or refractory lymphoma.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2015-10-28"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04"
+  },
+  "content_hash": "sha256:a290348acb69e8120e0264667157fc07c4c0668d74a49cb40e4324504aeb5ba1"
+}

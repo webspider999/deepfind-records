@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000015133",
+  "url": "https://deepfind.com/r/DF000000015133",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Safety and Efficacy of Vanoxerine for the Conversion of Subjects With Recent Onset Atrial Fibrillation or Flutter to Normal Sinus Rhythm\" (41 enrolled), was terminated; reason given: \"Cardiac safety finding\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Safety and Efficacy of Vanoxerine for the Conversion of Subjects With Recent Onset Atrial Fibrillation or Flutter to Normal Sinus Rhythm\", Vanoxerine HCl can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Atrial Fibrillation or Flutter",
+    "sample_size": 41,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Vanoxerine HCl (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Cardiac safety finding\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Conversion to Sinus Rhythm\"; number; participants): Vanoxerine HCl (n=26): 18; Placebo (n=15): 3."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Atrial Fibrillation or Flutter",
+    "Vanoxerine HCl"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Atrial Fibrillation",
+      "id": "MeSH:D001281"
+    },
+    {
+      "type": "drug",
+      "name": "Vanoxerine HCl",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02454283"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02454283",
+    "url": "https://clinicaltrials.gov/study/NCT02454283",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Cardiac safety finding",
+      "briefTitle": "Safety and Efficacy of Vanoxerine for the Conversion of Subjects With Recent Onset Atrial Fibrillation or Flutter to Normal Sinus Rhythm",
+      "officialTitle": "RESTORE SR: A Multi-center, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Safety and Efficacy of a Single Oral Dose of Vanoxerine for The Conversion Of Subjects With REcent Onset Atrial Fibrillation or Flutter to Normal Sinus Rhythm",
+      "briefSummary": "LGN-VN-003 is a prospective, multi-center, randomized, double-blind, placebo-controlled study to evaluate the safety and efficacy of a single oral dose of vanoxerine for the conversion of subjects with recent onset atrial fibrillation (AF) or atrial flutter (AFL) to normal sinus rhythm. Up to 625 subjects will be randomized in a 2:1 fashion so at least 400 vanoxerine and 200 placebo subjects receive study drug.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 41,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2016-10-17"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2015-11"
+  },
+  "content_hash": "sha256:559eb1bc6c73f43f971895687937ed24f169e2d178888188e65e443743926e38"
+}

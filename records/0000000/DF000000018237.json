@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000018237",
+  "url": "https://deepfind.com/r/DF000000018237",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"QUILT-3.031: AMG 337 in Subjects With Advanced or Metastatic Clear Cell Sarcoma\", measuring Objective Response Rate (ORR), was terminated; reason given: \"Prematurely terminated due to lack of therapeutic effect\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"QUILT-3.031: AMG 337 in Subjects With Advanced or Metastatic Clear Cell Sarcoma\", AMG 337 meets this trial's primary outcome: Objective Response Rate (ORR).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Clear Cell Sarcoma",
+    "sample_size": 8,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: AMG 337 (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Prematurely terminated due to lack of therapeutic effect\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Objective Response Rate (ORR)\"; number of participants; Participants; 4 rows): AMG 337 (n=8): \"Partial Response\" 1, \"Stable Disease\" 1, \"Progressive Disease\" 5, \"Imaging not available to evaluate\" 1."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Clear Cell Sarcoma",
+    "AMG 337"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Sarcoma, Clear Cell",
+      "id": "MeSH:D018227"
+    },
+    {
+      "type": "drug",
+      "name": "AMG 337",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03132155"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03132155",
+    "url": "https://clinicaltrials.gov/study/NCT03132155",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Prematurely terminated due to lack of therapeutic effect",
+      "briefTitle": "QUILT-3.031: AMG 337 in Subjects With Advanced or Metastatic Clear Cell Sarcoma",
+      "officialTitle": "A Phase 2 Study of AMG 337 in Subjects With Advanced or Metastatic Clear Cell Sarcoma That Contains the Ewing Sarcoma Breakpoint Region 1-activating Transcription Factor-1 (EWSR1-ATF1) Gene Fusion",
+      "briefSummary": "This is a phase 2 study that will assess the efficacy of AMG 337 in subjects with advanced or metastatic clear cell sarcoma that contains the EWSR1-ATF1 gene fusion.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 8,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-05-24"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2021-09-21"
+  },
+  "content_hash": "sha256:c13a56e20bcb51086072b2562dc03fed2fda951ad064b2870e7d61850fb11095"
+}

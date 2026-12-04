@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000013484",
+  "url": "https://deepfind.com/r/DF000000013484",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Maintenance Dovitinib for Colorectal and Pancreas Cancer\" (9 enrolled), measuring Biomarker Discovery, was terminated; reason given: \"Adverse Event issues\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Maintenance Dovitinib for Colorectal and Pancreas Cancer\", Dovitinib can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Colorectal Cancer; Pancreas Cancer",
+    "sample_size": 9,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Dovitinib (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Adverse Event issues.\". Results posted on ClinicalTrials.gov: yes, with no participants analysed for the first primary outcome."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Colorectal Cancer",
+    "Pancreas Cancer",
+    "Dovitinib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Colorectal Neoplasms",
+      "id": "MeSH:D015179"
+    },
+    {
+      "type": "condition",
+      "name": "Pancreatic Neoplasms",
+      "id": "MeSH:D010190"
+    },
+    {
+      "type": "drug",
+      "name": "Dovitinib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01888965"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01888965",
+    "url": "https://clinicaltrials.gov/study/NCT01888965",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Adverse Event issues.",
+      "briefTitle": "Maintenance Dovitinib for Colorectal and Pancreas Cancer",
+      "officialTitle": "A Pilot Study of Dovitinib as Maintenance and Adjuvant Therapy in Patients With Colorectal and Pancreas Cancers",
+      "briefSummary": "This study is for patients with stage 4 colon cancer who have had initial chemotherapy or had surgery to remove metastases and patients with pancreas cancer, which has been surgically removed and are receiving adjuvant chemotherapy or is locally advanced and have already received chemotherapy and radiation.\n\nThe purpose of this study is to determine the effects of oral dovitinib in patients with advanced stage colorectal and pancreas. Effects include biomarker changes, progression-free survival and safety. Dovitinib will be taken by mouth for 5 days out of every week for up to 2 years.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 9,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2016-07-19"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-10"
+  },
+  "content_hash": "sha256:267c2620febb221aebe9e035da3c8ba299b77c930cc86489bd905435681298f1"
+}

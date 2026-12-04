@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000000583",
+  "url": "https://deepfind.com/r/DF000000000583",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"VELCADE in Previously Treated Patients With Stage IIIB and IV Bronchioloalveolar Carcinoma (BAC) and Adenocarcinoma With BAC Features\", was terminated; reason given: \"insufficient efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"VELCADE in Previously Treated Patients With Stage IIIB and IV Bronchioloalveolar Carcinoma (BAC) and Adenocarcinoma With BAC Features\", VELCADE shows a benefit.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Carcinoma, Non-Small-Cell Lung; Adenocarcinoma, Bronchiolo-Alveolar"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: VELCADE (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"insufficient efficacy\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Carcinoma, Non-Small-Cell Lung",
+    "Adenocarcinoma, Bronchiolo-Alveolar",
+    "VELCADE"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Carcinoma, Non-Small-Cell Lung",
+      "id": "MeSH:D002289"
+    },
+    {
+      "type": "condition",
+      "name": "Adenocarcinoma, Bronchiolo-Alveolar",
+      "id": "MeSH:D002282"
+    },
+    {
+      "type": "condition",
+      "name": "Adenocarcinoma",
+      "id": "MeSH:D000230"
+    },
+    {
+      "type": "drug",
+      "name": "VELCADE",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00117351"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00117351",
+    "url": "https://clinicaltrials.gov/study/NCT00117351",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "insufficient efficacy",
+      "briefTitle": "VELCADE in Previously Treated Patients With Stage IIIB and IV Bronchioloalveolar Carcinoma (BAC) and Adenocarcinoma With BAC Features",
+      "officialTitle": "A Multicenter, Open-Label, Phase 2 Study of VELCADE (Bortezomib) for Injection in Previously Treated Patients With Stage IIIB and IV Bronchioloalveolar Carcinoma and Adenocarcinoma With Bronchioloalveolar Features",
+      "briefSummary": "This study will evaluate the safety and efficacy of VELCADE in patients with previously treated stage IIIB and IV bronchioloalveolar carcinoma and adenocarcinoma with bronchioloalveolar features.",
+      "phases": [
+        "PHASE2"
+      ],
+      "hasResults": false,
+      "lastUpdatePostDate": "2011-02-17"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2007-07"
+  },
+  "content_hash": "sha256:1576a2ff3d670107817c16643d7dbd387852b4fa19d797f64da556863b5603a9"
+}

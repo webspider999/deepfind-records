@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000021826",
+  "url": "https://deepfind.com/r/DF000000021826",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Bucillamine in Treatment of Patients With COVID-19\", measuring Efficacy: Frequency of hospitalization or death, was terminated; reason given: \"Met definition of futility according to DSMB\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Bucillamine in Treatment of Patients With COVID-19\", Bucillamine meets this trial's primary outcome: Efficacy: Frequency of hospitalization or death.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Covid19",
+    "sample_size": 713,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Bucillamine (drug); Placebo (drug); Bucillamine (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Met definition of futility according to DSMB\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Covid19",
+    "Bucillamine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "COVID-19",
+      "id": "MeSH:D000086382"
+    },
+    {
+      "type": "drug",
+      "name": "Bucillamine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04504734"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04504734",
+    "url": "https://clinicaltrials.gov/study/NCT04504734",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Met definition of futility according to DSMB",
+      "briefTitle": "Bucillamine in Treatment of Patients With COVID-19",
+      "officialTitle": "Multi-Center, Randomized, Double-Blind, Placebo-Controlled Study of Bucillamine in Patients With Mild-Moderate COVID-19",
+      "briefSummary": "This is a Phase 3, multi-center, randomized, double blind, placebo controlled, clinical study of bucillamine (2 dosage levels) in patients with mild-moderate COVID-19. Patients will be randomized 1:1:1 to receive bucillamine 100 mg 3 times a day (TID), bucillamine 200 mg TID or placebo TID for up to 14 days. After the first interim analysis when a single dose is selected, patients will then be randomized 1:1 to the selected bucillamine dose or placebo. This dose has now been chosen as 600 mg. The study will be overseen by an independent Data and Safety Monitoring Board (DSMB). Up to 50 centers in the United States will conduct this study. Up to 1000 patients will be enrolled in this study. Patients will participate in the study approximately 45 days.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 713,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2023-07-07"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2023-06-12"
+  },
+  "content_hash": "sha256:a0d0ebae5ef38e71a067fac98ad389601f9dba9b06dcc01b1d20299979f08dac"
+}

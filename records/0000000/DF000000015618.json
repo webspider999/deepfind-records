@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000015618",
+  "url": "https://deepfind.com/r/DF000000015618",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Do Peanut Shaped Birthing Balls Reduce the Length of Labor in Patients With Epidural Analgesia?\", measuring Length of Labor, was terminated; reason given: \"…it appeared there were no difference in groups\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Do Peanut Shaped Birthing Balls Reduce the Length of Labor in Patients With Epidural Analgesia?\", peanut shaped birthing ball meets this trial's primary outcome: Length of Labor.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Labor",
+    "sample_size": 101,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; randomised; parallel groups; open label; primary purpose: health services research. Interventions: peanut shaped birthing ball (other)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"During interim analysis, it appeared there were no difference in groups\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Length of Labor\"; mean; minutes): Peanut Ball (n=39): 387; no Peanut Ball (n=42): 441."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Labor",
+    "peanut shaped birthing ball"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "peanut shaped birthing ball",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02539563"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02539563",
+    "url": "https://clinicaltrials.gov/study/NCT02539563",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "During interim analysis, it appeared there were no difference in groups",
+      "briefTitle": "Do Peanut Shaped Birthing Balls Reduce the Length of Labor in Patients With Epidural Analgesia?",
+      "officialTitle": "Do Peanut Shaped Birthing Balls Reduce the Length of Labor in Patients With Epidural Analgesia?",
+      "briefSummary": "Labor patients who meet inclusion and exclusion criteria will be consented to be participate in this study to determine if the use of a peanut shaped birthing ball reduces the length of labor and reduces the incidence of cesarean section. Subjects will be randomized at the time of consent to either use the birthing ball or not use the birthing ball from the time of labor analgesia until complete cervical dilation.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 101,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-03-18"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2017-12-26"
+  },
+  "content_hash": "sha256:e98720ab4e4f060f861875a5b2d299abf757277264495187255f8f7fd2c33f82"
+}

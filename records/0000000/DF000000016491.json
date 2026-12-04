@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000016491",
+  "url": "https://deepfind.com/r/DF000000016491",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Open-label Extension Study to Assess Safety and Tolerability of LYC-30937-EC in Subjects With Active Ulcerative Colitis\", measuring only safety, was terminated; reason given: \"Lack of efficacy of test drug\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Open-label Extension Study to Assess Safety and Tolerability of LYC-30937-EC in Subjects With Active Ulcerative Colitis\", LYC-30937-EC shows a benefit (this trial's primary outcomes measure only safety).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Colitis, Ulcerative",
+    "sample_size": 112,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: LYC-30937-EC (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy of test drug\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Number of Subjects With Types of Adverse Events (AEs), Serious Adverse Events and AEs That Led to Discontinuation of…\"; number of participants; Participants; 3 rows): LYC-30937-EC (n=111): \"Subjects with ≥ 1 AE\" 56, \"Subjects with ≥ 1 SAE\" 6, \"Subjects with AE leading to…\" 9."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Colitis, Ulcerative",
+    "LYC-30937-EC"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Colitis, Ulcerative",
+      "id": "MeSH:D003093"
+    },
+    {
+      "type": "drug",
+      "name": "LYC-30937-EC",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02764229"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02764229",
+    "url": "https://clinicaltrials.gov/study/NCT02764229",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy of test drug",
+      "briefTitle": "Open-label Extension Study to Assess Safety and Tolerability of LYC-30937-EC in Subjects With Active Ulcerative Colitis",
+      "officialTitle": "A Multicenter Open-label Extension Study to Assess the Safety and Tolerability of LYC-30937-EC in Subjects With Active Ulcerative Colitis",
+      "briefSummary": "The purpose of this study is to allow subjects completing study LYC-30937-2001 the opportunity to receive LYC-30937-EC 25 mg.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 112,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2019-03-27"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2018-07-18"
+  },
+  "content_hash": "sha256:9a590922743a2447f51dc4ac5997339232f3e923fa5dee8c619c979c2e1dc960"
+}

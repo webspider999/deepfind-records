@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000019013",
+  "url": "https://deepfind.com/r/DF000000019013",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 4 trial, \"Antibacterial-coated Sutures at Time of Cesarean\", measuring Participants With Endometritis, Wound Infection, or Other Post-Cesarean Infections, was terminated; reason given: \"Futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Antibacterial-coated Sutures at Time of Cesarean\", \"Vicryl-plus, monocryl-plus, PDS-plus (Triclosan-coated Sutures)\" meets this trial's primary outcome: Participants With Endometritis, Wound Infection, or Other Post-Cesarean Infections (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Surgical Site Infection; Surgical Wound Infection; Cesarean Section; Infection; Cesarean Section Complications",
+    "sample_size": 1169,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 4 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: Vicryl-plus, monocryl-plus, PDS-plus (Triclosan-coated Sutures) (drug); Vicryl, monocryl, PDS (not coated with triclosan) (other)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Participants With Endometritis, Wound Infection, or Other Post-Cesarean Infections\"; number of participants; Participants; 3 rows): Vicryl-plus, Monocryl-plus, PDS-plus (Triclosan-coated…) (n=585): \"Endometritis\" 2, \"Wound Infection\" 20, \"Other Post-Cesarean Infections\" 0; Vicryl, Monocryl, PDS (Not Coated With Triclosan) (n=584): \"Endometritis\" 1, \"Wound Infection\" 21, \"Other Post-Cesarean Infections\" 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Surgical Site Infection",
+    "Surgical Wound Infection",
+    "Cesarean Section; Infection",
+    "Cesarean Section Complications",
+    "Vicryl-plus, monocryl-plus, PDS-plus (Triclosan-coated Sutures)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Surgical Wound Infection",
+      "id": "MeSH:D013530"
+    },
+    {
+      "type": "condition",
+      "name": "Infections",
+      "id": "MeSH:D007239"
+    },
+    {
+      "type": "drug",
+      "name": "Vicryl-plus, monocryl-plus, PDS-plus (Triclosan-coated Sutures)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03386240"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03386240",
+    "url": "https://clinicaltrials.gov/study/NCT03386240",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "Antibacterial-coated Sutures at Time of Cesarean",
+      "officialTitle": "Antibacterial-coated Sutures at Time of Cesarean",
+      "briefSummary": "Abdominal closure with antibacterial-coated sutures has been shown to reduce wound infections after a number of surgical procedures, but none of the previous trials included cesarean delivery. Our objective is to determine whether use of antibacterial-coated sutures reduces surgical site infection (SSI) after cesarean delivery.",
+      "phases": [
+        "PHASE4"
+      ],
+      "enrollmentInfo": {
+        "count": 1169,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-06-22"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2024-11-22"
+  },
+  "content_hash": "sha256:634420af8fedef78d3d0c52dca1f4f874b5f867e20bb4215a8141aa3390659a2"
+}

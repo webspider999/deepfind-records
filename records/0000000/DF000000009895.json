@@ -1,0 +1,132 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000009895",
+  "url": "https://deepfind.com/r/DF000000009895",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Ritonavir and Lopinavir in Treating Patients With Progressive or Recurrent High-Grade Glioma\", measuring Progression-free Survival, was terminated; reason given: \"Study did not meet its primary objective\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Ritonavir and Lopinavir in Treating Patients With Progressive or Recurrent High-Grade Glioma\", ritonavir and lopinavir meets this trial's primary outcome: Progression-free Survival.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Brain Tumor; Anaplastic Astrocytoma; Anaplastic Ependymoma; Anaplastic Oligodendroglioma; Brain Stem Glioma; Giant Cell Glioblastoma; Glioblastoma; Gliosarcoma; Mixed Glioma",
+    "sample_size": 19,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: ritonavir (drug); lopinavir (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study did not meet its primary objective\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Progression-free Survival\"; number; participants): Arm I (n=16): 4."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Brain Tumor",
+    "Anaplastic Astrocytoma",
+    "Anaplastic Ependymoma",
+    "Anaplastic Oligodendroglioma",
+    "Brain Stem Glioma",
+    "Giant Cell Glioblastoma",
+    "Glioblastoma",
+    "Gliosarcoma",
+    "Mixed Glioma",
+    "ritonavir"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Brain Neoplasms",
+      "id": "MeSH:D001932"
+    },
+    {
+      "type": "condition",
+      "name": "Astrocytoma",
+      "id": "MeSH:D001254"
+    },
+    {
+      "type": "condition",
+      "name": "Ependymoma",
+      "id": "MeSH:D004806"
+    },
+    {
+      "type": "condition",
+      "name": "Oligodendroglioma",
+      "id": "MeSH:D009837"
+    },
+    {
+      "type": "condition",
+      "name": "Glioblastoma",
+      "id": "MeSH:D005909"
+    },
+    {
+      "type": "condition",
+      "name": "Gliosarcoma",
+      "id": "MeSH:D018316"
+    },
+    {
+      "type": "condition",
+      "name": "Glioma",
+      "id": "MeSH:D005910"
+    },
+    {
+      "type": "drug",
+      "name": "ritonavir",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "lopinavir",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01095094"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01095094",
+    "url": "https://clinicaltrials.gov/study/NCT01095094",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study did not meet its primary objective",
+      "briefTitle": "Ritonavir and Lopinavir in Treating Patients With Progressive or Recurrent High-Grade Glioma",
+      "officialTitle": "Phase II Trial of Ritonavir/Lopinavir in Patients With Progressive of Recurrent High-Grade Gliomas",
+      "briefSummary": "RATIONALE: Ritonavir and lopinavir may stop the growth of gliomas by blocking some of the enzymes needed for cell growth and by blocking blood flow to the tumor. PURPOSE: This phase II trial is studying how well giving ritonavir together with lopinavir works in treating patients with progressive or recurrent high-grade glioma.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 19,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2013-06-10"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2011-11"
+  },
+  "content_hash": "sha256:32b245d55c5063667f465b7e5a74280baaa0b5e7227c08e0817da06e31444dc2"
+}

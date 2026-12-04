@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000005530",
+  "url": "https://deepfind.com/r/DF000000005530",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Study of Citicoline for the Treatment of Traumatic Brain Injury (COBRIT)\", measuring Functional and Cognitive Outcome, was terminated; reason given: \"Trial stopped due to futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Study of Citicoline for the Treatment of Traumatic Brain Injury (COBRIT)\", citicoline meets this trial's primary outcome: Functional and Cognitive Outcome.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Traumatic Brain Injury",
+    "sample_size": 1213,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Placebo (drug); citicoline (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Trial stopped due to futility.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Functional and Cognitive Outcome\"; number; percentage of participants; 9 rows): Control (n=509): \"Glasgow Outcome Scale - Extended\" 35.56, \"California Verbal Learning Test\" 60.48, \"Processing Speed Index\" 53.28, \"Trail Making A\" 61.96, \"Trail Making B\" 71.05, \"Digit Span\" 84.02; Treatment (n=508): \"Glasgow Outcome Scale - Extended\" 35.43, \"California Verbal Learning Test\" 57.71, \"Processing Speed Index\" 52.68, \"Trail Making A\" 64.96, \"Trail Making B\" 74.44, \"Digit Span\" 86.50 (and 3 more rows)."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Traumatic Brain Injury",
+    "citicoline"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Brain Injuries, Traumatic",
+      "id": "MeSH:D000070642"
+    },
+    {
+      "type": "drug",
+      "name": "citicoline",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00545662"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00545662",
+    "url": "https://clinicaltrials.gov/study/NCT00545662",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Trial stopped due to futility.",
+      "briefTitle": "Study of Citicoline for the Treatment of Traumatic Brain Injury (COBRIT)",
+      "officialTitle": "Citicoline Brain Injury Treatment Trial",
+      "briefSummary": "The Citicoline Brain Injury Treatment (COBRIT) is a randomized, double-blind, placebo controlled, multi-center trial of the effects of 90 days of citicoline on functional outcome in patients with complicated mild, moderate and severe traumatic brain injury.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 1213,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2012-12-19"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2011-05"
+  },
+  "content_hash": "sha256:05f06af4bebc933b96e5b7d6652e47021af37c6abe3cdb8fbe4adb642a10f446"
+}

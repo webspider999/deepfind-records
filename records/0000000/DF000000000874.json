@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000000874",
+  "url": "https://deepfind.com/r/DF000000000874",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 4 trial, \"Revaccination of Young Children With Bacille Calmette Guerin (BCG) Vaccine\", measuring Mortality till 5 years of age, was terminated; reason given: \"A cluster of deaths in the BCG-arm compared with controls\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Revaccination of Young Children With Bacille Calmette Guerin (BCG) Vaccine\", Bacille Calmette Guerin (BCG) can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Malaria",
+    "sample_size": 2871,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 4 interventional study; randomised; parallel groups; open label; primary purpose: prevention. Interventions: Bacille Calmette Guerin (BCG) (biological)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"A cluster of deaths in the BCG-arm compared with controls\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Malaria",
+    "Bacille Calmette Guerin (BCG)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Malaria",
+      "id": "MeSH:D008288"
+    },
+    {
+      "type": "condition",
+      "name": "Infant Death",
+      "id": "MeSH:D066088"
+    },
+    {
+      "type": "drug",
+      "name": "Bacille Calmette Guerin (BCG)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00126217"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00126217",
+    "url": "https://clinicaltrials.gov/study/NCT00126217",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "A cluster of deaths in the BCG-arm compared with controls",
+      "briefTitle": "Revaccination of Young Children With Bacille Calmette Guerin (BCG) Vaccine",
+      "officialTitle": "BCG Vaccination and Childhood Morbidity and Mortality: Interventions With Possible Implications for the Immunisation Policy in Developing Countries. Revaccination of Young Children With BCG Vaccine.",
+      "briefSummary": "BCG has marked immune stimulatory effects in both animal and human studies and observational studies suggest that BCG is associated with a non-specific reduction in mortality in areas with high infant and child mortality. The specific objective of the study is to examine the effect of revaccination for purified protein derivative of tuberculin (PPD) reaction, scar size, morbidity and mortality in a randomised prospective study of revaccination versus no revaccination among children 19 months of age in Guinea-Bissau. The hypothesis is that revaccination with BCG reduces childhood mortality after 19 months of age by 30%.",
+      "phases": [
+        "PHASE4"
+      ],
+      "enrollmentInfo": {
+        "count": 2871,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2008-10-21"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2006-09"
+  },
+  "content_hash": "sha256:a33c6945d592bef6ad1e7dd1ba6da9283d3217e7bf2655872cb7fc90c85d8ac1"
+}

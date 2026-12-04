@@ -1,0 +1,85 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000019498",
+  "url": "https://deepfind.com/r/DF000000019498",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Use of Venetoclax as Single Agent in Patients With Relapsed/Refractory BCL-2 Positive Peripheral T Cell Lymphoma\", measuring Overall response rate (ORR), was terminated; reason given: \"efficacy lower than expected\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Use of Venetoclax as Single Agent in Patients With Relapsed/Refractory BCL-2 Positive Peripheral T Cell Lymphoma\", Venetoclax meets this trial's primary outcome: Overall response rate (ORR).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: T-Cell Lymphoma Relapsed; T-Cell Lymphoma Refractory",
+    "sample_size": 22,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Venetoclax (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"efficacy lower than expected\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "T-Cell Lymphoma Relapsed",
+    "T-Cell Lymphoma Refractory",
+    "Venetoclax"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Venetoclax",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03552692"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03552692",
+    "url": "https://clinicaltrials.gov/study/NCT03552692",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "efficacy lower than expected",
+      "briefTitle": "Use of Venetoclax as Single Agent in Patients With Relapsed/Refractory BCL-2 Positive Peripheral T Cell Lymphoma",
+      "officialTitle": "A Phase II, Open Label, Multicenter Trial of Venetoclax (ABT-199/GDC-0199) as Single Agent in Patients With Relapsed/Refractory BCL-2 Positive Peripheral T Cell Lymphoma Not Otherwise Specified (PTCL-NOS), Angioimmunoblastic T-cell Lymphoma (AITL) and Other Nodal T-cell Lymphomas of T-follicular Helper Origin (TFH)",
+      "briefSummary": "The FIL_VERT study is a phase II, open label, multicenter clinical trial. The primary of objective of the Study is to evaluate the efficacy of Venetoclax ABT-199/GDC-0199) in terms of overall response rate (ORR) in patients with relapsed/refractory BCL-2 positive peripheral T cell lymphoma not otherwise specified (PTCL-NOS), angioimmunoblastic T-cell lymphoma (AITL) and other nodal T-cell lymphomas of T-follicular helper origin (TFH)",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 22,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2023-12-12"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2023-02-17"
+  },
+  "content_hash": "sha256:f21b24317241f36893217375a362a6d52330bcf9a4f652d5abafd140086db80b"
+}

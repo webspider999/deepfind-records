@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000000971",
+  "url": "https://deepfind.com/r/DF000000000971",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Ancrod (Viprinex™) for the Treatment of Acute, Ischemic Stroke\" (277 enrolled), measuring Responder analysis based on Modified Rankin Scale (mRS), was terminated; reason given: \"Futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Ancrod (Viprinex™) for the Treatment of Acute, Ischemic Stroke\", Ancrod (Viprinex) meets this trial's primary outcome: Responder analysis based on Modified Rankin Scale (mRS).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Stroke; Cerebral Ischemia; Brain Infarction",
+    "sample_size": 277,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Ancrod (Viprinex) (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Stroke",
+    "Cerebral Ischemia",
+    "Brain Infarction",
+    "Ancrod (Viprinex)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Stroke",
+      "id": "MeSH:D020521"
+    },
+    {
+      "type": "condition",
+      "name": "Brain Ischemia",
+      "id": "MeSH:D002545"
+    },
+    {
+      "type": "condition",
+      "name": "Brain Infarction",
+      "id": "MeSH:D020520"
+    },
+    {
+      "type": "drug",
+      "name": "Ancrod (Viprinex)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00141011"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00141011",
+    "url": "https://clinicaltrials.gov/study/NCT00141011",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "Ancrod (Viprinex™) for the Treatment of Acute, Ischemic Stroke",
+      "officialTitle": "ASP I (Ancrod Stroke Program) Study of Acute Viprinex™ for Emergency Stroke: A Randomized, Double-Blind, Placebo-Controlled Study of Ancrod (Viprinex™) in Subjects Beginning Treatment Within 6 Hours of the Onset of Acute, Ischemic Stroke",
+      "briefSummary": "The primary purpose of this study is to determine whether a brief intravenous infusion of ancrod started within 6 hours of stroke onset improves functional outcome at 3 months.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 277,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2009-12-23"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2008-12"
+  },
+  "content_hash": "sha256:b568be3c8c632ef879b117321700d10524109e33ffb01b881731a99bef5bc9c1"
+}

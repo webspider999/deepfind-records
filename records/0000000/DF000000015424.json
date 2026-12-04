@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000015424",
+  "url": "https://deepfind.com/r/DF000000015424",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2/3 trial, \"Selepressin Evaluation Programme for Sepsis-Induced Shock - Adaptive Clinical Trial\", measuring Vasopressor- and Mechanical Ventilator-free…, was terminated; reason given: \"Terminated due to futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Selepressin Evaluation Programme for Sepsis-Induced Shock - Adaptive Clinical Trial\", selepressin meets this trial's primary outcome: Vasopressor- and Mechanical Ventilator-free Days (PVFDs).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Septic Shock",
+    "sample_size": 868,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2/3 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: selepressin (drug); placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Terminated due to futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Vasopressor- and Mechanical Ventilator-free Days (PVFDs)\"; least-squares mean; days): Placebo (n=266): 14.45; Selepressin Pooled (n=562): 15.00."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Septic Shock",
+    "selepressin"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Shock, Septic",
+      "id": "MeSH:D012772"
+    },
+    {
+      "type": "drug",
+      "name": "selepressin",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02508649"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02508649",
+    "url": "https://clinicaltrials.gov/study/NCT02508649",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Terminated due to futility",
+      "briefTitle": "Selepressin Evaluation Programme for Sepsis-Induced Shock - Adaptive Clinical Trial",
+      "officialTitle": "A Double-blind, Randomised, Placebo-Controlled, Phase 2b/3 Adaptive Clinical Trial Investigating the Efficacy and Safety of Selepressin as Treatment for Patients With Vasopressor-dependent Septic Shock",
+      "briefSummary": "This is a double-blind, randomised, placebo-controlled, two-part adaptive clinical trial. The trial is designed to investigate the efficacy and safety of multiple dosing regimens of selepressin and to confirm the efficacy and safety of one dosing regimen in treatment of adult patients with septic shock requiring vasopressor.",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 868,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-04-06"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2018-02-26"
+  },
+  "content_hash": "sha256:95eca46c8d5a7ec8fc60140ac3b37804c500458a04b1865aa1026328e8bbad41"
+}

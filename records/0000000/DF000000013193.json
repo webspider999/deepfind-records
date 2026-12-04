@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000013193",
+  "url": "https://deepfind.com/r/DF000000013193",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 4 trial, \"An Study of Aripiprazole in the Treatment of Methamphetamine Dependence\", measuring abstinent time of Methamphetamine addict, was terminated; reason given: \"Aripiprazole arm had obvious adverse reactions,especially…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"An Study of Aripiprazole in the Treatment of Methamphetamine Dependence\", Aripiprazole can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Methamphetamine Dependence",
+    "sample_size": 10,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 4 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Aripiprazole (drug); placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Aripiprazole arm had obvious adverse reactions,especially akathisia.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Methamphetamine Dependence",
+    "Aripiprazole"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Aripiprazole",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01813656"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01813656",
+    "url": "https://clinicaltrials.gov/study/NCT01813656",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Aripiprazole arm had obvious adverse reactions,especially akathisia.",
+      "briefTitle": "An Study of Aripiprazole in the Treatment of Methamphetamine Dependence",
+      "officialTitle": "A Multiple-Center, Randomized, Double-Blind Study of Aripiprazole for Treatment of Methamphetamine Dependence",
+      "briefSummary": "Methamphetamine substance use is common worldwide. No approved pharmacologic treatments for methamphetamine dependence exist. Aripiprazole are Second generation antipsychotics，but have different pharmacological effects of neurotransmitters.To determine whether mirtazapine would reduce methamphetamine use among mehtamphetamine addicts.",
+      "phases": [
+        "PHASE4"
+      ],
+      "enrollmentInfo": {
+        "count": 10,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2015-02-04"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-02"
+  },
+  "content_hash": "sha256:d4d57ebadec0cddf94103554d42c312e2aa1ceb793254b7fe7f60af353d12cb7"
+}

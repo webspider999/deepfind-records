@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000007858",
+  "url": "https://deepfind.com/r/DF000000007858",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"A Phase I Trial Evaluating mFOLFOX6 and Avastin With Nexavar as First-Line Treatment for Metastatic Colorectal Cancer\", was terminated; reason given: \"Dose limiting toxicity at the lowest planned dose level\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Phase I Trial Evaluating mFOLFOX6 and Avastin With Nexavar as First-Line Treatment for Metastatic Colorectal Cancer\", mFOLFOX6 regimen, sorafenib and bevacizumab can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Metastatic Colorectal Cancer",
+    "sample_size": 8,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: sorafenib (drug); bevacizumab (drug); mFOLFOX6 regimen (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Dose limiting toxicity at the lowest planned dose level.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Determination of the Maximum Tolerated Dose (MTD) of Sorafenib When Given in Combination With mFOLFOX6 and Bevacizumab\"; number; mg every other day): Dose Level (DL) 1 for MTD Determination (n=8): 200."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Metastatic Colorectal Cancer",
+    "mFOLFOX6 regimen",
+    "sorafenib",
+    "bevacizumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Colorectal Neoplasms",
+      "id": "MeSH:D015179"
+    },
+    {
+      "type": "drug",
+      "name": "sorafenib",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "bevacizumab",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "mFOLFOX6 regimen",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00779311"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00779311",
+    "url": "https://clinicaltrials.gov/study/NCT00779311",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Dose limiting toxicity at the lowest planned dose level.",
+      "briefTitle": "A Phase I Trial Evaluating mFOLFOX6 and Avastin With Nexavar as First-Line Treatment for Metastatic Colorectal Cancer",
+      "officialTitle": "A Phase I Trial Evaluating mFOLFOX6 and Avastin With Nexavar as First-Line Treatment for Metastatic Colorectal Cancer",
+      "briefSummary": "This research study is being performed at approximately 3 sites associated with Accelerated Community Oncology Research Network, Inc. (ACORN). Approximately 45 subjects will take part in this study.\n\nIn this study, everyone will receive the same dose of mFOLFOX6 and Avastin. There will be five groups of subjects. Each group of subjects will receive a higher dose of Nexavar than the previous group. This will continue until a subject group has a major side effects from the dose they are given. This is so that the sponsor can determine the highest dose of Nexavar that can be used with mFOLFOX6 and AVastin (this is called the maximum tolerated dose or MTD).",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 8,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2011-11-02"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2011-03"
+  },
+  "content_hash": "sha256:a1b80632325e251ebbf5297cea3727ed3e998a58152fbe46eb0d4e42eb38f965"
+}

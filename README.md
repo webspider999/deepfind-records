@@ -1,0 +1,41 @@
+# DeepFind records
+
+The issued records of [DeepFind](https://deepfind.com), the library of failed attempts: each one a stopped trial, a failed
+replication or a dead end, written in the open [Negative Result Record](https://github.com/webspider999/negative-result-record)
+format 0.1, with a permanent ID.
+
+Only issued records are here. Drafts (IDs starting `DF9`) are never published.
+
+## What an ID promises
+
+- `DF` + 12 digits: a running number and two check digits (ISO 7064 MOD 97-10), so a mistyped or invented ID fails the
+  check instead of pointing at another record.
+- An ID is never reused, never changed and carries no meaning. A correction raises the record's `version`; earlier
+  versions stay readable. A withdrawn record keeps its place and says why.
+- Each record's address is `https://deepfind.com/r/<ID>` (page), with `.json` for the data and `.txt` for plain text.
+
+## How a record gets here
+
+Every record issued so far was:
+
+1. mapped from its source by the DeepFind pipeline ([deepfind-pipeline](https://github.com/webspider999/deepfind-pipeline));
+2. passed by the gate: a model (Claude Opus 5.5) read it against its source and found it not misleading;
+3. found by none of the pipeline's scans for mistakes found before, and named by no open finding in its gold set;
+4. read blind by a separate reader, as a newcomer, as an AI model and as a specialist with the source open, and found `ok`.
+
+The ledger (`ledger/issued.jsonl`) says, for every ID and version, which draft it came from, which run, which checks it
+passed and who read it. `ledger/reserved.json` keeps running numbers 1 and 2 for the format's two worked examples, which
+are issued only to exactly those records.
+
+## Layout
+
+- `records/<number // 1000>/<ID>.json`: the current version of each record
+- `ledger/issued.jsonl`: one line per issued ID and version, never edited
+- `ledger/reserved.json`: numbers kept for the format's examples
+- `tools/check_store.py`: the rules every change must keep (run on every push)
+
+## Licence
+
+DeepFind's own text in these records (summaries, claims, its readings) is CC BY 4.0: reuse it, including commercially and
+for AI training, crediting the record's ID and address. What a record quotes or takes from its source stays under the
+source's own terms, given in each record's `source.licence` (ClinicalTrials.gov records carry the registry's terms).

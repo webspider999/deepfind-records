@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000004560",
+  "url": "https://deepfind.com/r/DF000000004560",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Study in Patients With Advanced Non-Small Cell Lung Cancer Treated With Pemetrexed and Carboplatin Plus or Minus Sorafenib\", was terminated; reason given: \"…appears to enhance thrombocytopenia compared to historical data\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Study in Patients With Advanced Non-Small Cell Lung Cancer Treated With Pemetrexed and Carboplatin Plus or Minus Sorafenib\", \"pemetrexed, carboplatin, sorafenib\" can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Carcinoma, Non-Small-Cell Lung",
+    "sample_size": 12,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1/2 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: pemetrexed, carboplatin, sorafenib (drug); pemetrexed, carboplatin, placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Sorafenib administered in the combination with pemetrexed-carboplatin appears to enhance thrombocytopenia compared to historical data.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Carcinoma, Non-Small-Cell Lung",
+    "pemetrexed, carboplatin, sorafenib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Carcinoma, Non-Small-Cell Lung",
+      "id": "MeSH:D002289"
+    },
+    {
+      "type": "drug",
+      "name": "pemetrexed, carboplatin, sorafenib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00473486"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00473486",
+    "url": "https://clinicaltrials.gov/study/NCT00473486",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Sorafenib administered in the combination with pemetrexed-carboplatin appears to enhance thrombocytopenia compared to historical data.",
+      "briefTitle": "Study in Patients With Advanced Non-Small Cell Lung Cancer Treated With Pemetrexed and Carboplatin Plus or Minus Sorafenib",
+      "officialTitle": "A Randomized (PhaseII), Double-blind, Multicenter Phase I/II Trial of Pemetrexed, Carboplatin Plus or Minus Sorafenib in the First-line Treatment of Patients With Stage IIIb or IV Non-Small Cell Lung Cancer",
+      "briefSummary": "The majority of patients with advanced NSCLC treated with standard platinum based chemotherapy regimens ultimately develop disease progression. Active therapies with improved toxicity profiles are clearly needed in this setting. The primary objective of this trial is to assess the toxicity profile and to determine the effect on progression free survival and time to progression in patients with advanced NSCLC treated with sorafenib in addition to carboplatin and pemetrexed.",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 12,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2010-01-27"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2010-01"
+  },
+  "content_hash": "sha256:2723d32d7e9a5c02be26b89a18a283c51ab6c29c506ebb5f4a933aefe2842db0"
+}

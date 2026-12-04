@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000021535",
+  "url": "https://deepfind.com/r/DF000000021535",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"A Study of ABI-H2158-containing Regimens in Participants With Chronic Hepatitis B Virus Infection\", was terminated; reason given: \"Study stopped due to a safety signal of drug-induced liver injury in subjects receiving 2158\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Study of ABI-H2158-containing Regimens in Participants With Chronic Hepatitis B Virus Infection\", ABI-H2158 added to Entecavir (ETV) can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Chronic Hepatitis B",
+    "sample_size": 88,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: ABI-H2158 (drug); Placebo (drug); Entecavir (ETV) (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study stopped due to a safety signal of drug-induced liver injury in subjects receiving 2158\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Percentage of Participants With Adverse Events\"; number of participants; Participants): ABI-H2158 Plus ETV (HBeAg Positive Population) (n=32): 18; Placebo Plus ETV (HBeAg Positive Population) (n=11): 6; ABI-H2158 Plus ETV (HBeAg Negative Population) (n=33): 19; Placebo Plus ETV (HBeAg Negative Population) (n=12): 6."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Chronic Hepatitis B",
+    "ABI-H2158"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Hepatitis B, Chronic",
+      "id": "MeSH:D019694"
+    },
+    {
+      "type": "condition",
+      "name": "Hepatitis B",
+      "id": "MeSH:D006509"
+    },
+    {
+      "type": "drug",
+      "name": "ABI-H2158",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04398134"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04398134",
+    "url": "https://clinicaltrials.gov/study/NCT04398134",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study stopped due to a safety signal of drug-induced liver injury in subjects receiving 2158",
+      "briefTitle": "A Study of ABI-H2158-containing Regimens in Participants With Chronic Hepatitis B Virus Infection",
+      "officialTitle": "A Phase 2a, Multicenter, Single-Blind, Placebo-Controlled, Multiple Cohort Study Evaluating ABI-H2158-Containing Regimens in Chronic Hepatitis B Infection",
+      "briefSummary": "This Phase 2a study will assess the safety, antiviral activity, and pharmacokinetics (PK) of ABI-H2158 administered once daily for up to 72 weeks in combination with entecavir (ETV) in participants with chronic hepatitis B virus (HBV) infection.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 88,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-09-15"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2021-12-28"
+  },
+  "content_hash": "sha256:1eea29cc77800e6b46728d0d9c233a1211255d83679eab75a81b6709203f6618"
+}

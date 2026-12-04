@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000011253",
+  "url": "https://deepfind.com/r/DF000000011253",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Safety and Efficacy of ALD518 for Reducing Oral Mucositis in Head and Neck Cancer Subjects\", measuring Percent of Participants With All Grades of…, was terminated; reason given: \"due to lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Safety and Efficacy of ALD518 for Reducing Oral Mucositis in Head and Neck Cancer Subjects\", ALD518 meets this trial's primary outcome: Percent of Participants With All Grades of Oral Mucositis (OM) at a Radiation Dose of 55 Gy (and 3 more primary outcomes).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Oral Mucositis",
+    "sample_size": 76,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: ALD518 (biological); 0.9% saline (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"due to lack of efficacy\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Percent of Participants With Adverse Events, Serious Adverse Events and Clinically Significant Laboratory Abnormalities\"; number; percentage of participants; 5 rows): Placebo (n=23): \"Adverse events (AEs)\" 95.7, \"Serious adverse events\" 30.4, \"Clinically significant laboratory…\" 0, \"Treatment-related AEs\" 52.2, \"AEs leading to treatment discontinuation\" 0; ALD518 (160 mg) (n=32): \"Adverse events (AEs)\" 100, \"Serious adverse events\" 46.9, \"Clinically significant laboratory…\" 6.3, \"Treatment-related AEs\" 65.6, \"AEs leading to treatment discontinuation\" 3.1; ALD518 (320 mg) (n=21): \"Adverse events (AEs)\" 100, \"Serious adverse events\" 38.1, \"Clinically significant laboratory…\" 4.8, \"Treatment-related AEs\" 57.1, \"AEs leading to treatment discontinuation\" 4.8."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Oral Mucositis",
+    "ALD518"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Head and Neck Neoplasms",
+      "id": "MeSH:D006258"
+    },
+    {
+      "type": "drug",
+      "name": "ALD518",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01403064"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01403064",
+    "url": "https://clinicaltrials.gov/study/NCT01403064",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "due to lack of efficacy",
+      "briefTitle": "Safety and Efficacy of ALD518 for Reducing Oral Mucositis in Head and Neck Cancer Subjects",
+      "officialTitle": "A Phase 2, Multi-center, Randomized, Double-blind, Placebo-controlled Clinical Trial to Evaluate the Safety and Efficacy of ALD518 in the Reduction of Oral Mucositis in Subjects With Head and Neck Cancer Receiving Concomitant Chemotherapy and Radiotherapy",
+      "briefSummary": "The purpose of this study is to evaluate the safety and efficacy of ALD518 in modifying the course of oral mucositis in subjects with head and neck cancer receiving concomitant chemotherapy and radiotherapy",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 76,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-05-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-03"
+  },
+  "content_hash": "sha256:32ff74e2cfe6ec2a06d4522b4ffdf3f56744a363f5818fc3dd168945b1c70948"
+}

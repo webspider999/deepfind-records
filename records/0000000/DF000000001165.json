@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000001165",
+  "url": "https://deepfind.com/r/DF000000001165",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Use of Sucrose to Relieve Pain During Eye Exams in Infants\", was terminated; reason given: \"results did not show intervention was beneficial\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Use of Sucrose to Relieve Pain During Eye Exams in Infants\", sucrose solution shows a benefit.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Apnea of Prematurity; Retinopathy of Prematurity; Pain (planned enrolment 300, an estimate; not the number actually enrolled)"
+  },
+  "method": {
+    "description": "Interventional study; randomised; crossover; double-blind; primary purpose: prevention. Interventions: sucrose solution (dietary supplement)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"results did not show intervention was beneficial\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Apnea of Prematurity",
+    "Retinopathy of Prematurity",
+    "Pain",
+    "sucrose solution"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Apnea",
+      "id": "MeSH:D001049"
+    },
+    {
+      "type": "condition",
+      "name": "Retinopathy of Prematurity",
+      "id": "MeSH:D012178"
+    },
+    {
+      "type": "condition",
+      "name": "Pain",
+      "id": "MeSH:D010146"
+    },
+    {
+      "type": "other",
+      "name": "sucrose solution",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00161694"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00161694",
+    "url": "https://clinicaltrials.gov/study/NCT00161694",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "results did not show intervention was beneficial",
+      "briefTitle": "Use of Sucrose to Relieve Pain During Eye Exams in Infants",
+      "officialTitle": "Effectiveness of an Oral Sucrose Solution in Reducing Pain and Anxiety Associated With Neonatal Ophthalmologic Examination",
+      "briefSummary": "The purpose of this study is to see if an oral sucrose solution can comfort premature infants during their necessary eye exams. The investigators believe that the use of this solution prior to the eye exams will lead to a decrease in pain as measured by a rise in heart rate and a fall in oxygen saturation. In addition this will lead to a decrease in events in the 12 hours following examination. Events include episodes when the infants temporarily stop breathing, have a drop in their heart rates, or have a drop in their oxygen levels.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 300,
+        "type": "ESTIMATED"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2008-06-04"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04"
+  },
+  "content_hash": "sha256:c8b1baa682e773201c3f0b7ed93a4a933edf1b5091991ad5d05c94044447782f"
+}

@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000021729",
+  "url": "https://deepfind.com/r/DF000000021729",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Clinical Study for the Treatment With Interferon-ß-1a (IFNß-1a) of COVID-19 Patients\", measuring Time to negative conversion of SARS-CoV-2 nasopharyngeal swab, was terminated; reason given: \"Futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Clinical Study for the Treatment With Interferon-ß-1a (IFNß-1a) of COVID-19 Patients\", Interferon-ß-1a meets this trial's primary outcome: Time to negative conversion of SARS-CoV-2 nasopharyngeal swab.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: COVID-19 Virus Infection",
+    "sample_size": 56,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: Interferon-ß-1a (drug); Standard of Care (SOC) (combination product)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "COVID-19 Virus Infection",
+    "Interferon-ß-1a"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "COVID-19",
+      "id": "MeSH:D000086382"
+    },
+    {
+      "type": "drug",
+      "name": "Interferon-ß-1a",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04449380"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04449380",
+    "url": "https://clinicaltrials.gov/study/NCT04449380",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "Clinical Study for the Treatment With Interferon-ß-1a (IFNß-1a) of COVID-19 Patients",
+      "officialTitle": "Randomized, Controlled, Open Label, Phase 2 Clinical Trial of Interferon-β-1a (IFNβ-1a) in COVID-19 Patients",
+      "briefSummary": "Pharmacological therapies of proven efficacy in coronavirus disease 2019 (COVID-19) are still lacking.\n\nSince two clinical stages of COVID-19 are emerging, an early one with typical clinical characteristics of a viral infection (fever, malaise, cough) and a later one with pneumonia leading to progressive respiratory failure, associated with heavy, cytokine-mediated, inflammation, an intervention by a compound possessing both antiviral activity and immunomodulatory effects would be most effective at the earliest possible stage.\n\nThe purpose of this clinical trial is to test the efficacy of Interferon-β-1a (IFNβ-1a), in COVID-19 patients in an open label, randomized clinical trial.\n\nThe design of the study is to test IFNβ-1a in addition to standard of care compared with standard of care alone.\n\nThe primary outcome is the time to negative conversion of Severe Acute Respiratory Syndrome-CoronaVirus-2 (SARS-CoV-2) nasopharyngeal swabs.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 56,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2021-05-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2021-03-30"
+  },
+  "content_hash": "sha256:5661baee348cd4a1beff3554dd6f224289cdf21eea693a7025b738b1a24fc98c"
+}

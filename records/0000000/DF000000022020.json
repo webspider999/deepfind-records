@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000022020",
+  "url": "https://deepfind.com/r/DF000000022020",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"CORVax12: SARS-CoV-2 Spike (S) Protein Plasmid DNA Vaccine Trial for COVID-19 (SARS-CoV-2)\", measuring only safety, was terminated; reason given: \"Study was ended prematurely due to lack of efficacy. As per…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"CORVax12: SARS-CoV-2 Spike (S) Protein Plasmid DNA Vaccine Trial for COVID-19 (SARS-CoV-2)\", CORVax and Cliniporator with or without IL-12 plasmid shows a benefit (this trial's primary outcomes measure only safety).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: SARS-CoV-2",
+    "sample_size": 16,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; non-randomised; parallel groups; open label; primary purpose: prevention. Interventions: CORVax (drug); IL-12 plasmid (drug); Cliniporator (device)",
+    "design": "non-randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was ended prematurely due to lack of efficacy. As per FDA guidance, our site continued to follow enrolled subjects through the 180 day safety visit.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Number of Participants With Adverse Events Occurring on Day 1\"; number of participants; Participants; 4 rows): 1A: Age 18-50; CORVax (n=3): \"Grade 1\" 2, \"Grade 2\" 0, \"Grade 3\" 0, \"Grade 4\" 0; 1B: Age 18-50; CORVax + pIL-12 (n=3): \"Grade 1\" 1, \"Grade 2\" 1, \"Grade 3\" 0, \"Grade 4\" 0; 2A: Age > 50; CORVax (n=2): \"Grade 1\" 0, \"Grade 2\" 0, \"Grade 3\" 0, \"Grade 4\" 0; 2B: Age > 50; CORVax + pIL-12 (n=3): \"Grade 1\" 1, \"Grade 2\" 0, \"Grade 3\" 0, \"Grade 4\" 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "SARS-CoV-2",
+    "CORVax",
+    "IL-12 plasmid",
+    "Cliniporator"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "CORVax",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "IL-12 plasmid",
+      "id": null
+    },
+    {
+      "type": "other",
+      "name": "Cliniporator",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04627675"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04627675",
+    "url": "https://clinicaltrials.gov/study/NCT04627675",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; the arms under test give the same treatments, one alone and the others with something added, and the registry does not say which is new, so the claim names them as \"with or without\"); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study was ended prematurely due to lack of efficacy. As per FDA guidance, our site continued to follow enrolled subjects through the 180 day safety visit.",
+      "briefTitle": "CORVax12: SARS-CoV-2 Spike (S) Protein Plasmid DNA Vaccine Trial for COVID-19 (SARS-CoV-2)",
+      "officialTitle": "CORVax12 - a Phase I Trial of SARS-CoV-2 Spike (S) Protein Plasmid DNA Vaccine (CORVax) +/- pIL-12 (Tavokinogene Telseplasmid) in Healthy Volunteers, With Immunodynamic Biomarker Monitoring of Coordinated Cellular/Humoral Response",
+      "briefSummary": "This is a Phase 1, open-label study to evaluate the safety profile of CORVax +/- pIL-12, (electroporated SARS-CoV-2 spike (S) protein plasmid DNA vaccine with or without the combination of electroporated IL-12p70 plasmid.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 16,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-10-26"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2022-12-28"
+  },
+  "content_hash": "sha256:af6b380e60c8b2a66517f44ebc9f4766668085eaa5f87b946fe0ebcddf23bfdc"
+}
