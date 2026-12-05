@@ -16,3 +16,6 @@ jobs:
           python-version: "3.12"
       - run: pip install -r negative-result-record/requirements.txt
       - run: python -I tools/check_store.py --format negative-result-record
+      # the monthly snapshot's builder and the archive's metadata, so neither rots between snapshots
+      - run: python -I tools/snapshot.py --month 2000-01 --out /tmp/snapshot-check
+      - run: python -I -c "import json; z = json.load(open('.zenodo.json')); assert z['upload_type'] == 'dataset' and z['license'] == 'cc-by-4.0'"

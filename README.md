@@ -35,7 +35,17 @@ are issued only to exactly those records.
 - `ledger/issued.jsonl`: one line per issued ID and version, never edited
 - `ledger/reserved.json`: numbers kept for the format's examples
 - `tools/check_store.py`: the rules every change must keep (run on every push)
+- `tools/snapshot.py`: builds the monthly snapshot (below)
+- `.zenodo.json` and `CITATION.cff`: how to cite the store, for Zenodo and for GitHub's "Cite this repository"
 - `AGENTS.md`: the terms in plain words, for AI agents and the people they work for
+
+## Snapshots
+
+Once a month a workflow (`.github/workflows/snapshot.yml`) makes a release named `snapshot-<YYYY-MM>`, when the records or
+the ledger changed since the last one and the store's own check passes. It holds every record as one JSON Lines file (the
+same data as each record's own address), its SHA-256, and `manifest.json`: the counts by source, kind, tier, status and
+version, and the store's commit. Once this repository is linked to Zenodo, Zenodo archives each release, the repository at
+its tag, with a DOI. No snapshot has been made yet.
 
 ## Licence
 

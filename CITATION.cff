@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: >-
+  Cite each record by its DeepFind ID and address, for example
+  "DeepFind DF000000000389, https://deepfind.com/r/DF000000000389".
+  To cite many records at once, cite the monthly snapshot release that holds them.
+title: "DeepFind records: the library of failed attempts"
+type: dataset
+authors:
+  - name: DeepFind
+url: "https://deepfind.com"
+repository: "https://github.com/webspider999/deepfind-records"
+license: CC-BY-4.0
+abstract: >-
+  The issued records of DeepFind, the library of failed attempts. Each record reports one attempt that failed: what was
+  tried, what happened, and where the source records it, with a permanent DeepFind ID, written in the open Negative
+  Result Record format. What a record takes from its source stays under the source's own terms (source.licence).
+keywords:
+  - failed attempts
+  - negative results
+  - research waste
+  - open data

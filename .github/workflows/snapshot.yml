@@ -1,0 +1,64 @@
+name: snapshot
+# Once a month, every issued record as one release: snapshot-<YYYY-MM>, holding the records as JSON Lines, its SHA-256 and a
+# manifest (tools/snapshot.py). Made only when the records or the ledger changed since the last snapshot, and only after the
+# store's own check passes. Once this repository is linked to Zenodo, Zenodo archives each release (the repository at its
+# tag) with a DOI.
+on:
+  schedule:
+    - cron: "23 7 1 * *"
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "YYYY-MM (default: this month, UTC)"
+        required: false
+      force:
+        description: "make it even if nothing changed since the last snapshot (yes/no)"
+        required: false
+        default: "no"
+permissions:
+  contents: write
+concurrency: snapshot
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/checkout@v5
+        with:
+          repository: webspider999/negative-result-record
+          path: negative-result-record
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r negative-result-record/requirements.txt
+      - run: python -I tools/check_store.py --format negative-result-record
+      - name: Is there anything new since the last snapshot?
+        id: new
+        env:
+          MONTH: ${{ inputs.month }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          month="${MONTH:-$(date -u +%Y-%m)}"
+          echo "$month" | grep -Eq '^20[0-9]{2}-(0[1-9]|1[0-2])$' || { echo "month must be YYYY-MM"; exit 1; }
+          echo "month=$month" >> "$GITHUB_OUTPUT"
+          if git rev-parse -q --verify "refs/tags/snapshot-$month" >/dev/null; then
+            echo "snapshot-$month already exists"; echo "make=no" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          last=$(git tag -l 'snapshot-*' --sort=-creatordate | head -1)
+          if [ -n "$last" ] && [ "$FORCE" != "yes" ] && git diff --quiet "$last" HEAD -- records ledger; then
+            echo "no change to the records or the ledger since $last"; echo "make=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "make=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.new.outputs.make == 'yes'
+        run: python -I tools/snapshot.py --month "${{ steps.new.outputs.month }}" --out snapshot
+      - if: steps.new.outputs.make == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          M: ${{ steps.new.outputs.month }}
+        run: |
+          gh release create "snapshot-$M" --target "$GITHUB_SHA" --title "DeepFind records, snapshot $M" \
+            --notes-file snapshot/notes.md \
+            "snapshot/deepfind-records-$M.jsonl" "snapshot/deepfind-records-$M.jsonl.sha256" snapshot/manifest.json
