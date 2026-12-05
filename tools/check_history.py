@@ -1,0 +1,84 @@
+"""What the store has published never changes, across a whole push (lesson audit, 5 Dec 2026, A-89: the workflow compared
+the ledger with the last commit only, so a record edited and its ledger line re-hashed in one commit, then any second
+commit, went through; reserved.json could lose a number and runs.json could raise a run's figures unseen).
+
+  python -I tools/check_history.py --before <commit>
+
+Against <commit> (the push's `before`, or a pull request's base):
+1. ledger/issued.jsonl only grows: its old lines are the first lines of the new file, byte for byte.
+2. ledger/reserved.json only grows: every reserved number stays, unchanged.
+3. ledger/runs.json only grows: every run it described stays, its figures unchanged.
+4. An issued record's file changes only with a new ledger line for its ID in the same push (a new version), and is
+   never removed or moved.
+Prints what changed, never record text. A <commit> that is not in the history (a new branch, a force push) fails: the
+store's main allows neither.
+"""
+import argparse
+import json
+import subprocess
+import sys
+
+
+def git(*args):
+    return subprocess.run(["git", *args], capture_output=True, text=True)
+
+
+def at(commit, path):
+    p = git("show", f"{commit}:{path}")
+    return p.stdout if p.returncode == 0 else None
+
+
+def compare(old, new):
+    """old, new: {path: text or None} for the ledger files and {"records": {path: text}}. Returns problems."""
+    errs = []
+    ol, nl = (old["ledger/issued.jsonl"] or "").splitlines(), (new["ledger/issued.jsonl"] or "").splitlines()
+    if nl[:len(ol)] != ol:
+        errs.append("ledger/issued.jsonl: a line already published was changed or removed")
+    added = {json.loads(x)["id"] for x in nl[len(ol):] if x.strip()}
+    if old["ledger/reserved.json"]:
+        o = {r["number"]: r for r in json.loads(old["ledger/reserved.json"])["reserved"]}
+        n = {r["number"]: r for r in json.loads(new["ledger/reserved.json"] or '{"reserved": []}')["reserved"]}
+        for k, r in o.items():
+            if n.get(k) != r:
+                errs.append(f"ledger/reserved.json: reserved number {k} ({r['id']}) was removed or changed")
+    if old["ledger/runs.json"]:
+        o = {r["run"]: r for r in json.loads(old["ledger/runs.json"])["runs"]}
+        n = {r["run"]: r for r in json.loads(new["ledger/runs.json"] or '{"runs": []}')["runs"]}
+        for k, r in o.items():
+            if n.get(k) != r:
+                errs.append(f"ledger/runs.json: run {k}'s figures were removed or changed")
+    for path, text in old["records"].items():
+        rid = path.rsplit("/", 1)[-1][:-5]
+        if path not in new["records"]:
+            errs.append(f"{path}: an issued record's file was removed or moved")
+        elif new["records"][path] != text and rid not in added:
+            errs.append(f"{path}: an issued record changed with no new ledger line for it")
+    return errs
+
+
+def snapshot(commit):
+    files = {p: at(commit, p) for p in ("ledger/issued.jsonl", "ledger/reserved.json", "ledger/runs.json")}
+    ls = git("ls-tree", "-r", "--name-only", commit, "records").stdout.split()
+    files["records"] = {p: at(commit, p) for p in ls if p.endswith(".json")}
+    return files
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--before", required=True)
+    a = ap.parse_args()
+    if set(a.before) == {"0"}:
+        print("no earlier commit to compare with (a new branch): refused, the store's main is never created anew")
+        return 1
+    if git("cat-file", "-e", f"{a.before}^{{commit}}").returncode != 0:
+        print(f"{a.before} is not in this history: a force push or a shallow checkout; refused")
+        return 1
+    errs = compare(snapshot(a.before), snapshot("HEAD"))
+    print(f"against {a.before[:7]}: " + ("everything published is unchanged" if not errs else f"{len(errs)} problems"))
+    for e in errs:
+        print("  " + e)
+    return 1 if errs else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

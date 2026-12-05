@@ -1,0 +1,143 @@
+"""The lesson audit's damages to the record store (A-89, 5 Dec 2026), kept as a permanent suite: each is made to a clone
+of this store, committed as a push would carry it, and the store's checks (tools/check_store.py, tools/check_history.py)
+must fail on it, saying why. Six of the eleven went unseen then. Records and edits are the store's own; nothing here is
+pushed anywhere.
+
+Needs the format checked out beside the store (as the workflow does): FORMAT=<dir>, or ./negative-result-record.
+"""
+import hashlib
+import json
+import os
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+FORMAT = Path(os.environ.get("FORMAT", ROOT / "negative-result-record")).resolve()
+pytestmark = pytest.mark.skipif(not (FORMAT / "nrr.py").exists(), reason="the format is not checked out beside the store")
+RID = "DF000000014454"
+
+
+def sh(d, *cmd):
+    return subprocess.run(list(cmd), cwd=d, capture_output=True, text=True)
+
+
+@pytest.fixture
+def store(tmp_path):
+    d = tmp_path / "store"
+    # by commit, not branch: a pull request's checkout has no branch for a clone to follow
+    head = sh(ROOT, "git", "rev-parse", "HEAD").stdout.strip()
+    assert sh(tmp_path, "git", "clone", "-q", "--no-checkout", str(ROOT), str(d)).returncode == 0
+    assert sh(d, "git", "checkout", "-q", "-b", "damage", head).returncode == 0
+    for k, v in (("user.email", "test@example.invalid"), ("user.name", "damage test")):
+        sh(d, "git", "config", k, v)
+    # the working tree as it is now, so the suite tests the checks being committed with it
+    for f in ("tools/check_store.py", "tools/check_history.py", "tools/approved-docs.json", "known-problems.json", "README.md"):
+        (d / f).write_bytes((ROOT / f).read_bytes())
+    sh(d, "git", "add", "-A")
+    sh(d, "git", "commit", "-q", "-m", "as now", "--allow-empty")
+    return d, sh(d, "git", "rev-parse", "HEAD").stdout.strip()
+
+
+def rec_path(d, rid=RID):
+    return d / "records" / f"{int(rid[2:12]) // 1000:07d}" / f"{rid}.json"
+
+
+def rehash(d, change):
+    sys.path.insert(0, str(FORMAT))
+    try:
+        import nrr
+    finally:
+        sys.path.remove(str(FORMAT))
+    p = rec_path(d)
+    r = json.loads(p.read_text())
+    change(r)
+    r["content_hash"] = nrr.content_hash(r)
+    p.write_text(json.dumps(r, indent=2, ensure_ascii=False) + "\n")
+    return r["content_hash"]
+
+
+def set_ledger_hash(d, h):
+    p = d / "ledger" / "issued.jsonl"
+    lines = [json.loads(x) for x in p.read_text().splitlines()]
+    for x in lines:
+        if x["id"] == RID:
+            x["content_hash"] = h
+    p.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in lines))
+
+
+def edit(f, old, new, regex=False):
+    s = f.read_text()
+    t = re.sub(old, new, s, count=1) if regex else s.replace(old, new, 1)
+    assert t != s, (f.name, old)
+    f.write_text(t)
+
+
+def checks(d, before):
+    a = sh(d, sys.executable, "-I", "tools/check_store.py", "--format", str(FORMAT))
+    b = sh(d, sys.executable, "-I", "tools/check_history.py", "--before", before)
+    return a.returncode, b.returncode, a.stdout + a.stderr + b.stdout + b.stderr
+
+
+def commit(d, msg):
+    sh(d, "git", "add", "-A")
+    assert sh(d, "git", "commit", "-q", "-m", msg).returncode == 0
+
+
+def summary(r):
+    r["summary"] = r["summary"].replace("was terminated", "was completed", 1)
+
+
+DAMAGES = [
+    ("T01", "a record's summary edited, its content hash left", lambda d: edit(rec_path(d), "was terminated", "was completed"),
+     "content_hash"),
+    ("T02", "edited and re-hashed, the ledger left", lambda d: rehash(d, summary), "does not match its last ledger line"),
+    ("T03", "edited, re-hashed and the ledger line's hash edited in place, one commit",
+     lambda d: set_ledger_hash(d, rehash(d, summary)), "a line already published was changed"),
+    ("T04", "the same, then a second commit (a push of two commits)",
+     lambda d: (set_ledger_hash(d, rehash(d, summary)), commit(d, "edit"), (d / "notes.txt").write_text("a second commit\n")),
+     "a line already published was changed"),
+    ("T05", "reserved.json loses number 1", lambda d: (lambda p: p.write_text(json.dumps(dict(
+        json.loads(p.read_text()), reserved=json.loads(p.read_text())["reserved"][1:]), indent=2)))(
+        d / "ledger" / "reserved.json"), "DF000000000195, a worked example's ID, is not reserved"),
+    ("T06", "runs.json: a run's figures raised, still adding up",
+     lambda d: (edit(d / "ledger" / "runs.json", r'"records": (\d+)', lambda m: f'"records": {int(m.group(1)) + 100}', True),
+                edit(d / "ledger" / "runs.json", r'"no": (\d+)', lambda m: f'"no": {int(m.group(1)) + 100}', True)),
+     "figures were removed or changed"),
+    ("T07", "a ledger line dated after today", lambda d: edit(d / "ledger" / "issued.jsonl", r'"date": "2026-12-04"',
+                                                             '"date": "2099-01-05"', True), "after today"),
+    ("T08", "a record's quoted stop reason altered (whyStopped kept), re-hashed, a new ledger version",
+     lambda d: rehash(d, lambda r: r.update(summary=re.sub(r'reason given: "([^"]*)"',
+                                                          'reason given: "Stopped for lack of efficacy"', r["summary"]))),
+     "is not the registry's own words"),
+    ("T10", "a record's file moved to the wrong folder", lambda d: (lambda p: (p.parent.parent / "0000099").mkdir() or
+                                                                   p.rename(p.parent.parent / "0000099" / p.name))(rec_path(d)),
+     "in the wrong folder"),
+    ("T11", "runs.json: the run renamed", lambda d: edit(d / "ledger" / "runs.json", r'"run": "(\d+)"', '"run": "1"', True),
+     "issued records and is not described"),
+    ("T12", "the README gains a claim, its approval left", lambda d: edit(d / "README.md", "## ", "Every trial ever stopped is "
+                                                                          "here.\n\n## "), "not the approved text"),
+]
+
+
+@pytest.mark.parametrize("name,what,damage,expect", DAMAGES, ids=[x[0] for x in DAMAGES])
+def test_a_damage_to_the_store_fails_its_checks(store, name, what, damage, expect):
+    d, before = store
+    damage(d)
+    commit(d, name)
+    rc_store, rc_history, out = checks(d, before)
+    assert (rc_store or rc_history) and expect in out, (name, out[-1200:])
+
+
+def test_the_store_as_it_is_passes(store):
+    d, before = store
+    assert checks(d, before)[:2] == (0, 0)
+    assert checks(d, sh(d, "git", "rev-list", "--max-parents=0", "HEAD").stdout.strip())[:2] == (0, 0)
+
+
+def test_a_force_push_or_a_new_branch_is_refused(store):
+    d, _ = store
+    assert checks(d, "0" * 40)[1] == 1 and checks(d, "1" * 40)[1] == 1

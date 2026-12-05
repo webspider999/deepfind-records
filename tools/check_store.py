@@ -11,9 +11,16 @@
 4. Every ledger line has its record file, and no record file is missing from the ledger.
 5. No draft ID appears anywhere in a record's text.
 6. known-problems.json lists only issued IDs, every class with its lesson, how it was found and what a reader may get
-   wrong, and counts that are its own.
+   wrong, and counts that are its own; README.md says its count.
+7. (lesson audit, 5 Dec 2026, A-89) The two worked examples' IDs stay reserved; every ledger date lies between the first
+   issue (2026-12-04) and today; a stop reason a record quotes is the registry's own words (source.original_labels.
+   whyStopped), apart from records listed as known problems of that class; the store's own documents are the approved
+   ones (tools/approved-docs.json: change one in a commit that approves it with --approve-docs, so it shows as a reviewed
+   change). What was published never changes across a push: tools/check_history.py.
 """
 import argparse
+import datetime
+import hashlib
 import importlib.util
 import json
 import os
@@ -21,12 +28,34 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# the format's two worked examples (SPEC.md, examples/), kept here apart from reserved.json so dropping one is seen
+EXAMPLES = {1: "DF000000000195", 2: "DF000000000292"}
+FIRST_ISSUE = "2026-12-04"
+DOCS = ("README.md", "AGENTS.md", "LICENSE", "CITATION.cff", ".zenodo.json")
+APPROVED = os.path.join(ROOT, "tools", "approved-docs.json")
+ELL = "\u2026"
+
+
+def doc_hashes():
+    return {f: hashlib.sha256(open(os.path.join(ROOT, f), "rb").read()).hexdigest()
+            for f in DOCS if os.path.exists(os.path.join(ROOT, f))}
+
+
+def norm_ws(t):
+    return re.sub(r"\s+", " ", t).strip()
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--format", required=True)
+    ap.add_argument("--approve-docs", action="store_true", help="record the store's documents as they are now as approved")
     a = ap.parse_args()
+    if a.approve_docs:
+        json.dump({"about": "SHA-256 of each of the store's own documents as last approved. Change a document only in a "
+                            "commit that also changes this file (python -I tools/check_store.py --format <dir> "
+                            "--approve-docs), so the change is a reviewed one.", "docs": doc_hashes()},
+                  open(APPROVED, "w"), indent=1)
+        open(APPROVED, "a").write("\n")
     spec = importlib.util.spec_from_file_location("nrr", os.path.join(a.format, "nrr.py"))
     nrr = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(nrr)
@@ -36,6 +65,9 @@ def main():
     for n, r in reserved.items():
         if nrr.id_make(n) != r["id"]:
             errors.append(f"reserved {n}: {r['id']} is not its ID")
+    for n, i in EXAMPLES.items():
+        if (reserved.get(n) or {}).get("id") != i:
+            errors.append(f"ledger/reserved.json: {i}, a worked example's ID, is not reserved as number {n}")
     path = os.path.join(ROOT, "ledger", "issued.jsonl")
     ledger = [json.loads(l) for l in open(path)] if os.path.exists(path) else []
     by_id, numbers, sources = {}, {}, {}
@@ -53,6 +85,8 @@ def main():
         src = (e["source"]["name"], e["source"]["record_id"])
         if sources.setdefault(src, e["id"]) != e["id"]:
             errors.append(f"{where}: {src[1]} already has {sources[src]}")
+        if not FIRST_ISSUE <= str(e["date"]) <= datetime.date.today().isoformat():
+            errors.append(f"{where}: dated {e['date']}, before the first issue or after today")
         if e["number"] in reserved:
             errors.append(f"{where}: reserved number {e['number']} ({reserved[e['number']]['id']}) is never issued")
         versions = by_id.setdefault(e["id"], [])
@@ -60,6 +94,8 @@ def main():
             errors.append(f"{where}: {e['id']} version {e['version']} out of order")
         versions.append(e)
 
+    verbatim_known = set(json.load(open(os.path.join(ROOT, "known-problems.json"), encoding="utf-8"))["classes"]
+                         .get("stop_reason_quote_not_verbatim", {}).get("ids", []))
     files = {}
     for dirpath, _, names in os.walk(os.path.join(ROOT, "records")):
         for name in names:
@@ -79,6 +115,12 @@ def main():
             errors.append(f"{df_id}: in the wrong folder")
         if rec.get("url") != "https://deepfind.com/r/" + df_id:
             errors.append(f"{df_id}: url is not its own address")
+        why = (rec["source"].get("original_labels") or {}).get("whyStopped") or ""
+        q = re.search(r'reason given: "([^"]*)"', rec.get("summary", ""))
+        if q and why and df_id not in verbatim_known and any(
+                len(x.strip()) >= 3 and norm_ws(x).rstrip(".") not in norm_ws(why).replace('"', "'")
+                for x in q.group(1).split(ELL)):
+            errors.append(f"{df_id}: the stop reason it quotes is not the registry's own words")
         if re.search(r"DF9\d{11}", json.dumps(rec)):
             errors.append(f"{df_id}: a draft ID in its text")
         last = (by_id.get(df_id) or [None])[-1]
@@ -118,6 +160,12 @@ def main():
     said = re.search(r"(\d+) of the (\d+) have at\s+least one", open(os.path.join(ROOT, "README.md"), encoding="utf-8").read())
     if not said or (int(said.group(1)), int(said.group(2))) != (len(listed), len(issued_ids)):
         errors.append("README.md: its count of records with a known problem is not known-problems.json's")
+    approved = json.load(open(APPROVED)).get("docs", {}) if os.path.exists(APPROVED) else {}
+    for f, h in doc_hashes().items():
+        if approved.get(f) != h:
+            errors.append(f"{f}: not the approved text (approve a reviewed change with --approve-docs)")
+    for f in set(approved) - set(doc_hashes()):
+        errors.append(f"{f}: approved, and missing")
     print(f"{len(files)} records, {len(ledger)} ledger lines, {len(reserved)} reserved numbers: "
           + ("all rules hold" if not errors else f"{len(errors)} problems"))
     for x in errors[:50]:
