@@ -125,8 +125,9 @@ DAMAGES = [
                                                                       '"records": 3220'), "selection does not run"),
     ("T14", "a dated promise whose date has passed", lambda d: edit(d / "CITATION.cff", "from January 2027",
                                                                      "from January 2020"), "which has passed"),
-    ("T15", "a compiled test file committed", lambda d: (d / "tests" / "__pycache__").mkdir(exist_ok=True) or
-     (d / "tests" / "__pycache__" / "x.pyc").write_bytes(b"\x00") or sh(d, "git", "add", "-f", "tests/__pycache__/x.pyc"),
+    ("T15", "a compiled test file committed", lambda d: ((d / "tests" / "__pycache__").mkdir(exist_ok=True),
+                                                       (d / "tests" / "__pycache__" / "x.pyc").write_bytes(b"\x00"),
+                                                       sh(d, "git", "add", "-f", "tests/__pycache__/x.pyc")),
      "a compiled or cached file is tracked"),
     ("T12", "the README gains a claim, its approval left", lambda d: edit(d / "README.md", "## ", "Every trial ever stopped is "
                                                                           "here.\n\n## "), "not the approved text"),
