@@ -14,7 +14,7 @@ every check below, not every failed attempt there is: no record of something doe
 Every record issued so far counts against its claim: none that does not, or cannot say, has been issued yet. Reviews after
 the first issue found problems in some of them. `known-problems.json` lists every issued record with a known problem, by
 class: what a reader may get wrong, the lesson it comes from in DeepFind's lesson banks, and how it was found (an exact
-scan, a scan whose hits are read before the fix, or a person's or blind reader's reading). 142 of the 240 have at
+scan, a scan whose hits are read before the fix, or a person's or blind reader's reading). 145 of the 240 have at
 least one, among them about 20 that count against their claim a stop that may rest on another trial of the same drug, and
 15 that count an efficacy stop against a trial that measured only safety: by the format's own rule both should be
 `unclear`. Each listed record gets version 2 once serving earlier versions is built; until then read a listed record with

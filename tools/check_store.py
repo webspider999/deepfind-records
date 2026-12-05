@@ -113,6 +113,11 @@ def main():
             listed.add(i)
     if kp.get("records_with_a_known_problem") != len(listed) or kp.get("issued") != len(issued_ids):
         errors.append("known-problems.json: its counts are not the IDs it lists and the issued records")
+    # the README says how many: it must say the file's own count (fix round, 5 Dec 2026: three classes added moved
+    # 142 to 145, and only a check keeps the sentence from going stale)
+    said = re.search(r"(\d+) of the (\d+) have at\s+least one", open(os.path.join(ROOT, "README.md"), encoding="utf-8").read())
+    if not said or (int(said.group(1)), int(said.group(2))) != (len(listed), len(issued_ids)):
+        errors.append("README.md: its count of records with a known problem is not known-problems.json's")
     print(f"{len(files)} records, {len(ledger)} ledger lines, {len(reserved)} reserved numbers: "
           + ("all rules hold" if not errors else f"{len(errors)} problems"))
     for x in errors[:50]:

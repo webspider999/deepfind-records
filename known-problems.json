@@ -1,7 +1,7 @@
 {
  "about": "Issued DeepFind records with a known problem, by class. Each class names the lesson it comes from (in DeepFind's lesson banks), how it was found and what a reader may get wrong. Every listed record gets version 2 once serving earlier versions is built; until then read a listed record with its problem in mind. A record not listed has no known problem, which is not proof it has none.",
  "made_by": "deepfind-pipeline review/known_problems.py",
- "records_with_a_known_problem": 142,
+ "records_with_a_known_problem": 145,
  "issued": 240,
  "classes": {
   "stop_may_rest_on_another_trial": {
@@ -323,6 +323,34 @@
     "DF000000022990",
     "DF000000024154"
    ]
+  },
+  "harm_measure_as_an_outcome_met": {
+   "lesson": "L-ctgov-45",
+   "found_by": "scan, to be read",
+   "says": "The claim says a treatment 'meets' a primary outcome that measures harm or safety (\"Incidence of Grade 3-4 Esophagitis\"), or the trial measured mainly safety; a stop then says nothing about whether the treatment works.",
+   "ids": [
+    "DF000000022796"
+   ]
+  },
+  "operation_named_in_a_safety_claim": {
+   "lesson": "L-ctgov-45",
+   "found_by": "scan, to be read",
+   "says": "The safety claim names an operation or radiation as one of the treatments tested (\"gemcitabine, cisplatin and therapeutic conventional surgery can be used safely\"), so a stop for the drugs' toxicity reads as the operation's.",
+   "ids": [
+    "DF000000002038",
+    "DF000000002814",
+    "DF000000003687",
+    "DF000000006306",
+    "DF000000008052",
+    "DF000000017073",
+    "DF000000022505"
+   ]
+  },
+  "combination_read_as_separate_arms": {
+   "lesson": "L-ctgov-45",
+   "found_by": "scan, to be read",
+   "says": "The record says the treatments were given in arms of their own, but the registry describes them given together (lopinavir/ritonavir with atazanavir, NCT00420355): what was tested is the combination.",
+   "ids": []
   },
   "stop_of_one_cohort_read_as_the_trial": {
    "lesson": "L-ctgov-44",
