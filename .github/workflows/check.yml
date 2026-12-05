@@ -21,4 +21,4 @@ jobs:
       - run: python -I tools/snapshot.py --as-of 2000-01-01 --out /tmp/snapshot-check
       - run: python -I -c "import json; z = json.load(open('.zenodo.json')); assert z['upload_type'] == 'dataset' and z['license'] == 'cc-by-4.0'"
       # both workflows check the format at the same pinned commit
-      - run: test "$(grep -h 'ref:' .github/workflows/check.yml .github/workflows/snapshot.yml | sort -u | wc -l)" = 1
+      - run: test "$(grep -hE '^ +ref: [0-9a-f]{40}$' .github/workflows/check.yml .github/workflows/snapshot.yml | sort -u | wc -l)" = 1
