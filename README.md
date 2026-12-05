@@ -9,6 +9,18 @@ Only issued records are here. Drafts (IDs starting `DF9`) are never published as
 record came from, to trace it, and a draft ID is never a citation. These are the records issued so far, each after passing
 every check below, not every failed attempt there is: no record of something does not mean it was never tried.
 
+## Known problems
+
+Every record issued so far counts against its claim: none that does not, or cannot say, has been issued yet. Reviews after
+the first issue found problems in some of them. `known-problems.json` lists every issued record with a known problem, by
+class: what a reader may get wrong, the lesson it comes from in DeepFind's lesson banks, and how it was found (an exact
+scan, a scan whose hits are read before the fix, or a person's or blind reader's reading). 142 of the 240 have at
+least one, among them about 20 that count against their claim a stop that may rest on another trial of the same drug, and
+15 that count an efficacy stop against a trial that measured only safety: by the format's own rule both should be
+`unclear`. Each listed record gets version 2 once serving earlier versions is built; until then read a listed record with
+its problem in mind. A record not listed has no known problem, which is not proof that it has none. `tools/check_store.py`
+holds the file to the ledger (every listed ID issued, every class complete).
+
 ## What an ID promises
 
 - `DF` + 12 digits: a running number and two check digits (ISO 7064 MOD 97-10). Every single wrong digit and every swap of

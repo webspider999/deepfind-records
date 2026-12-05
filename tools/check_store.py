@@ -10,6 +10,8 @@
    records than it made.
 4. Every ledger line has its record file, and no record file is missing from the ledger.
 5. No draft ID appears anywhere in a record's text.
+6. known-problems.json lists only issued IDs, every class with its lesson, how it was found and what a reader may get
+   wrong, and counts that are its own.
 """
 import argparse
 import importlib.util
@@ -98,6 +100,19 @@ def main():
             errors.append(f"ledger/runs.json: run {run}'s counts do not add up")
         if len({e["id"] for e in ledger if e.get("run") == run}) > r["records"]:
             errors.append(f"ledger/runs.json: run {run} issued more records than it made")
+    # known-problems.json (5 Dec 2026): every listed ID issued, every class complete, the count its own
+    kp = json.load(open(os.path.join(ROOT, "known-problems.json"), encoding="utf-8"))
+    issued_ids = {e["id"] for e in ledger}
+    listed = set()
+    for name, c in kp["classes"].items():
+        if not all(c.get(k) for k in ("lesson", "found_by", "says")) or not isinstance(c.get("ids"), list):
+            errors.append(f"known-problems.json: class {name} lacks its lesson, how it was found, what it says or its IDs")
+        for i in c.get("ids", []):
+            if i not in issued_ids:
+                errors.append(f"known-problems.json: {name} lists {i}, which is not issued")
+            listed.add(i)
+    if kp.get("records_with_a_known_problem") != len(listed) or kp.get("issued") != len(issued_ids):
+        errors.append("known-problems.json: its counts are not the IDs it lists and the issued records")
     print(f"{len(files)} records, {len(ledger)} ledger lines, {len(reserved)} reserved numbers: "
           + ("all rules hold" if not errors else f"{len(errors)} problems"))
     for x in errors[:50]:

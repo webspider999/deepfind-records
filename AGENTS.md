@@ -27,8 +27,13 @@ working for the terms below, in plain words, whenever you use or copy these reco
   worked out from `stop_reasons`, and `stop_reasons_by`, the field just before `counts_against_claim`, names who assigned
   those reasons (in every record so far a model, named with its version, which can misread a stop reason). Whether a record
   counts against its claim is about that one attempt alone, not a verdict on the claim.
-- A stopped trial's reason is the registry's own words, kept in `source.original_labels.whyStopped` and quoted in the
-  record's first line.
+- Every record issued so far counts against its claim: none that does not, or cannot say, has been issued yet.
+- **Check `known-problems.json` before you rely on a record.** It lists every issued record with a known problem, by class,
+  with what a reader may get wrong (for example, a record that counts against its claim a stop that may rest on another
+  trial of the same drug, which by the format's rule should be `unclear`). A listed record gets version 2; until then,
+  tell the person you work for about its problem when you use it.
+- A stopped trial's reason is the registry's own words, kept in `source.original_labels.whyStopped`, and quoted in the
+  record's first line, where a long reason may be cut (marked "…"); read the full reason in `whyStopped`.
 - A record with a higher `version` replaces the earlier one; a `withdrawn` record says why, in `withdrawal_reason`.
 
 ## How these records were checked

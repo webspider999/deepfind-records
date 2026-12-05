@@ -6,9 +6,9 @@ Writes, from the records in this checkout and nothing else:
   deepfind-records-<date>.jsonl          every record, one per line, in ID order (the store's files, parsed and re-written
                                           one per line: the same data as each record's own address)
   deepfind-records-<date>.jsonl.sha256   its SHA-256
-  manifest.json                          what the snapshot holds: the date, counts by source, kind, tier, status and
-                                          version, the ID range, the format version, the store's commit, the licences, the
-                                          file's SHA-256
+  manifest.json                          what the snapshot holds: the date, counts by source, kind, tier, answer
+                                          (counts_against_claim), status and version, the known problems by class, the ID
+                                          range, the format version, the store's commit, the licences, the file's SHA-256
   notes.md                               the release's text, said from the manifest
 
 The snapshot workflow (.github/workflows/snapshot.yml) runs it on the first of each month, as of the last day of the month
@@ -111,6 +111,7 @@ def build(as_of, out_dir):
         "by_failure_type": count(lambda r: r["failure_type"]),
         "by_confidence_tier": {f"{t} (tier {TIERS.index(t) + 1} of 5)": c
                                for t, c in count(lambda r: r["confidence_tier"]).items()},
+        "by_counts_against_claim": count(lambda r: r["counts_against_claim"]),
         "by_status": count(lambda r: r.get("status", "active")),
         "by_version": {str(k): v for k, v in count(lambda r: r.get("version", 1)).items()},
         "record_licence": sorted({r["record_licence"] for r in recs}),
@@ -122,6 +123,15 @@ def build(as_of, out_dir):
         "coverage": "The records DeepFind had issued by this date, each after passing every check, not every failed attempt "
                     "there is: no record of something does not mean it was never tried.",
     }
+    # the known problems of the records in this snapshot, as the store lists them at this commit (5 Dec 2026)
+    kp = json.load(open(os.path.join(ROOT, "known-problems.json"), encoding="utf-8"))
+    held = {r["id"] for r in recs}
+    by_class = {k: sorted(set(c["ids"]) & held) for k, c in kp["classes"].items()}
+    manifest["known_problems"] = {
+        "records": len(set().union(*by_class.values()) if by_class else set()),
+        "by_class": {k: len(v) for k, v in by_class.items() if v},
+        "file": "known-problems.json, in the store at store_commit: each class, what a reader may get wrong, and its IDs",
+    }
     with open(os.path.join(out_dir, "manifest.json"), "w", encoding="utf-8") as fh:
         json.dump(manifest, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
@@ -129,8 +139,14 @@ def build(as_of, out_dir):
     lines = [f"Every DeepFind record issued as of {as_of}: {len(recs):,} records, "
              f"{recs[0]['id']} to {recs[-1]['id']}, on {manifest['format']}.", ""]
     lines += [f"- {src}: {c:,}" for src, c in manifest["by_source"].items()]
+    answers = manifest["by_counts_against_claim"]
+    said = ("Every record in it counts against its claim." if set(answers) == {"yes"} else
+            "Counts against the claim: " + ", ".join(f"{k} {v:,}" for k, v in answers.items()) + ".")
+    lines += ["", said + f" {manifest['known_problems']['records']:,} of them have a known problem, listed by class in "
+              "`known-problems.json` in the store at this release's tag; read those with their problem in mind."]
     lines += ["", f"`{name}` holds every record, one per line, in ID order: the same data as each record's own address. "
-              f"Its SHA-256 is `{digest}`. `manifest.json` gives the counts by source, kind, tier, status and version.", "",
+              f"Its SHA-256 is `{digest}`. `manifest.json` gives the counts by source, kind, tier, answer, status and version "
+              "and the known problems by class.", "",
               "DeepFind's own text in each record is CC BY 4.0: credit each record by its DeepFind ID and address. What a "
               "record takes from its source stays under the source's own terms, given in its `source.licence`. "
               "See AGENTS.md for the terms in plain words."]
