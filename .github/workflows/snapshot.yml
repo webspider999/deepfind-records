@@ -1,6 +1,7 @@
 name: snapshot
-# On the first of each month, every issued record as one release: snapshot-<YYYY-MM-DD>, named by the day it is cut and
-# holding the records as of that day as JSON Lines, its SHA-256 and a manifest (tools/snapshot.py). Made only from main,
+# On the first of each month, every record issued by the end of the month before as one release: snapshot-<YYYY-MM-DD>,
+# named by that last day (UTC) and holding the records as JSON Lines, its SHA-256 and a manifest (tools/snapshot.py), so a
+# record issued later on the day the snapshot is cut is never left out of a snapshot that claims that day. Made only from main,
 # only when the records or the ledger changed since the last snapshot, and only after the store's own check passes. Once
 # this repository is linked to Zenodo, Zenodo archives each release (the repository at its tag) with a DOI.
 # GitHub stops a public repository's schedule after 60 days with no commit: a missed month is made by hand (Run workflow).
@@ -31,7 +32,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
         with:
           repository: webspider999/negative-result-record
-          ref: 9f834f7fbc0fddeae079bdd8359037c1ea304cd0
+          ref: 4181eefa8fe0b1311dc5373a83c64e375f43c857
           path: negative-result-record
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0
         with:
@@ -43,7 +44,7 @@ jobs:
         env:
           FORCE: ${{ inputs.force }}
         run: |
-          day="$(date -u +%F)"
+          day="$(date -u -d yesterday +%F)"
           echo "day=$day" >> "$GITHUB_OUTPUT"
           if git rev-parse -q --verify "refs/tags/snapshot-$day" >/dev/null; then
             echo "snapshot-$day already exists"; echo "make=no" >> "$GITHUB_OUTPUT"; exit 0

@@ -1,5 +1,5 @@
 {
-  "about": "Running numbers kept for the format's two worked examples (negative-result-record SPEC.md, examples/). Each is issued only to exactly its own record, once that record clears every check, and is never given to anything else, so a model that learned an example never cites the wrong record.",
+  "about": "Running numbers 1 and 2 are the format's two worked examples' IDs (negative-result-record SPEC.md, examples/) and are never issued (Web, 5 Dec 2026): a model may have learned the examples, so no real record ever carries those IDs. DeepFind's records of the two studies named here take ordinary numbers.",
   "reserved": [
     {
       "number": 1,

@@ -27,16 +27,17 @@ Every record issued so far was:
 3. found by none of the pipeline's scans for mistakes found before, and named by no open finding in its gold set;
 4. read blind by a separate reader, as a newcomer, as an AI model and as a specialist with the source open, and found `ok`.
 
-The ledger (`ledger/issued.jsonl`) says, for every ID and version, which draft it came from, which run, which checks it
-passed and who read it. `ledger/reserved.json` keeps running numbers 1 and 2 for the format's two worked examples, which
-are issued only to exactly those records.
+The ledger (`ledger/issued.jsonl`) says, for every ID and version, which draft it came from, which run, which mapper, the
+result of each check above (the gate's `ok`, the scans, the gold set) and the label of the blind read, which DeepFind's
+own logs expand. `ledger/reserved.json` holds running numbers 1 and 2, the format's two worked examples' IDs, which are
+never issued: DeepFind's records of those two studies take ordinary numbers.
 
 ## Layout
 
 - `records/<number // 1000, as 7 digits>/<ID>.json`: the current version of each record (running numbers 0 to 999 in
   `records/0000000/`, 1,000 to 1,999 in `records/0000001/`)
 - `ledger/issued.jsonl`: one line per issued ID and version, never edited
-- `ledger/reserved.json`: numbers kept for the format's examples
+- `ledger/reserved.json`: the two numbers never issued (the format's worked examples' IDs)
 - `tools/check_store.py`: the rules every change must keep (run on every push)
 - `tools/snapshot.py`: builds the monthly snapshot (below)
 - `.zenodo.json` and `CITATION.cff`: how to cite the store, for Zenodo and for GitHub's "Cite this repository"
@@ -45,15 +46,15 @@ are issued only to exactly those records.
 ## Snapshots
 
 On the first of each month (07:23 UTC) a workflow (`.github/workflows/snapshot.yml`) makes a release named
-`snapshot-<YYYY-MM-DD>`, for the day it was cut, when the records or the ledger changed since the last one and the store's own
-check passes. It holds every record issued by that day (by its ledger date) as one JSON Lines file (the same data as each
+`snapshot-<YYYY-MM-DD>`, for the last day of the month before (UTC), when anything under `records/` or `ledger/` changed since
+the last one and the store's own check passes. It holds every record issued by that day (by its ledger date) as one JSON Lines file (the same data as each
 record's own address), its SHA-256, and `manifest.json`: the date, the counts by source, kind, tier, status and version, the
 first and last ID, and the store's commit; the release's text is `notes.md`. This repository is linked to Zenodo (5 Dec
 2026), which archives each release, the repository at its tag, with a DOI of its own, and gives all of them one DOI that
 always leads to the newest. The archive holds the record files, from which `python -I tools/snapshot.py --as-of <date>`, run
 at the release's tag, rebuilds the JSON Lines file byte for byte, to be checked against the SHA-256. The workflow runs only
-while the repository variable `ZENODO_LINKED` is `yes`, so no release is made that Zenodo would not archive. No snapshot has
-been made yet. GitHub stops a public repository's schedule after 60 days with no commit; a month with no snapshot can then be
+while the repository variable `ZENODO_LINKED` is `yes`, so no release is made that Zenodo would not archive. The snapshots are
+this repository's Releases named `snapshot-<date>`; the first is due on 1 January 2027 (`snapshot-2026-12-31`). GitHub stops a public repository's schedule after 60 days with no commit; a month with no snapshot can then be
 made by hand (Actions, snapshot, Run workflow).
 
 ## Licence

@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
         with:
           repository: webspider999/negative-result-record
-          ref: 9f834f7fbc0fddeae079bdd8359037c1ea304cd0
+          ref: 4181eefa8fe0b1311dc5373a83c64e375f43c857
           path: negative-result-record
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0
         with:

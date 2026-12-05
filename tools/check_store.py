@@ -5,7 +5,7 @@
 1. Every record file validates against Negative Result Record 0.1 and sits at records/<number // 1000>/<ID>.json.
 2. Its ID passes the check digits, is not a draft ID (DF9...), and is DF + its ledger number; its url is its own address.
 3. The ledger (ledger/issued.jsonl) has one line for each ID and version, in order, with the same content hash; one source
-   record has one ID; no number is used twice; a reserved number goes only to its own example's source record.
+   record has one ID; no number is used twice; a reserved number (the format's worked examples' IDs) is never issued.
 4. Every ledger line has its record file, and no record file is missing from the ledger.
 5. No draft ID appears anywhere in a record's text.
 """
@@ -50,9 +50,7 @@ def main():
         if sources.setdefault(src, e["id"]) != e["id"]:
             errors.append(f"{where}: {src[1]} already has {sources[src]}")
         if e["number"] in reserved:
-            rs = reserved[e["number"]]["source"]
-            if (rs["name"], rs["record_id"]) != src:
-                errors.append(f"{where}: reserved number {e['number']} given to {src[1]}")
+            errors.append(f"{where}: reserved number {e['number']} ({reserved[e['number']]['id']}) is never issued")
         versions = by_id.setdefault(e["id"], [])
         if e["version"] != len(versions) + 1:
             errors.append(f"{where}: {e['id']} version {e['version']} out of order")
