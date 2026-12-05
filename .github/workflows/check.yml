@@ -10,6 +10,7 @@ jobs:
       - uses: actions/checkout@v5
         with:
           repository: webspider999/negative-result-record
+          ref: 9f834f7fbc0fddeae079bdd8359037c1ea304cd0
           path: negative-result-record
       - uses: actions/setup-python@v6
         with:
@@ -17,5 +18,7 @@ jobs:
       - run: pip install -r negative-result-record/requirements.txt
       - run: python -I tools/check_store.py --format negative-result-record
       # the monthly snapshot's builder and the archive's metadata, so neither rots between snapshots
-      - run: python -I tools/snapshot.py --month 2000-01 --out /tmp/snapshot-check
+      - run: python -I tools/snapshot.py --as-of 2000-01-01 --out /tmp/snapshot-check
       - run: python -I -c "import json; z = json.load(open('.zenodo.json')); assert z['upload_type'] == 'dataset' and z['license'] == 'cc-by-4.0'"
+      # both workflows check the format at the same pinned commit
+      - run: test "$(grep -h 'ref:' .github/workflows/check.yml .github/workflows/snapshot.yml | sort -u | wc -l)" = 1

@@ -1,22 +1,26 @@
-"""Builds the monthly snapshot of the record store (Day 10, 4 Dec 2026).
+"""Builds the monthly snapshot of the record store (Day 10, 4 Dec 2026; named by the day it is cut since 5 Dec, A-83).
 
-  python -I tools/snapshot.py --month 2026-12 --out snapshot
+  python -I tools/snapshot.py --as-of 2027-01-01 --out snapshot
 
 Writes, from the records in this checkout and nothing else:
-  deepfind-records-<month>.jsonl         every record, one per line, in ID order (the store's files, parsed and re-written
+  deepfind-records-<date>.jsonl          every record, one per line, in ID order (the store's files, parsed and re-written
                                           one per line: the same data as each record's own address)
-  deepfind-records-<month>.jsonl.sha256  its SHA-256
-  manifest.json                          what the snapshot holds: counts by source, kind, tier and version, the ID range,
-                                          the format version, the store's commit, the licences, the file's SHA-256
+  deepfind-records-<date>.jsonl.sha256   its SHA-256
+  manifest.json                          what the snapshot holds: the date, counts by source, kind, tier, status and
+                                          version, the ID range, the format version, the store's commit, the licences, the
+                                          file's SHA-256
   notes.md                               the release's text, said from the manifest
 
-The snapshot workflow (.github/workflows/snapshot.yml) runs it once a month and publishes the four files as a GitHub
-release named snapshot-<month>, only when the records or the ledger changed since the last snapshot. Each release is
-archived by Zenodo with a DOI once this repository is linked to Zenodo; the archive is the repository at the release's tag.
+The snapshot workflow (.github/workflows/snapshot.yml) runs it on the first of each month and publishes the four files as
+a GitHub release named snapshot-<date>, only when the records or the ledger changed since the last snapshot. The date is
+the day the snapshot was cut: it holds the records as of that day (a snapshot cut on 1 January holds December's issues).
+Each release is archived by Zenodo with a DOI once this repository is linked to Zenodo; the archive is the repository at the
+release's tag, and this tool, run there with the same --as-of, rebuilds the JSON Lines file byte for byte.
 The tools here are CC0.
 """
 import argparse
 import collections
+import datetime
 import hashlib
 import json
 import os
@@ -45,14 +49,17 @@ def commit():
         return None
 
 
-def build(month, out_dir):
-    if not re.fullmatch(r"20[0-9]{2}-(0[1-9]|1[0-2])", month):
-        raise SystemExit(f"--month must be YYYY-MM, not {month!r}")
+def build(as_of, out_dir):
+    try:
+        if datetime.date.fromisoformat(as_of).isoformat() != as_of:
+            raise ValueError
+    except ValueError:
+        raise SystemExit(f"--as-of must be a date, YYYY-MM-DD, not {as_of!r}")
     recs = records()
     if not recs:
         raise SystemExit("the store holds no records: no snapshot")
     os.makedirs(out_dir, exist_ok=True)
-    name = f"deepfind-records-{month}.jsonl"
+    name = f"deepfind-records-{as_of}.jsonl"
     data = "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs).encode("utf-8")
     digest = hashlib.sha256(data).hexdigest()
     with open(os.path.join(out_dir, name), "wb") as fh:
@@ -66,8 +73,8 @@ def build(month, out_dir):
     with open(os.path.join(ROOT, "ledger", "issued.jsonl"), encoding="utf-8") as fh:
         ledger_lines = sum(1 for x in fh if x.strip())
     manifest = {
-        "snapshot": f"snapshot-{month}",
-        "month": month,
+        "snapshot": f"snapshot-{as_of}",
+        "as_of": as_of,
         "store": "https://github.com/webspider999/deepfind-records",
         "store_commit": commit(),
         "file": name,
@@ -88,13 +95,17 @@ def build(month, out_dir):
         "record_licence": sorted({r["record_licence"] for r in recs}),
         "source_licences": count(lambda r: r["source"]["licence"]),
         "credit": "Cite each record by its DeepFind ID and address, https://deepfind.com/r/<ID>; cite the snapshot by its "
-                  "release (and its DOI, where Zenodo has archived it).",
+                  "release, and by its DOI once Zenodo has archived it. Zenodo's archive is the repository at this release's "
+                  "tag: tools/snapshot.py --as-of " + as_of + " run there rebuilds the JSON Lines file, to be checked against "
+                  "sha256.",
+        "coverage": "The records DeepFind had issued by this date, each after passing every check, not every failed attempt "
+                    "there is: no record of something does not mean it was never tried.",
     }
     with open(os.path.join(out_dir, "manifest.json"), "w", encoding="utf-8") as fh:
         json.dump(manifest, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
 
-    lines = [f"Every DeepFind record issued by this snapshot's commit: {len(recs):,} records, "
+    lines = [f"Every DeepFind record issued as of {as_of}: {len(recs):,} records, "
              f"{recs[0]['id']} to {recs[-1]['id']}, on {manifest['format']}.", ""]
     lines += [f"- {src}: {c:,}" for src, c in manifest["by_source"].items()]
     lines += ["", f"`{name}` holds every record, one per line, in ID order: the same data as each record's own address. "
@@ -109,10 +120,10 @@ def build(month, out_dir):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--month", required=True)
+    ap.add_argument("--as-of", required=True, help="the day the snapshot is cut, YYYY-MM-DD (UTC)")
     ap.add_argument("--out", default="snapshot")
     a = ap.parse_args()
-    m = build(a.month, a.out)
+    m = build(a.as_of, a.out)
     print(f"{m['snapshot']}: {m['records']} records, sha256 {m['sha256']}")
     return 0
 

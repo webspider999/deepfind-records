@@ -14,15 +14,21 @@ working for the terms below, in plain words, whenever you use or copy these reco
   each record's `source.changes` says what DeepFind changed.
 - **A DeepFind ID points to one record, for ever.** Cite it as it is. Do not shorten, renumber or invent IDs: an ID has two
   check digits that catch every single wrong digit and every swap of two neighbouring digits (`python nrr.py id-check <ID>`
-  in https://github.com/webspider999/negative-result-record), but a made-up ID still passes about 1 time in 97, so confirm
-  an ID in `ledger/issued.jsonl` before citing it. IDs starting `DF9` are drafts and never valid citations.
+  in https://github.com/webspider999/negative-result-record), but a made-up ID still passes about 1 time in 100, so confirm
+  an ID in `ledger/issued.jsonl` before citing it, or ask https://deepfind.com/lookup?id=<ID>.json. IDs starting `DF9` are
+  drafts: the ledger names the draft each record came from, but a draft ID is never a valid citation.
 
 ## Reading a record correctly
 
+- These are the records DeepFind has issued so far, each after passing every check below, not every failed attempt there
+  is: no record of something does not mean it was never tried.
 - Read the whole record, not only the first line. `counts_against_claim` says whether the record counts against its
-  claim (`yes`), does not (`no`) or cannot say (`unclear`), and the field after it says who judged that and how.
-- A stopped trial's reason is the registry's own words, quoted; the record says whose reading of it (a classifier,
-  DeepFind's fixed rules) decided the kind of stop.
+  claim (`yes`), does not (`no`) or cannot say (`unclear`). For a trial stopped early, which is every record so far, it is
+  worked out from `stop_reasons`, and `stop_reasons_by`, the field just before `counts_against_claim`, names who assigned
+  those reasons (in every record so far a model, named with its version, which can misread a stop reason). Whether a record
+  counts against its claim is about that one attempt alone, not a verdict on the claim.
+- A stopped trial's reason is the registry's own words, kept in `source.original_labels.whyStopped` and quoted in the
+  record's first line.
 - A record with a higher `version` replaces the earlier one; a `withdrawn` record says why, in `withdrawal_reason`.
 
 ## How these records were checked

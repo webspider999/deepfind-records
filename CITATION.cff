@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: >-
   Cite each record by its DeepFind ID and address, for example
   "DeepFind DF000000000389, https://deepfind.com/r/DF000000000389".
-  To cite many records at once, cite the monthly snapshot release that holds them.
+  No snapshot has been made yet. Once monthly snapshots exist (releases named snapshot-<YYYY-MM-DD>,
+  archived by Zenodo with a DOI once this repository is linked to it), cite the one that holds the records you used.
 title: "DeepFind records: the library of failed attempts"
 type: dataset
 authors:
@@ -16,6 +17,6 @@ abstract: >-
   Result Record format. What a record takes from its source stays under the source's own terms (source.licence).
 keywords:
   - failed attempts
-  - negative results
+  - stopped clinical trials
   - research waste
   - open data

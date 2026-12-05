@@ -5,7 +5,9 @@ written in the open [Negative Result Record](https://github.com/webspider999/neg
 permanent ID. The first issue (4 December 2026, UTC) is 240 clinical trials stopped early, all from ClinicalTrials.gov;
 `ledger/issued.jsonl` lists every record issued since.
 
-Only issued records are here. Drafts (IDs starting `DF9`) are never published.
+Only issued records are here. Drafts (IDs starting `DF9`) are never published as records: the ledger names the draft each
+record came from, to trace it, and a draft ID is never a citation. These are the records issued so far, each after passing
+every check below, not every failed attempt there is: no record of something does not mean it was never tried.
 
 ## What an ID promises
 
@@ -31,7 +33,8 @@ are issued only to exactly those records.
 
 ## Layout
 
-- `records/<number // 1000>/<ID>.json`: the current version of each record
+- `records/<number // 1000, as 7 digits>/<ID>.json`: the current version of each record (running numbers 0 to 999 in
+  `records/0000000/`, 1,000 to 1,999 in `records/0000001/`)
 - `ledger/issued.jsonl`: one line per issued ID and version, never edited
 - `ledger/reserved.json`: numbers kept for the format's examples
 - `tools/check_store.py`: the rules every change must keep (run on every push)
@@ -41,11 +44,14 @@ are issued only to exactly those records.
 
 ## Snapshots
 
-Once a month a workflow (`.github/workflows/snapshot.yml`) makes a release named `snapshot-<YYYY-MM>`, when the records or
-the ledger changed since the last one and the store's own check passes. It holds every record as one JSON Lines file (the
-same data as each record's own address), its SHA-256, and `manifest.json`: the counts by source, kind, tier, status and
-version, and the store's commit. Once this repository is linked to Zenodo, Zenodo archives each release, the repository at
-its tag, with a DOI. No snapshot has been made yet.
+On the first of each month a workflow (`.github/workflows/snapshot.yml`) makes a release named `snapshot-<YYYY-MM-DD>`, for
+the day it was cut, when the records or the ledger changed since the last one and the store's own check passes. It holds
+every record as of that day as one JSON Lines file (the same data as each record's own address), its SHA-256, and
+`manifest.json`: the date, the counts by source, kind, tier, status and version, and the store's commit. Once this
+repository is linked to Zenodo, Zenodo archives each release, the repository at its tag, with a DOI; the archive holds the
+record files, from which `python -I tools/snapshot.py --as-of <date>` rebuilds the JSON Lines file byte for byte, to be
+checked against the SHA-256. No snapshot has been made yet. Scheduled workflows in a public repository stop after 60 days
+with no commit; the store's watch list says so, and a month with no snapshot can be made by hand (Actions, snapshot, Run).
 
 ## Licence
 
