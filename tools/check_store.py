@@ -178,6 +178,13 @@ def main():
             due = datetime.date(int(year), months.index(month) + 1, int(day or 1))
             if due < today:
                 errors.append(f"{f}: promises something for {day + ' ' if day else ''}{month} {year}, which has passed")
+    # nothing compiled or cached is published with the store (5 Dec 2026: a test's .pyc went into a commit)
+    if os.path.isdir(os.path.join(ROOT, ".git")):
+        import subprocess
+        tracked = subprocess.run(["git", "-C", ROOT, "ls-files"], capture_output=True, text=True).stdout.split("\n")
+        for f in tracked:
+            if "__pycache__/" in f or f.endswith((".pyc", ".pyo")) or ".pytest_cache/" in f:
+                errors.append(f"{f}: a compiled or cached file is tracked")
     approved = json.load(open(APPROVED)).get("docs", {}) if os.path.exists(APPROVED) else {}
     for f, h in doc_hashes().items():
         if approved.get(f) != h:
