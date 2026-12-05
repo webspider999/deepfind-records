@@ -7,6 +7,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
+        with:
+          fetch-depth: 2
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
         with:
           repository: webspider999/negative-result-record
@@ -23,6 +25,11 @@ jobs:
       - run: |
           test "$(python -I tools/snapshot.py --as-of 2026-12-03 --out /tmp/snapshot-early 2>&1 | tail -1)" = "no record had been issued by 2026-12-03: no snapshot"
       - run: python -I -c "import json; z = json.load(open('.zenodo.json')); assert z['upload_type'] == 'dataset' and z['license'] == 'cc-by-4.0'"
+      # the ledger is only ever added to: no line of the last commit's ledger is removed or changed
+      - run: |
+          if git rev-parse -q --verify HEAD^ >/dev/null; then
+            test -z "$(git diff --unified=0 HEAD^ HEAD -- ledger/issued.jsonl | grep -E '^-[^-]' || true)"
+          fi
       # both workflows check the format at the same pinned commit
       - run: |
           pins="$(grep -hE '^ +ref: [0-9a-f]{40}$' .github/workflows/check.yml .github/workflows/snapshot.yml)"

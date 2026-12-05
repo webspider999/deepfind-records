@@ -1,6 +1,6 @@
 """Builds the monthly snapshot of the record store (Day 10, 4 Dec 2026; named by the day it is cut since 5 Dec, A-83).
 
-  python -I tools/snapshot.py --as-of 2027-01-01 --out snapshot
+  python -I tools/snapshot.py --as-of 2026-12-31 --out snapshot
 
 Writes, from the records in this checkout and nothing else:
   deepfind-records-<date>.jsonl          every record, one per line, in ID order (the store's files, parsed and re-written
@@ -11,11 +11,11 @@ Writes, from the records in this checkout and nothing else:
                                           file's SHA-256
   notes.md                               the release's text, said from the manifest
 
-The snapshot workflow (.github/workflows/snapshot.yml) runs it on the first of each month and publishes the first three
-files as a GitHub release named snapshot-<date>, with notes.md as the release's text, only when the records or the ledger
-changed since the last snapshot. The date is the day the snapshot was cut, and it holds every record whose first issue in
-the ledger is on or before that day (a snapshot cut on 1 January holds everything issued in December and before), each as
-its file stands at the commit it is built from. Zenodo archives each release (the repository at the release's tag) with a
+The snapshot workflow (.github/workflows/snapshot.yml) runs it on the first of each month, as of the last day of the month
+before, and publishes the first three files as a GitHub release named snapshot-<that date>, with notes.md as the release's
+text, only when anything under records/ or ledger/ changed since the last snapshot. A snapshot holds every record whose
+first issue in the ledger is on or before its date, each as its file stood when the snapshot was cut (the commit it is
+built from); a date after today is refused. Zenodo archives each release (the repository at the release's tag) with a
 DOI; this tool, run at that tag with the same --as-of, rebuilds the JSON Lines file byte for byte.
 The tools here are CC0.
 """
@@ -72,6 +72,8 @@ def build(as_of, out_dir):
     try:
         if datetime.date.fromisoformat(as_of).isoformat() != as_of:
             raise ValueError
+        if datetime.date.fromisoformat(as_of) > datetime.datetime.now(datetime.timezone.utc).date():
+            raise SystemExit(f"--as-of {as_of} is after today: a snapshot holds only what has been issued")
     except ValueError:
         raise SystemExit(f"--as-of must be a date, YYYY-MM-DD, not {as_of!r}")
     recs = records(as_of)

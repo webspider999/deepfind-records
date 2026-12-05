@@ -5,7 +5,9 @@
 1. Every record file validates against Negative Result Record 0.1 and sits at records/<number // 1000>/<ID>.json.
 2. Its ID passes the check digits, is not a draft ID (DF9...), and is DF + its ledger number; its url is its own address.
 3. The ledger (ledger/issued.jsonl) has one line for each ID and version, in order, with the same content hash; one source
-   record has one ID; no number is used twice; a reserved number (the format's worked examples' IDs) is never issued.
+   record has one ID; no number is used twice; a reserved number (the format's worked examples' IDs) is never issued;
+   every run in the ledger is described in ledger/runs.json, its counts adding up to its records, and no run issued more
+   records than it made.
 4. Every ledger line has its record file, and no record file is missing from the ledger.
 5. No draft ID appears anywhere in a record's text.
 """
@@ -86,6 +88,16 @@ def main():
         if df_id not in files:
             errors.append(f"{df_id}: in the ledger, no record file")
 
+    runs = {r["run"]: r for r in json.load(open(os.path.join(ROOT, "ledger", "runs.json"), encoding="utf-8"))["runs"]}
+    for run in sorted({e.get("run") for e in ledger}):
+        if run not in runs:
+            errors.append(f"ledger/runs.json: run {run} issued records and is not described")
+    for run, r in runs.items():
+        c = r["counts_against_claim"]
+        if sum(c.values()) != r["records"] or r["records"] > r["trials_read"]:
+            errors.append(f"ledger/runs.json: run {run}'s counts do not add up")
+        if len({e["id"] for e in ledger if e.get("run") == run}) > r["records"]:
+            errors.append(f"ledger/runs.json: run {run} issued more records than it made")
     print(f"{len(files)} records, {len(ledger)} ledger lines, {len(reserved)} reserved numbers: "
           + ("all rules hold" if not errors else f"{len(errors)} problems"))
     for x in errors[:50]:

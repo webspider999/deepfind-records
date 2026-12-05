@@ -1,0 +1,17 @@
+{
+  "about": "Each mapper run that issued records: what it read and made, as DeepFind read the run before issuing (claude/plan.md, Deepfind.com project). The site says how the issued records were chosen from these figures.",
+  "runs": [
+    {
+      "run": "47190096579",
+      "mapper": "DeepFind ClinicalTrials.gov mapper 0.12",
+      "source": "ClinicalTrials.gov",
+      "trials_read": 51970,
+      "records": 30321,
+      "counts_against_claim": {
+        "yes": 1764,
+        "unclear": 1073,
+        "no": 27484
+      }
+    }
+  ]
+}
