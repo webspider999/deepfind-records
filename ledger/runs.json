@@ -1,5 +1,5 @@
 {
-  "about": "Each mapper run that issued records: what it read and made, as DeepFind read the run before issuing (claude/plan.md, Deepfind.com project). The site says how the issued records were chosen from these figures.",
+  "about": "Each mapper run that issued records: what it read and made, written from the run's own files by the step that issues IDs, and how the issued records were chosen from what it made (selection: each step and how many records were left after it). A run's figures never change once written.",
   "runs": [
     {
       "run": "47190096579",
@@ -11,7 +11,29 @@
         "yes": 1764,
         "unclear": 1073,
         "no": 27484
-      }
+      },
+      "selection": [
+        {
+          "step": "counted against their claim, of the records the run made",
+          "records": 1764
+        },
+        {
+          "step": "passed the model check (Claude Opus 5.5, checker brief v5)",
+          "records": 752
+        },
+        {
+          "step": "then cleared every scan and every open finding",
+          "records": 322
+        },
+        {
+          "step": "then read blind by separate agents, with the scans that read added or widened: 10 read as not ok, 72 more found by those scans",
+          "records": 240
+        },
+        {
+          "step": "issued",
+          "records": 240
+        }
+      ]
     }
   ]
 }

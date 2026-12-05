@@ -140,6 +140,12 @@ def main():
         c = r["counts_against_claim"]
         if sum(c.values()) != r["records"] or r["records"] > r["trials_read"]:
             errors.append(f"ledger/runs.json: run {run}'s counts do not add up")
+        # how the issued records were chosen: each step leaves no more than the one before, starting from those that
+        # count against their claim, and the last is the number this run issued (L-page-36)
+        sel = [s["records"] for s in r.get("selection", [])]
+        if r.get("selection") is not None and (not sel or sel[0] > r["records"] or any(b > a for a, b in zip(sel, sel[1:]))
+                                              or sel[-1] != sum(1 for e in ledger if e.get("run") == run)):
+            errors.append(f"ledger/runs.json: run {run}'s selection does not run from its records to the IDs it issued")
         if len({e["id"] for e in ledger if e.get("run") == run}) > r["records"]:
             errors.append(f"ledger/runs.json: run {run} issued more records than it made")
     # known-problems.json (5 Dec 2026): every listed ID issued, every class complete, the count its own

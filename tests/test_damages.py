@@ -35,8 +35,11 @@ def store(tmp_path):
     for k, v in (("user.email", "test@example.invalid"), ("user.name", "damage test")):
         sh(d, "git", "config", k, v)
     # the working tree as it is now, so the suite tests the checks being committed with it
-    for f in ("tools/check_store.py", "tools/check_history.py", "tools/approved-docs.json", "known-problems.json", "README.md"):
-        (d / f).write_bytes((ROOT / f).read_bytes())
+    for f in ROOT.rglob("*"):
+        rel = f.relative_to(ROOT)
+        if f.is_file() and not ({".git", "__pycache__", ".pytest_cache", "negative-result-record"} & set(rel.parts)):
+            (d / rel).parent.mkdir(parents=True, exist_ok=True)
+            (d / rel).write_bytes(f.read_bytes())
     sh(d, "git", "add", "-A")
     sh(d, "git", "commit", "-q", "-m", "as now", "--allow-empty")
     return d, sh(d, "git", "rev-parse", "HEAD").stdout.strip()
@@ -118,6 +121,8 @@ DAMAGES = [
      "in the wrong folder"),
     ("T11", "runs.json: the run renamed", lambda d: edit(d / "ledger" / "runs.json", r'"run": "(\d+)"', '"run": "1"', True),
      "issued records and is not described"),
+    ("T13", "runs.json: a step of the selection raised", lambda d: edit(d / "ledger" / "runs.json", '"records": 322',
+                                                                      '"records": 3220'), "selection does not run"),
     ("T12", "the README gains a claim, its approval left", lambda d: edit(d / "README.md", "## ", "Every trial ever stopped is "
                                                                           "here.\n\n## "), "not the approved text"),
 ]

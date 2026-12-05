@@ -44,8 +44,8 @@ def compare(old, new):
     if old["ledger/runs.json"]:
         o = {r["run"]: r for r in json.loads(old["ledger/runs.json"])["runs"]}
         n = {r["run"]: r for r in json.loads(new["ledger/runs.json"] or '{"runs": []}')["runs"]}
-        for k, r in o.items():
-            if n.get(k) != r:
+        for k, r in o.items():                         # a field may be added to a run; none it had may change
+            if k not in n or any(n[k].get(f) != v for f, v in r.items()):
                 errs.append(f"ledger/runs.json: run {k}'s figures were removed or changed")
     for path, text in old["records"].items():
         rid = path.rsplit("/", 1)[-1][:-5]

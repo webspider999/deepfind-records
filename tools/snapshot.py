@@ -132,6 +132,15 @@ def build(as_of, out_dir):
         "by_class": {k: len(v) for k, v in by_class.items() if v},
         "file": "known-problems.json, in the store at store_commit: each class, what a reader may get wrong, and its IDs",
     }
+    # the runs these records came from, with what each read and made and how its issued records were chosen (A-87: the
+    # snapshot's files left out the run's figures and that they are not a rate)
+    issued_by_run = {}
+    with open(os.path.join(ROOT, "ledger", "issued.jsonl"), encoding="utf-8") as fh:
+        for e in (json.loads(x) for x in fh if x.strip()):
+            if e["id"] in held and e["version"] == 1:
+                issued_by_run[e.get("run")] = issued_by_run.get(e.get("run"), 0) + 1
+    runs = json.load(open(os.path.join(ROOT, "ledger", "runs.json"), encoding="utf-8"))["runs"]
+    manifest["runs"] = [dict(r, issued_in_this_snapshot=issued_by_run[r["run"]]) for r in runs if r["run"] in issued_by_run]
     with open(os.path.join(out_dir, "manifest.json"), "w", encoding="utf-8") as fh:
         json.dump(manifest, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
@@ -144,6 +153,13 @@ def build(as_of, out_dir):
             "Counts against the claim: " + ", ".join(f"{k} {v:,}" for k, v in answers.items()) + ".")
     lines += ["", said + f" {manifest['known_problems']['records']:,} of them have a known problem, listed by class in "
               "`known-problems.json` in the store at this release's tag; read those with their problem in mind."]
+    lines += ["", manifest["coverage"]]
+    for r in manifest["runs"]:
+        lines += ["", f"From run {r['run']} ({r['mapper']}): {r['trials_read']:,} entries read, {r['records']:,} records made, "
+                  f"{r['counts_against_claim']['yes']:,} of them counting against their claim. How the issued ones were "
+                  "chosen: " + "; ".join(f"{s['step']}, {s['records']:,}" for s in r.get("selection", [])) + ". "
+                  "These counts describe what DeepFind chose to issue; they are not a rate for failed or stopped studies "
+                  "in general."]
     lines += ["", f"`{name}` holds every record, one per line, in ID order: the same data as each record's own address. "
               f"Its SHA-256 is `{digest}`. `manifest.json` gives the counts by source, kind, tier, answer, status and version "
               "and the known problems by class.", "",

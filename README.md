@@ -52,8 +52,11 @@ never issued: DeepFind's records of those two studies take ordinary numbers.
   `records/0000000/`, 1,000 to 1,999 in `records/0000001/`)
 - `ledger/issued.jsonl`: one line per issued ID and version, never edited
 - `ledger/reserved.json`: the two numbers never issued (the format's worked examples' IDs)
-- `ledger/runs.json`: each mapper run that issued records, with what it read and made (the site says how the issued records
-  were chosen from these figures)
+- `ledger/runs.json`: each mapper run that issued records: what it read and made, written from the run's own files by the
+  step that issues IDs, and how the issued records were chosen (`selection`). For the first run: 51,970 trials read,
+  30,321 records made, 1,764 of them counting against their claim; 752 of those passed a model's check, 322 then cleared
+  every scan and open finding, and all 322 were read blind by separate agents; 10 read as not ok, and the scans that read
+  added or widened found 72 more, so 240 were issued.
 - `tools/check_store.py`: the rules every change must keep (run on every push)
 - `tools/snapshot.py`: builds the monthly snapshot (below)
 - `.zenodo.json` and `CITATION.cff`: how to cite the store, for Zenodo and for GitHub's "Cite this repository"
