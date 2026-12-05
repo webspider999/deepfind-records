@@ -2,7 +2,7 @@
 
   python -I tools/check_store.py --format <checkout of webspider999/negative-result-record>
 
-1. Every record file validates against Negative Result Record 0.1 and sits at records/<number // 1000>/<ID>.json.
+1. Every record file validates against Negative Result Record 0.1 and sits at records/<number // 1000, as 7 digits>/<ID>.json.
 2. Its ID passes the check digits, is not a draft ID (DF9...), and is DF + its ledger number; its url is its own address.
 3. The ledger (ledger/issued.jsonl) has one line for each ID and version, in order, with the same content hash; one source
    record has one ID; no number is used twice; a reserved number (the format's worked examples' IDs) is never issued;
@@ -31,7 +31,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # the format's two worked examples (SPEC.md, examples/), kept here apart from reserved.json so dropping one is seen
 EXAMPLES = {1: "DF000000000195", 2: "DF000000000292"}
 FIRST_ISSUE = "2026-12-04"
-DOCS = ("README.md", "AGENTS.md", "LICENSE", "CITATION.cff", ".zenodo.json")
+DOCS = ("README.md", "AGENTS.md", "LICENSE", "tools/LICENSE", "CITATION.cff", ".zenodo.json")
 APPROVED = os.path.join(ROOT, "tools", "approved-docs.json")
 ELL = "\u2026"
 
@@ -166,6 +166,18 @@ def main():
     said = re.search(r"(\d+) of the (\d+) have at\s+least one", open(os.path.join(ROOT, "README.md"), encoding="utf-8").read())
     if not said or (int(said.group(1)), int(said.group(2))) != (len(listed), len(issued_ids)):
         errors.append("README.md: its count of records with a known problem is not known-problems.json's")
+    # a dated promise never outlives its date (A-89 item 11: "the first is due on 1 January 2027" and "from January 2027"
+    # had no expiry check here; the site's covered /bulk only)
+    months = "January February March April May June July August September October November December".split()
+    today = datetime.date.today()
+    for f in DOCS:
+        path = os.path.join(ROOT, f)
+        text = open(path, encoding="utf-8").read() if os.path.exists(path) else ""
+        for day, month, year in re.findall(r"(?:due on|from|is made on|comes on)\s+(?:(\d{1,2}) )?(" + "|".join(months)
+                                           + r") (\d{4})", text):
+            due = datetime.date(int(year), months.index(month) + 1, int(day or 1))
+            if due < today:
+                errors.append(f"{f}: promises something for {day + ' ' if day else ''}{month} {year}, which has passed")
     approved = json.load(open(APPROVED)).get("docs", {}) if os.path.exists(APPROVED) else {}
     for f, h in doc_hashes().items():
         if approved.get(f) != h:

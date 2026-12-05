@@ -1,9 +1,10 @@
 {
  "about": "SHA-256 of each of the store's own documents as last approved. Change a document only in a commit that also changes this file (python -I tools/check_store.py --format <dir> --approve-docs), so the change is a reviewed one.",
  "docs": {
-  "README.md": "2d2814766381186b414118e124b8b740a848d502789da59a0d6b19bcb313d463",
-  "AGENTS.md": "5cf00f9d79cf320b67f537db4db5dc3c56048935685196dfff12e954827b0f52",
-  "LICENSE": "f91207eeecc78e8d541861324be66b60cdaacf500a30c8367b4611758066f42c",
+  "README.md": "4222db68cf7f8cd85cfc88b2eba31b4a44f456598b2613549c0256806a7946cb",
+  "AGENTS.md": "ad6597d4b46d2e4f079956abbd1f10a4f209837a790fc8227487a83854f35fd3",
+  "LICENSE": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
+  "tools/LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
   "CITATION.cff": "14ff68798ae0d2f3e13fea01060453480144c3da4a0e2730120bc9286e225f6b",
   ".zenodo.json": "d71764b5683aea7558e8ecbc243b8a7169351cf1d4261d310ded94d5e3578184"
  }

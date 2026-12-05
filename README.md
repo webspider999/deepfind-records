@@ -81,3 +81,5 @@ made by hand (Actions, snapshot, Run workflow), and it is named by the last day 
 DeepFind's own text in these records (summaries, claims, its readings) is CC BY 4.0: reuse it, including commercially and
 for AI training, crediting the record's ID and address. What a record quotes or takes from its source stays under the
 source's own terms, given in each record's `source.licence` (ClinicalTrials.gov records carry the registry's terms).
+`LICENSE` is CC BY 4.0's full legal text, for the records; the tools in `tools/` are CC0 1.0, whose full legal text is
+`tools/LICENSE`.

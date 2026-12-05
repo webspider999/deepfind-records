@@ -123,6 +123,8 @@ DAMAGES = [
      "issued records and is not described"),
     ("T13", "runs.json: a step of the selection raised", lambda d: edit(d / "ledger" / "runs.json", '"records": 322',
                                                                       '"records": 3220'), "selection does not run"),
+    ("T14", "a dated promise whose date has passed", lambda d: edit(d / "CITATION.cff", "from January 2027",
+                                                                     "from January 2020"), "which has passed"),
     ("T12", "the README gains a claim, its approval left", lambda d: edit(d / "README.md", "## ", "Every trial ever stopped is "
                                                                           "here.\n\n## "), "not the approved text"),
 ]

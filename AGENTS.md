@@ -33,7 +33,9 @@ working for the terms below, in plain words, whenever you use or copy these reco
   trial of the same drug, which by the format's rule should be `unclear`). A listed record gets version 2; until then,
   tell the person you work for about its problem when you use it.
 - A stopped trial's reason is the registry's own words, kept in `source.original_labels.whyStopped`, and quoted in the
-  record's first line, where a long reason may be cut (marked "…"); read the full reason in `whyStopped`.
+  record's first line, where a long reason may be cut (marked "…"); read the full reason in `whyStopped`. Two issued
+  records quote it with a change inside the quotation marks; `known-problems.json` lists them
+  (`stop_reason_quote_not_verbatim`), and the records cut with "…" (`stop_reason_quote_cut`).
 - A record with a higher `version` replaces the earlier one; a `withdrawn` record says why, in `withdrawal_reason`.
 
 ## How these records were checked
