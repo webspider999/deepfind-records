@@ -14,8 +14,9 @@ every check below, not every failed attempt there is: no record of something doe
 - `DF` + 12 digits: a running number and two check digits (ISO 7064 MOD 97-10). Every single wrong digit and every swap of
   two neighbouring digits fails the check, as do about 99 of every 100 other mistyped or invented IDs; an ID that passes is
   only well formed, and `ledger/issued.jsonl` says whether it was issued.
-- An ID is never reused, never changed and carries no meaning. A correction raises the record's `version`, and each earlier
-  version will stay readable at its own address once the first correction is made (none has been yet). A withdrawn record keeps its place and says why.
+- An ID is never reused, never changed and carries no meaning. A correction raises the record's `version`. Serving earlier
+  versions is not built yet: DeepFind builds it before the first correction, and from then each earlier version stays
+  readable at its own address. A withdrawn record keeps its place and says why.
 - Each record's address is `https://deepfind.com/r/<ID>` (page), with `.json` for the data and `.txt` for plain text.
 
 ## How a record gets here
