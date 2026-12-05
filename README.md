@@ -14,8 +14,8 @@ every check below, not every failed attempt there is: no record of something doe
 - `DF` + 12 digits: a running number and two check digits (ISO 7064 MOD 97-10). Every single wrong digit and every swap of
   two neighbouring digits fails the check, as do about 99 of every 100 other mistyped or invented IDs; an ID that passes is
   only well formed, and `ledger/issued.jsonl` says whether it was issued.
-- An ID is never reused, never changed and carries no meaning. A correction raises the record's `version`; earlier
-  versions stay readable. A withdrawn record keeps its place and says why.
+- An ID is never reused, never changed and carries no meaning. A correction raises the record's `version`, and each earlier
+  version will stay readable at its own address once the first correction is made (none has been yet). A withdrawn record keeps its place and says why.
 - Each record's address is `https://deepfind.com/r/<ID>` (page), with `.json` for the data and `.txt` for plain text.
 
 ## How a record gets here
@@ -44,14 +44,17 @@ are issued only to exactly those records.
 
 ## Snapshots
 
-On the first of each month a workflow (`.github/workflows/snapshot.yml`) makes a release named `snapshot-<YYYY-MM-DD>`, for
-the day it was cut, when the records or the ledger changed since the last one and the store's own check passes. It holds
-every record as of that day as one JSON Lines file (the same data as each record's own address), its SHA-256, and
-`manifest.json`: the date, the counts by source, kind, tier, status and version, and the store's commit. Once this
-repository is linked to Zenodo, Zenodo archives each release, the repository at its tag, with a DOI; the archive holds the
-record files, from which `python -I tools/snapshot.py --as-of <date>` rebuilds the JSON Lines file byte for byte, to be
-checked against the SHA-256. No snapshot has been made yet. Scheduled workflows in a public repository stop after 60 days
-with no commit; the store's watch list says so, and a month with no snapshot can be made by hand (Actions, snapshot, Run).
+On the first of each month (07:23 UTC) a workflow (`.github/workflows/snapshot.yml`) makes a release named
+`snapshot-<YYYY-MM-DD>`, for the day it was cut, when the records or the ledger changed since the last one and the store's own
+check passes. It holds every record issued by that day (by its ledger date) as one JSON Lines file (the same data as each
+record's own address), its SHA-256, and `manifest.json`: the date, the counts by source, kind, tier, status and version, the
+first and last ID, and the store's commit; the release's text is `notes.md`. This repository is linked to Zenodo (5 Dec
+2026), which archives each release, the repository at its tag, with a DOI of its own, and gives all of them one DOI that
+always leads to the newest. The archive holds the record files, from which `python -I tools/snapshot.py --as-of <date>`, run
+at the release's tag, rebuilds the JSON Lines file byte for byte, to be checked against the SHA-256. The workflow runs only
+while the repository variable `ZENODO_LINKED` is `yes`, so no release is made that Zenodo would not archive. No snapshot has
+been made yet. GitHub stops a public repository's schedule after 60 days with no commit; a month with no snapshot can then be
+made by hand (Actions, snapshot, Run workflow).
 
 ## Licence
 

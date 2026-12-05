@@ -4,6 +4,7 @@ name: snapshot
 # only when the records or the ledger changed since the last snapshot, and only after the store's own check passes. Once
 # this repository is linked to Zenodo, Zenodo archives each release (the repository at its tag) with a DOI.
 # GitHub stops a public repository's schedule after 60 days with no commit: a missed month is made by hand (Run workflow).
+# It runs only while the repository variable ZENODO_LINKED is "yes", so no release is made that Zenodo would not archive.
 on:
   schedule:
     - cron: "23 7 1 * *"
@@ -19,19 +20,20 @@ permissions:
 concurrency: snapshot
 jobs:
   snapshot:
-    if: github.ref == 'refs/heads/main'
+    # only from main, and only once Zenodo archives the releases (repository variable ZENODO_LINKED, set 5 Dec 2026)
+    if: github.ref == 'refs/heads/main' && vars.ZENODO_LINKED == 'yes'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
         with:
           fetch-depth: 0
       # the format at a pinned commit, as the site pins it (site.lock): a change to the format is a reviewed commit here
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
         with:
           repository: webspider999/negative-result-record
           ref: 9f834f7fbc0fddeae079bdd8359037c1ea304cd0
           path: negative-result-record
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0
         with:
           python-version: "3.12"
       - run: pip install -r negative-result-record/requirements.txt

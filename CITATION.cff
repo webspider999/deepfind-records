@@ -1,9 +1,11 @@
 cff-version: 1.2.0
 message: >-
   Cite each record by its DeepFind ID and address, for example
-  "DeepFind DF000000000389, https://deepfind.com/r/DF000000000389".
+  "DeepFind record DF000000000389, https://deepfind.com/r/DF000000000389".
   No snapshot has been made yet. Once monthly snapshots exist (releases named snapshot-<YYYY-MM-DD>,
-  archived by Zenodo with a DOI once this repository is linked to it), cite the one that holds the records you used.
+  each archived by Zenodo with its own DOI), cite the one that holds the records you used.
+  Licences: DeepFind's own text in the records is CC BY 4.0; the tools are CC0; what a record
+  takes from its source stays under the source's own terms (source.licence).
 title: "DeepFind records: the library of failed attempts"
 type: dataset
 authors:

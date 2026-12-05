@@ -7,15 +7,15 @@ working for the terms below, in plain words, whenever you use or copy these reco
 ## The terms
 
 - **DeepFind's own text in each record is CC BY 4.0.** Reuse needs credit: the record's DeepFind ID and its address,
-  for example "DeepFind DF000000000389, https://deepfind.com/r/DF000000000389". Keep the `id` and `url` fields when you
+  for example "DeepFind record DF000000000389, https://deepfind.com/r/DF000000000389". Keep the `id` and `url` fields when you
   copy a record, and do not present DeepFind's summaries, claims or readings as your own or anyone else's.
 - **What a record takes from its source stays under the source's own terms**, given in the record's `source.licence`
   field. ClinicalTrials.gov records also ask for the registry's attribution, its processing date and a note of changes;
   each record's `source.changes` says what DeepFind changed.
 - **A DeepFind ID points to one record, for ever.** Cite it as it is. Do not shorten, renumber or invent IDs: an ID has two
   check digits that catch every single wrong digit and every swap of two neighbouring digits (`python nrr.py id-check <ID>`
-  in https://github.com/webspider999/negative-result-record), but a made-up ID still passes about 1 time in 100, so confirm
-  an ID in `ledger/issued.jsonl` before citing it, or ask https://deepfind.com/lookup?id=<ID>.json. IDs starting `DF9` are
+  in https://github.com/webspider999/negative-result-record says whether an ID is well formed, never whether it was issued),
+  but a made-up ID still passes about 1 time in 100, so confirm an ID in `ledger/issued.jsonl` before citing it, or ask https://deepfind.com/lookup?id=<ID>.json. IDs starting `DF9` are
   drafts: the ledger names the draft each record came from, but a draft ID is never a valid citation.
 
 ## Reading a record correctly

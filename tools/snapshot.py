@@ -11,11 +11,12 @@ Writes, from the records in this checkout and nothing else:
                                           file's SHA-256
   notes.md                               the release's text, said from the manifest
 
-The snapshot workflow (.github/workflows/snapshot.yml) runs it on the first of each month and publishes the four files as
-a GitHub release named snapshot-<date>, only when the records or the ledger changed since the last snapshot. The date is
-the day the snapshot was cut: it holds the records as of that day (a snapshot cut on 1 January holds December's issues).
-Each release is archived by Zenodo with a DOI once this repository is linked to Zenodo; the archive is the repository at the
-release's tag, and this tool, run there with the same --as-of, rebuilds the JSON Lines file byte for byte.
+The snapshot workflow (.github/workflows/snapshot.yml) runs it on the first of each month and publishes the first three
+files as a GitHub release named snapshot-<date>, with notes.md as the release's text, only when the records or the ledger
+changed since the last snapshot. The date is the day the snapshot was cut, and it holds every record whose first issue in
+the ledger is on or before that day (a snapshot cut on 1 January holds everything issued in December and before), each as
+its file stands at the commit it is built from. Zenodo archives each release (the repository at the release's tag) with a
+DOI; this tool, run at that tag with the same --as-of, rebuilds the JSON Lines file byte for byte.
 The tools here are CC0.
 """
 import argparse
@@ -32,13 +33,31 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TIERS = ["deposited", "co_signed", "registry", "published", "reproduced"]   # the format's tiers, 1 to 5
 
 
-def records():
+def first_issued():
+    """ID -> the date its first version was issued, from the ledger."""
+    out = {}
+    with open(os.path.join(ROOT, "ledger", "issued.jsonl"), encoding="utf-8") as fh:
+        for line in fh:
+            if line.strip():
+                x = json.loads(line)
+                out[x["id"]] = min(out.get(x["id"], x["date"]), x["date"])
+    return out
+
+
+def records(as_of):
+    """Every record whose first issue is on or before as_of (second blind read, 5 Dec 2026: --as-of named the files and
+    filtered nothing, so a snapshot 'as of' 2000-01-01 held all 240)."""
+    issued = first_issued()
     out = []
     for d, _, files in os.walk(os.path.join(ROOT, "records")):
         for f in files:
             if f.endswith(".json"):
                 with open(os.path.join(d, f), encoding="utf-8") as fh:
-                    out.append(json.load(fh))
+                    r = json.load(fh)
+                if r["id"] not in issued:
+                    raise SystemExit(f"{r['id']} has a record file and no ledger line")
+                if issued[r["id"]] <= as_of:
+                    out.append(r)
     return sorted(out, key=lambda r: r["id"])
 
 
@@ -55,9 +74,9 @@ def build(as_of, out_dir):
             raise ValueError
     except ValueError:
         raise SystemExit(f"--as-of must be a date, YYYY-MM-DD, not {as_of!r}")
-    recs = records()
+    recs = records(as_of)
     if not recs:
-        raise SystemExit("the store holds no records: no snapshot")
+        raise SystemExit(f"no record had been issued by {as_of}: no snapshot")
     os.makedirs(out_dir, exist_ok=True)
     name = f"deepfind-records-{as_of}.jsonl"
     data = "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs).encode("utf-8")

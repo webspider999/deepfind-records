@@ -6,20 +6,24 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
         with:
           repository: webspider999/negative-result-record
           ref: 9f834f7fbc0fddeae079bdd8359037c1ea304cd0
           path: negative-result-record
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0
         with:
           python-version: "3.12"
       - run: pip install -r negative-result-record/requirements.txt
       - run: python -I tools/check_store.py --format negative-result-record
       # the monthly snapshot's builder and the archive's metadata, so neither rots between snapshots
-      - run: python -I tools/snapshot.py --as-of 2000-01-01 --out /tmp/snapshot-check
+      - run: python -I tools/snapshot.py --as-of "$(date -u +%F)" --out /tmp/snapshot-check
+      # and it takes only records issued by the day it names
+      - run: |
+          test "$(python -I tools/snapshot.py --as-of 2026-12-03 --out /tmp/snapshot-early 2>&1 | tail -1)" = "no record had been issued by 2026-12-03: no snapshot"
       - run: python -I -c "import json; z = json.load(open('.zenodo.json')); assert z['upload_type'] == 'dataset' and z['license'] == 'cc-by-4.0'"
       # both workflows check the format at the same pinned commit
       - run: |
-          test "$(grep -hE '^ +ref: [0-9a-f]{40}$' .github/workflows/check.yml .github/workflows/snapshot.yml | sort -u | wc -l)" = 1
+          pins="$(grep -hE '^ +ref: [0-9a-f]{40}$' .github/workflows/check.yml .github/workflows/snapshot.yml)"
+          test "$(echo "$pins" | wc -l)" = 2 && test "$(echo "$pins" | sort -u | wc -l)" = 1
