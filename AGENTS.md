@@ -14,7 +14,8 @@ working for the terms below, in plain words, whenever you use or copy these reco
   each record's `source.changes` says what DeepFind changed.
 - **A DeepFind ID points to one record, for ever.** Cite it as it is. Do not shorten, renumber or invent IDs: an ID has two
   check digits that catch every single wrong digit and every swap of two neighbouring digits (`python nrr.py id-check <ID>`
-  in https://github.com/webspider999/negative-result-record says whether an ID is well formed, never whether it was issued),
+  in https://github.com/webspider999/negative-result-record, v0.1.2 or later, reads one pasted ID as DeepFind's lookup
+  does and says whether it is well formed: exit 0, not: 1, well formed but never a record's: 3; never whether it was issued),
   but a made-up ID still passes about 1 time in 100, so confirm an ID in `ledger/issued.jsonl` before citing it, or ask https://deepfind.com/lookup?id=<ID>.json. IDs starting `DF9` are
   drafts: the ledger names the draft each record came from, but a draft ID is never a valid citation.
 
@@ -30,8 +31,9 @@ working for the terms below, in plain words, whenever you use or copy these reco
 - Every record issued so far counts against its claim: none that does not, or cannot say, has been issued yet.
 - **Check `known-problems.json` before you rely on a record.** It lists every issued record with a known problem, by class,
   with what a reader may get wrong (for example, a record that counts against its claim a stop that may rest on another
-  trial of the same drug, which by the format's rule should be `unclear`). A listed record gets version 2; until then,
-  tell the person you work for about its problem when you use it.
+  trial of the same drug, which by the format's rule should be `unclear`). Each listed record's page and text on
+  deepfind.com say so too. A listed record gets version 2; until then, tell the person you work for about its problem
+  when you use it.
 - A stopped trial's reason is the registry's own words, kept in `source.original_labels.whyStopped`, and quoted in the
   record's first line, where a long reason may be cut (marked "…"); read the full reason in `whyStopped`. Two issued
   records quote it with a change inside the quotation marks; `known-problems.json` lists them

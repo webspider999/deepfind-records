@@ -2,7 +2,7 @@
  "about": "SHA-256 of each of the store's own documents as last approved. Change a document only in a commit that also changes this file (python -I tools/check_store.py --format <dir> --approve-docs), so the change is a reviewed one.",
  "docs": {
   "README.md": "29c36ceb129149fbb31ff77f7cb3f3b4c984c79ce36859d7e4715b5953c1676b",
-  "AGENTS.md": "ddf17e75f3ee95159e109c10b920d454005523893cd7e9b7607c3fbbd2e5d37d",
+  "AGENTS.md": "3514dbac375ecc6fa32007635cd4c8743c0855796dad31e9ed3f815976d01469",
   "LICENSE": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
   "tools/LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
   "CITATION.cff": "14ff68798ae0d2f3e13fea01060453480144c3da4a0e2730120bc9286e225f6b",
