@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000011059",
   "url": "https://deepfind.com/r/DF000000011059",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 2 trial, \"A Study of LY2510924 and Sunitinib in Patients With Metastatic Renal Cell Carcinoma\", measuring Progression Free Survival (PFS), was terminated; reason given: \"Study Terminated due to Insufficient Efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
@@ -18,7 +18,7 @@
     "preregistered": true
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study Terminated due to Insufficient Efficacy\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Progression Free Survival (PFS)\"; median; Months): LY2510924 + Sunitinib (n=72): 8.08; Sunitinib (n=36): 12.25."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study Terminated due to Insufficient Efficacy\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Progression Free Survival (PFS)\"; median; Months): LY2510924 + Sunitinib (n=72): 8.08; Sunitinib (n=36): 12.25."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -66,8 +66,8 @@
     "record_id": "NCT01391130",
     "url": "https://clinicaltrials.gov/study/NCT01391130",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Study Terminated due to Insufficient Efficacy",
@@ -93,7 +93,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2017-02"
+    "result": "2017-02",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:fb3bd940f73b43808fd79914dd99d59dc4e1c839ebf4214aa285045ba5d52bbd"
+  "content_hash": "sha256:840dbc04f4831d8ccb3aa5ec473c723e767ff99bffa6dfb262921d79f98b6772"
 }

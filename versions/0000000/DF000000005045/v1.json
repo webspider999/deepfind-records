@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000005045",
+  "url": "https://deepfind.com/r/DF000000005045",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1/2 trial, \"A Trial of GS-9219 in Chronic Lymphocytic Leukemia (CLL), Non-Hodgkin's Lymphoma (NHL) or Multiple Myeloma (MM)\", measuring only safety, was terminated; reason given: \"Unacceptable safety profile\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Trial of GS-9219 in Chronic Lymphocytic Leukemia (CLL), Non-Hodgkin's Lymphoma (NHL) or Multiple Myeloma (MM)\", GS-9219 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Non-Hodgkin's Lymphoma; Chronic Lymphocytic Leukemia; Multiple Myeloma",
+    "sample_size": 32,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1/2 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: GS-9219 (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Unacceptable safety profile\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Non-Hodgkin's Lymphoma",
+    "Chronic Lymphocytic Leukemia",
+    "Multiple Myeloma",
+    "GS-9219"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Lymphoma, Non-Hodgkin",
+      "id": "MeSH:D008228"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia, Lymphocytic, Chronic, B-Cell",
+      "id": "MeSH:D015451"
+    },
+    {
+      "type": "condition",
+      "name": "Multiple Myeloma",
+      "id": "MeSH:D009101"
+    },
+    {
+      "type": "condition",
+      "name": "Hematologic Neoplasms",
+      "id": "MeSH:D019337"
+    },
+    {
+      "type": "drug",
+      "name": "GS-9219",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00499239"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00499239",
+    "url": "https://clinicaltrials.gov/study/NCT00499239",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Unacceptable safety profile",
+      "briefTitle": "A Trial of GS-9219 in Chronic Lymphocytic Leukemia (CLL), Non-Hodgkin's Lymphoma (NHL) or Multiple Myeloma (MM)",
+      "officialTitle": "Multi-center, Open-label, Dose-escalating Phase I/II Trial of GS-9219 Administered Once Every Three Weeks Intravenously to Patients With Relapsed or Refractory Chronic Lymphocytic Leukemia, Non-Hodgkin's Lymphoma or Multiple Myeloma",
+      "briefSummary": "Multi-center, open-label, single-dose, dose-escalating Phase I/II study of GS 9219 in adult patients with relapsed or refractory CLL, NHL or MM. Patients will be enrolled into the study in sequential dose cohorts.\n\nPatients will be administered a single IV infusion of GS 9219 on Day 1 of a 21 day cycle and may receive a total of six treatment cycles based on toxicities and response. Patients who demonstrate disease progression will be discontinued from the study. Patients who, at the completion of six treatment cycles, tolerate treatment and show evidence of disease control (response or stabilization) will be eligible to continue receiving treatment at the same dose.",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 32,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2014-02-04"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2010-10"
+  },
+  "content_hash": "sha256:874bd7a9e5ccf6ca8ea18441eb3f4accb4d0b8989d4b103bcbce5ed4e238f1df"
+}

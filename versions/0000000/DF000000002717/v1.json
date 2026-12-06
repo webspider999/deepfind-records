@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000002717",
+  "url": "https://deepfind.com/r/DF000000002717",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Etoposide, Oxaliplatin and Capecitabine in Advanced Hepatocellular Carcinoma (HCC)\", measuring Response, was terminated; reason given: \"Did not meet the criteria for continuation to second stage\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Etoposide, Oxaliplatin and Capecitabine in Advanced Hepatocellular Carcinoma (HCC)\", Etoposide, Oxaliplatin and Capecitabine meets this trial's primary outcome: Response.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Hepatocellular Carcinoma (planned enrolment 39, an estimate; not the number actually enrolled)"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: Etoposide (drug); Oxaliplatin (drug); Capecitabine (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Did not meet the criteria for continuation to second stage\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Hepatocellular Carcinoma",
+    "Etoposide",
+    "Oxaliplatin",
+    "Capecitabine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Carcinoma, Hepatocellular",
+      "id": "MeSH:D006528"
+    },
+    {
+      "type": "drug",
+      "name": "Etoposide",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Oxaliplatin",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Capecitabine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00351195"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00351195",
+    "url": "https://clinicaltrials.gov/study/NCT00351195",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Did not meet the criteria for continuation to second stage",
+      "briefTitle": "Etoposide, Oxaliplatin and Capecitabine in Advanced Hepatocellular Carcinoma (HCC)",
+      "officialTitle": "A Phase II Study of Etoposide, Oxaliplatin and Capecitabine in Patients With Advanced HCC",
+      "briefSummary": "Various cytotoxic agents have been evaluated in advanced hepatocellular carcinoma, but response rates have been low with significant toxicity, most often due to parenchymal liver disease. The three agents etoposide, oxaliplatin and capecitabine each has sparse efficacy as single agents, but the combination may act synergistically with an acceptable toxicity profile.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 39,
+        "type": "ESTIMATED"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2008-08-26"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2007-04"
+  },
+  "content_hash": "sha256:ed30a2d3c851f30a8145cc792d8edc4badbb6d9abf271ecfbcb023a30a76a881"
+}

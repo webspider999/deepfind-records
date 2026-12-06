@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000007955",
+  "url": "https://deepfind.com/r/DF000000007955",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Efficacy Study of Dasatinib in Locally Advanced Triple-Negative Breast Cancer Patients\", measuring Clinical Efficacy, was terminated; reason given: \"terminated due to futility after interim analysis\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Efficacy Study of Dasatinib in Locally Advanced Triple-Negative Breast Cancer Patients\", Dasatinib meets this trial's primary outcome: Clinical Efficacy.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Breast Cancer",
+    "sample_size": 22,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Dasatinib (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"terminated due to futility after interim analysis\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Clinical Efficacy\"; number; participants; 3 rows): Dasatinib (n=22): \"Partial Response (PR)\" 2, \"Stable Disease (SD)\" 15, \"Progression Disease (PD)\" 5."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Breast Cancer",
+    "Dasatinib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms",
+      "id": "MeSH:D001943"
+    },
+    {
+      "type": "drug",
+      "name": "Dasatinib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00817531"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00817531",
+    "url": "https://clinicaltrials.gov/study/NCT00817531",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "terminated due to futility after interim analysis",
+      "briefTitle": "Efficacy Study of Dasatinib in Locally Advanced Triple-Negative Breast Cancer Patients",
+      "officialTitle": "A Biologic Efficacy Study of Dasatinib, a Multi-Targeted Tyrosine Kinase, in Locally Advanced Triple-Negative Breast Cancer Patients Developing Effective Therapies for Er-Negative Breast Cancer Using Genomics and Proteomics: Project 3",
+      "briefSummary": "We want to learn if dasatinib will make triple negative breast cancers smaller. We also hope that we can learn more about what makes triple negative breast cancers grow. We believe this information will help us to predict which patients will benefit from taking this drug or other drugs like it.\n\nThis study is a \"neoadjuvant study\", which means that it is only open to women who have not had any treatment for their breast cancer. Neoadjuvant studies allow the study doctor to look at how the cells in your cancer change after taking the study medication. This will help us to understand whether or not dasatinib is an effective treatment for breast cancer. It will also help us to learn more about triple negative breast cancer and how to treat it.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 22,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2012-08-31"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2011-02"
+  },
+  "content_hash": "sha256:bb143d7052844b5834b97f32b1e1a4411832772c3295c97e2ca7e284f12834de"
+}

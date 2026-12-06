@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000007955",
   "url": "https://deepfind.com/r/DF000000007955",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 2 trial, \"Efficacy Study of Dasatinib in Locally Advanced Triple-Negative Breast Cancer Patients\", measuring Clinical Efficacy, was terminated; reason given: \"terminated due to futility after interim analysis\", read by a classifier as lack of efficacy or futility (registry entry).",
@@ -18,7 +18,7 @@
     "preregistered": false
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"terminated due to futility after interim analysis\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Clinical Efficacy\"; number; participants; 3 rows): Dasatinib (n=22): \"Partial Response (PR)\" 2, \"Stable Disease (SD)\" 15, \"Progression Disease (PD)\" 5."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"terminated due to futility after interim analysis\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Clinical Efficacy\"; number; participants; 3 rows): Dasatinib (n=22): \"Partial Response (PR)\" 2, \"Stable Disease (SD)\" 15, \"Progression Disease (PD)\" 5."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -56,8 +56,8 @@
     "record_id": "NCT00817531",
     "url": "https://clinicaltrials.gov/study/NCT00817531",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "terminated due to futility after interim analysis",
@@ -83,7 +83,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2011-02"
+    "result": "2011-02",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:bb143d7052844b5834b97f32b1e1a4411832772c3295c97e2ca7e284f12834de"
+  "content_hash": "sha256:d76e14f1f518f8602c581434c14238a72fd342506dd8bc903a70fe3e7f1e8e0c"
 }

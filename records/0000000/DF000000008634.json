@@ -2,10 +2,10 @@
   "format_version": "0.1",
   "id": "DF000000008634",
   "url": "https://deepfind.com/r/DF000000008634",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 3 trial, \"Influence of Esmolol on a Closed-Loop Anesthesia System\", measuring administered doses of propofol and of remifentanil during anesthesia, was terminated; reason given: \"lack of effectiveness\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "summary": "A phase 3 trial, \"Influence of Esmolol on a Closed-Loop Anesthesia System\" (15 enrolled), measuring administered doses of propofol and of remifentanil during anesthesia, was terminated; reason given: \"lack of effectiveness\", read by a classifier as lack of efficacy or futility (registry entry).",
   "claim": "In the trial \"Influence of Esmolol on a Closed-Loop Anesthesia System\", Esmolol meets this trial's primary outcome: administered doses of propofol and of remifentanil during anesthesia.",
   "tested_on": {
     "description": "Conditions listed in the registry: Anesthesia",
@@ -51,8 +51,8 @@
     "record_id": "NCT00922467",
     "url": "https://clinicaltrials.gov/study/NCT00922467",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "lack of effectiveness",
@@ -78,7 +78,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2011-12"
+    "result": "2011-12",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:a5906a47738d51926d6292028af3551fd2f9ae844a538b164c68b95fbc26045e"
+  "content_hash": "sha256:a8e71c66980cac0ae922e7e2fe0bfbdcc318c4cb10599a93c5748f002878fc2d"
 }

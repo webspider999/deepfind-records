@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000015715",
   "url": "https://deepfind.com/r/DF000000015715",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 1 trial, \"Phase1 of Neratinib+Trastuzumab, Pertuzumab, Paclitaxel in Patients With Advanced Solid Tumors/HER2+\" (6 enrolled), measuring only safety, was terminated; reason given: \"toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
-  "claim": "In the trial \"Phase1 of Neratinib+Trastuzumab, Pertuzumab, Paclitaxel in Patients With Advanced Solid Tumors/HER2+\", Neratinib, Trastuzumab and Pertuzumab (and 1 more intervention) can be used safely as tested.",
+  "claim": "In the trial \"Phase1 of Neratinib+Trastuzumab, Pertuzumab, Paclitaxel in Patients With Advanced Solid Tumors/HER2+\", the combination of Neratinib, Trastuzumab, Pertuzumab and Paclitaxel can be used safely as tested.",
   "tested_on": {
     "description": "Conditions listed in the registry: Solid Tumor",
     "sample_size": 6,
@@ -69,8 +69,8 @@
     "record_id": "NCT02593708",
     "url": "https://clinicaltrials.gov/study/NCT02593708",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "toxicity",
@@ -96,7 +96,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2017-07-31"
+    "result": "2017-07-31",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:b75195a0ee52005f4ba677f54372d8c85c534c694a24ac37824485e299441d5e"
+  "content_hash": "sha256:d93b54682c443cdb69600a9f1d8b8fc40a61edc8e0475cdb9c5494e4be44a0b3"
 }

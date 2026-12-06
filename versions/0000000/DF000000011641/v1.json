@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000011641",
+  "url": "https://deepfind.com/r/DF000000011641",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Phase 1 Erlotinib and Dovitinib (TKI258) in Advanced Non-small Cell Lung Cancer (NSCLC)\" (9 enrolled), measuring only safety, was terminated; reason given: \"Patient safety - Unacceptable toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Phase 1 Erlotinib and Dovitinib (TKI258) in Advanced Non-small Cell Lung Cancer (NSCLC)\", Erlotinib hydrochloride and Dovitinib lactate can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Non-small Cell Lung Cancer (NSCLC), Recurrent; Non-small Cell Lung Cancer (NSCLC), Stage IV",
+    "sample_size": 9,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Erlotinib hydrochloride (drug); Dovitinib lactate (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Patient safety - Unacceptable toxicity\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Non-small Cell Lung Cancer (NSCLC), Recurrent",
+    "Non-small Cell Lung Cancer (NSCLC), Stage IV",
+    "Erlotinib hydrochloride",
+    "Dovitinib lactate"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Carcinoma, Non-Small-Cell Lung",
+      "id": "MeSH:D002289"
+    },
+    {
+      "type": "condition",
+      "name": "Recurrence",
+      "id": "MeSH:D012008"
+    },
+    {
+      "type": "drug",
+      "name": "Erlotinib hydrochloride",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Dovitinib lactate",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01515969"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01515969",
+    "url": "https://clinicaltrials.gov/study/NCT01515969",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Patient safety - Unacceptable toxicity",
+      "briefTitle": "Phase 1 Erlotinib and Dovitinib (TKI258) in Advanced Non-small Cell Lung Cancer (NSCLC)",
+      "officialTitle": "A Phase I Study of Erlotinib and Dovitinib (TKI258) in Advanced Non-small Cell Lung Cancer",
+      "briefSummary": "This phase I trial studies the side effects and best dose of giving erlotinib and dovitinib together to treat patients with metastatic non-small cell lung cancer. Erlotinib blocks the epidermal growth factor receptor (EGFR) and has known activity in non-small cell lung cancer and dovitinib blocks the fibroblast growth factor receptor (FGFR) and other targets which may be important to treat lung cancer. The combination of both drugs may work better than either drug alone, but may also have increased side effects. This trial will look at the side effects of combining the drugs and look for how effective the combination may be.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 9,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2016-07-12"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-12"
+  },
+  "content_hash": "sha256:6d5f46a94182e2fa24b665bed8ecbf8c3a2da5634e1d2872f9e6a4ba9395d4eb"
+}

@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000001262",
   "url": "https://deepfind.com/r/DF000000001262",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 3 trial, \"Effects of Hypothermia Upon Outcomes After Acute Traumatic Brain Injury\" (232 enrolled), measuring The Dichotomized Glasgow Outcome Scale, was terminated; reason given: \"Futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
@@ -18,7 +18,7 @@
     "preregistered": true
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"The Dichotomized Glasgow Outcome Scale\"; number; participants with a poor outcome): Hypothermia (n=52): 31; Control (n=45): 25."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"The Dichotomized Glasgow Outcome Scale\"; number; participants with a poor outcome): Hypothermia (n=52): 31; Control (n=45): 25."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -61,8 +61,8 @@
     "record_id": "NCT00178711",
     "url": "https://clinicaltrials.gov/study/NCT00178711",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Futility",
@@ -92,7 +92,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2009-12"
+    "result": "2009-12",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:d579a3c695d1f2385c7a8007715c3a581c086d2568257aabf28cc8aef3fb8e30"
+  "content_hash": "sha256:8b7d0f567cae5998729aef39661d3b3ff374939e45b82159421554463160c71f"
 }

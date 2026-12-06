@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000001650",
+  "url": "https://deepfind.com/r/DF000000001650",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Study of XL999 in Patients With Metastatic Colorectal Cancer\" (17 enrolled), measuring Response rate, was terminated; reason given: \"Study was terminated due to cardiac toxicities in the subjects\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Study of XL999 in Patients With Metastatic Colorectal Cancer\", XL999 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Colorectal Cancer",
+    "sample_size": 17,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: XL999 (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was terminated due to cardiac toxicities in the subjects\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Colorectal Cancer",
+    "XL999"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Colorectal Neoplasms",
+      "id": "MeSH:D015179"
+    },
+    {
+      "type": "condition",
+      "name": "Colonic Neoplasms",
+      "id": "MeSH:D003110"
+    },
+    {
+      "type": "drug",
+      "name": "XL999",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00277303"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00277303",
+    "url": "https://clinicaltrials.gov/study/NCT00277303",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study was terminated due to cardiac toxicities in the subjects",
+      "briefTitle": "Study of XL999 in Patients With Metastatic Colorectal Cancer",
+      "officialTitle": "A Phase 2 Study of XL999 Administered Intravenously to Subjects With Metastatic Colorectal Cancer",
+      "briefSummary": "This clinical study is being conducted at multiple sites to determine the activity, safety, and tolerability of XL999 when given weekly to patients with metastatic colorectal cancer (CRC). XL999 is a small molecule inhibitor of multiple kinases including VEGFR, PDGFR, FGFR, FLT-3, and Src, which are involved in tumor cell growth, formation of new blood vessels (angiogenesis), and metastasis.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 17,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2010-02-22"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2007-02"
+  },
+  "content_hash": "sha256:3c7123079fd20adb323b7286e52f1de0d04b43b970b67f0eee8ccfbd0c6e3f34"
+}

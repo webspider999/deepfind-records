@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000003396",
+  "url": "https://deepfind.com/r/DF000000003396",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Pemetrexed and Gemcitabine in Patients With Advanced Head and Neck Cancer\" (17 enrolled), measuring Objective Response Rate, was terminated; reason given: \"stopped for lack of efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Pemetrexed and Gemcitabine in Patients With Advanced Head and Neck Cancer\", pemetrexed and gemcitabine meets this trial's primary outcome: Objective Response Rate.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Head and Neck Cancer",
+    "sample_size": 17,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: pemetrexed (drug); gemcitabine (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"stopped for lack of efficacy\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Objective Response Rate\"; number of participants; Participants): Pemetrexed and Gemcitabine (n=17): 2."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Head and Neck Cancer",
+    "pemetrexed",
+    "gemcitabine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Head and Neck Neoplasms",
+      "id": "MeSH:D006258"
+    },
+    {
+      "type": "condition",
+      "name": "Neoplasms",
+      "id": "MeSH:D009369"
+    },
+    {
+      "type": "drug",
+      "name": "pemetrexed",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "gemcitabine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00394147"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00394147",
+    "url": "https://clinicaltrials.gov/study/NCT00394147",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "stopped for lack of efficacy",
+      "briefTitle": "Pemetrexed and Gemcitabine in Patients With Advanced Head and Neck Cancer",
+      "officialTitle": "Phase II Trial of Pemetrexed and Gemcitabine in Patients With Advanced Head and Neck Cancer (SCCHN)",
+      "briefSummary": "The purpose of this study is to look at how well the combination of two chemotherapy drugs, pemetrexed (Alimta) and gemcitabine (Gemzar) work to treat your cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 17,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-08-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2009-12"
+  },
+  "content_hash": "sha256:4467667a8e3b2f56fb2e6e9a2f3635cb1e1c49609d43d9bd6f57f57b9a2e3841"
+}

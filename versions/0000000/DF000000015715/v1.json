@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000015715",
+  "url": "https://deepfind.com/r/DF000000015715",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Phase1 of Neratinib+Trastuzumab, Pertuzumab, Paclitaxel in Patients With Advanced Solid Tumors/HER2+\" (6 enrolled), measuring only safety, was terminated; reason given: \"toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Phase1 of Neratinib+Trastuzumab, Pertuzumab, Paclitaxel in Patients With Advanced Solid Tumors/HER2+\", Neratinib, Trastuzumab and Pertuzumab (and 1 more intervention) can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Solid Tumor",
+    "sample_size": 6,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; non-randomised; parallel groups; open label; primary purpose: treatment. Interventions: Neratinib (drug); Paclitaxel (drug); Pertuzumab (drug); Trastuzumab (drug)",
+    "design": "non-randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"toxicity\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Solid Tumor",
+    "Neratinib",
+    "Trastuzumab",
+    "Pertuzumab",
+    "Paclitaxel"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Neratinib",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Paclitaxel",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Pertuzumab",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Trastuzumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02593708"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02593708",
+    "url": "https://clinicaltrials.gov/study/NCT02593708",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "toxicity",
+      "briefTitle": "Phase1 of Neratinib+Trastuzumab, Pertuzumab, Paclitaxel in Patients With Advanced Solid Tumors/HER2+",
+      "officialTitle": "Phase I Study to Evaluate the Safety of Neratinib in Combination With Paclitaxel, Trastuzumab and Pertuzumab in Women and Men With Advanced or Metastatic HER2+ Solid Tumors",
+      "briefSummary": "Open label, non-randomized, dose escalation and expansion Phase Ia/b trial to evaluate the safety and tolerability of the combination of neratinib plus paclitaxel, trastuzumab and pertuzumab to determine the recommended Phase II/III dose of this combination.\n\nNeratinib will be given once daily days 1-21 and should be taken orally with food. Paclitaxel and trastuzumab will be given IV on days 1, 8, and 15 out of 21 day cycles. Pertuzumab will be given IV every 3 weeks on day 1 out of 21-day cycles. Each cycle will be 21 days in duration.\n\nPatients will continue on treatment until disease progression or intolerable toxicity.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2017-11-17"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2017-07-31"
+  },
+  "content_hash": "sha256:b75195a0ee52005f4ba677f54372d8c85c534c694a24ac37824485e299441d5e"
+}

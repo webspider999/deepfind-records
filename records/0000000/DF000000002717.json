@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000002717",
   "url": "https://deepfind.com/r/DF000000002717",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 2 trial, \"Etoposide, Oxaliplatin and Capecitabine in Advanced Hepatocellular Carcinoma (HCC)\", measuring Response, was terminated; reason given: \"Did not meet the criteria for continuation to second stage\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
-  "claim": "In the trial \"Etoposide, Oxaliplatin and Capecitabine in Advanced Hepatocellular Carcinoma (HCC)\", Etoposide, Oxaliplatin and Capecitabine meets this trial's primary outcome: Response.",
+  "claim": "In the trial \"Etoposide, Oxaliplatin and Capecitabine in Advanced Hepatocellular Carcinoma (HCC)\", the combination of Etoposide, Oxaliplatin and Capecitabine meets this trial's primary outcome: Response.",
   "tested_on": {
     "description": "Conditions listed in the registry: Hepatocellular Carcinoma (planned enrolment 39, an estimate; not the number actually enrolled)"
   },
@@ -66,8 +66,8 @@
     "record_id": "NCT00351195",
     "url": "https://clinicaltrials.gov/study/NCT00351195",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Did not meet the criteria for continuation to second stage",
@@ -93,7 +93,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2007-04"
+    "result": "2007-04",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:ed30a2d3c851f30a8145cc792d8edc4badbb6d9abf271ecfbcb023a30a76a881"
+  "content_hash": "sha256:1f7a3d6a4305c9dad81090baa27003e66cbe2783d10f8115cedbcd0cd954fac1"
 }

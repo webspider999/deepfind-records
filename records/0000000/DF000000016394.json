@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000016394",
   "url": "https://deepfind.com/r/DF000000016394",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A trial, \"Trial Comparing Peripheral I.V. Catheter Complication Rates of Two Different Catheter Dressings\" (247 enrolled), measuring Dressing Wear Time, was terminated; reason given: \"Due to futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
-  "claim": "In the trial \"Trial Comparing Peripheral I.V. Catheter Complication Rates of Two Different Catheter Dressings\", New PIV Dressing meets this trial's primary outcome: Dressing Wear Time.",
+  "claim": "In the trial \"Trial Comparing Peripheral I.V. Catheter Complication Rates of Two Different Catheter Dressings\", New PIV Dressing, compared with Standard PIV Dressing, meets this trial's primary outcome: Dressing Wear Time.",
   "tested_on": {
     "description": "Conditions listed in the registry: Surgery",
     "sample_size": 247,
@@ -18,7 +18,7 @@
     "preregistered": false
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Due to futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Dressing Wear Time\"; median; Days): New Dressing (n=122): 2.1; Standard PIV Dressing (n=122): 2.1."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Due to futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Dressing Wear Time\"; median; Days): New Dressing (n=122): 2.1; Standard PIV Dressing (n=122): 2.1."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -51,8 +51,8 @@
     "record_id": "NCT02725788",
     "url": "https://clinicaltrials.gov/study/NCT02725788",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Due to futility",
@@ -78,7 +78,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2015-05"
+    "result": "2015-05",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:f1f87027a2d539495f42646c3dacd2c201248e6900b02facdffa743acc57ec95"
+  "content_hash": "sha256:497dba0c7f8359df993d88cd84a08f90f1d2c554164c61574054f7c54789af4c"
 }

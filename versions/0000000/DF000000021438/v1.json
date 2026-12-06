@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000021438",
+  "url": "https://deepfind.com/r/DF000000021438",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2/3 trial, \"INB03 for the Treatment of Pulmonary Complications From COVID-19\", measuring Cochran-Mantel-Haenszel Analysis of Proportion of Patients With Disease Progression, was terminated; reason given: \"Futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"INB03 for the Treatment of Pulmonary Complications From COVID-19\", INB03 meets this trial's primary outcome: Cochran-Mantel-Haenszel Analysis of Proportion of Patients With Disease Progression.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: COVID-19",
+    "sample_size": 79,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2/3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: INB03 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Cochran-Mantel-Haenszel Analysis of Proportion of Patients With Disease Progression\"; number of participants; Participants): INB03 + Standard of Care (n=39): 10; Placebo + Standard of Care (n=38): 6."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "COVID-19",
+    "INB03"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "COVID-19",
+      "id": "MeSH:D000086382"
+    },
+    {
+      "type": "condition",
+      "name": "Cytokine Release Syndrome",
+      "id": "MeSH:D000080424"
+    },
+    {
+      "type": "drug",
+      "name": "INB03",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04370236"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04370236",
+    "url": "https://clinicaltrials.gov/study/NCT04370236",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "INB03 for the Treatment of Pulmonary Complications From COVID-19",
+      "officialTitle": "A Multicenter, Double-Blind, Randomized, Placebo-Controlled Trial of INB03 in the Treatment of Participants With Pulmonary Complications From Coronavirus Disease (COVID-19)",
+      "briefSummary": "The purpose of this study is to determine whether XPro1595 can prevent the progression of respiratory complications in COVID19 patients.",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 79,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-05-19"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2021-11-18"
+  },
+  "content_hash": "sha256:cf195c90d82a949ee1b6edc5b05a2dcb6f583d97039021ad41912145a4806438"
+}

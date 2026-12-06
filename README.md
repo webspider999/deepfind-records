@@ -18,16 +18,18 @@ the first issue found problems in some of them. `known-problems.json` (also at h
 lists the issued records with a known problem, by class: what a reader may get wrong (`says`), how it was found (an exact
 scan, a scan whose hits are read before the fix, or a person's or blind reader's reading), and, where the class may make
 the record's answer wrong, the answer the format gives if a reading confirms it (`answer_if_confirmed`): the format says
-evidence from outside a trial never counts against its claim. 139 of the 240 have at least one. For 5 of them the answer may be
+evidence from outside a trial never counts against its claim. 109 of the 240 have at least one. For 6 of them the answer may be
 `unclear`, not the `yes` they carry: 3 in `stop_may_rest_on_another_trial` (a stop whose own reason names evidence or a
-decision beyond the trial, or an extension of earlier trials stopped for lack of efficacy) and 3 in
-`efficacy_claim_on_a_safety_only_trial` (an efficacy stop of a trial that registered no outcome about whether the drug
-works); one record is in both. The record itself still says `yes`, which the format's validator works out from the classifier's stop reasons;
+decision beyond the trial, or an extension of earlier trials stopped for lack of efficacy), 1 in
+`stop_names_the_drugs_development_stopped` (listed by name after a blind read had withdrawn it, under DeepFind's rule of
+6 Dec 2026) and 3 in `efficacy_claim_on_a_safety_only_trial` (an efficacy stop of a trial that registered no outcome
+about whether the drug works); one record is in two. The record itself still says `yes`, which the format's validator works out from the classifier's stop reasons;
 each listed record's page and text on deepfind.com say what is known, and its JSON does not. A listed record whose problem
 a new version of DeepFind's mapper fixes gets version 2 once that version passes every check DeepFind has; DeepFind
 publishes only records that count against their claim, so no version 2 says `unclear`. Until then read a listed record
 with its problem in mind. A record not listed has no known problem,
-which is not proof that it has none. A listing found wrong is taken out with its reason and who found it, kept in `withdrawn_listings` (6 Dec 2026: 12
+which is not proof that it has none. A record that leaves a class with a new version the class no longer finds is kept in
+`left_with_a_new_version`. A listing found wrong is taken out with its reason and who found it, kept in `withdrawn_listings` (6 Dec 2026: 12
 safety-only listings, whose trials registered an efficacy outcome; 3 programme listings matched only through trials
 giving no stop reason or through a drug given beside the tested one; 2 operation listings; then 44 programme listings a
 blind read with the registry entries open found resting on the trials' own data, 10 listings of posted results the
@@ -41,9 +43,10 @@ its record or a withdrawal with its reason (`tools/check_history.py`).
 - `DF` + 12 digits: a running number and two check digits (ISO 7064 MOD 97-10). Every single wrong digit and every swap of
   two neighbouring digits fails the check, as do about 99 of every 100 other mistyped or invented IDs; an ID that passes is
   only well formed, and `ledger/issued.jsonl` says whether it was issued.
-- An ID is never reused, never changed and carries no meaning. A correction raises the record's `version`. Serving earlier
-  versions is not built yet: DeepFind builds it before the first correction, and from then each earlier version stays
-  readable at its own address. A withdrawn record keeps its place and says why.
+- An ID is never reused, never changed and carries no meaning. A correction raises the record's `version`; the version it replaces
+  is kept here byte for byte (`versions/<number // 1000>/<ID>/v<N>.json`) and stays readable at its own address,
+  `https://deepfind.com/r/<ID>/v<N>`, and `https://deepfind.com/r/<ID>/versions.json` lists every version with why it
+  changed. The first corrections were issued on 6 Dec 2026. A withdrawn record keeps its place and says why.
 - Each record's address is `https://deepfind.com/r/<ID>` (page), with `.json` for the data and `.txt` for plain text.
 
 ## How a record gets here
@@ -65,6 +68,8 @@ never issued: DeepFind's records of those two studies take ordinary numbers.
 
 - `records/<number // 1000, as 7 digits>/<ID>.json`: the current version of each record (running numbers 0 to 999 in
   `records/0000000/`, 1,000 to 1,999 in `records/0000001/`)
+- `versions/<number // 1000, as 7 digits>/<ID>/v<N>.json`: every earlier version of a corrected record, as it was issued,
+  never edited
 - `ledger/issued.jsonl`: one line per issued ID and version, never edited
 - `ledger/reserved.json`: the two numbers never issued (the format's worked examples' IDs)
 - `ledger/runs.json`: each mapper run that issued records: what it read and made, written from the run's own files by the

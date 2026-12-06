@@ -41,7 +41,7 @@ FIRST_ISSUE = "2026-12-04"
 # ledger lines as "after today")
 TODAY = datetime.datetime.now(datetime.timezone.utc).date()
 WITHDRAWN_BY = ("read by DeepFind's build", "read by a blind read", "read by a person")
-FOUND_BY = ("scan, exact", "scan, to be read", "read by a person or a blind read")
+FOUND_BY = ("scan, exact", "scan, to be read", "read by a person or a blind read", "read by the model check")
 ANSWER_WORDS = "the record's answer is unclear, not yes"
 CLASS_FIELDS = {"lesson", "found_by", "says", "ids", "answer_if_confirmed"}
 # ledger/runs.json too: its step words say how the issued records were chosen, and a change to them is a reviewed one (A-91)

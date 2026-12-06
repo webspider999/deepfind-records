@@ -2,10 +2,10 @@
   "format_version": "0.1",
   "id": "DF000000021826",
   "url": "https://deepfind.com/r/DF000000021826",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 3 trial, \"Bucillamine in Treatment of Patients With COVID-19\", measuring Efficacy: Frequency of hospitalization or death, was terminated; reason given: \"Met definition of futility according to DSMB\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "summary": "A phase 3 trial, \"Bucillamine in Treatment of Patients With COVID-19\" (713 enrolled), measuring Efficacy: Frequency of hospitalization or death, was terminated; reason given: \"Met definition of futility according to DSMB\", read by a classifier as lack of efficacy or futility (registry entry).",
   "claim": "In the trial \"Bucillamine in Treatment of Patients With COVID-19\", Bucillamine meets this trial's primary outcome: Efficacy: Frequency of hospitalization or death.",
   "tested_on": {
     "description": "Conditions listed in the registry: Covid19",
@@ -56,8 +56,8 @@
     "record_id": "NCT04504734",
     "url": "https://clinicaltrials.gov/study/NCT04504734",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Met definition of futility according to DSMB",
@@ -83,7 +83,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2023-06-12"
+    "result": "2023-06-12",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:a0d0ebae5ef38e71a067fac98ad389601f9dba9b06dcc01b1d20299979f08dac"
+  "content_hash": "sha256:c784740977edf942214f0b671a057d63b0f5a60d08a44b41db9bd8970fa3e2da"
 }

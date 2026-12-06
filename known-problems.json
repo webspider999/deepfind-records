@@ -1,7 +1,7 @@
 {
- "about": "Issued DeepFind records with a known problem, by class: what a reader may get wrong (says), how it was found, and, where the class may make the record's answer wrong, the answer the format gives if a reading of the record confirms it (answer_if_confirmed): the format says evidence from outside a trial never counts against its claim. The record itself still carries its first answer, which the format's validator works out from the classifier's stop reasons. Version 2 of each listed record says what the reading found; where the stop rests on another trial or the programme, it records that as format 0.1.3 lets DeepFind's named rules do (the stop reason Another Study, replacing the classifier's, with the evidence named in the outcome), which the validator works out as unclear. This file is also served at https://deepfind.com/known-problems.json. withdrawn_listings gives every listing found wrong and taken out, with why. lesson is an ID in DeepFind's internal lesson banks; says is complete without it. Every listed record gets version 2 once serving earlier versions is built; until then read a listed record with its problem in mind. A record not listed has no known problem, which is not proof it has none.",
+ "about": "Issued DeepFind records with a known problem, by class: what a reader may get wrong (says), how it was found, and, where the class may make the record's answer wrong, the answer the format gives if a reading of the record confirms it (answer_if_confirmed): the format says evidence from outside a trial never counts against its claim. The record itself still carries its first answer, which the format's validator works out from the classifier's stop reasons. This file is also served at https://deepfind.com/known-problems.json. withdrawn_listings gives every listing found wrong and taken out, with why; left_with_a_new_version every record that left a class with a new version of it, which the class no longer finds. lesson is an ID in DeepFind's internal lesson banks; says is complete without it. A listed record whose problem a new version of DeepFind's mapper fixes gets that version once it passes every check, its earlier version kept at its own address; DeepFind publishes only records that count against their claim, so no new version says unclear. Until then read a listed record with its problem in mind. A record not listed has no known problem, which is not proof it has none.",
  "made_by": "deepfind-pipeline review/known_problems.py",
- "records_with_a_known_problem": 139,
+ "records_with_a_known_problem": 109,
  "issued": 240,
  "classes": {
   "stop_may_rest_on_another_trial": {
@@ -31,34 +31,20 @@
    "found_by": "scan, to be read",
    "says": "Shows a posted result for a different outcome than the one its claim names (for a safety claim, an efficacy result), which a reader may take as the result for the claim.",
    "ids": [
-    "DF000000001068",
     "DF000000002814",
     "DF000000003202",
     "DF000000004075",
     "DF000000004172",
-    "DF000000005433",
     "DF000000005724",
-    "DF000000006209",
     "DF000000006306",
-    "DF000000006888",
     "DF000000006985",
-    "DF000000007276",
     "DF000000007858",
     "DF000000008149",
-    "DF000000008343",
-    "DF000000008440",
-    "DF000000008925",
     "DF000000009313",
-    "DF000000010865",
     "DF000000011253",
     "DF000000011350",
-    "DF000000011447",
     "DF000000011835",
     "DF000000012320",
-    "DF000000015133",
-    "DF000000015230",
-    "DF000000018140",
-    "DF000000020371",
     "DF000000022408"
    ]
   },
@@ -77,9 +63,7 @@
    "ids": [
     "DF000000010283",
     "DF000000014163",
-    "DF000000016394",
-    "DF000000016685",
-    "DF000000020177"
+    "DF000000016685"
    ]
   },
   "stop_reason_quote_cut": {
@@ -187,8 +171,7 @@
     "DF000000013387",
     "DF000000014163",
     "DF000000018916",
-    "DF000000020565",
-    "DF000000023281"
+    "DF000000020565"
    ]
   },
   "title_cut": {
@@ -217,21 +200,8 @@
     "DF000000003202",
     "DF000000003687",
     "DF000000005724",
-    "DF000000006791",
     "DF000000008052",
-    "DF000000008149",
-    "DF000000010865",
-    "DF000000015715",
-    "DF000000017364",
-    "DF000000021147"
-   ]
-  },
-  "groups_or_rows_hidden": {
-   "lesson": "L-ctgov-51",
-   "found_by": "scan, exact",
-   "says": "Its posted result shows some groups or rows and counts the rest; the one that carries the signal may be hidden.",
-   "ids": [
-    "DF000000005530"
+    "DF000000008149"
    ]
   },
   "phase_not_named": {
@@ -300,7 +270,6 @@
     "DF000000002814",
     "DF000000006306",
     "DF000000008052",
-    "DF000000017073",
     "DF000000022505"
    ]
   },
@@ -309,12 +278,7 @@
    "found_by": "scan, exact",
    "says": "The claim joins two treatments with a singular verb (\"X and Y meets\"), so it can read as one combined treatment or as each on its own; the registry's arms say which was given.",
    "ids": [
-    "DF000000002717",
-    "DF000000003396",
-    "DF000000004657",
     "DF000000009895",
-    "DF000000018140",
-    "DF000000021147",
     "DF000000022796",
     "DF000000023669"
    ]
@@ -334,20 +298,13 @@
    "says": "The first line names one of the trial's several primary outcomes as what it measured, without saying there are others; for a safety claim the outcome left out may be the safety one (the registry lists them all).",
    "ids": [
     "DF000000000874",
-    "DF000000001068",
-    "DF000000001553",
-    "DF000000001650",
     "DF000000001747",
-    "DF000000001844",
-    "DF000000002232",
     "DF000000002426",
     "DF000000002814",
     "DF000000005336",
     "DF000000009216",
     "DF000000011253",
-    "DF000000016782",
     "DF000000017849",
-    "DF000000018140",
     "DF000000018528",
     "DF000000019013",
     "DF000000019110",
@@ -357,7 +314,6 @@
     "DF000000022408",
     "DF000000022505",
     "DF000000022990",
-    "DF000000023281",
     "DF000000023766"
    ]
   },
@@ -377,6 +333,23 @@
     "DF000000000777",
     "DF000000002329"
    ]
+  },
+  "posted_group_named_by_its_starting_dose": {
+   "lesson": "L-ctgov-74",
+   "found_by": "read by the model check",
+   "says": "Its posted result names the group as the registry does (\"Desipramine HCl 25 mg\"), but every patient started at 25 mg and the dose was raised weekly over 6 weeks, up to 450 mg or the most each could take, so the result is not for a 25 mg dose.",
+   "ids": [
+    "DF000000012611"
+   ]
+  },
+  "stop_names_the_drugs_development_stopped": {
+   "lesson": "L-ctgov-62",
+   "found_by": "read by a person or a blind read",
+   "says": "Counts against its claim on a stop whose reason says the drug's development was stopped (\"Development of XL999 was stopped due to cardiac toxicities in the subjects\"): a decision beyond this trial. DeepFind reads such a stop as outside evidence unless the reason names this trial's own committee, analysis or data (6 Dec 2026), and the format says evidence from outside a trial never counts against its claim, so the record's answer is unclear, not yes.",
+   "ids": [
+    "DF000000001747"
+   ],
+   "answer_if_confirmed": "unclear"
   }
  },
  "withdrawn_listings": [
@@ -516,6 +489,193 @@
    "date": "2026-12-06",
    "found_by": "read by DeepFind's build",
    "reason": "DF000000019013 names one treatment, the registry's own name with commas in it, in quotation marks (\"Vicryl-plus, monocryl-plus, PDS-plus (Triclosan-coated Sutures)\"); DF000000020662 says the two were given \"(each in arms of its own)\". Neither can be read as one combined treatment. The class no longer lists a quoted name or a claim that says how the arms gave them."
+  }
+ ],
+ "left_with_a_new_version": [
+  {
+   "class": "comparison_read_as_test_against_nothing",
+   "id": "DF000000016394",
+   "version": 2
+  },
+  {
+   "class": "comparison_read_as_test_against_nothing",
+   "id": "DF000000020177",
+   "version": 2
+  },
+  {
+   "class": "groups_or_rows_hidden",
+   "id": "DF000000005530",
+   "version": 2
+  },
+  {
+   "class": "measure_cut_unmarked",
+   "id": "DF000000023281",
+   "version": 2
+  },
+  {
+   "class": "one_measure_of_several_named_alone",
+   "id": "DF000000001068",
+   "version": 2
+  },
+  {
+   "class": "one_measure_of_several_named_alone",
+   "id": "DF000000001553",
+   "version": 2
+  },
+  {
+   "class": "one_measure_of_several_named_alone",
+   "id": "DF000000001650",
+   "version": 2
+  },
+  {
+   "class": "one_measure_of_several_named_alone",
+   "id": "DF000000001844",
+   "version": 2
+  },
+  {
+   "class": "one_measure_of_several_named_alone",
+   "id": "DF000000002232",
+   "version": 2
+  },
+  {
+   "class": "one_measure_of_several_named_alone",
+   "id": "DF000000016782",
+   "version": 2
+  },
+  {
+   "class": "one_measure_of_several_named_alone",
+   "id": "DF000000018140",
+   "version": 2
+  },
+  {
+   "class": "one_measure_of_several_named_alone",
+   "id": "DF000000023281",
+   "version": 2
+  },
+  {
+   "class": "operation_named_in_a_safety_claim",
+   "id": "DF000000017073",
+   "version": 2
+  },
+  {
+   "class": "posted_result_for_another_outcome",
+   "id": "DF000000001068",
+   "version": 2
+  },
+  {
+   "class": "posted_result_for_another_outcome",
+   "id": "DF000000005433",
+   "version": 2
+  },
+  {
+   "class": "posted_result_for_another_outcome",
+   "id": "DF000000006209",
+   "version": 2
+  },
+  {
+   "class": "posted_result_for_another_outcome",
+   "id": "DF000000006888",
+   "version": 2
+  },
+  {
+   "class": "posted_result_for_another_outcome",
+   "id": "DF000000007276",
+   "version": 2
+  },
+  {
+   "class": "posted_result_for_another_outcome",
+   "id": "DF000000008343",
+   "version": 2
+  },
+  {
+   "class": "posted_result_for_another_outcome",
+   "id": "DF000000008440",
+   "version": 2
+  },
+  {
+   "class": "posted_result_for_another_outcome",
+   "id": "DF000000008925",
+   "version": 2
+  },
+  {
+   "class": "posted_result_for_another_outcome",
+   "id": "DF000000010865",
+   "version": 2
+  },
+  {
+   "class": "posted_result_for_another_outcome",
+   "id": "DF000000011447",
+   "version": 2
+  },
+  {
+   "class": "posted_result_for_another_outcome",
+   "id": "DF000000015133",
+   "version": 2
+  },
+  {
+   "class": "posted_result_for_another_outcome",
+   "id": "DF000000015230",
+   "version": 2
+  },
+  {
+   "class": "posted_result_for_another_outcome",
+   "id": "DF000000018140",
+   "version": 2
+  },
+  {
+   "class": "posted_result_for_another_outcome",
+   "id": "DF000000020371",
+   "version": 2
+  },
+  {
+   "class": "treatments_behind_and_n_more",
+   "id": "DF000000006791",
+   "version": 2
+  },
+  {
+   "class": "treatments_behind_and_n_more",
+   "id": "DF000000010865",
+   "version": 2
+  },
+  {
+   "class": "treatments_behind_and_n_more",
+   "id": "DF000000015715",
+   "version": 2
+  },
+  {
+   "class": "treatments_behind_and_n_more",
+   "id": "DF000000017364",
+   "version": 2
+  },
+  {
+   "class": "treatments_behind_and_n_more",
+   "id": "DF000000021147",
+   "version": 2
+  },
+  {
+   "class": "two_treatments_read_as_one",
+   "id": "DF000000002717",
+   "version": 2
+  },
+  {
+   "class": "two_treatments_read_as_one",
+   "id": "DF000000003396",
+   "version": 2
+  },
+  {
+   "class": "two_treatments_read_as_one",
+   "id": "DF000000004657",
+   "version": 2
+  },
+  {
+   "class": "two_treatments_read_as_one",
+   "id": "DF000000018140",
+   "version": 2
+  },
+  {
+   "class": "two_treatments_read_as_one",
+   "id": "DF000000021147",
+   "version": 2
   }
  ]
 }

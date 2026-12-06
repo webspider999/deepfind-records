@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000015230",
+  "url": "https://deepfind.com/r/DF000000015230",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1/2 trial, \"Taselisib and Enzalutamide in Treating Patients With Androgen Receptor Positive Triple-Negative Metastatic Breast Cancer\" (30 enrolled), was terminated; reason given: \"Interim analysis - toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Taselisib and Enzalutamide in Treating Patients With Androgen Receptor Positive Triple-Negative Metastatic Breast Cancer\", Taselisib added to Enzalutamide can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Estrogen Receptor Negative; Estrogen Receptor Positive; HER2/Neu Negative; Progesterone Receptor Negative; Progesterone Receptor Positive; Stage IV Breast Cancer; Triple-Negative Breast Carcinoma",
+    "sample_size": 30,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1/2 interventional study; randomised; sequential; open label; primary purpose: treatment. Interventions: Biomarker Analysis (other); Enzalutamide (drug); Pharmacological Study (other); Taselisib (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Interim analysis - toxicity\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Clinical Benefit Rate (CBR) - Phase II\"; mean; proportion of patients): Arm I (Taselisib, Enzalutamide) (n=14): 0.357; Arm II (Enzalutamide) (n=5): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Estrogen Receptor Negative",
+    "Estrogen Receptor Positive",
+    "HER2/Neu Negative",
+    "Progesterone Receptor Negative",
+    "Progesterone Receptor Positive",
+    "Stage IV Breast Cancer",
+    "Triple-Negative Breast Carcinoma",
+    "Taselisib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms",
+      "id": "MeSH:D001943"
+    },
+    {
+      "type": "condition",
+      "name": "Triple Negative Breast Neoplasms",
+      "id": "MeSH:D064726"
+    },
+    {
+      "type": "drug",
+      "name": "Taselisib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02457910"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02457910",
+    "url": "https://clinicaltrials.gov/study/NCT02457910",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Interim analysis - toxicity",
+      "briefTitle": "Taselisib and Enzalutamide in Treating Patients With Androgen Receptor Positive Triple-Negative Metastatic Breast Cancer",
+      "officialTitle": "A Phase Ib/II Trial of Taselisib (GDC-0032), a PI3K Inhibitor, in Combination With Enzalutamide in Patients With Androgen Receptor Positive Triple Negative Metastatic Breast Cancer",
+      "briefSummary": "This partially randomized phase Ib/II trial studies the side effects and best dose of taselisib when given together with enzalutamide and to see how well they work in treating patients with androgen receptor positive triple-negative breast cancer that has spread to other places in the body. Taselisib is a PI3K inhibitor. The PI3K pathway is involved is cancer growth. Androgen may cause the growth of tumor cells. Enzalutamide may stop the growth of tumor cells by blocking the androgen receptor from working. Giving taselisib with enzalutamide may be a better treatment for patients with breast cancer.",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-08-22"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2022-08-08"
+  },
+  "content_hash": "sha256:833303edc3d9eec61e7e15f84c1340a5668a5162e40efe52218e8d317f48daac"
+}

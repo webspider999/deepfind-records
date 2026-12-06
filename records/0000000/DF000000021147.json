@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000021147",
   "url": "https://deepfind.com/r/DF000000021147",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 2 trial, \"Ipilimumab, Nivolumab, Tocilizumab and Radiation in Pretreated Patients With Advanced Pancreatic Cancer\", measuring Objective response rate (ORR), was terminated; reason given: \"primary endpoint was not met\", read by a classifier as lack of efficacy or futility (registry entry).",
-  "claim": "In the trial \"Ipilimumab, Nivolumab, Tocilizumab and Radiation in Pretreated Patients With Advanced Pancreatic Cancer\", Ipilimumab, Nivolumab and Tocilizumab (and 1 more intervention) meets this trial's primary outcome: Objective response rate (ORR).",
+  "claim": "In the trial \"Ipilimumab, Nivolumab, Tocilizumab and Radiation in Pretreated Patients With Advanced Pancreatic Cancer\", the combination of Ipilimumab, Nivolumab, Tocilizumab and SBRT meets this trial's primary outcome: Objective response rate (ORR).",
   "tested_on": {
     "description": "Conditions listed in the registry: Pancreatic Cancer",
     "sample_size": 26,
@@ -74,8 +74,8 @@
     "record_id": "NCT04258150",
     "url": "https://clinicaltrials.gov/study/NCT04258150",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "primary endpoint was not met",
@@ -101,7 +101,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2021-11-23"
+    "result": "2021-11-23",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:e8afc6ba40fbbf3d58d3edd179c936fff3fc08f6867e894d12b918061974d488"
+  "content_hash": "sha256:ee704970e00bfb913e87a72b911c7ae8c777a1fdfaf245031627c9f5ca1ab1f4"
 }

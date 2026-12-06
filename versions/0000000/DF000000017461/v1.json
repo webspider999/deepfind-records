@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000017461",
+  "url": "https://deepfind.com/r/DF000000017461",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Effect of Low Dose ColchiciNe on the InciDence of POAF\", measuring Atrial fibrillation, was terminated; reason given: \"Statistical analysis of interim data showed no advantage of colchicine\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Effect of Low Dose ColchiciNe on the InciDence of POAF\", Colchicine meets this trial's primary outcome: Atrial fibrillation.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Atrial Fibrillation; Cardiac Surgery; Colchicine Adverse Reaction",
+    "sample_size": 254,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: prevention. Interventions: Colchicine (drug); Placebo Oral Tablet (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Statistical analysis of interim data showed no advantage of colchicine\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Atrial Fibrillation",
+    "Cardiac Surgery",
+    "Colchicine Adverse Reaction",
+    "Colchicine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Atrial Fibrillation",
+      "id": "MeSH:D001281"
+    },
+    {
+      "type": "drug",
+      "name": "Colchicine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03015831"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03015831",
+    "url": "https://clinicaltrials.gov/study/NCT03015831",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Statistical analysis of interim data showed no advantage of colchicine",
+      "briefTitle": "Effect of Low Dose ColchiciNe on the InciDence of POAF",
+      "officialTitle": "Effect of Low Dose ColchiciNe on the InciDence of Atrial Fibrillation in Open Heart Surgery Patients",
+      "briefSummary": "The prior End-AF study by the same group showed that 1 mg of colchicine didn't decrease the incidence of AF after cardiac surgery. The current study, End-AF Low Dose Study, will test 0.5 mg colchicine vs. placebo in preventing AF after cardiac surgery.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 254,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2020-05-01"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2019-05-01"
+  },
+  "content_hash": "sha256:7dd1f9173fdcdf26e8720064dacb204e872286b40e090b2e670ccdc40e716e6e"
+}

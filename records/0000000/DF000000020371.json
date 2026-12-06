@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000020371",
   "url": "https://deepfind.com/r/DF000000020371",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 2 trial, \"A Study to Assess the Safety, Tolerability and Effectiveness of MT-0814 for the Treatment of Age-related Macular Degeneration\" (13 enrolled), was terminated; reason given: \"The study terminated for safety reasons\", read by a classifier as safety or side effects (registry entry).",
@@ -18,7 +18,7 @@
     "preregistered": false
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study terminated for safety reasons\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Change in Best-corrected Visual Acuity (BCVA) : Study Eye\"; least-squares mean; letters): Placebo (n=3): 0.4; MT-0814 Low Dose (n=5): 0.3; MT-0814 High Dose (n=5): 0.1."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study terminated for safety reasons\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome, which is not the outcome the claim names (\"Change in Best-corrected Visual Acuity (BCVA) : Study Eye\"; least-squares mean; letters): Placebo (n=3): 0.4; MT-0814 Low Dose (n=5): 0.3; MT-0814 High Dose (n=5): 0.1."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -56,8 +56,8 @@
     "record_id": "NCT03869684",
     "url": "https://clinicaltrials.gov/study/NCT03869684",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "The study terminated for safety reasons",
@@ -83,7 +83,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2020-04-24"
+    "result": "2020-04-24",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:8b275495f854aecb0a23f9cf6da96f4270642d4a94bdc3c2e81301e886765871"
+  "content_hash": "sha256:13bba562fbce253f1a19f4b92c2a19c8e2e0e1451f30fe85308b6a1f068d7bf0"
 }

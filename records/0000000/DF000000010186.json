@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000010186",
   "url": "https://deepfind.com/r/DF000000010186",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 2 trial, \"A Phase 2 Study of Pertuzumab and Erlotinib for Refractory Pancreatic Adenocarcinoma\" (1 enrolled), was terminated; reason given: \"Extreme toxicity of Pertuzumab and Erlotinib combination\", which an automatic classifier reads as safety or side effects (registry entry).",
-  "claim": "In the trial \"A Phase 2 Study of Pertuzumab and Erlotinib for Refractory Pancreatic Adenocarcinoma\", Pertuzumab and Erlotinib can be used safely as tested.",
+  "claim": "In the trial \"A Phase 2 Study of Pertuzumab and Erlotinib for Refractory Pancreatic Adenocarcinoma\", the combination of Pertuzumab and Erlotinib can be used safely as tested.",
   "tested_on": {
     "description": "Conditions listed in the registry: Pancreatic Cancer",
     "sample_size": 1,
@@ -62,8 +62,8 @@
     "record_id": "NCT01108458",
     "url": "https://clinicaltrials.gov/study/NCT01108458",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Extreme toxicity of Pertuzumab and Erlotinib combination",
@@ -89,7 +89,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2011-03"
+    "result": "2011-03",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:16bb9fe5a1550f11dc397d19318d7dcf4448518bb0b684e5cd72db387e45aba3"
+  "content_hash": "sha256:1e44d7be558815690d2a865af15a939ad2333a69243bc7c539acc085a0c467a1"
 }

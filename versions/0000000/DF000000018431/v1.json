@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000018431",
+  "url": "https://deepfind.com/r/DF000000018431",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Study of Pembrolizumab and Mifepristone in Patients With Advanced HER2-negative Breast Cancer\", measuring Rate of overall response based on RECIST 1.1, was terminated; reason given: \"side effects (rash)\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Study of Pembrolizumab and Mifepristone in Patients With Advanced HER2-negative Breast Cancer\", Pembrolizumab and Mifepristone can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Triple Negative Breast Neoplasms; Breast Cancer",
+    "sample_size": 24,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; non-randomised; parallel groups; open label; primary purpose: treatment. Interventions: Pembrolizumab (drug); Mifepristone (drug)",
+    "design": "non-randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"side effects (rash)\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Triple Negative Breast Neoplasms",
+    "Breast Cancer",
+    "Pembrolizumab",
+    "Mifepristone"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Triple Negative Breast Neoplasms",
+      "id": "MeSH:D064726"
+    },
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms",
+      "id": "MeSH:D001943"
+    },
+    {
+      "type": "drug",
+      "name": "Pembrolizumab",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Mifepristone",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03225547"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03225547",
+    "url": "https://clinicaltrials.gov/study/NCT03225547",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "side effects (rash)",
+      "briefTitle": "Study of Pembrolizumab and Mifepristone in Patients With Advanced HER2-negative Breast Cancer",
+      "officialTitle": "Phase II Study of Pembrolizumab and Mifepristone in Patients With Advanced HER2-negative Breast Cancer",
+      "briefSummary": "This is a Phase II study of pembrolizumab plus mifepristone in advanced breast cancer patients. The study will include a safety lead in of ten patients. Patients who are deemed eligible and have signed informed consent will be treated with pembrolizumab at a fixed dose of 200 mg intravenously on day 1 of each 21 day cycle for each dose level. Mifepristone 300mg PO be administered daily starting the week prior to pembrolizumab.\n\nOnce the safety of the combination is confirmed (study will be paused at least 6 weeks after first 10 patients are enrolled for safety evaluation), dose expansion cohorts will be performed in parallel for two cohorts: cohort 1 in triple-negative breast cancer and cohort 2 in hormone receptor positive breast cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2025-12-23"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2025-09-30"
+  },
+  "content_hash": "sha256:e9a7f34067ed5c9a6d19d274c1d0c1dbbbfa2c2bd879f518c2e063086dc5de34"
+}

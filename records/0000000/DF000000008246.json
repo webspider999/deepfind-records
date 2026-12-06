@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000008246",
   "url": "https://deepfind.com/r/DF000000008246",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 1 trial, \"Panobinostat and Sorafenib in Treating Patients With Liver Cancer That is Metastatic and/or Cannot Be Removed by Surgery\", measuring only safety, was terminated; reason given: \"Dose Limiting Toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
-  "claim": "In the trial \"Panobinostat and Sorafenib in Treating Patients With Liver Cancer That is Metastatic and/or Cannot Be Removed by Surgery\", panobinostat and sorafenib tosylate can be used safely as tested.",
+  "summary": "A phase 1 trial, \"Panobinostat and Sorafenib in Treating Patients With Liver Cancer That is Metastatic and/or Cannot Be Removed by Surgery\" (3 enrolled), measuring only safety, was terminated; reason given: \"Dose Limiting Toxicity\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Panobinostat and Sorafenib in Treating Patients With Liver Cancer That is Metastatic and/or Cannot Be Removed by Surgery\", the combination of panobinostat and sorafenib tosylate can be used safely as tested.",
   "tested_on": {
     "description": "Conditions listed in the registry: Liver Cancer",
     "sample_size": 3,
@@ -67,8 +67,8 @@
     "record_id": "NCT00873002",
     "url": "https://clinicaltrials.gov/study/NCT00873002",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Dose Limiting Toxicity",
@@ -94,7 +94,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2010-06"
+    "result": "2010-06",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:5df9d447eaae8172a8b0a2e634da45da3172f7f3deb9e2f5ecb4ecff3e87686c"
+  "content_hash": "sha256:f024a02ed7569be8cd5473827bbba5581994ee66fcd3ea5da63a980ce5a868bc"
 }

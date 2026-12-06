@@ -1,0 +1,115 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000006694",
+  "url": "https://deepfind.com/r/DF000000006694",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Irinotecan Plus Lenalidomide in Adult Patients With Recurrent Glioblastoma Multiforme: Phase I\" (24 enrolled), measuring only safety, was terminated; reason given: \"Toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Irinotecan Plus Lenalidomide in Adult Patients With Recurrent Glioblastoma Multiforme: Phase I\", Irinotecan and Lenalidomide can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Malignant Gliomas",
+    "sample_size": 24,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Irinotecan (drug); Lenalidomide (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Toxicity\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Malignant Gliomas",
+    "Irinotecan",
+    "Lenalidomide"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Glioma",
+      "id": "MeSH:D005910"
+    },
+    {
+      "type": "condition",
+      "name": "Glioblastoma",
+      "id": "MeSH:D005909"
+    },
+    {
+      "type": "condition",
+      "name": "Gliosarcoma",
+      "id": "MeSH:D018316"
+    },
+    {
+      "type": "condition",
+      "name": "Astrocytoma",
+      "id": "MeSH:D001254"
+    },
+    {
+      "type": "condition",
+      "name": "Oligodendroglioma",
+      "id": "MeSH:D009837"
+    },
+    {
+      "type": "drug",
+      "name": "Irinotecan",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Lenalidomide",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00671801"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00671801",
+    "url": "https://clinicaltrials.gov/study/NCT00671801",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Toxicity",
+      "briefTitle": "Irinotecan Plus Lenalidomide in Adult Patients With Recurrent Glioblastoma Multiforme: Phase I",
+      "officialTitle": "Phase I Trial of Irinotecan Plus Lenalidomide in Adult Patients With Recurrent Glioblastoma Multiforme",
+      "briefSummary": "The goal of this clinical research study is to find the highest tolerable dose of lenalidomide combined with Camptosar (irinotecan) as well as to see if this drug combination can help control malignant gliomas.\n\nResearchers will also study if a special magnetic resonance imaging (MRI) technique (dynamic MRI scan) is useful in looking at the effect of treatment on the tumor. Another goal is to learn the effect of lenalidomide on tumor tissue in patients who need surgery for the disease.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2018-11-13"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-02"
+  },
+  "content_hash": "sha256:7021b48e27cd96f43533aad4d9399bd0320382048528311ff04b3b79c166da8c"
+}

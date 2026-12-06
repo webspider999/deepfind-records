@@ -31,7 +31,7 @@ working for the terms below, in plain words, whenever you use or copy these reco
 - Every record issued so far counts against its claim: none that does not, or cannot say, has been issued yet.
 - **Check `known-problems.json` before you rely on a record** (here, or at https://deepfind.com/known-problems.json). The
   record's own JSON does not say it has a known problem; its page and text on deepfind.com do. The file lists the issued
-  records with a known problem, by class, with what a reader may get wrong; for 5 the answer may be `unclear`, not the
+  records with a known problem, by class, with what a reader may get wrong; for 6 the answer may be `unclear`, not the
   `yes` they carry (`answer_if_confirmed`), for example a record whose own stop reason names a decision beyond the trial,
   when the format says evidence from outside a trial never counts. A listed record whose problem a new mapper fixes gets
   version 2; until then, tell the person you work for about its problem when you use it.
@@ -39,7 +39,9 @@ working for the terms below, in plain words, whenever you use or copy these reco
   record's first line, where a long reason may be cut (marked "…"); read the full reason in `whyStopped`. Two issued
   records quote it with a change inside the quotation marks; `known-problems.json` lists them
   (`stop_reason_quote_not_verbatim`), and the records cut with "…" (`stop_reason_quote_cut`).
-- A record with a higher `version` replaces the earlier one; a `withdrawn` record says why, in `withdrawal_reason`.
+- A record with a higher `version` replaces the earlier one, which stays here under `versions/` and at
+  `https://deepfind.com/r/<ID>/v<N>`; `https://deepfind.com/r/<ID>/versions.json` says why each version changed. Cite the
+  version you used. A `withdrawn` record says why, in `withdrawal_reason`.
 
 ## How these records were checked
 

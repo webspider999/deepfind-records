@@ -2,10 +2,10 @@
   "format_version": "0.1",
   "id": "DF000000016782",
   "url": "https://deepfind.com/r/DF000000016782",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A trial, \"Evaluation of the Safety and Efficacy of Corneal Cross Linking for the Treatment of Myopia\" (24 enrolled), measuring Best corrected visual acuity, was terminated; reason given: \"lack of efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "summary": "A trial, \"Evaluation of the Safety and Efficacy of Corneal Cross Linking for the Treatment of Myopia\", measuring Best corrected visual acuity (one of 5 primary outcomes), was terminated; reason given: \"lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
   "claim": "In the trial \"Evaluation of the Safety and Efficacy of Corneal Cross Linking for the Treatment of Myopia\", CXL Myopia meets this trial's primary outcome: Best corrected visual acuity (and 4 more primary outcomes).",
   "tested_on": {
     "description": "Conditions listed in the registry: Myopia",
@@ -56,8 +56,8 @@
     "record_id": "NCT02872766",
     "url": "https://clinicaltrials.gov/study/NCT02872766",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "lack of efficacy",
@@ -83,7 +83,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2018-01"
+    "result": "2018-01",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:60ab8b79de5985fab300196aba1ee66c2b832b5b13df04c611a43954d924ccc3"
+  "content_hash": "sha256:a8651842e1f07ae5c19965981a9a1c3b9a928b81562ff39c76c15477c23a682b"
 }

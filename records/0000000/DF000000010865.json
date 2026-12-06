@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000010865",
   "url": "https://deepfind.com/r/DF000000010865",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 1/2 trial, \"Use of IL-15 After Chemotherapy and Lymphocyte Transfer in Metastatic Melanoma\" (3 enrolled), measuring only safety, was terminated; reason given: \"Closed this protocol due to autoimmune toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
-  "claim": "In the trial \"Use of IL-15 After Chemotherapy and Lymphocyte Transfer in Metastatic Melanoma\", IL-15, Cyclophosphamide and Fludarabine (and 1 more intervention) can be used safely as tested.",
+  "claim": "In the trial \"Use of IL-15 After Chemotherapy and Lymphocyte Transfer in Metastatic Melanoma\", the combination of IL-15, Cyclophosphamide, Fludarabine and Tumor Infiltrating Lymphocytes can be used safely as tested.",
   "tested_on": {
     "description": "Conditions listed in the registry: Metastatic Melanoma; Skin Cancer",
     "sample_size": 3,
@@ -18,7 +18,7 @@
     "preregistered": false
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Closed this protocol due to autoimmune toxicity.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Phase 1: Maximum Tolerated Dose (MTD) of Intravenous Recombinant IL-15 as a Daily Intravenous Bolus for 10 Consecutive…\"; number; mcg/kg/day): IL-15 Following Young TIL (0.25 mcg) (n=1): not estimable (NA in the registry); IL-15 Following Young TIL (0.50 mcg) (n=2): not estimable (NA in the registry)."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Closed this protocol due to autoimmune toxicity.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome about safety (\"Phase 1: Maximum Tolerated Dose (MTD) of Intravenous Recombinant IL-15 as a Daily Intravenous Bolus for 10 Consecutive…\"; number; mcg/kg/day): IL-15 Following Young TIL (0.25 mcg) (n=1): not estimable (NA in the registry); IL-15 Following Young TIL (0.50 mcg) (n=2): not estimable (NA in the registry)."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -80,8 +80,8 @@
     "record_id": "NCT01369888",
     "url": "https://clinicaltrials.gov/study/NCT01369888",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Closed this protocol due to autoimmune toxicity.",
@@ -108,7 +108,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2014-05"
+    "result": "2014-05",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:3fb400a6f8a935406d8834aba11acfe6d6ba22821c6461536628692f8c925b41"
+  "content_hash": "sha256:4b2d98a6fca294a0dff721fd985d0fcd69f840a939a83b43c5f2f5aa9eb0e697"
 }

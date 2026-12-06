@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000010962",
+  "url": "https://deepfind.com/r/DF000000010962",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"HumanaH - Hu3s193 in the Treatment of Advanced Breast Cancer After Hormonal Therapy\", measuring Complete response, partial response or stable disease, was terminated; reason given: \"futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"HumanaH - Hu3s193 in the Treatment of Advanced Breast Cancer After Hormonal Therapy\", Hu3S193 meets this trial's primary outcome: Complete response, partial response or stable disease.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Breast Cancer",
+    "sample_size": 23,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Hu3S193 (biological)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Breast Cancer",
+    "Hu3S193"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms",
+      "id": "MeSH:D001943"
+    },
+    {
+      "type": "drug",
+      "name": "Hu3S193",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01370239"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01370239",
+    "url": "https://clinicaltrials.gov/study/NCT01370239",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "futility",
+      "briefTitle": "HumanaH - Hu3s193 in the Treatment of Advanced Breast Cancer After Hormonal Therapy",
+      "officialTitle": "A Multicenter Phase II Study of Treatment With Hu3S193 in Women With Advanced Breast Cancer That Progressed After Hormonal Therapy",
+      "briefSummary": "The humanized monoclonal antibody against Lewis Y antigen (Hu3S193) has been demonstrated to be safe in previous studies and has also been indicated as potential intervention in breast cancer. The study of this new agent in advanced breast cancer may contribute to the development of new strategies for patients that progressed after hormonal treatment.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 23,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2019-10-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2018-05-25"
+  },
+  "content_hash": "sha256:c0d3dc9721a4596b89196c4a886d9084209be038394bed5553fd057884a93ea2"
+}

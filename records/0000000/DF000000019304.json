@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000019304",
   "url": "https://deepfind.com/r/DF000000019304",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 1 trial, \"A Study of Poziotinib in Combination With T-DM1 in HER2-Positive Breast Cancer\" (6 enrolled), measuring Objective Response Rate (ORR), was terminated; reason given: \"Dose limiting toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
-  "claim": "In the trial \"A Study of Poziotinib in Combination With T-DM1 in HER2-Positive Breast Cancer\", Poziotinib and T-DM1 can be used safely as tested.",
+  "claim": "In the trial \"A Study of Poziotinib in Combination With T-DM1 in HER2-Positive Breast Cancer\", the combination of Poziotinib and T-DM1 can be used safely as tested.",
   "tested_on": {
     "description": "Conditions listed in the registry: Breast Cancer",
     "sample_size": 6,
@@ -62,8 +62,8 @@
     "record_id": "NCT03429101",
     "url": "https://clinicaltrials.gov/study/NCT03429101",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Dose limiting toxicity",
@@ -89,7 +89,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2019-04-17"
+    "result": "2019-04-17",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:803e8d75f6848f9ab8da6da11b7bb6f1919bd454d9b7cc3e69c05d629211cd93"
+  "content_hash": "sha256:89054f2c284b93925e11cf7f03067a6dc2d807e4fb8c83d2295e1e0f2d203205"
 }

@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000008440",
   "url": "https://deepfind.com/r/DF000000008440",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 1/2 trial, \"Vorinostat, Carboplatin and Gemcitabine in Women With Recurrent, Platinum-Sensitive Ovarian Cancer\", measuring only safety, was terminated; reason given: \"Terminated due to unacceptable toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
-  "claim": "In the trial \"Vorinostat, Carboplatin and Gemcitabine in Women With Recurrent, Platinum-Sensitive Ovarian Cancer\", Vorinostat, Carboplatin and Gemcitabine can be used safely as tested.",
+  "summary": "A phase 1/2 trial, \"Vorinostat, Carboplatin and Gemcitabine in Women With Recurrent, Platinum-Sensitive Ovarian Cancer\" (15 enrolled), measuring only safety, was terminated; reason given: \"Terminated due to unacceptable toxicity\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Vorinostat, Carboplatin and Gemcitabine in Women With Recurrent, Platinum-Sensitive Ovarian Cancer\", the combination of Vorinostat, Carboplatin and Gemcitabine can be used safely as tested.",
   "tested_on": {
     "description": "Conditions listed in the registry: Ovarian Cancer; Fallopian Tube Cancer; Peritoneal Cancer",
     "sample_size": 15,
@@ -18,7 +18,7 @@
     "preregistered": true
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Terminated due to unacceptable toxicity\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Vorinostat Maximum Tolerated Dose (MTD) [Phase Ib]\"; number; mg/day): All Phase Ib Participants (n=15): not estimable (NA in the registry)."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Terminated due to unacceptable toxicity\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome about safety (\"Vorinostat Maximum Tolerated Dose (MTD) [Phase Ib]\"; number; mg/day): All Phase Ib Participants (n=15): not estimable (NA in the registry)."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -75,8 +75,8 @@
     "record_id": "NCT00910000",
     "url": "https://clinicaltrials.gov/study/NCT00910000",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Terminated due to unacceptable toxicity",
@@ -106,7 +106,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2015-10"
+    "result": "2015-10",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:305be0527be5e46ed901ef6a70de4390f591eebe91430cd12647a994968a127a"
+  "content_hash": "sha256:bd82238f284507116f52822e312781632c398b7ffe6efc29df6f9c6cff056539"
 }

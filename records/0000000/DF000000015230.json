@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000015230",
   "url": "https://deepfind.com/r/DF000000015230",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 1/2 trial, \"Taselisib and Enzalutamide in Treating Patients With Androgen Receptor Positive Triple-Negative Metastatic Breast Cancer\" (30 enrolled), was terminated; reason given: \"Interim analysis - toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
@@ -18,7 +18,7 @@
     "preregistered": true
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Interim analysis - toxicity\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Clinical Benefit Rate (CBR) - Phase II\"; mean; proportion of patients): Arm I (Taselisib, Enzalutamide) (n=14): 0.357; Arm II (Enzalutamide) (n=5): 0."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Interim analysis - toxicity\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome about safety (\"Maximum Tolerated Dose (MTD) of Taselisib Combined With 160mg Enzalutamide - Phase I\"; number; DLTs): 2mg Taselisib and 160mg Enzalutamide (n=3): 0; 4mg Taselisib and 160mg Enzalutamide (n=5): 0; 6mg Taselisib and 160mg Enzalutamide (n=3): 0; 8mg Taselisib and 160mg Enzalutamide (n=3): 0."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -67,8 +67,8 @@
     "record_id": "NCT02457910",
     "url": "https://clinicaltrials.gov/study/NCT02457910",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Interim analysis - toxicity",
@@ -95,7 +95,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2022-08-08"
+    "result": "2022-08-08",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:833303edc3d9eec61e7e15f84c1340a5668a5162e40efe52218e8d317f48daac"
+  "content_hash": "sha256:b45e6c66739e1a9a8be2fc2dd4612417835c8bdb12741aa69a4dc0bc8e00a70a"
 }

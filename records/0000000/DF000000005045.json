@@ -2,10 +2,10 @@
   "format_version": "0.1",
   "id": "DF000000005045",
   "url": "https://deepfind.com/r/DF000000005045",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 1/2 trial, \"A Trial of GS-9219 in Chronic Lymphocytic Leukemia (CLL), Non-Hodgkin's Lymphoma (NHL) or Multiple Myeloma (MM)\", measuring only safety, was terminated; reason given: \"Unacceptable safety profile\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "summary": "A phase 1/2 trial, \"A Trial of GS-9219 in Chronic Lymphocytic Leukemia (CLL), Non-Hodgkin's Lymphoma (NHL) or Multiple Myeloma (MM)\" (32 enrolled), measuring only safety, was terminated; reason given: \"Unacceptable safety profile\", read by a classifier as safety or side effects (registry entry).",
   "claim": "In the trial \"A Trial of GS-9219 in Chronic Lymphocytic Leukemia (CLL), Non-Hodgkin's Lymphoma (NHL) or Multiple Myeloma (MM)\", GS-9219 can be used safely as tested.",
   "tested_on": {
     "description": "Conditions listed in the registry: Non-Hodgkin's Lymphoma; Chronic Lymphocytic Leukemia; Multiple Myeloma",
@@ -73,8 +73,8 @@
     "record_id": "NCT00499239",
     "url": "https://clinicaltrials.gov/study/NCT00499239",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Unacceptable safety profile",
@@ -101,7 +101,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2010-10"
+    "result": "2010-10",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:874bd7a9e5ccf6ca8ea18441eb3f4accb4d0b8989d4b103bcbce5ed4e238f1df"
+  "content_hash": "sha256:fe55cba43c6591e6335cdc1c376dd128d37c0f2035d448943c9666fd5dcf1bb4"
 }

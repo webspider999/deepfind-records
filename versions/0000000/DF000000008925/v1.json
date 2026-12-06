@@ -1,0 +1,120 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000008925",
+  "url": "https://deepfind.com/r/DF000000008925",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Phase II Study of Pertuzumab and Erlotinib for Metastatic or Unresectable Neuroendocrine Tumors\" (4 enrolled), was terminated; reason given: \"Extreme toxicity of Pertuzumab and Erlotinib combination\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Phase II Study of Pertuzumab and Erlotinib for Metastatic or Unresectable Neuroendocrine Tumors\", pertuzumab and erlotinib can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Neuroendocrine Tumors; Carcinoid Tumors; Adrenal Gland Tumors; Neuroblastoma; Pancreatic Neuroendocrine Tumors; Multiple Endocrine Neoplasia",
+    "sample_size": 4,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: pertuzumab (drug); erlotinib (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Extreme toxicity of Pertuzumab and Erlotinib combination\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Response Rate (RR) for All Patients Treated With This Strategy (Simon Design)\"; number of participants; Participants): Pertuzumab and Erlotinib (n=4): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Neuroendocrine Tumors",
+    "Carcinoid Tumors",
+    "Adrenal Gland Tumors",
+    "Neuroblastoma",
+    "Pancreatic Neuroendocrine Tumors",
+    "Multiple Endocrine Neoplasia",
+    "pertuzumab",
+    "erlotinib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Neuroendocrine Tumors",
+      "id": "MeSH:D018358"
+    },
+    {
+      "type": "condition",
+      "name": "Carcinoid Tumor",
+      "id": "MeSH:D002276"
+    },
+    {
+      "type": "condition",
+      "name": "Adrenal Gland Neoplasms",
+      "id": "MeSH:D000310"
+    },
+    {
+      "type": "condition",
+      "name": "Neuroblastoma",
+      "id": "MeSH:D009447"
+    },
+    {
+      "type": "condition",
+      "name": "Multiple Endocrine Neoplasia",
+      "id": "MeSH:D009377"
+    },
+    {
+      "type": "drug",
+      "name": "pertuzumab",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "erlotinib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00947167"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00947167",
+    "url": "https://clinicaltrials.gov/study/NCT00947167",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Extreme toxicity of Pertuzumab and Erlotinib combination",
+      "briefTitle": "A Phase II Study of Pertuzumab and Erlotinib for Metastatic or Unresectable Neuroendocrine Tumors",
+      "officialTitle": "A Phase II Study of Pertuzumab and Erlotinib for Metastatic or Unresectable Neuroendocrine Tumors",
+      "briefSummary": "To determine objective response rates (RR) by RECIST guideline version 1.1 for all patients treated with this strategy consisting of initial therapy with pertuzumab as a single agent and then addition of erlotinib for those who have stable disease or progressive disease at three months (Simon design).",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-03-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2010-05"
+  },
+  "content_hash": "sha256:95fa671d47a52928939804a0e73557d32e23dc24ef6458e5a1759fd548de8a1b"
+}

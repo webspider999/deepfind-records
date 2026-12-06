@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000003590",
   "url": "https://deepfind.com/r/DF000000003590",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 2 trial, \"A Study of Everolimus in Combination With Imatinib in Metastatic Melanoma\" (3 enrolled), measuring Response rate (as defined by RECIST), was terminated; reason given: \"unexpected level of toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
-  "claim": "In the trial \"A Study of Everolimus in Combination With Imatinib in Metastatic Melanoma\", everolimus and Imatinib can be used safely as tested.",
+  "claim": "In the trial \"A Study of Everolimus in Combination With Imatinib in Metastatic Melanoma\", the combination of everolimus and Imatinib can be used safely as tested.",
   "tested_on": {
     "description": "Conditions listed in the registry: Metastatic Melanoma",
     "sample_size": 3,
@@ -62,8 +62,8 @@
     "record_id": "NCT00402662",
     "url": "https://clinicaltrials.gov/study/NCT00402662",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "unexpected level of toxicity",
@@ -89,7 +89,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2006-06"
+    "result": "2006-06",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:c42da26c289c492e0a41b71fffc1a3d0a5d9e721c3896f460ff31eecceee54d5"
+  "content_hash": "sha256:b824eb760fc6d1928e94b6246234bcc5d94b99141420d678635871f2882f4e7e"
 }

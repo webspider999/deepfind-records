@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000006791",
   "url": "https://deepfind.com/r/DF000000006791",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 2 trial, \"Chemotherapy & Bevacizumab for Human Epidermal Growth Factor Receptor 2 (HER2)/Neu-Negative Stage II/III Breast Cancer\", measuring only safety, was terminated; reason given: \"drug toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
-  "claim": "In the trial \"Chemotherapy & Bevacizumab for Human Epidermal Growth Factor Receptor 2 (HER2)/Neu-Negative Stage II/III Breast Cancer\", bevacizumab, doxorubicin hydrochloride and cyclophosphamide (and 3 more interventions) can be used safely as tested.",
+  "summary": "A phase 2 trial, \"Chemotherapy & Bevacizumab for Human Epidermal Growth Factor Receptor 2 (HER2)/Neu-Negative Stage II/III Breast Cancer\" (15 enrolled), measuring only safety, was terminated; reason given: \"drug toxicity\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Chemotherapy & Bevacizumab for Human Epidermal Growth Factor Receptor 2 (HER2)/Neu-Negative Stage II/III Breast Cancer\", the combination of bevacizumab, doxorubicin hydrochloride, cyclophosphamide, paclitaxel, gemcitabine hydrochloride and pegfilgrastim can be used safely as tested.",
   "tested_on": {
     "description": "Conditions listed in the registry: HER2-negative Breast Cancer; Stage II Breast Cancer; Stage IIIA Breast Cancer; Stage IIIB Breast Cancer; Stage IIIC Breast Cancer",
     "sample_size": 15,
@@ -18,7 +18,7 @@
     "preregistered": false
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"drug toxicity\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Percentage of Participants With Study Drug-associated Adverse Events Leading to Dose Holds or Reductions\"; number; percentage of participants): Arm I (n=15): 20."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"drug toxicity\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome about safety (\"Percentage of Participants With Study Drug-associated Adverse Events Leading to Dose Holds or Reductions\"; number; percentage of participants): Arm I (n=15): 20."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -89,8 +89,8 @@
     "record_id": "NCT00679029",
     "url": "https://clinicaltrials.gov/study/NCT00679029",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "drug toxicity",
@@ -116,7 +116,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2010-11-18"
+    "result": "2010-11-18",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:bd98ab8c5ea96a0ec0e843e7cd1f315feecc33b0acfb8f4e4c5be2bdbb98a0e9"
+  "content_hash": "sha256:c53d1740cea76551453acd731423d599796b532241457447f35f6eca54e391c4"
 }

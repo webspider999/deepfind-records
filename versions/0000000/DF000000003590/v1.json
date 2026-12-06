@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000003590",
+  "url": "https://deepfind.com/r/DF000000003590",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Study of Everolimus in Combination With Imatinib in Metastatic Melanoma\" (3 enrolled), measuring Response rate (as defined by RECIST), was terminated; reason given: \"unexpected level of toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Study of Everolimus in Combination With Imatinib in Metastatic Melanoma\", everolimus and Imatinib can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Metastatic Melanoma",
+    "sample_size": 3,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: everolimus (drug); Imatinib (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"unexpected level of toxicity\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Metastatic Melanoma",
+    "everolimus",
+    "Imatinib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Melanoma",
+      "id": "MeSH:D008545"
+    },
+    {
+      "type": "drug",
+      "name": "everolimus",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Imatinib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00402662"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00402662",
+    "url": "https://clinicaltrials.gov/study/NCT00402662",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "unexpected level of toxicity",
+      "briefTitle": "A Study of Everolimus in Combination With Imatinib in Metastatic Melanoma",
+      "officialTitle": "A Phase II Study of Everolimus in Combination With Imatinib in Metastatic Melanoma",
+      "briefSummary": "The purpose of this study is to determine if the combination of everolimus and imatinib will slow the growth of or cause a reduction in the size of the cancer, and to determine the side effects of the combination in patients with melanoma. Each of the drugs in this combination, if used alone, would not be expected to have an effect against the cancer. However, when used together, there is a possibility that they could work together to damage the cancer cells, or to block the formation or function of the blood vessels that feed the cancer, either of which could result in slowing the growth of or shrinking the cancer. Both drugs work by blocking signals that are sent from outside of a cell to the inside of the cell that direct the cell to make certain substances to keep the cell alive. Cancer cells or blood vessels that feed cancer cells may be more sensitive to drugs that block these signals.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2013-12-18"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2006-06"
+  },
+  "content_hash": "sha256:c42da26c289c492e0a41b71fffc1a3d0a5d9e721c3896f460ff31eecceee54d5"
+}

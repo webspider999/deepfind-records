@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000011641",
   "url": "https://deepfind.com/r/DF000000011641",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 1 trial, \"Phase 1 Erlotinib and Dovitinib (TKI258) in Advanced Non-small Cell Lung Cancer (NSCLC)\" (9 enrolled), measuring only safety, was terminated; reason given: \"Patient safety - Unacceptable toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
-  "claim": "In the trial \"Phase 1 Erlotinib and Dovitinib (TKI258) in Advanced Non-small Cell Lung Cancer (NSCLC)\", Erlotinib hydrochloride and Dovitinib lactate can be used safely as tested.",
+  "claim": "In the trial \"Phase 1 Erlotinib and Dovitinib (TKI258) in Advanced Non-small Cell Lung Cancer (NSCLC)\", the combination of Erlotinib hydrochloride and Dovitinib lactate can be used safely as tested.",
   "tested_on": {
     "description": "Conditions listed in the registry: Non-small Cell Lung Cancer (NSCLC), Recurrent; Non-small Cell Lung Cancer (NSCLC), Stage IV",
     "sample_size": 9,
@@ -68,8 +68,8 @@
     "record_id": "NCT01515969",
     "url": "https://clinicaltrials.gov/study/NCT01515969",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Patient safety - Unacceptable toxicity",
@@ -95,7 +95,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2014-12"
+    "result": "2014-12",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:6d5f46a94182e2fa24b665bed8ecbf8c3a2da5634e1d2872f9e6a4ba9395d4eb"
+  "content_hash": "sha256:0f1fdffe56be794cd0bc04d929507fb1701c92ba27ce8da828b93005d4d06346"
 }

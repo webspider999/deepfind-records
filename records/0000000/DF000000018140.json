@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000018140",
   "url": "https://deepfind.com/r/DF000000018140",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 1/2 trial, \"BrUOG 329 Onivyde & Metronomic Temozolomide in Recurrent Glioblastoma\" (12 enrolled), measuring Response, was terminated; reason given: \"lack of response to study therapy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
-  "claim": "In the trial \"BrUOG 329 Onivyde & Metronomic Temozolomide in Recurrent Glioblastoma\", Temozolomide and Nanoliposomal Irinotecan meets this trial's primary outcome: Response (and 2 more primary outcomes).",
+  "summary": "A phase 1/2 trial, \"BrUOG 329 Onivyde & Metronomic Temozolomide in Recurrent Glioblastoma\" (12 enrolled), measuring Response (one of 3 primary outcomes), was terminated; reason given: \"lack of response to study therapy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"BrUOG 329 Onivyde & Metronomic Temozolomide in Recurrent Glioblastoma\", the combination of Temozolomide and Nanoliposomal Irinotecan meets this trial's primary outcome: Response (and 2 more primary outcomes).",
   "tested_on": {
     "description": "Conditions listed in the registry: Glioblastoma Multiforme; Glioblastoma; GBM",
     "sample_size": 12,
@@ -18,7 +18,7 @@
     "preregistered": true
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"lack of response to study therapy\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Determination of Maximum Tolerated Dose (MTD)\"; number; mg/m^2): All Participants (n=12): 50."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"lack of response to study therapy\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Response\"; number; participants; 2 rows): Dose 1 (n=9): \"Partial Response\" 1, \"Progressive Disease\" 8; Dose 2 (n=3): \"Partial Response\" 1, \"Progressive Disease\" 2."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -64,8 +64,8 @@
     "record_id": "NCT03119064",
     "url": "https://clinicaltrials.gov/study/NCT03119064",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "lack of response to study therapy",
@@ -92,7 +92,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2021-10-08"
+    "result": "2021-10-08",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:34d97146c1dfd707ab7579b9871ff36b09925fab1cbbcaae979012f6cdf7a87d"
+  "content_hash": "sha256:3844544a864a829d8e8946113c933712a40f0495d02d663ddf3a0ad3a57c717e"
 }

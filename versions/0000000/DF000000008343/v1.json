@@ -1,0 +1,111 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000008343",
+  "url": "https://deepfind.com/r/DF000000008343",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Bendamustine, Mitoxantrone, and Rituximab (BMR) for Patients With Untreated High Risk Follicular Lymphoma\" (14 enrolled), was terminated; reason given: \"Study was closed early due to toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Bendamustine, Mitoxantrone, and Rituximab (BMR) for Patients With Untreated High Risk Follicular Lymphoma\", Bendamustine, Mitoxantrone and Rituximab can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Follicular Lymphoma",
+    "sample_size": 14,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Bendamustine (drug); Mitoxantrone (drug); Rituximab (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was closed early due to toxicity\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Complete Response Rate of the Combination of BMR (Bendamustine + Mitoxantrone + Rituximab)\"; number; participants): Bendamustine + Mitoxantrone + Rituximab (n=8): 3."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Follicular Lymphoma",
+    "Bendamustine",
+    "Mitoxantrone",
+    "Rituximab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Lymphoma, Follicular",
+      "id": "MeSH:D008224"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma",
+      "id": "MeSH:D008223"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, Non-Hodgkin",
+      "id": "MeSH:D008228"
+    },
+    {
+      "type": "drug",
+      "name": "Bendamustine",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Mitoxantrone",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Rituximab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00901927"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00901927",
+    "url": "https://clinicaltrials.gov/study/NCT00901927",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study was closed early due to toxicity",
+      "briefTitle": "Bendamustine, Mitoxantrone, and Rituximab (BMR) for Patients With Untreated High Risk Follicular Lymphoma",
+      "officialTitle": "A Phase II Study of Bendamustine, Mitoxantrone, and Rituximab (BMR) for Patients With Untreated High Risk Follicular Lymphoma",
+      "briefSummary": "The goal of this clinical research study is to learn if the combination of bendamustine hydrochloride, mitoxantrone, and rituximab can help to control follicular lymphoma.\n\nThe safety of this drug combination will also be studied.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 14,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2020-04-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2016-01"
+  },
+  "content_hash": "sha256:526b14aa71db6e01408370412912fe198aceff6241e1f1b487b8dbc5ef45e629"
+}

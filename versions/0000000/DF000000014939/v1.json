@@ -1,0 +1,117 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000014939",
+  "url": "https://deepfind.com/r/DF000000014939",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Phase I Trial of AZD1775 and Belinostat in Treating Patients With Relapsed or Refractory Myeloid Malignancies or Untreated Acute Myeloid Leukemia\" (20 enrolled), was terminated; reason given: \"Other - Adverse Events\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Phase I Trial of AZD1775 and Belinostat in Treating Patients With Relapsed or Refractory Myeloid Malignancies or Untreated Acute Myeloid Leukemia\", Belinostat and Adavosertib can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Acute Myeloid Leukemia; Acute Myeloid Leukemia Post Cytotoxic Therapy; Blast Phase Chronic Myeloid Leukemia, BCR-ABL1 Positive; Myelodysplastic Syndrome; Recurrent Adult Acute Myeloid Leukemia; Recurrent Chronic Myeloid Leukemia, BCR-ABL1 Positive; Refractory Acute Myeloid Leukemia; Refractory Chronic Myeloid Leukemia, BCR-ABL1 Positive; Secondary Acute Myeloid Leukemia",
+    "sample_size": 20,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Adavosertib (drug); Belinostat (drug); Laboratory Biomarker Analysis (other); Pharmacological Study (other)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Other - Adverse Events\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Acute Myeloid Leukemia",
+    "Acute Myeloid Leukemia Post Cytotoxic Therapy",
+    "Blast Phase Chronic Myeloid Leukemia, BCR-ABL1 Positive",
+    "Myelodysplastic Syndrome",
+    "Recurrent Adult Acute Myeloid Leukemia",
+    "Recurrent Chronic Myeloid Leukemia, BCR-ABL1 Positive",
+    "Refractory Acute Myeloid Leukemia",
+    "Refractory Chronic Myeloid Leukemia, BCR-ABL1 Positive",
+    "Secondary Acute Myeloid Leukemia",
+    "Belinostat"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Leukemia, Myeloid, Acute",
+      "id": "MeSH:D015470"
+    },
+    {
+      "type": "condition",
+      "name": "Blast Crisis",
+      "id": "MeSH:D001752"
+    },
+    {
+      "type": "condition",
+      "name": "Myelodysplastic Syndromes",
+      "id": "MeSH:D009190"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia, Myelogenous, Chronic, BCR-ABL Positive",
+      "id": "MeSH:D015464"
+    },
+    {
+      "type": "drug",
+      "name": "Adavosertib",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Belinostat",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02381548"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02381548",
+    "url": "https://clinicaltrials.gov/study/NCT02381548",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Other - Adverse Events",
+      "briefTitle": "Phase I Trial of AZD1775 and Belinostat in Treating Patients With Relapsed or Refractory Myeloid Malignancies or Untreated Acute Myeloid Leukemia",
+      "officialTitle": "A Phase 1 Study of AZD1775 in Combination With Belinostat in Relapsed and Refractory Myeloid Malignancies and Selected Untreated Patients With Acute Myeloid Leukemia",
+      "briefSummary": "This phase I trial studies the side effects and best dose of WEE1 inhibitor AZD1775 and belinostat when given together in treating patients with myeloid malignancies that have returned after a period of improvement or have not responded to previous treatment or patients with untreated acute myeloid leukemia. WEE1 inhibitor AZD1775 and belinostat may stop the growth of cancer cells by blocking some of the enzymes needed for cell growth.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-01-30"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2018-05-23"
+  },
+  "content_hash": "sha256:a502bf81144301f9c023c27a3cac053803db8bcd5fcdcfd840aec421cd3fae21"
+}

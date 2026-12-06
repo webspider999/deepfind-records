@@ -2,10 +2,10 @@
   "format_version": "0.1",
   "id": "DF000000002232",
   "url": "https://deepfind.com/r/DF000000002232",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 2 trial, \"Study of XL999 in Patients With Multiple Myeloma\" (4 enrolled), measuring Response rate, was terminated; reason given: \"Study was terminated due to cardiac toxicities in the subjects\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "summary": "A phase 2 trial, \"Study of XL999 in Patients With Multiple Myeloma\" (4 enrolled), measuring Response rate (one of 2 primary outcomes), was terminated; reason given: \"Study was terminated due to cardiac toxicities in the subjects\", read by a classifier as safety or side effects (registry entry).",
   "claim": "In the trial \"Study of XL999 in Patients With Multiple Myeloma\", XL999 can be used safely as tested.",
   "tested_on": {
     "description": "Conditions listed in the registry: Multiple Myeloma",
@@ -56,8 +56,8 @@
     "record_id": "NCT00304590",
     "url": "https://clinicaltrials.gov/study/NCT00304590",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Study was terminated due to cardiac toxicities in the subjects",
@@ -83,7 +83,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2007-05"
+    "result": "2007-05",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:47a54ab6fb10763fafb33f7fe84965ba92719d5ee235e4201559d0e965e9c998"
+  "content_hash": "sha256:60b7f4601577cc6744f2f522a05966abd0dc2153d0d9dd9acd9e85012f414a04"
 }

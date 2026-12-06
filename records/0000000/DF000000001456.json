@@ -2,10 +2,10 @@
   "format_version": "0.1",
   "id": "DF000000001456",
   "url": "https://deepfind.com/r/DF000000001456",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 2 trial, \"A Phase II Study of Clofarabine in Patients With Relapsed or Refractory Multiple Myeloma\", measuring Overall response rate (CR+PR), was terminated; reason given: \"No response seen in patients\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "summary": "A phase 2 trial, \"A Phase II Study of Clofarabine in Patients With Relapsed or Refractory Multiple Myeloma\" (8 enrolled), measuring Overall response rate (CR+PR), was terminated; reason given: \"No response seen in patients\", read by a classifier as lack of efficacy or futility (registry entry).",
   "claim": "In the trial \"A Phase II Study of Clofarabine in Patients With Relapsed or Refractory Multiple Myeloma\", Clofarabine meets this trial's primary outcome: Overall response rate (CR+PR).",
   "tested_on": {
     "description": "Conditions listed in the registry: Multiple Myeloma",
@@ -56,8 +56,8 @@
     "record_id": "NCT00241371",
     "url": "https://clinicaltrials.gov/study/NCT00241371",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "No response seen in patients",
@@ -83,7 +83,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2007-12"
+    "result": "2007-12",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:9bd950e5a9848feb23437fe2b3c38675db5c594f36f6936f87e64f8ceeebd741"
+  "content_hash": "sha256:502cbf8a5747de728022afb9d3a11db1490ea94f0c3c625f3c782fc96cd782fc"
 }

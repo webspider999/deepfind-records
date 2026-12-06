@@ -2,10 +2,10 @@
   "format_version": "0.1",
   "id": "DF000000017461",
   "url": "https://deepfind.com/r/DF000000017461",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 3 trial, \"Effect of Low Dose ColchiciNe on the InciDence of POAF\", measuring Atrial fibrillation, was terminated; reason given: \"Statistical analysis of interim data showed no advantage of colchicine\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "summary": "A phase 3 trial, \"Effect of Low Dose ColchiciNe on the InciDence of POAF\" (254 enrolled), measuring Atrial fibrillation, was terminated; reason given: \"Statistical analysis of interim data showed no advantage of colchicine\", read by a classifier as lack of efficacy or futility (registry entry).",
   "claim": "In the trial \"Effect of Low Dose ColchiciNe on the InciDence of POAF\", Colchicine meets this trial's primary outcome: Atrial fibrillation.",
   "tested_on": {
     "description": "Conditions listed in the registry: Atrial Fibrillation; Cardiac Surgery; Colchicine Adverse Reaction",
@@ -58,8 +58,8 @@
     "record_id": "NCT03015831",
     "url": "https://clinicaltrials.gov/study/NCT03015831",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Statistical analysis of interim data showed no advantage of colchicine",
@@ -85,7 +85,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2019-05-01"
+    "result": "2019-05-01",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:7dd1f9173fdcdf26e8720064dacb204e872286b40e090b2e670ccdc40e716e6e"
+  "content_hash": "sha256:1e80b5ebc6cd53712716b132d947307d4a007dddcd63d9b901b138960e43f76d"
 }

@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000016297",
   "url": "https://deepfind.com/r/DF000000016297",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 1 trial, \"Study of TKI 258 in Combination With Xeloda and Oxaliplatin in Advanced Colorectal and Gastric Cancer\", measuring only safety, was terminated; reason given: \"Unafavourable toxicity profile\", which an automatic classifier reads as safety or side effects (registry entry).",
-  "claim": "In the trial \"Study of TKI 258 in Combination With Xeloda and Oxaliplatin in Advanced Colorectal and Gastric Cancer\", Xeloda, Oxaliplatin and TKI258 can be used safely as tested.",
+  "summary": "A phase 1 trial, \"Study of TKI 258 in Combination With Xeloda and Oxaliplatin in Advanced Colorectal and Gastric Cancer\" (3 enrolled), measuring only safety, was terminated; reason given: \"Unafavourable toxicity profile\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Study of TKI 258 in Combination With Xeloda and Oxaliplatin in Advanced Colorectal and Gastric Cancer\", the combination of Xeloda, Oxaliplatin and TKI258 can be used safely as tested.",
   "tested_on": {
     "description": "Conditions listed in the registry: Colorectal Cancer; Gastric Cancer",
     "sample_size": 3,
@@ -74,8 +74,8 @@
     "record_id": "NCT02720926",
     "url": "https://clinicaltrials.gov/study/NCT02720926",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Unafavourable toxicity profile",
@@ -101,7 +101,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2012-01"
+    "result": "2012-01",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:027bd8e8ec664f64cb43842346924f0f06a5c673473f1cfe1094101dd425a2dd"
+  "content_hash": "sha256:c2f3552b8264384ae59c4cceb3eab9b31561b76d11d403d47c82f89fbd3bd90a"
 }

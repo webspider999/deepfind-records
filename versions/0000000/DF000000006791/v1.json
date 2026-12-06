@@ -1,0 +1,122 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000006791",
+  "url": "https://deepfind.com/r/DF000000006791",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Chemotherapy & Bevacizumab for Human Epidermal Growth Factor Receptor 2 (HER2)/Neu-Negative Stage II/III Breast Cancer\", measuring only safety, was terminated; reason given: \"drug toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Chemotherapy & Bevacizumab for Human Epidermal Growth Factor Receptor 2 (HER2)/Neu-Negative Stage II/III Breast Cancer\", bevacizumab, doxorubicin hydrochloride and cyclophosphamide (and 3 more interventions) can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: HER2-negative Breast Cancer; Stage II Breast Cancer; Stage IIIA Breast Cancer; Stage IIIB Breast Cancer; Stage IIIC Breast Cancer",
+    "sample_size": 15,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: doxorubicin hydrochloride (drug); cyclophosphamide (drug); bevacizumab (biological); paclitaxel (drug); gemcitabine hydrochloride (drug); laboratory biomarker analysis (other); pegfilgrastim (biological)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"drug toxicity\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Percentage of Participants With Study Drug-associated Adverse Events Leading to Dose Holds or Reductions\"; number; percentage of participants): Arm I (n=15): 20."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "HER2-negative Breast Cancer",
+    "Stage II Breast Cancer",
+    "Stage IIIA Breast Cancer",
+    "Stage IIIB Breast Cancer",
+    "Stage IIIC Breast Cancer",
+    "bevacizumab",
+    "doxorubicin hydrochloride",
+    "cyclophosphamide",
+    "paclitaxel",
+    "gemcitabine hydrochloride"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms",
+      "id": "MeSH:D001943"
+    },
+    {
+      "type": "drug",
+      "name": "doxorubicin hydrochloride",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "cyclophosphamide",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "bevacizumab",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "paclitaxel",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "gemcitabine hydrochloride",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "pegfilgrastim",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00679029"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00679029",
+    "url": "https://clinicaltrials.gov/study/NCT00679029",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "drug toxicity",
+      "briefTitle": "Chemotherapy & Bevacizumab for Human Epidermal Growth Factor Receptor 2 (HER2)/Neu-Negative Stage II/III Breast Cancer",
+      "officialTitle": "Adjuvant Doxorubicin, Cyclophosphamide Followed by Avastin Given With Paclitaxel and Gemcitabine for Stage II and III Breast Cancer That Does Not Over-express Human Epidermal Growth Factor Receptor 2 (HER-2)/Neu",
+      "briefSummary": "RATIONALE: Drugs used in chemotherapy, such as doxorubicin hydrochloride, cyclophosphamide, paclitaxel, and gemcitabine hydrochloride, work in different ways to stop the growth of tumor cells, either by killing the cells or by stopping them from dividing. Monoclonal antibodies, such as bevacizumab, can block tumor growth in different ways. Some block the ability of tumor cells to grow and spread. Others find tumor cells and help kill them or carry tumor-killing substances to them. Bevacizumab may also stop the growth of breast cancer by blocking blood flow to the tumor. Giving combination chemotherapy together with bevacizumab after surgery may kill any tumor cells that remain after surgery.\n\nPURPOSE: This phase II trial is studying the side effects and how well giving combination chemotherapy together with bevacizumab works in treating women with HER2/neu-negative stage II or stage III breast cancer",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 15,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-12-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2010-11-18"
+  },
+  "content_hash": "sha256:bd98ab8c5ea96a0ec0e843e7cd1f315feecc33b0acfb8f4e4c5be2bdbb98a0e9"
+}

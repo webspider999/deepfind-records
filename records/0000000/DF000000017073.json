@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000017073",
   "url": "https://deepfind.com/r/DF000000017073",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 2 trial, \"PEGPH20 Plus Gemcitabine With Radiotherapy in Patients With Localized, Unresectable Pancreatic Cancer\" (4 enrolled), measuring only safety, was terminated; reason given: \"Safety\", which an automatic classifier reads as safety or side effects (registry entry).",
-  "claim": "In the trial \"PEGPH20 Plus Gemcitabine With Radiotherapy in Patients With Localized, Unresectable Pancreatic Cancer\", PEGylated Recombinant Human Hyaluronidase (PEGPH20), Gemcitabine and Radiation can be used safely as tested.",
+  "claim": "In the trial \"PEGPH20 Plus Gemcitabine With Radiotherapy in Patients With Localized, Unresectable Pancreatic Cancer\", PEGylated Recombinant Human Hyaluronidase (PEGPH20) and Gemcitabine, given with Radiation, can be used safely as tested.",
   "tested_on": {
     "description": "Conditions listed in the registry: Pancreatic Adenocarcinoma Non-resectable",
     "sample_size": 4,
@@ -68,8 +68,8 @@
     "record_id": "NCT02910882",
     "url": "https://clinicaltrials.gov/study/NCT02910882",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Safety",
@@ -95,7 +95,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2018-08-31"
+    "result": "2018-08-31",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:c1449c936d9d5db102221f46dbdf3ec17b9ec730f3928a3775d6c3103caa8fb9"
+  "content_hash": "sha256:83634d4aa575b752268123e9991580f2beff8a52f9ad362d94d91dc14d4de538"
 }

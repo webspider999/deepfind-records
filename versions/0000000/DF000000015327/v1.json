@@ -1,0 +1,125 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000015327",
+  "url": "https://deepfind.com/r/DF000000015327",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Pembrolizumab in Subjects With Incurable Platinum-Refractory Germ Cell Tumors\" (12 enrolled), measuring Clinical Benefit Rate (CBR), was terminated; reason given: \"Lack of Efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Pembrolizumab in Subjects With Incurable Platinum-Refractory Germ Cell Tumors\", Pembrolizumab meets this trial's primary outcome: Clinical Benefit Rate (CBR).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Germ Cell Neoplasms; Testicular Neoplasms; Non Seminomatous Germ Cell Tumors; Mediastinal Neoplasms; Genital Neoplasms, Male; Genital Neoplasms, Female; Ovarian Neoplasms",
+    "sample_size": 12,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Pembrolizumab (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of Efficacy\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Clinical Benefit Rate (CBR)\"; number; percentage of participants w/ clinical b): Experimental Arm (n=12): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Germ Cell Neoplasms",
+    "Testicular Neoplasms",
+    "Non Seminomatous Germ Cell Tumors",
+    "Mediastinal Neoplasms",
+    "Genital Neoplasms, Male",
+    "Genital Neoplasms, Female",
+    "Ovarian Neoplasms",
+    "Pembrolizumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Neoplasms, Germ Cell and Embryonal",
+      "id": "MeSH:D009373"
+    },
+    {
+      "type": "condition",
+      "name": "Testicular Neoplasms",
+      "id": "MeSH:D013736"
+    },
+    {
+      "type": "condition",
+      "name": "Nonseminomatous germ cell tumor",
+      "id": "MeSH:C537844"
+    },
+    {
+      "type": "condition",
+      "name": "Mediastinal Neoplasms",
+      "id": "MeSH:D008479"
+    },
+    {
+      "type": "condition",
+      "name": "Genital Neoplasms, Male",
+      "id": "MeSH:D005834"
+    },
+    {
+      "type": "condition",
+      "name": "Genital Neoplasms, Female",
+      "id": "MeSH:D005833"
+    },
+    {
+      "type": "condition",
+      "name": "Ovarian Neoplasms",
+      "id": "MeSH:D010051"
+    },
+    {
+      "type": "drug",
+      "name": "Pembrolizumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02499952"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02499952",
+    "url": "https://clinicaltrials.gov/study/NCT02499952",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of Efficacy",
+      "briefTitle": "Pembrolizumab in Subjects With Incurable Platinum-Refractory Germ Cell Tumors",
+      "officialTitle": "A Phase II Single-Arm Multi-Center Trial Evaluating the Efficacy of Pembrolizumab in the Treatment of Subjects With Incurable Platinum-Refractory Germ Cell Tumors: Hoosier Cancer Research Network GU14-206",
+      "briefSummary": "This is an open label, multi-institutional, single arm phase II trial of pembrolizumab in patients with incurable platinum refractory germ cell tumors. No randomization or blinding is involved.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 12,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-07-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2017-01-13"
+  },
+  "content_hash": "sha256:5322a7d1909b18af771cdfc628b61a683b1a2a07a06316dbfc3d405c55f054c1"
+}

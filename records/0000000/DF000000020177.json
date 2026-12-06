@@ -2,11 +2,11 @@
   "format_version": "0.1",
   "id": "DF000000020177",
   "url": "https://deepfind.com/r/DF000000020177",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A trial, \"Wound Protector Dual-ring Alexis® in Pancreaticoduodenectomy\" (212 enrolled), measuring Surgical site infection, was terminated; reason given: \"no differences between the groups at the interim analysis\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
-  "claim": "In the trial \"Wound Protector Dual-ring Alexis® in Pancreaticoduodenectomy\", Alexis meets this trial's primary outcome: Surgical site infection.",
+  "claim": "In the trial \"Wound Protector Dual-ring Alexis® in Pancreaticoduodenectomy\", Alexis, compared with Standard 3M™ Steri-Drape 2, meets this trial's primary outcome: Surgical site infection.",
   "tested_on": {
     "description": "Conditions listed in the registry: Surgical Site Infection",
     "sample_size": 212,
@@ -56,8 +56,8 @@
     "record_id": "NCT03820648",
     "url": "https://clinicaltrials.gov/study/NCT03820648",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "no differences between the groups at the interim analysis",
@@ -83,7 +83,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2019-12-09"
+    "result": "2019-12-09",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:476e4db8089fba55479776a88be7775c65ff05c77d3ad79503377209ad7bbe18"
+  "content_hash": "sha256:ee3a05d3abfd0d10e16fdb0d899333db9e9eeaff90a1b2d26686ea0c6c456df0"
 }

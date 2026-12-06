@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000005433",
+  "url": "https://deepfind.com/r/DF000000005433",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Dasatinib in Treating Patients With Stage IV Pancreatic Cancer\" (7 enrolled), measuring Progression-free Survival (PFS) Rate at 4 Months, was terminated; reason given: \"Toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Dasatinib in Treating Patients With Stage IV Pancreatic Cancer\", dasatinib can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pancreatic Cancer",
+    "sample_size": 7,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: dasatinib (drug); immunoenzyme technique (other); immunohistochemistry staining method (other); laboratory biomarker analysis (other); quality-of-life assessment (procedure)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Toxicity\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Progression-free Survival (PFS) Rate at 4 Months\"; number; percentage of participants): Dasatinib (n=7): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pancreatic Cancer",
+    "dasatinib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pancreatic Neoplasms",
+      "id": "MeSH:D010190"
+    },
+    {
+      "type": "drug",
+      "name": "dasatinib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00544908"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00544908",
+    "url": "https://clinicaltrials.gov/study/NCT00544908",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Toxicity",
+      "briefTitle": "Dasatinib in Treating Patients With Stage IV Pancreatic Cancer",
+      "officialTitle": "A Phase II Clinical Trial of Dasatinib in Patients With Metastatic Pancreatic Cancer",
+      "briefSummary": "RATIONALE: Dasatinib may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth.\n\nPURPOSE: This phase II trial is studying how well dasatinib works in treating patients with stage IV pancreatic cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 7,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2015-10-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04"
+  },
+  "content_hash": "sha256:94193ae0fbd663d31f810e57ff7b80675e5b6ad3a7280c69f47c8c324cbaaacb"
+}

@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000022117",
   "url": "https://deepfind.com/r/DF000000022117",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 2 trial, \"HepTcell Immunotherapy in Patients With Inactive Chronic Hepatitis B (CHB)\", measuring The Proportion of Patients Achieving Virologic Responses, was terminated; reason given: \"Did not meet endpoints\", read by a classifier as lack of efficacy or futility (registry entry).",
@@ -18,7 +18,7 @@
     "preregistered": true
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Did not meet endpoints\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"The Proportion of Patients Achieving Virologic Responses\"; number of participants; Participants): HepTcell (n=41): 1; Placebo (n=43): 0."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Did not meet endpoints\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"The Proportion of Patients Achieving Virologic Responses\"; number of participants; Participants): HepTcell (n=41): 1; Placebo (n=43): 0."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -56,8 +56,8 @@
     "record_id": "NCT04684914",
     "url": "https://clinicaltrials.gov/study/NCT04684914",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Did not meet endpoints",
@@ -83,7 +83,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2024-04-17"
+    "result": "2024-04-17",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:ec32bd0dd9e8cb88e2d900c2e4bea3e1b9deaec9596f2bcf8503eb21adfe4ca8"
+  "content_hash": "sha256:d1ee9e0e80af10dca52cbedd0451cf99b84135f113fe45431229636a4649698c"
 }

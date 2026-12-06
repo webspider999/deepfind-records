@@ -2,10 +2,10 @@
   "format_version": "0.1",
   "id": "DF000000002135",
   "url": "https://deepfind.com/r/DF000000002135",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 3 trial, \"ASP-II: Ancrod Stroke Program: Ancrod (Viprinex™) for the Treatment of Acute, Ischemic Stroke\", measuring Modified Rankin Score - responder analysis, was terminated; reason given: \"Futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "summary": "A phase 3 trial, \"ASP-II: Ancrod Stroke Program: Ancrod (Viprinex™) for the Treatment of Acute, Ischemic Stroke\" (311 enrolled), measuring Modified Rankin Score - responder analysis, was terminated; reason given: \"Futility\", read by a classifier as lack of efficacy or futility (registry entry).",
   "claim": "In the trial \"ASP-II: Ancrod Stroke Program: Ancrod (Viprinex™) for the Treatment of Acute, Ischemic Stroke\", Ancrod (Viprinex) meets this trial's primary outcome: Modified Rankin Score - responder analysis.",
   "tested_on": {
     "description": "Conditions listed in the registry: Stroke; Cerebral Ischemia; Brain Infarction",
@@ -68,8 +68,8 @@
     "record_id": "NCT00300196",
     "url": "https://clinicaltrials.gov/study/NCT00300196",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Futility",
@@ -95,7 +95,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2008-12"
+    "result": "2008-12",
+    "updated": "2026-12-06"
   },
-  "content_hash": "sha256:c025ff2ddc5f206c7d275585e10b31b6450bad1e93260a859863b8e7cc3dd8ff"
+  "content_hash": "sha256:54e2b122a26c17037b6e21b39b8f0545dffc7348110f13b17438c7e75cdf34b5"
 }
