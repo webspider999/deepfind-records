@@ -101,6 +101,14 @@ def drop_known(d, cls, rid):
     p.write_text(json.dumps(k, indent=1, ensure_ascii=False) + "\n")
 
 
+def add_withdrawal(d, cls, i):
+    p = d / "known-problems.json"
+    k = json.loads(p.read_text())
+    k["withdrawn_listings"].append({"class": cls, "ids": [i], "reason": "made up", "found_by": "read by a person",
+                                    "date": "2026-12-06"})
+    p.write_text(json.dumps(k, indent=1, ensure_ascii=False) + "\n")
+
+
 def drop_withdrawals(d):
     p = d / "known-problems.json"
     k = json.loads(p.read_text())
@@ -180,6 +188,24 @@ DAMAGES = [
     ("T27", "AGENTS' count of answers that may be wrong changed and approved", lambda d: (
         edit(d / "AGENTS.md", r"for \d+ the answer may be", "for 40 the answer may be", True), approve(d)),
      "AGENTS.md: its count"),
+    # the eighth blind read's damages (A-92, 6 Dec 2026), each of which passed the store's checks then
+    ("T29", "a withdrawal dated in the future, approved", lambda d: (
+        edit(d / "known-problems.json", r'"date": "2026-12-06"', '"date": "2027-06-06"', True), approve(d)),
+     "after today"),
+    ("T30", "a withdrawal of an ID never listed in its class, approved", lambda d: (
+        add_withdrawal(d, "title_cut", "DF000000000389"), approve(d)), "where it was never listed"),
+    ("T31", "a withdrawal's finder in free text, approved", lambda d: (
+        edit(d / "known-problems.json", '"found_by": "read by a blind read"', '"found_by": "a careful clinician"'),
+        approve(d)), "has a finder not in"),
+    ("T32", "a withdrawal says an ID is listed elsewhere when it is not, approved", lambda d: (
+        edit(d / "known-problems.json", "DF000000009507, DF000000015909 and DF000000024057 are listed",
+             "DF000000000389, DF000000015909 and DF000000024057 are listed"), approve(d)), "it is not"),
+    ("T33", "the records' licence called CC0 in AGENTS.md, approved", lambda d: (
+        edit(d / "AGENTS.md", "DeepFind's own text in each record is CC BY 4.0", "DeepFind's own text in each record is CC0"),
+        approve(d)), "not CC BY 4.0 in every place"),
+    ("T34", "the archive's licence made CC0, approved", lambda d: (
+        edit(d / ".zenodo.json", '"license": "cc-by-4.0"', '"license": "cc-zero"'), approve(d)),
+     "not CC BY 4.0 in every place"),
     ("T28", "a class's words softened and approved", lambda d: (
         edit(d / "known-problems.json", "the record's answer is unclear, not yes", "it might be read otherwise"), approve(d)),
      "do not go together"),

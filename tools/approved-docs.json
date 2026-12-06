@@ -1,13 +1,13 @@
 {
  "about": "SHA-256 of each of the store's own documents as last approved. Change a document only in a commit that also changes this file (python -I tools/check_store.py --format <dir> --approve-docs), so the change is a reviewed one.",
  "docs": {
-  "README.md": "d5709a5954d08433786a38aa8dc41addc7b4fd8bdbb132e3678a48379c75916d",
-  "AGENTS.md": "b7318a15b8d7225efe40c923e488b21d74a68243f519eed881eac301fe61ac71",
+  "README.md": "33a47a037d1177c0e351827b3f2cbce711e2fbf2ed56890a8496cff3cb5006ad",
+  "AGENTS.md": "4aa59a6883108b415ee9f2b1172216b951c38bf05f32fbda8b20cea600082c88",
   "LICENSE": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
   "tools/LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
   "CITATION.cff": "14ff68798ae0d2f3e13fea01060453480144c3da4a0e2730120bc9286e225f6b",
-  ".zenodo.json": "422ddafe3f75442e5099d557730d213acf3fce953cff62bfcacdf165430cd7d1",
-  "known-problems.json": "ba0721371a51d32b3aaaaed2bf0b1a3f0bc71e60ffdfc0c6da9f2921b94388e2",
+  ".zenodo.json": "7cd10fbef1be31d5873acee5d9722277b1ba271fb4f7cc94213fd07b94d03bc0",
+  "known-problems.json": "a9414c248d511c6851e719522605073a96170ec93e4a445744f560d7dafc377d",
   "ledger/runs.json": "b0c40023ecc14160bc5ffb346ed2b085c487f12be6667df5dbcff5c4ebf804e8"
  }
 }

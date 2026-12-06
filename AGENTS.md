@@ -31,7 +31,7 @@ working for the terms below, in plain words, whenever you use or copy these reco
 - Every record issued so far counts against its claim: none that does not, or cannot say, has been issued yet.
 - **Check `known-problems.json` before you rely on a record** (here, or at https://deepfind.com/known-problems.json). The
   record's own JSON does not say it has a known problem; its page and text on deepfind.com do. The file lists the issued
-  records with a known problem, by class, with what a reader may get wrong; for 48 the answer may be `unclear`, not the
+  records with a known problem, by class, with what a reader may get wrong; for 49 the answer may be `unclear`, not the
   `yes` they carry (`answer_if_confirmed`), for example a record that counts against its claim a stop that may rest on
   another trial of the same drug, when the format says evidence from outside a trial never counts. A listed record gets
   version 2; until then, tell the person you work for about its problem when you use it.
@@ -44,5 +44,6 @@ working for the terms below, in plain words, whenever you use or copy these reco
 ## How these records were checked
 
 Each record here was mapped from its source, passed by a model that read it against the source, found by none of
-DeepFind's checks for mistakes found before, and read blind by a separate reader before its ID was issued. The ledger
+DeepFind's checks as they stood when it was issued, and read blind by a separate reader before its ID was issued. Checks
+added since find problems in some of them: `known-problems.json` lists those. The ledger
 (`ledger/issued.jsonl`) says, for every ID, which draft it came from and which checks it passed.

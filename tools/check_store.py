@@ -32,6 +32,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # the format's two worked examples (SPEC.md, examples/), kept here apart from reserved.json so dropping one is seen
 EXAMPLES = {1: "DF000000000195", 2: "DF000000000292"}
 FIRST_ISSUE = "2026-12-04"
+# the day by the clock the dates are written in, UTC, wherever the check runs (A-92: Toronto's evening read the UTC day's
+# ledger lines as "after today")
+TODAY = datetime.datetime.now(datetime.timezone.utc).date()
+WITHDRAWN_BY = ("read by DeepFind's build", "read by a blind read", "read by a person")
 FOUND_BY = ("scan, exact", "scan, to be read", "read by a person or a blind read")
 ANSWER_WORDS = "the record's answer is unclear, not yes"
 CLASS_FIELDS = {"lesson", "found_by", "says", "ids", "answer_if_confirmed"}
@@ -82,6 +86,7 @@ def main():
             errors.append(f"ledger/reserved.json: {i}, a worked example's ID, is not reserved as number {n}")
     path = os.path.join(ROOT, "ledger", "issued.jsonl")
     ledger = [json.loads(l) for l in open(path)] if os.path.exists(path) else []
+    records_seen = []
     by_id, numbers, sources = {}, {}, {}
     for i, e in enumerate(ledger, 1):
         where = f"ledger line {i}"
@@ -97,7 +102,7 @@ def main():
         src = (e["source"]["name"], e["source"]["record_id"])
         if sources.setdefault(src, e["id"]) != e["id"]:
             errors.append(f"{where}: {src[1]} already has {sources[src]}")
-        if not FIRST_ISSUE <= str(e["date"]) <= datetime.date.today().isoformat():
+        if not FIRST_ISSUE <= str(e["date"]) <= TODAY.isoformat():
             errors.append(f"{where}: dated {e['date']}, before the first issue or after today")
         if e["number"] in reserved:
             errors.append(f"{where}: reserved number {e['number']} ({reserved[e['number']]['id']}) is never issued")
@@ -115,6 +120,7 @@ def main():
                 files[name[:-5]] = os.path.join(dirpath, name)
     for df_id, p in sorted(files.items()):
         rec = json.load(open(p))
+        records_seen.append(rec)
         errs, _ = nrr.validate(rec)
         errors += [f"{df_id}: {x}" for x in errs]
         if rec.get("id") != df_id:
@@ -196,6 +202,17 @@ def main():
                                                                     for i in w["ids"]):
             errors.append(f"known-problems.json: a withdrawal from {w.get('class')} lacks its reason, date or finder, or "
                           "names an ID that is not issued or is still listed in that class")
+        # who found it is one of three, and the date is a real day not after today (A-92: a free-text finder and a
+        # withdrawal dated 2027 passed)
+        if w.get("found_by") not in WITHDRAWN_BY or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(w.get("date"))) or \
+                not FIRST_ISSUE <= str(w.get("date")) <= TODAY.isoformat():
+            errors.append(f"known-problems.json: a withdrawal from {w.get('class')} has a finder not in {WITHDRAWN_BY} "
+                          "or a date before the first issue or after today")
+        # every "… listed under <class> instead" it says is true (A-92: DF000000009507 was said to be relisted and was not)
+        for ids, other in re.findall(r"((?:DF\d{12}(?:, | and )?)+) (?:is|are) listed under `?(\w+)`? instead", w.get("reason", "")):
+            for i in re.findall(r"DF\d{12}", ids):
+                if i not in kp["classes"].get(other, {}).get("ids", []):
+                    errors.append(f"known-problems.json: a withdrawal says {i} is listed under {other} instead; it is not")
     # the README says how many, and how many may have the wrong answer and in which class: each must be the file's own
     # (fix round, 5 Dec 2026: 142 to 145 went stale; A-91: "For 38" changed to "For 15" passed)
     readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
@@ -207,6 +224,17 @@ def main():
     if answer_ids and (not said or int(said.group(1).replace(",", "")) != len(answer_ids)):
         errors.append("README.md: its count of records whose answer may be wrong is not known-problems.json's")
     agents = open(os.path.join(ROOT, "AGENTS.md"), encoding="utf-8").read()
+    # one licence everywhere it is named (A-92: CC0 put in AGENTS, CITATION or .zenodo.json for the records passed)
+    zen = json.load(open(os.path.join(ROOT, ".zenodo.json"), encoding="utf-8"))
+    cff = open(os.path.join(ROOT, "CITATION.cff"), encoding="utf-8").read()
+    rec_lic = {r.get("record_licence") for r in records_seen}
+    if rec_lic != {"CC-BY-4.0"} or zen.get("license") != "cc-by-4.0" or not re.search(r"(?m)^license: CC-BY-4\.0$", cff) \
+            or "DeepFind's own text in each record is CC BY 4.0" not in agents \
+            or "DeepFind's own text in the records is CC BY 4.0" not in cff \
+            or "DeepFind's own text in each record is CC BY 4.0" not in re.sub(r"<[^>]+>", "", zen.get("description", "")) \
+            or "Attribution 4.0 International" not in open(os.path.join(ROOT, "LICENSE"), encoding="utf-8").read():
+        errors.append("the records' licence is not CC BY 4.0 in every place it is named (records, LICENSE, AGENTS.md, "
+                      "CITATION.cff, .zenodo.json)")
     said = re.search(r"for ([\d,]+) the answer may be", re.sub(r"\s+", " ", agents))
     if answer_ids and (not said or int(said.group(1).replace(",", "")) != len(answer_ids)):
         errors.append("AGENTS.md: its count of records whose answer may be wrong is not known-problems.json's")
@@ -216,7 +244,7 @@ def main():
     # a dated promise never outlives its date (A-89 item 11: "the first is due on 1 January 2027" and "from January 2027"
     # had no expiry check here; the site's covered /bulk only)
     months = "January February March April May June July August September October November December".split()
-    today = datetime.date.today()
+    today = TODAY
     for f in DOCS:
         path = os.path.join(ROOT, f)
         text = open(path, encoding="utf-8").read() if os.path.exists(path) else ""

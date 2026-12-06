@@ -66,6 +66,13 @@ def compare(old, new):
             if i not in added and (k, i) not in withdrawn:
                 errs.append(f"known-problems.json: {i} left the list ({k}) with neither a new version of its record nor a "
                             "withdrawal with its reason (A-90, A-91)")
+        # a withdrawal takes out only what was listed in that class before, or was already published (A-92: a withdrawal of
+        # an ID never listed in the class passed)
+        o_w0 = {(w["class"], i) for w in json.loads(old["known-problems.json"]).get("withdrawn_listings", [])
+                for i in w.get("ids", [])}
+        for k, i in sorted({(w["class"], i) for w in new_kp.get("withdrawn_listings", []) for i in w.get("ids", [])}
+                           - o_w0 - o_pairs):
+            errs.append(f"known-problems.json: a withdrawal takes {i} out of {k}, where it was never listed")
         # a withdrawal, once published, stays (A-91 follow-up: it is the only trace of a listing found wrong)
         o_w = {(w["class"], i) for w in json.loads(old["known-problems.json"]).get("withdrawn_listings", [])
                for i in w.get("ids", [])}
