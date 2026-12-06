@@ -10,8 +10,9 @@
    records than it made.
 4. Every ledger line has its record file, and no record file is missing from the ledger.
 5. No draft ID appears anywhere in a record's text.
-6. known-problems.json lists only issued IDs, every class with its lesson, how it was found and what a reader may get
-   wrong, and counts that are its own; README.md says its count.
+6. known-problems.json lists only issued IDs, every class with its lesson, how it was found (one of three) and what a reader may get
+   wrong, a class that may change the answer saying so in its words, every withdrawal with its reason, and counts that are
+   its own; README.md says its counts.
 7. (lesson audit, 5 Dec 2026, A-89) The two worked examples' IDs stay reserved; every ledger date lies between the first
    issue (2026-12-04) and today; a stop reason a record quotes is the registry's own words (source.original_labels.
    whyStopped), apart from records listed as known problems of that class; the store's own documents are the approved
@@ -31,7 +32,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # the format's two worked examples (SPEC.md, examples/), kept here apart from reserved.json so dropping one is seen
 EXAMPLES = {1: "DF000000000195", 2: "DF000000000292"}
 FIRST_ISSUE = "2026-12-04"
-DOCS = ("README.md", "AGENTS.md", "LICENSE", "tools/LICENSE", "CITATION.cff", ".zenodo.json", "known-problems.json")
+FOUND_BY = ("scan, exact", "scan, to be read", "read by a person or a blind read")
+ANSWER_WORDS = "the record's answer is unclear, not yes"
+CLASS_FIELDS = {"lesson", "found_by", "says", "ids", "answer_if_confirmed"}
+# ledger/runs.json too: its step words say how the issued records were chosen, and a change to them is a reviewed one (A-91)
+DOCS = ("README.md", "AGENTS.md", "LICENSE", "tools/LICENSE", "CITATION.cff", ".zenodo.json", "known-problems.json",
+        "ledger/runs.json")
 # what a run in ledger/runs.json may say, and the file's own description (A-90: a false field, "every record read by two
 # clinicians", passed every check and would have gone into every snapshot's manifest)
 RUN_FIELDS = {"run", "mapper", "source", "trials_read", "records", "counts_against_claim", "selection"}
@@ -162,24 +168,51 @@ def main():
             errors.append(f"ledger/runs.json: run {run}'s selection does not run from its records to the IDs it issued")
         if len({e["id"] for e in ledger if e.get("run") == run}) > r["records"]:
             errors.append(f"ledger/runs.json: run {run} issued more records than it made")
-    # known-problems.json (5 Dec 2026): every listed ID issued, every class complete, the count its own
+    # known-problems.json (5 Dec 2026): every listed ID issued, every class with all its fields, the count its own
     kp = json.load(open(os.path.join(ROOT, "known-problems.json"), encoding="utf-8"))
     issued_ids = {e["id"] for e in ledger}
     listed = set()
     for name, c in kp["classes"].items():
         if not all(c.get(k) for k in ("lesson", "found_by", "says")) or not isinstance(c.get("ids"), list):
             errors.append(f"known-problems.json: class {name} lacks its lesson, how it was found, what it says or its IDs")
+        # how it was found is one of three (seventh blind read, A-91: "scan, exact" put on a class read by a person passed)
+        if c.get("found_by") not in FOUND_BY:
+            errors.append(f"known-problems.json: class {name}'s found_by {c.get('found_by')!r} is not one of {FOUND_BY}")
+        # a class that may change the answer says so in its own words, and only such a class carries the answer (A-91:
+        # the answer dropped, or the words softened to "may be read as unclear", passed)
+        says_answer = ANSWER_WORDS in (c.get("says") or "")
+        if says_answer != (c.get("answer_if_confirmed") == "unclear") or set(c) - CLASS_FIELDS:
+            errors.append(f"known-problems.json: class {name}'s answer_if_confirmed and its words "
+                          f"({ANSWER_WORDS!r}) do not go together, or it has a field the file does not define")
         for i in c.get("ids", []):
             if i not in issued_ids:
                 errors.append(f"known-problems.json: {name} lists {i}, which is not issued")
             listed.add(i)
     if kp.get("records_with_a_known_problem") != len(listed) or kp.get("issued") != len(issued_ids):
         errors.append("known-problems.json: its counts are not the IDs it lists and the issued records")
-    # the README says how many: it must say the file's own count (fix round, 5 Dec 2026: three classes added moved
-    # 142 to 145, and only a check keeps the sentence from going stale)
-    said = re.search(r"(\d+) of the (\d+) have at\s+least one", open(os.path.join(ROOT, "README.md"), encoding="utf-8").read())
+    for w in kp.get("withdrawn_listings", []):
+        if not (w.get("class") and w.get("reason") and w.get("date") and w.get("found_by") and w.get("ids")) or \
+                any(i not in issued_ids for i in w["ids"]) or any(i in kp["classes"].get(w["class"], {}).get("ids", [])
+                                                                    for i in w["ids"]):
+            errors.append(f"known-problems.json: a withdrawal from {w.get('class')} lacks its reason, date or finder, or "
+                          "names an ID that is not issued or is still listed in that class")
+    # the README says how many, and how many may have the wrong answer and in which class: each must be the file's own
+    # (fix round, 5 Dec 2026: 142 to 145 went stale; A-91: "For 38" changed to "For 15" passed)
+    readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
+    said = re.search(r"(\d+) of the (\d+) have at\s+least one", readme)
     if not said or (int(said.group(1)), int(said.group(2))) != (len(listed), len(issued_ids)):
         errors.append("README.md: its count of records with a known problem is not known-problems.json's")
+    answer_ids = {i for c in kp["classes"].values() if c.get("answer_if_confirmed") for i in c["ids"]}
+    said = re.search(r"For ([\d,]+) of them the answer may be", readme)
+    if answer_ids and (not said or int(said.group(1).replace(",", "")) != len(answer_ids)):
+        errors.append("README.md: its count of records whose answer may be wrong is not known-problems.json's")
+    agents = open(os.path.join(ROOT, "AGENTS.md"), encoding="utf-8").read()
+    said = re.search(r"for ([\d,]+) the answer may be", re.sub(r"\s+", " ", agents))
+    if answer_ids and (not said or int(said.group(1).replace(",", "")) != len(answer_ids)):
+        errors.append("AGENTS.md: its count of records whose answer may be wrong is not known-problems.json's")
+    for name, c in kp["classes"].items():
+        if c.get("answer_if_confirmed") and f"{len(c['ids'])} in `{name}`" not in re.sub(r"\s+", " ", readme):
+            errors.append(f"README.md: does not give {name}'s count ({len(c['ids'])}) as known-problems.json has it")
     # a dated promise never outlives its date (A-89 item 11: "the first is due on 1 January 2027" and "from January 2027"
     # had no expiry check here; the site's covered /bulk only)
     months = "January February March April May June July August September October November December".split()

@@ -8,7 +8,8 @@ Against <commit> (the push's `before`, or a pull request's base):
 1. ledger/issued.jsonl only grows: its old lines are the first lines of the new file, byte for byte.
 2. ledger/reserved.json only grows: every reserved number stays, unchanged.
 3. ledger/runs.json only grows: every run it described stays, its figures and its selection's numbers unchanged.
-4b. An issued record leaves known-problems.json only with a new version of it in the same push (A-90).
+4b. An issued record leaves a class of known-problems.json only with a new version of it in the same push (A-90) or a
+    withdrawal with its reason (A-91), and a withdrawal stays.
 4. An issued record's file changes only with a new ledger line for its ID in the same push (a new version), and is
    never removed or moved.
 Prints what changed, never record text. A <commit> that is not in the history (a new branch, a force push) fails: the
@@ -58,9 +59,19 @@ def compare(old, new):
         o_pairs = {(k, i) for k, c in json.loads(old["known-problems.json"])["classes"].items() for i in c["ids"]}
         n_pairs = {(k, i) for k, c in json.loads(new["known-problems.json"] or '{"classes": {}}')["classes"].items()
                    for i in c["ids"]}
+        new_kp = json.loads(new["known-problems.json"] or '{"classes": {}}')
+        withdrawn = {(w["class"], i) for w in new_kp.get("withdrawn_listings", []) for i in w.get("ids", [])
+                     if w.get("reason")}
         for k, i in sorted(o_pairs - n_pairs):
-            if i not in added:
-                errs.append(f"known-problems.json: {i} left the list ({k}) with no new version of its record (A-90)")
+            if i not in added and (k, i) not in withdrawn:
+                errs.append(f"known-problems.json: {i} left the list ({k}) with neither a new version of its record nor a "
+                            "withdrawal with its reason (A-90, A-91)")
+        # a withdrawal, once published, stays (A-91 follow-up: it is the only trace of a listing found wrong)
+        o_w = {(w["class"], i) for w in json.loads(old["known-problems.json"]).get("withdrawn_listings", [])
+               for i in w.get("ids", [])}
+        n_w = {(w["class"], i) for w in new_kp.get("withdrawn_listings", []) for i in w.get("ids", [])}
+        if o_w - n_w:
+            errs.append(f"known-problems.json: a withdrawal was removed ({sorted(o_w - n_w)[:3]})")
     for path, text in old["records"].items():
         rid = path.rsplit("/", 1)[-1][:-5]
         if path not in new["records"]:

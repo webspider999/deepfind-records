@@ -101,6 +101,13 @@ def drop_known(d, cls, rid):
     p.write_text(json.dumps(k, indent=1, ensure_ascii=False) + "\n")
 
 
+def drop_withdrawals(d):
+    p = d / "known-problems.json"
+    k = json.loads(p.read_text())
+    k.pop("withdrawn_listings")
+    p.write_text(json.dumps(k, indent=1, ensure_ascii=False) + "\n")
+
+
 def summary(r):
     r["summary"] = r["summary"].replace("was terminated", "was completed", 1)
 
@@ -151,7 +158,31 @@ DAMAGES = [
     ("T19", "runs.json's description changed", lambda d: edit(d / "ledger" / "runs.json", "never change once written",
                                                              "were checked by hand"), "description or its keys"),
     ("T20", "a known-problem class's words softened, its approval left", lambda d: edit(
-        d / "known-problems.json", "should be unclear", "might be read otherwise"), "not the approved text"),
+        d / "known-problems.json", "the record's answer is unclear, not yes", "it might be read otherwise"),
+     "not the approved text"),
+    # the seventh blind read's damages (A-91, 6 Dec 2026), each of which passed the store's checks then
+    ("T21", "the README's count of answers that may be wrong changed and approved", lambda d: (
+        edit(d / "README.md", r"For \d+ of them the answer may be", "For 15 of them the answer may be", True), approve(d)),
+     "count of records whose answer may be wrong"),
+    ("T22", "a class's found_by made something the file does not define, approved", lambda d: (
+        edit(d / "known-problems.json", '"found_by": "scan, to be read"', '"found_by": "checked by two clinicians"'),
+        approve(d)), "is not one of"),
+    ("T23", "a class's answer dropped, approved", lambda d: (
+        edit(d / "known-problems.json", r',\s*"answer_if_confirmed": "unclear"', "", True), approve(d)),
+     "do not go together"),
+    ("T24", "a run's step words changed with no approval", lambda d: edit(
+        d / "ledger" / "runs.json", "language model's check", "check by two clinicians"), "not the approved text"),
+    ("T25", "a withdrawal removed, approved", lambda d: (drop_withdrawals(d), approve(d)), "withdrawal"),
+    ("T26", "an ID dropped from a class with no withdrawal, approved", lambda d: (
+        drop_known(d, "efficacy_claim_on_a_safety_only_trial",
+                   json.loads((d / "known-problems.json").read_text())["classes"]["efficacy_claim_on_a_safety_only_trial"]["ids"][0]),
+        approve(d)), "neither a new version"),
+    ("T27", "AGENTS' count of answers that may be wrong changed and approved", lambda d: (
+        edit(d / "AGENTS.md", r"for \d+ the answer may be", "for 40 the answer may be", True), approve(d)),
+     "AGENTS.md: its count"),
+    ("T28", "a class's words softened and approved", lambda d: (
+        edit(d / "known-problems.json", "the record's answer is unclear, not yes", "it might be read otherwise"), approve(d)),
+     "do not go together"),
     ("T12", "the README gains a claim, its approval left", lambda d: edit(d / "README.md", "## ", "Every trial ever stopped is "
                                                                           "here.\n\n## "), "not the approved text"),
 ]

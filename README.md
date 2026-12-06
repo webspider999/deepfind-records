@@ -14,15 +14,24 @@ found since are in `known-problems.json`.
 ## Known problems
 
 Every record issued so far counts against its claim: none that does not, or cannot say, has been issued yet. Reviews after
-the first issue found problems in some of them. `known-problems.json` lists every issued record with a known problem, by
-class: what a reader may get wrong (`says`), how it was found (an exact scan, a scan whose hits are read before the fix, or
-a person's or blind reader's reading), and, where the class makes the record's answer wrong, the answer the format's own
-rule gives (`answer_by_the_format`). 154 of the 240 have at least one. For 38 of them the format's own rule gives
-`unclear`, not `yes`: 23 count against their claim a stop that may rest on another trial of the same drug, and 15 count
-an efficacy stop against a trial that measured only safety. Each listed record's page on deepfind.com says so. Each listed record gets version 2 once serving earlier versions is built; until then read a listed record with
-its problem in mind. A record not listed has no known problem, which is not proof that it has none. `tools/check_store.py`
-holds the file to the ledger (every listed ID issued, every class complete), the file is an approved document, and an ID
-leaves it only with a new version of its record (`tools/check_history.py`).
+the first issue found problems in some of them. `known-problems.json` (also at https://deepfind.com/known-problems.json)
+lists the issued records with a known problem, by class: what a reader may get wrong (`says`), how it was found (an exact
+scan, a scan whose hits are read before the fix, or a person's or blind reader's reading), and, where the class may make
+the record's answer wrong, the answer the format gives if a reading confirms it (`answer_if_confirmed`): the format says
+evidence from outside a trial never counts against its claim. 157 of the 240 have at least one. For 48 of them the answer may be
+`unclear`, not the `yes` they carry: 45 in `stop_may_rest_on_another_trial` (a stop that may rest on another trial of the
+same drug, or on the sponsor's, the programme's or a regulator's decision about it) and 3 in
+`efficacy_claim_on_a_safety_only_trial` (an efficacy stop of a trial that registered no outcome about whether the drug
+works). The record itself still says `yes`, which the format's validator works out from the classifier's stop reasons;
+each listed record's page and text on deepfind.com say what is known, and its JSON does not. Each listed record gets
+version 2 once serving earlier versions is built; it says what a reading of the record found, and where the stop rests on
+evidence from outside the trial it records that as format 0.1.3 lets DeepFind's named rules do, which the validator works
+out as `unclear`. Until then read a listed record with its problem in mind. A record not listed has no known problem,
+which is not proof that it has none. A listing found wrong is taken out with its reason, kept in `withdrawn_listings` (12
+safety-only listings, 6 Dec 2026: those trials registered an efficacy outcome, so their stop may rest on their own
+result). `tools/check_store.py` holds the file to the ledger (every listed ID issued, every class with all its fields,
+every count here the file's own), the file is an approved document, and an ID leaves a class only with a new version of
+its record or a withdrawal with its reason (`tools/check_history.py`).
 
 ## What an ID promises
 
@@ -59,7 +68,8 @@ never issued: DeepFind's records of those two studies take ordinary numbers.
   step that issues IDs, and how the issued records were chosen (`selection`). For the first run: 51,970 trials read,
   30,321 records made, 1,764 of them counting against their claim; 752 of those passed a model's check, 322 then cleared
   every scan and open finding, and all 322 were read blind by separate agents; 10 read as not ok, and the scans that read
-  added or widened found 72 more, so 240 were issued.
+  added or widened found 72 more, so 240 were issued. The file is an approved document: a run's lines, or a change to a
+  step's words, are approved in the commit that makes them (`--approve-docs`).
 - `tools/check_store.py`: the rules every change must keep (run on every push)
 - `tools/snapshot.py`: builds the monthly snapshot (below)
 - `.zenodo.json` and `CITATION.cff`: how to cite the store, for Zenodo and for GitHub's "Cite this repository"
