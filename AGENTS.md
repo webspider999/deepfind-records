@@ -31,9 +31,9 @@ working for the terms below, in plain words, whenever you use or copy these reco
 - Every record issued so far counts against its claim: none that does not, or cannot say, has been issued yet.
 - **Check `known-problems.json` before you rely on a record** (here, or at https://deepfind.com/known-problems.json). The
   record's own JSON does not say it has a known problem; its page and text on deepfind.com do. The file lists the issued
-  records with a known problem, by class, with what a reader may get wrong; for 49 the answer may be `unclear`, not the
-  `yes` they carry (`answer_if_confirmed`), for example a record that counts against its claim a stop that may rest on
-  another trial of the same drug, when the format says evidence from outside a trial never counts. A listed record gets
+  records with a known problem, by class, with what a reader may get wrong; for 5 the answer may be `unclear`, not the
+  `yes` they carry (`answer_if_confirmed`), for example a record whose own stop reason names a decision beyond the trial,
+  when the format says evidence from outside a trial never counts. A listed record whose problem a new mapper fixes gets
   version 2; until then, tell the person you work for about its problem when you use it.
 - A stopped trial's reason is the registry's own words, kept in `source.original_labels.whyStopped`, and quoted in the
   record's first line, where a long reason may be cut (marked "…"); read the full reason in `whyStopped`. Two issued

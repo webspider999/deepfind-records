@@ -159,7 +159,7 @@ DAMAGES = [
         edit(d / "README.md", r"(\d+) of the 240 have at least one", "45 of the 240 have at least one", True), approve(d)),
      "its count of records with a known problem"),
     ("T17", "an ID dropped from one class of known-problems.json (still listed elsewhere), approved", lambda d: (
-        drop_known(d, "stop_may_rest_on_another_trial", "DF000000007761"), approve(d)), "left the list"),
+        drop_known(d, "stop_may_rest_on_another_trial", "DF000000016491"), approve(d)), "left the list"),
     ("T18", "runs.json gains a false field", lambda d: edit(d / "ledger" / "runs.json", '"run": "47190096579",',
                                                           '"run": "47190096579", "reviewed_by": "two clinicians",'),
      "fields no check holds"),
@@ -198,8 +198,8 @@ DAMAGES = [
         edit(d / "known-problems.json", '"found_by": "read by a blind read"', '"found_by": "a careful clinician"'),
         approve(d)), "has a finder not in"),
     ("T32", "a withdrawal says an ID is listed elsewhere when it is not, approved", lambda d: (
-        edit(d / "known-problems.json", "DF000000009507, DF000000015909 and DF000000024057 are listed",
-             "DF000000000389, DF000000015909 and DF000000024057 are listed"), approve(d)), "it is not"),
+        edit(d / "known-problems.json", "DF000000009507 and DF000000024057 are listed",
+             "DF000000000389 and DF000000024057 are listed"), approve(d)), "it is not"),
     ("T33", "the records' licence called CC0 in AGENTS.md, approved", lambda d: (
         edit(d / "AGENTS.md", "DeepFind's own text in each record is CC BY 4.0", "DeepFind's own text in each record is CC0"),
         approve(d)), "not CC BY 4.0 in every place"),
@@ -212,6 +212,87 @@ DAMAGES = [
     ("T12", "the README gains a claim, its approval left", lambda d: edit(d / "README.md", "## ", "Every trial ever stopped is "
                                                                           "here.\n\n## "), "not the approved text"),
 ]
+
+
+def make_v2(d, keep=True, changed=None, material=None, added=None):
+    """version 2 of RID as review/issue.py --correct writes it (round 5, 6 Dec 2026): the replaced version kept byte for
+    byte under versions/, the record's next version, and a "corrected" ledger line"""
+    import datetime
+    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    p = rec_path(d)
+    first = p.read_bytes()
+    if keep:
+        k = d / "versions" / f"{int(RID[2:12]) // 1000:07d}" / RID / "v1.json"
+        k.parent.mkdir(parents=True, exist_ok=True)
+        k.write_bytes(first)
+
+    def change(r):
+        summary(r)
+        r["version"] = 2
+        r["dates"]["updated"] = today
+        if added:
+            r["dates"]["added"] = added
+    h = rehash(d, change)
+    with open(d / "ledger" / "issued.jsonl", "a") as fh:
+        line = {"id": RID, "number": int(RID[2:12]), "version": 2, "event": "corrected", "date": today,
+                "source": json.loads(first)["source"] and {k2: json.loads(first)["source"].get(k2) for k2 in ("name", "record_id", "url")},
+                "draft_id": "DF900000000001", "content_hash": h, "run": "47190096579",
+                "why": "The first line said the trial was terminated in words a test changed, so this version says it again.",
+                "checks": {"gate": "ok", "scans": "none of 43 find it (test)", "open_gold_items": "none",
+                           "blind_read": {"verdict": "ok", "agent": "A-93"}},
+                "changed": changed if changed is not None else ["summary"],
+                "material": material if material is not None else False}
+        fh.write(json.dumps(line, ensure_ascii=False) + "\n")
+
+
+def drop_kept(d):
+    (d / "versions" / f"{int(RID[2:12]) // 1000:07d}" / RID / "v1.json").unlink()
+
+
+VERSION_DAMAGES = [
+    ("T35", "version 2 issued, version 1 not kept", lambda d: make_v2(d, keep=False), "is not kept"),
+    ("T36", "version 2 issued, the kept version 1 edited", lambda d: (make_v2(d), edit(
+        d / "versions" / f"{int(RID[2:12]) // 1000:07d}" / RID / "v1.json", "was terminated", "was stopped")),
+     "not kept byte for byte"),
+    ("T37", "version 2's ledger line names a field that did not change", lambda d: make_v2(d, changed=["claim"]),
+     "the files show"),
+    ("T38", "version 2 called material when only the first line changed", lambda d: make_v2(d, material=True),
+     "material is True"),
+    ("T39", "version 2 moves the date it was first added", lambda d: make_v2(d, added="2026-12-05"),
+     "dates.added changed"),
+    ("T40", "a file in versions/ that no ledger line keeps", lambda d: (
+        (d / "versions" / "0000000" / "DF000000000389").mkdir(parents=True),
+        (d / "versions" / "0000000" / "DF000000000389" / "v1.json").write_bytes(rec_path(d).read_bytes())),
+     "no ledger line keeps this version"),
+]
+
+
+def test_a_correction_made_as_issue_py_makes_it_passes(store):
+    d, before = store
+    make_v2(d)
+    commit(d, "version 2")
+    assert checks(d, before)[:2] == (0, 0), checks(d, before)[2][-1500:]
+
+
+@pytest.mark.parametrize("name,what,damage,expect", VERSION_DAMAGES, ids=[x[0] for x in VERSION_DAMAGES])
+def test_a_damage_to_a_correction_fails_the_checks(store, name, what, damage, expect):
+    d, before = store
+    damage(d)
+    commit(d, name)
+    rc_store, rc_history, out = checks(d, before)
+    assert (rc_store or rc_history) and expect in out, (name, out[-1500:])
+
+
+def test_a_kept_version_removed_in_a_later_push_fails(store):
+    # T41: once published, a kept earlier version never changes and is never removed
+    d, before = store
+    make_v2(d)
+    commit(d, "version 2")
+    after_v2 = sh(d, "git", "rev-parse", "HEAD").stdout.strip()
+    drop_kept(d)
+    commit(d, "T41")
+    rc_store, rc_history, out = checks(d, after_v2)
+    assert rc_history and "a kept earlier version changed or was removed" in out, out[-1500:]
 
 
 @pytest.mark.parametrize("name,what,damage,expect", DAMAGES, ids=[x[0] for x in DAMAGES])

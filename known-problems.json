@@ -1,60 +1,16 @@
 {
  "about": "Issued DeepFind records with a known problem, by class: what a reader may get wrong (says), how it was found, and, where the class may make the record's answer wrong, the answer the format gives if a reading of the record confirms it (answer_if_confirmed): the format says evidence from outside a trial never counts against its claim. The record itself still carries its first answer, which the format's validator works out from the classifier's stop reasons. Version 2 of each listed record says what the reading found; where the stop rests on another trial or the programme, it records that as format 0.1.3 lets DeepFind's named rules do (the stop reason Another Study, replacing the classifier's, with the evidence named in the outcome), which the validator works out as unclear. This file is also served at https://deepfind.com/known-problems.json. withdrawn_listings gives every listing found wrong and taken out, with why. lesson is an ID in DeepFind's internal lesson banks; says is complete without it. Every listed record gets version 2 once serving earlier versions is built; until then read a listed record with its problem in mind. A record not listed has no known problem, which is not proof it has none.",
  "made_by": "deepfind-pipeline review/known_problems.py",
- "records_with_a_known_problem": 156,
+ "records_with_a_known_problem": 139,
  "issued": 240,
  "classes": {
   "stop_may_rest_on_another_trial": {
    "lesson": "L-ctgov-62",
    "found_by": "scan, to be read",
-   "says": "Counts against its claim on a stop that may rest on another trial of the same drug or on the programme's decision, not on this trial's own result: its stop names the programme, the sponsor's or company's decision or other trials; or, within six months of it, another trial of the same drug, one few organisations test, gives the same uncommon stop reason; or, within six months of it, the same organisation stopped another trial of the same drug, one few organisations test, for a reason that is not about running the trial, or anyone stopped a trial of it naming a regulator or a market withdrawal; or it extends earlier trials of the drug and stopped for lack of efficacy. The format says evidence from outside a trial never counts against its claim, so if the stop rests on such evidence the record's answer is unclear, not yes.",
+   "says": "Counts against its claim on a stop whose own reason names evidence or a decision beyond this trial: another or a parent trial, the programme or the drug's development being stopped, every trial of the drug, or a regulator's demand or a market withdrawal; or it extends earlier trials of the drug, stopped for lack of efficacy, and its reason names nothing of its own. The format says evidence from outside a trial never counts against its claim, so if the stop rests on such evidence the record's answer is unclear, not yes.",
    "ids": [
-    "DF000000000777",
-    "DF000000000971",
-    "DF000000001553",
-    "DF000000001650",
-    "DF000000001747",
-    "DF000000001844",
-    "DF000000001941",
-    "DF000000002135",
-    "DF000000002232",
-    "DF000000002329",
-    "DF000000002426",
-    "DF000000002523",
-    "DF000000002620",
-    "DF000000003202",
-    "DF000000004075",
-    "DF000000004172",
-    "DF000000004851",
-    "DF000000005821",
-    "DF000000006015",
-    "DF000000006888",
-    "DF000000007470",
-    "DF000000007567",
-    "DF000000007664",
-    "DF000000007761",
-    "DF000000008925",
     "DF000000009507",
-    "DF000000010186",
-    "DF000000011544",
-    "DF000000011738",
-    "DF000000011835",
-    "DF000000012029",
-    "DF000000012126",
-    "DF000000012223",
-    "DF000000012320",
-    "DF000000014648",
-    "DF000000015909",
     "DF000000016491",
-    "DF000000016976",
-    "DF000000017849",
-    "DF000000018625",
-    "DF000000020468",
-    "DF000000020856",
-    "DF000000020953",
-    "DF000000021050",
-    "DF000000023378",
-    "DF000000023863",
     "DF000000024057"
    ],
    "answer_if_confirmed": "unclear"
@@ -250,16 +206,6 @@
    "found_by": "scan, exact",
    "says": "The registry holds posted results that the record does not show.",
    "ids": [
-    "DF000000003687",
-    "DF000000004657",
-    "DF000000005336",
-    "DF000000005821",
-    "DF000000010186",
-    "DF000000010380",
-    "DF000000013096",
-    "DF000000013387",
-    "DF000000013484",
-    "DF000000014745",
     "DF000000021923"
    ]
   },
@@ -368,8 +314,6 @@
     "DF000000004657",
     "DF000000009895",
     "DF000000018140",
-    "DF000000019013",
-    "DF000000020662",
     "DF000000021147",
     "DF000000022796",
     "DF000000023669"
@@ -419,7 +363,7 @@
   },
   "stop_of_one_cohort_read_as_the_trial": {
    "lesson": "L-ctgov-44",
-   "found_by": "read by a person or a blind read",
+   "found_by": "scan, to be read",
    "says": "Its stop covered one cohort or part of the trial, and the record reads it as the whole trial's.",
    "ids": [
     "DF000000010477"
@@ -427,7 +371,7 @@
   },
   "two_records_share_a_claim": {
    "lesson": "L-ctgov-61",
-   "found_by": "read by a person or a blind read",
+   "found_by": "scan, exact",
    "says": "Two records state the same claim word for word, so a reader cannot tell them apart by it.",
    "ids": [
     "DF000000000777",
@@ -452,7 +396,7 @@
     "DF000000023766",
     "DF000000024057"
    ],
-   "reason": "Each registered an outcome about whether the drug works as a secondary outcome (a response rate, progression-free survival, a disease activity score), so its stop for lack of efficacy may rest on its own result: the class now holds only trials that registered no such outcome. DF000000009507, DF000000015909 and DF000000024057 are listed under stop_may_rest_on_another_trial instead (DF000000009507 from 6 Dec 2026, after the eighth blind read found it in no class).",
+   "reason": "Each registered an outcome about whether the drug works as a secondary outcome (a response rate, progression-free survival, a disease activity score), so its stop for lack of efficacy may rest on its own result: the class now holds only trials that registered no such outcome. DF000000009507 and DF000000024057 are listed under stop_may_rest_on_another_trial instead (DF000000009507 from 6 Dec 2026, after the eighth blind read found it in no class); DF000000015909 was until the blind read A-93 found its stop rested on its own data.",
    "found_by": "read by DeepFind's build",
    "date": "2026-12-06"
   },
@@ -492,6 +436,86 @@
    "reason": "Its stop names the chemoradiotherapy's toxicity itself, so the stop is not read as the operation's by mistake.",
    "found_by": "read by a blind read",
    "date": "2026-12-06"
+  },
+  {
+   "class": "stop_may_rest_on_another_trial",
+   "ids": [
+    "DF000000000777",
+    "DF000000000971",
+    "DF000000001553",
+    "DF000000001650",
+    "DF000000001747",
+    "DF000000001844",
+    "DF000000001941",
+    "DF000000002135",
+    "DF000000002232",
+    "DF000000002329",
+    "DF000000002426",
+    "DF000000002523",
+    "DF000000002620",
+    "DF000000003202",
+    "DF000000004075",
+    "DF000000004172",
+    "DF000000004851",
+    "DF000000005821",
+    "DF000000006015",
+    "DF000000006888",
+    "DF000000007470",
+    "DF000000007567",
+    "DF000000007664",
+    "DF000000007761",
+    "DF000000008925",
+    "DF000000010186",
+    "DF000000011544",
+    "DF000000011738",
+    "DF000000011835",
+    "DF000000012029",
+    "DF000000012126",
+    "DF000000012223",
+    "DF000000012320",
+    "DF000000014648",
+    "DF000000015909",
+    "DF000000016976",
+    "DF000000017849",
+    "DF000000018625",
+    "DF000000020468",
+    "DF000000020856",
+    "DF000000020953",
+    "DF000000021050",
+    "DF000000023378",
+    "DF000000023863"
+   ],
+   "date": "2026-12-06",
+   "found_by": "read by a blind read",
+   "reason": "A blind read with each registry entry open (A-93) found these listed on the registry's other entries, not on what their own stop reason says: the stop rested on the trial's own data (its own committee, interim analysis, data, people, acronym or study code); or on a decision taken on several trials of the drug, this one's data among them, so the evidence is its own as well; or the match ran through a drug given beside the tested one, a laboratory procedure or a trial in another disease; or \"terminated by the Sponsor\", \"decided to terminate\" and \"voluntarily\" said who stopped it, not on what. The class now lists only a stop whose own reason names evidence or a decision beyond the trial, and an extension stopped for lack of efficacy whose reason names nothing of its own. Their answer, yes, stands."
+  },
+  {
+   "class": "posted_result_not_shown",
+   "ids": [
+    "DF000000003687",
+    "DF000000004657",
+    "DF000000005336",
+    "DF000000005821",
+    "DF000000010186",
+    "DF000000010380",
+    "DF000000013096",
+    "DF000000013387",
+    "DF000000013484",
+    "DF000000014745"
+   ],
+   "date": "2026-12-06",
+   "found_by": "read by DeepFind's build",
+   "reason": "Their registry entries hold posted results with no participant analysed for any primary outcome, so there are no numbers to show, and each record says so (\"with no participants analysed for the first primary outcome\"). The class now lists only records whose registry entry holds numbers they do not show."
+  },
+  {
+   "class": "two_treatments_read_as_one",
+   "ids": [
+    "DF000000019013",
+    "DF000000020662"
+   ],
+   "date": "2026-12-06",
+   "found_by": "read by DeepFind's build",
+   "reason": "DF000000019013 names one treatment, the registry's own name with commas in it, in quotation marks (\"Vicryl-plus, monocryl-plus, PDS-plus (Triclosan-coated Sutures)\"); DF000000020662 says the two were given \"(each in arms of its own)\". Neither can be read as one combined treatment. The class no longer lists a quoted name or a claim that says how the arms gave them."
   }
  ]
 }

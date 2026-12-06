@@ -18,6 +18,11 @@
    whyStopped), apart from records listed as known problems of that class; the store's own documents are the approved
    ones (tools/approved-docs.json: change one in a commit that approves it with --approve-docs, so it shows as a reviewed
    change). What was published never changes across a push: tools/check_history.py.
+8. (round 5, 6 Dec 2026) Earlier versions: a record's first ledger line is "issued", every later one "corrected", with why
+   (a plain paragraph), changed (the fields that differ from the version before, exactly as the files show them) and
+   material (true when any of them is a field a reader concludes from: MATERIAL). Every earlier version is kept at
+   versions/<number // 1000, as 7 digits>/<ID>/v<N>.json, validates, and matches its ledger line's content hash; nothing
+   else is in versions/. A version's dates.updated is its ledger date; dates.added stays the first issue's.
 """
 import argparse
 import datetime
@@ -59,6 +64,80 @@ def doc_hashes():
 
 def norm_ws(t):
     return re.sub(r"\s+", " ", t).strip()
+
+
+# the fields a reader concludes from (the design track's request 45): a correction to any of them is announced on the
+# record's page; a change to the others (the first line's wording, tags, links) is shown in its history only
+MATERIAL = {"claim", "counts_against_claim", "failure_type", "stop_reasons", "stop_reasons_by", "failure_degree",
+            "failure_degree_by", "transferability", "tested_on", "method", "outcome", "confidence_tier", "advice"}
+UNCOMPARED = {"id", "url", "version", "status", "withdrawal_reason", "content_hash", "dates"}
+
+
+def changed_fields(a: dict, b: dict) -> list:
+    """the top-level fields whose values differ between two versions of a record, the bookkeeping fields left out"""
+    return sorted(k for k in (set(a) | set(b)) - UNCOMPARED if a.get(k) != b.get(k))
+
+
+def check_versions(by_id: dict, files: dict, nrr) -> list:
+    errors, kept = [], {}
+    vroot = os.path.join(ROOT, "versions")
+    for dirpath, _, names in os.walk(vroot):
+        for name in names:
+            kept[os.path.relpath(os.path.join(dirpath, name), vroot)] = os.path.join(dirpath, name)
+    wanted = set()
+    for df_id, lines in by_id.items():
+        for e in lines:
+            where = f"{df_id} version {e['version']}"
+            if e["version"] == 1:
+                if e.get("event") != "issued":
+                    errors.append(f"{where}: a first version's ledger line says {e.get('event')!r}, not 'issued'")
+                continue
+            if e.get("event") != "corrected":
+                errors.append(f"{where}: a later version's ledger line says {e.get('event')!r}, not 'corrected'")
+            if not isinstance(e.get("why"), str) or len(e.get("why", "")) < 40:
+                errors.append(f"{where}: no why (a plain paragraph saying why it changed)")
+            if not isinstance(e.get("changed"), list) or not e.get("changed"):
+                errors.append(f"{where}: no list of the fields that changed")
+            if not isinstance(e.get("material"), bool):
+                errors.append(f"{where}: material is not true or false")
+        n = len(lines)
+        files_of = {}
+        for k in range(1, n):
+            rel = os.path.join(f"{int(df_id[2:12]) // 1000:07d}", df_id, f"v{k}.json")
+            wanted.add(rel)
+            if rel not in kept:
+                errors.append(f"{df_id}: version {k} is not kept at versions/{rel}")
+                continue
+            rec = json.load(open(kept[rel]))
+            files_of[k] = rec
+            errs, _ = nrr.validate(rec)
+            errors += [f"versions/{rel}: {x}" for x in errs]
+            if rec.get("id") != df_id or rec.get("version") != k or rec.get("url") != "https://deepfind.com/r/" + df_id:
+                errors.append(f"versions/{rel}: is not {df_id} version {k} at its own address")
+            if rec.get("content_hash") != lines[k - 1]["content_hash"]:
+                errors.append(f"versions/{rel}: does not match its ledger line's content hash")
+        if df_id in files and n > 1:
+            files_of[n] = json.load(open(files[df_id]))
+        for k in range(2, n + 1):
+            if k - 1 not in files_of or k not in files_of:
+                continue
+            a, b = files_of[k - 1], files_of[k]
+            want = changed_fields(a, b)
+            e = lines[k - 1]
+            if e.get("changed") != want:
+                errors.append(f"{df_id} version {k}: its ledger line says {e.get('changed')} changed; the files show {want}")
+            if isinstance(e.get("material"), bool) and e["material"] != bool(set(want) & MATERIAL):
+                errors.append(f"{df_id} version {k}: material is {e['material']}, but the fields that changed say "
+                              f"{bool(set(want) & MATERIAL)}")
+            if (b.get("dates") or {}).get("updated") != e["date"]:
+                errors.append(f"{df_id} version {k}: dates.updated is not its ledger date {e['date']}")
+            if (b.get("dates") or {}).get("added") != (a.get("dates") or {}).get("added"):
+                errors.append(f"{df_id} version {k}: dates.added changed from the first issue's")
+            if b.get("source", {}).get("record_id") != a.get("source", {}).get("record_id"):
+                errors.append(f"{df_id} version {k}: a different source record from version {k - 1}")
+    for rel in sorted(set(kept) - wanted):
+        errors.append(f"versions/{rel}: no ledger line keeps this version")
+    return errors
 
 
 def main():
@@ -149,6 +228,7 @@ def main():
     for df_id in by_id:
         if df_id not in files:
             errors.append(f"{df_id}: in the ledger, no record file")
+    errors += check_versions(by_id, files, nrr)
 
     runs_doc = json.load(open(os.path.join(ROOT, "ledger", "runs.json"), encoding="utf-8"))
     runs = {r["run"]: r for r in runs_doc["runs"]}
@@ -170,7 +250,7 @@ def main():
         if sel and sel[0] != c.get("yes"):
             errors.append(f"ledger/runs.json: run {run}'s selection does not start from the records counting against their claim")
         if r.get("selection") is not None and (not sel or sel[0] > r["records"] or any(b > a for a, b in zip(sel, sel[1:]))
-                                              or sel[-1] != sum(1 for e in ledger if e.get("run") == run)):
+                                              or sel[-1] != sum(1 for e in ledger if e.get("run") == run and e.get("version") == 1)):
             errors.append(f"ledger/runs.json: run {run}'s selection does not run from its records to the IDs it issued")
         if len({e["id"] for e in ledger if e.get("run") == run}) > r["records"]:
             errors.append(f"ledger/runs.json: run {run} issued more records than it made")

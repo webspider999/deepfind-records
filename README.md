@@ -18,18 +18,20 @@ the first issue found problems in some of them. `known-problems.json` (also at h
 lists the issued records with a known problem, by class: what a reader may get wrong (`says`), how it was found (an exact
 scan, a scan whose hits are read before the fix, or a person's or blind reader's reading), and, where the class may make
 the record's answer wrong, the answer the format gives if a reading confirms it (`answer_if_confirmed`): the format says
-evidence from outside a trial never counts against its claim. 156 of the 240 have at least one. For 49 of them the answer may be
-`unclear`, not the `yes` they carry: 47 in `stop_may_rest_on_another_trial` (a stop that may rest on another trial of the
-same drug, or on the sponsor's, the programme's or a regulator's decision about it) and 3 in
+evidence from outside a trial never counts against its claim. 139 of the 240 have at least one. For 5 of them the answer may be
+`unclear`, not the `yes` they carry: 3 in `stop_may_rest_on_another_trial` (a stop whose own reason names evidence or a
+decision beyond the trial, or an extension of earlier trials stopped for lack of efficacy) and 3 in
 `efficacy_claim_on_a_safety_only_trial` (an efficacy stop of a trial that registered no outcome about whether the drug
 works); one record is in both. The record itself still says `yes`, which the format's validator works out from the classifier's stop reasons;
-each listed record's page and text on deepfind.com say what is known, and its JSON does not. Each listed record gets
-version 2 once serving earlier versions is built; it says what a reading of the record found, and where the stop rests on
-evidence from outside the trial it records that as format 0.1.3 lets DeepFind's named rules do, which the validator works
-out as `unclear`. Until then read a listed record with its problem in mind. A record not listed has no known problem,
+each listed record's page and text on deepfind.com say what is known, and its JSON does not. A listed record whose problem
+a new version of DeepFind's mapper fixes gets version 2 once that version passes every check DeepFind has; DeepFind
+publishes only records that count against their claim, so no version 2 says `unclear`. Until then read a listed record
+with its problem in mind. A record not listed has no known problem,
 which is not proof that it has none. A listing found wrong is taken out with its reason and who found it, kept in `withdrawn_listings` (6 Dec 2026: 12
 safety-only listings, whose trials registered an efficacy outcome; 3 programme listings matched only through trials
-giving no stop reason or through a drug given beside the tested one; 2 operation listings), and the check holds every
+giving no stop reason or through a drug given beside the tested one; 2 operation listings; then 44 programme listings a
+blind read with the registry entries open found resting on the trials' own data, 10 listings of posted results the
+registry holds no numbers for, and 2 claims that say how their treatments were given), and the check holds every
 "listed under … instead" it says. `tools/check_store.py` holds the file to the ledger (every listed ID issued, every class with all its fields,
 every count here the file's own), the file is an approved document, and an ID leaves a class only with a new version of
 its record or a withdrawal with its reason (`tools/check_history.py`).

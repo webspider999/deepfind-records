@@ -11,7 +11,8 @@ Against <commit> (the push's `before`, or a pull request's base):
 4b. An issued record leaves a class of known-problems.json only with a new version of it in the same push (A-90) or a
     withdrawal with its reason (A-91), and a withdrawal stays.
 4. An issued record's file changes only with a new ledger line for its ID in the same push (a new version), and is
-   never removed or moved.
+   never removed or moved; the version it replaces is kept, byte for byte, under versions/ (round 5, 6 Dec 2026).
+5. A kept earlier version (versions/...) never changes and is never removed.
 Prints what changed, never record text. A <commit> that is not in the history (a new branch, a force push) fails: the
 store's main allows neither.
 """
@@ -85,6 +86,15 @@ def compare(old, new):
             errs.append(f"{path}: an issued record's file was removed or moved")
         elif new["records"][path] != text and rid not in added:
             errs.append(f"{path}: an issued record changed with no new ledger line for it")
+        elif new["records"][path] != text:
+            # the version it replaces is kept as it was published
+            old_v = json.loads(text)["version"]
+            kept = f"versions/{path.split('/')[1]}/{rid}/v{old_v}.json"
+            if new.get("versions", {}).get(kept) != text:
+                errs.append(f"{path}: replaced, but version {old_v} is not kept byte for byte at {kept}")
+    for path, text in (old.get("versions") or {}).items():
+        if new.get("versions", {}).get(path) != text:
+            errs.append(f"{path}: a kept earlier version changed or was removed")
     return errs
 
 
@@ -93,6 +103,8 @@ def snapshot(commit):
                                         "known-problems.json")}
     ls = git("ls-tree", "-r", "--name-only", commit, "records").stdout.split()
     files["records"] = {p: at(commit, p) for p in ls if p.endswith(".json")}
+    lv = git("ls-tree", "-r", "--name-only", commit, "versions").stdout.split()
+    files["versions"] = {p: at(commit, p) for p in lv if p.endswith(".json")}
     return files
 
 
