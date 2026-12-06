@@ -7,7 +7,8 @@ commit, went through; reserved.json could lose a number and runs.json could rais
 Against <commit> (the push's `before`, or a pull request's base):
 1. ledger/issued.jsonl only grows: its old lines are the first lines of the new file, byte for byte.
 2. ledger/reserved.json only grows: every reserved number stays, unchanged.
-3. ledger/runs.json only grows: every run it described stays, its figures unchanged.
+3. ledger/runs.json only grows: every run it described stays, its figures and its selection's numbers unchanged.
+4b. An issued record leaves known-problems.json only with a new version of it in the same push (A-90).
 4. An issued record's file changes only with a new ledger line for its ID in the same push (a new version), and is
    never removed or moved.
 Prints what changed, never record text. A <commit> that is not in the history (a new branch, a force push) fails: the
@@ -44,9 +45,22 @@ def compare(old, new):
     if old["ledger/runs.json"]:
         o = {r["run"]: r for r in json.loads(old["ledger/runs.json"])["runs"]}
         n = {r["run"]: r for r in json.loads(new["ledger/runs.json"] or '{"runs": []}')["runs"]}
-        for k, r in o.items():                         # a field may be added to a run; none it had may change
-            if k not in n or any(n[k].get(f) != v for f, v in r.items()):
+        for k, r in o.items():
+            # every figure a run had stays; a step's words may be made plainer, never its number or the steps' order
+            same = k in n and all(n[k].get(f) == v for f, v in r.items() if f != "selection")
+            os_, ns = r.get("selection"), n.get(k, {}).get("selection")
+            if os_ is not None and (ns is None or [s["records"] for s in os_] != [s["records"] for s in ns]):
+                same = False
+            if not same:
                 errs.append(f"ledger/runs.json: run {k}'s figures were removed or changed")
+    if old.get("known-problems.json"):
+        # by class: an ID dropped from one class while listed under another still went unseen (A-90)
+        o_pairs = {(k, i) for k, c in json.loads(old["known-problems.json"])["classes"].items() for i in c["ids"]}
+        n_pairs = {(k, i) for k, c in json.loads(new["known-problems.json"] or '{"classes": {}}')["classes"].items()
+                   for i in c["ids"]}
+        for k, i in sorted(o_pairs - n_pairs):
+            if i not in added:
+                errs.append(f"known-problems.json: {i} left the list ({k}) with no new version of its record (A-90)")
     for path, text in old["records"].items():
         rid = path.rsplit("/", 1)[-1][:-5]
         if path not in new["records"]:
@@ -57,7 +71,8 @@ def compare(old, new):
 
 
 def snapshot(commit):
-    files = {p: at(commit, p) for p in ("ledger/issued.jsonl", "ledger/reserved.json", "ledger/runs.json")}
+    files = {p: at(commit, p) for p in ("ledger/issued.jsonl", "ledger/reserved.json", "ledger/runs.json",
+                                        "known-problems.json")}
     ls = git("ls-tree", "-r", "--name-only", commit, "records").stdout.split()
     files["records"] = {p: at(commit, p) for p in ls if p.endswith(".json")}
     return files

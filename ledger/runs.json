@@ -18,15 +18,15 @@
           "records": 1764
         },
         {
-          "step": "passed the model check (Claude Opus 5.5, checker brief v5)",
+          "step": "then passed a language model's check (Claude Opus 5.5) of each record against its registry entry",
           "records": 752
         },
         {
-          "step": "then cleared every scan and every open finding",
+          "step": "then no automatic scan found a problem in them and no open finding named their trial",
           "records": 322
         },
         {
-          "step": "then read blind by separate agents, with the scans that read added or widened: 10 read as not ok, 72 more found by those scans",
+          "step": "then each was read by a separate AI reviewer that had not seen it: 10 read as not ok, and the scans written from what that reading found took out 72 more",
           "records": 240
         },
         {

@@ -120,7 +120,8 @@ def build(as_of, out_dir):
                   "release, and by its DOI once Zenodo has archived it. Zenodo's archive is the repository at this release's "
                   "tag: tools/snapshot.py --as-of " + as_of + " run there rebuilds the JSON Lines file, to be checked against "
                   "sha256.",
-        "coverage": "The records DeepFind had issued by this date, each after passing every check, not every failed attempt "
+        "coverage": "The records DeepFind had issued by this date, each after passing every check DeepFind had when it was "
+                    "issued, not every failed attempt "
                     "there is: no record of something does not mean it was never tried.",
     }
     # the known problems of the records in this snapshot, as the store lists them at this commit (5 Dec 2026)

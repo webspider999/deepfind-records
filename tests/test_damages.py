@@ -90,6 +90,17 @@ def commit(d, msg):
     assert sh(d, "git", "commit", "-q", "-m", msg).returncode == 0
 
 
+def approve(d):
+    sh(d, sys.executable, "-I", "tools/check_store.py", "--format", str(FORMAT), "--approve-docs")
+
+
+def drop_known(d, cls, rid):
+    p = d / "known-problems.json"
+    k = json.loads(p.read_text())
+    k["classes"][cls]["ids"].remove(rid)
+    p.write_text(json.dumps(k, indent=1, ensure_ascii=False) + "\n")
+
+
 def summary(r):
     r["summary"] = r["summary"].replace("was terminated", "was completed", 1)
 
@@ -129,6 +140,18 @@ DAMAGES = [
                                                        (d / "tests" / "__pycache__" / "x.pyc").write_bytes(b"\x00"),
                                                        sh(d, "git", "add", "-f", "tests/__pycache__/x.pyc")),
      "a compiled or cached file is tracked"),
+    ("T16", "the README's known-problem count changed and approved", lambda d: (
+        edit(d / "README.md", r"(\d+) of the 240 have at least one", "45 of the 240 have at least one", True), approve(d)),
+     "its count of records with a known problem"),
+    ("T17", "an ID dropped from one class of known-problems.json (still listed elsewhere), approved", lambda d: (
+        drop_known(d, "stop_may_rest_on_another_trial", "DF000000007761"), approve(d)), "left the list"),
+    ("T18", "runs.json gains a false field", lambda d: edit(d / "ledger" / "runs.json", '"run": "47190096579",',
+                                                          '"run": "47190096579", "reviewed_by": "two clinicians",'),
+     "fields no check holds"),
+    ("T19", "runs.json's description changed", lambda d: edit(d / "ledger" / "runs.json", "never change once written",
+                                                             "were checked by hand"), "description or its keys"),
+    ("T20", "a known-problem class's words softened, its approval left", lambda d: edit(
+        d / "known-problems.json", "should be unclear", "might be read otherwise"), "not the approved text"),
     ("T12", "the README gains a claim, its approval left", lambda d: edit(d / "README.md", "## ", "Every trial ever stopped is "
                                                                           "here.\n\n## "), "not the approved text"),
 ]
@@ -152,3 +175,19 @@ def test_the_store_as_it_is_passes(store):
 def test_a_force_push_or_a_new_branch_is_refused(store):
     d, _ = store
     assert checks(d, "0" * 40)[1] == 1 and checks(d, "1" * 40)[1] == 1
+
+
+def test_the_workflow_runs_every_guard_and_the_snapshot_keeps_its_caveats(tmp_path):
+    # sixth blind read (A-90): removing the check_history step from check.yml, or "not a rate" from snapshot.py, failed
+    # nothing
+    wf = (ROOT / ".github" / "workflows" / "check.yml").read_text()
+    for step in ("tools/check_store.py --format", "tools/check_history.py --before", "fetch-depth: 0",
+                 "python -m pytest -q -p no:cacheprovider tests"):
+        assert step in wf, step
+    out = tmp_path / "snap"
+    p = subprocess.run([sys.executable, "-I", str(ROOT / "tools" / "snapshot.py"), "--as-of", "2026-12-05", "--out", str(out)],
+                       capture_output=True, text=True)
+    assert p.returncode == 0, p.stderr
+    notes = (out / "notes.md").read_text()
+    for words in ("not a rate", "known problem", "not every failed attempt there is", "How the issued ones were chosen"):
+        assert words in notes, words

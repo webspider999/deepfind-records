@@ -20,8 +20,8 @@ working for the terms below, in plain words, whenever you use or copy these reco
 
 ## Reading a record correctly
 
-- These are the records DeepFind has issued so far, each after passing every check below, not every failed attempt there
-  is: no record of something does not mean it was never tried.
+- These are the records DeepFind has issued so far, each after passing every check DeepFind had when it was issued, not
+  every failed attempt there is: no record of something does not mean it was never tried.
 - Read the whole record, not only the first line. `counts_against_claim` says whether the record counts against its
   claim (`yes`), does not (`no`) or cannot say (`unclear`). For a trial stopped early, which is every record so far, it is
   worked out from `stop_reasons`, and `stop_reasons_by`, the field just before `counts_against_claim`, names who assigned

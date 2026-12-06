@@ -7,19 +7,22 @@ permanent ID. The first issue (4 December 2026, UTC) is 240 clinical trials stop
 
 Only issued records are here. Drafts (IDs starting `DF9`) are never published as records: the ledger names the draft each
 record came from, to trace it, and a draft ID is never a citation. These are the records issued so far, each after passing
-every check below, not every failed attempt there is: no record of something does not mean it was never tried.
+every check DeepFind had when it was issued, not every failed attempt there is: no record of something does not mean it was
+never tried. The checks each record passed, as recorded in its ledger line, are those of the day it was issued; problems
+found since are in `known-problems.json`.
 
 ## Known problems
 
 Every record issued so far counts against its claim: none that does not, or cannot say, has been issued yet. Reviews after
 the first issue found problems in some of them. `known-problems.json` lists every issued record with a known problem, by
-class: what a reader may get wrong, the lesson it comes from in DeepFind's lesson banks, and how it was found (an exact
-scan, a scan whose hits are read before the fix, or a person's or blind reader's reading). 145 of the 240 have at
-least one, among them about 20 that count against their claim a stop that may rest on another trial of the same drug, and
-15 that count an efficacy stop against a trial that measured only safety: by the format's own rule both should be
-`unclear`. Each listed record gets version 2 once serving earlier versions is built; until then read a listed record with
+class: what a reader may get wrong (`says`), how it was found (an exact scan, a scan whose hits are read before the fix, or
+a person's or blind reader's reading), and, where the class makes the record's answer wrong, the answer the format's own
+rule gives (`answer_by_the_format`). 154 of the 240 have at least one. For 38 of them the format's own rule gives
+`unclear`, not `yes`: 23 count against their claim a stop that may rest on another trial of the same drug, and 15 count
+an efficacy stop against a trial that measured only safety. Each listed record's page on deepfind.com says so. Each listed record gets version 2 once serving earlier versions is built; until then read a listed record with
 its problem in mind. A record not listed has no known problem, which is not proof that it has none. `tools/check_store.py`
-holds the file to the ledger (every listed ID issued, every class complete).
+holds the file to the ledger (every listed ID issued, every class complete), the file is an approved document, and an ID
+leaves it only with a new version of its record (`tools/check_history.py`).
 
 ## What an ID promises
 
@@ -67,8 +70,9 @@ never issued: DeepFind's records of those two studies take ordinary numbers.
 On the first of each month (07:23 UTC) a workflow (`.github/workflows/snapshot.yml`) makes a release named
 `snapshot-<YYYY-MM-DD>`, for the last day of the month before (UTC), when anything under `records/` or `ledger/` changed since
 the last one and the store's own check passes. It holds every record issued by that day (by its ledger date), each as it stood when the snapshot was cut, as one JSON Lines file (the same data as each
-record's own address), its SHA-256, and `manifest.json`: the date, the counts by source, kind, tier, status and version, the
-first and last ID, and the store's commit; the release's text is `notes.md`. This repository is linked to Zenodo (5 Dec
+record's own address), its SHA-256, and `manifest.json`: the date, the counts by source, kind, tier, answer, status and
+version, the records with a known problem by class, the runs they came from with how their records were chosen, the first
+and last ID, and the store's commit; the release's text is `notes.md`. This repository is linked to Zenodo (5 Dec
 2026), which archives each release, the repository at its tag, with a DOI of its own, and gives all of them one DOI that
 always leads to the newest. The archive holds the record files, from which `python -I tools/snapshot.py --as-of <date>`, run
 at the release's tag, rebuilds the JSON Lines file byte for byte, to be checked against the SHA-256. The workflow runs only

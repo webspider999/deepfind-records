@@ -31,7 +31,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # the format's two worked examples (SPEC.md, examples/), kept here apart from reserved.json so dropping one is seen
 EXAMPLES = {1: "DF000000000195", 2: "DF000000000292"}
 FIRST_ISSUE = "2026-12-04"
-DOCS = ("README.md", "AGENTS.md", "LICENSE", "tools/LICENSE", "CITATION.cff", ".zenodo.json")
+DOCS = ("README.md", "AGENTS.md", "LICENSE", "tools/LICENSE", "CITATION.cff", ".zenodo.json", "known-problems.json")
+# what a run in ledger/runs.json may say, and the file's own description (A-90: a false field, "every record read by two
+# clinicians", passed every check and would have gone into every snapshot's manifest)
+RUN_FIELDS = {"run", "mapper", "source", "trials_read", "records", "counts_against_claim", "selection"}
+RUNS_ABOUT = ("Each mapper run that issued records: what it read and made, written from the run's own files by the step that "
+              "issues IDs, and how the issued records were chosen from what it made (selection: each step and how many "
+              "records were left after it). A run's figures never change once written.")
 APPROVED = os.path.join(ROOT, "tools", "approved-docs.json")
 ELL = "\u2026"
 
@@ -132,7 +138,13 @@ def main():
         if df_id not in files:
             errors.append(f"{df_id}: in the ledger, no record file")
 
-    runs = {r["run"]: r for r in json.load(open(os.path.join(ROOT, "ledger", "runs.json"), encoding="utf-8"))["runs"]}
+    runs_doc = json.load(open(os.path.join(ROOT, "ledger", "runs.json"), encoding="utf-8"))
+    runs = {r["run"]: r for r in runs_doc["runs"]}
+    if runs_doc.get("about") != RUNS_ABOUT or set(runs_doc) != {"about", "runs"}:
+        errors.append("ledger/runs.json: its description or its keys are not the ones check_store holds")
+    for r in runs.values():
+        if set(r) - RUN_FIELDS:
+            errors.append(f"ledger/runs.json: run {r['run']} has fields no check holds: {', '.join(sorted(set(r) - RUN_FIELDS))}")
     for run in sorted({e.get("run") for e in ledger}):
         if run not in runs:
             errors.append(f"ledger/runs.json: run {run} issued records and is not described")
@@ -143,6 +155,8 @@ def main():
         # how the issued records were chosen: each step leaves no more than the one before, starting from those that
         # count against their claim, and the last is the number this run issued (L-page-36)
         sel = [s["records"] for s in r.get("selection", [])]
+        if sel and sel[0] != c.get("yes"):
+            errors.append(f"ledger/runs.json: run {run}'s selection does not start from the records counting against their claim")
         if r.get("selection") is not None and (not sel or sel[0] > r["records"] or any(b > a for a, b in zip(sel, sel[1:]))
                                               or sel[-1] != sum(1 for e in ledger if e.get("run") == run)):
             errors.append(f"ledger/runs.json: run {run}'s selection does not run from its records to the IDs it issued")
