@@ -1,7 +1,7 @@
 {
- "about": "Issued DeepFind records with a known problem, by class: what a reader may get wrong (says), how it was found, and, where the class may make the record's answer wrong, the answer the format gives if a reading of the record confirms it (answer_if_confirmed): the format says evidence from outside a trial never counts against its claim. The record itself still carries its first answer, which the format's validator works out from the classifier's stop reasons. This file is also served at https://deepfind.com/known-problems.json. withdrawn_listings gives every listing found wrong and taken out, with why; left_with_a_new_version every record that left a class with a new version of it, which the class no longer finds. lesson is an ID in DeepFind's internal lesson banks; says is complete without it. A listed record whose problem a new version of DeepFind's mapper fixes gets that version once it passes every check, its earlier version kept at its own address; DeepFind publishes only records that count against their claim, so no new version says unclear. Until then read a listed record with its problem in mind. A record not listed has no known problem, which is not proof it has none.",
+ "about": "Issued DeepFind records with a known problem, by class: what a reader may get wrong (says), how it was found, and, where the class may make the record's answer wrong, the answer the format gives if a reading of the record confirms it (answer_if_confirmed): the format says evidence from outside a trial never counts against its claim. The record itself still carries its first answer, which the format's validator works out from the classifier's stop reasons. This file is also served at https://deepfind.com/known-problems.json. withdrawn_listings gives every listing found wrong and taken out, with why; left_with_a_new_version every record that left a class with a new version of it, which the class no longer finds. lesson is an ID in DeepFind's internal lesson banks; says is complete without it. A listed record whose problem a new version of DeepFind's mapper fixes gets that version once it passes every check, its earlier version kept at its own address; A listed record whose answer a reading confirms is unclear gets a version 2 that says unclear, with the reason (Web, 6 Dec 2026). Until then read a listed record with its problem in mind. A record not listed has no known problem, which is not proof it has none.",
  "made_by": "deepfind-pipeline review/known_problems.py",
- "records_with_a_known_problem": 109,
+ "records_with_a_known_problem": 117,
  "issued": 240,
  "classes": {
   "stop_may_rest_on_another_trial": {
@@ -276,9 +276,14 @@
   "two_treatments_read_as_one": {
    "lesson": "L-ctgov-61",
    "found_by": "scan, exact",
-   "says": "The claim joins two treatments with a singular verb (\"X and Y meets\"), so it can read as one combined treatment or as each on its own; the registry's arms say which was given.",
+   "says": "The claim joins two treatments with a singular verb (\"X and Y meets\", \"X and Y shows\"), so it can read as one combined treatment or as each on its own; the registry's arms say which was given.",
    "ids": [
+    "DF000000006597",
+    "DF000000009798",
     "DF000000009895",
+    "DF000000010671",
+    "DF000000015909",
+    "DF000000022020",
     "DF000000022796",
     "DF000000023669"
    ]
@@ -350,6 +355,47 @@
     "DF000000001747"
    ],
    "answer_if_confirmed": "unclear"
+  },
+  "how_the_treatment_was_given_not_said": {
+   "lesson": "L-ctgov-74",
+   "found_by": "read by the model check",
+   "says": "The claim names the treatment as \"V404 (Methotrexate)\" and the record never says it was a sustained-release methotrexate implant placed in the eye (the registry's arms: \"Sustained intravitreal delivery of methotrexate (0.6 mg)\" and \"(2.3 mg)\"), so its safety stop can read as one about methotrexate however it is given.",
+   "ids": [
+    "DF000000014454"
+   ]
+  },
+  "pilot_with_no_bar_read_as_failing_its_outcome": {
+   "lesson": "L-ctgov-74",
+   "found_by": "read by the model check",
+   "says": "Counts against its claim on the stop reason \"Unfavorable results\" alone, in a single-group pilot with no comparator that posted no results: the registry does not say which result was unfavourable, so the record cannot show that the allograft failed on the range of movement its claim names: the record's answer is unclear, not yes.",
+   "ids": [
+    "DF000000014842"
+   ],
+   "answer_if_confirmed": "unclear"
+  },
+  "background_drugs_named_as_tested": {
+   "lesson": "L-ctgov-75",
+   "found_by": "read by a person or a blind read",
+   "says": "The claim names abiraterone acetate, BEZ235 and prednisone as what \"can be used safely as tested\", but the registry's arm escalated BEZ235 on fixed standard doses of abiraterone and prednisone (\"to determine the maximum tolerated dose (MTD) of BEZ235 given in combination with continuous fixed doses of Abiraterone Acetate and prednisone\"), so the dose-limiting toxicities its stop reason names bear on BEZ235 added to them, not on each drug.",
+   "ids": [
+    "DF000000012514"
+   ]
+  },
+  "supportive_drug_named_and_sequence_read_as_together": {
+   "lesson": "L-ctgov-75",
+   "found_by": "read by a person or a blind read",
+   "says": "The claim names pegfilgrastim (a G-CSF, by the registry's other names for it) among what \"can be used safely as tested\" and calls the regimen a combination; the registry's arm gave doxorubicin and cyclophosphamide in cycles 1 to 4, then paclitaxel and gemcitabine in cycles 5 to 8, with bevacizumab from cycle 5, and the reason given for this record's version 2 says the treatments were given together.",
+   "ids": [
+    "DF000000006791"
+   ]
+  },
+  "posted_zeros_beside_a_toxicity_stop": {
+   "lesson": "L-ctgov-75",
+   "found_by": "read by a person or a blind read",
+   "says": "The posted result shown is the phase I count of dose-limiting toxicities, 0 at each of four doses (the registry's second primary outcome, the first about safety), beside a stop for \"Interim analysis - toxicity\": a reader can take the zeros as no toxicity, which the stop reason contradicts; the zeros count dose-limiting toxicities in the phase I dose finding only.",
+   "ids": [
+    "DF000000015230"
+   ]
   }
  },
  "withdrawn_listings": [

@@ -16,17 +16,18 @@ found since are in `known-problems.json`.
 Every record issued so far counts against its claim: none that does not, or cannot say, has been issued yet. Reviews after
 the first issue found problems in some of them. `known-problems.json` (also at https://deepfind.com/known-problems.json)
 lists the issued records with a known problem, by class: what a reader may get wrong (`says`), how it was found (an exact
-scan, a scan whose hits are read before the fix, or a person's or blind reader's reading), and, where the class may make
+scan, a scan whose hits are read before the fix, a person's or blind reader's reading, or DeepFind's model check), and, where the class may make
 the record's answer wrong, the answer the format gives if a reading confirms it (`answer_if_confirmed`): the format says
-evidence from outside a trial never counts against its claim. 109 of the 240 have at least one. For 6 of them the answer may be
+evidence from outside a trial never counts against its claim. 117 of the 240 have at least one. For 7 of them the answer may be
 `unclear`, not the `yes` they carry: 3 in `stop_may_rest_on_another_trial` (a stop whose own reason names evidence or a
 decision beyond the trial, or an extension of earlier trials stopped for lack of efficacy), 1 in
 `stop_names_the_drugs_development_stopped` (listed by name after a blind read had withdrawn it, under DeepFind's rule of
-6 Dec 2026) and 3 in `efficacy_claim_on_a_safety_only_trial` (an efficacy stop of a trial that registered no outcome
-about whether the drug works); one record is in two. The record itself still says `yes`, which the format's validator works out from the classifier's stop reasons;
+6 Dec 2026), 3 in `efficacy_claim_on_a_safety_only_trial` (an efficacy stop of a trial that registered no outcome
+about whether the drug works) and 1 in `pilot_with_no_bar_read_as_failing_its_outcome` (listed by name after DeepFind's
+model check); one record is in two. The record itself still says `yes`, which the format's validator works out from the classifier's stop reasons;
 each listed record's page and text on deepfind.com say what is known, and its JSON does not. A listed record whose problem
-a new version of DeepFind's mapper fixes gets version 2 once that version passes every check DeepFind has; DeepFind
-publishes only records that count against their claim, so no version 2 says `unclear`. Until then read a listed record
+a new version of DeepFind's mapper fixes gets version 2 once that version passes every check DeepFind has; a listed record
+whose answer a reading confirms is `unclear` gets a version 2 that says `unclear`, with the reason (Web, 6 Dec 2026). Until then read a listed record
 with its problem in mind. A record not listed has no known problem,
 which is not proof that it has none. A record that leaves a class with a new version the class no longer finds is kept in
 `left_with_a_new_version`. A listing found wrong is taken out with its reason and who found it, kept in `withdrawn_listings` (6 Dec 2026: 12
