@@ -26,8 +26,8 @@ decision beyond the trial, or an extension of earlier trials stopped for lack of
 about whether the drug works) and 1 in `pilot_with_no_bar_read_as_failing_its_outcome` (listed by name after DeepFind's
 model check); one record is in two. The record itself still says `yes`, which the format's validator works out from the classifier's stop reasons;
 each listed record's page and text on deepfind.com say what is known, and its JSON does not. A listed record whose problem
-a new version of DeepFind's mapper fixes gets version 2 once that version passes every check DeepFind has; a listed record
-whose answer a reading confirms is `unclear` gets a version 2 that says `unclear`, with the reason (Web, 6 Dec 2026). Until then read a listed record
+a new version of DeepFind's mapper fixes gets its next version once that version passes every check DeepFind has; a listed
+record whose answer a reading confirms is `unclear` gets a new version that says `unclear`, with the reason (Web, 6 Dec 2026). Until then read a listed record
 with its problem in mind. A record not listed has no known problem,
 which is not proof that it has none. A record that leaves a class with a new version the class no longer finds is kept in
 `left_with_a_new_version`. A listing found wrong is taken out with its reason and who found it, kept in `withdrawn_listings` (6 Dec 2026: 12
