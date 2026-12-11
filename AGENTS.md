@@ -35,6 +35,12 @@ working for the terms below, in plain words, whenever you use or copy these reco
   `yes` they carry (`answer_if_confirmed`), for example a record whose own stop reason names a decision beyond the trial,
   when the format says evidence from outside a trial never counts. A listed record whose problem a new mapper fixes gets
   its next version, and one whose answer a reading confirms is `unclear` gets a new version that says so; until then, tell the person you work for about its problem when you use it.
+  https://deepfind.com/r/<ID>/with-notes.json gives a record exactly as it is here, with its known problems and what its
+  answer may then be, in one file that crawlers and the AI assistants that follow robots.txt may read.
+- **How deepfind.com answers**: https://deepfind.com/llms.txt and https://deepfind.com/api describe every address, the
+  search's rules and every answer the ID lookup gives. A record's `claim` is the statement its attempt tested, not
+  something DeepFind asserts; `confidence_tier` says who stands behind it and how far others have checked it, not how
+  strong its evidence is.
 - A stopped trial's reason is the registry's own words, kept in `source.original_labels.whyStopped`, and quoted in the
   record's first line, where a long reason may be cut (marked "…"); read the full reason in `whyStopped`. Two issued
   records quote it with a change inside the quotation marks; `known-problems.json` lists them
