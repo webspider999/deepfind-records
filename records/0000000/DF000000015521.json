@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000015521",
   "url": "https://deepfind.com/r/DF000000015521",
-  "version": 2,
+  "version": 3,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A trial, \"Modulating Effects of Oil Palm Phenolics in Uncontrolled Insulin-treated Type 2 Diabetes Mellitus\" (8 enrolled), measuring Blood glucose level, was terminated; reason given: \"Study was terminated due to futility\", read by a classifier as lack of efficacy or futility (registry entry).",
@@ -18,7 +18,7 @@
     "preregistered": false
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was terminated due to futility.\". Results posted on ClinicalTrials.gov: no."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was terminated due to futility.\" Results posted on ClinicalTrials.gov: no."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -51,8 +51,8 @@
     "record_id": "NCT02532101",
     "url": "https://clinicaltrials.gov/study/NCT02532101",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-06",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.3: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Study was terminated due to futility.",
@@ -79,7 +79,7 @@
   "dates": {
     "added": "2026-12-04",
     "result": "2016-12",
-    "updated": "2026-12-06"
+    "updated": "2026-12-11"
   },
-  "content_hash": "sha256:5594e7010f42a664d096505b2be9b765b8e315902b01db0a8fa1bb416636bec3"
+  "content_hash": "sha256:dfbf0c8cec42084d1741bb064de6cf89b22c7bfd9522afb6a0f188f9254ff255"
 }

@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000005627",
   "url": "https://deepfind.com/r/DF000000005627",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 1 trial, \"LBH589 and Gemcitabine in the Treatment of Solid Tumors\" (17 enrolled), measuring only safety, was terminated; reason given: \"Study terminated due to LBH589 toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
@@ -18,7 +18,7 @@
     "preregistered": true
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study terminated due to LBH589 toxicity.\". Results posted on ClinicalTrials.gov: no."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study terminated due to LBH589 toxicity.\" Results posted on ClinicalTrials.gov: no."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -51,8 +51,8 @@
     "record_id": "NCT00550199",
     "url": "https://clinicaltrials.gov/study/NCT00550199",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.3: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Study terminated due to LBH589 toxicity.",
@@ -78,7 +78,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2010-02"
+    "result": "2010-02",
+    "updated": "2026-12-11"
   },
-  "content_hash": "sha256:1806ddc2f30b0554a482b786c352777263e061262999e851df07dcd299fd3a82"
+  "content_hash": "sha256:e893fd575a3aac3fbcf8469fd714db0c30f7624ecbc99e60f669e9021238d751"
 }

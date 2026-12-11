@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000017752",
   "url": "https://deepfind.com/r/DF000000017752",
-  "version": 2,
+  "version": 3,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "An early phase 1 trial, \"Intranasal Ketamine for Pediatric Procedural Sedation: a Feasibility Study\" (10 enrolled), measuring Successful procedural sedation, was terminated; reason given: \"Initial results did not show benefit\", read by a classifier as lack of efficacy or futility (registry entry).",
@@ -18,7 +18,7 @@
     "preregistered": true
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Initial results did not show benefit.\". Results posted on ClinicalTrials.gov: no."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Initial results did not show benefit.\" Results posted on ClinicalTrials.gov: no."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -52,8 +52,8 @@
     "record_id": "NCT03067974",
     "url": "https://clinicaltrials.gov/study/NCT03067974",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-06",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.3: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Initial results did not show benefit.",
@@ -80,7 +80,7 @@
   "dates": {
     "added": "2026-12-04",
     "result": "2019-01-22",
-    "updated": "2026-12-06"
+    "updated": "2026-12-11"
   },
-  "content_hash": "sha256:1849983a010346828563c8ed76b05d85169bdd6d2691ec4926f11210664d0cb5"
+  "content_hash": "sha256:f793877a8d769c315fa3de27be45958a3e6a54d6ee48697f6631a88e25c27d25"
 }

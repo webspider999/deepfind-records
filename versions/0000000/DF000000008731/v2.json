@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000008731",
+  "url": "https://deepfind.com/r/DF000000008731",
+  "version": 2,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Sunitinib to Treat Recurrent Brain Cancer\", measuring 6-month Progression-free Survival, was terminated; reason given: \"The study was terminated based on results of an interim analysis for futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Sunitinib to Treat Recurrent Brain Cancer\", Sutent (sunitinib) meets this trial's primary outcome: 6-month Progression-free Survival.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Glioblastoma Multiforme; Malignant Gliomas; Anaplastic Gliomas",
+    "sample_size": 87,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: Sutent (sunitinib) (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was terminated based on results of an interim analysis for futility.\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"6-month Progression-free Survival.\"; median; Months): Bevacizumab Resistant Patients (n=31): 0.92; Bevacizumab Naive Patients (n=32): 1.08."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Glioblastoma Multiforme",
+    "Malignant Gliomas",
+    "Anaplastic Gliomas",
+    "Sutent (sunitinib)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Glioblastoma",
+      "id": "MeSH:D005909"
+    },
+    {
+      "type": "condition",
+      "name": "Glioma",
+      "id": "MeSH:D005910"
+    },
+    {
+      "type": "condition",
+      "name": "Brain Neoplasms",
+      "id": "MeSH:D001932"
+    },
+    {
+      "type": "drug",
+      "name": "Sutent (sunitinib)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00923117"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00923117",
+    "url": "https://clinicaltrials.gov/study/NCT00923117",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was terminated based on results of an interim analysis for futility.",
+      "briefTitle": "Sunitinib to Treat Recurrent Brain Cancer",
+      "officialTitle": "A Phase II Trial of Sunitinib in the Treatment of Recurrent Malignant Gliomas",
+      "briefSummary": "Background:\n\nOne way tumors are able to grow is by forming new blood vessels that supply them with nutrients and oxygen.\n\nSunitinib blocks certain proteins on the surface of tumor and blood vessel cells that are involved with the formation of new blood vessels.\n\nBlocking these proteins may prevent the tumor cells or blood vessels from continuing to grow.\n\nObjectives:\n\nTo determine whether sunitinib can cause tumors to shrink or stabilize in patients with recurrent brain cancer.\n\nEligibility:\n\nPatients 18 years of age or older with brain cancer whose disease has worsened after standard treatment with surgery, radiation.\n\nDesign:\n\nPatients take a sunitinib pill once a day in 4-week treatment cycles. Treatment may continue as long as the tumor remains stable or decreases in size and the side effects of treatment are tolerated.\n\nRoutine blood tests are done every 2 weeks during the first 8 weeks of treatment and then every 4 weeks after that.\n\nMagnetic resonance imaging (MRI) scans are done before starting treatment (at baseline) and at the end of every 4-week cycle to monitor tumor growth.\n\nPositron emission tomography (PET) scans are done at baseline and at the end of the first cycle.\n\nNeurological and physical examinations are done at baseline, at week 2 of treatment and at the end of every treatment cycle.\n\nHealth-related quality of life is assessed every 4 weeks.\n\nPregnancy tests, electrocardiograms and echocardiograms are repeated as needed.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 87,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2015-09-30"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2012-06",
+    "updated": "2026-12-06"
+  },
+  "content_hash": "sha256:f2dc2da9b49b6af2e20eba86003eab03097002e6112598564f2fbf64d1706ee1"
+}

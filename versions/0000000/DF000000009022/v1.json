@@ -1,0 +1,81 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000009022",
+  "url": "https://deepfind.com/r/DF000000009022",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"AZD5985 Single Ascending Dose Study\", measuring only safety, was terminated; reason given: \"Terminated (halted prematurely) due to tolerability issues\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"AZD5985 Single Ascending Dose Study\", AZD5985 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Healthy (planned enrolment 72, an estimate; not the number actually enrolled)"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; randomised; parallel groups; triple-blind; primary purpose: basic science. Interventions: AZD5985 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Terminated (halted prematurely) due to tolerability issues.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Healthy",
+    "AZD5985"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "AZD5985",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00967356"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00967356",
+    "url": "https://clinicaltrials.gov/study/NCT00967356",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Terminated (halted prematurely) due to tolerability issues.",
+      "briefTitle": "AZD5985 Single Ascending Dose Study",
+      "officialTitle": "A Phase I, Single Centre, Double-blind, Randomised, Placebo-controlled, Parallel-group Study to Assess the Safety, Tolerability and Pharmacokinetics of Single Ascending Oral Doses of AZD5985 in Healthy Male Subjects",
+      "briefSummary": "The aims of this study are to assess the safety, tolerability and pharmacokinetics of single ascending oral doses of AZD5985 in healthy male subjects.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 72,
+        "type": "ESTIMATED"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2009-11-13"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04"
+  },
+  "content_hash": "sha256:1fe13c2f0fffde788939017c11e0fb8d2af423b871738588f466f330c1c4606f"
+}

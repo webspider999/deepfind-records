@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000003978",
   "url": "https://deepfind.com/r/DF000000003978",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 2 trial, \"Study Evaluating PPM-204 In Subjects With Type 2 Diabetes\", measuring Fasting Plasma Glucose, was terminated; reason given: \"Study terminated as a result of interim analysis not meeting predetermined criteria\", read by a classifier as lack of efficacy or futility (registry entry).",
@@ -16,7 +16,7 @@
     "preregistered": null
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study terminated as a result of interim analysis not meeting predetermined criteria.\". Results posted on ClinicalTrials.gov: no."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study terminated as a result of interim analysis not meeting predetermined criteria.\" Results posted on ClinicalTrials.gov: no."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -59,8 +59,8 @@
     "record_id": "NCT00425919",
     "url": "https://clinicaltrials.gov/study/NCT00425919",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.3: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Study terminated as a result of interim analysis not meeting predetermined criteria.",
@@ -85,7 +85,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2007-10"
+    "result": "2007-10",
+    "updated": "2026-12-11"
   },
-  "content_hash": "sha256:cb6dadb14deb96830e20dca6080c1f3e216747644c5758528c14a78c309333bc"
+  "content_hash": "sha256:7158dabf762dd90f44d3969ab20c28e162a0fb64b4be5c0f646617d70983c042"
 }

@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000005530",
   "url": "https://deepfind.com/r/DF000000005530",
-  "version": 2,
+  "version": 3,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 3 trial, \"Study of Citicoline for the Treatment of Traumatic Brain Injury (COBRIT)\" (1,213 enrolled), measuring Functional and Cognitive Outcome, was terminated; reason given: \"Trial stopped due to futility\", read by a classifier as lack of efficacy or futility (registry entry).",
@@ -18,7 +18,7 @@
     "preregistered": false
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Trial stopped due to futility.\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Functional and Cognitive Outcome\"; number; percentage of participants; 9 rows): Control (n=509): \"Glasgow Outcome Scale - Extended\" 35.56, \"California Verbal Learning Test\" 60.48, \"Processing Speed Index\" 53.28, \"Trail Making A\" 61.96, \"Trail Making B\" 71.05, \"Digit Span\" 84.02, \"Stroop Task 1\" 67.95, \"Stroop Task 2\" 66.59, \"Controlled Oral Word Association Test\" 42.68; Treatment (n=508): \"Glasgow Outcome Scale - Extended\" 35.43, \"California Verbal Learning Test\" 57.71, \"Processing Speed Index\" 52.68, \"Trail Making A\" 64.96, \"Trail Making B\" 74.44, \"Digit Span\" 86.50, \"Stroop Task 1\" 65.31, \"Stroop Task 2\" 68.29, \"Controlled Oral Word Association Test\" 37.32."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Trial stopped due to futility.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Functional and Cognitive Outcome\"; number; percentage of participants; 9 rows): Control (n=509): \"Glasgow Outcome Scale - Extended\" 35.56, \"California Verbal Learning Test\" 60.48, \"Processing Speed Index\" 53.28, \"Trail Making A\" 61.96, \"Trail Making B\" 71.05, \"Digit Span\" 84.02, \"Stroop Task 1\" 67.95, \"Stroop Task 2\" 66.59, \"Controlled Oral Word Association Test\" 42.68; Treatment (n=508): \"Glasgow Outcome Scale - Extended\" 35.43, \"California Verbal Learning Test\" 57.71, \"Processing Speed Index\" 52.68, \"Trail Making A\" 64.96, \"Trail Making B\" 74.44, \"Digit Span\" 86.50, \"Stroop Task 1\" 65.31, \"Stroop Task 2\" 68.29, \"Controlled Oral Word Association Test\" 37.32."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -56,8 +56,8 @@
     "record_id": "NCT00545662",
     "url": "https://clinicaltrials.gov/study/NCT00545662",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-06",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.3: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Trial stopped due to futility.",
@@ -84,7 +84,7 @@
   "dates": {
     "added": "2026-12-04",
     "result": "2011-05",
-    "updated": "2026-12-06"
+    "updated": "2026-12-11"
   },
-  "content_hash": "sha256:18d151feba55ada7ca9b6561c2976d56e15184e1448e039ef070519a76fc9628"
+  "content_hash": "sha256:89cb1a1043187f3b90480a71db8d3470a7acdd1fbe124229e3b2e21e849df7fa"
 }

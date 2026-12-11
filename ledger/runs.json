@@ -46,6 +46,18 @@
         "unclear": 1077,
         "no": 27494
       }
+    },
+    {
+      "run": "48802610515",
+      "mapper": "DeepFind ClinicalTrials.gov mapper 0.13.3",
+      "source": "ClinicalTrials.gov",
+      "trials_read": 52046,
+      "records": 30364,
+      "counts_against_claim": {
+        "yes": 1759,
+        "unclear": 1081,
+        "no": 27524
+      }
     }
   ]
 }

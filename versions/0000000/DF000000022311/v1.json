@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000022311",
+  "url": "https://deepfind.com/r/DF000000022311",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Study of HA121-28 Tablets in Advanced Biliary Tract Cancer\" (31 enrolled), measuring progression-free survival, was terminated; reason given: \"The primary endpoint did not meet expectation\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Study of HA121-28 Tablets in Advanced Biliary Tract Cancer\", HA121-28 tablets meets this trial's primary outcome: progression-free survival.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Biliary Tract Cancer",
+    "sample_size": 31,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: HA121-28 tablets (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The primary endpoint did not meet expectation.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Biliary Tract Cancer",
+    "HA121-28 tablets"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Biliary Tract Neoplasms",
+      "id": "MeSH:D001661"
+    },
+    {
+      "type": "drug",
+      "name": "HA121-28 tablets",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04784520"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04784520",
+    "url": "https://clinicaltrials.gov/study/NCT04784520",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The primary endpoint did not meet expectation.",
+      "briefTitle": "A Study of HA121-28 Tablets in Advanced Biliary Tract Cancer",
+      "officialTitle": "A Multicentre, Open-label, Single-arm Phase II Study of HA121-28 Tablets in Advanced Biliary Tract Cancer (BTC)",
+      "briefSummary": "This study is a multicenter, open-label, single-arm phase II study to evaluate efficacy, safety, and pharmacokinetics characteristics of HA121-28 tablets in advanced biliary tract cancer (BTC). A total of approximately 30 subjects with advanced BTC will be enrolled. The subjects will undergo a 3 weeks-on and 1week-off treatment scheme with HA121-28 tablets 600 mg orally once daily in the 28-day cycle until disease progression or intolerable toxic reaction, whichever occurs first.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 31,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2023-02-06"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2022-12-28"
+  },
+  "content_hash": "sha256:0b0cc4a709bfb0d3365887b0a67ecafa83ec69bda53d8c35843a8ce966344d94"
+}

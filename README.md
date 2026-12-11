@@ -41,7 +41,7 @@ registry holds no numbers for, and 2 claims that say how their treatments were g
 every count here the file's own), the file is an approved document, and an ID leaves a class only with a new version of
 its record or a withdrawal with its reason (`tools/check_history.py`).
 
-A known limit of the first corrections (Web, 6 Dec 2026): in 28 of the 66 version 2s (DF000000001456, 001553, 001650, 001844, 002135, 002232, 004948, 005045, 005530, 006791, 007276, 008246, 008440, 008634, 010962, 012708, 013096, 014357, 015521, 016297, 016782, 017461, 017655, 017752, 018140, 021632, 021826 and 023281) the first line also changed "which an automatic classifier reads as" to "read by a classifier as", and the published reason for the version does not say so. Both wordings say the same: a classifier, not a person, read the stop reason. The ledger's reasons are never edited; the next version of each of these records says it in its reason.
+A known limit of the first corrections (Web, 6 Dec 2026): in 28 of the 66 version 2s (DF000000001456, 001553, 001650, 001844, 002135, 002232, 004948, 005045, 005530, 006791, 007276, 008246, 008440, 008634, 010962, 012708, 013096, 014357, 015521, 016297, 016782, 017461, 017655, 017752, 018140, 021632, 021826 and 023281) the first line also changed "which an automatic classifier reads as" to "read by a classifier as", and the published reason for the version does not say so. Both wordings say the same: a classifier, not a person, read the stop reason. The ledger's reasons are never edited; the next version of each of these records says it in its reason (DF000000005530, 015521 and 017752 say it in their version 3, 11 Dec 2026).
 
 ## What an ID promises
 

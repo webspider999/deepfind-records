@@ -1,0 +1,86 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000017752",
+  "url": "https://deepfind.com/r/DF000000017752",
+  "version": 2,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "An early phase 1 trial, \"Intranasal Ketamine for Pediatric Procedural Sedation: a Feasibility Study\" (10 enrolled), measuring Successful procedural sedation, was terminated; reason given: \"Initial results did not show benefit\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Intranasal Ketamine for Pediatric Procedural Sedation: a Feasibility Study\", Ketamine Hcl 100Mg/Ml Inj meets this trial's primary outcome: Successful procedural sedation.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Failed Moderate Sedation During Procedure; Ketamine Adverse Reaction",
+    "sample_size": 10,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Early phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Ketamine Hcl 100Mg/Ml Inj (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Initial results did not show benefit.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Failed Moderate Sedation During Procedure",
+    "Ketamine Adverse Reaction",
+    "Ketamine Hcl 100Mg/Ml Inj"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Ketamine Hcl 100Mg/Ml Inj",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03067974"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03067974",
+    "url": "https://clinicaltrials.gov/study/NCT03067974",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Initial results did not show benefit.",
+      "briefTitle": "Intranasal Ketamine for Pediatric Procedural Sedation: a Feasibility Study",
+      "officialTitle": "Intranasal Ketamine for Pediatric Procedural Sedation: a Feasibility Study",
+      "briefSummary": "The purpose of this study is to evaluate the feasibility of intranasal ketamine for adequate sedation of children undergoing minor procedures in the Emergency Department. An intranasal dose of 10mg/kg will be used in patients requiring procedural sedation. The investigators hypothesize that this dose of intranasal ketamine will be able to provide adequate sedation and analgesia for the physician to successfully complete the planned diagnostic or therapeutic intervention (Pediatr Emer Care 2012;28: 767-70). The primary endpoint will be successful sedation, as defined by the ability to complete the planned procedure without rescue medication, which includes re-dosing of the same medication.",
+      "phases": [
+        "EARLY_PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 10,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2019-01-28"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2019-01-22",
+    "updated": "2026-12-06"
+  },
+  "content_hash": "sha256:1849983a010346828563c8ed76b05d85169bdd6d2691ec4926f11210664d0cb5"
+}

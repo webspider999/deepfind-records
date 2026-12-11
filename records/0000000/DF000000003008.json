@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000003008",
   "url": "https://deepfind.com/r/DF000000003008",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 3 trial, \"Satavaptan for the Prevention of Ascites Recurrence in Patients With Ascites Due to Cirrhosis of the Liver\" (241 enrolled), was terminated; reason given: \"Study was terminated due to safety reason\", which an automatic classifier reads as safety or side effects (registry entry).",
@@ -18,7 +18,7 @@
     "preregistered": null
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was terminated due to safety reason.\". Results posted on ClinicalTrials.gov: no."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was terminated due to safety reason.\" Results posted on ClinicalTrials.gov: no."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -62,8 +62,8 @@
     "record_id": "NCT00366795",
     "url": "https://clinicaltrials.gov/study/NCT00366795",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.3: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Study was terminated due to safety reason.",
@@ -89,7 +89,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2008-12"
+    "result": "2008-12",
+    "updated": "2026-12-11"
   },
-  "content_hash": "sha256:21957046557a67118f3816cff0d3aee44eb47d0f2c606d15ec8c3846f52f552c"
+  "content_hash": "sha256:4356697257b313804d74493748a1d4d07f82659c465f5f57cb1c3de73f6e733e"
 }

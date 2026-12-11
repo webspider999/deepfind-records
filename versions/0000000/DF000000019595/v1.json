@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000019595",
+  "url": "https://deepfind.com/r/DF000000019595",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"A Phase1 Study of VIB9600\" (24 enrolled), measuring only safety, was terminated; reason given: \"Study terminated due to tolerability issues\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Phase1 Study of VIB9600\", VIB9600 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Safety Issues",
+    "sample_size": 24,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; randomised; sequential; triple-blind; primary purpose: basic science. Interventions: VIB9600 (biological); Placebos (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study terminated due to tolerability issues.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Safety Issues",
+    "VIB9600"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "VIB9600",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03621605"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03621605",
+    "url": "https://clinicaltrials.gov/study/NCT03621605",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study terminated due to tolerability issues.",
+      "briefTitle": "A Phase1 Study of VIB9600",
+      "officialTitle": "A Phase 1 Randomized, Blinded, Placebo-controlled Study to Evaluate the Safety and Tolerability of Single and Multiple Ascending Doses of VIB9600 by Intravenous Infusion or Subcutaneous Injection in Healthy Subjects",
+      "briefSummary": "Overall design: Single-center, randomized, blinded, placebo-controlled single- and multiple-ascending dose study in healthy adult subjects.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2024-12-13"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2019-04-08"
+  },
+  "content_hash": "sha256:bfee9d1b115cb2c8d04e45a168f7e6100236aa932d8fb772190a7006153e1eeb"
+}

@@ -1,0 +1,115 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000010865",
+  "url": "https://deepfind.com/r/DF000000010865",
+  "version": 2,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1/2 trial, \"Use of IL-15 After Chemotherapy and Lymphocyte Transfer in Metastatic Melanoma\" (3 enrolled), measuring only safety, was terminated; reason given: \"Closed this protocol due to autoimmune toxicity\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Use of IL-15 After Chemotherapy and Lymphocyte Transfer in Metastatic Melanoma\", the combination of IL-15, Cyclophosphamide, Fludarabine and Tumor Infiltrating Lymphocytes can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Metastatic Melanoma; Skin Cancer",
+    "sample_size": 3,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1/2 interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: Cyclophosphamide (drug); Fludarabine (drug); Tumor Infiltrating Lymphocytes (biological); IL-15 (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Closed this protocol due to autoimmune toxicity.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome about safety (\"Phase 1: Maximum Tolerated Dose (MTD) of Intravenous Recombinant IL-15 as a Daily Intravenous Bolus for 10 Consecutive…\"; number; mcg/kg/day): IL-15 Following Young TIL (0.25 mcg) (n=1): not estimable (NA in the registry); IL-15 Following Young TIL (0.50 mcg) (n=2): not estimable (NA in the registry)."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Metastatic Melanoma",
+    "Skin Cancer",
+    "IL-15",
+    "Cyclophosphamide",
+    "Fludarabine",
+    "Tumor Infiltrating Lymphocytes"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Melanoma",
+      "id": "MeSH:D008545"
+    },
+    {
+      "type": "condition",
+      "name": "Skin Neoplasms",
+      "id": "MeSH:D012878"
+    },
+    {
+      "type": "drug",
+      "name": "Cyclophosphamide",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Fludarabine",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Tumor Infiltrating Lymphocytes",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "IL-15",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01369888"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01369888",
+    "url": "https://clinicaltrials.gov/study/NCT01369888",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-06",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Closed this protocol due to autoimmune toxicity.",
+      "briefTitle": "Use of IL-15 After Chemotherapy and Lymphocyte Transfer in Metastatic Melanoma",
+      "officialTitle": "A Phase I/II Study of IL-15 Administration Following a Non-Myeloablative Lymphocyte Depleting Chemotherapy Regimen and Autologous Lymphocyte Transfer in Metastatic Melanoma",
+      "briefSummary": "Background:\n\n- Researchers have developed an experimental cancer treatment called cell therapy. White blood cells called lymphocytes are taken from a tumor, grown in large numbers in the lab, and then given back to the patient. Interleukin-15, given to the patient after the cells (now called Young tumor-infiltrating lymphocytes of Young TIL cells) are replaced, helps the cells to grow and boosts the immune system. This process changes your normal cells into cells that are able to recognize your tumor has been studied in the lab. These cells can destroy tumor cells in the test tube, but scientists want to see if they work inside the body.\n\nObjectives:\n\n-To test the effectiveness of lymphocytes drawn from tumor cells combined with interleukin-15 in treating metastatic melanoma.\n\nEligibility:\n\n* Patients must be 18 - 66 years of age and have a diagnosis of metastatic melanoma.\n* They will have heart and lung function tests, lab tests, and imaging procedures.\n* Patients may not have conditions such as active systemic infections, blood clotting disorders, or other active major medical illnesses.\n* Patients may not be pregnant or nursing.",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2015-01-27"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2014-05",
+    "updated": "2026-12-06"
+  },
+  "content_hash": "sha256:4b2d98a6fca294a0dff721fd985d0fcd69f840a939a83b43c5f2f5aa9eb0e697"
+}

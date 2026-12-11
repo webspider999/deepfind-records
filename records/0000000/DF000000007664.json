@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000007664",
   "url": "https://deepfind.com/r/DF000000007664",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 3 trial, \"Efficacy and Safety Study of TAK-559 in Treating Subjects With Type 2 Diabetes Mellitus\", measuring Change from baseline in glycosylated hemoglobin, was terminated; reason given: \"Hepatic safety signal identified\", read by a classifier as safety or side effects (registry entry).",
@@ -18,7 +18,7 @@
     "preregistered": false
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Hepatic safety signal identified.\". Results posted on ClinicalTrials.gov: no."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Hepatic safety signal identified.\" Results posted on ClinicalTrials.gov: no."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -76,8 +76,8 @@
     "record_id": "NCT00762684",
     "url": "https://clinicaltrials.gov/study/NCT00762684",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.3: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Hepatic safety signal identified.",
@@ -103,7 +103,8 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2004-12"
+    "result": "2004-12",
+    "updated": "2026-12-11"
   },
-  "content_hash": "sha256:f5f4a90a44881f4d45b8f9052e8e9046ad2412f7ced6f7023dcb842dda73fa26"
+  "content_hash": "sha256:3a48fb846249d4b8d066926a5c0f68cfa508c14fcd13a973d3072e5ea575586e"
 }

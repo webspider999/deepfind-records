@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000009022",
   "url": "https://deepfind.com/r/DF000000009022",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 1 trial, \"AZD5985 Single Ascending Dose Study\", measuring only safety, was terminated; reason given: \"Terminated (halted prematurely) due to tolerability issues\", which an automatic classifier reads as safety or side effects (registry entry).",
@@ -16,7 +16,7 @@
     "preregistered": null
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Terminated (halted prematurely) due to tolerability issues.\". Results posted on ClinicalTrials.gov: no."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Terminated (halted prematurely) due to tolerability issues.\" Results posted on ClinicalTrials.gov: no."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -49,8 +49,8 @@
     "record_id": "NCT00967356",
     "url": "https://clinicaltrials.gov/study/NCT00967356",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.3: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Terminated (halted prematurely) due to tolerability issues.",
@@ -75,7 +75,8 @@
   },
   "performed_by": "humans",
   "dates": {
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "updated": "2026-12-11"
   },
-  "content_hash": "sha256:1fe13c2f0fffde788939017c11e0fb8d2af423b871738588f466f330c1c4606f"
+  "content_hash": "sha256:665195456eead7fd26248583971283f74932524404beb9f4b0a097c54086f35d"
 }

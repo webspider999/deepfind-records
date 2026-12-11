@@ -2,7 +2,7 @@
   "format_version": "0.1",
   "id": "DF000000021341",
   "url": "https://deepfind.com/r/DF000000021341",
-  "version": 2,
+  "version": 3,
   "status": "active",
   "record_licence": "CC-BY-4.0",
   "summary": "A phase 2 trial, \"A Study of LY3127804 in Participants With COVID-19\" (95 enrolled), measuring Ventilator Free Days, was terminated; reason given: \"Trial terminated for futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
@@ -18,7 +18,7 @@
     "preregistered": true
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Trial terminated for futility.\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Ventilator Free Days\"; median; days): LY3127804 (n=47): 28; Placebo (n=48): 28."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Trial terminated for futility.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Ventilator Free Days\"; median; days): LY3127804 (n=47): 28; Placebo (n=48): 28."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
@@ -72,8 +72,8 @@
     "record_id": "NCT04342897",
     "url": "https://clinicaltrials.gov/study/NCT04342897",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-06",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.3: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Trial terminated for futility.",
@@ -100,7 +100,7 @@
   "dates": {
     "added": "2026-12-04",
     "result": "2020-10-12",
-    "updated": "2026-12-06"
+    "updated": "2026-12-11"
   },
-  "content_hash": "sha256:5f7d42148b2f8e58bfce2d397301a67d771a19455c954b4f367716c3376120ce"
+  "content_hash": "sha256:1950b4ed813346dd3708ac45f2d15537eef3d20b5220a956a0cd8b79da2b97f9"
 }

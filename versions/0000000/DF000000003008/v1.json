@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000003008",
+  "url": "https://deepfind.com/r/DF000000003008",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Satavaptan for the Prevention of Ascites Recurrence in Patients With Ascites Due to Cirrhosis of the Liver\" (241 enrolled), was terminated; reason given: \"Study was terminated due to safety reason\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Satavaptan for the Prevention of Ascites Recurrence in Patients With Ascites Due to Cirrhosis of the Liver\", Satavaptan can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Ascites; Liver Cirrhosis",
+    "sample_size": 241,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Satavaptan (drug); placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was terminated due to safety reason.\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Ascites",
+    "Liver Cirrhosis",
+    "Satavaptan"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Ascites",
+      "id": "MeSH:D001201"
+    },
+    {
+      "type": "condition",
+      "name": "Liver Cirrhosis",
+      "id": "MeSH:D008103"
+    },
+    {
+      "type": "drug",
+      "name": "Satavaptan",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00366795"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00366795",
+    "url": "https://clinicaltrials.gov/study/NCT00366795",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study was terminated due to safety reason.",
+      "briefTitle": "Satavaptan for the Prevention of Ascites Recurrence in Patients With Ascites Due to Cirrhosis of the Liver",
+      "officialTitle": "Satavaptan in the Prevention of Ascites Recurrence: a Double-blind, Randomised, Parallel-group Comparison of Satavaptan at 5 to 10 mg Daily Versus Placebo in the Absence of Diuretics in Patients With Recurrent Ascites Due to Cirrhosis of the Liver.",
+      "briefSummary": "Primary:\n\nTo evaluate the efficacy of satavaptan in the absence of concomitant diuretic drugs in reducing the recurrence of ascites.\n\nSecondary:\n\nTo evaluate the tolerability and safety of satavaptan in the absence of concomitant diuretic drugs over a 52-week treatment period in patients with cirrhosis of the liver and recurrent ascites.\n\nThe one-year double blind placebo controlled period is extended up to 2 years in a long term safety study (PASCCAL-2).",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 241,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2016-05-18"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2008-12"
+  },
+  "content_hash": "sha256:21957046557a67118f3816cff0d3aee44eb47d0f2c606d15ec8c3846f52f552c"
+}
