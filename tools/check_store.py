@@ -300,7 +300,7 @@ def main():
     if not said or (int(said.group(1)), int(said.group(2))) != (len(listed), len(issued_ids)):
         errors.append("README.md: its count of records with a known problem is not known-problems.json's")
     answer_ids = {i for c in kp["classes"].values() if c.get("answer_if_confirmed") for i in c["ids"]}
-    said = re.search(r"For ([\d,]+) of them the answer may be", readme)
+    said = re.search(r"For ([\d,]+) of them the answer (?:is or )?may be", readme)
     if answer_ids and (not said or int(said.group(1).replace(",", "")) != len(answer_ids)):
         errors.append("README.md: its count of records whose answer may be wrong is not known-problems.json's")
     agents = open(os.path.join(ROOT, "AGENTS.md"), encoding="utf-8").read()
@@ -315,7 +315,7 @@ def main():
             or "Attribution 4.0 International" not in open(os.path.join(ROOT, "LICENSE"), encoding="utf-8").read():
         errors.append("the records' licence is not CC BY 4.0 in every place it is named (records, LICENSE, AGENTS.md, "
                       "CITATION.cff, .zenodo.json)")
-    said = re.search(r"for ([\d,]+) the answer may be", re.sub(r"\s+", " ", agents))
+    said = re.search(r"for ([\d,]+) the answer (?:is or )?may be", re.sub(r"\s+", " ", agents))
     if answer_ids and (not said or int(said.group(1).replace(",", "")) != len(answer_ids)):
         errors.append("AGENTS.md: its count of records whose answer may be wrong is not known-problems.json's")
     for name, c in kp["classes"].items():

@@ -170,7 +170,7 @@ DAMAGES = [
      "not the approved text"),
     # the seventh blind read's damages (A-91, 6 Dec 2026), each of which passed the store's checks then
     ("T21", "the README's count of answers that may be wrong changed and approved", lambda d: (
-        edit(d / "README.md", r"For \d+ of them the answer may be", "For 15 of them the answer may be", True), approve(d)),
+        edit(d / "README.md", r"For \d+ of them the answer (is or )?may be", "For 15 of them the answer may be", True), approve(d)),
      "count of records whose answer may be wrong"),
     ("T22", "a class's found_by made something the file does not define, approved", lambda d: (
         edit(d / "known-problems.json", '"found_by": "scan, to be read"', '"found_by": "checked by two clinicians"'),
@@ -186,7 +186,7 @@ DAMAGES = [
                    json.loads((d / "known-problems.json").read_text())["classes"]["efficacy_claim_on_a_safety_only_trial"]["ids"][0]),
         approve(d)), "neither a new version"),
     ("T27", "AGENTS' count of answers that may be wrong changed and approved", lambda d: (
-        edit(d / "AGENTS.md", r"for \d+ the answer may be", "for 40 the answer may be", True), approve(d)),
+        edit(d / "AGENTS.md", r"for \d+ the answer (is or )?may be", "for 40 the answer may be", True), approve(d)),
      "AGENTS.md: its count"),
     # the eighth blind read's damages (A-92, 6 Dec 2026), each of which passed the store's checks then
     ("T29", "a withdrawal dated in the future, approved", lambda d: (
