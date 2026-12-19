@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000036764",
+  "url": "https://deepfind.com/r/DF000000036764",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Glucagon Infusion in T1D Patients With Recurrent Severe Hypoglycemia: Effects on Counter-Regulatory Responses\", measuring Plasma Epinephrine, was terminated; reason given: \"Primary endpoint was not met\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Glucagon Infusion in T1D Patients With Recurrent Severe Hypoglycemia: Effects on Counter-Regulatory Responses\", Glucagon meets this trial's primary outcome: Plasma Epinephrine.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Hypoglycemia Unawareness; Diabetes Mellitus, Type 1",
+    "sample_size": 49,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Glucagon (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Primary endpoint was not met\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Plasma Epinephrine\"; mean; Pg/mL): CSGI High Infusion Rate (n=14): 100.0; CSGI Low Infusion Rate (n=17): 144.4; Placebo High Infusion Rate (n=14): 167.3."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Hypoglycemia Unawareness",
+    "Diabetes Mellitus, Type 1",
+    "Glucagon"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Type 1",
+      "id": "MeSH:D003922"
+    },
+    {
+      "type": "drug",
+      "name": "Glucagon",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03490942"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03490942",
+    "url": "https://clinicaltrials.gov/study/NCT03490942",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Primary endpoint was not met",
+      "briefTitle": "Glucagon Infusion in T1D Patients With Recurrent Severe Hypoglycemia: Effects on Counter-Regulatory Responses",
+      "officialTitle": "Fixed Rate Continuous Subcutaneous Glucagon Infusion (CSGI) vs Placebo in Type 1 Diabetes Mellitus Patients With Recurrent Severe Hypoglycemia: Effects on Counter-Regulatory Responses to Insulin-Induced Hypoglycemia",
+      "briefSummary": "This is a prospective, randomized, controlled, double-blind, parallel 4-group trial with the primary analysis after 4 weeks of treatment with continuous subcutaneous glucagon infusion (CSGI) or placebo. After a 1-week qualification on continuous glucose monitoring (CGM), subjects will have their baseline hypoglycemia counter-regulatory response hormones quantified using a step-wise hypoglycemia induction procedure. Subjects meeting eligibility requirements will be randomized to 1 of 4 treatment groups, 2 glucagon, 2 placebo. Subjects will receive blinded study drug for 4 weeks, and they will be followed for an additional 26 weeks post-treatment. Subjects' counter-regulatory hormone response will be measured at baseline, the end of treatment (4 weeks), and 13 and 26 weeks after treatment ends.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 49,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-02-21"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2020-02-10"
+  },
+  "content_hash": "sha256:b215328894595051cc45755e750b1828e6a3bbc470f5d7aab9d66d2f4e58a82d"
+}

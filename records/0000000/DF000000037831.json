@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000037831",
+  "url": "https://deepfind.com/r/DF000000037831",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"T-DM1 and Osimertinib Combination Treatment to Target HER2 Bypass Track Resistance in EGFR Mutation Positive NSCLC\" (28 enrolled), was terminated; reason given: \"insufficient effectiveness\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"T-DM1 and Osimertinib Combination Treatment to Target HER2 Bypass Track Resistance in EGFR Mutation Positive NSCLC\", the combination of Osimertinib and Trastuzumab emtansine meets this trial's primary outcome: Objective response rate according to RECIST v1.1 after 3 months of treatment (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Carcinoma, Non-Small-Cell Lung",
+    "sample_size": 28,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Trastuzumab emtansine (drug); Osimertinib (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"insufficient effectiveness\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Carcinoma, Non-Small-Cell Lung",
+    "Osimertinib",
+    "Trastuzumab emtansine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Carcinoma, Non-Small-Cell Lung",
+      "id": "MeSH:D002289"
+    },
+    {
+      "type": "drug",
+      "name": "Trastuzumab emtansine",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Osimertinib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03784599"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03784599",
+    "url": "https://clinicaltrials.gov/study/NCT03784599",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "insufficient effectiveness",
+      "briefTitle": "T-DM1 and Osimertinib Combination Treatment to Target HER2 Bypass Track Resistance in EGFR Mutation Positive NSCLC",
+      "officialTitle": "Trastuzumab-emtansine and Osimertinib Combination Treatment to Target HER2 Bypass Track Resistance in EGFR Mutation Positive NSCLC",
+      "briefSummary": "This is a single arm open-label multi-center phase II study, investigating disease control rate after 3 months of treatment with trastuzumab-emtansine/osimertinib combination therapy in patients with advanced EGFR mutation positive non-small cell lung cancer (NSCLC) with HER2 bypass track resistance.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 28,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2022-11-10"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2021-05-17"
+  },
+  "content_hash": "sha256:f30e30cc3365eb3bc1d25c7c2713ef5f5009ae8ac591b30d1f1835c9284cc7c9"
+}

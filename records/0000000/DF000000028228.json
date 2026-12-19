@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000028228",
+  "url": "https://deepfind.com/r/DF000000028228",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"A Study of Mifepristone vs. Placebo in the Treatment of Patients With Major Depression With Psychotic Features\" (292 enrolled), was terminated; reason given: \"…study as it had missed its primary endpoint\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Study of Mifepristone vs. Placebo in the Treatment of Patients With Major Depression With Psychotic Features\", mifepristone meets this trial's primary outcome: Proportion of Mifepristone vs. Placebo Treated Patients With at Least a 50% Reduction From Baseline in Brief Psychiatric Rating Scale-Positive Symptom Subscale (BPRS-PSS) at Days 7 and 56.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Psychotic Depression; Severe Major Depression With Psychotic Features; Psychosis",
+    "sample_size": 292,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: mifepristone (drug); placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"DRC recommended stopping study as it had missed its primary endpoint\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Proportion of Mifepristone vs. Placebo Treated Patients With at Least a 50% Reduction From Baseline in Brief…\"; number; participants): Active (n=141): 51; Placebo (n=151): 48."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Psychotic Depression",
+    "Severe Major Depression With Psychotic Features",
+    "Psychosis",
+    "mifepristone"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Psychotic Disorders",
+      "id": "MeSH:D011618"
+    },
+    {
+      "type": "drug",
+      "name": "mifepristone",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00637494"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00637494",
+    "url": "https://clinicaltrials.gov/study/NCT00637494",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "DRC recommended stopping study as it had missed its primary endpoint",
+      "briefTitle": "A Study of Mifepristone vs. Placebo in the Treatment of Patients With Major Depression With Psychotic Features",
+      "officialTitle": "A Double-Blind, Placebo-Controlled Study of the Efficacy and Safety of Mifepristone vs. Placebo in the Treatment of Psychotic Symptoms in Patients With Major Depressive Disorder With Psychotic Features",
+      "briefSummary": "Approximately 450 patients will be randomized to receive mifepristone or placebo for 7 days followed by antidepressant. The purpose is to compare the efficacy of mifepristone followed by antidepressant versus placebo followed by antidepressant in reducing psychotic symptoms in patients with a diagnosis of psychotic depression.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 292,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-06-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2014-06"
+  },
+  "content_hash": "sha256:b071343e80e86e06206e2b09c1a357cd22790c10e3d8f6fe6f3c9750f0cfe091"
+}

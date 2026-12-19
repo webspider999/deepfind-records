@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000029198",
+  "url": "https://deepfind.com/r/DF000000029198",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Progesterone for the Treatment of Traumatic Brain Injury III\", measuring Favorable Outcome as Determined…, was terminated; reason given: \"futility: low conditional power to demonstrate benefit of progesterone\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Progesterone for the Treatment of Traumatic Brain Injury III\", Progesterone meets this trial's primary outcome: Favorable Outcome as Determined by the Glasgow Outcome Scale-Extended (GOSE).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Traumatic Brain Injury",
+    "sample_size": 882,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Progesterone (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"futility: low conditional power to demonstrate benefit of progesterone\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Favorable Outcome as Determined by the Glasgow Outcome Scale-Extended (GOSE)\"; number; participants; 3 rows): Progesterone (n=442): \"Favorable Outcome\" 213, \"Unfavorable\" 201, \"Missing Data\" 28; Placebo (n=440): \"Favorable Outcome\" 232, \"Unfavorable\" 184, \"Missing Data\" 24."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Traumatic Brain Injury",
+    "Progesterone"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Brain Injuries, Traumatic",
+      "id": "MeSH:D000070642"
+    },
+    {
+      "type": "condition",
+      "name": "Brain Injuries",
+      "id": "MeSH:D001930"
+    },
+    {
+      "type": "drug",
+      "name": "Progesterone",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00822900"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00822900",
+    "url": "https://clinicaltrials.gov/study/NCT00822900",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "futility: low conditional power to demonstrate benefit of progesterone",
+      "briefTitle": "Progesterone for the Treatment of Traumatic Brain Injury III",
+      "officialTitle": "Phase 3 Clinical Trial to Determine if Progesterone Along With Standard Medical Care for Brain Injury is More Effective at Limiting the Amount of Damage Cause by a Traumatic Brain Injury Than Standard Medical Care Alone.",
+      "briefSummary": "The ProTECT study will determine if intravenous (IV) progesterone (started within 4 hours of injury and given for a total of 96 hours), is more effective than placebo for treating victims of moderate to severe acute traumatic brain injury.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 882,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2016-01-20"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2014-07"
+  },
+  "content_hash": "sha256:819852ffd0103dc52bebc898c368b87ce8582530441fac092eb8e5385eaf983c"
+}

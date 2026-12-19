@@ -1,0 +1,119 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000036085",
+  "url": "https://deepfind.com/r/DF000000036085",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"The Efficacy and Safety of REX-001 to Treat Ischemic Ulcers in Subjects With CLI Rutherford Category 5 and DM\", was terminated; reason given: \"…Data Monitoring Committee recommendation to stop due to futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"The Efficacy and Safety of REX-001 to Treat Ischemic Ulcers in Subjects With CLI Rutherford Category 5 and DM\", REX-001 meets this trial's primary outcome: Complete healing of all ischemic ulcers on the index leg.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Peripheral Arterial Disease (PAD); Diabetes Mellitus (DM); Diabetes Mellitus, Type 1; Diabetes Mellitus, Type 2; Cardiovascular Disease; Critical Limb Ischemia (CLI)",
+    "sample_size": 49,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: REX-001 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Independent Data Monitoring Committee recommendation to stop due to futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Peripheral Arterial Disease (PAD)",
+    "Diabetes Mellitus (DM)",
+    "Diabetes Mellitus, Type 1",
+    "Diabetes Mellitus, Type 2",
+    "Cardiovascular Disease",
+    "Critical Limb Ischemia (CLI)",
+    "REX-001"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Peripheral Arterial Disease",
+      "id": "MeSH:D058729"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus",
+      "id": "MeSH:D003920"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Type 1",
+      "id": "MeSH:D003922"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Type 2",
+      "id": "MeSH:D003924"
+    },
+    {
+      "type": "condition",
+      "name": "Cardiovascular Diseases",
+      "id": "MeSH:D002318"
+    },
+    {
+      "type": "condition",
+      "name": "Chronic Limb-Threatening Ischemia",
+      "id": "MeSH:D000089802"
+    },
+    {
+      "type": "drug",
+      "name": "REX-001",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03174522"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03174522",
+    "url": "https://clinicaltrials.gov/study/NCT03174522",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Independent Data Monitoring Committee recommendation to stop due to futility",
+      "briefTitle": "The Efficacy and Safety of REX-001 to Treat Ischemic Ulcers in Subjects With CLI Rutherford Category 5 and DM",
+      "officialTitle": "The Efficacy and Safety of Intra-arterial Administration of REX-001 to Treat Ischemic Ulcers in Subjects With Critical Limb Ischemia (CLI) Rutherford Category 5 and Diabetes Mellitus: A Pivotal, Placebo-controlled, Double-blind, Parallel-group, Adaptive Trial",
+      "briefSummary": "This trial is a pivotal, placebo-controlled, double-blind, parallel-group, adaptive trial conducted in subjects with DM and CLI Rutherford Category 5. Minimisation will be used to assign eligible subjects in a 2:1 ratio to receive a single intra-arterial administration of REX-001 or matching placebo into the index limb.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 49,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2023-03-16"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2023-02-13"
+  },
+  "content_hash": "sha256:650f5fdc4e0aa0c7c553161382177064b8dae4c3bcd032ab13f7877773f680c0"
+}

@@ -156,7 +156,7 @@ DAMAGES = [
                                                        sh(d, "git", "add", "-f", "tests/__pycache__/x.pyc")),
      "a compiled or cached file is tracked"),
     ("T16", "the README's known-problem count changed and approved", lambda d: (
-        edit(d / "README.md", r"(\d+) of the 240 have at least one", "45 of the 240 have at least one", True), approve(d)),
+        edit(d / "README.md", r"\d+ of the \d+ have at least one", "45 of the 999 have at least one", True), approve(d)),
      "its count of records with a known problem"),
     ("T17", "an ID dropped from one class of known-problems.json (still listed elsewhere), approved", lambda d: (
         drop_known(d, "stop_may_rest_on_another_trial", "DF000000016491"), approve(d)), "left the list"),

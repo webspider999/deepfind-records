@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000027743",
+  "url": "https://deepfind.com/r/DF000000027743",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"AMG 706 in Treating Patients With Persistent or Recurrent Ovarian Epithelial Cancer, Fallopian Tube Cancer, or Primary Peritoneal Cancer\", was terminated; reason given: \"Study was stopped for severe toxicity…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"AMG 706 in Treating Patients With Persistent or Recurrent Ovarian Epithelial Cancer, Fallopian Tube Cancer, or Primary Peritoneal Cancer\", motesanib diphosphate can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Fallopian Tube Cancer; Ovarian Cancer; Primary Peritoneal Cavity Cancer",
+    "sample_size": 23,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: motesanib diphosphate (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was stopped for severe toxicity causing concern for patients\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome, which is not the outcome the claim names (\"Number of Patients With Objective Tumor Response Rate (Complete Response [CR] or Partial Response [PR]) Using RECIST…\"; number of participants; Participants; 2 rows): AMG 706 (n=22): \"Partial response\" 1, \"Complete response\" 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Fallopian Tube Cancer",
+    "Ovarian Cancer",
+    "Primary Peritoneal Cavity Cancer",
+    "motesanib diphosphate"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Fallopian Tube Neoplasms",
+      "id": "MeSH:D005185"
+    },
+    {
+      "type": "condition",
+      "name": "Ovarian Neoplasms",
+      "id": "MeSH:D010051"
+    },
+    {
+      "type": "condition",
+      "name": "Carcinoma, Ovarian Epithelial",
+      "id": "MeSH:D000077216"
+    },
+    {
+      "type": "drug",
+      "name": "motesanib diphosphate",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00574951"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00574951",
+    "url": "https://clinicaltrials.gov/study/NCT00574951",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study was stopped for severe toxicity causing concern for patients",
+      "briefTitle": "AMG 706 in Treating Patients With Persistent or Recurrent Ovarian Epithelial Cancer, Fallopian Tube Cancer, or Primary Peritoneal Cancer",
+      "officialTitle": "A Phase II Evaluation of AMG 706 (IND # 79,697) in the Treatment of Persistent or Recurrent Epithelial Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+      "briefSummary": "RATIONALE: AMG 706 may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth and by blocking blood flow to the tumor.\n\nPURPOSE: This phase II trial is studying how well AMG 706 works in treating patients with persistent or recurrent ovarian epithelial cancer, fallopian tube cancer, or primary peritoneal cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 23,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2018-01-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19"
+  },
+  "content_hash": "sha256:9e21fcf26c2e9b1b46c4a57f41562fb59580884542785669484c8bcfe3e08fb3"
+}

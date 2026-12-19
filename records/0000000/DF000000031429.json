@@ -1,0 +1,85 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000031429",
+  "url": "https://deepfind.com/r/DF000000031429",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Effects of Recto-colic Enemas of Butyrate on the Digestive Disorders of Very Low Birth Weight Preterms <1250 Grams\", was terminated; reason given: \"The second intermediary analysis showed no significant difference…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Effects of Recto-colic Enemas of Butyrate on the Digestive Disorders of Very Low Birth Weight Preterms <1250 Grams\", Butyrate enemas meets this trial's primary outcome: Efficacy of colonic butyrate enemas in digestive maturation of preterms.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Very Low Birth Weight Preterms",
+    "sample_size": 61,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2/3 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Butyrate enemas (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The second intermediary analysis showed no significant difference between both arms\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Very Low Birth Weight Preterms",
+    "Butyrate enemas"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Butyrate enemas",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01536483"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01536483",
+    "url": "https://clinicaltrials.gov/study/NCT01536483",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The second intermediary analysis showed no significant difference between both arms",
+      "briefTitle": "Effects of Recto-colic Enemas of Butyrate on the Digestive Disorders of Very Low Birth Weight Preterms <1250 Grams",
+      "officialTitle": "Effects of Recto-colic Enemas of Butyrate on the Digestive Disorders of Very Low Birth Weight Preterms <1250 Grams. Clinical Trial Prospective, Monocentric, Randomized in Double-blinded.",
+      "briefSummary": "Clinical management of very low birth weight newborns (VLBW <1250g) consists in several challenges to adapt immature physiological systems to extrauterine life. Advances in neonatal medicine for pulmonary and/or neurological and/or cardiovascular diseases have significantly improved outcomes of these children. However, the gastro-intestinal (GI) tract remains a major cause of morbidity due to\n\n1. the immaturity of GI functions (prolonged ileus, bacterial overgrowth and translocation),\n2. the complication of GI tract immaturity: intestinal perforation and enterocolitis necrotizing)\n3. the need of a prolonged parenteral nutrition and its complications (central venous catheter infections, sepsis, electrolyte disturbances) but without generate a high proof level on this targeted population (<1250g).\n\nThe GI functions are progressively acquired during development and are largely sensitive to the environment, especially the intestinal luminal content. Indeed, probiotics and prebiotics have shown beneficial effects upon GI functions of newborns. One of the metabolite of the gut flora potentially involved is the butyrate. Butyrate is a short chain fatty acid produced in the colon by the microbiota (carbo-hydrates degradation). The colonic amount of butyrate increases gradually after birth. The beneficial effects of butyrate are related to its properties upon the epithelial barrier (anti-inflammatory, antioxidant, barrier repair) and upon the enteric nervous system (network of neurons and glial cells) that regulate GI functions and in particular colonic motility.\n\nTo date, there is no clinical consensus to manage digestive disorders of VLBW. Several clinical studies have assessed the effects of prokinetic drugs, dietary supplements (probiotics, prebiotics) but without generate a high proof level on this targeted population. In this context, a recent study of our Research Unit (INSERM-CIC Mère-Enfant 004) has shown benefit effects of oral probiotics supplementation in children with birth weight greater than 1000g but not in extreme preterms with birth weight less than 1000g.\n\nThe main hypothesis to explain theses results lies in the intensive use of antibiotic and feeding interruption frequency in this targeted population which induce disturbances in the composition of the gut lumen (in particular the flora).\n\nColonic enemas assessed in various observational studies concerning VLBW seem to demonstrate a clinical efficiency upon the colonic transit, underlying by mechanical and osmotic mechanisms.\n\nHere, the investigators propose to evaluate the clinical efficiency of butyrate enemas by a prospective randomized clinical trial blinded design.\n\nThe purpose of NEOTRANS study is to demonstrate that butyrate enemas may improve the nutritional management of extreme preterm less than 1250 grams, by facilitating the development of colic motility and clinical nutrition tolerance.",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 61,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2016-05-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2016-03"
+  },
+  "content_hash": "sha256:e025ee68a15cc311ca7e18572c9add9924b03a13c4830cc023954fa8c4192265"
+}

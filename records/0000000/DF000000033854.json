@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000033854",
+  "url": "https://deepfind.com/r/DF000000033854",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"A Study of ASP2215 in Combination With Erlotinib in Subjects With Epidermal Growth Factor Receptor (EGFR) Activating Mutation-Positive (EGFRm+)…\", was terminated; reason given: \"Study terminated due to adverse events…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Study of ASP2215 in Combination With Erlotinib in Subjects With Epidermal Growth Factor Receptor (EGFR) Activating Mutation-Positive (EGFRm+) Advanced Non-Small-Cell Lung Cancer (NSCLC) Who Have Acquired Resistance to an EGFR Tyrosine Kinase Inhibitor (TKI)\", the combination of Erlotinib and Gilteritinib can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Non-Small-Cell Lung Cancer",
+    "sample_size": 10,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1/2 interventional study; non-randomised; parallel groups; open label; primary purpose: treatment. Interventions: Gilteritinib (drug); Erlotinib (drug)",
+    "design": "non-randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study terminated due to adverse events related to the combination therapy\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome about safety (\"Number of Participants With Dose Limiting Toxicities (DLTs)\"; number of participants; Participants; 2 rows): Gilteritinib 120mg + Erlotinib 150mg (n=3): \"Cycle 1\" 2, \"Cycle ≥2\" 0; Gilteritinib 80mg+ Erlotinib 150mg (n=6): \"Cycle 1\" 2, \"Cycle ≥2\" 1."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Non-Small-Cell Lung Cancer",
+    "Erlotinib",
+    "Gilteritinib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Carcinoma, Non-Small-Cell Lung",
+      "id": "MeSH:D002289"
+    },
+    {
+      "type": "drug",
+      "name": "Gilteritinib",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Erlotinib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02495233"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02495233",
+    "url": "https://clinicaltrials.gov/study/NCT02495233",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study terminated due to adverse events related to the combination therapy",
+      "briefTitle": "A Study of ASP2215 in Combination With Erlotinib in Subjects With Epidermal Growth Factor Receptor (EGFR) Activating Mutation-Positive (EGFRm+) Advanced Non-Small-Cell Lung Cancer (NSCLC) Who Have Acquired Resistance to an EGFR Tyrosine Kinase Inhibitor (TKI)",
+      "officialTitle": "A Phase 1b/2 Study of ASP2215 in Combination With Erlotinib in Subjects With EGFR Activating Mutation-Positive (EGFRm+) Advanced NSCLC Who Have Acquired Resistance to an EGFR Tyrosine Kinase Inhibitor (TKI)",
+      "briefSummary": "The purpose of the Phase 1b part of the study was to evaluate the safety and tolerability of ASP2215 in combination with erlotinib and determine the recommended phase 2 dose (RP2D) of ASP2215. The purpose of the Phase 2 part of the study was to evaluate the objective response rate (ORR) of the RP2D of ASP2215 in combination with erlotinib.",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 10,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-11-27"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2016-09-28"
+  },
+  "content_hash": "sha256:b0cf3e2ca69bf70d5ecee1f7b1069a5409532e545a30f70e71f5c73689cd2fa4"
+}

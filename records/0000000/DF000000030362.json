@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000030362",
+  "url": "https://deepfind.com/r/DF000000030362",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Simvastatin Therapy for Moderate and Severe COPD\" (885 enrolled), measuring Rates of COPD Exacerbations, was terminated; reason given: \"Futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Simvastatin Therapy for Moderate and Severe COPD\", simvastatin meets this trial's primary outcome: Rates of COPD Exacerbations.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pulmonary Disease, Chronic Obstructive",
+    "sample_size": 885,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: simvastatin (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Rates of COPD Exacerbations\"; mean; exacerbations/person-year): Simvastatin (n=430): 1.36; Placebo (n=447): 1.39."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pulmonary Disease, Chronic Obstructive",
+    "simvastatin"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pulmonary Disease, Chronic Obstructive",
+      "id": "MeSH:D029424"
+    },
+    {
+      "type": "condition",
+      "name": "Smoking",
+      "id": "MeSH:D012907"
+    },
+    {
+      "type": "drug",
+      "name": "simvastatin",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01061671"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01061671",
+    "url": "https://clinicaltrials.gov/study/NCT01061671",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "Simvastatin Therapy for Moderate and Severe COPD",
+      "officialTitle": "Prospective Randomized Placebo-Controlled Trial of SimvaSTATin in the Prevention of COPD Exacerbations (STATCOPE)",
+      "briefSummary": "To determine the effect of daily administration of 40 mgms simvastatin taken for at least 12 months (range 12-36 months) on the frequency of exacerbations of chronic obstructive lung disease (COPD) in patients with moderate to severe COPD who are prone to exacerbations and do not have other indications for statin treatment.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 885,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2018-01-02"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2014-01"
+  },
+  "content_hash": "sha256:c0c3e1fea4bc34bb27c09dcd5c2e1904bbc2cde836e327a8c44c57092ac17dba"
+}

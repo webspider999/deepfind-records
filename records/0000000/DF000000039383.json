@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000039383",
+  "url": "https://deepfind.com/r/DF000000039383",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Clinical Trial Evaluating the Efficacy and Safety of Favipiravir in Moderate to Severe COVID-19 Patients\", was terminated; reason given: \"Study met pre-defined criteria for futility at interim analysis\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Clinical Trial Evaluating the Efficacy and Safety of Favipiravir in Moderate to Severe COVID-19 Patients\", AVIGAN (Favipiravir) meets this trial's primary outcome: Primary Efficacy Endpoint: Time to Resolution of Hypoxia (Stage I).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Covid19",
+    "sample_size": 353,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: AVIGAN (drug); Placebo Comparator (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study met pre-defined criteria for futility at interim analysis\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Primary Efficacy Endpoint: Time to Resolution of Hypoxia (Stage I)\"; median; days): Favipiravir + Supportive Care (n=157): 7; Placebo + Supportive Care (n=158): 8."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Covid19",
+    "AVIGAN (Favipiravir)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "COVID-19",
+      "id": "MeSH:D000086382"
+    },
+    {
+      "type": "drug",
+      "name": "AVIGAN",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04529499"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04529499",
+    "url": "https://clinicaltrials.gov/study/NCT04529499",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study met pre-defined criteria for futility at interim analysis",
+      "briefTitle": "Clinical Trial Evaluating the Efficacy and Safety of Favipiravir in Moderate to Severe COVID-19 Patients",
+      "officialTitle": "A Multi-center, Randomized, Double Blind, Placebo Controlled Clinical Trial Evaluating the Efficacy and Safety of Favipiravir in Moderate to Severe COVID-19 Patients",
+      "briefSummary": "This is a prospective, interventional, multi-centre, phase III, randomized, double blind, placebo-controlled, parallel design trial to evaluate the efficacy, safety and tolerability of favipiravir as adjunct ('add on') to supportive care, in comparison to placebo with supportive care, in the acute treatment of patients who have tested positive for SARS-CoV-2 and presenting with moderate to severe COVID-19.\n\nThis study will be conducted in two parts; Stage I - Main study and Stage II - Extended Follow up.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 353,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-03-21"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2021-01-27"
+  },
+  "content_hash": "sha256:2a7c7bae369f9cc03b777f0913ce47e97346b756c1f994617b9f579037f145c7"
+}

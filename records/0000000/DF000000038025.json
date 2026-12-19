@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000038025",
+  "url": "https://deepfind.com/r/DF000000038025",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Study of Pembrolizumab (MK-3475) Plus Enzalutamide Versus Placebo Plus Enzalutamide in Participants With Metastatic Castration-resistant Prostate…\", was terminated; reason given: \"The study stopped due to futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Study of Pembrolizumab (MK-3475) Plus Enzalutamide Versus Placebo Plus Enzalutamide in Participants With Metastatic Castration-resistant Prostate Cancer (mCRPC) (MK-3475-641/KEYNOTE-641)\", Pembrolizumab added to Enzalutamide meets this trial's primary outcome: Overall Survival (OS) (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Prostatic Neoplasms",
+    "sample_size": 1244,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: Pembrolizumab (biological); Enzalutamide (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study stopped due to futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Overall Survival (OS)\"; median; Months): Pembrolizumab + Enzalutamide (n=621): 24.7; Placebo + Enzalutamide (n=623): 27.3."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Prostatic Neoplasms",
+    "Pembrolizumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Prostatic Neoplasms",
+      "id": "MeSH:D011471"
+    },
+    {
+      "type": "drug",
+      "name": "Pembrolizumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03834493"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03834493",
+    "url": "https://clinicaltrials.gov/study/NCT03834493",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study stopped due to futility",
+      "briefTitle": "Study of Pembrolizumab (MK-3475) Plus Enzalutamide Versus Placebo Plus Enzalutamide in Participants With Metastatic Castration-resistant Prostate Cancer (mCRPC) (MK-3475-641/KEYNOTE-641)",
+      "officialTitle": "A Phase 3, Randomized, Double-blind Trial of Pembrolizumab (MK-3475) Plus Enzalutamide Versus Placebo Plus Enzalutamide in Participants With Metastatic Castration-Resistant Prostate Cancer (mCRPC) (KEYNOTE-641)",
+      "briefSummary": "The purpose of this study is to assess the efficacy and safety of the combination of pembrolizumab (MK-3475) and enzalutamide in the treatment of men with metastatic castration-resistant prostate cancer (mCRPC) who have not received chemotherapy for mCRPC, are abiraterone-naïve, or are intolerant to or progressed on abiraterone acetate. There are two primary study hypotheses.\n\nHypothesis 1: The combination of pembrolizumab plus enzalutamide is superior to placebo plus enzalutamide with respect to Overall Survival (OS).\n\nHypothesis 2: The combination of pembrolizumab plus enzalutamide is superior to placebo plus enzalutamide with respect to Radiographic Progression-free Survival (rPFS) per Prostate Cancer Working Group (PCWG)-modified Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST 1.1) as assessed by blinded independent central review.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 1244,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-09-28",
+      "resultReferencePmids": [
+        "40383193"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2026-06-08"
+  },
+  "content_hash": "sha256:b603eac12d1fc1fbec4e26db397164f0e498a8ddb9b6f42f381d46f59d1864a4"
+}

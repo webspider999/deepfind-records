@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000028034",
+  "url": "https://deepfind.com/r/DF000000028034",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Evaluation of [123I] AV94 and SPECT in Subjects With Alzheimer Disease in Comparison to Healthy Subjects\", was terminated; reason given: \"Scans showed no visual difference between affected subjects & healthy…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Evaluation of [123I] AV94 and SPECT in Subjects With Alzheimer Disease in Comparison to Healthy Subjects\", [123I]AV94 meets this trial's primary outcome: To assess the dynamic uptake and washout of 123-I AV94, a potential imaging biomarker for β-amyloid burden in brain, using single photon emission computed tomography (SPECT) in similarly aged….",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Alzheimer Disease",
+    "sample_size": 3,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; non-randomised; single group; open label; primary purpose: diagnostic. Interventions: [123I]AV94 (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Scans showed no visual difference between affected subjects & healthy volunteers\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer Disease",
+    "[123I]AV94"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "[123I]AV94",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00605059"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00605059",
+    "url": "https://clinicaltrials.gov/study/NCT00605059",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Scans showed no visual difference between affected subjects & healthy volunteers",
+      "briefTitle": "Evaluation of [123I] AV94 and SPECT in Subjects With Alzheimer Disease in Comparison to Healthy Subjects",
+      "officialTitle": "Evaluation of [123I] AV94 and SPECT as a Marker of Beta-amyloid Protein Deposition in Subjects With Alzheimer Disease in Comparison to Healthy Subjects",
+      "briefSummary": "The main objectives of this proposal are as follows:\n\nTo assess the dynamic uptake and washout of 123-I AV94, a potential imaging biomarker for β-amyloid burden in brain, using single photon emission computed tomography (SPECT) in similarly aged healthy controls and Alzheimer's (AD) subjects\n\nTo perform blood metabolite characterization of 123-I AV94 in healthy and AD subjects to determine the metabolic fate and nature of metabolites in assessment of 123-I AV94 as a single photon computed tomography (SPECT) brain imaging agent\n\nEvaluate the test/retest reproducibility of 123-I AV94 and SPECT in AD subjects and healthy controls",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2010-10-06"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2008-06"
+  },
+  "content_hash": "sha256:da71f673e9646d2e0fe5313ec0aaba3465747c2259ccf96d07a9914fe8b507ac"
+}

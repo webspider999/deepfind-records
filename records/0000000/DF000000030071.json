@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000030071",
+  "url": "https://deepfind.com/r/DF000000030071",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Gemcitabine Hydrochloride and Docetaxel With or Without Bevacizumab in Treating Patients With Advanced or Recurrent Uterine Leiomyosarcoma\", was terminated; reason given: \"…but closed early for futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Gemcitabine Hydrochloride and Docetaxel With or Without Bevacizumab in Treating Patients With Advanced or Recurrent Uterine Leiomyosarcoma\", Bevacizumab added to Docetaxel, Filgrastim, Gemcitabine Hydrochloride and Pegfilgrastim meets this trial's primary outcome: Progression-free Survival.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Recurrent Uterine Corpus Sarcoma; Stage IIIA Uterine Sarcoma; Stage IIIB Uterine Sarcoma; Stage IIIC Uterine Sarcoma; Stage IVA Uterine Sarcoma; Stage IVB Uterine Sarcoma; Uterine Corpus Leiomyosarcoma",
+    "sample_size": 107,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: Bevacizumab (biological); Docetaxel (drug); Filgrastim (biological); Gemcitabine Hydrochloride (drug); Pegfilgrastim (biological); Placebo (other)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was targeted to accrue 130 patients, but closed early for futility.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Progression-free Survival\"; median; months): Arm I Gem+Doce+Placebo (n=54): 6.2; Arm II Gem+Doce+Bev (n=53): 4.2."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Recurrent Uterine Corpus Sarcoma",
+    "Stage IIIA Uterine Sarcoma",
+    "Stage IIIB Uterine Sarcoma",
+    "Stage IIIC Uterine Sarcoma",
+    "Stage IVA Uterine Sarcoma",
+    "Stage IVB Uterine Sarcoma",
+    "Uterine Corpus Leiomyosarcoma",
+    "Bevacizumab"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Bevacizumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01012297"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01012297",
+    "url": "https://clinicaltrials.gov/study/NCT01012297",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was targeted to accrue 130 patients, but closed early for futility.",
+      "briefTitle": "Gemcitabine Hydrochloride and Docetaxel With or Without Bevacizumab in Treating Patients With Advanced or Recurrent Uterine Leiomyosarcoma",
+      "officialTitle": "A Randomized Phase III Evaluation of Docetaxel (NSC #628503) and Gemcitabine (NSC #613327) Plus G-CSF With Bevacizumab (NSC #704865) Versus Docetaxel (NSC #628503) and Gemcitabine (NSC #613327) Plus G-CSF With Placebo in the Treatment of Recurrent or Advanced Leiomyosarcoma of the Uterus",
+      "briefSummary": "This randomized phase III trial is studying gemcitabine hydrochloride, docetaxel, and bevacizumab to see how well they work compared with gemcitabine hydrochloride, docetaxel, and a placebo in treating patients with advanced or recurrent uterine leiomyosarcoma. Drugs used in chemotherapy, such as gemcitabine hydrochloride and docetaxel, work in different ways to stop the growth of tumor cells, either by killing the cells or by stopping them from dividing. Monoclonal antibodies, such as bevacizumab, can block tumor growth in different ways. Some block the ability of tumor cells to grow and spread. Others find tumor cells and help kill them or carry tumor-killing substances to them. Bevacizumab may also stop the growth of tumor cells by blocking blood flow to the tumor. It is not yet known whether gemcitabine hydrochloride and docetaxel are more effective when given with or without bevacizumab in treating uterine leiomyosarcoma.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 107,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-06-24"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2015-09"
+  },
+  "content_hash": "sha256:9aa32cc143515db4470f798b6cda9d42253483d9989487f23a803413dc98bff1"
+}

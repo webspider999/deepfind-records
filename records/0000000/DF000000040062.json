@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000040062",
+  "url": "https://deepfind.com/r/DF000000040062",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Study to Evaluate Guselkumab for the Treatment of Participants With New-onset or Relapsing Giant Cell Arteritis\" (53 enrolled), was terminated; reason given: \"The study primary endpoint was not met\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Study to Evaluate Guselkumab for the Treatment of Participants With New-onset or Relapsing Giant Cell Arteritis\", Guselkumab meets this trial's primary outcome: Main Study: Percentage of Participants Achieving Glucocorticoid (GC)-Free Remission at Week 28.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Giant Cell Arteritis",
+    "sample_size": 53,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Guselkumab (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study primary endpoint was not met\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Main Study: Percentage of Participants Achieving Glucocorticoid (GC)-Free Remission at Week 28\"; number; Percentage of Participants): Main Study: Guselkumab (n=35): 40.0; Main Study: Placebo (n=18): 33.3."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Giant Cell Arteritis",
+    "Guselkumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Giant Cell Arteritis",
+      "id": "MeSH:D013700"
+    },
+    {
+      "type": "drug",
+      "name": "Guselkumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04633447"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04633447",
+    "url": "https://clinicaltrials.gov/study/NCT04633447",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study primary endpoint was not met",
+      "briefTitle": "A Study to Evaluate Guselkumab for the Treatment of Participants With New-onset or Relapsing Giant Cell Arteritis",
+      "officialTitle": "A Phase 2, Multicenter, Randomized, Placebo-controlled, Double-blind, Proof-of-Concept Study to Evaluate Guselkumab for the Treatment of Participants With New-onset or Relapsing Giant Cell Arteritis",
+      "briefSummary": "The primary purpose of this study is to evaluate the efficacy of guselkumab compared to placebo, in combination with a 26-week glucocorticoid (GC) taper regimen, in adult participants with new-onset or relapsing giant cell arteritis (GCA).",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 53,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-07-01"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2024-05-22"
+  },
+  "content_hash": "sha256:7a279d1214a6a7f9356605f6ea75be65ffe2efb2cdfad38fb3b562f7f752fdec"
+}

@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000031041",
+  "url": "https://deepfind.com/r/DF000000031041",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Two Week Dosing Study to Determine the Safety and Antiviral Activity of LCQ908 in Hepatitis C Patients\" (32 enrolled), was terminated; reason given: \"Terminated early due to futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Two Week Dosing Study to Determine the Safety and Antiviral Activity of LCQ908 in Hepatitis C Patients\", LCQ908 meets this trial's primary outcome: Measure: Change in hepatitis C viral load as assessed by PCR.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Hepatitis C",
+    "sample_size": 32,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: LCQ908 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Terminated early due to futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Hepatitis C",
+    "LCQ908"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Hepatitis C",
+      "id": "MeSH:D006526"
+    },
+    {
+      "type": "drug",
+      "name": "LCQ908",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01387958"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01387958",
+    "url": "https://clinicaltrials.gov/study/NCT01387958",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Terminated early due to futility",
+      "briefTitle": "A Two Week Dosing Study to Determine the Safety and Antiviral Activity of LCQ908 in Hepatitis C Patients",
+      "officialTitle": "Double-blind, Randomized, Placebo-controlled, Multi-center Trial, to Determine the Safety and Antiviral Effect of 14 Days of LCQ908 Monotherapy in Hepatitis C Infected Patients",
+      "briefSummary": "This is a proof of concept study, designed to look at the safety and antiviral activity of LCQ908 in hepatitis C infected patients.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 32,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2012-05-08"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2012-02"
+  },
+  "content_hash": "sha256:b4b9d6cc2456b28c8736001bc6ae01b45654ab89be8f5c52cd7069931c471987"
+}

@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000029586",
+  "url": "https://deepfind.com/r/DF000000029586",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Safety and Efficacy Study of Add On Aliskiren in Patients With Heart Failure and Renal Impairment\" (41 enrolled), measuring Change in renal blood flow…, was terminated; reason given: \"Futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Safety and Efficacy Study of Add On Aliskiren in Patients With Heart Failure and Renal Impairment\", Aliskiren meets this trial's primary outcome: Change in renal blood flow as assessed by 131I-Hippuran clearance.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Heart Failure; Kidney Failure",
+    "sample_size": 41,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: Aliskiren (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Heart Failure",
+    "Kidney Failure",
+    "Aliskiren"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Heart Failure",
+      "id": "MeSH:D006333"
+    },
+    {
+      "type": "condition",
+      "name": "Renal Insufficiency",
+      "id": "MeSH:D051437"
+    },
+    {
+      "type": "condition",
+      "name": "Cardio-Renal Syndrome",
+      "id": "MeSH:D059347"
+    },
+    {
+      "type": "drug",
+      "name": "Aliskiren",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00881439"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00881439",
+    "url": "https://clinicaltrials.gov/study/NCT00881439",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "Safety and Efficacy Study of Add On Aliskiren in Patients With Heart Failure and Renal Impairment",
+      "officialTitle": "A Double-blind, Placebo-controlled, Randomized Trial Investigating the Safety and Efficacy of Additive Renin Inhibition With Aliskiren on Renal Blood Flow and Neurohormonal Activation in Patients With Chronic Heart Failure and Renal Dysfunction",
+      "briefSummary": "The main purpose of this study is to examine the effect of add-on therapy with the direct renin inhibitor Aliskiren in comparison to placebo on renal blood flow in patients with heart failure and reduced renal function.\n\n* Primary outcome measure: change in renal blood flow at 6 months\n* Secondary outcome measures: changes in renal function, N-terminal pro Brain natriuretic peptide, left ventricular function, blood pressure and neurohormones",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 41,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2013-05-17"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2012-12"
+  },
+  "content_hash": "sha256:1fbaa8c27df9b73b9d6c608b56848395fdcb5ec48fd65fdbb3804d9128038b91"
+}

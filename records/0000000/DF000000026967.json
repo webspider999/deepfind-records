@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000026967",
+  "url": "https://deepfind.com/r/DF000000026967",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"NET-PD LS-1 Creatine in Parkinson's Disease\" (1,741 enrolled), measuring The Global Outcome Combined Information on Change…, was terminated; reason given: \"Futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"NET-PD LS-1 Creatine in Parkinson's Disease\", creatine meets this trial's primary outcome: The Global Outcome Combined Information on Change From Baseline in Schwab England Activities of Daily Living, 39-Item Parkinson's Disease Questionnaire, Ambulatory Capacity, Symbol Digit Modalities….",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Parkinson's Disease",
+    "sample_size": 1741,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: creatine (drug); placebo (other)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"The Global Outcome Combined Information on Change From Baseline in Schwab England Activities of Daily Living, 39-Item…\"; mean; summed-ranks): Placebo (n=478): 2360; Creatine (n=477): 2414."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Parkinson's Disease",
+    "creatine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Parkinson Disease",
+      "id": "MeSH:D010300"
+    },
+    {
+      "type": "drug",
+      "name": "creatine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00449865"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00449865",
+    "url": "https://clinicaltrials.gov/study/NCT00449865",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "NET-PD LS-1 Creatine in Parkinson's Disease",
+      "officialTitle": "A Multicenter, Double-Blind, Parallel Group, Placebo Controlled Study of Creatine in Subjects With Treated Parkinson's Disease (PD) Long Term Study (LS-1)",
+      "briefSummary": "The purpose of this trial is to determine if the nutritional supplement creatine slows the progression of Parkinson's disease over time.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 1741,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2015-04-02"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2014-05"
+  },
+  "content_hash": "sha256:463cbc7c1703fe6eb86d2d667225a40415082f15cd45306e2b8aa0875f9e849b"
+}

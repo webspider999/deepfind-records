@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000042293",
+  "url": "https://deepfind.com/r/DF000000042293",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"PBI-0451 (Pomotrelvir) Phase 2 Study in Nonhospitalized Symptomatic Adults With COVID-19\" (242 enrolled), was terminated; reason given: \"Interim analysis concluded primary endpoint was not met\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"PBI-0451 (Pomotrelvir) Phase 2 Study in Nonhospitalized Symptomatic Adults With COVID-19\", PBI-0451 (Pomotrelvir) meets this trial's primary outcome: Virologic Efficacy of PBI-0451 (Pomotrelvir).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: COVID-19",
+    "sample_size": 242,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: PBI-0451 (Pomotrelvir) (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Interim analysis concluded primary endpoint was not met\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Virologic Efficacy of PBI-0451 (Pomotrelvir)\"; number of participants; Participants): PBI-0451 (Pomotrelvir) (n=84): 37; Placebo (n=39): 20."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "COVID-19",
+    "PBI-0451 (Pomotrelvir)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "COVID-19",
+      "id": "MeSH:D000086382"
+    },
+    {
+      "type": "condition",
+      "name": "Coronavirus Infections",
+      "id": "MeSH:D018352"
+    },
+    {
+      "type": "drug",
+      "name": "PBI-0451 (Pomotrelvir)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05543707"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05543707",
+    "url": "https://clinicaltrials.gov/study/NCT05543707",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Interim analysis concluded primary endpoint was not met",
+      "briefTitle": "PBI-0451 (Pomotrelvir) Phase 2 Study in Nonhospitalized Symptomatic Adults With COVID-19",
+      "officialTitle": "A Phase 2 Double-blind, Randomized Study to Evaluate the Antiviral Activity, Safety, and Efficacy of Orally Administered PBI-0451(Pomotrelvir) Compared With Placebo in Nonhospitalized Symptomatic Adults With COVID-19",
+      "briefSummary": "This is a phase 2 double-blind, randomized study of PBI-0451(Pomotrelvir) in nonhospitalized symptomatic adults with COVID-19. PBI-0451(Pomotrelvir) is a new chemical entity and inhibitor of the main protease of coronaviruses, including the SARS-CoV-2 that causes COVID-19 disease. This study is designed to evaluate the antiviral activity, safety, and efficacy of orally administered PBI-0451(Pomotrelvir) compared with placebo.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 242,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-12-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2023-04-14"
+  },
+  "content_hash": "sha256:08d2a04fb7780224999702e2e91c863a0879c05048e6cb2438fde2c00bc54b36"
+}

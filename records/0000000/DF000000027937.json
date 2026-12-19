@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000027937",
+  "url": "https://deepfind.com/r/DF000000027937",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Sorafenib as a Second Line Treatment in Patients With Advanced or Metastatic Gastric Cancer\", measuring time to progression, was terminated; reason given: \"low response rate, no evidence of PFS or OS improved\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Sorafenib as a Second Line Treatment in Patients With Advanced or Metastatic Gastric Cancer\", sorafenib meets this trial's primary outcome: time to progression.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Gastric Cancer",
+    "sample_size": 5,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: sorafenib (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"low response rate, no evidence of PFS or OS improved.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Gastric Cancer",
+    "sorafenib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Stomach Neoplasms",
+      "id": "MeSH:D013274"
+    },
+    {
+      "type": "drug",
+      "name": "sorafenib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00595985"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00595985",
+    "url": "https://clinicaltrials.gov/study/NCT00595985",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "low response rate, no evidence of PFS or OS improved.",
+      "briefTitle": "Sorafenib as a Second Line Treatment in Patients With Advanced or Metastatic Gastric Cancer",
+      "officialTitle": "Phase II Trial of Sorafenib as Second Line Therapy in Patients With Advanced or Metastatic Gastric Cancer",
+      "briefSummary": "The purpose of this study is to evaluate the efficacy and tolerability of sorafenib as second line treatment in patients with Advanced or Metastatic Gastric Cancer (A/MGC).",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 5,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2009-07-07"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19"
+  },
+  "content_hash": "sha256:b968ca97805a78cec7e6bd063072b645a6c60c773f27bacbbb7e207a1289a196"
+}

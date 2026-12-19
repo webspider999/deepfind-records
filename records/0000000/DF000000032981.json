@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000032981",
+  "url": "https://deepfind.com/r/DF000000032981",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Progress of Mild Alzheimer's Disease in Participants on Solanezumab Versus Placebo\" (2,129 enrolled), was terminated; reason given: \"Solanezumab did not meet the study's primary endpoint\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Progress of Mild Alzheimer's Disease in Participants on Solanezumab Versus Placebo\", Solanezumab meets this trial's primary outcome: Change From Baseline in Alzheimer's Disease Assessment Scale-Cognitive 14 Item Subscore (ADAS-Cog14).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Alzheimer's Disease",
+    "sample_size": 2129,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Solanezumab (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Solanezumab did not meet the study's primary endpoint.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Change From Baseline in Alzheimer's Disease Assessment Scale-Cognitive 14 Item Subscore (ADAS-Cog14)\"; least-squares mean; Units on a scale): Solanezumab (n=1053): 6.65; Placebo (n=1067): 7.44."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "Solanezumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "Solanezumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01900665"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01900665",
+    "url": "https://clinicaltrials.gov/study/NCT01900665",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Solanezumab did not meet the study's primary endpoint.",
+      "briefTitle": "Progress of Mild Alzheimer's Disease in Participants on Solanezumab Versus Placebo",
+      "officialTitle": "Effect of Passive Immunization on the Progression of Mild Alzheimer's Disease: Solanezumab (LY2062430) Versus Placebo",
+      "briefSummary": "To test the idea that solanezumab will slow the cognitive decline of Alzheimer's Disease (AD) as compared with placebo in participants with mild AD.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 2129,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2019-10-09"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2017-02"
+  },
+  "content_hash": "sha256:64581464037b8467f2cc3ce05a160274f964b9cae3073391978f4ba4a9c2badf"
+}

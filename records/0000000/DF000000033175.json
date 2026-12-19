@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000033175",
+  "url": "https://deepfind.com/r/DF000000033175",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"ACZ885 for the Treatment of Abdominal Aortic Aneurysm\", measuring Change From Baseline in Abdominal Aortic Aneurysm…, was terminated; reason given: \"…interim analysis (ad hoc) indicated a lack of efficacy…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"ACZ885 for the Treatment of Abdominal Aortic Aneurysm\", ACZ885 meets this trial's primary outcome: Change From Baseline in Abdominal Aortic Aneurysm (AAA) Size Per Year.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Abdominal Aortic Aneurysm (AAA)",
+    "sample_size": 65,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; triple-blind; primary purpose: other. Interventions: ACZ885 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The results of a third interim analysis (ad hoc) indicated a lack of efficacy and futility in continuing the trial.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Change From Baseline in Abdominal Aortic Aneurysm (AAA) Size Per Year\"; least-squares mean; millimeter/year; 2 rows): ACZ885 (n=31): \"Month 3 (n=23,31)\" 0.781, \"Month 12 (n=20,23)\" 2.538; Placebo (n=33): \"Month 3 (n=23,31)\" 2.519, \"Month 12 (n=20,23)\" 2.581."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Abdominal Aortic Aneurysm (AAA)",
+    "ACZ885"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Aortic Aneurysm, Abdominal",
+      "id": "MeSH:D017544"
+    },
+    {
+      "type": "drug",
+      "name": "ACZ885",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02007252"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02007252",
+    "url": "https://clinicaltrials.gov/study/NCT02007252",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The results of a third interim analysis (ad hoc) indicated a lack of efficacy and futility in continuing the trial.",
+      "briefTitle": "ACZ885 for the Treatment of Abdominal Aortic Aneurysm",
+      "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Multiple Dose Study of Subcutaneous ACZ885 for the Treatment of Abdominal Aortic Aneurysm",
+      "briefSummary": "This study was designed to assess the safety, tolerability and efficacy of ACZ885 on aneurysmal growth rate in subjects with abdominal aortic aneurysms (AAA). The purpose of the study was to provide data to enable decisions regarding the further development of ACZ885 for subjects with abdominal aortic aneurysms. The design of this study addressed the primary objective of evaluating the change in aneurysmal size in subjects with AAA as a result of treatment with ACZ885.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 65,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-01-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2015-10"
+  },
+  "content_hash": "sha256:d356c53fa75834e92a9e879bf8b5294bfd5f2a3418a6dfb69257e74d1c3df312"
+}

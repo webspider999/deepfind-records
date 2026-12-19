@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000035794",
+  "url": "https://deepfind.com/r/DF000000035794",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Effect of Papillary Epinephrine Spraying on Post-ERCP Pancreatitis in Patients Received Rectal Indomethacin\" (3,300 enrolled), was terminated; reason given: \"…because of an interim analysis suggesting futility…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Effect of Papillary Epinephrine Spraying on Post-ERCP Pancreatitis in Patients Received Rectal Indomethacin\", Papillary epinephrine spraying added to Indomethacin meets this trial's primary outcome: Overall post-ERCP pancreatitis (PEP).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pancreatitis; Endoscopic Retrograde Cholangiopancreatography",
+    "sample_size": 3300,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; randomised; parallel groups; quadruple-blind; primary purpose: prevention. Interventions: Papillary epinephrine spraying (drug); Papillary saline spraying (drug); Indomethacin (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"This study was terminated because of an interim analysis suggesting futility of papillary epinephrine spraying in PEP prevention.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pancreatitis",
+    "Endoscopic Retrograde Cholangiopancreatography",
+    "Papillary epinephrine spraying"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pancreatitis",
+      "id": "MeSH:D010195"
+    },
+    {
+      "type": "drug",
+      "name": "Papillary epinephrine spraying",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03057769"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03057769",
+    "url": "https://clinicaltrials.gov/study/NCT03057769",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "This study was terminated because of an interim analysis suggesting futility of papillary epinephrine spraying in PEP prevention.",
+      "briefTitle": "Effect of Papillary Epinephrine Spraying on Post-ERCP Pancreatitis in Patients Received Rectal Indomethacin",
+      "officialTitle": "Effect of Papillary Epinephrine Spraying on Post-ERCP Pancreatitis in Patients Received Rectal Indomethacin: A Multi-center, Double-blind, Randomized Controlled Trial",
+      "briefSummary": "Acute pancreatitis is the most common and feared complication of ERCP, occurring after 1% to 30% of procedures. It accounts for substantial morbidity and represents a substantial cost to health-care systems. European Society of Gastrointestinal Endoscopy and Japanese Society of Hepato-Biliary-Pancreatic surgery guidelines and recently large-scale RCT recommended routine use of NSAIDs indomethacin rectally before ERCP. Nonsteroidal anti-inflammatory drugs (NSAIDs) have been shown to inhibit prostaglandin synthesis, phospholipase A2 activity, and neutrophil/endothelial cell attachment, which is believed to play a key role in the pathogenesis of acute pancreatitis.\n\nOther possible mechanisms have been suggested in the occurrence of pancreatitis. Papillary edema caused by manipulations during cannulation or endoscopic treatment has received the most attention. The papillary edema may cause temporary outflow obstruction of pancreatic juice, and then increase ductal pressure, resulting in the occurrence of pancreatitis. Topical application of epinephrine on the papilla may reduce papillary edema by decreasing capillary permeability or by relaxing the sphincter of Oddi. A meta-analysis (including 2 existing RCTs and post-hoc analysis of our previous study) of papillary epinephrine spraying compared with saline spraying or no intervention indicates a potential relative risk reduction of PEP (RR 0.34, 95%CI 0.19-0.61). Papillary epinephrine spraying may be an inexpensive and convenient alternative for prevention of post-ERCP pancreatitis. A large pragmatic RCT to determine whether routine using papillary epinephrine spraying can reduce post-ERCP pancreatitis is needed.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 3300,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2017-10-27"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2017-10-26"
+  },
+  "content_hash": "sha256:867f55c8838a1506b5ff57d6306853f16beff8ae75a5fb152de65dbf7df0a3d4"
+}

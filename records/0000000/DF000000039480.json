@@ -1,0 +1,106 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000039480",
+  "url": "https://deepfind.com/r/DF000000039480",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Basket Trial of an ERK1/2 Inhibitor (LY3214996) in Combination With Abemaciclib\" (16 enrolled), measuring Overall Response Rate, was terminated; reason given: \"Lack of efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Basket Trial of an ERK1/2 Inhibitor (LY3214996) in Combination With Abemaciclib\", the combination of LY3214996 and Abemaciclib meets this trial's primary outcome: Overall Response Rate.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Cancer; Cancer Metastatic; BRAF V600E; MEK1 Gene Mutation; MEK2 Gene Mutation; ERK Mutation; RAF1 Gene Mutation",
+    "sample_size": 16,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Abemaciclib (drug); LY3214996 (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Overall Response Rate\"; number; percentage of patients): Abemaciclib + LY3214996 (n=12): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Cancer",
+    "Cancer Metastatic",
+    "BRAF V600E",
+    "MEK1 Gene Mutation",
+    "MEK2 Gene Mutation",
+    "ERK Mutation",
+    "RAF1 Gene Mutation",
+    "LY3214996",
+    "Abemaciclib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Neoplasms",
+      "id": "MeSH:D009369"
+    },
+    {
+      "type": "condition",
+      "name": "Neoplasm Metastasis",
+      "id": "MeSH:D009362"
+    },
+    {
+      "type": "drug",
+      "name": "Abemaciclib",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "LY3214996",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04534283"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04534283",
+    "url": "https://clinicaltrials.gov/study/NCT04534283",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy.",
+      "briefTitle": "A Basket Trial of an ERK1/2 Inhibitor (LY3214996) in Combination With Abemaciclib.",
+      "officialTitle": "A Phase 2 Basket Trial of an ERK1/2 Inhibitor (LY3214996) in Combination With Abemaciclib for Patients Whose Tumors Harbor Pathogenic Alterations in BRAF, RAF1, MEK1/2, ERK1/2, and NF1.",
+      "briefSummary": "The purpose of CTO-IUSCC-0730 study is to assess the clinical efficacy of LY3214996 in combination with abemaciclib at the recommended phase 2 dose of LY3214996 200 mg orally daily and abemaciclib 150 mg orally twice daily. Patients will be treated until evidence of disease progression, non-compliance with study protocol, unacceptable major toxicity, at subject's own request for withdrawal, or if the study closes for any reason.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 16,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-08-07"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2023-08-07"
+  },
+  "content_hash": "sha256:6ac3ba3da41073c582b6aa701f08256f6a8d3c3c61cafbc8c3cdab4cf31687e8"
+}

@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000032884",
+  "url": "https://deepfind.com/r/DF000000032884",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"The Impact of IVIG Treatment on Critical Illness Polyneuropathy and/or Myopathy in Patients With MOF and SIRS/Sepsis\", was terminated; reason given: \"The trial was terminated early due to futility in reaching…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"The Impact of IVIG Treatment on Critical Illness Polyneuropathy and/or Myopathy in Patients With MOF and SIRS/Sepsis\", IgM-enriched Intravenous Immunoglobulins meets this trial's primary outcome: Effect of early IVIG versus placebo on CIPNM on day 14.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Polyneuropathies",
+    "sample_size": 38,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: IgM-enriched Intravenous Immunoglobulins (drug); Human Albumin (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The trial was terminated early due to futility in reaching the primary endpoint.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Polyneuropathies",
+    "IgM-enriched Intravenous Immunoglobulins"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Polyneuropathies",
+      "id": "MeSH:D011115"
+    },
+    {
+      "type": "condition",
+      "name": "Critical Illness",
+      "id": "MeSH:D016638"
+    },
+    {
+      "type": "condition",
+      "name": "Multiple Organ Failure",
+      "id": "MeSH:D009102"
+    },
+    {
+      "type": "condition",
+      "name": "Sepsis",
+      "id": "MeSH:D018805"
+    },
+    {
+      "type": "drug",
+      "name": "IgM-enriched Intravenous Immunoglobulins",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01867645"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01867645",
+    "url": "https://clinicaltrials.gov/study/NCT01867645",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The trial was terminated early due to futility in reaching the primary endpoint.",
+      "briefTitle": "The Impact of IVIG Treatment on Critical Illness Polyneuropathy and/or Myopathy in Patients With MOF and SIRS/Sepsis",
+      "officialTitle": "The Impact of Early Treatment With IgM-enriched IVIG on Critical Illness Polyneuropathy and/or Myopathy in Patients With Multiple Organ Failure and SIRS/Sepsis: A Prospective, Randomized, Placebo-controlled, Double-blinded Trial",
+      "briefSummary": "Critical illness polyneuropathy and/or myopathy (CIPNM) is a severe complication of critical illness. Retrospective data suggest that early application of IgM-enriched intravenous immunoglobulin (IVIG) may prevent or mitigate CIPNM. Therefore, the primary objective was to assess the effect of early IgM-enriched IVIG versus placebo to mitigate CIPNM in a prospective setting.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 38,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2013-06-04"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2011-04"
+  },
+  "content_hash": "sha256:5fa95c81e9af1456896cc98f48337639022b9f34b00f6c682246ed5965695ca4"
+}

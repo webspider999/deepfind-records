@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000029004",
+  "url": "https://deepfind.com/r/DF000000029004",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Intraprostatic MAXimal Simultaneous Boost\" (10 enrolled), measuring only safety, was terminated; reason given: \"Excess risk in rectal bleeding of first 10 patients\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Intraprostatic MAXimal Simultaneous Boost\", Intraprostatic maximal simultaneous boost can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Prostate Cancer",
+    "sample_size": 10,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; single group; open label; primary purpose: treatment. Interventions: Intraprostatic maximal simultaneous boost (radiation)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Excess risk in rectal bleeding of first 10 patients\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Prostate Cancer",
+    "Intraprostatic maximal simultaneous boost"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Prostatic Neoplasms",
+      "id": "MeSH:D011471"
+    },
+    {
+      "type": "condition",
+      "name": "Neoplasms",
+      "id": "MeSH:D009369"
+    },
+    {
+      "type": "method",
+      "name": "Intraprostatic maximal simultaneous boost",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00798837"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00798837",
+    "url": "https://clinicaltrials.gov/study/NCT00798837",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Excess risk in rectal bleeding of first 10 patients",
+      "briefTitle": "Intraprostatic MAXimal Simultaneous Boost",
+      "officialTitle": "A Dose-escalation Study Using a Maximal Simultaneous Intraprostatic Boost With RapidArc Intensity Modulated Radiotherapy in Intermediate Risk Prostate Cancer",
+      "briefSummary": "This trial uses a type of radiotherapy called intensity modulated radiotherapy (IMRT), which is able to deliver the radiation to the prostate while delivering less dose to the surrounding normal organs compared with standard 3D conformal radiotherapy presently used at the BCCA. This trial will use RapidArc IMRT, which is a new way of delivering IMRT, where the radiation dose is delivered in a single rotation of the radiotherapy machine around the patient. This new method of delivering IMRT has been shown to be at least as good as conventional IMRT at delivering the dose, and takes less time to do so.\n\nThe aim of this study is to deliver a higher radiation dose to the prostate gland than the standard treatment while not increasing dose to the normal organs. In this way, it is hoped that the likelihood of the cancer coming back will be reduced without causing an increase in side-effects.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 10,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2018-07-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2016-10"
+  },
+  "content_hash": "sha256:c49be5e1db2b79edfa45d6fbd466c04b17e822b4b7ecb20d032707d08e6862db"
+}

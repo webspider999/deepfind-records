@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000026870",
+  "url": "https://deepfind.com/r/DF000000026870",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Study to Assess LX201 for Prevention of Corneal Allograft Rejection or Graft Failure in Subjects Who Have Experienced…\" (122 enrolled), was terminated; reason given: \"The primary efficacy endpoint was not met\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Study to Assess LX201 for Prevention of Corneal Allograft Rejection or Graft Failure in Subjects Who Have Experienced One or More Rejection Episodes Following Penetrating Keratoplasty\", LX201 meets this trial's primary outcome: prevention of corneal allograft rejection or graft failure.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Corneal Transplantation; Corneal Graft Rejection",
+    "sample_size": 122,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; single-blind; primary purpose: prevention. Interventions: LX201 (drug); Placebo (other)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The primary efficacy endpoint was not met\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Corneal Transplantation",
+    "Corneal Graft Rejection",
+    "LX201"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Corneal Diseases",
+      "id": "MeSH:D003316"
+    },
+    {
+      "type": "drug",
+      "name": "LX201",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00447642"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00447642",
+    "url": "https://clinicaltrials.gov/study/NCT00447642",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The primary efficacy endpoint was not met",
+      "briefTitle": "Study to Assess LX201 for Prevention of Corneal Allograft Rejection or Graft Failure in Subjects Who Have Experienced One or More Rejection Episodes Following Penetrating Keratoplasty",
+      "officialTitle": "A Multi-center, Placebo-Controlled, Randomized, Parallel-Group, Dose-Ranging Study to Assess the Efficacy and Safety of LX201 Implantation for the Prevention of Corneal Allograft Rejection Episodes or Graft Failure in Subjects Who Have Experienced One or More Rejection Episodes Following Penetrating Keratoplasty",
+      "briefSummary": "This study will evaluate the use of LX201 to prevent future graft rejection episodes and/or graft failure in patients who have undergone corneal transplantation and who have recently experienced a rejection episode due to an immune response.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 122,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2012-10-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2010-01"
+  },
+  "content_hash": "sha256:233f2d806fdcfea4bad5df050fb478f802d819412a08c5f2f5b73580e3e19dd4"
+}

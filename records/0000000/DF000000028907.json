@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000028907",
+  "url": "https://deepfind.com/r/DF000000028907",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"PleuraSeal Pivotal Study (US)\" (230 enrolled), measuring Proportion of subjects remaining air leak free…, was terminated; reason given: \"Interim analysis results were not supportive of primary endpoint\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"PleuraSeal Pivotal Study (US)\", PleuraSeal Sealant System added to Standard Tissue Closure Techniques meets this trial's primary outcome: Proportion of subjects remaining air leak free from time of skin closure to hospital discharge.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Open Thoracotomy",
+    "sample_size": 230,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: PleuraSeal Sealant System (device); Standard Tissue Closure Techniques (procedure)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Interim analysis results were not supportive of primary endpoint\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Open Thoracotomy",
+    "PleuraSeal Sealant System"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "PleuraSeal Sealant System",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00748124"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00748124",
+    "url": "https://clinicaltrials.gov/study/NCT00748124",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Interim analysis results were not supportive of primary endpoint",
+      "briefTitle": "PleuraSeal Pivotal Study (US)",
+      "officialTitle": "A Prospective Multicenter Randomized Clinical Study to Evaluate the PleuraSeal Sealant System as an Adjunct to Standard Closure Techniques for Control of Visceral Pleural Air Leaks Following Elective Pulmonary Resection Via Open Thoracotomy",
+      "briefSummary": "To evaluate the safety and effectiveness of Confluent Surgical's PleuraSeal Sealant System in the treatment and control of intra and postoperative air leaks following pulmonary resection via an open thoracotomy. The performance of the PleuraSeal Sealant System as an adjunct to conventional closure techniques (i.e. surgical staples or sutures) will be compared to conventional surgical techniques alone.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 230,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2014-09-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2011-04"
+  },
+  "content_hash": "sha256:5655619db59868c8b80871902eb23b6bee1eeb40163701c0d15d2b920bc362e6"
+}

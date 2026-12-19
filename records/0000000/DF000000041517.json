@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000041517",
+  "url": "https://deepfind.com/r/DF000000041517",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A IMMA Master Protocol: A Study of LY3361237 in Participants With at Least Moderately Active Systemic Lupus Erythematosus\" (85 enrolled), was terminated; reason given: \"Study terminated due to lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A IMMA Master Protocol: A Study of LY3361237 in Participants With at Least Moderately Active Systemic Lupus Erythematosus\", LY3361237 meets this trial's primary outcome: Percentage of Participants With Arthritis and/or Rash at Baseline Who Achieve Remission of Arthritis and/or Rash.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Systemic Lupus Erythematosus",
+    "sample_size": 85,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: LY3361237 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study terminated due to lack of efficacy\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Percentage of Participants With Arthritis and/or Rash at Baseline Who Achieve Remission of Arthritis and/or Rash\"; number; Percentage of participants): 450 mg - LY3361237 (n=42): 11.9; Placebo (n=43): 20.9."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Systemic Lupus Erythematosus",
+    "LY3361237"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Lupus Erythematosus, Systemic",
+      "id": "MeSH:D008180"
+    },
+    {
+      "type": "condition",
+      "name": "Autoimmune Diseases",
+      "id": "MeSH:D001327"
+    },
+    {
+      "type": "drug",
+      "name": "LY3361237",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05123586"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05123586",
+    "url": "https://clinicaltrials.gov/study/NCT05123586",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study terminated due to lack of efficacy",
+      "briefTitle": "A IMMA Master Protocol: A Study of LY3361237 in Participants With at Least Moderately Active Systemic Lupus Erythematosus",
+      "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Two-Arm, Phase 2 Clinical Trial to Evaluate the Efficacy and Safety of LY3361237 as a Treatment for Adults With At Least Moderately Active Systemic Lupus Erythematosus",
+      "briefSummary": "The main purpose of this study is to assess the efficacy and safety of LY3361237 in participants with at least moderately active systemic lupus erythematosus (SLE). Study will last up to 34 weeks and may include up to 15 visits.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 85,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-01-20"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2023-12-29"
+  },
+  "content_hash": "sha256:254ff20c14d5718a9c6147bf179d1aa6826748d2441b0a6566542cfb009542e5"
+}

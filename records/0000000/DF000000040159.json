@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000040159",
+  "url": "https://deepfind.com/r/DF000000040159",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A 2-part Trial to Learn More About How BAY1817080 Works, How Safe it is, and What the Right Dose is for Participants With Diabetic Neuropathic Pain\", was terminated; reason given: \"Lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A 2-part Trial to Learn More About How BAY1817080 Works, How Safe it is, and What the Right Dose is for Participants With Diabetic Neuropathic Pain\", BAY1817080 meets this trial's primary outcome: Change in weekly mean 24-hour average pain intensity score using the 11-point Numeric Rating Scale (NRS) from baseline to the end of intervention (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Neuropathic Pain Associated With Diabetic Peripheral Neuropathy",
+    "sample_size": 154,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: BAY1817080 (drug); Placebo for BAY1817080 (drug); Placebo for Pregabalin (drug); Pregabalin (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Neuropathic Pain Associated With Diabetic Peripheral Neuropathy",
+    "BAY1817080"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Diabetic Neuropathies",
+      "id": "MeSH:D003929"
+    },
+    {
+      "type": "drug",
+      "name": "BAY1817080",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04641273"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04641273",
+    "url": "https://clinicaltrials.gov/study/NCT04641273",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy",
+      "briefTitle": "A 2-part Trial to Learn More About How BAY1817080 Works, How Safe it is, and What the Right Dose is for Participants With Diabetic Neuropathic Pain",
+      "officialTitle": "A Randomized, Placebo-controlled, Double-blind, Parallel-group, Multicenter Combined Phase 2a/2b Study to Assess the Efficacy and Safety of BAY 1817080 in Patients With Diabetic Neuropathic Pain",
+      "briefSummary": "People suffering from diabetes often have high blood sugar levels. Over time this can affect many organs including the nerves in hands and feet and can cause a nerve pain called diabetic neuropathic pain (DNP). There are treatments for DNP but in many patients they do not reach a good pain reduction and have unwanted side effects.\n\nIn this trial, the researchers will look at how BAY1817080 works and how safe it is. They will compare it to a placebo or another treatment for DNP called pregabalin. A placebo looks like a treatment but does not have any medicine in it. The researchers will use a placebo to learn if the participants' results are due to BAY1817080 or if the results could be due to chance. The researchers will also learn more about the right dose of BAY1817080 for these participants.\n\nThe trial will include participants who have DNP and either type 1 or type 2 diabetes. It will include about 440 men and women who are at least 18 years old.\n\nThis trial will have 2 parts. In Part 1, the participants will take either BAY1817080 or the placebo. These treatments will be taken as a tablet by mouth twice a day for 8 weeks. In Part 2, participants will take BAY 1817080, pregabalin, or a matching placebo of either treatment. BAY1817080 and a placebo will be taken as a tablet by mouth twice a day for 12 weeks. Pregabalin and a placebo will be taken as a capsule by mouth twice a day for 12 weeks.\n\nThe participants in Part 1 will visit their trial site 6 times. The participants in Part 2 will visit their trial site 7 times. At these visits, the doctors will ask the participants if they have any health problems, take blood samples, and do a physical exam. They will also ask the participants to complete questionnaires about their pain and other symptoms.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 154,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2022-12-12"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2021-10-18"
+  },
+  "content_hash": "sha256:da6e6a8ae746fad6383f115b4bbe5a2a03f5c651ecf3af49df3781e2c5e5e7c4"
+}

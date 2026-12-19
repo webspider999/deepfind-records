@@ -1,0 +1,117 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000036958",
+  "url": "https://deepfind.com/r/DF000000036958",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Autologous Tumor Infiltrating Lymphocytes MDA-TIL in Treating Patients With Recurrent or Refractory Ovarian Cancer, Colorectal Cancer, or Pancreatic Ductal…\", was terminated; reason given: \"Lack of Efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Autologous Tumor Infiltrating Lymphocytes MDA-TIL in Treating Patients With Recurrent or Refractory Ovarian Cancer, Colorectal Cancer, or Pancreatic Ductal Adenocarcinoma\", the combination of Autologous Tumor Infiltrating Lymphocytes MDA-TIL, Cyclophosphamide, Fludarabine and Interleukin-2 meets this trial's primary outcome: Objective Response Rate (ORR) in Participants With Ovarian Cancer (OVCA), PDAC (Pancreatic Cancer), and Colorectal Cancers (CRC) According to RECIST v1.1 in Subjects With Ovarian Cancer (OVCA), PDAC….",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Malignant Solid Neoplasm; Metastatic Colorectal Adenocarcinoma; Metastatic Ovarian Carcinoma; Metastatic Pancreatic Ductal Adenocarcinoma; Platinum-Resistant Ovarian Carcinoma; Recurrent High Grade Ovarian Serous Adenocarcinoma; Recurrent Ovarian Carcinosarcoma; Refractory Colorectal Carcinoma; Stage IV Colorectal Cancer AJCC v8; Stage IVA Colorectal Cancer AJCC v8; Stage IVB Colorectal Cancer AJCC v8; Stage IVC Colorectal Cancer AJCC v8",
+    "sample_size": 16,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Autologous Tumor Infiltrating Lymphocytes MDA-TIL (biological); Cyclophosphamide (drug); Fludarabine (drug); Interleukin-2 (biological); Quality-of-Life Assessment (other)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of Efficacy\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Objective Response Rate (ORR) in Participants With Ovarian Cancer (OVCA), PDAC (Pancreatic Cancer), and Colorectal…\"; number; Precentage of Participants): Autologous TIL (n=16): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Malignant Solid Neoplasm",
+    "Metastatic Colorectal Adenocarcinoma",
+    "Metastatic Ovarian Carcinoma",
+    "Metastatic Pancreatic Ductal Adenocarcinoma",
+    "Platinum-Resistant Ovarian Carcinoma",
+    "Recurrent High Grade Ovarian Serous Adenocarcinoma",
+    "Recurrent Ovarian Carcinosarcoma",
+    "Refractory Colorectal Carcinoma",
+    "Stage IV Colorectal Cancer AJCC v8",
+    "Stage IVA Colorectal Cancer AJCC v8"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Ovarian Neoplasms",
+      "id": "MeSH:D010051"
+    },
+    {
+      "type": "condition",
+      "name": "Colorectal Neoplasms",
+      "id": "MeSH:D015179"
+    },
+    {
+      "type": "drug",
+      "name": "Autologous Tumor Infiltrating Lymphocytes MDA-TIL",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Cyclophosphamide",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Fludarabine",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Interleukin-2",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03610490"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03610490",
+    "url": "https://clinicaltrials.gov/study/NCT03610490",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of Efficacy",
+      "briefTitle": "Autologous Tumor Infiltrating Lymphocytes MDA-TIL in Treating Patients With Recurrent or Refractory Ovarian Cancer, Colorectal Cancer, or Pancreatic Ductal Adenocarcinoma",
+      "officialTitle": "Clinical Study to Assess Efficacy and Safety of MDA-TIL (Autologous Expanded Tumor Infiltrating Lymphocytes) Across Multiple Tumor Types",
+      "briefSummary": "This phase II trial studies how well autologous tumor infiltrating lymphocytes MDA-TIL works in treating patients with ovarian cancer, colorectal cancer, or pancreatic ductal adenocarcinoma that has come back (recurrent) or does not respond to treatment (refractory). Autologous tumor infiltrating lymphocytes MDA-TIL, made by collecting and growing specialized white blood cells (called T-cells) from a patient's tumor, may help to stimulate the immune system in different ways to stop tumor cells from growing.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 16,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-04-17"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2024-08-21"
+  },
+  "content_hash": "sha256:392f43c2801edd3d007d9048d0b9bd2f892b38306da1763a6db5b9b1ab630f30"
+}

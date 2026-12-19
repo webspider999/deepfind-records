@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000033951",
+  "url": "https://deepfind.com/r/DF000000033951",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Beta-Blockers for the Prevention of Acute Exacerbations of Chronic Obstructive Pulmonary Disease\", measuring Time to First Occurrence of an Acute COPS Exacerbation, was terminated; reason given: \"Futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Beta-Blockers for the Prevention of Acute Exacerbations of Chronic Obstructive Pulmonary Disease\", Metoprolol succinate meets this trial's primary outcome: Time to First Occurrence of an Acute COPS Exacerbation.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pulmonary Disease, Chronic Obstructive",
+    "sample_size": 532,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Metoprolol succinate (drug); Placebo (other)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Time to First Occurrence of an Acute COPS Exacerbation\"; mean; days): Metoprolol Succinate (n=268): 202; Placebo (n=264): 222."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pulmonary Disease, Chronic Obstructive",
+    "Metoprolol succinate"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pulmonary Disease, Chronic Obstructive",
+      "id": "MeSH:D029424"
+    },
+    {
+      "type": "condition",
+      "name": "Smoking",
+      "id": "MeSH:D012907"
+    },
+    {
+      "type": "drug",
+      "name": "Metoprolol succinate",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02587351"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02587351",
+    "url": "https://clinicaltrials.gov/study/NCT02587351",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "Beta-Blockers for the Prevention of Acute Exacerbations of Chronic Obstructive Pulmonary Disease",
+      "officialTitle": "Beta-Blockers for the Prevention of Acute Exacerbations of COPD",
+      "briefSummary": "This is a multicenter, prospective, randomized, double-blind, placebo-controlled trial that will enroll 1028 patients with at least moderately severe COPD over a three year period and follow them at regular intervals for one year. The primary endpoint is time to first acute exacerbation. Secondary endpoints include rates and severity of COPD exacerbations, cardiovascular events, all-cause mortality, lung function, dyspnea, quality of life and metoprolol-related side effects.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 532,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-01-25"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2019-12-01"
+  },
+  "content_hash": "sha256:8227943be4a866f24659ce317a29a00fb60415b723aff8f4969c6c9baff7c7e6"
+}

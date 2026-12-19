@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000038607",
+  "url": "https://deepfind.com/r/DF000000038607",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Magrolimab + Azacitidine Versus Azacitidine + Placebo in Untreated Participants With Myelodysplastic Syndrome (MDS)\", was terminated; reason given: \"Study discontinued due to futility based on a planned…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Magrolimab + Azacitidine Versus Azacitidine + Placebo in Untreated Participants With Myelodysplastic Syndrome (MDS)\", Magrolimab added to Azacitidine meets this trial's primary outcome: Percentage of Participants With Complete Remission (CR) (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Myelodysplastic Syndromes",
+    "sample_size": 539,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Magrolimab (drug); Azacitidine (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study discontinued due to futility based on a planned analysis\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Percentage of Participants With Complete Remission (CR)\"; number; percentage of participants): Magrolimab + Azacitidine (n=268): 21.3; Placebo + Azacitidine (n=271): 23.6."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Myelodysplastic Syndromes",
+    "Magrolimab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Myelodysplastic Syndromes",
+      "id": "MeSH:D009190"
+    },
+    {
+      "type": "drug",
+      "name": "Magrolimab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04313881"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04313881",
+    "url": "https://clinicaltrials.gov/study/NCT04313881",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study discontinued due to futility based on a planned analysis",
+      "briefTitle": "Magrolimab + Azacitidine Versus Azacitidine + Placebo in Untreated Participants With Myelodysplastic Syndrome (MDS)",
+      "officialTitle": "ENHANCE: A Randomized, Double-blind, Multicenter Study Comparing Magrolimab in Combination With Azacitidine Versus Azacitidine Plus Placebo in Treatment-naïve Patients With Higher Risk Myelodysplastic Syndrome",
+      "briefSummary": "The primary objective of this study is to evaluate the efficacy of magrolimab in combination with azacitidine compared to that of azacitidine plus placebo in previously untreated participants with intermediate/high/very high risk myelodysplastic syndrome (MDS) by Revised International Prognostic Scoring System (IPSS-R) as measured by complete remission (CR) and overall survival (OS).",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 539,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-06-27"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2023-09-13"
+  },
+  "content_hash": "sha256:7cf2f376064f0cae56bc0f030055bd9f5b64389f2ffabea0dbb4774d22fc42bc"
+}

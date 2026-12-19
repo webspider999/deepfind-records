@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000034727",
+  "url": "https://deepfind.com/r/DF000000034727",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "An early phase 1 trial, \"Low Energy Therapy to Convert Ventricular Tachycardias\" (9 enrolled), measuring Conversion Efficacy of Low Energy VT Therapies (one of 2 primary outcomes), was terminated; reason given: \"Futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Low Energy Therapy to Convert Ventricular Tachycardias\", LEVER Acute Study System meets this trial's primary outcome: Conversion Efficacy of Low Energy VT Therapies (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Ventricular Tachycardia",
+    "sample_size": 9,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Early phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: LEVER Acute Study System (device)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Conversion Efficacy of Low Energy VT Therapies\"; number; percentage of VF conversion success): Acute Testing (n=6): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Ventricular Tachycardia",
+    "LEVER Acute Study System"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Tachycardia, Ventricular",
+      "id": "MeSH:D017180"
+    },
+    {
+      "type": "other",
+      "name": "LEVER Acute Study System",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02891863"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02891863",
+    "url": "https://clinicaltrials.gov/study/NCT02891863",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "Low Energy Therapy to Convert Ventricular Tachycardias",
+      "officialTitle": "Low Energy Therapy Application to Convert Ventricular Tachycardias (LEVER)",
+      "briefSummary": "The LEVER study is a prospective, unblinded, non-randomized, first in human feasibility study that will assess and characterize early safety and effectiveness of low energy therapies in converting monomorphic ventricular tachycardias (MVTs).",
+      "phases": [
+        "EARLY_PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 9,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-07-17"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2016-03"
+  },
+  "content_hash": "sha256:b040b9b5ed2368ae314f1ec39ce013640fd8d195a5e3630161aec27995706473"
+}

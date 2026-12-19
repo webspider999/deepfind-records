@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000027161",
+  "url": "https://deepfind.com/r/DF000000027161",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"ASP 8825 - Study in Patients With Painful Diabetic Polyneuropathy\" (199 enrolled), measuring Pain severity rating, was terminated; reason given: \"…DMC determined continuation was unlikely to demonstrate…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"ASP 8825 - Study in Patients With Painful Diabetic Polyneuropathy\", ASP8825 meets this trial's primary outcome: Pain severity rating.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Diabetic Neuropathies",
+    "sample_size": 199,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: ASP8825 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"An independent DMC determined continuation was unlikely to demonstrate a statistically significant advantage of ASP8825 over placebo on the primary endpoint\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Diabetic Neuropathies",
+    "ASP8825"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Diabetic Neuropathies",
+      "id": "MeSH:D003929"
+    },
+    {
+      "type": "condition",
+      "name": "Pain",
+      "id": "MeSH:D010146"
+    },
+    {
+      "type": "drug",
+      "name": "ASP8825",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00508430"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00508430",
+    "url": "https://clinicaltrials.gov/study/NCT00508430",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "An independent DMC determined continuation was unlikely to demonstrate a statistically significant advantage of ASP8825 over placebo on the primary endpoint",
+      "briefTitle": "ASP 8825 - Study in Patients With Painful Diabetic Polyneuropathy",
+      "officialTitle": "ASP 8825 Phase II Study-A Double- Blind, Placebo- Controlled Study in Patients With Painful Diabetic Polyneuropathy",
+      "briefSummary": "To demonstrate the superiority of ASP8825 over placebo and dose response in patients with painful diabetic polyneuropathy.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 199,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2008-12-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2008-11"
+  },
+  "content_hash": "sha256:fd3f9c45356f5d765dec7051bfb28eb920e3254072bf77883c6d4303433771c2"
+}

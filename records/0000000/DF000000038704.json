@@ -1,0 +1,105 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000038704",
+  "url": "https://deepfind.com/r/DF000000038704",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Chloroquine Phosphate Against Infection by the Novel Coronavirus SARS-CoV-2 (COVID-19): The HOPE Open-Label, Non Randomized Clinical Trial\", was terminated; reason given: \"No clinical efficacy against SARS-CoV-2…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Chloroquine Phosphate Against Infection by the Novel Coronavirus SARS-CoV-2 (COVID-19): The HOPE Open-Label, Non Randomized Clinical Trial\", UNIKINON (Chloroquine phosphate) 200mg tablets meets this trial's primary outcome: 50% reduction in symptom score for patients with lower respiratory tract infection (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pneumonia, Viral; Covid-19",
+    "sample_size": 29,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: prevention. Interventions: UNIKINON (Chloroquine phosphate) 200mg tablets (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"No clinical efficacy against SARS-CoV-2 recorded\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pneumonia, Viral",
+    "Covid-19",
+    "UNIKINON (Chloroquine phosphate) 200mg tablets"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pneumonia, Viral",
+      "id": "MeSH:D011024"
+    },
+    {
+      "type": "condition",
+      "name": "COVID-19",
+      "id": "MeSH:D000086382"
+    },
+    {
+      "type": "condition",
+      "name": "Pneumonia",
+      "id": "MeSH:D011014"
+    },
+    {
+      "type": "drug",
+      "name": "UNIKINON (Chloroquine phosphate) 200mg tablets",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04344951"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04344951",
+    "url": "https://clinicaltrials.gov/study/NCT04344951",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "No clinical efficacy against SARS-CoV-2 recorded",
+      "briefTitle": "Chloroquine Phosphate Against Infection by the Novel Coronavirus SARS-CoV-2 (COVID-19): The HOPE Open-Label, Non Randomized Clinical Trial",
+      "officialTitle": "Chloroquine Phosphate Against Infection by the Novel Coronavirus SARS-CoV-2 (COVID-19): The HOPE Open-Label, Non Randomized Clinical Trial",
+      "briefSummary": "This is an open label clinical study to evaluate the activity of chloroquine phosphate in patients with SARS-CoV-2 virus infection. The study aims to document possible prevention of pneumonia in patients staying at home and in improving the symptoms of SARS-CoV-2 pneumonia in patients who will be hospitalised.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 29,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2021-09-23",
+      "resultReferencePmids": [
+        "32125458",
+        "32171740",
+        "32205204"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2020-11-30"
+  },
+  "content_hash": "sha256:5cfde5af48d1a1ced2fbab2b7ea75a469ec8d5c6972acb53851bf55c8b0fc2f8"
+}

@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000033272",
+  "url": "https://deepfind.com/r/DF000000033272",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Safety and Efficacy of BAF312 in Dermatomyositis\", measuring Change From Baseline in Manual Muscle Testing - 24 Muscles (MMT-24) Score, was terminated; reason given: \"…after an interim analysis for futility.\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Safety and Efficacy of BAF312 in Dermatomyositis\", BAF312 (Siponimod) meets this trial's primary outcome: Change From Baseline in Manual Muscle Testing - 24 Muscles (MMT-24) Score.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Active Dermatomyositis",
+    "sample_size": 17,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: BAF312 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was terminated prematurely after an interim analysis for futility. The study did not provide any evidence for efficacy of BAF312 in dermatomyositis.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Change From Baseline in Manual Muscle Testing - 24 Muscles (MMT-24) Score\"; least-squares mean; score on a scale): BAF312 0.5mg (n=3): 28.286; BAF312 2mg (n=4): 12.367; BAF312 10 mg (n=3): 14.026; Placebo (n=3): 27.735."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Active Dermatomyositis",
+    "BAF312 (Siponimod)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Dermatomyositis",
+      "id": "MeSH:D003882"
+    },
+    {
+      "type": "drug",
+      "name": "BAF312",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02029274"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02029274",
+    "url": "https://clinicaltrials.gov/study/NCT02029274",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was terminated prematurely after an interim analysis for futility. The study did not provide any evidence for efficacy of BAF312 in dermatomyositis.",
+      "briefTitle": "Safety and Efficacy of BAF312 in Dermatomyositis",
+      "officialTitle": "A Double Blind, Randomized, Placebo-controlled Study to Evaluate, Safety, Tolerability, Efficacy and Preliminary Dose-response of BAF312 in Patients With Active Dermatomyositis (DM)",
+      "briefSummary": "This study investigated the dose response relationship for the efficacy and safety of BAF312 compared to placebo in active DM patients over a treatment period of 6+6 months and to determine the minimum dose required for a maximal clinical effect. The study was composed of 2 periods: a double-blind period 1 with BAF312 administered at different daily doses (0.5, 2, 10 mg and placebo) and a fixed-dose Period 2 in which BAF312 was administered at the dose of 2 mg daily .",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 17,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-01-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2016-02-17"
+  },
+  "content_hash": "sha256:c822a648192bc149e2ccd78c7814c11312cac7403f2ad73790d9e07578f4bf9f"
+}

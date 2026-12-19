@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000030750",
+  "url": "https://deepfind.com/r/DF000000030750",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Capecitabine and Vorinostat in Treating Patients With Recurrent and/or Metastatic Head and Neck Cancer\" (25 enrolled), was terminated; reason given: \"Study treatment did not show clinical activity\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Capecitabine and Vorinostat in Treating Patients With Recurrent and/or Metastatic Head and Neck Cancer\", the combination of Capecitabine and Vorinostat meets this trial's primary outcome: Response Rate According to Response Evaluation Criteria in Solid Tumors.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Paranasal Sinus Squamous Cell Carcinoma; Recurrent Hypopharyngeal Squamous Cell Carcinoma; Recurrent Laryngeal Squamous Cell Carcinoma; Recurrent Oral Cavity Squamous Cell Carcinoma; Recurrent Oropharyngeal Squamous Cell Carcinoma; Stage IVA Hypopharyngeal Squamous Cell Carcinoma; Stage IVA Laryngeal Squamous Cell Carcinoma; Stage IVA Oral Cavity Squamous Cell Carcinoma; Stage IVA Oropharyngeal Squamous Cell Carcinoma; Stage IVB Hypopharyngeal Squamous Cell Carcinoma; Stage IVB Laryngeal Squamous Cell Carcinoma; Stage IVB Oral Cavity Squamous Cell Carcinoma; Stage IVB Oropharyngeal Squamous Cell Carcinoma; Stage IVC Hypopharyngeal Squamous Cell Carcinoma; Stage IVC Laryngeal Squamous Cell Carcinoma; Stage IVC Oral Cavity Squamous Cell Carcinoma; Stage IVC Oropharyngeal Squamous Cell Carcinoma",
+    "sample_size": 25,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Capecitabine (drug); Vorinostat (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study treatment did not show clinical activity.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Response Rate According to Response Evaluation Criteria in Solid Tumors\"; number; participants): Arm I (Capecitabine, Vorinostat) (n=25): 2."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Paranasal Sinus Squamous Cell Carcinoma",
+    "Recurrent Hypopharyngeal Squamous Cell Carcinoma",
+    "Recurrent Laryngeal Squamous Cell Carcinoma",
+    "Recurrent Oral Cavity Squamous Cell Carcinoma",
+    "Recurrent Oropharyngeal Squamous Cell Carcinoma",
+    "Stage IVA Hypopharyngeal Squamous Cell Carcinoma",
+    "Stage IVA Laryngeal Squamous Cell Carcinoma",
+    "Stage IVA Oral Cavity Squamous Cell Carcinoma",
+    "Stage IVA Oropharyngeal Squamous Cell Carcinoma",
+    "Stage IVB Hypopharyngeal Squamous Cell Carcinoma"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Squamous Cell Carcinoma of Head and Neck",
+      "id": "MeSH:D000077195"
+    },
+    {
+      "type": "drug",
+      "name": "Capecitabine",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Vorinostat",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01267240"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01267240",
+    "url": "https://clinicaltrials.gov/study/NCT01267240",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study treatment did not show clinical activity.",
+      "briefTitle": "Capecitabine and Vorinostat in Treating Patients With Recurrent and/or Metastatic Head and Neck Cancer",
+      "officialTitle": "A Phase II Study of Vorinostat and Capecitabine in Recurrent and/or Metastatic Squamous Cell Carcinoma of Head and Neck (SCCHN) and Nasopharyngeal Carcinoma (NPC)",
+      "briefSummary": "This partially randomized phase II trial studies giving capecitabine and vorinostat in treating patients with head and neck cancer that has come back after previous treatment or that has spread to other areas in the body. Drugs used in chemotherapy, such as capecitabine, work in different ways to stop the growth of tumor cells, either by killing the cells or by stopping them from dividing. Vorinostat may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth. It is not yet known whether giving capecitabine together with vorinostat is more effective than capecitabine alone in treating patients with cancer of the head and neck cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 25,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-04-14"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2016-10"
+  },
+  "content_hash": "sha256:a04cbee8e8e180c1c1ca7cf35443330128168223d81b8029e1c49575a10b5beb"
+}

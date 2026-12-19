@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000024445",
+  "url": "https://deepfind.com/r/DF000000024445",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Carboplatin, Paclitaxel, and Radiation Therapy With or Without Thalidomide in Patients With Stage III Non-small Cell Lung Cancer\", was terminated; reason given: \"Trial was stopped early for futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Carboplatin, Paclitaxel, and Radiation Therapy With or Without Thalidomide in Patients With Stage III Non-small Cell Lung Cancer\", thalidomide added to carboplatin, paclitaxel and radiation therapy meets this trial's primary outcome: Overall Survival Time.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Lung Cancer",
+    "sample_size": 589,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: carboplatin (drug); paclitaxel (drug); thalidomide (drug); radiation therapy (radiation)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Trial was stopped early for futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Overall Survival Time\"; median; Months): Arm A (Paclitaxel + Carboplatin + Radiation ) (n=275): 15.3; Arm B (Paclitaxel + Carboplatin + Radiation + Thalidomide) (n=271): 16.0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Lung Cancer",
+    "thalidomide"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Lung Neoplasms",
+      "id": "MeSH:D008175"
+    },
+    {
+      "type": "condition",
+      "name": "Carcinoma, Non-Small-Cell Lung",
+      "id": "MeSH:D002289"
+    },
+    {
+      "type": "condition",
+      "name": "Adenocarcinoma of Lung",
+      "id": "MeSH:D000077192"
+    },
+    {
+      "type": "condition",
+      "name": "Adenocarcinoma, Bronchiolo-Alveolar",
+      "id": "MeSH:D002282"
+    },
+    {
+      "type": "drug",
+      "name": "thalidomide",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00004859"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00004859",
+    "url": "https://clinicaltrials.gov/study/NCT00004859",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Trial was stopped early for futility",
+      "briefTitle": "Carboplatin, Paclitaxel, and Radiation Therapy With or Without Thalidomide in Patients With Stage III Non-small Cell Lung Cancer",
+      "officialTitle": "A Randomized Phase III Trial of Carboplatin, Paclitaxel and Thoracic Radiotherapy, With or Without Thalidomide, in Patients With Stage III Non-Small Cell Lung Cancer (NSCLC)",
+      "briefSummary": "This randomized phase III trial is studying carboplatin, paclitaxel, radiation therapy, and thalidomide to see how well they work compared to carboplatin, paclitaxel, and radiation therapy alone in treating patients with newly diagnosed stage III non-small cell lung cancer. Drugs used in chemotherapy use different ways to stop tumor cells from dividing so they stop growing or die. Thalidomide may stop the growth of non-small cell lung cancer by stopping blood flow to the tumor. It is not yet known if combination chemotherapy plus radiation therapy is more effective with or without thalidomide.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 589,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2014-06-02",
+      "resultReferencePmids": [
+        "17406356"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2010-03"
+  },
+  "content_hash": "sha256:d37477ef5b8c15c79d52b4639821308e212d2e49b08a62911d0779bea2159755"
+}

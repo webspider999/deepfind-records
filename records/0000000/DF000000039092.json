@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000039092",
+  "url": "https://deepfind.com/r/DF000000039092",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Assess Efficacy and Safety of Epeleuton in Patients With Hypertriglyceridemia and Type 2 Diabetes\" (233 enrolled), was terminated; reason given: \"…from an interim analysis indicating a lack of efficacy…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Assess Efficacy and Safety of Epeleuton in Patients With Hypertriglyceridemia and Type 2 Diabetes\", DS102 meets this trial's primary outcome: Percent Change in Triglycerides From Baseline to Week 16 (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Hypertriglyceridemia; Type 2 Diabetes",
+    "sample_size": 233,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: DS102 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Trial prematurely terminated on 03 May 2022 due to the results from an interim analysis indicating a lack of efficacy in the study population.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Percent Change in Triglycerides From Baseline to Week 16\"; mean; % Change in TG): DS102 2000mg (n=76): -7.886; DS102 4000mg (n=74): 5.273; Placebo (n=76): -5.130."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Hypertriglyceridemia",
+    "Type 2 Diabetes",
+    "DS102"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Hypertriglyceridemia",
+      "id": "MeSH:D015228"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Type 2",
+      "id": "MeSH:D003924"
+    },
+    {
+      "type": "drug",
+      "name": "DS102",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04365400"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04365400",
+    "url": "https://clinicaltrials.gov/study/NCT04365400",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Trial prematurely terminated on 03 May 2022 due to the results from an interim analysis indicating a lack of efficacy in the study population.",
+      "briefTitle": "Assess Efficacy and Safety of Epeleuton in Patients With Hypertriglyceridemia and Type 2 Diabetes",
+      "officialTitle": "A Randomised, Double-Blind, Placebo-Controlled, Dose Finding Phase IIb Study to Assess the Efficacy and Safety of Orally Administered Epeleuton in Patients With Hypertriglyceridemia and Type 2 Diabetes",
+      "briefSummary": "To assess the efficacy and safety of orally administered Epeleuton capsules versus placebo, in the treatment of adult patients with hypertriglyceridemia and type 2 diabetes",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 233,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-06-12"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2022-05-03"
+  },
+  "content_hash": "sha256:9c08b25aa1603dd7fa30ff69a6fd2b06db4d5a68bfcbc7c02acc54493fddfc86"
+}

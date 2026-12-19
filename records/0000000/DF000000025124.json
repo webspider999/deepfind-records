@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000025124",
+  "url": "https://deepfind.com/r/DF000000025124",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Nicotine Replacement Treatment for Pregnant Smokers - 1\", measuring Biochemically validated quit rates, was terminated; reason given: \"Efficacy rates did not show large enough differences between treatments\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Nicotine Replacement Treatment for Pregnant Smokers - 1\", 2 mg nicotine polacrilex meets this trial's primary outcome: Biochemically validated quit rates.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Tobacco Use Disorder",
+    "sample_size": 250,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: placebo (drug); 2 mg nicotine polacrilex (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Efficacy rates did not show large enough differences between treatments\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Tobacco Use Disorder",
+    "2 mg nicotine polacrilex"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Tobacco Use Disorder",
+      "id": "MeSH:D014029"
+    },
+    {
+      "type": "drug",
+      "name": "2 mg nicotine polacrilex",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00115687"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00115687",
+    "url": "https://clinicaltrials.gov/study/NCT00115687",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Efficacy rates did not show large enough differences between treatments",
+      "briefTitle": "Nicotine Replacement Treatment for Pregnant Smokers - 1",
+      "officialTitle": "Nicotine Replacement Treatment for Pregnant Smokers",
+      "briefSummary": "Smoking during pregnancy is an important modifiable cause of poor pregnancy outcomes. Even with augmented behavioral interventions, smoking cessation rates in pregnancy trials rarely exceed 20%. These low quit rates may be due to inadequate treatment of the physical dependence on nicotine. Indeed, medications, which may help to reduce nicotine withdrawal symptoms, are a first-line treatment for smoking treatment in non-pregnant smokers. However, little information is available on the safety or efficacy of medications to treat pregnant smokers.\n\nThe purpose of this trial is to evaluate the safety and effectiveness of 2 mg nicotine gum in promoting smoking cessation during pregnancy. The design is a randomized, placebo controlled trial where subjects are randomized to nicotine gum (6 weeks ad libitum use followed by a 6 week taper) or a matching placebo. Women who are doing well at the end of the trial will also be offered gum post-partum for relapse prevention.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 250,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2017-01-12",
+      "resultReferencePmids": [
+        "18827129"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2007-04"
+  },
+  "content_hash": "sha256:c2cabd9e8c875170a3b66612619451f0973c7b31e4fe543bc2dda82b78458f7b"
+}

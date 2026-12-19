@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000034921",
+  "url": "https://deepfind.com/r/DF000000034921",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Phase 2 Durvalumab (Medi4736) for Bacillus Calmette-Guérin (BCG) Refactory Urothelial Carcinoma in Situ of the Bladder\" (17 enrolled), was terminated; reason given: \"Study closed early due to futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Phase 2 Durvalumab (Medi4736) for Bacillus Calmette-Guérin (BCG) Refactory Urothelial Carcinoma in Situ of the Bladder\", Durvalumab meets this trial's primary outcome: Complete Response Rate at 6 Months.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Carcinoma in Situ of Bladder; Bladder Cancer",
+    "sample_size": 17,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Durvalumab (drug); Cystoscopy with Biopsy (procedure)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study closed early due to futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Complete Response Rate at 6 Months\"; number; percentage of participants): Durvalumab Plus Cystoscopy (n=13): 23.1."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Carcinoma in Situ of Bladder",
+    "Bladder Cancer",
+    "Durvalumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Urinary Bladder Neoplasms",
+      "id": "MeSH:D001749"
+    },
+    {
+      "type": "condition",
+      "name": "Carcinoma in Situ",
+      "id": "MeSH:D002278"
+    },
+    {
+      "type": "condition",
+      "name": "Urinary Bladder Diseases",
+      "id": "MeSH:D001745"
+    },
+    {
+      "type": "drug",
+      "name": "Durvalumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02901548"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02901548",
+    "url": "https://clinicaltrials.gov/study/NCT02901548",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study closed early due to futility",
+      "briefTitle": "Phase 2 Durvalumab (Medi4736) for Bacillus Calmette-Guérin (BCG) Refactory Urothelial Carcinoma in Situ of the Bladder",
+      "officialTitle": "A Phase 2 Study of Check Point Inhibitor, Durvalumab (Medi4736) for Bacillus Calmette-Guérin (BCG) Refractory Urothelial Carcinoma in Situ (CIS) of the Bladder",
+      "briefSummary": "The purpose of this study is to test if an experimental drug called Durvalumab (Medi4736) given by intravenous (IV) infusion is effective in treating carcinoma in situ (CIS) of the bladder that no longer responds to Bacillus Calmette-Guérin (BCG) and to collect information on the safety of these drugs and whether they cause any side effects.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 17,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-07-29"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2021-09-07"
+  },
+  "content_hash": "sha256:f0a07d49d52aaebc23da5eea28d84ac7d46552dc50b986714c0ad4ece4f51e7c"
+}

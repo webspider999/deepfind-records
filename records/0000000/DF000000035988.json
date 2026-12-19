@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000035988",
+  "url": "https://deepfind.com/r/DF000000035988",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Phase II Trial of AZD2014 in TSC1/2 Mutated or TSC1/2 Null GC Patients as Second-line Chemotherapy\", measuring Objective response rate (ORR) by RECIST 1.1, was terminated; reason given: \"lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Phase II Trial of AZD2014 in TSC1/2 Mutated or TSC1/2 Null GC Patients as Second-line Chemotherapy\", AZD2014 meets this trial's primary outcome: Objective response rate (ORR) by RECIST 1.1.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Cancer of Stomach",
+    "sample_size": 1,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: AZD2014 (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"lack of efficacy\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Cancer of Stomach",
+    "AZD2014"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Stomach Neoplasms",
+      "id": "MeSH:D013274"
+    },
+    {
+      "type": "drug",
+      "name": "AZD2014",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03082833"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03082833",
+    "url": "https://clinicaltrials.gov/study/NCT03082833",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "lack of efficacy",
+      "briefTitle": "Phase II Trial of AZD2014 in TSC1/2 Mutated or TSC1/2 Null GC Patients as Second-line Chemotherapy",
+      "officialTitle": "Samsung Medical Center",
+      "briefSummary": "Phase II trial of AZD2014 in TSC1/2 mutated or TSC1/2 null GC patients as second-line chemotherapy",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 1,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2019-05-20"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2018-11-16"
+  },
+  "content_hash": "sha256:33db7afd102965e3b4da6f622d0e3f529c6b7e531d7fca9456797ceb2146a0c3"
+}

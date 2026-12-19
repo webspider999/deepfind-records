@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000026773",
+  "url": "https://deepfind.com/r/DF000000026773",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2/3 trial, \"Imatinib Mesylate Treatment of Patients With Malignant Peripheral Nerve Sheath Tumors\", measuring Response rate assessed…, was terminated; reason given: \"stopped due to slow recruitment and no effect\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Imatinib Mesylate Treatment of Patients With Malignant Peripheral Nerve Sheath Tumors\", imatinib mesylate meets this trial's primary outcome: Response rate assessed by a Tumor MRI scan every 6 weeks or if clinically indicated.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Malignant Peripheral Nerve Sheath Tumors",
+    "sample_size": 11,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2/3 interventional study; single group; open label; primary purpose: treatment. Interventions: imatinib mesylate (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"stopped due to slow recruitment and no effect\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Malignant Peripheral Nerve Sheath Tumors",
+    "imatinib mesylate"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Neurofibrosarcoma",
+      "id": "MeSH:D018319"
+    },
+    {
+      "type": "condition",
+      "name": "Nerve Sheath Neoplasms",
+      "id": "MeSH:D018317"
+    },
+    {
+      "type": "condition",
+      "name": "Neurofibromatoses",
+      "id": "MeSH:D017253"
+    },
+    {
+      "type": "drug",
+      "name": "imatinib mesylate",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00427583"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00427583",
+    "url": "https://clinicaltrials.gov/study/NCT00427583",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "stopped due to slow recruitment and no effect",
+      "briefTitle": "Imatinib Mesylate Treatment of Patients With Malignant Peripheral Nerve Sheath Tumors",
+      "officialTitle": "An Open-label Multicenter Phase II Study of Imatinib Mesylate Treatment of Patients With Malignant Peripheral Nerve Sheath Tumors",
+      "briefSummary": "This study assesses the safety and efficacy of imatinib mesylate treatment of patients with malignant peripheral nerve sheath tumors",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 11,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2012-08-07"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19"
+  },
+  "content_hash": "sha256:94fe266b923edc9ab6296955c2fd16905c2cbe9a5f64c9601459187816fea78e"
+}

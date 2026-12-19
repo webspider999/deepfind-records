@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000041032",
+  "url": "https://deepfind.com/r/DF000000041032",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"A Study to Evaluate the Efficacy and Safety of Reldesemtiv in Patients With Amyotrophic Lateral Sclerosis (ALS)\", was terminated; reason given: \"The DMC recommended the trial be discontinued due to futility…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Study to Evaluate the Efficacy and Safety of Reldesemtiv in Patients With Amyotrophic Lateral Sclerosis (ALS)\", Reldesemtiv meets this trial's primary outcome: Effect of Reldesemtiv Versus Placebo on Functional Outcomes in Amyotrophic Lateral Sclerosis (ALS).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Amyotrophic Lateral Sclerosis",
+    "sample_size": 489,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Reldesemtiv (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The DMC recommended the trial be discontinued due to futility following a planned second interim analysis.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Effect of Reldesemtiv Versus Placebo on Functional Outcomes in Amyotrophic Lateral Sclerosis (ALS)\"; mean; score on a scale): Reldesemtiv Group, Double-Blind Period (n=323): -5.57; Placebo Group, Double-Blind Period (n=159): -4.76."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Amyotrophic Lateral Sclerosis",
+    "Reldesemtiv"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Amyotrophic Lateral Sclerosis",
+      "id": "MeSH:D000690"
+    },
+    {
+      "type": "drug",
+      "name": "Reldesemtiv",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04944784"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04944784",
+    "url": "https://clinicaltrials.gov/study/NCT04944784",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The DMC recommended the trial be discontinued due to futility following a planned second interim analysis.",
+      "briefTitle": "A Study to Evaluate the Efficacy and Safety of Reldesemtiv in Patients With Amyotrophic Lateral Sclerosis (ALS)",
+      "officialTitle": "A Phase 3, Multi-Center, Double-Blind, Randomized, Placebo-Controlled Trial to Evaluate the Efficacy and Safety of Reldesemtiv in Patients With Amyotrophic Lateral Sclerosis (ALS)",
+      "briefSummary": "The purpose of this study is to assess the effect of reldesemtiv versus placebo on functional outcomes in ALS.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 489,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-12-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2023-07-18"
+  },
+  "content_hash": "sha256:bcfd6f3998ef223baafcb24e540afa97c21e3cb7fcff1a1c722aae4896d6d6c1"
+}

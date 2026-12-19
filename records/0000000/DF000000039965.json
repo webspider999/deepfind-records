@@ -1,0 +1,129 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000039965",
+  "url": "https://deepfind.com/r/DF000000039965",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Phase 3 Trial of Pamrevlumab or Placebo in Combination With Systemic Corticosteroids in Participants With Ambulatory DMD\" (73 enrolled), was terminated; reason given: \"Study did not meet its primary endpoint\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Phase 3 Trial of Pamrevlumab or Placebo in Combination With Systemic Corticosteroids in Participants With Ambulatory DMD\", Pamrevlumab added to Corticosteroids meets this trial's primary outcome: Change From Baseline in North Star Ambulatory Assessment (NSAA) Total Score at Week 52.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Duchenne Muscular Dystrophy",
+    "sample_size": 73,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Pamrevlumab (drug); Placebo (drug); Corticosteroids (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study did not meet its primary endpoint.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Change From Baseline in North Star Ambulatory Assessment (NSAA) Total Score at Week 52\"; least-squares mean; units on a scale): Pamrevlumab (n=36): -3.022; Placebo (n=36): -2.494."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Duchenne Muscular Dystrophy",
+    "Pamrevlumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Muscular Dystrophy, Duchenne",
+      "id": "MeSH:D020388"
+    },
+    {
+      "type": "condition",
+      "name": "Muscular Dystrophies",
+      "id": "MeSH:D009136"
+    },
+    {
+      "type": "condition",
+      "name": "Muscular Disorders, Atrophic",
+      "id": "MeSH:D020966"
+    },
+    {
+      "type": "condition",
+      "name": "Muscular Diseases",
+      "id": "MeSH:D009135"
+    },
+    {
+      "type": "condition",
+      "name": "Musculoskeletal Diseases",
+      "id": "MeSH:D009140"
+    },
+    {
+      "type": "condition",
+      "name": "Neuromuscular Diseases",
+      "id": "MeSH:D009468"
+    },
+    {
+      "type": "condition",
+      "name": "Nervous System Diseases",
+      "id": "MeSH:D009422"
+    },
+    {
+      "type": "condition",
+      "name": "Genetic Diseases, Inborn",
+      "id": "MeSH:D030342"
+    },
+    {
+      "type": "condition",
+      "name": "Genetic Diseases, X-Linked",
+      "id": "MeSH:D040181"
+    },
+    {
+      "type": "drug",
+      "name": "Pamrevlumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04632940"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04632940",
+    "url": "https://clinicaltrials.gov/study/NCT04632940",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study did not meet its primary endpoint.",
+      "briefTitle": "Phase 3 Trial of Pamrevlumab or Placebo in Combination With Systemic Corticosteroids in Participants With Ambulatory DMD",
+      "officialTitle": "A Phase 3, Randomized, Double-Blind, Trial of Pamrevlumab (FG-3019) or Placebo in Combination With Systemic Corticosteroids in Ambulatory Subjects With Duchenne Muscular Dystrophy (DMD)",
+      "briefSummary": "To evaluate the efficacy and safety of pamrevlumab versus placebo in combination with systemic corticosteroids administered every 2 weeks in ambulatory participants with Duchenne muscular dystrophy (DMD) (age 6 to <12 years).",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 73,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-08-26"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2023-12-14"
+  },
+  "content_hash": "sha256:82dacf7f68b58acfc6c57d58be464a04174cfa0db4a687489366b5ffebbb9470"
+}

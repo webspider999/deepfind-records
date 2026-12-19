@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000035697",
+  "url": "https://deepfind.com/r/DF000000035697",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Safety and Efficacy of Selonsertib in Adults With Compensated Cirrhosis Due to Nonalcoholic Steatohepatitis (NASH)\", was terminated; reason given: \"This study was terminated early due to lack of efficacy…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Safety and Efficacy of Selonsertib in Adults With Compensated Cirrhosis Due to Nonalcoholic Steatohepatitis (NASH)\", SEL (selonsertib) meets this trial's primary outcome: Percentage of Participants Who Achieve a ≥ 1-Stage Improvement in Fibrosis According to the Nonalcoholic Steatohepatitis (NASH) Clinical Research Network (CRN) Classification Without Worsening of NASH (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Nonalcoholic Steatohepatitis",
+    "sample_size": 883,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: SEL (drug); Placebo to match SEL 6 mg (drug); Placebo to match SEL 18 mg (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"This study was terminated early due to lack of efficacy based on the results of the Week 48 analysis as prespecified in the clinical study protocol.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Percentage of Participants Who Achieve a ≥ 1-Stage Improvement in Fibrosis According to the Nonalcoholic…\"; number; percentage of participants): SEL 18 mg (n=354): 14.4; SEL 6 mg (n=351): 12.8; Placebo (n=172): 12.8."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Nonalcoholic Steatohepatitis",
+    "SEL (selonsertib)"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "SEL",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03053063"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03053063",
+    "url": "https://clinicaltrials.gov/study/NCT03053063",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "This study was terminated early due to lack of efficacy based on the results of the Week 48 analysis as prespecified in the clinical study protocol.",
+      "briefTitle": "Safety and Efficacy of Selonsertib in Adults With Compensated Cirrhosis Due to Nonalcoholic Steatohepatitis (NASH)",
+      "officialTitle": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study Evaluating the Safety and Efficacy of Selonsertib in Subjects With Compensated Cirrhosis Due to Nonalcoholic Steatohepatitis (NASH)",
+      "briefSummary": "The primary objective of this study is to evaluate whether selonsertib (SEL; GS-4997) can cause fibrosis regression and reduce associated complications in adults with cirrhosis due to NASH.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 883,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2020-05-07",
+      "resultReferencePmids": [
+        "31271665",
+        "30779990",
+        "32147362"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2019-05-06"
+  },
+  "content_hash": "sha256:445249196b90f295c9aef6fa6239200a6b21688f1c19fa29b289a75c97b3a830"
+}

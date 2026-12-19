@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000028519",
+  "url": "https://deepfind.com/r/DF000000028519",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"A Phase III Study to Investigate the Impact of Diamyd in Patients Newly Diagnosed With Type 1 Diabetes (EU)\" (334 enrolled), was terminated; reason given: \"The primary endpoint at 15 months was not met\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Phase III Study to Investigate the Impact of Diamyd in Patients Newly Diagnosed With Type 1 Diabetes (EU)\", rhGAD65 meets this trial's primary outcome: Meal stimulated C-peptide (area under the curve).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Type 1 Diabetes Mellitus",
+    "sample_size": 334,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: rhGAD65 (drug); rhGAD65 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The primary endpoint at 15 months was not met.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Type 1 Diabetes Mellitus",
+    "rhGAD65"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Type 1",
+      "id": "MeSH:D003922"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus",
+      "id": "MeSH:D003920"
+    },
+    {
+      "type": "drug",
+      "name": "rhGAD65",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00723411"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00723411",
+    "url": "https://clinicaltrials.gov/study/NCT00723411",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The primary endpoint at 15 months was not met.",
+      "briefTitle": "A Phase III Study to Investigate the Impact of Diamyd in Patients Newly Diagnosed With Type 1 Diabetes (EU)",
+      "officialTitle": "A Phase III, 3-Arm, Randomized, Double-Blind, Placebo-Controlled, Multicenter Study to Investigate the Impact of Diamyd on the Progression of Diabetes in Patients Newly Diagnosed With Type 1 Diabetes Mellitus (EU)",
+      "briefSummary": "The purpose of this study is to determine whether Diamyd (rhGAD65 formulated in alum) is effective in preserving the body's own insulin producing capacity in patients recently diagnosed with type 1 diabetes.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 334,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2011-10-10"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2011-08"
+  },
+  "content_hash": "sha256:ca4878dedc9132146abeef04cbfa209c85c14601a5366246e7c6db5820b34bc2"
+}

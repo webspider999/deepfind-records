@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000025609",
+  "url": "https://deepfind.com/r/DF000000025609",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Fulvestrant in Treating Patients With Recurrent Prostate Cancer\" (17 enrolled), measuring Proportion of Patients Who Respond to Treatment, was terminated; reason given: \"Closed for futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Fulvestrant in Treating Patients With Recurrent Prostate Cancer\", fulvestrant meets this trial's primary outcome: Proportion of Patients Who Respond to Treatment.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Prostate Cancer",
+    "sample_size": 17,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: fulvestrant (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Closed for futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Proportion of Patients Who Respond to Treatment.\"; number; percentage of participants): Fulvestrant (n=17): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Prostate Cancer",
+    "fulvestrant"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Prostatic Neoplasms",
+      "id": "MeSH:D011471"
+    },
+    {
+      "type": "drug",
+      "name": "fulvestrant",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00217464"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00217464",
+    "url": "https://clinicaltrials.gov/study/NCT00217464",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Closed for futility",
+      "briefTitle": "Fulvestrant in Treating Patients With Recurrent Prostate Cancer",
+      "officialTitle": "Multicenter Study of Fulvestrant (Faslodex®) in Early, Recurrent Prostate Cancer Following Local Therapy: A Phase II Trial",
+      "briefSummary": "RATIONALE: Estrogen may cause the growth of prostate cancer cells. Hormone therapy using fulvestrant may fight prostate cancer by blocking the use of estrogen by the tumor cells.\n\nPURPOSE: This phase II trial is studying how well fulvestrant works in treating patients with recurrent prostate cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 17,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2015-04-16"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2010-03"
+  },
+  "content_hash": "sha256:658861a62c29caab9e9b4281af6acef26bff8176bda5e62e64f29d22d015fdee"
+}

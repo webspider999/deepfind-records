@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000041129",
+  "url": "https://deepfind.com/r/DF000000041129",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Early Reperfusion Therapy With Intravenous Thrombolysis for Recovery of VISION in Acute Central Retinal Artery Occlusion\", was terminated; reason given: \"Stopped after prespecified interim analysis due to futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Early Reperfusion Therapy With Intravenous Thrombolysis for Recovery of VISION in Acute Central Retinal Artery Occlusion\", Tenecteplase (until trial protocol V04: Alteplase) meets this trial's primary outcome: Functional recovery at visit 3.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Central Retinal Artery Occlusion",
+    "sample_size": 127,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Tenecteplase (until trial protocol V04: Alteplase) (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Stopped after prespecified interim analysis due to futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Central Retinal Artery Occlusion",
+    "Tenecteplase (until trial protocol V04: Alteplase)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Retinal Artery Occlusion",
+      "id": "MeSH:D015356"
+    },
+    {
+      "type": "drug",
+      "name": "Tenecteplase (until trial protocol V04: Alteplase)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04965038"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04965038",
+    "url": "https://clinicaltrials.gov/study/NCT04965038",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Stopped after prespecified interim analysis due to futility",
+      "briefTitle": "Early Reperfusion Therapy With Intravenous Thrombolysis for Recovery of VISION in Acute Central Retinal Artery Occlusion",
+      "officialTitle": "Early Reperfusion Therapy With Intravenous Thrombolysis for Recovery of VISION in Acute Central Retinal Artery Occlusion",
+      "briefSummary": "Non-arteritic, thromboembolic central retinal artery occlusion (CRAO) is an acute neurovascular-ophthalmological emergency which leads to severe and permanent vision loss; no evidence-based therapy does exist. Two recent meta-analyses indicate early intravenous thrombolysis to be beneficial in CRAO. Therefore, the REVISION randomized placebo-controlled interventional trial will investigate intravenous alteplase in CRAO as it is practiced in acute ischemic stroke, i.e. within 4.5 hours after symptom onset.\n\nThe REVISION observational study will evaluate retinal changes on optical coherence tomography (OCT) in patients within 12 hours of CRAO onset, and the REVISION substudy, which will be conducted adjunct to either the interventional or the observational study, will evaluate the value of the retrobulbar spot sign for prediction of outcome and treatment response.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 127,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-05-18"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2026-04-29"
+  },
+  "content_hash": "sha256:acdb8c7db247eb1c88a278e874e062702129fbd4b7b63ddbebbb907214820b04"
+}

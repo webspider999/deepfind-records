@@ -1,0 +1,106 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000039286",
+  "url": "https://deepfind.com/r/DF000000039286",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"A Study to Assess Pulsed Inhaled Nitric Oxide vs Placebo in Subjects With Mild or Moderate COVID-19\" (191 enrolled), measuring The Number of Subjects Who Died or Had…, was terminated; reason given: \"Futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Study to Assess Pulsed Inhaled Nitric Oxide vs Placebo in Subjects With Mild or Moderate COVID-19\", INOpulse meets this trial's primary outcome: The Number of Subjects Who Died or Had Respiratory Failure.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: COVID-19; Coronavirus; Coronavirus Infection",
+    "sample_size": 191,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: INOpulse (combination product); Placebo (combination product)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"The Number of Subjects Who Died or Had Respiratory Failure\"; number of participants; Participants): Inhaled Nitric Oxide (iNO) (n=95): 12; Placebo (n=96): 10."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "COVID-19",
+    "Coronavirus",
+    "Coronavirus Infection",
+    "INOpulse"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "COVID-19",
+      "id": "MeSH:D000086382"
+    },
+    {
+      "type": "condition",
+      "name": "Coronavirus Infections",
+      "id": "MeSH:D018352"
+    },
+    {
+      "type": "condition",
+      "name": "Severe Acute Respiratory Syndrome",
+      "id": "MeSH:D045169"
+    },
+    {
+      "type": "condition",
+      "name": "Pneumonia",
+      "id": "MeSH:D011014"
+    },
+    {
+      "type": "drug",
+      "name": "INOpulse",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04421508"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04421508",
+    "url": "https://clinicaltrials.gov/study/NCT04421508",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "A Study to Assess Pulsed Inhaled Nitric Oxide vs Placebo in Subjects With Mild or Moderate COVID-19",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled Study to Assess the Efficacy and Safety of Pulsed, Inhaled Nitric Oxide (iNO) Versus Placebo in Subjects With Mild or Moderate Coronavirus (COVID-19)",
+      "briefSummary": "A randomized, double-blind, placebo-controlled study to assess the efficacy and safety of pulsed inhaled iNO compared to placebo in subjects with COVID-19.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 191,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-02-21"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2021-01-22"
+  },
+  "content_hash": "sha256:55a6a54d9d52e2a0d3d17a6c9150101420af10e9f93c2179e62acb007d6ca9e3"
+}

@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000038898",
+  "url": "https://deepfind.com/r/DF000000038898",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"CONvalescent Plasma for Hospitalized Adults With COVID-19 Respiratory Illness (CONCOR-1)\", was terminated; reason given: \"Study was terminated after the planned interim analysis as the pre-defined futility…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"CONvalescent Plasma for Hospitalized Adults With COVID-19 Respiratory Illness (CONCOR-1)\", Convalescent plasma meets this trial's primary outcome: Number of Participants Who Were Intubated or Died.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: COVID-19",
+    "sample_size": 940,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: Convalescent plasma (biological)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was terminated after the planned interim analysis as the pre-defined futility threshold was met\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Number of Participants Who Were Intubated or Died\"; number of participants; Participants): Convalescent Plasma (n=614): 199; Standard of Care (n=307): 86."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "COVID-19",
+    "Convalescent plasma"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "COVID-19",
+      "id": "MeSH:D000086382"
+    },
+    {
+      "type": "drug",
+      "name": "Convalescent plasma",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04348656"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04348656",
+    "url": "https://clinicaltrials.gov/study/NCT04348656",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study was terminated after the planned interim analysis as the pre-defined futility threshold was met",
+      "briefTitle": "CONvalescent Plasma for Hospitalized Adults With COVID-19 Respiratory Illness (CONCOR-1)",
+      "officialTitle": "A Randomized Open-Label Trial of CONvalenscent Plasma for Hospitalized Adults With Acute COVID-19 Respiratory Illness (CONCOR-1)",
+      "briefSummary": "There is currently no treatment available for COVID-19, the acute respiratory illness caused by the novel SAR-CoV-2. Convalescent plasma from patients who have recovered from COVID-19 that contains antibodies to the virus is a potential therapy. On March 25th, 2020, the FDA approved the use of convalescent plasma under the emergency investigational new drug (eIND) category. Randomized trials are needed to determine the efficacy and safety of COVID-19 convalescent plasma for acute COVID-19 infection.\n\nThe objective of the CONCOR-1 trial is to determine the efficacy of transfusion of COVID-19 convalescent plasma to adult patients admitted to hospital with COVID-19 infection at decreasing the frequency of in-hospital mortality in patients hospitalized for COVID-19.\n\nIt is hypothesized that treating hospitalized COVID-19 patients with convalescent plasma early in their clinical course will reduce the risk of death, and that other outcomes will be improved including risk of intubation, and length of ICU and hospital stay.\n\nThis pan-Canadian clinical trial has the potential to improve patient outcomes and reduce the burden on health care resources including reducing the need for ICU beds and ventilators.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 940,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-03-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2021-06-16"
+  },
+  "content_hash": "sha256:0064d982780bd944b8f90c5470e1e1bc4b7d2ddaf19d512a0e0100d869a65c5a"
+}

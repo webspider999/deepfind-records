@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000042390",
+  "url": "https://deepfind.com/r/DF000000042390",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Study of Etavopivat for the Treatment of Anemia in Patients With Myelodysplastic Syndromes (MDS)\" (17 enrolled), was terminated; reason given: \"Futility assessment concluded low likelihood of the trial…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Study of Etavopivat for the Treatment of Anemia in Patients With Myelodysplastic Syndromes (MDS)\", Etavopivat meets this trial's primary outcome: Percentage of Participants With Hematologic Improvement- Erythroid (HI-E) Response for >=8 Weeks Within 24 Weeks of Etavopivat Treatment.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Very Low Risk, Low Risk, or Intermediate Risk MDS Per IPSS-R",
+    "sample_size": 17,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Etavopivat (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility assessment concluded low likelihood of the trial showing meaningful patient benefit.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Percentage of Participants With Hematologic Improvement- Erythroid (HI-E) Response for >=8 Weeks Within 24 Weeks of…\"; number; Percentage of participants): Non-transfusion Dependent (n=1): 0; Low Transfusion Burden (n=2): 50; High Transfusion Burden (n=4): 25."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Very Low Risk, Low Risk, or Intermediate Risk MDS Per IPSS-R",
+    "Etavopivat"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Anemia",
+      "id": "MeSH:D000740"
+    },
+    {
+      "type": "condition",
+      "name": "Myelodysplastic Syndromes",
+      "id": "MeSH:D009190"
+    },
+    {
+      "type": "drug",
+      "name": "Etavopivat",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05568225"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05568225",
+    "url": "https://clinicaltrials.gov/study/NCT05568225",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility assessment concluded low likelihood of the trial showing meaningful patient benefit.",
+      "briefTitle": "A Study of Etavopivat for the Treatment of Anemia in Patients With Myelodysplastic Syndromes (MDS)",
+      "officialTitle": "A Phase 2 Open-Label Study to Evaluate Etavopivat for the Treatment of Anemia in Patients With Myelodysplastic Syndromes (MDS)",
+      "briefSummary": "The purpose of this study is to evaluate the safety and efficacy of etavopivat (FT-4202) for the treatment of anemia in adult patients with very low risk, low risk, or intermediate risk MDS.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 17,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-09-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2024-07-15"
+  },
+  "content_hash": "sha256:7aaf5f1a58a82ad99aa979bd8f7a6c7becacb6e77fac4f38adf28fb5ffb25c43"
+}

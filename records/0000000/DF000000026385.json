@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000026385",
+  "url": "https://deepfind.com/r/DF000000026385",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Safety and Efficacy Study of Siltuximab (CNTO 328) in Male Subjects With Metastatic Hormone-Refractory Prostate Cancer (HRPC)\", was terminated; reason given: \"…(IDMC) evaluation for lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Safety and Efficacy Study of Siltuximab (CNTO 328) in Male Subjects With Metastatic Hormone-Refractory Prostate Cancer (HRPC)\", Siltuximab added to Mitoxantrone and Prednisone meets this trial's primary outcome: Part 2: Progression Free Survival (PFS) (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Cancer, Prostate",
+    "sample_size": 106,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: Mitoxantrone (drug); Siltuximab (drug); Prednisone (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Prematurely stopped after Independent Data Monitoring Committee (IDMC) evaluation for lack of efficacy.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Part 2: Progression Free Survival (PFS)\"; median; days): Part 2: Mitoxantrone + Prednisone (n=49): 228.0; Part 2: Mitoxantrone + Prednisone + Siltuximab (n=48): 97.0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Cancer, Prostate",
+    "Siltuximab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Prostatic Neoplasms",
+      "id": "MeSH:D011471"
+    },
+    {
+      "type": "condition",
+      "name": "Neoplasms",
+      "id": "MeSH:D009369"
+    },
+    {
+      "type": "drug",
+      "name": "Siltuximab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00385827"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00385827",
+    "url": "https://clinicaltrials.gov/study/NCT00385827",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Prematurely stopped after Independent Data Monitoring Committee (IDMC) evaluation for lack of efficacy.",
+      "briefTitle": "A Safety and Efficacy Study of Siltuximab (CNTO 328) in Male Subjects With Metastatic Hormone-Refractory Prostate Cancer (HRPC)",
+      "officialTitle": "A Phase 2, Multicenter, Open-Label Study of CNTO 328 (Anti-IL-6 Monoclonal Antibody) in Combination With Mitoxantrone Versus Mitoxantrone in Subjects With Metastatic Hormone-Refractory Prostate Cancer (HRPC)",
+      "briefSummary": "The purpose of this study is to assess the safety and efficacy of siltuximab administered in combination with mitoxantrone and prednisone in participants with metastatic (spread of cancer cells from one part of the body to another) hormone-refractory (not responding to treatment) prostate cancer (abnormal tissue that grows and spreads in the body) (HRPC).",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 106,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2014-08-20"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2008-11"
+  },
+  "content_hash": "sha256:7a17a2dc38a11eb403d0c8766229095d3ac7350796de5d83cfe171968bfb53bd"
+}

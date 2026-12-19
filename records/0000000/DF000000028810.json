@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000028810",
+  "url": "https://deepfind.com/r/DF000000028810",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 4 trial, \"Effect on Bleeding When Using FloSeal Matrix™ in Subjects Undergoing Endoscopic Vein Harvest (EVH)\" (50 enrolled), was terminated; reason given: \"No statistical differences on study endpoints between groups\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Effect on Bleeding When Using FloSeal Matrix™ in Subjects Undergoing Endoscopic Vein Harvest (EVH)\", FloSeal Matrix meets this trial's primary outcome: Number of Participants With Decreased Bleeding.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Bleeding",
+    "sample_size": 50,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 4 interventional study; randomised; parallel groups; single-blind; primary purpose: treatment. Interventions: FloSeal Matrix (biological)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"No statistical differences on study endpoints between groups.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Number of Participants With Decreased Bleeding\"; number; participants): FloSeal Matrix (n=25): 25; Control (n=19): 19."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Bleeding",
+    "FloSeal Matrix"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "FloSeal Matrix",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00742313"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00742313",
+    "url": "https://clinicaltrials.gov/study/NCT00742313",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "No statistical differences on study endpoints between groups.",
+      "briefTitle": "Effect on Bleeding When Using FloSeal Matrix™ in Subjects Undergoing Endoscopic Vein Harvest (EVH)",
+      "officialTitle": "Effect on Bleeding When Using FloSeal Matrix™ in Subjects Undergoing Endoscopic Vein Harvest (EVH)",
+      "briefSummary": "This is a prospective, randomized trial to see in patients undergoing coronary artery bypass grafting and endoscopically-harvested greater saphenous vein, if using FloSeal Matrix in the endoscopically-harvested saphenous vein wound bed decreases bleeding and complications.",
+      "phases": [
+        "PHASE4"
+      ],
+      "enrollmentInfo": {
+        "count": 50,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2014-03-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2012-09"
+  },
+  "content_hash": "sha256:635dde6f1e725d1c3a2f2b239e0a949bae5878f1e89f48fb2eb1305ba856265b"
+}

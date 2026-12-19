@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000029877",
+  "url": "https://deepfind.com/r/DF000000029877",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Trial Using Integuseal as Microbial Sealant for Arterial Bypass Surgery on Lower Extremities\", was terminated; reason given: \"Interim analyses showed insufficient result. Termination for reasons of futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Trial Using Integuseal as Microbial Sealant for Arterial Bypass Surgery on Lower Extremities\", Application of Integuseal sealant meets this trial's primary outcome: Postoperative wound infections.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Arterial Obstructive Diseases (planned enrolment 450, an estimate; not the number actually enrolled)"
+  },
+  "method": {
+    "description": "Interventional study; randomised; parallel groups; single-blind; primary purpose: prevention. Interventions: Application of Integuseal sealant (procedure)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Interim analyses showed insufficient result. Termination for reasons of futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Arterial Obstructive Diseases",
+    "Application of Integuseal sealant"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Arterial Occlusive Diseases",
+      "id": "MeSH:D001157"
+    },
+    {
+      "type": "condition",
+      "name": "Surgical Wound Infection",
+      "id": "MeSH:D013530"
+    },
+    {
+      "type": "method",
+      "name": "Application of Integuseal sealant",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00940979"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00940979",
+    "url": "https://clinicaltrials.gov/study/NCT00940979",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Interim analyses showed insufficient result. Termination for reasons of futility",
+      "briefTitle": "Trial Using Integuseal as Microbial Sealant for Arterial Bypass Surgery on Lower Extremities",
+      "officialTitle": "Prospective Randomised Trial Using Integuseal as Microbial Sealant for Arterial Bypass Surgery on Lower Extremities",
+      "briefSummary": "The purpose of this study is to prove a reduction of postoperative wound infections after direct preoperative use of a microbial sealant in the form of Integuseal for vascular procedures on lower extremities.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 450,
+        "type": "ESTIMATED"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-08-13"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2011-05"
+  },
+  "content_hash": "sha256:87054d8717c39fdb78e0aab12fcfeb58c3eda1de71b7afac0a454918d6d4b744"
+}

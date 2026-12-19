@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000034339",
+  "url": "https://deepfind.com/r/DF000000034339",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Study of EG-1962 Compared to Standard of Care Oral Nimodipine in Adults With Aneurysmal Subarachnoid Hemorrhage\", was terminated; reason given: \"DMC review concluded study has a low probability of meeting…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Study of EG-1962 Compared to Standard of Care Oral Nimodipine in Adults With Aneurysmal Subarachnoid Hemorrhage\", EG-1962 (nimodipine microparticles), compared with Enteral Nimodipine, meets this trial's primary outcome: Proportion of subjects with a favorable outcome measured on the Extended Glasgow Outcome Scale [Primary Efficacy Endpoint].",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Subarachnoid Hemorrhage, Aneurysmal (planned enrolment 374, an estimate; not the number actually enrolled)"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: EG-1962 (nimodipine microparticles) (drug); Enteral Nimodipine (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"DMC review concluded study has a low probability of meeting its primary endpoint\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Subarachnoid Hemorrhage, Aneurysmal",
+    "EG-1962 (nimodipine microparticles)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Subarachnoid Hemorrhage",
+      "id": "MeSH:D013345"
+    },
+    {
+      "type": "condition",
+      "name": "Aneurysm, Ruptured",
+      "id": "MeSH:D017542"
+    },
+    {
+      "type": "drug",
+      "name": "EG-1962 (nimodipine microparticles)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02790632"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02790632",
+    "url": "https://clinicaltrials.gov/study/NCT02790632",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "DMC review concluded study has a low probability of meeting its primary endpoint",
+      "briefTitle": "Study of EG-1962 Compared to Standard of Care Oral Nimodipine in Adults With Aneurysmal Subarachnoid Hemorrhage",
+      "officialTitle": "Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Efficacy and Safety Study Comparing EG-1962 to Standard of Care Oral Nimodipine in Adults With Aneurysmal Subarachnoid Hemorrhage",
+      "briefSummary": "This study compares EG-1962 to enteral nimodipine in the treatment of aneurysmal subarachnoid hemorrhage.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 374,
+        "type": "ESTIMATED"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2018-07-26"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2018-06"
+  },
+  "content_hash": "sha256:5ee0fefef10ba7d14dbbfb8683ab5dec82f5d8e8aafee171445842e33ce8f0b3"
+}

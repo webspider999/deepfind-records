@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000041323",
+  "url": "https://deepfind.com/r/DF000000041323",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"A Study to Evaluate the Efficacy and Safety of Birtamimab in Mayo Stage IV Patients With AL Amyloidosis\", was terminated; reason given: \"The AFFIRM-AL clinical trial did not meet its primary endpoint\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Study to Evaluate the Efficacy and Safety of Birtamimab in Mayo Stage IV Patients With AL Amyloidosis\", Birtamimab meets this trial's primary outcome: Time to All-cause Mortality for the Double Blind Phase.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Light Chain (AL) Amyloidosis",
+    "sample_size": 208,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Birtamimab (drug); Placebo (other); Standard of Care Chemotherapy (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The AFFIRM-AL clinical trial did not meet its primary endpoint.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Time to All-cause Mortality for the Double Blind Phase\"; number of participants; Participants; 2 rows): Birtamimab (24 mg/kg) + Standard of Care (n=139): \"Event (Death) Occurred\" 32, \"Number of Subjects Censored\" 107; Placebo + Standard of Care (n=68): \"Event (Death) Occurred\" 17, \"Number of Subjects Censored\" 51."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Light Chain (AL) Amyloidosis",
+    "Birtamimab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Amyloidosis",
+      "id": "MeSH:D000686"
+    },
+    {
+      "type": "drug",
+      "name": "Birtamimab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04973137"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04973137",
+    "url": "https://clinicaltrials.gov/study/NCT04973137",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The AFFIRM-AL clinical trial did not meet its primary endpoint.",
+      "briefTitle": "A Study to Evaluate the Efficacy and Safety of Birtamimab in Mayo Stage IV Patients With AL Amyloidosis",
+      "officialTitle": "A Phase 3, Randomized, Multicenter, Double-Blind, Placebo-Controlled, Efficacy and Safety Study of Birtamimab Plus Standard of Care vs. Placebo Plus Standard of Care in Mayo Stage IV Subjects With Light Chain (AL) Amyloidosis",
+      "briefSummary": "A Phase 3 study to evaluate the efficacy and safety of birtamimab plus standard of care compared to placebo plus standard of care in Mayo Stage IV patients with AL amyloidosis.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 208,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-12-16"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2025-06-20"
+  },
+  "content_hash": "sha256:bd05fe4dd4535566394cb72a727ca3363f9e58aa0e55f16e36a2800533e2ee6e"
+}

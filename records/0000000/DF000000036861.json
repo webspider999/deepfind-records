@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000036861",
+  "url": "https://deepfind.com/r/DF000000036861",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"An Investigational Study of Experimental Medication BMS-986165 in Participants With Moderate to Severe Crohn's Disease\", was terminated; reason given: \"Trial terminated because of lack of efficacy in the short term…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"An Investigational Study of Experimental Medication BMS-986165 in Participants With Moderate to Severe Crohn's Disease\", BMS-986165 meets this trial's primary outcome: Percent of Participants Achieving Clinical Remission at Week 12 (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Granulomatous Colitis; Crohn's Disease; Crohn's Enteritis; Granulomatous Enteritis",
+    "sample_size": 239,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: BMS-986165 (drug); Placebo (other)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Trial terminated because of lack of efficacy in the short term acute phase\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Percent of Participants Achieving Clinical Remission at Week 12\"; number; Percent of Participants): Placebo (n=60): 28.3; 3 mg BMS-986165 (n=86): 32.6; 6 mg BMS-986165 (n=84): 21.4; 12 mg BMS-986165 (n=9): 22.2."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Granulomatous Colitis",
+    "Crohn's Disease",
+    "Crohn's Enteritis",
+    "Granulomatous Enteritis",
+    "BMS-986165"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Crohn Disease",
+      "id": "MeSH:D003424"
+    },
+    {
+      "type": "drug",
+      "name": "BMS-986165",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03599622"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03599622",
+    "url": "https://clinicaltrials.gov/study/NCT03599622",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Trial terminated because of lack of efficacy in the short term acute phase",
+      "briefTitle": "An Investigational Study of Experimental Medication BMS-986165 in Participants With Moderate to Severe Crohn's Disease",
+      "officialTitle": "A Phase 2 Randomized, Double-Blind, Placebo-Controlled Study of the Safety and Efficacy of BMS-986165 in Subjects With Moderate to Severe Crohn's Disease",
+      "briefSummary": "The purpose of this study is to assess the safety and effectiveness of BMS-986165 compared to placebo in participants with moderately to severely active Crohn's Disease.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 239,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-07-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2023-10-23"
+  },
+  "content_hash": "sha256:a09c291d5dedb2264dbaf9e3f95e599439b802c7ac117f230f0696444d942551"
+}

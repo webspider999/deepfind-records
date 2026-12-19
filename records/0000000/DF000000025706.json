@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000025706",
+  "url": "https://deepfind.com/r/DF000000025706",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Moxonidine in Patients Undergoing Vascular Surgery\" (141 enrolled), measuring over-all mortality, was terminated; reason given: \"Study was stopped after pre-definied interim analysis because of no effects\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Moxonidine in Patients Undergoing Vascular Surgery\", moxonidine meets this trial's primary outcome: over-all mortality.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Cardiac Disease; Vascular Surgery",
+    "sample_size": 141,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: prevention. Interventions: moxonidine (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was stopped after pre-definied interim analysis because of no effects\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Cardiac Disease",
+    "Vascular Surgery",
+    "moxonidine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Heart Diseases",
+      "id": "MeSH:D006331"
+    },
+    {
+      "type": "drug",
+      "name": "moxonidine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00244504"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00244504",
+    "url": "https://clinicaltrials.gov/study/NCT00244504",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study was stopped after pre-definied interim analysis because of no effects",
+      "briefTitle": "Moxonidine in Patients Undergoing Vascular Surgery",
+      "officialTitle": "The Effects of Small Doses of Moxonidine in Patients Undergoing Vascular Surgery",
+      "briefSummary": "Investigating the perioperative effect of moxonidine. In a randomized double-blind fashion, patients undergoing vascular surgery will receive moxonidine 0.2 mg or placebo from the day before surgery until day 4 after surgery. Holter-EKG for 48 h, starting just before surgery. Repeated 12-lead EKG, measurements of Troponin I and BNP, clinical visitations, follow-up interviews at 6 and 12 months",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 141,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2009-11-10"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2006-03"
+  },
+  "content_hash": "sha256:330fef8b8621a5540168b0a8c6e16ac6eca6be93d6bf4e9b14151aae1927c12c"
+}

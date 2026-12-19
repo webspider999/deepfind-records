@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000033369",
+  "url": "https://deepfind.com/r/DF000000033369",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Assessment of the Overstich Technique for the Management of Weight Regain After Gastric Bypass\", was terminated; reason given: \"Following the occurrence of four serious adverse events in the APOLLO group and after…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Assessment of the Overstich Technique for the Management of Weight Regain After Gastric Bypass\", Regular endoscopy + endogastric suturing can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: the Management of Weight Regain After Gastric Bypass by Endoscopic Suturing",
+    "sample_size": 74,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; randomised; parallel groups; single-blind; primary purpose: treatment. Interventions: Regular endoscopy + endogastric suturing (device); Regular endoscopy (diagnostic test)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Following the occurrence of four serious adverse events in the APOLLO group and after discussion with the investigator, we consider that this minimally invasive protocol causes an increased risk of morbidity and mortality.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "the Management of Weight Regain After Gastric Bypass by Endoscopic Suturing",
+    "Regular endoscopy + endogastric suturing"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Obesity",
+      "id": "MeSH:D009765"
+    },
+    {
+      "type": "other",
+      "name": "Regular endoscopy + endogastric suturing",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02048033"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02048033",
+    "url": "https://clinicaltrials.gov/study/NCT02048033",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Following the occurrence of four serious adverse events in the APOLLO group and after discussion with the investigator, we consider that this minimally invasive protocol causes an increased risk of morbidity and mortality.",
+      "briefTitle": "Assessment of the Overstich Technique for the Management of Weight Regain After Gastric Bypass.",
+      "officialTitle": "Medico-economic Evaluation of the Management of Weight Regain After Gastric Bypass by Gastrointestinal Narrowing of Jejunal Anastomosis by Endoscopic Suturing: Apollo Endosurgery OverStitch Technical",
+      "briefSummary": "Prospective multicenters randomized study to compare the efficiency and the socioeconomic impact of the endoscopic management (Overstitch technique) of weight regain after gastric bypass surgery to non invasive treatment",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 74,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2025-10-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2017-04-11"
+  },
+  "content_hash": "sha256:5966f587c80b151395006fbf1176c0ff5cb4f90c97bf1b87e2d8a9a7d68b1673"
+}

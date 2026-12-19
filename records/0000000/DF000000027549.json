@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000027549",
+  "url": "https://deepfind.com/r/DF000000027549",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Cetuximab and Capecitabine in Treating Patients With Metastatic Colorectal Cancer That Failed Irinotecan Treatment\", was terminated; reason given: \"Study was terminated early due to lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Cetuximab and Capecitabine in Treating Patients With Metastatic Colorectal Cancer That Failed Irinotecan Treatment\", the combination of cetuximab and capecitabine meets this trial's primary outcome: Response Rate.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Colorectal Cancer",
+    "sample_size": 13,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: cetuximab (biological); capecitabine (drug); gene expression analysis (genetic); microarray analysis (genetic); polymorphism analysis (genetic); reverse transcriptase-polymerase chain reaction (genetic); immunohistochemistry staining method (other)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was terminated early due to lack of efficacy.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Response Rate\"; number; number of responding participants): Arm 1 (n=13): 1."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Colorectal Cancer",
+    "cetuximab",
+    "capecitabine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Colorectal Neoplasms",
+      "id": "MeSH:D015179"
+    },
+    {
+      "type": "condition",
+      "name": "Colonic Neoplasms",
+      "id": "MeSH:D003110"
+    },
+    {
+      "type": "condition",
+      "name": "Rectal Neoplasms",
+      "id": "MeSH:D012004"
+    },
+    {
+      "type": "drug",
+      "name": "cetuximab",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "capecitabine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00538291"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00538291",
+    "url": "https://clinicaltrials.gov/study/NCT00538291",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study was terminated early due to lack of efficacy.",
+      "briefTitle": "Cetuximab and Capecitabine in Treating Patients With Metastatic Colorectal Cancer That Failed Irinotecan Treatment",
+      "officialTitle": "CA225103: A Phase II Study of a Combination of Cetuximab and Capecitabine in Patients With Metastatic Colorectal Cancer After Progression on Previous Fluoropyrimidine Containing Therapy",
+      "briefSummary": "RATIONALE: Monoclonal antibodies such as cetuximab, can block tumor growth in different ways. Some block the ability of tumor cells to grow and spread. Others find tumor cells and help kill them or carry tumor-killing substances to them. Cetuximab may also stop the growth of colorectal cancer by blocking blood flow to the tumor. Drugs used in chemotherapy, such as capecitabine, work in different ways to stop the growth of tumor cells, either by killing the cells or by stopping them from dividing. Giving cetuximab together with capecitabine may kill more tumor cells.\n\nPURPOSE: This phase II trial is studying how well giving cetuximab together with capecitabine work in treating patients with metastatic colorectal cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 13,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2014-08-28"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19"
+  },
+  "content_hash": "sha256:6a727c3ae2bfb13f81620c1f8ef214d7f5f7e6d911b8291ac1b3715d4bb5cad3"
+}

@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000028131",
+  "url": "https://deepfind.com/r/DF000000028131",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Trial Of [S,S]-Reboxetine In Patients With Chronic Painful Diabetic Peripheral Neuropathy\", was terminated; reason given: \"Study was terminated for futility following the planned interim analysis\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Trial Of [S,S]-Reboxetine In Patients With Chronic Painful Diabetic Peripheral Neuropathy\", \"[S,S]-Reboxetine\" meets this trial's primary outcome: Change from baseline in weekly average pain score.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Diabetic Neuropathies",
+    "sample_size": 330,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Placebo (drug); [S,S]-Reboxetine (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study was terminated for futility following the planned interim analysis.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Diabetic Neuropathies",
+    "[S,S]-Reboxetine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Diabetic Neuropathies",
+      "id": "MeSH:D003929"
+    },
+    {
+      "type": "drug",
+      "name": "[S,S]-Reboxetine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00625833"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00625833",
+    "url": "https://clinicaltrials.gov/study/NCT00625833",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study was terminated for futility following the planned interim analysis.",
+      "briefTitle": "A Trial Of [S,S]-Reboxetine In Patients With Chronic Painful Diabetic Peripheral Neuropathy.",
+      "officialTitle": "A Randomized, Double-Blind Placebo Controlled Trial Of [S,S]-Reboxetine In Patients With Chronic Painful Diabetic Peripheral Neuropathy.",
+      "briefSummary": "This is a trial to investigate the effectiveness and safety of [S,S]-Reboxetine in relieving chronic peripheral pain suffered by patients with diabetes. Some evidence for the effectiveness of [S,S]- Reboxetine in relieving chronic pain has been seen in 3 completed trials.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 330,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2019-12-13"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2008-11"
+  },
+  "content_hash": "sha256:626226aea856914eadff6f7c0add310833fd767d12c7dbfba294b3b7e07d9536"
+}

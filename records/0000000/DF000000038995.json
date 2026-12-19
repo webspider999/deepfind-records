@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000038995",
+  "url": "https://deepfind.com/r/DF000000038995",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Efficacy and Safety of aerosolizedDornase Alfa Administration in Patients With COVID19 Induced ARDS (COVIDORNASE)\" (77 enrolled), was terminated; reason given: \"No signal of benefit of treatment\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Efficacy and Safety of aerosolizedDornase Alfa Administration in Patients With COVID19 Induced ARDS (COVIDORNASE)\", Dornase Alfa Inhalation Solution [Pulmozyme], compared with standard procedure, meets this trial's primary outcome: Efficacy of intratracheal administration: occurrence of at least one grade improvement.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: COVID-19; Acute Respiratory Distress Syndrome",
+    "sample_size": 77,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; single-blind; primary purpose: treatment. Interventions: Dornase Alfa Inhalation Solution [Pulmozyme] (drug); standard procedure (procedure)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"No signal of benefit of treatment.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "COVID-19",
+    "Acute Respiratory Distress Syndrome",
+    "Dornase Alfa Inhalation Solution [Pulmozyme]"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "COVID-19",
+      "id": "MeSH:D000086382"
+    },
+    {
+      "type": "condition",
+      "name": "Respiratory Distress Syndrome",
+      "id": "MeSH:D012128"
+    },
+    {
+      "type": "drug",
+      "name": "Dornase Alfa Inhalation Solution [Pulmozyme]",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04355364"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04355364",
+    "url": "https://clinicaltrials.gov/study/NCT04355364",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "No signal of benefit of treatment.",
+      "briefTitle": "Efficacy and Safety of aerosolizedDornase Alfa Administration in Patients With COVID19 Induced ARDS (COVIDORNASE)",
+      "officialTitle": "Efficacy and Safety of Dornase Alfa Aerosol in ARDS Secondary to SARS-CoV-2 Coronavirus Respiratory Infection - COVID-19",
+      "briefSummary": "This study plans to learn more about the effects of Dornase Alfa in COVID19 (coronavirus disease of 2019) patients, the medical condition caused by the Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2). Dornase Alfa is a FDA-approved drug for the treatment of cystic fibrosis, which facilitates mucus clearance by cutting apart neutrophil-derived extracellular double-stranded DNA. This study intends to define the impact of aerosolized intra-tracheal Dornase Alfa administration on the severity and progression of acute respiratory distress syndrome (ARDS) in COVID-19 patients. This drug might make lung mucus thinner and looser, promoting improved clearance of secretions and reduce extracellular double-stranded DNA-induced hyperinflammation in alveoli, preventing further damage to the lungs.\n\nThe study will recruit mechanically ventilated patients hospitalized in ICU who have been diagnosed with COVID-19 and meet ARDS criteria. It is a prospective, randomized, controlled, multicentric, open-label clinical trial.\n\nThe goal is to recruit 100 patients.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 77,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2022-01-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2021-12-20"
+  },
+  "content_hash": "sha256:36a240df6683abfca83fa79fac987b6622f0f056d93d10554569f1e2c0225db3"
+}

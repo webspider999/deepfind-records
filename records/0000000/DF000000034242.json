@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000034242",
+  "url": "https://deepfind.com/r/DF000000034242",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Clinical Study of Pulsed, Inhaled Nitric Oxide Versus Placebo in Symptomatic Subjects With PAH\", measuring Change in 6-minute Walk Distance…, was terminated; reason given: \"Trial stopped for futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Clinical Study of Pulsed, Inhaled Nitric Oxide Versus Placebo in Symptomatic Subjects With PAH\", Inhaled Nitric Oxide 75 mcg/kg IBW/hr meets this trial's primary outcome: Change in 6-minute Walk Distance (6MWD) From Baseline (Randomization) to End of Treatment Period (Week 18).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pulmonary Arterial Hypertension",
+    "sample_size": 207,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Inhaled Nitric Oxide 75 mcg/kg IBW/hr (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Trial stopped for futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Change in 6-minute Walk Distance (6MWD) From Baseline (Randomization) to End of Treatment Period (Week 18)\"; least-squares mean; meters): Inhaled Nitric Oxide 75mcg/KgIBW/Hr (n=52): 4.88; Placebo (n=58): 2.89."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pulmonary Arterial Hypertension",
+    "Inhaled Nitric Oxide 75 mcg/kg IBW/hr"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pulmonary Arterial Hypertension",
+      "id": "MeSH:D000081029"
+    },
+    {
+      "type": "drug",
+      "name": "Inhaled Nitric Oxide 75 mcg/kg IBW/hr",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02725372"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02725372",
+    "url": "https://clinicaltrials.gov/study/NCT02725372",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Trial stopped for futility",
+      "briefTitle": "Clinical Study of Pulsed, Inhaled Nitric Oxide Versus Placebo in Symptomatic Subjects With PAH",
+      "officialTitle": "A Phase 3, Placebo Controlled, Double-Blind, Randomized, Clinical Study to Determine Efficacy, Safety, and Tolerability of Pulsed, Inhaled Nitric Oxide (iNO) Versus Placebo in Symptomatic Subjects With PAH (Part 1 and Part 2)",
+      "briefSummary": "Phase 3, placebo controlled, double-blind, randomized clinical study to determine safety, tolerability, and efficacy of pulsed, inhaled nitric oxide (iNO) versus placebo in symptomatic subjects with pulmonary arterial hypertension (PAH). Part 1 and Part 2",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 207,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-02-21"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2018-08"
+  },
+  "content_hash": "sha256:a25c6b003bf900f0a4add394418419e97bee907be0975a9c8979a59d2fac3545"
+}

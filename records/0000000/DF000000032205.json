@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000032205",
+  "url": "https://deepfind.com/r/DF000000032205",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2/3 trial, \"Study of the Effect of Eplerenone on Heart Function in Women Receiving Anthracycline Chemotherapy for Breast Cancer\" (44 enrolled), measuring Change in average E'…, was terminated; reason given: \"Futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Study of the Effect of Eplerenone on Heart Function in Women Receiving Anthracycline Chemotherapy for Breast Cancer\", Eplerenone meets this trial's primary outcome: Change in average E' (averaged septal E' and lateral E').",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Breast Cancer",
+    "sample_size": 44,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2/3 interventional study; randomised; parallel groups; triple-blind; primary purpose: prevention. Interventions: Eplerenone (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Breast Cancer",
+    "Eplerenone"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms",
+      "id": "MeSH:D001943"
+    },
+    {
+      "type": "condition",
+      "name": "Heart Failure, Diastolic",
+      "id": "MeSH:D054144"
+    },
+    {
+      "type": "drug",
+      "name": "Eplerenone",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01708798"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01708798",
+    "url": "https://clinicaltrials.gov/study/NCT01708798",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "Study of the Effect of Eplerenone on Heart Function in Women Receiving Anthracycline Chemotherapy for Breast Cancer",
+      "officialTitle": "A Prospective Randomized Placebo-controlled Study of the Effect of Eplerenone on Left Ventricular Diastolic Function in Women Receiving Anthracycline Therapy for Breast Cancer",
+      "briefSummary": "Doxorubicin and other anthracyclines are commonly used to treat breast cancer and other types of cancer. Unfortunately, they can cause heart muscle damage, resulting in scarring, abnormal contraction and relaxation, and heart failure symptoms. This side effect occurs more frequently at higher doses, and limits the total dose that can be given to cancer patients. Eplerenone is an oral medication that prevents or reverses heart damage in other disease states, and is commonly used to treat heart failure. This study will investigate the use of eplerenone to protect the heart from these harmful side effects of doxorubicin.\n\nFew therapies have been shown to prevent heart damage in patients receiving anthracyclines. Small studies have suggested that other heart failure medications (ACE inhibitors, beta-blockers) may reduce the incidence of cardiac toxicity, but eplerenone and other drugs in its class (aldosterone antagonists) have not previously been studied. Eplerenone inhibits enzyme pathways that cause scarring of the heart, and animal studies suggest that anthracyclines cause damage through these same pathways.\n\nThis study aims to investigate whether eplerenone protects the heart from the harmful effects of doxorubicin chemotherapy. Specifically, it will measure the effect that eplerenone has on heart muscle relaxation. It will randomly assign women undergoing chemotherapy with doxorubicin to one of two groups: one group will receive eplerenone, and the other group will receive placebo (sugar) pills. The subjects will not know which type of pills they are taking. Heart muscle relaxation will be measured at baseline, after completion of chemotherapy (8-12 weeks), and after 6 months. There will also be various blood tests measured in the study subjects, to determine whether there might be certain blood tests that identify patients at particularly high risk of heart toxicity after doxorubicin therapy.",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 44,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2017-01-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2016-11"
+  },
+  "content_hash": "sha256:549b275834f405df0f66b0ded38f23e91df160e5a17f869ed51ffb4ba314264c"
+}

@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000031526",
+  "url": "https://deepfind.com/r/DF000000031526",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"A Pilot Study on the Effects of ILARIS® on Patients With Proliferative Diabetic Retinopathy (PDRP)\", was terminated; reason given: \"…of the interim analysis showed that the primary endpoint was not met\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Pilot Study on the Effects of ILARIS® on Patients With Proliferative Diabetic Retinopathy (PDRP)\", CANAKINUMAB (ILARIS®) meets this trial's primary outcome: Regression of retinal neovascularizations (NVE and NVD) in FA.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Proliferative Diabetic Retinopathy",
+    "sample_size": 6,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: CANAKINUMAB (ILARIS®) (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The results of the interim analysis showed that the primary endpoint was not met\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Proliferative Diabetic Retinopathy",
+    "CANAKINUMAB (ILARIS®)"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "CANAKINUMAB (ILARIS®)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01589029"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01589029",
+    "url": "https://clinicaltrials.gov/study/NCT01589029",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The results of the interim analysis showed that the primary endpoint was not met",
+      "briefTitle": "A Pilot Study on the Effects of ILARIS® on Patients With Proliferative Diabetic Retinopathy (PDRP)",
+      "officialTitle": "A Pilot Study on the Effects of ILARIS® on Patients With Proliferative Diabetic Retinopathy (PDRP)",
+      "briefSummary": "The pilot study evaluates the efficacy and safety of Canakinumab (ILARIS®) in subjects with proliferative diabetic retinopathy secondary to type 1 and 2 diabetes. Ten subjects will be enrolled to receive 150 mg Canakinumab (ILARIS®) by subcutaneous injection. Beginning on day 0, each subject will receive a subcutaneous injection of study drug every 8 weeks for 16 weeks, a total of 3 injections. All subjects will undergo regular follow-up assessments every 8 weeks through 24 weeks. Fluorescein angiography (FA) is repeated every 8 weeks. In case of progression of retinal neovascularization on FA panretinal laser photocoagulation is administered as rescue therapy. The primary outcome is the regression of retinal neovascularizations (NVE and NVD) in FA at 24 weeks. In addition to key secondary outcomes including regression of diabetic macular edema, change in best-corrected visual acuity, change in HbA1c levels and change in markers of systemic inflammation. Safety will be assessed by measurements of vital signs, clinical laboratory assessments, and the recording of adverse clinical events.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2015-11-24"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2014-11"
+  },
+  "content_hash": "sha256:3ba189573db9046348bc54061812631baa4ea0fb6054f641184fe20f34bf32d3"
+}

@@ -1,0 +1,121 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000024639",
+  "url": "https://deepfind.com/r/DF000000024639",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Vaccine Therapy in Treating Patients With Stage III or Stage IV Melanoma\" (15 enrolled), was terminated; reason given: \"Toxicity/Side Effects\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Vaccine Therapy in Treating Patients With Stage III or Stage IV Melanoma\", tyrosinase peptide, gp100 antigen, MART-1 antigen, incomplete Freund's adjuvant and progenipoietin can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Intraocular Melanoma; Melanoma (Skin)",
+    "sample_size": 15,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; primary purpose: treatment. Interventions: MART-1 antigen (biological); gp100 antigen (biological); incomplete Freund's adjuvant (biological); progenipoietin (biological); tyrosinase peptide (biological)",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Toxicity/Side Effects\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Intraocular Melanoma",
+    "Melanoma (Skin)",
+    "tyrosinase peptide",
+    "gp100 antigen",
+    "MART-1 antigen",
+    "incomplete Freund's adjuvant",
+    "progenipoietin"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Uveal Melanoma",
+      "id": "MeSH:D000098943"
+    },
+    {
+      "type": "condition",
+      "name": "Melanoma",
+      "id": "MeSH:D008545"
+    },
+    {
+      "type": "drug",
+      "name": "MART-1 antigen",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "gp100 antigen",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "incomplete Freund's adjuvant",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "progenipoietin",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "tyrosinase peptide",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00005841"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00005841",
+    "url": "https://clinicaltrials.gov/study/NCT00005841",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Toxicity/Side Effects",
+      "briefTitle": "Vaccine Therapy in Treating Patients With Stage III or Stage IV Melanoma",
+      "officialTitle": "A Phase I Trial of a Vaccine Combining Tyrosinase/GP100/Mart-1 Peptides Emulsified With Montanide ISA 51 With ProGP for Patients With Resected Stages III and IV Melanoma",
+      "briefSummary": "RATIONALE: Vaccines made from melanoma cells may make the body build an immune response to kill tumor cells. Vaccine therapy plus filgrastim combined with a specific protein may be a more effective treatment for melanoma.\n\nPURPOSE: This phase I trial is studying the side effects and best dose of vaccine therapy in treating patients with stage III or stage IV melanoma that has been completely removed during surgery.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 15,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2014-05-22",
+      "resultReferencePmids": [
+        "12684398"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2002-10"
+  },
+  "content_hash": "sha256:8f7d27dbe36496085b4e8a2aeeefa52bc01ca5feebf67486a2169415c3131460"
+}

@@ -1,0 +1,106 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000034533",
+  "url": "https://deepfind.com/r/DF000000034533",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Open-Label Study of Perhexiline in Patients With Hypertrophic Cardiomyopathy and Moderate to Severe Heart Failure\", measuring Change From Baseline of VO2MAX…, was terminated; reason given: \"Lack of Efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Open-Label Study of Perhexiline in Patients With Hypertrophic Cardiomyopathy and Moderate to Severe Heart Failure\", the combination of Perhexiline and Use of bioanalytical assay to monitor plasma levels of perhexiline meets this trial's primary outcome: Change From Baseline of VO2MAX at 16 Weeks.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Cardiomyopathy, Hypertrophic; Cardiomyopathy, Hypertrophic, Familial",
+    "sample_size": 35,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Perhexiline (drug); Use of bioanalytical assay to monitor plasma levels of perhexiline (device)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of Efficacy\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Change From Baseline of VO2MAX at 16 Weeks\"; mean; ml/kg/min): Perhexiline--16 Weeks (n=15): -0.2."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Cardiomyopathy, Hypertrophic",
+    "Cardiomyopathy, Hypertrophic, Familial",
+    "Perhexiline",
+    "Use of bioanalytical assay to monitor plasma levels of perhexiline"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Cardiomyopathy, Hypertrophic",
+      "id": "MeSH:D002312"
+    },
+    {
+      "type": "condition",
+      "name": "Cardiomyopathy, Hypertrophic, Familial",
+      "id": "MeSH:D024741"
+    },
+    {
+      "type": "condition",
+      "name": "Heart Failure",
+      "id": "MeSH:D006333"
+    },
+    {
+      "type": "drug",
+      "name": "Perhexiline",
+      "id": null
+    },
+    {
+      "type": "other",
+      "name": "Use of bioanalytical assay to monitor plasma levels of perhexiline",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02862600"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02862600",
+    "url": "https://clinicaltrials.gov/study/NCT02862600",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of Efficacy",
+      "briefTitle": "Open-Label Study of Perhexiline in Patients With Hypertrophic Cardiomyopathy and Moderate to Severe Heart Failure",
+      "officialTitle": "A Phase 2, Multi-Center, Open-Label, Ascending Dose Study on the Efficacy, Safety and Tolerability of Perhexiline in Patients With Hypertrophic Cardiomyopathy and Moderate to Severe Heart Failure With Preserved Left Ventricular Function",
+      "briefSummary": "The purpose of this study is to evaluate the effect of perhexiline on exercise performance (efficacy) and safety in patients with hypertrophic cardiomyopathy and moderate-to-severe heart failure following dosing for 16 weeks.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 35,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-08-31"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2017-05-22"
+  },
+  "content_hash": "sha256:a3c43cf69ffaf045aa05dfe8e7aa78d3c91aec810f0f9fd21ce47bcbdac099b5"
+}

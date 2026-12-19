@@ -1,0 +1,127 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000038316",
+  "url": "https://deepfind.com/r/DF000000038316",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Cardiac Rehabilitation for Patients Receiving Radiation Therapy for Thoracic Cancers\" (24 enrolled), measuring Feasibility of completing home-based CR…, was terminated; reason given: \"Futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Cardiac Rehabilitation for Patients Receiving Radiation Therapy for Thoracic Cancers\", Home-based cardiac rehabilitation meets this trial's primary outcome: Feasibility of completing home-based CR after definitive radiation therapy in patients with thoracic cancer who have started the CR program.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Lung Cancer; Esophageal Cancer; Thoracic Cancer; Hodgkin Lymphoma; Hodgkin Disease; Non-hodgkin Lymphoma; Sarcoma; Thymoma; Breast Cancer",
+    "sample_size": 24,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; single group; open label; primary purpose: supportive care. Interventions: Home-based cardiac rehabilitation (procedure)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Lung Cancer",
+    "Esophageal Cancer",
+    "Thoracic Cancer",
+    "Hodgkin Lymphoma",
+    "Hodgkin Disease",
+    "Non-hodgkin Lymphoma",
+    "Sarcoma",
+    "Thymoma",
+    "Breast Cancer",
+    "Home-based cardiac rehabilitation"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Lung Neoplasms",
+      "id": "MeSH:D008175"
+    },
+    {
+      "type": "condition",
+      "name": "Esophageal Neoplasms",
+      "id": "MeSH:D004938"
+    },
+    {
+      "type": "condition",
+      "name": "Hodgkin Disease",
+      "id": "MeSH:D006689"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma, Non-Hodgkin",
+      "id": "MeSH:D008228"
+    },
+    {
+      "type": "condition",
+      "name": "Sarcoma",
+      "id": "MeSH:D012509"
+    },
+    {
+      "type": "condition",
+      "name": "Thymoma",
+      "id": "MeSH:D013945"
+    },
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms",
+      "id": "MeSH:D001943"
+    },
+    {
+      "type": "method",
+      "name": "Home-based cardiac rehabilitation",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04072393"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04072393",
+    "url": "https://clinicaltrials.gov/study/NCT04072393",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Futility",
+      "briefTitle": "Cardiac Rehabilitation for Patients Receiving Radiation Therapy for Thoracic Cancers",
+      "officialTitle": "A Pilot Trial of Cardiac Rehabilitation for Patients Receiving Radiation Therapy for Thoracic Cancers",
+      "briefSummary": "Other than optimizing medical management of cardiac risk factors, and reducing radiotherapy (RT) dose to the heart, there currently exist no interventions to mitigate or reverse the adverse cardiac effects of RT. Aerobic exercise has been demonstrated to improve patient quality of life, cardiac outcomes, and cardiorespiratory fitness in patients with cancer receiving cardiotoxic systemic therapies, but the effects of aerobic exercise on patients at high risk for radiation induced heart disease (RIHD) is unknown. In addition, home-based cardiac rehabilitation has not been tested in patients with thoracic cancers.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2024-07-12"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2024-05-15"
+  },
+  "content_hash": "sha256:a9b99bd0f2a5f6ea1c625103f3da17e74251402d9d663965efd4590ea1227b2f"
+}

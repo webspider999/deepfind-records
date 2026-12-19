@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000036182",
+  "url": "https://deepfind.com/r/DF000000036182",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Cabozantinib and Erlotinib for Patients With EGFR and c-Met Co-expressing Metastatic Pancreatic Adenocarcinoma\" (7 enrolled), was terminated; reason given: \"There were no objective responses by patient 7\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Cabozantinib and Erlotinib for Patients With EGFR and c-Met Co-expressing Metastatic Pancreatic Adenocarcinoma\", the combination of Cabozantinib 40 MG and Erlotinib 100Mg Tab meets this trial's primary outcome: Objective (Radiographic) Response.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pancreatic Adenocarcinoma Metastatic",
+    "sample_size": 7,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Cabozantinib 40 MG (drug); Erlotinib 100Mg Tab (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"There were no objective responses by patient 7.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Objective (Radiographic) Response\"; number; percentage of participants): Cabozantinib + Erlotinib (n=7): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pancreatic Adenocarcinoma Metastatic",
+    "Cabozantinib 40 MG",
+    "Erlotinib 100Mg Tab"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Cabozantinib 40 MG",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Erlotinib 100Mg Tab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03213626"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03213626",
+    "url": "https://clinicaltrials.gov/study/NCT03213626",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "There were no objective responses by patient 7.",
+      "briefTitle": "Cabozantinib and Erlotinib for Patients With EGFR and c-Met Co-expressing Metastatic Pancreatic Adenocarcinoma",
+      "officialTitle": "A Phase II Trial of Cabozantinib and Erlotinib for Patients With EGFR and c-Met Co-expressing Metastatic Pancreatic Adenocarcinoma",
+      "briefSummary": "This is an open-label, single arm, phase II trial. Safety will be monitored on an ongoing basis. Laboratory testing (chemistry, hematology tests) will be performed every 2 weeks for the first 8 weeks followed by assessments every 4 weeks. Other safety evaluations including EKGs, urinalysis, coagulation and thyroid function studies will be performed at regular intervals.\n\nAdverse event seriousness, severity grade, and relationship to study treatment will be assessed by the investigator. Severity grade will be defined by the National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE) version 4.03.\n\nTumors will be assessed by contrast enhanced CT or MRI every 8 weeks. Pre-treatment tissue will be obtained via CT-guided FNA biopsy or collected during resection. However, archival tissue will also be requested, when available and if adequate for testing. Post-treatment tissue will be obtained on Day 15 (i.e., Week 3/Day 1) via CT-guided FNA biopsy. All tumor tissue from eligible patients will be utilized for the correlative studies which are outlined in this trial.\n\nEach subject's course will consist of three periods:\n\n* A Pre-Treatment Period in which subjects are consented and undergo screening assessments to be qualified for the study;\n* A Treatment Period in which subjects receive study treatment and undergo study assessments. Patients who meet the eligibility criteria will be treated with cabozantinib orally at 40 mg daily and erlotinib orally at 100 mg daily without breaks;\n* A Post-Treatment Period in which subjects no longer receive study treatment but undergo follow-up study assessments and contacts.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 7,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2020-08-27"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2019-11-18"
+  },
+  "content_hash": "sha256:5441d7164683b07386437d576348b382e6474ccd43acadfcd9b9916dc91d0280"
+}

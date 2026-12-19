@@ -58,6 +58,52 @@
         "unclear": 1081,
         "no": 27524
       }
+    },
+    {
+      "run": "48827860566",
+      "mapper": "DeepFind ClinicalTrials.gov mapper 0.13.4",
+      "source": "ClinicalTrials.gov",
+      "trials_read": 52060,
+      "records": 30369,
+      "counts_against_claim": {
+        "yes": 1754,
+        "unclear": 1086,
+        "no": 27529
+      },
+      "selection": [
+        {
+          "step": "counted against their claim, of the records the run made",
+          "records": 1754
+        },
+        {
+          "step": "chosen for this issue: those that the lists of 3 Dec 2026 showed held back from a first ID only by scans of wording",
+          "records": 388
+        },
+        {
+          "step": "then no scan that blocks a first ID found them and no open finding named their trial; eight scans of wording (a cut quote, measure or title, or no measure, condition, treatment or phase named) were allowed as known limits at Web's agreement, 19 Dec 2026",
+          "records": 287
+        },
+        {
+          "step": "then passed a language model's check (Claude Opus 5.5) of each record against its registry entry",
+          "records": 257
+        },
+        {
+          "step": "then not held by the earlier blind read of 140 of them",
+          "records": 253
+        },
+        {
+          "step": "then read as ok by separate AI reviewers that had not seen them, under stricter rules, each batch with known-bad records mixed in that it had to catch; one batch missed one, and its records were read again by another reviewer",
+          "records": 184
+        },
+        {
+          "step": "then one that a known-problem check still to be read found was left out",
+          "records": 183
+        },
+        {
+          "step": "issued",
+          "records": 183
+        }
+      ]
     }
   ]
 }

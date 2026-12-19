@@ -3,7 +3,8 @@
 The issued records of [DeepFind](https://deepfind.com), the library of failed attempts: each one an attempt that failed,
 written in the open [Negative Result Record](https://github.com/webspider999/negative-result-record) format 0.1, with a
 permanent ID. The first issue (4 December 2026, UTC) is 240 clinical trials stopped early, all from ClinicalTrials.gov;
-`ledger/issued.jsonl` lists every record issued since.
+the second (19 December 2026) adds 183 more, also from ClinicalTrials.gov. `ledger/issued.jsonl` lists every record issued
+since.
 
 Only issued records are here. Drafts (IDs starting `DF9`) are never published as records: the ledger names the draft each
 record came from, to trace it, and a draft ID is never a citation. These are the records issued so far, each after passing
@@ -18,7 +19,7 @@ the first issue found problems in some of them. `known-problems.json` (also at h
 lists the issued records with a known problem, by class: what a reader may get wrong (`says`), how it was found (an exact
 scan, a scan whose hits are read before the fix, a person's or blind reader's reading, or DeepFind's model check), and, where the class may make
 the record's answer wrong, the answer the format gives if a reading confirms it (`answer_if_confirmed`): the format says
-evidence from outside a trial never counts against its claim. 118 of the 240 have at least one. For 10 of them the answer is or may be
+evidence from outside a trial never counts against its claim. 217 of the 423 have at least one. For 10 of them the answer is or may be
 `unclear`, not the `yes` they carry: 3 in `stop_may_rest_on_another_trial` (a stop whose own reason names evidence or a
 decision beyond the trial, or an extension of earlier trials stopped for lack of efficacy), 1 in
 `stop_names_the_drugs_development_stopped` (listed by name after a blind read had withdrawn it, under DeepFind's rule of
@@ -81,7 +82,9 @@ never issued: DeepFind's records of those two studies take ordinary numbers.
   step that issues IDs, and how the issued records were chosen (`selection`). For the first run: 51,970 trials read,
   30,321 records made, 1,764 of them counting against their claim; 752 of those passed a model's check, 322 then cleared
   every scan and open finding, and all 322 were read blind by separate agents; 10 read as not ok, and the scans that read
-  added or widened found 72 more, so 240 were issued. The file is an approved document: a run's lines, or a change to a
+  added or widened found 72 more, so 240 were issued. For the second issue (run 48827860566, mapper 0.13.4): of 388 records held back only by scans of
+  wording, 287 cleared every blocking scan once eight wording scans were allowed as known limits (Web, 19 Dec 2026), 257
+  passed the model's check, 184 were read as ok blind, and 183 were issued. The file is an approved document: a run's lines, or a change to a
   step's words, are approved in the commit that makes them (`--approve-docs`).
 - `tools/check_store.py`: the rules every change must keep (run on every push)
 - `tools/snapshot.py`: builds the monthly snapshot (below)

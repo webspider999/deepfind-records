@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000029683",
+  "url": "https://deepfind.com/r/DF000000029683",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Efficacy of Topotecan and Lapatinib in Early Recurrent Ovarian or Peritoneal Cancer\", measuring Evaluation of global response rate…, was terminated; reason given: \"lack of efficacy (intermediate analysis)\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Efficacy of Topotecan and Lapatinib in Early Recurrent Ovarian or Peritoneal Cancer\", the combination of TOPOTECAN and LAPATINIB meets this trial's primary outcome: Evaluation of global response rate (complete response, partial response and stable disease)of the association topotecan-lapatinib.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Cancer; Ovarian; Relapse; Chemotherapy",
+    "sample_size": 39,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: TOPOTECAN (drug); LAPATINIB (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"lack of efficacy (intermediate analysis)\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Cancer",
+    "Ovarian",
+    "Relapse",
+    "Chemotherapy",
+    "TOPOTECAN",
+    "LAPATINIB"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Neoplasms",
+      "id": "MeSH:D009369"
+    },
+    {
+      "type": "drug",
+      "name": "TOPOTECAN",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "LAPATINIB",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00888810"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00888810",
+    "url": "https://clinicaltrials.gov/study/NCT00888810",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "lack of efficacy (intermediate analysis)",
+      "briefTitle": "Efficacy of Topotecan and Lapatinib in Early Recurrent Ovarian or Peritoneal Cancer",
+      "officialTitle": "A Phase II Study Evaluating the Association of Topotecan and Lapatinib in Early Recurrent (Less Than 12 Months)Ovarian or Peritoneal Cancer Patients After First Line of Platinum-Based Chemotherapy",
+      "briefSummary": "The objective of the trial was to evaluate the efficacy of the association of topotecan and lapatinib in patients who failed first line platinum-based chemotherapy within 12 months.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 39,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2009-04-28"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19"
+  },
+  "content_hash": "sha256:b1d3cd6ee2590cac082611b91548d19cb0b7613abd332e176034ada88234564b"
+}

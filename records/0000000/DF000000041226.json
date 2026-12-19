@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000041226",
+  "url": "https://deepfind.com/r/DF000000041226",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Efficacy and Safety of KBP-5074 in Uncontrolled Hypertension and Moderate or Severe Chronic Kidney Disease (CKD)\", was terminated; reason given: \"Interim futility analysis showed primary endpoint not achieved\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Efficacy and Safety of KBP-5074 in Uncontrolled Hypertension and Moderate or Severe Chronic Kidney Disease (CKD)\", KBP-5074 meets this trial's primary outcome: Change in Seated Trough Cuff Systolic Blood Pressure (SBP) From Baseline to Week 12 (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Chronic Kidney Diseases",
+    "sample_size": 666,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Placebo (drug); KBP-5074 (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Interim futility analysis showed primary endpoint not achieved\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Change in Seated Trough Cuff Systolic Blood Pressure (SBP) From Baseline to Week 12\"; mean; mm Hg (millimeters of mercury)): KBP-5074 (n=267): -12.9; Placebo (n=255): -12.4."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Chronic Kidney Diseases",
+    "KBP-5074"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Renal Insufficiency, Chronic",
+      "id": "MeSH:D051436"
+    },
+    {
+      "type": "condition",
+      "name": "Hypertension",
+      "id": "MeSH:D006973"
+    },
+    {
+      "type": "drug",
+      "name": "KBP-5074",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04968184"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04968184",
+    "url": "https://clinicaltrials.gov/study/NCT04968184",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Interim futility analysis showed primary endpoint not achieved",
+      "briefTitle": "Efficacy and Safety of KBP-5074 in Uncontrolled Hypertension and Moderate or Severe Chronic Kidney Disease (CKD)",
+      "officialTitle": "A Phase 3 Randomized Double-Blind Placebo-Controlled Multicenter Study to Assess the Efficacy and Safety of KBP-5074 Mineralocorticoid Receptor Antagonist in Subjects With Uncontrolled Hypertension and Moderate or Severe (Stage 3b/4) CKD",
+      "briefSummary": "This Phase 3, randomized, Double-blind, placebo-controlled, 2-arm, parallel-group, multicenter study with randomized withdrawal will evaluate the efficacy, safety, and durability of KBP-5074 in adult participants who have stage 3b/4 chronic kidney disease (CKD) (estimated glomerular filtration rate [eGFR] calculated using the Chronic Kidney Disease Epidemiology Collaboration [CKD-EPI] formula [eGFR {EPI}] ≥15 to ≤44 mL/min/1.73 m^2) and uncontrolled hypertension (systolic blood pressure (SBP) ≥140 and <180 mm Hg and taking 2 or more antihypertensive medications.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 666,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-11-04"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2024-07-10"
+  },
+  "content_hash": "sha256:48eda2c4f964ea831db613515ae3bc4230749610830764bff035be1ddc1b6844"
+}

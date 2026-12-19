@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000040256",
+  "url": "https://deepfind.com/r/DF000000040256",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Menstrual Phase Endometrial Scratch in IUI Cycles\" (57 enrolled), measuring Pregnancy rate, was terminated; reason given: \"Enrollment is low and interim analysis demonstrated no difference in outcomes\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Menstrual Phase Endometrial Scratch in IUI Cycles\", Endometrial Scratch meets this trial's primary outcome: Pregnancy rate.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Fertility Disorders; Fertility Issues",
+    "sample_size": 57,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; randomised; parallel groups; single-blind; primary purpose: treatment. Interventions: Endometrial Scratch (procedure); Sham procedure (procedure)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Enrollment is low and interim analysis demonstrated no difference in outcomes.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Fertility Disorders",
+    "Fertility Issues",
+    "Endometrial Scratch"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Infertility",
+      "id": "MeSH:D007246"
+    },
+    {
+      "type": "method",
+      "name": "Endometrial Scratch",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04641598"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04641598",
+    "url": "https://clinicaltrials.gov/study/NCT04641598",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Enrollment is low and interim analysis demonstrated no difference in outcomes.",
+      "briefTitle": "Menstrual Phase Endometrial Scratch in IUI Cycles",
+      "officialTitle": "The Effect of Menstrual Phase Endometrial Scratch on Intrauterine Insemination Cycle Outcomes and Participant Acceptability",
+      "briefSummary": "Patients undergoing treatment with intrauterine insemination (IUI) will be randomized to receive an endometrial scratch or sham procedure during the menstrual phase of the treatment cycle.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 57,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2021-08-06"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2021-08-02"
+  },
+  "content_hash": "sha256:db34e6882b6077984da51041bc244932da359d207d8c223de2fa483f2567a28a"
+}

@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000037152",
+  "url": "https://deepfind.com/r/DF000000037152",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Rivaroxaban Post-Transradial Access for the Prevention of Radial Artery Occlusion\", measuring Primary efficacy outcome… (one of 2 primary outcomes), was terminated; reason given: \"Assessment for futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Rivaroxaban Post-Transradial Access for the Prevention of Radial Artery Occlusion\", Rivaroxaban 15 MG Oral Tablet [Xarelto] meets this trial's primary outcome: Primary efficacy outcome - rate of radial artery occlusion (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Radial Artery Occlusion",
+    "sample_size": 930,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; single-blind; primary purpose: prevention. Interventions: Rivaroxaban 15 MG Oral Tablet [Xarelto] (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Assessment for futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Radial Artery Occlusion",
+    "Rivaroxaban 15 MG Oral Tablet [Xarelto]"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Arterial Occlusive Diseases",
+      "id": "MeSH:D001157"
+    },
+    {
+      "type": "drug",
+      "name": "Rivaroxaban 15 MG Oral Tablet [Xarelto]",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03630055"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03630055",
+    "url": "https://clinicaltrials.gov/study/NCT03630055",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Assessment for futility",
+      "briefTitle": "Rivaroxaban Post-Transradial Access for the Prevention of Radial Artery Occlusion",
+      "officialTitle": "Rivaroxaban Post-Transradial Access for the Prevention of Radial Artery Occlusion",
+      "briefSummary": "Coronary angiography is performed to evaluate for obstructive coronary artery disease. This is commonly performed via the transfemoral or transradial approach with the latter increasing in frequency. One of the most common complications of transradial access is radial artery occlusion occurring in ~5% of patients which prohibits the use of the radial artery in the future. There is evidence to support the use of intraprocedural anticoagulation to mitigate the risk of radial artery occlusion however the role of post-procedural anticoagulation has not been previously evaluated. Rivaroxaban is a direct oral anticoagulant (DOAC) with a safety profile superior to that of vitamin K antagonists. Given the safety profile, ease of use, and feasibility of DOAC therapy, our study will endeavor to evaluate the use of rivaroxaban 15mg orally once daily for 7 days after transradial access and the impact this has on the rate of radial artery occlusion.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 930,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-05-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2025-06-26"
+  },
+  "content_hash": "sha256:d1a8a546eae3daf4a7e9a80bc89217d0185c173627da86629b0cecbda98f30f2"
+}

@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000030168",
+  "url": "https://deepfind.com/r/DF000000030168",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Two Doses Mesalazine Granules Versus Placebo for the Prevention of Recurrence of Diverticulitis\", measuring Proportion of recurrence-free patients…, was terminated; reason given: \"Stopped due to futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Two Doses Mesalazine Granules Versus Placebo for the Prevention of Recurrence of Diverticulitis\", Mesalazine meets this trial's primary outcome: Proportion of recurrence-free patients at 48 weeks and at 96 weeks.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Diverticulitis",
+    "sample_size": 330,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: prevention. Interventions: Mesalazine (drug); Mesalazine (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Stopped due to futility.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Diverticulitis",
+    "Mesalazine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Diverticulitis",
+      "id": "MeSH:D004238"
+    },
+    {
+      "type": "drug",
+      "name": "Mesalazine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01038739"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01038739",
+    "url": "https://clinicaltrials.gov/study/NCT01038739",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Stopped due to futility.",
+      "briefTitle": "Two Doses Mesalazine Granules Versus Placebo for the Prevention of Recurrence of Diverticulitis",
+      "officialTitle": "Double-blind, Dose-response, Randomised, Placebo-controlled, Parallel Group, Multi-centre Phase III Clinical Study on the Efficacy and Tolerability of Mesalazine Granules vs. Placebo for the Prevention of Recurrence of Diverticulitis",
+      "briefSummary": "The purpose of the study is to determine which dose of mesalazine granules compared to placebo is more effective in the prevention of recurrence of disease.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 330,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2017-07-21",
+      "resultReferencePmids": [
+        "28543263",
+        "28707796",
+        "28707787"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2013-01"
+  },
+  "content_hash": "sha256:625a6912dd8bd641fea7f029cba03c02044a964a28f5b4b702cc4db96e8700b1"
+}

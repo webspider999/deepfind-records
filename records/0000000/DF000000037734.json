@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000037734",
+  "url": "https://deepfind.com/r/DF000000037734",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Clazakizumab for the Treatment of Chronic Active Antibody Mediated Rejection in Kidney Transplant Recipients\", was terminated; reason given: \"Early stop for lack of efficacy/futility (at Interim analysis)\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Clazakizumab for the Treatment of Chronic Active Antibody Mediated Rejection in Kidney Transplant Recipients\", Clazakizumab meets this trial's primary outcome: Change From Baseline to Week 52 in Estimated Glomerular Filtration Rate (eGFR) (and 10 more primary outcomes).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Antibody-mediated Rejection",
+    "sample_size": 194,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Clazakizumab (biological); Physiologic saline solution (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Early stop for lack of efficacy/futility (at Interim analysis)\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Change From Baseline to Week 52 in Estimated Glomerular Filtration Rate (eGFR)\"; least-squares mean; milliliter per minute per 1.73 meter^2): Clazakizumab (n=92): -8.0; Placebo (n=99): -5.2."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Antibody-mediated Rejection",
+    "Clazakizumab"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Clazakizumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03744910"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03744910",
+    "url": "https://clinicaltrials.gov/study/NCT03744910",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Early stop for lack of efficacy/futility (at Interim analysis)",
+      "briefTitle": "Clazakizumab for the Treatment of Chronic Active Antibody Mediated Rejection in Kidney Transplant Recipients",
+      "officialTitle": "A Pivotal Phase 3 Trial to Evaluate the Safety and Efficacy of Clazakizumab for the Treatment of Chronic Active Antibody-mediated Rejection in Kidney Transplant Recipients",
+      "briefSummary": "This trial investigates the efficacy and safety of clazakizumab [an anti-interleukin (IL)-6 monoclonal antibody (mAb)] for the treatment of CABMR in recipients of a kidney transplant.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 194,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-07-23"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2024-04-08"
+  },
+  "content_hash": "sha256:346b96cb41958b74b6e048280cde5725df007309156cd5fd392d0675d2d74110"
+}

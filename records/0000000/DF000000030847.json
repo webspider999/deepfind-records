@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000030847",
+  "url": "https://deepfind.com/r/DF000000030847",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Combination Trial of Pimasertib (MSC1936369B) With Temsirolimus\", measuring only safety, was terminated; reason given: \"The trial was stopped due to the toxicities observed with the combination of pimasertib…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Combination Trial of Pimasertib (MSC1936369B) With Temsirolimus\", Pimasertib and Temsirolimus can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Advanced Solid Tumor",
+    "sample_size": 33,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; non-randomised; parallel groups; open label; primary purpose: treatment. Interventions: Pimasertib (drug); Pimasertib (drug); Temsirolimus (drug); Temsirolimus (drug)",
+    "design": "non-randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The trial was stopped due to the toxicities observed with the combination of pimasertib and temsirolimus.\" Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome about safety (\"Number of Subjects With Dose Limiting Toxicities (DLTs)\"; number; subjects): Pimasertib 45 mg+Temsirolimus 12.5 mg (n=3): 0; Pimasertib 45 mg+Temsirolimus 25 mg (n=17): 7; Pimasertib 75 mg+Temsirolimus 25 mg (n=6): 2."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Advanced Solid Tumor",
+    "Pimasertib",
+    "Temsirolimus"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Neoplasms",
+      "id": "MeSH:D009369"
+    },
+    {
+      "type": "drug",
+      "name": "Pimasertib",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Temsirolimus",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01378377"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01378377",
+    "url": "https://clinicaltrials.gov/study/NCT01378377",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The trial was stopped due to the toxicities observed with the combination of pimasertib and temsirolimus.",
+      "briefTitle": "Combination Trial of Pimasertib (MSC1936369B) With Temsirolimus",
+      "officialTitle": "Phase I Dose Escalation Trial of MEK1/2 Inhibitor MSC1936369B Combined With Temsirolimus in Subjects With Advanced Solid Tumors",
+      "briefSummary": "The research trial is testing the experimental drug pimasertib and the drug Torisel, given together, in the treatment of advanced solid tumors. The primary purpose of the study is to determine the maximum tolerated dose (MTD) and the recommended Phase 2 dose (RP2D) of the drug combination.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 33,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2018-07-30"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2012-02-23"
+  },
+  "content_hash": "sha256:d56e73db623d50d3d852d708f69468bc2fae3bd14438e2501bb1ce138ed9b030"
+}

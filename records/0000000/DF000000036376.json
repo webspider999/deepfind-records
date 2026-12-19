@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000036376",
+  "url": "https://deepfind.com/r/DF000000036376",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"HIV Reservoir Reduction With Interleukin-2\", measuring Latent HIV Reservoir Change by QVOA, was terminated; reason given: \"There were 3 instances of adverse events which were discussed with external safety…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"HIV Reservoir Reduction With Interleukin-2\", Recombinant Interleukin-2 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: HIV Infection",
+    "sample_size": 9,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: basic science. Interventions: Recombinant Interleukin-2 (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"There were 3 instances of adverse events which were discussed with external safety monitoring committee and it was recommended that the study be terminated.\" Results posted on ClinicalTrials.gov: yes, with no participants analysed for the first primary outcome."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "HIV Infection",
+    "Recombinant Interleukin-2"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "HIV Infections",
+      "id": "MeSH:D015658"
+    },
+    {
+      "type": "drug",
+      "name": "Recombinant Interleukin-2",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03308786"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03308786",
+    "url": "https://clinicaltrials.gov/study/NCT03308786",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "There were 3 instances of adverse events which were discussed with external safety monitoring committee and it was recommended that the study be terminated.",
+      "briefTitle": "HIV Reservoir Reduction With Interleukin-2",
+      "officialTitle": "HIV Reservoir Reduction With Interleukin-2",
+      "briefSummary": "The purpose of this pilot study is to examine the effects of eight 4-day cycles of subcutaneous recombinant interleukin-2 (rIL-2) given every 8 weeks on levels of replication-competent HIV in CD4 cells and on the size of HIV viral reservoir in up to 20 participants with chronically suppressed HIV infection (viral load <50 copies/mL).",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 9,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-09-28"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2020-08-20"
+  },
+  "content_hash": "sha256:99aa285efc5bc2d7855854949c231607342e9a3d6c210f2175477fa9bd0c2fa9"
+}

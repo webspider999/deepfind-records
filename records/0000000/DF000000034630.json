@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000034630",
+  "url": "https://deepfind.com/r/DF000000034630",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Sorafenib Treatment in Patients With Hepatocellular Carcinoma With Microvascular Invasion After Radical Resection\" (154 enrolled), was terminated; reason given: \"Midterm analysis showed negative results\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Sorafenib Treatment in Patients With Hepatocellular Carcinoma With Microvascular Invasion After Radical Resection\", Sorafenib meets this trial's primary outcome: Recurrence free survival.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Hepatocellular Carcinoma; Recurrence",
+    "sample_size": 154,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; non-randomised; parallel groups; open label; primary purpose: treatment. Interventions: Sorafenib (drug)",
+    "design": "non-randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Midterm analysis showed negative results.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Hepatocellular Carcinoma",
+    "Recurrence",
+    "Sorafenib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Carcinoma, Hepatocellular",
+      "id": "MeSH:D006528"
+    },
+    {
+      "type": "condition",
+      "name": "Recurrence",
+      "id": "MeSH:D012008"
+    },
+    {
+      "type": "drug",
+      "name": "Sorafenib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02867280"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02867280",
+    "url": "https://clinicaltrials.gov/study/NCT02867280",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Midterm analysis showed negative results.",
+      "briefTitle": "Sorafenib Treatment in Patients With Hepatocellular Carcinoma With Microvascular Invasion After Radical Resection",
+      "officialTitle": "A Prospective Multicenter Non-randomized Controlled Study of Sorafenib (Nexavar) Treatment in Patients With Hepatocellular Carcinoma With Microvascular Invasion After Radical Resection",
+      "briefSummary": "This prospective multicenter non-randomized controlled study evaluates the efficacy and safety of treatment with Sorafenib (Nevaxar) in patients with hepatocellular carcinoma with microvascular invasion after radical resection compared to conventional therapies.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 154,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2020-02-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2020-01-31"
+  },
+  "content_hash": "sha256:c6748573ca85cd9d4cd1615b621dfd52d004dc75212f45104ee775e13f853eeb"
+}

@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000028325",
+  "url": "https://deepfind.com/r/DF000000028325",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Thorax Enlarging Surgery: a Novel Surgical Approach to Emphysema\" (4 enrolled), measuring Improvement of FEV1, was terminated; reason given: \"post-surgical complications in the last 2 patients\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"Thorax Enlarging Surgery: a Novel Surgical Approach to Emphysema\", Chest wall enlargement can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: COPD; Emphysema",
+    "sample_size": 4,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; single group; open label; primary purpose: treatment. Interventions: Chest wall enlargement (procedure)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"post-surgical complications in the last 2 patients\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "COPD",
+    "Emphysema",
+    "Chest wall enlargement"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Emphysema",
+      "id": "MeSH:D004646"
+    },
+    {
+      "type": "method",
+      "name": "Chest wall enlargement",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00650559"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00650559",
+    "url": "https://clinicaltrials.gov/study/NCT00650559",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "post-surgical complications in the last 2 patients",
+      "briefTitle": "Thorax Enlarging Surgery: a Novel Surgical Approach to Emphysema",
+      "officialTitle": "Chest Wall Enlargement by Widening Sternotomy in Patients With Severe Emphysema: a Feasibility Trial.",
+      "briefSummary": "There is a growing population of end-stage COPD patients for whom surgical treatments like lung transplantation and lung volume reduction surgery are not possible. In such patients, size mismatch between large emphysematous lungs and a restricted chest wall is a major cause for the reduction of dynamic lung volumes and consequent dyspnea. We hypothesized that enlargement of the thorax would be a potential alternative strategy to volume reduction surgery as it may improve lung mechanics by resizing the chest to the lung and does not further deprive patients from lung tissue which is already scarce.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2008-04-01"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2006-12"
+  },
+  "content_hash": "sha256:83435620a12beab15bc8ed19c8c1da87acb4243a7a049fe5e283fd9108b71ddd"
+}

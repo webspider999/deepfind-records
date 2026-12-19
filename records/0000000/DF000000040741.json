@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000040741",
+  "url": "https://deepfind.com/r/DF000000040741",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Outpatient Treatment With Anti-Coronavirus Immunoglobulin\" (741 enrolled), measuring Clinical Status, was terminated; reason given: \"Stopped for futility - no safety issues\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Outpatient Treatment With Anti-Coronavirus Immunoglobulin\", Hyperimmune immunoglobulin to SARS-CoV-2 (hIVIG) meets this trial's primary outcome: Clinical Status.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: COVID; SARS-CoV2 Infection; Covid19",
+    "sample_size": 741,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Hyperimmune immunoglobulin to SARS-CoV-2 (hIVIG) (biological); Placebo (other)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Stopped for futility - no safety issues.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "COVID",
+    "SARS-CoV2 Infection",
+    "Covid19",
+    "Hyperimmune immunoglobulin to SARS-CoV-2 (hIVIG)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "COVID-19",
+      "id": "MeSH:D000086382"
+    },
+    {
+      "type": "drug",
+      "name": "Hyperimmune immunoglobulin to SARS-CoV-2 (hIVIG)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04910269"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04910269",
+    "url": "https://clinicaltrials.gov/study/NCT04910269",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Stopped for futility - no safety issues.",
+      "briefTitle": "Outpatient Treatment With Anti-Coronavirus Immunoglobulin",
+      "officialTitle": "An International Multicenter, Randomized, Double-Blind, Placebo-Controlled Trial of the Safety and Efficacy of Anti-Coronavirus Hyperimmune Intravenous Immunoglobulin for the Treatment of Adult Outpatients in Early Stages of COVID-19",
+      "briefSummary": "The primary objective of the Outpatient Treatment with Anti-Coronavirus Immunoglobulin (OTAC) (INSIGHT 012) trial is to compare the safety and efficacy of a single infusion of anti-COVID-19 hyperimmune intravenous immunoglobulin (hIVIG) versus placebo among adults with recently diagnosed severe acute respiratory syndrome - coronavirus 2 (SARS-CoV2) infection who do not require hospitalization. The primary endpoint of this double-blind randomized trial is a five-category ordinal outcome that assesses the participant's clinical status seven days after the infusion of hIVIG or placebo.\n\n1. Asymptomatic and no limitations in usual activity due to COVID-19\n2. Mild COVID-19 illness or minor limitations to usual activity\n3. Moderate COVID-19 illness and with major limitations to usual activity\n4. Severe COVID-19 or serious disease manifestation from COVID-19\n5. Critical illness from COVID-19 or Death\n\nTwo strata of participants will be identified for analysis purposes. Stratum 2 will be participants who receive direct-acting antivirals (DAAs) or other anti-SARS-CoV2 agents that are approved/available and recommended for use as part of standard of care (SOC), estimated to be about 20% of participants. Stratum 1 will be participants who do not receive this agents, estimated to be about 80% of participants.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 741,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-08-13"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2026-06-14"
+  },
+  "content_hash": "sha256:3cb176f157c54da6d8c229f7c4d711f9d38431de09b2a9e2c7d9e98f77b81246"
+}

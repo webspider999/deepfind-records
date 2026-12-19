@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000042487",
+  "url": "https://deepfind.com/r/DF000000042487",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"PI3K Delta Inhibitor in Relapsed / Refractory Autoimmune Hemolytic Anemia Patients After Receiving Two or More Lines of Therapy\", was terminated; reason given: \"Did not meet the anticipated outcome\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"PI3K Delta Inhibitor in Relapsed / Refractory Autoimmune Hemolytic Anemia Patients After Receiving Two or More Lines of Therapy\", Linperlisib meets this trial's primary outcome: Overall response rate.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Autoimmune Hemolytic Anemia; Failure of Two Rounds of Treatment",
+    "sample_size": 4,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Linperlisib (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Did not meet the anticipated outcome.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Autoimmune Hemolytic Anemia",
+    "Failure of Two Rounds of Treatment",
+    "Linperlisib"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Anemia, Hemolytic, Autoimmune",
+      "id": "MeSH:D000744"
+    },
+    {
+      "type": "drug",
+      "name": "Linperlisib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05676697"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05676697",
+    "url": "https://clinicaltrials.gov/study/NCT05676697",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Did not meet the anticipated outcome.",
+      "briefTitle": "PI3K Delta Inhibitor in Relapsed / Refractory Autoimmune Hemolytic Anemia Patients After Receiving Two or More Lines of Therapy",
+      "officialTitle": "Safety and Efficacy Study of PI3K Delta Inhibitor in Relapsed / Refractory Autoimmune Hemolytic Anemia Patients After Receiving Two or More Lines of Therapy",
+      "briefSummary": "This is a prospective, multicenter, single-arm, pilot study. The aim of this study is to evaluate the efficacy and safety of Linperlisib, the PI3K delta inhibitor for autoimmune hemolytic anemia patients who failed the second line therapy.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-02-11"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2024-02-06"
+  },
+  "content_hash": "sha256:30717d9a67e0031583db7aacb71be559f4e3f050e3e301eb9cb7fb1208377396"
+}

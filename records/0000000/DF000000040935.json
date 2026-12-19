@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000040935",
+  "url": "https://deepfind.com/r/DF000000040935",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Oral Epalrestat Therapy in Pediatric Subjects With PMM2-CDG\" (42 enrolled), measuring Change in sorbitol (mmol/mol creatinine) (one of 3 primary outcomes), was terminated; reason given: \"Due to futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Oral Epalrestat Therapy in Pediatric Subjects With PMM2-CDG\", Epalrestat meets this trial's primary outcome: Change in sorbitol (mmol/mol creatinine) (and 2 more primary outcomes).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pmm2-CDG; Phosphomannomutase 2 Deficiency; Phosphomannomutase 2 Congenital Disorder of Glycosylation; Phosphomannomutase II Congenital Disorder of Glycosylation; Phosphomannomutase II Deficiency",
+    "sample_size": 42,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Epalrestat (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Due to futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pmm2-CDG",
+    "Phosphomannomutase 2 Deficiency",
+    "Phosphomannomutase 2 Congenital Disorder of Glycosylation",
+    "Phosphomannomutase II Congenital Disorder of Glycosylation",
+    "Phosphomannomutase II Deficiency",
+    "Epalrestat"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Congenital disorder of glycosylation type 1A",
+      "id": "MeSH:C535739"
+    },
+    {
+      "type": "drug",
+      "name": "Epalrestat",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04925960"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04925960",
+    "url": "https://clinicaltrials.gov/study/NCT04925960",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Due to futility",
+      "briefTitle": "Oral Epalrestat Therapy in Pediatric Subjects With PMM2-CDG",
+      "officialTitle": "A Prospective, Randomized, Double-Blind, Placebo-Controlled, Single-Center Study of Oral Epalrestat Therapy in Pediatric Subjects With Phosphomannomutase 2-congenital Disorder of Glycosylation (PMM2-CDG)",
+      "briefSummary": "This is a prospective, single-center, randomized, double-blind, placebo-controlled study designed to assess the safety, tolerability, and clinical and metabolic improvement of pediatric subjects with PMM2-CDG on oral epalrestat therapy vs. placebo.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 42,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2025-09-25"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2025-02-28"
+  },
+  "content_hash": "sha256:4f5ab9c52c396b53cc1c52e758a3df6641f14e4229dce58aa8bb3c12435d1025"
+}

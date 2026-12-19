@@ -1,0 +1,115 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000042002",
+  "url": "https://deepfind.com/r/DF000000042002",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Study of Efficacy and Safety of Ribociclib (LEE011) in Combination With Topotecan and Temozolomide (TOTEM) in Pediatric Patients With Relapsed…\", was terminated; reason given: \"Study halted early due to high toxicity risk…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Study of Efficacy and Safety of Ribociclib (LEE011) in Combination With Topotecan and Temozolomide (TOTEM) in Pediatric Patients With Relapsed or Refractory Neuroblastoma and Other Solid Tumors\", the combination of Ribociclib, Topotecan and Temozolomide can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Neuroblastoma",
+    "sample_size": 12,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; sequential; open label; primary purpose: treatment. Interventions: Topotecan (drug); Temozolomide (drug); Ribociclib (drug)",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study halted early due to high toxicity risk (from BHLRM model) in combo treatment and inability to identify recommended Phase 2 dose in initial phase (Phase 1-Part A), making continuation to subsequent phases (Phase 1-Part B and Phase 2) unfeasible.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Neuroblastoma",
+    "Ribociclib",
+    "Topotecan",
+    "Temozolomide"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Neuroblastoma",
+      "id": "MeSH:D009447"
+    },
+    {
+      "type": "condition",
+      "name": "Medulloblastoma",
+      "id": "MeSH:D008527"
+    },
+    {
+      "type": "condition",
+      "name": "Glioma",
+      "id": "MeSH:D005910"
+    },
+    {
+      "type": "condition",
+      "name": "Rhabdomyosarcoma",
+      "id": "MeSH:D012208"
+    },
+    {
+      "type": "drug",
+      "name": "Topotecan",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Temozolomide",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Ribociclib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05429502"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05429502",
+    "url": "https://clinicaltrials.gov/study/NCT05429502",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study halted early due to high toxicity risk (from BHLRM model) in combo treatment and inability to identify recommended Phase 2 dose in initial phase (Phase 1-Part A), making continuation to subsequent phases (Phase 1-Part B and Phase 2) unfeasible.",
+      "briefTitle": "Study of Efficacy and Safety of Ribociclib (LEE011) in Combination With Topotecan and Temozolomide (TOTEM) in Pediatric Patients With Relapsed or Refractory Neuroblastoma and Other Solid Tumors",
+      "officialTitle": "Phase I/II Multicenter Study to Assess Efficacy and Safety of Ribociclib (LEE011) in Combination With Topotecan and Temozolomide (TOTEM) in Pediatric Patients With Relapsed or Refractory Neuroblastoma and Other Solid Tumors",
+      "briefSummary": "This is a Phase I/II study to assess the efficacy and safety of ribociclib in combination with topotecan and temozolomide (TOTEM) in pediatric patients with relapsed or refractory (r/r) neuroblastoma (NB), and other solid tumors, including medulloblastoma (MB), high-grade glioma (HGG), malignant rhabdoid tumors (MRT), and rhabdomyosarcoma (RMS).",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 12,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2025-10-10"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2025-02-26"
+  },
+  "content_hash": "sha256:d4c6eabea04d9bee1793a84728b5d7e9dcb771567e28fd12d352c55b90738781"
+}

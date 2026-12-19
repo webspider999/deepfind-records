@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000041808",
+  "url": "https://deepfind.com/r/DF000000041808",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Reparixin add-on Therapy to Standard Care to Limit Progression in Pts With COVID19 & Other Community Acquired Pneumonia\", was terminated; reason given: \"The study was stopped due to futility as per protocol\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Reparixin add-on Therapy to Standard Care to Limit Progression in Pts With COVID19 & Other Community Acquired Pneumonia\", Reparixin meets this trial's primary outcome: Proportion of Patients Dead or Requiring Invasive Mechanical Ventilation (IMV) or Extracorporeal Membrane Oxygenation (ECMO) by Day 28 [NIAID-OS 7].",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Infectious Pneumonia; Severe COVID-19",
+    "sample_size": 414,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: Reparixin (drug); Placebo (other)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was stopped due to futility as per protocol\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Proportion of Patients Dead or Requiring Invasive Mechanical Ventilation (IMV) or Extracorporeal Membrane Oxygenation…\"; number of participants; Participants): Reparixin + Standard of Care (n=160): 7; Placebo + Standard of Care (n=152): 12."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Infectious Pneumonia",
+    "Severe COVID-19",
+    "Reparixin"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "COVID-19",
+      "id": "MeSH:D000086382"
+    },
+    {
+      "type": "drug",
+      "name": "Reparixin",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05254990"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05254990",
+    "url": "https://clinicaltrials.gov/study/NCT05254990",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was stopped due to futility as per protocol",
+      "briefTitle": "Reparixin add-on Therapy to Standard Care to Limit Progression in Pts With COVID19 & Other Community Acquired Pneumonia",
+      "officialTitle": "Reparixin 1200 mg TID as add-on to SoC to Limit Disease Progression in Hospitalised Patients With COVID-19 and Other Community-Acquired Pneumonia. A Multicentre, Randomized, Double-blinded, Placebo-controlled, Phase III Trial (REPAVID-22)",
+      "briefSummary": "Primary objective:\n\n- To compare the efficacy of reparixin vs. placebo in the proportion of patients dead or requiring IMV (or ECMO) by Day 28.\n\nKey secondary objectives:\n\n* To compare the efficacy of reparixin vs placebo in all-cause mortality at day 180.\n* To compare the efficacy of reparixin vs placebo in proportion of patients alive and discharged at day 28\n* To compare the efficacy of reparixin vs placebo in ventilatory-free days at day 28.\n* To compare the efficacy of reparixin vs placebo in proportion of patients with IMV (or ECMO) by day 28.\n* To compare the efficacy of reparixin vs placebo in length of primary hospital stay.\n\nOther efficacy objectives\n\n- To compare the efficacy of reparixin vs placebo on several disease severity/progression measures including recovery, ventilatory free days and mortality.\n\nSafety objectives:\n\n- To evaluate safety and tolerability of oral reparixin versus placebo in the specific clinical setting.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 414,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-02-24"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2024-09-27"
+  },
+  "content_hash": "sha256:21c2fe60f452b777cd7aea90a6eb6689a45452437a498a825ece0eb699592332"
+}

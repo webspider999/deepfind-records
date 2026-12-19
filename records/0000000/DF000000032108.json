@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000032108",
+  "url": "https://deepfind.com/r/DF000000032108",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Safety, Efficacy and PK/PD of QGE031 vs. Placebo in Patients With Active Bullous Pemphigoid Despite Oral Steroid Treatment\", was terminated; reason given: \"…of efficacy was not reached ( >50% better then placebo)\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Safety, Efficacy and PK/PD of QGE031 vs. Placebo in Patients With Active Bullous Pemphigoid Despite Oral Steroid Treatment\", QGE031 meets this trial's primary outcome: Number of Patients That Had a Clinical Global Assessment of Change (CGA-C) Responder Rate by Week 12.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Bullous Pemphigoid",
+    "sample_size": 20,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: QGE031 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"This study was stopped after Part 1 completed and was terminated because the predefined criteria of efficacy was not reached ( >50% better then placebo)\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Number of Patients That Had a Clinical Global Assessment of Change (CGA-C) Responder Rate by Week 12\"; number; number of participants): QGE031 (n=13): 8; Placebo (n=7): 2."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Bullous Pemphigoid",
+    "QGE031"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pemphigoid, Bullous",
+      "id": "MeSH:D010391"
+    },
+    {
+      "type": "drug",
+      "name": "QGE031",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01688882"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01688882",
+    "url": "https://clinicaltrials.gov/study/NCT01688882",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "This study was stopped after Part 1 completed and was terminated because the predefined criteria of efficacy was not reached ( >50% better then placebo)",
+      "briefTitle": "Safety, Efficacy and PK/PD of QGE031 vs. Placebo in Patients With Active Bullous Pemphigoid Despite Oral Steroid Treatment",
+      "officialTitle": "A Randomized, Double-blind, Placebo Controlled, Parallel Group Study Evaluating the Efficacy, Safety, Pharmacokinetics and Pharmacodynamics of QGE031 in the Treatment of Patients With Bullous Pemphigoid With Disease Refractory to Oral Steroid Treatment",
+      "briefSummary": "To evaluate the safety and efficacy of QGE031 versus placebo in patients with bullous pemphigoid. Efficacy will be assessed as a reduction of disease activity. How QGE031 is broken down by the body and the impact it has on different blood and tissue markers will also be explored.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2016-04-28"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2015-03"
+  },
+  "content_hash": "sha256:b4a66f296ebac19b0c53e3edffa740d90ca1ec2e3adc3db26ee4cf906da9afe5"
+}

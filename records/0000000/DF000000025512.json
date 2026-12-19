@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000025512",
+  "url": "https://deepfind.com/r/DF000000025512",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Rituximab and Gemcitabine for Patients With Relapsed or Refractory Diffuse Large B-Cell Lymphoma\", was terminated; reason given: \"Study terminated due to lack of response at the first efficacy analysis\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Rituximab and Gemcitabine for Patients With Relapsed or Refractory Diffuse Large B-Cell Lymphoma\", the combination of Rituximab and Gemcitabine meets this trial's primary outcome: · Evaluate response rates to the rituximab plus gemcitabine treatment combination in patients with relapsed or refractory DLBCL.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Lymphoma, B-Cell",
+    "sample_size": 8,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; non-randomised; single group; open label; primary purpose: treatment. Interventions: Rituximab (drug); Gemcitabine (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study terminated due to lack of response at the first efficacy analysis\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Lymphoma, B-Cell",
+    "Rituximab",
+    "Gemcitabine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Lymphoma, B-Cell",
+      "id": "MeSH:D016393"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma",
+      "id": "MeSH:D008223"
+    },
+    {
+      "type": "drug",
+      "name": "Rituximab",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Gemcitabine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00216164"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00216164",
+    "url": "https://clinicaltrials.gov/study/NCT00216164",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study terminated due to lack of response at the first efficacy analysis",
+      "briefTitle": "Rituximab and Gemcitabine for Patients With Relapsed or Refractory Diffuse Large B-Cell Lymphoma",
+      "officialTitle": "Phase II Study of Rituximab and Gemcitabine in Patients With Relapsed or Refractory Diffuse Large B-Cell Lymphoma: Hoosier Oncology Group LYM03-64",
+      "briefSummary": "Rituximab has been demonstrated to sensitize drug-resistant NHL cells to the cytotoxic actions of several chemotherapy agents by enhancing sensitivity of tumor cells to chemotherapy-induced apoptosis. Gemcitabine, a nucleoside analog that is used in several other malignancies, has shown very promising activity in patients with refractory Hodgkin's disease and low-grade NHL. The combination of rituximab and gemcitabine may have synergistic cytotoxic action in patients with relapsed or refractory DLBCL and possibly lead to improved response rates and demonstrable clinical benefit.\n\nThis trial will investigate the efficacy the combination of rituximab and gemcitabine in treating patients with relapsed or refractory DLBCL.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 8,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2011-05-02"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2007-03"
+  },
+  "content_hash": "sha256:e333df42161ee7dd070bc2f3058241838b47be904ad49314cde4f42a07de7aaa"
+}

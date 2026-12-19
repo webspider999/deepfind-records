@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000040450",
+  "url": "https://deepfind.com/r/DF000000040450",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Near-Infrared Light Photobiomodulation Treatment for Retinal Vein Occlusion Macular Oedema\" (6 enrolled), measuring Reduction in central macular thickness…, was terminated; reason given: \"Poor efficacy of treatment\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Near-Infrared Light Photobiomodulation Treatment for Retinal Vein Occlusion Macular Oedema\", Ellex Integre NIR laser meets this trial's primary outcome: Reduction in central macular thickness (CMT) measured by optical coherence tomography (OCT) 12 weeks from baseline, in participants with macular edema from a retinal vein occlusion (RVO).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Macula Edema; Retinal Vein Occlusion",
+    "sample_size": 6,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; single group; open label; primary purpose: treatment. Interventions: Ellex Integre NIR laser (device)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Poor efficacy of treatment\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Macula Edema",
+    "Retinal Vein Occlusion",
+    "Ellex Integre NIR laser"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Retinal Vein Occlusion",
+      "id": "MeSH:D012170"
+    },
+    {
+      "type": "other",
+      "name": "Ellex Integre NIR laser",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04847869"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04847869",
+    "url": "https://clinicaltrials.gov/study/NCT04847869",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Poor efficacy of treatment",
+      "briefTitle": "Near-Infrared Light Photobiomodulation Treatment for Retinal Vein Occlusion Macular Oedema",
+      "officialTitle": "Near-Infrared Light Photobiomodulation Treatment for Retinal Vein Occlusion Macular Oedema",
+      "briefSummary": "This pilot study aims to establish that treatment with near infrared light (NIR) reduces cystic macular oedema in patients with a retinal vein occlusion.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-08-17"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2024-07-31"
+  },
+  "content_hash": "sha256:07806b93b901b5528384225b3fea627a1d9071b407f0eb47bfc70507ed2516aa"
+}

@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000039577",
+  "url": "https://deepfind.com/r/DF000000039577",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Study to Evaluate the Safety and Efficacy of Liquid Alpha1-Proteinase Inhibitor (Human) in Hospitalized Participants With Coronavirus Disease (COVID-19)\", was terminated; reason given: \"Study Stopped for Futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Study to Evaluate the Safety and Efficacy of Liquid Alpha1-Proteinase Inhibitor (Human) in Hospitalized Participants With Coronavirus Disease (COVID-19)\", Liquid Alpha1-Proteinase Inhibitor (Human) added to Standard Medical Treatment meets this trial's primary outcome: Percentage of Participants Dying or Requiring Intensive Care Unit (ICU) Admission (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: COVID-19",
+    "sample_size": 57,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Liquid Alpha1-Proteinase Inhibitor (Human) (biological); Placebo (drug); Standard Medical Treatment (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study Stopped for Futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Percentage of Participants Dying or Requiring Intensive Care Unit (ICU) Admission\"; number; percentage of participants; 2 rows): Alpha1-Proteinase Inhibitor + Standard Medical Treatment (n=29): \"Percentage of Participants Dying\" 6.9, \"Percentage of Participants Requiring…\" 20.7; Placebo + Standard Medical Treatment (n=28): \"Percentage of Participants Dying\" 3.6, \"Percentage of Participants Requiring…\" 14.3."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "COVID-19",
+    "Liquid Alpha1-Proteinase Inhibitor (Human)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "COVID-19",
+      "id": "MeSH:D000086382"
+    },
+    {
+      "type": "drug",
+      "name": "Liquid Alpha1-Proteinase Inhibitor (Human)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04547140"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04547140",
+    "url": "https://clinicaltrials.gov/study/NCT04547140",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study Stopped for Futility",
+      "briefTitle": "Study to Evaluate the Safety and Efficacy of Liquid Alpha1-Proteinase Inhibitor (Human) in Hospitalized Participants With Coronavirus Disease (COVID-19)",
+      "officialTitle": "A Multicenter, Randomized, Double-blind, Placebo-Controlled, Parallel Group Study to Evaluate the Safety and Efficacy of Liquid Alpha1-Proteinase Inhibitor (Human) Plus Standard Medical Treatment (SMT) Versus Placebo Plus SMT in Hospitalized Subjects With COVID-19",
+      "briefSummary": "The purpose of the study is to determine if Liquid Alpha1-Proteinase Inhibitor (Human) (Liquid Alpha1-PI) plus SMT can reduce the proportion of participants dying or requiring intensive care unit (ICU) admission on or before Day 29 or who are dependent on high flow oxygen devices or invasive mechanical ventilation on Day 29 versus placebo plus SMT in hospitalized participants with COVID-19.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 57,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-03-22"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2022-01-28"
+  },
+  "content_hash": "sha256:978168d385044d179c7ffe61fbb37c56a7e523c9ba542b6e310ffa8c8f64e706"
+}

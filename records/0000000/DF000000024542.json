@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000024542",
+  "url": "https://deepfind.com/r/DF000000024542",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Temozolomide in Treating Patients With Leptomeningeal Metastases From a Solid Tumor or Lymphoma\", was terminated; reason given: \"No objective response documented, protocol terminated after 12 patients\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Temozolomide in Treating Patients With Leptomeningeal Metastases From a Solid Tumor or Lymphoma\", temozolomide meets this trial's primary outcome: Objective Response.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Brain Tumors; Central Nervous System Tumors; Leptomeningeal Metastases",
+    "sample_size": 12,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: temozolomide (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"No objective response documented, protocol terminated after 12 patients.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Brain Tumors",
+    "Central Nervous System Tumors",
+    "Leptomeningeal Metastases",
+    "temozolomide"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Brain Neoplasms",
+      "id": "MeSH:D001932"
+    },
+    {
+      "type": "condition",
+      "name": "Central Nervous System Neoplasms",
+      "id": "MeSH:D016543"
+    },
+    {
+      "type": "condition",
+      "name": "Meningeal Carcinomatosis",
+      "id": "MeSH:D055756"
+    },
+    {
+      "type": "drug",
+      "name": "temozolomide",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00005812"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00005812",
+    "url": "https://clinicaltrials.gov/study/NCT00005812",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "No objective response documented, protocol terminated after 12 patients.",
+      "briefTitle": "Temozolomide in Treating Patients With Leptomeningeal Metastases From a Solid Tumor or Lymphoma",
+      "officialTitle": "A Pilot Phase II Trial of Temozolomide in Leptomeningeal Metastases",
+      "briefSummary": "RATIONALE: Drugs used in chemotherapy use different ways to stop cancer cells from dividing so they stop growing or die.\n\nPURPOSE: Phase II trial to study the effectiveness of temozolomide in treating patients who have leptomeningeal metastases from a solid tumor or lymphoma.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 12,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2013-05-14"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2004-05"
+  },
+  "content_hash": "sha256:ada51c61dc4ee599b80b32599ac5f6224b488dabedbd6e4172c62f21029cd64a"
+}

@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000032302",
+  "url": "https://deepfind.com/r/DF000000032302",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Study to Assess the Efficacy and Safety of Simtuzumab (GS-6624) in Adults With Idiopathic Pulmonary Fibrosis (IPF)\", was terminated; reason given: \"The Study was terminated due to lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Study to Assess the Efficacy and Safety of Simtuzumab (GS-6624) in Adults With Idiopathic Pulmonary Fibrosis (IPF)\", Simtuzumab meets this trial's primary outcome: Progression Free Survival (and 2 more primary outcomes).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Idiopathic Pulmonary Fibrosis",
+    "sample_size": 544,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Simtuzumab (drug); Simtuzumab placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The Study was terminated due to lack of efficacy.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Progression Free Survival\"; median; months): Simtuzumab (n=272): 12.6; Simtuzumab Placebo (n=272): 15.4."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Idiopathic Pulmonary Fibrosis",
+    "Simtuzumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Idiopathic Pulmonary Fibrosis",
+      "id": "MeSH:D054990"
+    },
+    {
+      "type": "condition",
+      "name": "Fibrosis",
+      "id": "MeSH:D005355"
+    },
+    {
+      "type": "drug",
+      "name": "Simtuzumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01769196"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01769196",
+    "url": "https://clinicaltrials.gov/study/NCT01769196",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The Study was terminated due to lack of efficacy.",
+      "briefTitle": "Study to Assess the Efficacy and Safety of Simtuzumab (GS-6624) in Adults With Idiopathic Pulmonary Fibrosis (IPF)",
+      "officialTitle": "A Phase 2, Randomized, Double-Blind, Placebo-Controlled, Multi-Center Study to Assess the Efficacy and Safety of Simtuzumab (GS-6624) in Subjects With Idiopathic Pulmonary Fibrosis (IPF)",
+      "briefSummary": "The primary objectives of this study are to determine the effect of simtuzumab (GS-6624) on progression-free survival (PFS) as determined by either a categorical decline in forced vital capacity (FVC) or all-cause mortality, in all participants enrolled or in a subset of participants who are classified as lysyl oxidase-like-2 (LOXL2) high based on a prespecified level in serum at baseline.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 544,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-05-30"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2016-02-23"
+  },
+  "content_hash": "sha256:fc52b03c4123540de8c693c74f98dda3c3741cafc66a0a48938327b77b75cb33"
+}

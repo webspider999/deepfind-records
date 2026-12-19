@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000038122",
+  "url": "https://deepfind.com/r/DF000000038122",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Zephyrus I: Evaluation of Efficacy and Safety of Pamrevlumab in Participants With Idiopathic Pulmonary Fibrosis (IPF)\" (393 enrolled), was terminated; reason given: \"Study did not meet its primary endpoint\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Zephyrus I: Evaluation of Efficacy and Safety of Pamrevlumab in Participants With Idiopathic Pulmonary Fibrosis (IPF)\", Pamrevlumab meets this trial's primary outcome: DB Period (Main Study Cohort): Change From Baseline in FVC at Week 48 (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Idiopathic Pulmonary Fibrosis",
+    "sample_size": 393,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Pamrevlumab (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study did not meet its primary endpoint.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"DB Period (Main Study Cohort): Change From Baseline in FVC at Week 48\"; least-squares mean; liters): DB Period (Main Study Cohort) - Pamrevlumab (n=163): -0.26; DB Period (Main Study Cohort) - Placebo (n=149): -0.33."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Idiopathic Pulmonary Fibrosis",
+    "Pamrevlumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Idiopathic Pulmonary Fibrosis",
+      "id": "MeSH:D054990"
+    },
+    {
+      "type": "condition",
+      "name": "Idiopathic Interstitial Pneumonias",
+      "id": "MeSH:D054988"
+    },
+    {
+      "type": "condition",
+      "name": "Lung Diseases, Interstitial",
+      "id": "MeSH:D017563"
+    },
+    {
+      "type": "condition",
+      "name": "Pulmonary Fibrosis",
+      "id": "MeSH:D011658"
+    },
+    {
+      "type": "drug",
+      "name": "Pamrevlumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03955146"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03955146",
+    "url": "https://clinicaltrials.gov/study/NCT03955146",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study did not meet its primary endpoint.",
+      "briefTitle": "Zephyrus I: Evaluation of Efficacy and Safety of Pamrevlumab in Participants With Idiopathic Pulmonary Fibrosis (IPF)",
+      "officialTitle": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Efficacy and Safety Study of Pamrevlumab in Subjects With Idiopathic Pulmonary Fibrosis (IPF)",
+      "briefSummary": "This is a Phase 3 trial to evaluate the efficacy and safety of 30 milligrams (mg)/kilogram (kg) intravenous (IV) infusions of pamrevlumab administered every 3 weeks as compared to placebo in participants with IPF.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 393,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-09-19"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2023-08-28"
+  },
+  "content_hash": "sha256:3ee37c63fe023a64b7f17670753ee0531fb56f9044e7dd3442d6ea29fd2938a0"
+}

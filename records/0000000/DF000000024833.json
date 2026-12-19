@@ -1,0 +1,106 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000024833",
+  "url": "https://deepfind.com/r/DF000000024833",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"The INSPIRE Trial: A Study of Interferon Gamma-1b for Idiopathic Pulmonary Fibrosis (IPF)\" (826 enrolled), was terminated; reason given: \"test drug showed lack of benefit at interim analysis\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"The INSPIRE Trial: A Study of Interferon Gamma-1b for Idiopathic Pulmonary Fibrosis (IPF)\", Interferon gamma-1b (\"Actimmune\") meets this trial's primary outcome: Survival time from randomization to treatment completion visit, or, end of treatment period, or, last known vital status.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Idiopathic Pulmonary Fibrosis; Lung Disease; Pulmonary Fibrosis",
+    "sample_size": 826,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Interferon gamma-1b (\"Actimmune\") (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"test drug showed lack of benefit at interim analysis\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Idiopathic Pulmonary Fibrosis",
+    "Lung Disease",
+    "Pulmonary Fibrosis",
+    "Interferon gamma-1b (\"Actimmune\")"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Idiopathic Pulmonary Fibrosis",
+      "id": "MeSH:D054990"
+    },
+    {
+      "type": "condition",
+      "name": "Lung Diseases",
+      "id": "MeSH:D008171"
+    },
+    {
+      "type": "condition",
+      "name": "Pulmonary Fibrosis",
+      "id": "MeSH:D011658"
+    },
+    {
+      "type": "condition",
+      "name": "Fibrosis",
+      "id": "MeSH:D005355"
+    },
+    {
+      "type": "drug",
+      "name": "Interferon gamma-1b (\"Actimmune\")",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00075998"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00075998",
+    "url": "https://clinicaltrials.gov/study/NCT00075998",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "test drug showed lack of benefit at interim analysis",
+      "briefTitle": "The INSPIRE Trial: A Study of Interferon Gamma-1b for Idiopathic Pulmonary Fibrosis (IPF)",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Phase 3 Study of the Safety and Efficacy of Interferon Gamma-1b in Patients With Idiopathic Pulmonary Fibrosis (The INSPIRE Trial)",
+      "briefSummary": "* Purpose: A phase 3, randomized, double-blind, placebo-controlled trial to determine the efficacy and safety of 200 µg of recombinant Interferon gamma-1b administered by subcutaneous (SC) injection, compared with placebo, in patients with IPF\n* Enrollment: Approximately 800 patients will be enrolled from approximately 80 centers in North America and Europe\n* Randomization: 2:1 active-to-placebo ratio\n* Duration: at least 2 years active drug or placebo (rescue therapy will be permitted for patients who meet predefined criteria)",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 826,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2009-07-02"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2007-05"
+  },
+  "content_hash": "sha256:836bb9be84795394933cc1783409269c6c922eaafa116a24e5542fa0f751d0b1"
+}

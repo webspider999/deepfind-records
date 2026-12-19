@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000035212",
+  "url": "https://deepfind.com/r/DF000000035212",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Study to Evaluate the Effect of GBT440 Administered to Subjects With IPF on Supplemental Oxygen at Rest\", was terminated; reason given: \"The study was terminated due to lack of clinically meaningful benefit\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Study to Evaluate the Effect of GBT440 Administered to Subjects With IPF on Supplemental Oxygen at Rest\", GBT440 meets this trial's primary outcome: Change in Oxygen Saturation at End of Treatment Period Compared to Baseline.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Idiopathic Pulmonary Fibrosis; Hypoxemia",
+    "sample_size": 14,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; non-randomised; sequential; open label; primary purpose: supportive care. Interventions: GBT440 (drug)",
+    "design": "non-randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was terminated due to lack of clinically meaningful benefit\". Results posted on ClinicalTrials.gov: yes, with no participants analysed for the first primary outcome."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Idiopathic Pulmonary Fibrosis",
+    "Hypoxemia",
+    "GBT440"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Idiopathic Pulmonary Fibrosis",
+      "id": "MeSH:D054990"
+    },
+    {
+      "type": "drug",
+      "name": "GBT440",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02989168"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02989168",
+    "url": "https://clinicaltrials.gov/study/NCT02989168",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was terminated due to lack of clinically meaningful benefit",
+      "briefTitle": "Study to Evaluate the Effect of GBT440 Administered to Subjects With IPF on Supplemental Oxygen at Rest",
+      "officialTitle": "A Phase II Open Label Study to Evaluate the Effect of GBT440 on Hypoxemia in Subjects With Idiopathic Pulmonary Fibrosis (IPF) Who Are Using Supplemental Oxygen at Rest (ZEPHYR)",
+      "briefSummary": "This is an open label study in which eligible IPF subjects who are using supplemental oxygen at rest will receive GBT440 orally daily.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 14,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2020-08-21"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2017-10-23"
+  },
+  "content_hash": "sha256:a1c2fdee39b915ce18d61a6ad08d99b92967a028947fadfc3182d1c5552306c3"
+}

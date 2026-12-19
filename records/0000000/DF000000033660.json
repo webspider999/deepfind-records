@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000033660",
+  "url": "https://deepfind.com/r/DF000000033660",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Multicenter,Single-arm Study to Evaluate Efficacy, Safety, & Pharmacokinetics of Denosumab in Children w/ OI\" (153 enrolled), was terminated; reason given: \"The study was stopped earlier than planned due to safety…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Multicenter,Single-arm Study to Evaluate Efficacy, Safety, & Pharmacokinetics of Denosumab in Children w/ OI\", Denosumab can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Osteogenesis Imperfecta",
+    "sample_size": 153,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; sequential; open label; primary purpose: treatment. Interventions: Denosumab (drug)",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was stopped earlier than planned due to safety concerns about high levels of calcium in the blood of the participants\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome, which is not the outcome the claim names (\"Change From Baseline in Lumbar Spine Bone Mineral Density (BMD) Z-Score at 12 Months\"; least-squares mean; Z-score): Denosumab 3-Month Dosing Regimen (n=45): 1.009."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Osteogenesis Imperfecta",
+    "Denosumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Osteogenesis Imperfecta",
+      "id": "MeSH:D010013"
+    },
+    {
+      "type": "drug",
+      "name": "Denosumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02352753"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02352753",
+    "url": "https://clinicaltrials.gov/study/NCT02352753",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was stopped earlier than planned due to safety concerns about high levels of calcium in the blood of the participants",
+      "briefTitle": "Multicenter,Single-arm Study to Evaluate Efficacy, Safety, & Pharmacokinetics of Denosumab in Children w/ OI",
+      "officialTitle": "To Evaluate the Effect of Denosumab in Lumbar Spine Bone Mineral Density (BMD) Z-score at 12 Months, as Assessed by Dual-energy X-ray Absorptiometry (DXA), in Children 2 to 17 Years of Age (at the Time of Screening) on a 3-Month Dosing Regimen With OI",
+      "briefSummary": "This is a prospective, multicenter, single-arm study in children 2 to 17 years of age with OI to evaluate efficacy and safety of denosumab.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 153,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-12-28"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2022-03-26"
+  },
+  "content_hash": "sha256:cd0ad6c3f2b3386ec175a68d59dc8ce74ae091330e4ad3b4715bde54559604a7"
+}

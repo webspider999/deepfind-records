@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000028713",
+  "url": "https://deepfind.com/r/DF000000028713",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"An Efficacy and Safety Study of MORAb-003 in Platinum-Resistant or Refractory Relapsed Ovarian Cancer\" (415 enrolled), was terminated; reason given: \"study did not meet pre-specified criteria for continuation…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"An Efficacy and Safety Study of MORAb-003 in Platinum-Resistant or Refractory Relapsed Ovarian Cancer\", MORAb-003 (farletuzumab) added to Paclitaxel meets this trial's primary outcome: Progression-Free Survival (PFS) (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Ovarian Cancer",
+    "sample_size": 415,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: MORAb-003 (farletuzumab) (drug); 0.9% Saline (drug); Paclitaxel (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"study did not meet pre-specified criteria for continuation following interim futility analysis\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Progression-Free Survival (PFS)\"; median; Months): MORAb-003 (Farletuzumab) Plus Paclitaxel (n=275): 3.5; Placebo (Normal Saline) Plus Paclitaxel (n=140): 3.7."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Ovarian Cancer",
+    "MORAb-003 (farletuzumab)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Ovarian Neoplasms",
+      "id": "MeSH:D010051"
+    },
+    {
+      "type": "drug",
+      "name": "MORAb-003 (farletuzumab)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00738699"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00738699",
+    "url": "https://clinicaltrials.gov/study/NCT00738699",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "study did not meet pre-specified criteria for continuation following interim futility analysis",
+      "briefTitle": "An Efficacy and Safety Study of MORAb-003 in Platinum-Resistant or Refractory Relapsed Ovarian Cancer",
+      "officialTitle": "A Randomized, Double Blind, Placebo-Controlled Study of the Efficacy and Safety oF MORAb-003(Farletuzumab) in Combination With Paclitaxel Therapy in Subjects With Platinum-Resistant or Refractory Relapsed Ovarian Cancer",
+      "briefSummary": "The study is being conducted to find out if paclitaxel works better when given together with an experimental drug called MORAb-003 (farletuzumab) or alone in patients with platinum-resistant or refractory relapsed ovarian cancer",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 415,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-03-30"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2012-01"
+  },
+  "content_hash": "sha256:0059bdc4f453008edd9e1bba140930c21f237b4e08ea48b32a4cf580f41f17ff"
+}

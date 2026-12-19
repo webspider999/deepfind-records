@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000034824",
+  "url": "https://deepfind.com/r/DF000000034824",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Safety and Efficacy Study of PTG-100 in the Treatment of Moderate to Severe Ulcerative Colitis\", was terminated; reason given: \"Data Monitoring Committee discontinued the trial due to futility-based outcome\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Safety and Efficacy Study of PTG-100 in the Treatment of Moderate to Severe Ulcerative Colitis\", PTG-100 meets this trial's primary outcome: Proportion of Subjects Receiving PTG-100 With Clinical Remission at Week 12 Compared With Placebo.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Ulcerative Colitis",
+    "sample_size": 98,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: PTG-100 (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Data Monitoring Committee discontinued the trial due to futility-based outcome\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Proportion of Subjects Receiving PTG-100 With Clinical Remission at Week 12 Compared With Placebo\"; number of participants; Participants): PTG-100 (150 mg QD) (n=16): 1; PTG-100 (300 mg QD) (n=16): 2; PTG-100 (900 mg QD) (n=16): 3; Placebo Group (n=17): 4."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Ulcerative Colitis",
+    "PTG-100"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Colitis, Ulcerative",
+      "id": "MeSH:D003093"
+    },
+    {
+      "type": "condition",
+      "name": "Inflammatory Bowel Diseases",
+      "id": "MeSH:D015212"
+    },
+    {
+      "type": "drug",
+      "name": "PTG-100",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02895100"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02895100",
+    "url": "https://clinicaltrials.gov/study/NCT02895100",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Data Monitoring Committee discontinued the trial due to futility-based outcome",
+      "briefTitle": "Safety and Efficacy Study of PTG-100 in the Treatment of Moderate to Severe Ulcerative Colitis",
+      "officialTitle": "A Phase 2b Randomised, Double-blind, Placebo-controlled, Parallel, Adaptive 2-Stage, Multi-Centre Study to Evaluate the Safety and Efficacy of Oral PTG-100 Induction in Subjects With Moderate to Severe Active Ulcerative Colitis",
+      "briefSummary": "The main objectives of this study are to evaluate the efficacy, safety, and tolerability of daily doses of PTG-100 in subjects with moderate to severe ulcerative colitis (UC).",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 98,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-08-21"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2018-03-26"
+  },
+  "content_hash": "sha256:cbfa9b8252937b70f8685e8d01365f9c534aa87da1d9878a6a6449e436f50225"
+}

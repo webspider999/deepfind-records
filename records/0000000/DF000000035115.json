@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000035115",
+  "url": "https://deepfind.com/r/DF000000035115",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Neoadjuvant Chemoradiation Plus Pembrolizumab Followed By Consolidation Pembrolizumab in NSCLC\", measuring only safety, was terminated; reason given: \"higher than expected rate of toxicity & unrealistic timeline…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Neoadjuvant Chemoradiation Plus Pembrolizumab Followed By Consolidation Pembrolizumab in NSCLC\", Pembrolizumab, Cisplatin and Etoposide, given with Radiation, can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Stage IIIA Non-Small Cell Lung Cancer",
+    "sample_size": 9,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: Cisplatin (drug); Etoposide (drug); Pembrolizumab (drug); Radiation (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"higher than expected rate of toxicity & unrealistic timeline to complete trial under company's proposed plan to reopen\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Stage IIIA Non-Small Cell Lung Cancer",
+    "Pembrolizumab",
+    "Cisplatin",
+    "Etoposide",
+    "Radiation"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Carcinoma, Non-Small-Cell Lung",
+      "id": "MeSH:D002289"
+    },
+    {
+      "type": "drug",
+      "name": "Cisplatin",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Etoposide",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Pembrolizumab",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Radiation",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02987998"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02987998",
+    "url": "https://clinicaltrials.gov/study/NCT02987998",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "higher than expected rate of toxicity & unrealistic timeline to complete trial under company's proposed plan to reopen",
+      "briefTitle": "Neoadjuvant Chemoradiation Plus Pembrolizumab Followed By Consolidation Pembrolizumab in NSCLC",
+      "officialTitle": "A Phase I Safety and Feasibility Study of Neoadjuvant Chemoradiation Plus Pembrolizumab Followed By Consolidation Pembrolizumab in Resectable Stage 3A Non-Small Cell Lung Cancer",
+      "briefSummary": "The purpose of this study is to determine the feasibility and evaluate the safety of delivering chemoradiotherapy, the usual approach to non-small cell lung cancer, in combination with pembrolizumab (MK-3745), followed by consolidation pembrolizumab after surgical resection. Consolidation therapy is treatment given following the initial treatment.\n\nPembrolizumab is an investigational drug (also known as Keytruda), which has been approved by the FDA for use in certain types of skin cancer (melanoma), and for use in certain types of head and neck cancer. However, it has not been approved for use in other cancers such as non-small cell lung cancer (NSCLC). Pembrolizumab is a monoclonal antibody that binds to the surface of some cells of the immune system and activates them against cancer cells. It is not chemotherapy.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 9,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2022-12-19"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2022-11-28"
+  },
+  "content_hash": "sha256:f45b1764efb79374846239e759abdadb770820cd5627c643ff7a8fb1834f2829"
+}

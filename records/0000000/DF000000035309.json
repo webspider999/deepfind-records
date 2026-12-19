@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000035309",
+  "url": "https://deepfind.com/r/DF000000035309",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"AURORA: A Study for the Efficacy and Safety of Cenicriviroc (CVC) for the Treatment of Liver Fibrosis in Adults With Nonalcoholic Steatohepatitis…\", was terminated; reason given: \"…early due to lack of efficacy based…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"AURORA: A Study for the Efficacy and Safety of Cenicriviroc (CVC) for the Treatment of Liver Fibrosis in Adults With Nonalcoholic Steatohepatitis (NASH)\", Cenicriviroc meets this trial's primary outcome: Part 1: Percentage of Participants With Improvement in Fibrosis by at Least 1 Stage and No Worsening of Steatohepatitis on Liver Histology at Month 12 (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Nonalcoholic Steatohepatitis",
+    "sample_size": 1778,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Placebo (drug); Cenicriviroc (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"This study was terminated early due to lack of efficacy based on the results of the planned interim analysis of Part 1 data.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Part 1: Percentage of Participants With Improvement in Fibrosis by at Least 1 Stage and No Worsening of…\"; number; percentage of participants): Placebo (n=429): 25.5; Cenicriviroc 150 mg (n=859): 22.3."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Nonalcoholic Steatohepatitis",
+    "Cenicriviroc"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Cenicriviroc",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03028740"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03028740",
+    "url": "https://clinicaltrials.gov/study/NCT03028740",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "This study was terminated early due to lack of efficacy based on the results of the planned interim analysis of Part 1 data.",
+      "briefTitle": "AURORA: A Study for the Efficacy and Safety of Cenicriviroc (CVC) for the Treatment of Liver Fibrosis in Adults With Nonalcoholic Steatohepatitis (NASH)",
+      "officialTitle": "AURORA: A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Cenicriviroc for the Treatment of Liver Fibrosis in Adult Subjects With Nonalcoholic Steatohepatitis",
+      "briefSummary": "The AURORA study will be conducted to confirm the efficacy and safety of cenicriviroc (CVC) for the treatment of liver fibrosis in adult participants with NASH.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 1778,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-03-10"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2021-03-09"
+  },
+  "content_hash": "sha256:9de82ceddd7e5ca3a03fce3914dddae90f65c85c031f83fa987d7d672052ac31"
+}

@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000042196",
+  "url": "https://deepfind.com/r/DF000000042196",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"PaTcH Study: A Phase 2 Study of Trametinib and Hydroxychloroquine in Patients With Metastatic Refractory Pancreatic Cancer\" (20 enrolled), was terminated; reason given: \"Study terminated due to futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"PaTcH Study: A Phase 2 Study of Trametinib and Hydroxychloroquine in Patients With Metastatic Refractory Pancreatic Cancer\", the combination of Trametinib and Hydroxychloroquine meets this trial's primary outcome: Patients free of disease progression.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pancreatic Cancer",
+    "sample_size": 20,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Trametinib (drug); Hydroxychloroquine (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study terminated due to futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pancreatic Cancer",
+    "Trametinib",
+    "Hydroxychloroquine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Pancreatic Neoplasms",
+      "id": "MeSH:D010190"
+    },
+    {
+      "type": "drug",
+      "name": "Trametinib",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Hydroxychloroquine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05518110"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05518110",
+    "url": "https://clinicaltrials.gov/study/NCT05518110",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study terminated due to futility",
+      "briefTitle": "PaTcH Study: A Phase 2 Study of Trametinib and Hydroxychloroquine in Patients With Metastatic Refractory Pancreatic Cancer",
+      "officialTitle": "PaTcH Trial: A Phase 2 Study to Explore Primary and Emerging Resistance Mechanisms in Patients With Metastatic Refractory Pancreatic Cancer Treated With Trametinib and Hydroxychloroquine",
+      "briefSummary": "This study is designed to investigate the means by which cancer resists treatment can be overcome by a combination of an established anticancer drug, trametinib, with hydroxychloroquine.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-04-13"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2026-03-03"
+  },
+  "content_hash": "sha256:0ddb4c9f63f8d99369196c8dcf8ea4dc9fbfec1aa13565cec995af2415a08e7c"
+}

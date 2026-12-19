@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000025221",
+  "url": "https://deepfind.com/r/DF000000025221",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Suberoylanilide Hydroxamic Acid in Treating Patients With Progressive Stage IV Breast Cancer\", measuring Objective Tumor Response Rate, was terminated; reason given: \"Early termination for discouraging results\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Suberoylanilide Hydroxamic Acid in Treating Patients With Progressive Stage IV Breast Cancer\", vorinostat meets this trial's primary outcome: Objective Tumor Response Rate.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Male Breast Cancer; Recurrent Breast Cancer; Stage IV Breast Cancer",
+    "sample_size": 14,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: vorinostat (drug); laboratory biomarker analysis (other)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Early termination for discouraging results\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Objective Tumor Response Rate\"; number; percentage of participants): Arm 1 (n=14): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Male Breast Cancer",
+    "Recurrent Breast Cancer",
+    "Stage IV Breast Cancer",
+    "vorinostat"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms, Male",
+      "id": "MeSH:D018567"
+    },
+    {
+      "type": "condition",
+      "name": "Breast Neoplasms",
+      "id": "MeSH:D001943"
+    },
+    {
+      "type": "drug",
+      "name": "vorinostat",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00132002"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00132002",
+    "url": "https://clinicaltrials.gov/study/NCT00132002",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Early termination for discouraging results",
+      "briefTitle": "Suberoylanilide Hydroxamic Acid in Treating Patients With Progressive Stage IV Breast Cancer",
+      "officialTitle": "Phase II Study of Suberoylanilide Hydroxamic Acid (SAHA) (NSC 701852) as Salvage Therapy in Metastatic Breast Cancer",
+      "briefSummary": "This phase II trial is studying how well suberoylanilide hydroxamic acid works in treating patients with progressive stage IV breast cancer. Drugs used in chemotherapy, such as suberoylanilide hydroxamic acid, work in different ways to stop the growth of tumor cells, either by killing the cells or by stopping them from dividing. Suberoylanilide hydroxamic acid may also stop the growth of tumor cells by blocking some of the enzymes needed for cell growth",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 14,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2015-03-19"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2008-01"
+  },
+  "content_hash": "sha256:1fa548808db56882debddcff4af1ae1e2c715ddbae82511632e33f52dbb296ec"
+}

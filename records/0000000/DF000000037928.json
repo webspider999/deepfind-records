@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000037928",
+  "url": "https://deepfind.com/r/DF000000037928",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2/3 trial, \"Effects of Livoletide (AZP-531) on Food-related Behaviors in Patients With Prader-Willi Syndrome\" (158 enrolled), was terminated; reason given: \"Livoletide did not result in a statistically significant…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Effects of Livoletide (AZP-531) on Food-related Behaviors in Patients With Prader-Willi Syndrome\", Livoletide meets this trial's primary outcome: Change in Hyperphagia and Food-related Behaviors (Hyperphagia Questionnaire for Clinical Trials; HQ-CT).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Prader-Willi Syndrome; Hyperphagia",
+    "sample_size": 158,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2/3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Livoletide (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Livoletide did not result in a statistically significant improvement in hyperphagia and food-related behaviors\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Change in Hyperphagia and Food-related Behaviors (Hyperphagia Questionnaire for Clinical Trials; HQ-CT)\"; mean; score on a scale): Low-Dose Livoletide (n=52): -5.1; High-Dose Livoletide (n=52): -3.6; Placebo (n=54): -3.3."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Prader-Willi Syndrome",
+    "Hyperphagia",
+    "Livoletide"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Prader-Willi Syndrome",
+      "id": "MeSH:D011218"
+    },
+    {
+      "type": "condition",
+      "name": "Hyperphagia",
+      "id": "MeSH:D006963"
+    },
+    {
+      "type": "drug",
+      "name": "Livoletide",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03790865"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03790865",
+    "url": "https://clinicaltrials.gov/study/NCT03790865",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Livoletide did not result in a statistically significant improvement in hyperphagia and food-related behaviors",
+      "briefTitle": "Effects of Livoletide (AZP-531) on Food-related Behaviors in Patients With Prader-Willi Syndrome",
+      "officialTitle": "A Phase 2b/3 Study to Evaluate the Safety, Tolerability, and Effects of Livoletide (AZP-531), an Unacylated Ghrelin Analogue, on Food-related Behaviors in Patients With Prader-Willi Syndrome",
+      "briefSummary": "This Phase 2b/3 double-blind, placebo-controlled study will evaluate the safety, tolerability, and effects of livoletide on food-related behaviors in patients with Prader-Willi Syndrome (PWS).",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 158,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-02-17"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2020-05-25"
+  },
+  "content_hash": "sha256:6dbcfcf3cb648a5a2eed5a6621226f5431dd7c730735d8c0a9ffcf807c4a7355"
+}

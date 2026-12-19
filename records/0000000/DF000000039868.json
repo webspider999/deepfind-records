@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000039868",
+  "url": "https://deepfind.com/r/DF000000039868",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Study of Oral Ladarixin in Recent Onset Type 1 Diabetes and a Low Residual β-cell Function\" (289 enrolled), was terminated; reason given: \"The study was stopped due to futility as per protocol\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Study of Oral Ladarixin in Recent Onset Type 1 Diabetes and a Low Residual β-cell Function\", Ladarixin meets this trial's primary outcome: Change From Baseline in 2-hour Area Under the Concentration-time Curve (AUC) of C-peptide Response to the Mixed Model Tolerance Test (MMTT).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Recent Onset type1 Diabetes",
+    "sample_size": 289,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Ladarixin (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was stopped due to futility as per protocol\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Change From Baseline in 2-hour Area Under the Concentration-time Curve (AUC) of C-peptide Response to the Mixed Model…\"; mean; nanomole*hour/Liter (nmol*hr/L)): Ladarixin (n=94): -0.284; Placebo (n=46): -0.151."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Recent Onset type1 Diabetes",
+    "Ladarixin"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Ladarixin",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04628481"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04628481",
+    "url": "https://clinicaltrials.gov/study/NCT04628481",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was stopped due to futility as per protocol",
+      "briefTitle": "A Study of Oral Ladarixin in Recent Onset Type 1 Diabetes and a Low Residual β-cell Function",
+      "officialTitle": "Phase 2, Multicenter, Randomized, Double-blind, Placebo-controlled Study to Assess Effect and Safety of 400 mg Twice a Day Oral Ladarixin in Patients With Recent Onset Type 1 Diabetes and Low Residual β-cell Function at Baseline (GLADIATOR)",
+      "briefSummary": "Objectives The objective of this clinical trial is to assess whether ladarixin treatment has an effect to preserve β-cell function and delay the progression of T1D in adolescent and adult patients.\n\nThe safety of ladarixin in the specific clinical setting will be also evaluated.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 289,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-08-31"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2025-10-21"
+  },
+  "content_hash": "sha256:0781e5ae693ce91badede63c7d5841d9a59b68e81bdf525381efe65434d785db"
+}

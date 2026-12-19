@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000037249",
+  "url": "https://deepfind.com/r/DF000000037249",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Plasmalyte Versus Saline in Trauma Patients\" (365 enrolled), measuring Proportion of Acute Kidney Injury…, was terminated; reason given: \"Premature termination due to futility following interim analysis\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Plasmalyte Versus Saline in Trauma Patients\", Plasmalyte Viaflo, compared with NaCl 0.9%, meets this trial's primary outcome: Proportion of Acute Kidney Injury (stage 2 or 3 according to KDIGO classification) over the 5 first days after trauma.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Severe Trauma Patients; Acute Kidney Injury",
+    "sample_size": 365,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; double-blind; primary purpose: treatment. Interventions: Plasmalyte Viaflo (drug); NaCl 0.9% (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Premature termination due to futility following interim analysis\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Severe Trauma Patients",
+    "Acute Kidney Injury",
+    "Plasmalyte Viaflo"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Acute Kidney Injury",
+      "id": "MeSH:D058186"
+    },
+    {
+      "type": "drug",
+      "name": "Plasmalyte Viaflo",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03630224"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03630224",
+    "url": "https://clinicaltrials.gov/study/NCT03630224",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Premature termination due to futility following interim analysis",
+      "briefTitle": "Plasmalyte Versus Saline in Trauma Patients",
+      "officialTitle": "Renal Effects of Fluid Resuscitation With Plasmalyte Viaflo Versus Saline in Trauma Patients (the ASTRAU Study)",
+      "briefSummary": "Fluid resuscitation remains the cornerstone for the care of severe trauma patients to compensate for blood loss, to compensate for capillary leak induced by systemic inflammation but also to prevent the detrimental consequences of traumatic rhabdomyolysis. Isotonic saline (NaCl 0.9%), called \"physiological serum\" is the standard fluid for the resuscitation of severely injured patients. However, the formulation of NaCl 0.9% is not really physiological since its chloride concentration is 1.5 higher than the one of human plasma. This excessive chloride concentration leads to hyperchloremic acidosis and to a drop in renal perfusion after isotonic saline infusion. For this reason, we wonder whether fluid resuscitation with Plasmalyte would be beneficial for renal function of trauma patients in comparison with NaCl 0.9%. Our research question is:\n\nIn a population of trauma patients at high risk of acute kidney injury, does a fluid resuscitation with Plasmalyte Viaflo lower the incidence of severe acute kidney injury (stage 2 or 3 according to the KDIGO classification) compared with a resuscitation with isotonic saline (NaCl 0.9%)?",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 365,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2024-01-31"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2023-08-18"
+  },
+  "content_hash": "sha256:8dd0eb4cee05b82a34ed016847973945d9683fb15aef2c131a275a20dad01c5a"
+}

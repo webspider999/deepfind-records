@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000029974",
+  "url": "https://deepfind.com/r/DF000000029974",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Statins for Acutely Injured Lungs From Sepsis\" (745 enrolled), measuring Hospital Mortality to Day 60, was terminated; reason given: \"stopped for futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Statins for Acutely Injured Lungs From Sepsis\", Rosuvastatin meets this trial's primary outcome: Hospital Mortality to Day 60.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Sepsis; Acute Lung Injury",
+    "sample_size": 745,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: Rosuvastatin (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"stopped for futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Hospital Mortality to Day 60.\"; number; percentage of participants): Rosuvastatin (n=379): 28.5; Placebo (n=366): 24.9."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Sepsis",
+    "Acute Lung Injury",
+    "Rosuvastatin"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Sepsis",
+      "id": "MeSH:D018805"
+    },
+    {
+      "type": "condition",
+      "name": "Acute Lung Injury",
+      "id": "MeSH:D055371"
+    },
+    {
+      "type": "drug",
+      "name": "Rosuvastatin",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00979121"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00979121",
+    "url": "https://clinicaltrials.gov/study/NCT00979121",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "stopped for futility",
+      "briefTitle": "Statins for Acutely Injured Lungs From Sepsis",
+      "officialTitle": "Randomized Trial of Rosuvastatin for Acutely Injured Lungs From Sepsis",
+      "briefSummary": "Objective: assess the efficacy and safety of oral rosuvastatin in patients with sepsis-induced Acute Lung Injury (ALI).\n\nHypothesis: Rosuvastatin therapy will improve mortality in patients with sepsis-induced ALI.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 745,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2016-05-16"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2013-11"
+  },
+  "content_hash": "sha256:869b462e245aeef54c44f91656260e8fc4876abbfea573797fef4544ba0dbdcd"
+}

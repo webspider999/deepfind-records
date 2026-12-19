@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000030944",
+  "url": "https://deepfind.com/r/DF000000030944",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"BKM120 in Metastatic Castration-resistant Prostate Cancer\" (30 enrolled), measuring Progression Free Survival…, was terminated; reason given: \"The trial was stopped at the first stage due to futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"BKM120 in Metastatic Castration-resistant Prostate Cancer\", BKM120 meets this trial's primary outcome: Progression Free Survival (PFS) Prostate Cancer Working Group 2 (PCWG2) Criteria or Based on the Onset of a Skeletal Related Event.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Prostate Cancer; Metastatic (Spread to Other Areas of the Body)",
+    "sample_size": 30,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: BKM120 (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The trial was stopped at the first stage due to futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Progression Free Survival (PFS) Prostate Cancer Working Group 2 (PCWG2) Criteria or Based on the Onset of a Skeletal…\"; median; months): BKM 120 (n=30): 1.9."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Prostate Cancer",
+    "Metastatic (Spread to Other Areas of the Body)",
+    "BKM120"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Prostatic Neoplasms",
+      "id": "MeSH:D011471"
+    },
+    {
+      "type": "condition",
+      "name": "Neoplasm Metastasis",
+      "id": "MeSH:D009362"
+    },
+    {
+      "type": "drug",
+      "name": "BKM120",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01385293"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01385293",
+    "url": "https://clinicaltrials.gov/study/NCT01385293",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The trial was stopped at the first stage due to futility",
+      "briefTitle": "BKM120 in Metastatic Castration-resistant Prostate Cancer",
+      "officialTitle": "Phase II Study of BKM120 in Men With Metastatic Castration-Resistant Prostate Cancer",
+      "briefSummary": "The purpose of this study is to evaluate the effects of the study drug, BKM120. The study drug, BKM120, is an inhibitor of a protein called phosphatidyl inositol-3-kinase (PI3K). This protein is found in normal cells and in cancer cells, but often in many cancer cells this protein is overactive. Inhibiting the protein may slow the growth of prostate cancer but this has not been tested yet in men with prostate cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-05-19"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2016-02"
+  },
+  "content_hash": "sha256:fd3aae4d132556036c65eced073d15b75050684b9a58a662360b55737ab7672c"
+}

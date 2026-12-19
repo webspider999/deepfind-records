@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000039674",
+  "url": "https://deepfind.com/r/DF000000039674",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Efficacy and Safety Study of the Use of Benralizumab for Patients With Moderate to Severe Atopic Dermatitis\" (194 enrolled), was terminated; reason given: \"The study did not meet the primary endpoint\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Efficacy and Safety Study of the Use of Benralizumab for Patients With Moderate to Severe Atopic Dermatitis\", Benralizumab meets this trial's primary outcome: Percentage of Participants With an Investigator Global Assessment (IGA) 0/1 and a Decrease in IGA of ≥2 Points at Week 16 Relative to Baseline.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Atopic Dermatitis",
+    "sample_size": 194,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Benralizumab (biological); Placebo / Benralizumab (biological)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study did not meet the primary endpoint.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Percentage of Participants With an Investigator Global Assessment (IGA) 0/1 and a Decrease in IGA of ≥2 Points at Week…\"; number; percentage of participants): Benralizumab (n=96): 9.4; Placebo (n=98): 17.3."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Atopic Dermatitis",
+    "Benralizumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Dermatitis, Atopic",
+      "id": "MeSH:D003876"
+    },
+    {
+      "type": "condition",
+      "name": "Pruritus",
+      "id": "MeSH:D011537"
+    },
+    {
+      "type": "drug",
+      "name": "Benralizumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04605094"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04605094",
+    "url": "https://clinicaltrials.gov/study/NCT04605094",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study did not meet the primary endpoint.",
+      "briefTitle": "Efficacy and Safety Study of the Use of Benralizumab for Patients With Moderate to Severe Atopic Dermatitis",
+      "officialTitle": "A Phase 2 Multinational, Randomized, Double-blind, Parallel-group, 16-week Placebo-controlled Study With a 36-Week Extension to Investigate the Use of Benralizumab for Patients With Moderate to Severe Atopic Dermatitis Despite Treatment With Topical Medications (The HILLIER Study)",
+      "briefSummary": "The purpose of the study is to compare the efficacy and safety of benralizumab versus placebo and to compare benralizumab dosing regimens during extension period.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 194,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-08-31"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2022-09-13"
+  },
+  "content_hash": "sha256:3271d7c87bf5a4c8cd9791bfb6353095c37dd8951835237b8576d504efe4f08b"
+}

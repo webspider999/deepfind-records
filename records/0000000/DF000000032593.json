@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000032593",
+  "url": "https://deepfind.com/r/DF000000032593",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"A Study of Prasugrel in Pediatric Participants With Sickle Cell Disease (SCD)\", measuring Number of Vaso-Occlusive Crisis…, was terminated; reason given: \"The study is being terminated for lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Study of Prasugrel in Pediatric Participants With Sickle Cell Disease (SCD)\", Prasugrel meets this trial's primary outcome: Number of Vaso-Occlusive Crisis (VOC) Events Per Participant Per Year (Rate of VOC).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Sickle Cell Disease",
+    "sample_size": 341,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: Prasugrel (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study is being terminated for lack of efficacy.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Number of Vaso-Occlusive Crisis (VOC) Events Per Participant Per Year (Rate of VOC)\"; number; Number of Events per Participant-Year): Prasugrel (n=171): 2.295; Placebo (n=170): 2.767."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Sickle Cell Disease",
+    "Prasugrel"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Anemia, Sickle Cell",
+      "id": "MeSH:D000755"
+    },
+    {
+      "type": "drug",
+      "name": "Prasugrel",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01794000"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01794000",
+    "url": "https://clinicaltrials.gov/study/NCT01794000",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study is being terminated for lack of efficacy.",
+      "briefTitle": "A Study of Prasugrel in Pediatric Participants With Sickle Cell Disease (SCD)",
+      "officialTitle": "A Phase 3, Double-Blind, Randomized, Efficacy and Safety Comparison of Prasugrel and Placebo in Pediatric Patients With Sickle Cell Disease.",
+      "briefSummary": "The main purpose of the study is to evaluate the efficacy and safety of the study drug known as prasugrel for the reduction of Vaso-Occlusive Crisis events in pediatric participants with sickle cell disease. The study will also investigate reduction in daily pain in children who have sickle cell disease.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 341,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2019-09-25"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2015-12"
+  },
+  "content_hash": "sha256:ce21c53eaf5b91d1f516606a402af5462c4d111e065c0f73211d9a4e109f0a3b"
+}

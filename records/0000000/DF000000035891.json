@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000035891",
+  "url": "https://deepfind.com/r/DF000000035891",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Daratumumab in Treating Patients With Relapsed or Refractory Acute Myeloid Leukemia or High-Risk Myelodysplastic Syndrome\", was terminated; reason given: \"Study terminated early because of lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Daratumumab in Treating Patients With Relapsed or Refractory Acute Myeloid Leukemia or High-Risk Myelodysplastic Syndrome\", Daratumumab meets this trial's primary outcome: Participants With a Response.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: High Risk Myelodysplastic Syndrome; Recurrent Acute Myeloid Leukemia; Refractory Acute Myeloid Leukemia",
+    "sample_size": 7,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Daratumumab (biological)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Study terminated early because of lack of efficacy\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Participants With a Response\"; number of participants; Participants): Treatment (Daratumumab) (n=7): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "High Risk Myelodysplastic Syndrome",
+    "Recurrent Acute Myeloid Leukemia",
+    "Refractory Acute Myeloid Leukemia",
+    "Daratumumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Leukemia, Myeloid, Acute",
+      "id": "MeSH:D015470"
+    },
+    {
+      "type": "drug",
+      "name": "Daratumumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03067571"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03067571",
+    "url": "https://clinicaltrials.gov/study/NCT03067571",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study terminated early because of lack of efficacy",
+      "briefTitle": "Daratumumab in Treating Patients With Relapsed or Refractory Acute Myeloid Leukemia or High-Risk Myelodysplastic Syndrome",
+      "officialTitle": "An Open-Label, Phase 2 Trial Evaluating the Efficacy and Safety of Daratumumab in Subjects With Relapsed/Refractory Acute Myelogenous Leukemia or High-Risk Myelodysplastic Syndrome",
+      "briefSummary": "This phase II trial studies how well daratumumab works in treating patients with acute myeloid leukemia that has come back or does not respond to treatment or high-risk myelodysplastic syndrome. Immunotherapy with monoclonal antibodies, such as daratumumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 7,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-09-21"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2022-11-21"
+  },
+  "content_hash": "sha256:f892ad58d0a2d9feba375bf1431351f315266ceae062019fea442c333cf2eb53"
+}

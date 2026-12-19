@@ -1,0 +1,122 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000024348",
+  "url": "https://deepfind.com/r/DF000000024348",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Phase III Randomized Study of SYNSORB Pk in Children With E. Coli-Associated Hemolytic Uremic Syndrome\" (145 enrolled), was terminated; reason given: \"Lack of efficacy at review by DSMB using pre-specified…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Phase III Randomized Study of SYNSORB Pk in Children With E. Coli-Associated Hemolytic Uremic Syndrome\", SYNSORB Pk meets this trial's primary outcome: Time to death or serious extrarenal events (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Hemolytic Uremic Syndrome",
+    "sample_size": 145,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: SYNSORB Pk (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy at review by DSMB using pre-specified monitoring criteria\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Hemolytic Uremic Syndrome",
+    "SYNSORB Pk"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Hemolytic-Uremic Syndrome",
+      "id": "MeSH:D006463"
+    },
+    {
+      "type": "condition",
+      "name": "Escherichia coli Infections",
+      "id": "MeSH:D004927"
+    },
+    {
+      "type": "condition",
+      "name": "Bacterial Infections",
+      "id": "MeSH:D001424"
+    },
+    {
+      "type": "condition",
+      "name": "Immune System Diseases",
+      "id": "MeSH:D007154"
+    },
+    {
+      "type": "condition",
+      "name": "Communicable Diseases",
+      "id": "MeSH:D003141"
+    },
+    {
+      "type": "condition",
+      "name": "Rare Diseases",
+      "id": "MeSH:D035583"
+    },
+    {
+      "type": "condition",
+      "name": "Urogenital Diseases",
+      "id": "MeSH:D000091642"
+    },
+    {
+      "type": "drug",
+      "name": "SYNSORB Pk",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00004465"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00004465",
+    "url": "https://clinicaltrials.gov/study/NCT00004465",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy at review by DSMB using pre-specified monitoring criteria",
+      "briefTitle": "Phase III Randomized Study of SYNSORB Pk in Children With E. Coli-Associated Hemolytic Uremic Syndrome",
+      "officialTitle": "Phase III Randomized Study of SYNSORB Pk in Children With E. Coli-Associated",
+      "briefSummary": "OBJECTIVES: I. Determine the effect of SYNSORB Pk therapy on mortality and frequency of severe extrarenal complications observed in children with acute stage E. coli-associated hemolytic uremic syndrome.\n\nII. Determine the effect of SYNSORB Pk therapy on the need for the duration of dialysis in these patients.\n\nIII. Determine the effect of SYNSORB Pk therapy on the recovery of renal function and resolution of urinary abnormalities in these patients.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 145,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2017-06-01",
+      "resultReferencePmids": [
+        "12966125"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2001-04-14"
+  },
+  "content_hash": "sha256:546ea0038645c5d1e3087df739b2243fc6248b2da5041bd6935599eb44953e65"
+}

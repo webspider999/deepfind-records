@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000027452",
+  "url": "https://deepfind.com/r/DF000000027452",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"A Phase 2, Single-Arm Study of Volociximab Monotherapy in Subjects With Platinum-Resistant Advanced Epithelial Ovarian Cancer or Primary Peritoneal Cancer\", was terminated; reason given: \"…based on lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Phase 2, Single-Arm Study of Volociximab Monotherapy in Subjects With Platinum-Resistant Advanced Epithelial Ovarian Cancer or Primary Peritoneal Cancer\", Volociximab meets this trial's primary outcome: Efficacy as measured by objective response rate (ORR). Tumor response based on RECIST criteria.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Ovarian Cancer; Peritoneal Neoplasms",
+    "sample_size": 16,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Volociximab (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Decision to terminate recruitment based on lack of efficacy\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Ovarian Cancer",
+    "Peritoneal Neoplasms",
+    "Volociximab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Ovarian Neoplasms",
+      "id": "MeSH:D010051"
+    },
+    {
+      "type": "condition",
+      "name": "Peritoneal Neoplasms",
+      "id": "MeSH:D010534"
+    },
+    {
+      "type": "condition",
+      "name": "Carcinoma, Ovarian Epithelial",
+      "id": "MeSH:D000077216"
+    },
+    {
+      "type": "drug",
+      "name": "Volociximab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00516841"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00516841",
+    "url": "https://clinicaltrials.gov/study/NCT00516841",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Decision to terminate recruitment based on lack of efficacy",
+      "briefTitle": "A Phase 2, Single-Arm Study of Volociximab Monotherapy in Subjects With Platinum-Resistant Advanced Epithelial Ovarian Cancer or Primary Peritoneal Cancer",
+      "briefSummary": "To evaluate the efficacy of voloxicimab when administered at 15 mg/kg qwk in subjects with platinum-resistant, advanced epithelial ovarian cancer or primary peritoneal cancer.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 16,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2012-08-23"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2008-04"
+  },
+  "content_hash": "sha256:69ae91310691a0b4baa890dbca43fde0d18195545639df5555b388e996faec65"
+}

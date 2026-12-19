@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000037540",
+  "url": "https://deepfind.com/r/DF000000037540",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Efficacy and Safety of Dexmedetomidine During Weaning From Analgesia and Sedation in PICU (TIP-15-01)\", measuring Change in Withdrawal Assessment Tool…, was terminated; reason given: \"futility reasons\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Efficacy and Safety of Dexmedetomidine During Weaning From Analgesia and Sedation in PICU (TIP-15-01)\", Dexmedetomidine meets this trial's primary outcome: Change in Withdrawal Assessment Tool (WAT-1) scale.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Withdrawal Syndrome",
+    "sample_size": 45,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: prevention. Interventions: Dexmedetomidine (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"futility reasons\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Withdrawal Syndrome",
+    "Dexmedetomidine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Substance Withdrawal Syndrome",
+      "id": "MeSH:D013375"
+    },
+    {
+      "type": "drug",
+      "name": "Dexmedetomidine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03645603"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03645603",
+    "url": "https://clinicaltrials.gov/study/NCT03645603",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "futility reasons",
+      "briefTitle": "Efficacy and Safety of Dexmedetomidine During Weaning From Analgesia and Sedation in PICU (TIP-15-01)",
+      "officialTitle": "Efficacy and Safety of Dexmedetomidine During Weaning From Analgesia and Sedation in Pediatric Intensive Care Unit. A Multicenter, Double-blind, Randomized Controlled Trial.",
+      "briefSummary": "This interventional study evaluates the efficacy of dexmedetomidine during weaning from analgesic and sedative drugs in reducing the occurrence of the withdrawal syndrome in PICU. All enrolled patients will undergo the same weaning regimen one half will receive dexmedetomidine while the other will receive a placebo.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 45,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2021-11-02",
+      "resultReferencePmids": [
+        "28157809"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2020-01-18"
+  },
+  "content_hash": "sha256:09837a42fe9ea2cc54b3013c320325e588671b2e10d0778b5e6dede15e0001d8"
+}

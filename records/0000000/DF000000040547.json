@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000040547",
+  "url": "https://deepfind.com/r/DF000000040547",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Azole-echinocandin Combination Therapy for Invasive Aspergillosis\" (66 enrolled), measuring Overall survival 42 days, was terminated; reason given: \"futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Azole-echinocandin Combination Therapy for Invasive Aspergillosis\", Anidulafungin added to Azole meets this trial's primary outcome: Overall survival 42 days.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Invasive Aspergillosis",
+    "sample_size": 66,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: Azole (drug); Anidulafungin (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Invasive Aspergillosis",
+    "Anidulafungin"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Anidulafungin",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04876716"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04876716",
+    "url": "https://clinicaltrials.gov/study/NCT04876716",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "futility",
+      "briefTitle": "Azole-echinocandin Combination Therapy for Invasive Aspergillosis",
+      "officialTitle": "Azole-echinocandin Combination Therapy for Invasive Aspergillosis A Randomized Pragmatic Superiority Trial",
+      "briefSummary": "The goals of this study are 3-fold:\n\nFirst, the main study and the primary endpoint will evaluate if the overall mortality can be decreased with initial azole-echinocandin combination therapy compared with triazole monotherapy in patients with IA and documented voriconazole susceptibility.\n\nSecond, the study design described will also allow to study several other subpopulations; Indeed, the outcome of the following subgroups will be evaluated as well; a. Patients starting azole monotherapy but who switch to directed therapy when it has become clear that the infection is caused by an azole resistant A. fumigatus. b. patients in which eventually no resistance data become available in relation to the treatment they received.\n\nThird, the study will evaluate what the outcome is of patients that turn out to be infected with a triazole resistant A. fumigatus who started with a triazole-echinocandin combination therapy.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 66,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2024-05-07"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2024-05-01"
+  },
+  "content_hash": "sha256:663b6c149bdb950c3942f99eb0e31c6f41e48b8944a27995a48f35e017bd91b7"
+}

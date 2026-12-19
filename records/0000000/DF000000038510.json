@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000038510",
+  "url": "https://deepfind.com/r/DF000000038510",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Safety and Effectiveness of BMS-986263 in Adults With Compensated Cirrhosis (Liver Disease) From Nonalcoholic Steatohepatitis (NASH)\", was terminated; reason given: \"…because of lack of efficacy in the short…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Safety and Effectiveness of BMS-986263 in Adults With Compensated Cirrhosis (Liver Disease) From Nonalcoholic Steatohepatitis (NASH)\", BMS-986263 meets this trial's primary outcome: Percentage of Participants Who Achieve ≥ 1 Stage Improvement in Liver Fibrosis (NASH CRN Fibrosis Score), as Determined by Liver Biopsy After 12 Weeks of Treatment.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Nonalcoholic Steatohepatitis (NASH)",
+    "sample_size": 124,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: BMS-986263 (drug); Placebo (other)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Trial terminated because of lack of efficacy in the short term acute phase.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Percentage of Participants Who Achieve ≥ 1 Stage Improvement in Liver Fibrosis (NASH CRN Fibrosis Score), as…\"; number; Percentage): Placebo (n=39): 20.5; Treatment 1 (n=41): 12.2; Treatment 2 (n=42): 7.1."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Nonalcoholic Steatohepatitis (NASH)",
+    "BMS-986263"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Non-alcoholic Fatty Liver Disease",
+      "id": "MeSH:D065626"
+    },
+    {
+      "type": "condition",
+      "name": "Liver Diseases",
+      "id": "MeSH:D008107"
+    },
+    {
+      "type": "drug",
+      "name": "BMS-986263",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04267393"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04267393",
+    "url": "https://clinicaltrials.gov/study/NCT04267393",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Trial terminated because of lack of efficacy in the short term acute phase.",
+      "briefTitle": "Safety and Effectiveness of BMS-986263 in Adults With Compensated Cirrhosis (Liver Disease) From Nonalcoholic Steatohepatitis (NASH)",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Multiple-Dose Phase 2 Study to Evaluate the Efficacy and Safety of BMS-986263 in Adults With Compensated Cirrhosis From Nonalcoholic Steatohepatitis (NASH)",
+      "briefSummary": "The purpose of this randomized study is to assess safety and effectiveness of BMS-986263 in adults with compensated cirrhosis (chronic liver disease) from nonalcoholic steatohepatitis (fatty liver disease) (NASH).",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 124,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-09-04"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2024-02-09"
+  },
+  "content_hash": "sha256:61b7225b51a203bf3b22e1599ecd7b1f202dcb85195f73464bebdb1a8f12e87e"
+}

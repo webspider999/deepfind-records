@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000041420",
+  "url": "https://deepfind.com/r/DF000000041420",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"HPI (Hypotension Prediction Index) Care Trial\" (170 enrolled), measuring Mean Duration of Hypotension (Defined as MAP < 65mmHg) in Minutes, was terminated; reason given: \"Trial stopped early for futility\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"HPI (Hypotension Prediction Index) Care Trial\", AcumenTM HPI Software Feature meets this trial's primary outcome: Mean Duration of Hypotension (Defined as MAP < 65mmHg) in Minutes.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Cardiopulmonary Bypass Surgery",
+    "sample_size": 170,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Interventional study; randomised; sequential; double-blind; primary purpose: prevention. Interventions: AcumenTM HPI Software Feature (device); Non-protocolized Standard of Care (other)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Trial stopped early for futility\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Mean Duration of Hypotension (Defined as MAP < 65mmHg) in Minutes.\"; mean; Minutes): HPI Arm (n=75): 30.6; Non-HPI Arm (n=77): 41.6."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Cardiopulmonary Bypass Surgery",
+    "AcumenTM HPI Software Feature"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "AcumenTM HPI Software Feature",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05083403"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05083403",
+    "url": "https://clinicaltrials.gov/study/NCT05083403",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Trial stopped early for futility",
+      "briefTitle": "HPI (Hypotension Prediction Index) Care Trial",
+      "officialTitle": "A Randomized Trial of the Hypotension Prediction Index in the Cardiac Operating Room and the Intensive Care Unit",
+      "briefSummary": "A prospective single-center randomized controlled trial to determine if guided hemodynamic management with the Acumen HPI technology in the OR and ICU can reduce the mean duration of hypotension in cardiac surgery patients requiring cardiopulmonary bypass.",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 170,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-06-10"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2025-09-29"
+  },
+  "content_hash": "sha256:9d5afc15a6f38ebac52870e0e2d1b164a61196c7d6cca131293a97f035dd30e6"
+}

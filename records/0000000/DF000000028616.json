@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000028616",
+  "url": "https://deepfind.com/r/DF000000028616",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Efficacy Study of TLN-4601 in Patients With Recurring Glioblastoma Multiforme\", measuring To assess the efficacy of TLN-4601…, was terminated; reason given: \"Lack of efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Efficacy Study of TLN-4601 in Patients With Recurring Glioblastoma Multiforme\", TLN-4601 meets this trial's primary outcome: To assess the efficacy of TLN-4601 in patients with recurrent glioblastoma multiforme (GBM) as measured by 6-month progression free survival from date of initial infusion of TLN-4601 (Day 1, Cycle 1).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Glioblastoma Multiforme (planned enrolment 40, an estimate; not the number actually enrolled)"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: TLN-4601 (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Glioblastoma Multiforme",
+    "TLN-4601"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Glioblastoma",
+      "id": "MeSH:D005909"
+    },
+    {
+      "type": "condition",
+      "name": "Brain Neoplasms",
+      "id": "MeSH:D001932"
+    },
+    {
+      "type": "drug",
+      "name": "TLN-4601",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00730262"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00730262",
+    "url": "https://clinicaltrials.gov/study/NCT00730262",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy",
+      "briefTitle": "Efficacy Study of TLN-4601 in Patients With Recurring Glioblastoma Multiforme",
+      "officialTitle": "A Phase II Study of TLN-4601 in Patients With Glioblastoma Multiforme",
+      "briefSummary": "The objective of this study is to assess the efficacy and safety of TLN-4601 used to treat patients with Glioblastoma Multiforme(GBM) that recur/progress after receiving first line systemic therapy post surgery/radiotherapy.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ESTIMATED"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2009-12-30"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19"
+  },
+  "content_hash": "sha256:bc1e75c2fca636ada13a5187cafb6e4c72d0633ecb340eea0f422703faebd8f6"
+}

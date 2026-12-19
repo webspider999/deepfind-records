@@ -1,0 +1,113 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000027646",
+  "url": "https://deepfind.com/r/DF000000027646",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"Phase I Study of Vorinostat in Combination With Docetaxel in Patients With Advanced and Relapsed Solid Malignancies\" (12 enrolled), measuring only safety, was terminated; reason given: \"closed due to toxicity\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Phase I Study of Vorinostat in Combination With Docetaxel in Patients With Advanced and Relapsed Solid Malignancies\", the combination of vorinostat (suberoylanilide hydroxamic acid) and docetaxel can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Non-Small-Cell Lung Carcinoma; Prostate Cancer; Bladder Cancer; Urothelial Carcinoma",
+    "sample_size": 12,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: vorinostat (suberoylanilide hydroxamic acid) (drug); docetaxel (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"closed due to toxicity\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Non-Small-Cell Lung Carcinoma",
+    "Prostate Cancer",
+    "Bladder Cancer",
+    "Urothelial Carcinoma",
+    "vorinostat (suberoylanilide hydroxamic acid)",
+    "docetaxel"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Carcinoma, Non-Small-Cell Lung",
+      "id": "MeSH:D002289"
+    },
+    {
+      "type": "condition",
+      "name": "Prostatic Neoplasms",
+      "id": "MeSH:D011471"
+    },
+    {
+      "type": "condition",
+      "name": "Urinary Bladder Neoplasms",
+      "id": "MeSH:D001749"
+    },
+    {
+      "type": "condition",
+      "name": "Carcinoma, Transitional Cell",
+      "id": "MeSH:D002295"
+    },
+    {
+      "type": "drug",
+      "name": "vorinostat (suberoylanilide hydroxamic acid)",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "docetaxel",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00565227"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00565227",
+    "url": "https://clinicaltrials.gov/study/NCT00565227",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "closed due to toxicity",
+      "briefTitle": "Phase I Study of Vorinostat in Combination With Docetaxel in Patients With Advanced and Relapsed Solid Malignancies.",
+      "officialTitle": "A Phase I Study of Suberoylanilide Hydroxamic Acid (Vorinostat) (NSC 701852) in Combination With Docetaxel in Patients With Advanced and Relapsed Solid Malignancies",
+      "briefSummary": "Vorinostat (Suberoylanilide Hydroxamic Acid; NSC 701852) is a drug that inhibits an enzyme that plays a key role in the regulation of cell survival, growth, and eventual cell death, all of which play a role in cancer. As a result, this drug has the potential to affect a tumor's ability to survive. Vorinostat is the most potent drug of its kind that is currently under investigation in clinical trials. The primary objective of this study is to define the maximum safest dose of vorinostat in combination with a standard chemotherapy agent, docetaxel, in patients with advanced and relapsed lung, bladder, or prostate cancer.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 12,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2016-12-02"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2009-09"
+  },
+  "content_hash": "sha256:ee3f51bf601916956c98bcc889d752f615e4f0642f42f98a76b30a91d84ebe09"
+}

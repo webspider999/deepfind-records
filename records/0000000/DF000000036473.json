@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000036473",
+  "url": "https://deepfind.com/r/DF000000036473",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Evaluating the Efficacy, Safety, Pharmacokinetics, and Pharmacodynamics of BIIB054 in Participants With Parkinson's Disease\", was terminated; reason given: \"SPARK did not meet it's primary outcome measure for year 1…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Evaluating the Efficacy, Safety, Pharmacokinetics, and Pharmacodynamics of BIIB054 in Participants With Parkinson's Disease\", BIIB054 meets this trial's primary outcome: Change From Baseline in Movement Disorder Society Sponsored Revision of the Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Total Score (Sum of Parts I, II, and III) at Week 52 (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Parkinson's Disease",
+    "sample_size": 357,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Placebo (drug); BIIB054 (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"SPARK did not meet it's primary outcome measure for year 1 and failed to meet secondary outcome measures resulting in the development of BIIB054 (cinpanemab) for Parkinson's disease to be discontinued and SPARK study was closed.\" Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Change From Baseline in Movement Disorder Society Sponsored Revision of the Unified Parkinson's Disease Rating Scale…\"; mean; score on a scale): PC Period: Placebo (n=53): 10.78; PC Period: BIIB054 250 mg (Early Start) (n=29): 10.48; PC Period: BIIB054 1250 mg (Early Start) (n=57): 11.29; PC Period: BIIB054 3500 mg (Early Start) (n=51): 10.86."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Parkinson's Disease",
+    "BIIB054"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Parkinson Disease",
+      "id": "MeSH:D010300"
+    },
+    {
+      "type": "condition",
+      "name": "Parkinson Disease 4, Autosomal Dominant Lewy Body",
+      "id": "MeSH:C565324"
+    },
+    {
+      "type": "drug",
+      "name": "BIIB054",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03318523"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03318523",
+    "url": "https://clinicaltrials.gov/study/NCT03318523",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "SPARK did not meet it's primary outcome measure for year 1 and failed to meet secondary outcome measures resulting in the development of BIIB054 (cinpanemab) for Parkinson's disease to be discontinued and SPARK study was closed.",
+      "briefTitle": "Evaluating the Efficacy, Safety, Pharmacokinetics, and Pharmacodynamics of BIIB054 in Participants With Parkinson's Disease",
+      "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Study, With an Active-Treatment Dose-Blinded Period, to Evaluate the Efficacy, Safety, Pharmacokinetics, and Pharmacodynamics of BIIB054 in Subjects With Parkinson's Disease",
+      "briefSummary": "The primary objective of the study is to evaluate the clinical efficacy of BIIB054 via dose response using the change from baseline in Movement Disorder Society-Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Total Score.\n\nThe secondary objectives of the study are to evaluate the dose-related safety of BIIB054, to evaluate the clinical efficacy of BIIB054 via MDS-UPDRS total score, to assess the pharmacokinetic (PK) profile of BIIB054, to evaluate the clinical efficacy of BIIB054 based on MDS-UPDRS subparts, to evaluate the pharmacodynamic effects of BIIB054 on the integrity of nigrostriatal dopaminergic nerve terminals and to evaluate the immunogenicity of BIIB054.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 357,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-02-28"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2021-04-29"
+  },
+  "content_hash": "sha256:a70915f81de434b4349488be4ce315407f24260ccd1e7187206246aa63872d02"
+}

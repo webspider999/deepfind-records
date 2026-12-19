@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000029489",
+  "url": "https://deepfind.com/r/DF000000029489",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"A Study of CP-751,871 in Patients With Recurrent Squamous Head and Neck Carcinoma\" (37 enrolled), measuring Determine the efficacy of CP-751,871 alone…, was terminated; reason given: \"lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Study of CP-751,871 in Patients With Recurrent Squamous Head and Neck Carcinoma\", \"CP-751,871\" meets this trial's primary outcome: Determine the efficacy of CP-751,871 alone in patients with head and neck cancer in term of overall response rate and stable disease (RECIST).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Head and Neck Cancer",
+    "sample_size": 37,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: CP-751,871 (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"lack of efficacy\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Head and Neck Cancer",
+    "CP-751,871"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Head and Neck Neoplasms",
+      "id": "MeSH:D006258"
+    },
+    {
+      "type": "condition",
+      "name": "Carcinoma, Squamous Cell",
+      "id": "MeSH:D002294"
+    },
+    {
+      "type": "condition",
+      "name": "Recurrence",
+      "id": "MeSH:D012008"
+    },
+    {
+      "type": "condition",
+      "name": "Neoplasm Metastasis",
+      "id": "MeSH:D009362"
+    },
+    {
+      "type": "drug",
+      "name": "CP-751,871",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00872404"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00872404",
+    "url": "https://clinicaltrials.gov/study/NCT00872404",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "lack of efficacy",
+      "briefTitle": "A Study of CP-751,871 in Patients With Recurrent Squamous Head and Neck Carcinoma",
+      "officialTitle": "A Phase II Study of CP-751,871 in Patients With Recurrent and/or Metastatic Squamous Head and Neck Carcinoma",
+      "briefSummary": "This is an open-label phase II, multicenter study. Eligible patients will receive CP-751,871 in monotherapy (20 mg/kg IV infusion on Day 1 of 3-week cycles). Tumor check-up will be performed every 6-8 weeks. Treatment will be continued until disease progression or unacceptable toxicities according to the patient or the investigator.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 37,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2016-04-20"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2010-09"
+  },
+  "content_hash": "sha256:ac21ca855ff21606f5baf8c2ce2e63c14fe1ff3dca8852e9b759900e684f8b27"
+}

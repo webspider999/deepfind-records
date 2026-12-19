@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000031235",
+  "url": "https://deepfind.com/r/DF000000031235",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Azacitidine + Lenalidomide Combo in the Elderly With Previously Treated AML & High-Risk MDS\" (33 enrolled), was terminated; reason given: \"Lack of efficacy - Inability to meet the primary response endpoint\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Azacitidine + Lenalidomide Combo in the Elderly With Previously Treated AML & High-Risk MDS\", the combination of Azacitidine and Lenalidomide meets this trial's primary outcome: Overall Response Rate (ORR).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Leukemia; Acute Myeloid Leukemia (AML); Myelodysplastic Syndromes (MDS)",
+    "sample_size": 33,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Azacitidine (drug); Lenalidomide (drug)",
+    "design": "single-group trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy - Inability to meet the primary response endpoint\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Overall Response Rate (ORR)\"; number of participants; Participants): Azacitidine Plus Lenalidomide (n=33): 5."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Leukemia",
+    "Acute Myeloid Leukemia (AML)",
+    "Myelodysplastic Syndromes (MDS)",
+    "Azacitidine",
+    "Lenalidomide"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Leukemia",
+      "id": "MeSH:D007938"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia, Myeloid, Acute",
+      "id": "MeSH:D015470"
+    },
+    {
+      "type": "condition",
+      "name": "Myelodysplastic Syndromes",
+      "id": "MeSH:D009190"
+    },
+    {
+      "type": "drug",
+      "name": "Azacitidine",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Lenalidomide",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01442714"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01442714",
+    "url": "https://clinicaltrials.gov/study/NCT01442714",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy - Inability to meet the primary response endpoint",
+      "briefTitle": "Azacitidine + Lenalidomide Combo in the Elderly With Previously Treated AML & High-Risk MDS",
+      "officialTitle": "Azacitidine Plus Lenalidomide Combination in Elderly Patients With Previously Treated Acute Myeloid Leukemia (AML) & High-Risk Myelodysplastic Syndromes (MDS) (VIREL2 Trial)",
+      "briefSummary": "The purpose of the trial is to study how the elderly patients who have previously undergone treatment for acute myeloid leukemia and high-rRisk myelodysplastic syndromes, respond to a combined treatment with azacitidine and lenalidomide.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 33,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2018-01-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2014-05"
+  },
+  "content_hash": "sha256:ae4514e3a6e8e776c9324f1d5b62bd24516d7e5477a2b718f2ad4ce1178b4ec3"
+}

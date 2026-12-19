@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000032496",
+  "url": "https://deepfind.com/r/DF000000032496",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"GVAX vs. Placebo for MDS/AML After Allo HSCT\", measuring 18-Month Progression Free Survival, was terminated; reason given: \"Recommendation by the Data and Safety Monitoring Board due to efficacy concerns\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"GVAX vs. Placebo for MDS/AML After Allo HSCT\", GVAX added to Allogeneic Hematopoietic Stem Cell Transplant, Busulfan, Fludarabine, Tacrolimus and Methotrexate meets this trial's primary outcome: 18-Month Progression Free Survival.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Myelodysplastic Syndrome; Acute Myeloid Leukemia; Chronic Myelomonocytic Leukemia",
+    "sample_size": 123,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; triple-blind; primary purpose: treatment. Interventions: GVAX (biological); Placebo Vaccine (biological); Allogeneic Hematopoietic Stem Cell Transplant (procedure); Busulfan (drug); Fludarabine (drug); Tacrolimus (drug); Methotrexate (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Recommendation by the Data and Safety Monitoring Board due to efficacy concerns\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"18-Month Progression Free Survival\"; number; Percentage): GVAX (n=30): 53; Placebo (n=27): 55."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Myelodysplastic Syndrome",
+    "Acute Myeloid Leukemia",
+    "Chronic Myelomonocytic Leukemia",
+    "GVAX"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Myelodysplastic Syndromes",
+      "id": "MeSH:D009190"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia, Myeloid, Acute",
+      "id": "MeSH:D015470"
+    },
+    {
+      "type": "condition",
+      "name": "Leukemia, Myelomonocytic, Chronic",
+      "id": "MeSH:D015477"
+    },
+    {
+      "type": "drug",
+      "name": "GVAX",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01773395"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01773395",
+    "url": "https://clinicaltrials.gov/study/NCT01773395",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped; what every arm got is named as what the treatment was added to); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Recommendation by the Data and Safety Monitoring Board due to efficacy concerns",
+      "briefTitle": "GVAX vs. Placebo for MDS/AML After Allo HSCT",
+      "officialTitle": "A Randomized Placebo-controlled Phase II Trial of Irradiated, Adenovirus Vector Transferred GM-CSF Secreting Autologous Leukemia Cell Vaccination (GVAX) Versus Placebo Vaccination in Patients With Advanced MDS/AML After Allogeneic Hematopoietic Stem Cell Transplantation",
+      "briefSummary": "This research study is a Phase II clinical trial. Phase II clinical trials test the effectiveness of an investigational intervention to learn whether the intervention, in this case, the GVAX vaccine, works in preventing MDS, CMML, or AML from relapsing after allogeneic stem cell transplantation. \"Investigational\" means that the vaccine is still being studied and that research doctors are trying to find out more about it-such as the side effects it may cause, and if the vaccine is effective. It also means that the FDA has not yet approved the vaccine for these types of cancer.\n\nParticipants are being asked to participate in this trial because they have advanced myelodysplastic syndrome (MDS), Chronic Myelomonocytic Leukemia (CMML), or acute myeloid leukemia (AML). Investigators have determined that participants are a candidate for an allogeneic stem cell transplant as treatment for MDS/CMML/AML. Allogeneic stem cell transplantation is a standard treatment for MDS/CMML/AML. It can be effective because the cells from the donor (also known as the graft) could form a new immune system that can fight against the MDS/CMML/AML cells in the body. This is also known as the \"graft-versus-leukemia\" or \"GVL\" effect. In patients with advanced MDS, CMML, or AML that is not in remission at the time of transplantation, relapse remains the number one cause of transplant failure. As such, this clinical trial is designed to assess whether adding a leukemia vaccine early after transplantation could stimulate donor cells to fight cancer and improve transplant outcomes.\n\nIn recent years, researchers at the Dana-Farber Cancer Institute have discovered that GVAX, a vaccine made from the patient's own cancer cells engineered to produce a protein called GM-CSF, can be effective in stimulating a powerful immune response specific to that cancer. GM-CSF is a naturally occurring hormone in the body that helps the immune system fight infections and diseases. The GVAX vaccine is made in the laboratory by using a virus (called adenovirus, which has been modified so it cannot cause illness) to insert the GM-CSF gene into tumor cells. The cells are then irradiated, which prevents them from being able to grow, before being administered to patients in a series of vaccinations.\n\nA previous phase I clinical trial using this GVAX vaccine in patients with MDS/AML after allogeneic transplantation demonstrated that the GVAX vaccine is safe, and the survival outcomes were encouraging. The current randomized phase II study will investigate this vaccine further and gather more information to assess the activity.\n\nParticipants in this study will be \"randomized\" to receive either GVAX vaccination or placebo (a saline solution) vaccination. Randomization means participants are put into a group by chance. It is like flipping a coin. There is a 50% chance they will receive the GVAX vaccine and a 50% chance they will receive placebo. Neither participants nor investigators will know which participants will be receiving.\n\nThe primary goal of this trial is to assess if there will be a difference in the percentage of cancer free survivors in the vaccinated vs. placebo group at 18 months after transplant.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 123,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-07-18"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2021-11-24"
+  },
+  "content_hash": "sha256:4eec1138d2c6f6303d2830da16870724472ba952d7cd458b590b4cf9980ceed1"
+}

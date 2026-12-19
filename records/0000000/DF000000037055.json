@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000037055",
+  "url": "https://deepfind.com/r/DF000000037055",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Study to Determine the Efficacy of Uproleselan (GMI-1271) in Combination With Chemotherapy to Treat Relapsed/Refractory Acute Myeloid Leukemia\", was terminated; reason given: \"Trial failed to meet primary endpoint\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Study to Determine the Efficacy of Uproleselan (GMI-1271) in Combination With Chemotherapy to Treat Relapsed/Refractory Acute Myeloid Leukemia\", Uproleselan meets this trial's primary outcome: Overall survival.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Acute Myeloid Leukemia",
+    "sample_size": 388,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; randomised; parallel groups; quadruple-blind; primary purpose: treatment. Interventions: Uproleselan (drug); Placebo (drug)",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Trial failed to meet primary endpoint.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Acute Myeloid Leukemia",
+    "Uproleselan"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Leukemia, Myeloid, Acute",
+      "id": "MeSH:D015470"
+    },
+    {
+      "type": "drug",
+      "name": "Uproleselan",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03616470"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03616470",
+    "url": "https://clinicaltrials.gov/study/NCT03616470",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Trial failed to meet primary endpoint.",
+      "briefTitle": "Study to Determine the Efficacy of Uproleselan (GMI-1271) in Combination With Chemotherapy to Treat Relapsed/Refractory Acute Myeloid Leukemia",
+      "officialTitle": "A Phase III Randomized, Double-Blind Trial to Evaluate the Efficacy of Uproleselan Administered With Chemotherapy Versus Chemotherapy Alone in Patients With Relapsed/Refractory Acute Myeloid Leukemia",
+      "briefSummary": "This study will evaluate the efficacy of uproleselan (GMI-1271), a specific E-selectin antagonist, in combination with chemotherapy to treat relapsed/refractory AML, compared to chemotherapy alone. The safety of uproleselan when given with chemotherapy will also be investigated in patients with relapsed/refractory AML",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 388,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2024-07-29"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2024-03-31"
+  },
+  "content_hash": "sha256:83d3f5f0bb13bbdf00610bc749d50bbb2318fd2424c6ca0c734c07da992363b9"
+}

@@ -1,0 +1,108 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000037637",
+  "url": "https://deepfind.com/r/DF000000037637",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Carboplatin Plus Pemetrexed Plus Atezolizumab Plus Bevacizumab in Chemotherapy and Immunotherapy-naïve Patients With Stage IV Non-squamous Non-small…\", was terminated; reason given: \"Extreme toxicity, thromboembolic events\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Carboplatin Plus Pemetrexed Plus Atezolizumab Plus Bevacizumab in Chemotherapy and Immunotherapy-naïve Patients With Stage IV Non-squamous Non-small Cell Lung Cancer\", the combination of Carboplatin, Pemetrexed, Atezolizumab and Bevacizumab can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: NSCLC Stage IV; NSCLC, Recurrent",
+    "sample_size": 30,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Carboplatin (drug); Pemetrexed (drug); Atezolizumab (drug); Bevacizumab (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Extreme toxicity, thromboembolic events\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome, which is not the outcome the claim names (\"Progression Free Survival\"; median; months): Arm A (n=30): 11.3."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "NSCLC Stage IV",
+    "NSCLC, Recurrent",
+    "Carboplatin",
+    "Pemetrexed",
+    "Atezolizumab",
+    "Bevacizumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Recurrence",
+      "id": "MeSH:D012008"
+    },
+    {
+      "type": "drug",
+      "name": "Carboplatin",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Pemetrexed",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Atezolizumab",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "Bevacizumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03713944"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03713944",
+    "url": "https://clinicaltrials.gov/study/NCT03713944",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Extreme toxicity, thromboembolic events",
+      "briefTitle": "Carboplatin Plus Pemetrexed Plus Atezolizumab Plus Bevacizumab in Chemotherapy and Immunotherapy-naïve Patients With Stage IV Non-squamous Non-small Cell Lung Cancer",
+      "officialTitle": "A Phase II Study of Carboplatin Plus Pemetrexed Plus Atezolizumab Plus Bevacizumab in Chemotherapy and Immunotherapy-naïve Patients With Stage IV Non-squamous Non-small Cell Lung Cancer: Big Ten Cancer Research Consortium BTCRC-LUN17-139",
+      "briefSummary": "This is a multicenter single arm phase II clinical trial. All eligible patients will receive:\n\nCarboplatin (AUC 5) i.v. day 1 plus pemetrexed (500 mg/m2) i.v. day 1 plus atezolizumab 1200 mg i.v. day 1 plus bevacizumab 15 mg/kg i.v. day 1 every 3 weeks for up to 4 cycles.\n\nPatients with non-PD after 4 cycles will be permitted to continue with maintenance therapy with pemetrexed plus atezolizumab plus bevacizumab every 3 weeks until the time of disease progression or intolerable toxicities.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-03-01"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2021-12-16"
+  },
+  "content_hash": "sha256:9198090e1f25341d36d163de7f4225bec84595c2f491e6a604e85d4524120420"
+}

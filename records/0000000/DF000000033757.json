@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000033757",
+  "url": "https://deepfind.com/r/DF000000033757",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Efficacy and Safety of GTx-024 in Patients With Androgen Receptor-Positive Triple Negative Breast Cancer (AR+ TNBC)\", measuring Clinical Benefit Rate…, was terminated; reason given: \"Lack of Efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Efficacy and Safety of GTx-024 in Patients With Androgen Receptor-Positive Triple Negative Breast Cancer (AR+ TNBC)\", GTx-024 meets this trial's primary outcome: Clinical Benefit Rate, in Centrally Confirmed Androgen Receptor Positive (AR+) Subjects.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Triple Negative Breast Cancer",
+    "sample_size": 32,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: GTx-024 (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of Efficacy\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Clinical Benefit Rate, in Centrally Confirmed Androgen Receptor Positive (AR+) Subjects\"; number of participants; Participants): GTx-024 (n=18): 1."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Triple Negative Breast Cancer",
+    "GTx-024"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Triple Negative Breast Neoplasms",
+      "id": "MeSH:D064726"
+    },
+    {
+      "type": "drug",
+      "name": "GTx-024",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02368691"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02368691",
+    "url": "https://clinicaltrials.gov/study/NCT02368691",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of Efficacy",
+      "briefTitle": "Efficacy and Safety of GTx-024 in Patients With Androgen Receptor-Positive Triple Negative Breast Cancer (AR+ TNBC)",
+      "officialTitle": "A Phase 2 Open Label, Multi-Center, Multinational Study Investigating The Efficacy and Safety Of GTx-024 On Advanced, Androgen Receptor-Positive Triple Negative Breast Cancer (AR+ TNBC)",
+      "briefSummary": "The purpose of this study is to determine if GTx-024 is effective and safe in the treatment of patients with advanced, androgen receptor positive triple negative breast cancer (AR+ TNBC).",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 32,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2020-11-18"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2017-09-22"
+  },
+  "content_hash": "sha256:04a5487dd3dce8d6c7687d5625a23547a12af5b62193d10843aa9576a7193667"
+}

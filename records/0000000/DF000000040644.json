@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000040644",
+  "url": "https://deepfind.com/r/DF000000040644",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Visualisation of Indocyanine Green in Primary and Interval Debulking for Ovarian Cancer\" (14 enrolled), measuring Rate of correct visualisation…, was terminated; reason given: \"Clinical futility\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Visualisation of Indocyanine Green in Primary and Interval Debulking for Ovarian Cancer\", Indocyanine green meets this trial's primary outcome: Rate of correct visualisation during debulking surgery with the near-infrared (NIR) fluorescence camera of peritoneal lesions of EOC in vivo by utilising ICG.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Ovarian Cancer",
+    "sample_size": 14,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; non-randomised; parallel groups; open label; primary purpose: diagnostic. Interventions: Indocyanine green (drug)",
+    "design": "non-randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Clinical futility\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Ovarian Cancer",
+    "Indocyanine green"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Ovarian Neoplasms",
+      "id": "MeSH:D010051"
+    },
+    {
+      "type": "drug",
+      "name": "Indocyanine green",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04891185"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04891185",
+    "url": "https://clinicaltrials.gov/study/NCT04891185",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Clinical futility",
+      "briefTitle": "Visualisation of Indocyanine Green in Primary and Interval Debulking for Ovarian Cancer",
+      "officialTitle": "Visualisation of Indocyanine Green in Primary and Interval Debulking for Ovarian Cancer",
+      "briefSummary": "Visualise peritoneal lesions of epithelial ovarian cancer (EOC) in both primary and interval debulking surgery by using intravascular indocyanine green (ICG) and near-infrared (NIR) light. This Trial wants to investigate whether ICG can increase the visibility of peritoneal lesions and can differentiate between peritoneal implants and fibrosis.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 14,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2023-10-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2023-10-01"
+  },
+  "content_hash": "sha256:f929e1aaa77fe1d1b5858c7ea47c8a6abe19c70d95016ef79017cf066dc5b9d4"
+}

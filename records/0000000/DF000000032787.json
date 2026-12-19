@@ -1,0 +1,114 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000032787",
+  "url": "https://deepfind.com/r/DF000000032787",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 trial, \"A Multicenter Phase I Study of MRX34, MicroRNA miR-RX34 Liposomal Injection\" (155 enrolled), measuring only safety, was terminated; reason given: \"Five immune related serious adverse events\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "claim": "In the trial \"A Multicenter Phase I Study of MRX34, MicroRNA miR-RX34 Liposomal Injection\", MRX34 can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Primary Liver Cancer; SCLC; Lymphoma; Melanoma; Multiple Myeloma; Renal Cell Carcinoma; NSCLC",
+    "sample_size": 155,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 interventional study; single group; open label; primary purpose: treatment. Interventions: MRX34 (drug)",
+    "design": "single-group trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Five immune related serious adverse events\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Primary Liver Cancer",
+    "SCLC",
+    "Lymphoma",
+    "Melanoma",
+    "Multiple Myeloma",
+    "Renal Cell Carcinoma",
+    "NSCLC",
+    "MRX34"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Carcinoma, Hepatocellular",
+      "id": "MeSH:D006528"
+    },
+    {
+      "type": "condition",
+      "name": "Lymphoma",
+      "id": "MeSH:D008223"
+    },
+    {
+      "type": "condition",
+      "name": "Melanoma",
+      "id": "MeSH:D008545"
+    },
+    {
+      "type": "condition",
+      "name": "Multiple Myeloma",
+      "id": "MeSH:D009101"
+    },
+    {
+      "type": "condition",
+      "name": "Carcinoma, Renal Cell",
+      "id": "MeSH:D002292"
+    },
+    {
+      "type": "drug",
+      "name": "MRX34",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01829971"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01829971",
+    "url": "https://clinicaltrials.gov/study/NCT01829971",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Five immune related serious adverse events",
+      "briefTitle": "A Multicenter Phase I Study of MRX34, MicroRNA miR-RX34 Liposomal Injection",
+      "officialTitle": "A Multicenter Phase I Study of MRX34, MicroRNA miR-RX34 Liposomal Injection",
+      "briefSummary": "This is a study to evaluate the safety of MRX34 in patients with primary liver cancer or other selected solid tumors or hematologic malignancies. The drug is given intravenously, for 5 days in a row and then two weeks off.",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 155,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2016-09-27"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19"
+  },
+  "content_hash": "sha256:d8701312c86cb1abc770ae7def0936fc77a56043b2a754a371966abfe03d3121"
+}

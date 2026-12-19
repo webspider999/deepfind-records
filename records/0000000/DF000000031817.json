@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000031817",
+  "url": "https://deepfind.com/r/DF000000031817",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial, \"Phase II Randomized Study on Locally Advanced NSCLC Escalated Dose on Individual Basis Treatment With Radiochemotherapy\", was terminated; reason given: \"Safety analysis showed increased grade 5 toxicity…\", read by a classifier as safety or side effects (registry entry).",
+  "claim": "In the trial \"Phase II Randomized Study on Locally Advanced NSCLC Escalated Dose on Individual Basis Treatment With Radiochemotherapy\", Dose escalated radiochemotherapy up to 84 Gy, compared with Standard radiochemotherapy to 68 Gy, can be used safely as tested.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Non Small Cell Lung Cancer; Locally Advanced Disease",
+    "sample_size": 37,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; randomised; parallel groups; open label; primary purpose: treatment. Interventions: Standard radiochemotherapy to 68 Gy (radiation); Dose escalated radiochemotherapy up to 84 Gy (radiation)",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Safety analysis showed increased grade 5 toxicity in experimental arm.\" Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Non Small Cell Lung Cancer",
+    "Locally Advanced Disease",
+    "Dose escalated radiochemotherapy up to 84 Gy"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Carcinoma, Non-Small-Cell Lung",
+      "id": "MeSH:D002289"
+    },
+    {
+      "type": "method",
+      "name": "Dose escalated radiochemotherapy up to 84 Gy",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01664663"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01664663",
+    "url": "https://clinicaltrials.gov/study/NCT01664663",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Safety analysis showed increased grade 5 toxicity in experimental arm.",
+      "briefTitle": "Phase II Randomized Study on Locally Advanced NSCLC Escalated Dose on Individual Basis Treatment With Radiochemotherapy",
+      "officialTitle": "Phase II Randomized Study on Locally Advanced Non Small Cell Lung Cancer Escalated Dose on Individual Basis Treatment With Radiochemotherapy",
+      "briefSummary": "The purpose of this study is to examine the valu of individually dose escalated radiotherapy compared with a standard dose of radiotherapy combined with standard concomitant chemotherapy for patients with locally advanced non small cell lung cancer (stage III) with good performance status.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 37,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2014-12-09"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19"
+  },
+  "content_hash": "sha256:0a81389eda1039f6ab913d28d1e3acac089f2a14b7783fa28478eefbd6424f95"
+}
