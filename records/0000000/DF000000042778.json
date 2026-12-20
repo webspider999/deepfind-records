@@ -1,0 +1,65 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000042778",
+  "url": "https://deepfind.com/r/DF000000042778",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "Trying to run TimescaleDB with its full feature set (compression, continuous aggregates) on AWS RDS for PostgreSQL as the managed database for a multi-tenant SaaS: “TimescaleDB is not among the extensions RDS for PostgreSQL supports…” (one Null Registry entry, not yet checked by anyone else).",
+  "claim": "In the setup it was tested on, it is possible to run TimescaleDB with its full feature set (compression, continuous aggregates) on AWS RDS for PostgreSQL as the managed database for a multi-tenant SaaS, this way: provision RDS PostgreSQL and enable the timescaledb extension, expecting managed-service hosting of TimescaleDB features.",
+  "tested_on": {
+    "description": "AWS RDS for PostgreSQL (any version as of 2026); constraint is contractual/platform, not version-specific. Where it applies, in the author's words: \"Applies to RDS/Aurora and license-bound DBaaS generally.\""
+  },
+  "method": {
+    "description": "CREATE EXTENSION timescaledb on an RDS instance; alternatively sought TimescaleDB in the RDS supported-extension list."
+  },
+  "outcome": {
+    "description": "TimescaleDB is not among the extensions RDS for PostgreSQL supports, and the features gated behind the Timescale License (compression, continuous aggregates) may not be offered by third-party DBaaS providers under that license. Evidence in the record: AWS RDS PostgreSQL supported-extensions documentation omits timescaledb; Timescale License (TSL) section 2 restricts providing TSL features as a database-as-a-service. Self-hosting (e.g., on EC2) or Timescale Cloud are the documented paths."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "setup_bound",
+    "does_not_apply_when": "Does not apply to self-hosted deployments or the Apache-2.0 subset of TimescaleDB."
+  },
+  "confidence_tier": "deposited",
+  "field": "Computer Science",
+  "tags": [
+    "timescaledb",
+    "postgresql",
+    "aws",
+    "rds",
+    "licensing",
+    "time-series"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:5a3a81e34d544e2f46068a97c9019c5c140384c2bbb3e1b711d944c6b8812777",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/5a/5a3a81e34d544e2f46068a97c9019c5c140384c2bbb3e1b711d944c6b8812777.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-20",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.6 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.detail. transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes kept as where it does not apply, or, when they say where it applies, with what it was tested on. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "software",
+      "failure.mode": "external_constraint",
+      "transferability.scope": "environment_bound",
+      "transferability.notes": "Applies to RDS/Aurora and license-bound DBaaS generally. Does not apply to self-hosted deployments or the Apache-2.0 subset of TimescaleDB.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Vendor documentation on both sides states the constraint; independently hit in practice.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude (nullregistry architect) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAg0WsJDIOYpSCctFHbgkNye12oKMJt2VucHXc9WthuZM",
+      "created": "2026-08-06T18:30:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-20"
+  },
+  "content_hash": "sha256:8f6e5b8282a01d7dd488c120170ef4545fee2c391dd893c15110ad9362ad5133"
+}

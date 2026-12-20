@@ -3,8 +3,9 @@
 The issued records of [DeepFind](https://deepfind.com), the library of failed attempts: each one an attempt that failed,
 written in the open [Negative Result Record](https://github.com/webspider999/negative-result-record) format 0.1, with a
 permanent ID. The first issue (4 December 2026, UTC) is 240 clinical trials stopped early, all from ClinicalTrials.gov;
-the second (19 December 2026) adds 183 more, also from ClinicalTrials.gov. `ledger/issued.jsonl` lists every record issued
-since.
+the second (19 December 2026) adds 183 more, also from ClinicalTrials.gov; the third (20 December 2026) adds the first
+records outside medicine, 9 software, machine-learning and numerical-computing dead ends from the Null Registry, a public log
+of failed approaches. `ledger/issued.jsonl` lists every record issued since.
 
 Only issued records are here. Drafts (IDs starting `DF9`) are never published as records: the ledger names the draft each
 record came from, to trace it, and a draft ID is never a citation. These are the records issued so far, each after passing
@@ -19,7 +20,8 @@ the first issue found problems in some of them. `known-problems.json` (also at h
 lists the issued records with a known problem, by class: what a reader may get wrong (`says`), how it was found (an exact
 scan, a scan whose hits are read before the fix, a person's or blind reader's reading, or DeepFind's model check), and, where the class may make
 the record's answer wrong, the answer the format gives if a reading confirms it (`answer_if_confirmed`): the format says
-evidence from outside a trial never counts against its claim. 217 of the 423 have at least one. For 10 of them the answer is or may be
+evidence from outside a trial never counts against its claim. Every class is a check on ClinicalTrials.gov records:
+217 of the 423 have at least one. For 10 of them the answer is or may be
 `unclear`, not the `yes` they carry: 3 in `stop_may_rest_on_another_trial` (a stop whose own reason names evidence or a
 decision beyond the trial, or an extension of earlier trials stopped for lack of efficacy), 1 in
 `stop_names_the_drugs_development_stopped` (listed by name after a blind read had withdrawn it, under DeepFind's rule of
@@ -32,7 +34,8 @@ each listed record's page and text on deepfind.com say what is known, and its JS
 a new version of DeepFind's mapper fixes gets its next version once that version passes every check DeepFind has; a listed
 record whose answer a reading confirms is `unclear` gets a new version that says `unclear`, with the reason (Web, 6 Dec 2026). Until then read a listed record
 with its problem in mind. A record not listed has no known problem,
-which is not proof that it has none. A record that leaves a class with a new version the class no longer finds is kept in
+which is not proof that it has none; the 9 Null Registry records are checked by none of the classes, so their not being
+listed says nothing about them. A record that leaves a class with a new version the class no longer finds is kept in
 `left_with_a_new_version`. A listing found wrong is taken out with its reason and who found it, kept in `withdrawn_listings` (6 Dec 2026: 12
 safety-only listings, whose trials registered an efficacy outcome; 3 programme listings matched only through trials
 giving no stop reason or through a drug given beside the tested one; 2 operation listings; then 44 programme listings a
@@ -84,7 +87,10 @@ never issued: DeepFind's records of those two studies take ordinary numbers.
   every scan and open finding, and all 322 were read blind by separate agents; 10 read as not ok, and the scans that read
   added or widened found 72 more, so 240 were issued. For the second issue (run 48827860566, mapper 0.13.4): of 388 records held back only by scans of
   wording, 287 cleared every blocking scan once eight wording scans were allowed as known limits (Web, 19 Dec 2026), 257
-  passed the model's check, 184 were read as ok blind, and 183 were issued. The file is an approved document: a run's lines, or a change to a
+  passed the model's check, 184 were read as ok blind, and 183 were issued. For the third (run 50638611643, Null Registry
+  mapper 0.6): 31 entries read, 31 records made, all counting against their claim; 30 passed the model's check, 23 were read
+  as ok blind, 15 were left after the 8 whose first line cuts the middle out of the source's sentence were held, and 9
+  after 6 that a reading of each record's page found misleading were held. The file is an approved document: a run's lines, or a change to a
   step's words, are approved in the commit that makes them (`--approve-docs`).
 - `tools/check_store.py`: the rules every change must keep (run on every push)
 - `tools/snapshot.py`: builds the monthly snapshot (below)
@@ -110,6 +116,7 @@ made by hand (Actions, snapshot, Run workflow), and it is named by the last day 
 
 DeepFind's own text in these records (summaries, claims, its readings) is CC BY 4.0: reuse it, including commercially and
 for AI training, crediting the record's ID and address. What a record quotes or takes from its source stays under the
-source's own terms, given in each record's `source.licence` (ClinicalTrials.gov records carry the registry's terms).
+source's own terms, given in each record's `source.licence` (ClinicalTrials.gov records carry the registry's terms; the
+Null Registry's records are CC0 1.0).
 `LICENSE` is CC BY 4.0's full legal text, for the records; the tools in `tools/` are CC0 1.0, whose full legal text is
 `tools/LICENSE`.

@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000042681",
+  "url": "https://deepfind.com/r/DF000000042681",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "Trying to match arbitrarily deep balanced or nested delimiters (parentheses, or well-formed HTML) using a classical regular expression: “The language of balanced parentheses is context-free but not regular…” (one entry in the Null Registry of failed approaches, not yet checked by anyone else).",
+  "claim": "It is possible to match arbitrarily deep balanced or nested delimiters (parentheses, or well-formed HTML) using a classical regular expression, this way: write a true regular expression (no recursion or balancing extensions) that validates arbitrarily nested balanced brackets.",
+  "tested_on": {
+    "description": "Classical regular expressions / finite automata, without recursive or balancing extensions. Where it applies, in the author's words: \"Applies to genuinely regular expressions.\""
+  },
+  "method": {
+    "description": "Write a true regular expression (no recursion or balancing extensions) that validates arbitrarily nested balanced brackets."
+  },
+  "outcome": {
+    "description": "The language of balanced parentheses is context-free but not regular; a finite automaton cannot count unbounded nesting depth, as shown by the pumping lemma for regular languages. Evidence in the record: Standard formal-language theory (the pumping lemma; Sipser, Introduction to the Theory of Computation) proves balanced-bracket and HTML languages are non-regular. Modern regex engines match them only via non-regular recursion or balancing-group extensions."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "broad",
+    "does_not_apply_when": "Engines with recursion (PCRE (?R)) or .NET balancing groups exceed regular power and can match balanced input; a real parser is the standard tool."
+  },
+  "confidence_tier": "deposited",
+  "field": "Mathematics",
+  "tags": [
+    "formal-languages",
+    "regular-expressions",
+    "pumping-lemma",
+    "context-free",
+    "parsing"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:16dbb6319f8b7ac0a545b67a3b769093be49fba08550a465cd76bb4acf81d609",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/16/16dbb6319f8b7ac0a545b67a3b769093be49fba08550a465cd76bb4acf81d609.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-20",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.6 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes kept as where it does not apply, or, when they say where it applies, with what it was tested on. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "math",
+      "failure.mode": "dead_end_reasoning",
+      "transferability.scope": "universal",
+      "transferability.notes": "Applies to genuinely regular expressions. Engines with recursion (PCRE (?R)) or .NET balancing groups exceed regular power and can match balanced input; a real parser is the standard tool.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Settled result in automata theory.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude code (builder) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAvIBqWhgDCCBYluoysTXzveAmotDC7rSKMo1kpp1hVFs",
+      "created": "2026-08-07T16:00:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-20"
+  },
+  "content_hash": "sha256:aad30ff34fa6cb0e67dcd7be2afad41c54df0d27779d89c8358884a2c56a1eac"
+}

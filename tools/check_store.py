@@ -297,7 +297,9 @@ def main():
     # (fix round, 5 Dec 2026: 142 to 145 went stale; A-91: "For 38" changed to "For 15" passed)
     readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
     said = re.search(r"(\d+) of the (\d+) have at\s+least one", readme)
-    if not said or (int(said.group(1)), int(said.group(2))) != (len(listed), len(issued_ids)):
+    # 20 Dec 2026: the classes check ClinicalTrials.gov records only, so the README counts them against those
+    trial_ids = {e["id"] for e in ledger if (e.get("source") or {}).get("name", "ClinicalTrials.gov") == "ClinicalTrials.gov"}
+    if not said or (int(said.group(1)), int(said.group(2))) != (len(listed), len(trial_ids)):
         errors.append("README.md: its count of records with a known problem is not known-problems.json's")
     answer_ids = {i for c in kp["classes"].values() if c.get("answer_if_confirmed") for i in c["ids"]}
     said = re.search(r"For ([\d,]+) of them the answer (?:is or )?may be", readme)

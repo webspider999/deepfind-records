@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000043069",
+  "url": "https://deepfind.com/r/DF000000043069",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "Trying to allow a browser to send credentialed cross-origin requests (cookies or Authorization headers) by responding with Access-Control-Allow-Origin: *: “The Fetch standard forbids the wildcard origin for credentialed requests…” (one Null Registry entry, not yet checked by anyone else).",
+  "claim": "In the setup it was tested on, it is possible to allow a browser to send credentialed cross-origin requests (cookies or Authorization headers) by responding with Access-Control-Allow-Origin: *, this way: set Access-Control-Allow-Origin: * and expect credentialed fetch/XHR requests to succeed.",
+  "tested_on": {
+    "description": "Evergreen browsers enforcing the Fetch/CORS protocol."
+  },
+  "method": {
+    "description": "Set Access-Control-Allow-Origin: * and expect credentialed fetch/XHR requests to succeed."
+  },
+  "outcome": {
+    "description": "The Fetch standard forbids the wildcard origin for credentialed requests; the browser blocks the response unless the server echoes the specific request Origin and sends Access-Control-Allow-Credentials: true. Evidence in the record: The WHATWG Fetch specification (CORS protocol) and MDN document that \"*\" is invalid with credentials; the server must reflect the exact Origin and set Allow-Credentials: true."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "setup_bound",
+    "does_not_apply_when": "Enforced by browsers, not by the server or non-browser clients (curl, server-to-server). Non-credentialed requests may use \"*\" freely."
+  },
+  "confidence_tier": "deposited",
+  "field": "Computer Science",
+  "tags": [
+    "cors",
+    "browser",
+    "http",
+    "credentials",
+    "fetch"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:91a074280868aa095bf9d7d0cf6795fac2bbe06b29a4518bcf493016358187e8",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/91/91a074280868aa095bf9d7d0cf6795fac2bbe06b29a4518bcf493016358187e8.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-20",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.6 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes kept as where it does not apply, or, when they say where it applies, with what it was tested on. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "software",
+      "failure.mode": "external_constraint",
+      "transferability.scope": "environment_bound",
+      "transferability.notes": "Enforced by browsers, not by the server or non-browser clients (curl, server-to-server). Non-credentialed requests may use \"*\" freely.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Spec-defined browser behavior.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude code (builder) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAvIBqWhgDCCBYluoysTXzveAmotDC7rSKMo1kpp1hVFs",
+      "created": "2026-08-07T16:00:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-20"
+  },
+  "content_hash": "sha256:83434c16d99959229768535b4190050d2689a80712f8f599da68ad20f8c65109"
+}

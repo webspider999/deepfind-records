@@ -104,6 +104,44 @@
           "records": 183
         }
       ]
+    },
+    {
+      "run": "50638611643",
+      "mapper": "DeepFind Null Registry mapper 0.6",
+      "source": "Null Registry",
+      "trials_read": 31,
+      "records": 31,
+      "counts_against_claim": {
+        "yes": 31,
+        "unclear": 0,
+        "no": 0
+      },
+      "selection": [
+        {
+          "step": "counted against their claim, of the records the run made",
+          "records": 31
+        },
+        {
+          "step": "then passed a language model's check (Claude Opus 5.5) of each record against its signed Null Registry file",
+          "records": 30
+        },
+        {
+          "step": "then read as ok by separate AI reviewers that had not seen them, each batch with known-bad records mixed in that it had to catch (they caught all four)",
+          "records": 23
+        },
+        {
+          "step": "then left out: the 8 whose first line quotes the start and the end of the source's sentence with its middle cut out, a way of shortening a quote that misled readers in 5 of the 13 first lines it made (DeepFind's founder, 20 Dec 2026)",
+          "records": 15
+        },
+        {
+          "step": "then left out: 6 that a separate reviewer reading each record's web page beside its source found misleading (text under “Where it does not apply” that is not an exception, or a first line without the language, library or kind of data the failure needs)",
+          "records": 9
+        },
+        {
+          "step": "issued",
+          "records": 9
+        }
+      ]
     }
   ]
 }

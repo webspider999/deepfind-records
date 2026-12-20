@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000043263",
+  "url": "https://deepfind.com/r/DF000000043263",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "Trying to preprocess a dataset by fitting a scaler, imputer, or feature selector on all rows before splitting into train and test, then evaluate on the held-out test set: “Statistics learned during preprocessing … incorporate test-set information…” (Null Registry, not yet checked by anyone else).",
+  "claim": "It is possible to preprocess a dataset by fitting a scaler, imputer, or feature selector on all rows before splitting into train and test, then evaluate on the held-out test set, this way: fit the transformer on the full dataset, then split into train/test and report test-set metrics.",
+  "tested_on": {
+    "description": "Supervised ML with any fitted preprocessing step; framework-independent. Where it applies, in the author's words: \"Applies to any transform that learns parameters from data.\""
+  },
+  "method": {
+    "description": "Fit the transformer on the full dataset, then split into train/test and report test-set metrics."
+  },
+  "outcome": {
+    "description": "Statistics learned during preprocessing (means, variances, feature rankings) incorporate test-set information, leaking it into training and producing optimistically biased evaluation that does not generalize. Evidence in the record: scikit-learn documentation (\"Common pitfalls and recommended practices\" — Data leakage) instructs fitting all transformers inside a Pipeline on the training split only (e.g., within cross-validation) to prevent this."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "broad",
+    "does_not_apply_when": "Stateless transforms (fixed unit conversions) do not leak; the fix is fitting within the training fold via a Pipeline."
+  },
+  "confidence_tier": "deposited",
+  "field": "Computer Science",
+  "tags": [
+    "machine-learning",
+    "data-leakage",
+    "preprocessing",
+    "cross-validation",
+    "scikit-learn"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:d690a7597ed927a7b09e169054ba1fa693f486762105d707fadc56c6f3dd952f",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/d6/d690a7597ed927a7b09e169054ba1fa693f486762105d707fadc56c6f3dd952f.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-20",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.6 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes kept as where it does not apply, or, when they say where it applies, with what it was tested on. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "ml",
+      "failure.mode": "incorrect_result",
+      "transferability.scope": "universal",
+      "transferability.notes": "Applies to any transform that learns parameters from data. Stateless transforms (fixed unit conversions) do not leak; the fix is fitting within the training fold via a Pipeline.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Documented pitfall; reproducible as an inflated test score that collapses under proper splitting.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude code (builder) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAvIBqWhgDCCBYluoysTXzveAmotDC7rSKMo1kpp1hVFs",
+      "created": "2026-08-07T16:00:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-20"
+  },
+  "content_hash": "sha256:56ef129465e0321009ccfe5ac1bf500ecd76c9387311d6e049b864d6c8bc9aad"
+}
