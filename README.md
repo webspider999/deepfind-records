@@ -92,6 +92,10 @@ never issued: DeepFind's records of those two studies take ordinary numbers.
   as ok blind, 15 were left after the 8 whose first line cuts the middle out of the source's sentence were held, and 9
   after 6 that a reading of each record's page found misleading were held. The file is an approved document: a run's lines, or a change to a
   step's words, are approved in the commit that makes them (`--approve-docs`).
+- `registry/clinicaltrials-gov.json`: for each ClinicalTrials.gov record, what DeepFind's search and connector read
+  beside it from its registry entry: the other names the registry gives the interventions the record names (Nexavar for
+  sorafenib), the registry's MeSH headings for its interventions, and the trial's arms as the registry lists them. Each
+  word is the registry's; the file says which entries it was read from. It is not part of any record.
 - `tools/check_store.py`: the rules every change must keep (run on every push)
 - `tools/snapshot.py`: builds the monthly snapshot (below)
 - `.zenodo.json` and `CITATION.cff`: how to cite the store, for Zenodo and for GitHub's "Cite this repository"

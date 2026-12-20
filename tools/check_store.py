@@ -342,6 +342,29 @@ def main():
         for f in tracked:
             if "__pycache__/" in f or f.endswith((".pyc", ".pyo")) or ".pytest_cache/" in f:
                 errors.append(f"{f}: a compiled or cached file is tracked")
+    # registry/clinicaltrials-gov.json (20 Dec 2026, deepfind-pipeline ctgov/names.py): what the search and the connector
+    # read beside each record from its registry entry, one entry for each active ClinicalTrials.gov record and none for
+    # anything else, each for its own trial
+    nf = os.path.join(ROOT, "registry", "clinicaltrials-gov.json")
+    if os.path.exists(nf):
+        nd = json.load(open(nf, encoding="utf-8"))
+        want = {}
+        for df_id, p in files.items():
+            r = json.load(open(p, encoding="utf-8"))
+            if r["source"]["name"] == "ClinicalTrials.gov" and r.get("status", "active") == "active":
+                want[df_id] = r["source"]["record_id"]
+        got = nd.get("records", {})
+        if set(got) != set(want):
+            errors.append(f"registry/clinicaltrials-gov.json: {len(set(want) - set(got))} active trial records missing, "
+                          f"{len(set(got) - set(want))} entries for no active trial record")
+        for df_id, v in got.items():
+            if df_id in want and v.get("nct") != want[df_id]:
+                errors.append(f"registry/clinicaltrials-gov.json: {df_id} is for {v.get('nct')}, not its trial {want[df_id]}")
+            if set(v) != {"nct", "interventions", "intervention_mesh", "arms"}:
+                errors.append(f"registry/clinicaltrials-gov.json: {df_id} has fields other than nct, interventions, "
+                              "intervention_mesh, arms")
+        if not (nd.get("source") or {}).get("entries_read") or not nd.get("about"):
+            errors.append("registry/clinicaltrials-gov.json: does not say what it is or which registry entries it was read from")
     approved = json.load(open(APPROVED)).get("docs", {}) if os.path.exists(APPROVED) else {}
     for f, h in doc_hashes().items():
         if approved.get(f) != h:
