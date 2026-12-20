@@ -69,7 +69,7 @@
   "stop_reason_quote_cut": {
    "lesson": "L-ctgov-64",
    "found_by": "scan, exact",
-   "says": "The stop reason quoted in its first line is cut (marked …); words the reading rests on may be among those cut. The full reason is in the record (source.original_labels.whyStopped) and on its page.",
+   "says": "The stop reason quoted in its first line is cut (marked …); words the reading rests on may be among those cut. The full reason is in the record's outcome and on its page.",
    "ids": [
     "DF000000002038",
     "DF000000004075",
