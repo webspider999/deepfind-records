@@ -153,7 +153,29 @@
         "yes": 31,
         "unclear": 0,
         "no": 0
-      }
+      },
+      "selection": [
+        {
+          "step": "counted against their claim, of the records the run made",
+          "records": 31
+        },
+        {
+          "step": "then passed a language model's check (Claude Opus 5.5) of each record against its signed Null Registry file",
+          "records": 29
+        },
+        {
+          "step": "then read as ok by a separate AI reviewer that had not seen them, with four known-bad records mixed in that it had to catch (it caught all four)",
+          "records": 20
+        },
+        {
+          "step": "then taken as new records: the 4 whose source entry already has an ID became that record's second version instead (DF000000042681, DF000000042875, DF000000042972 and DF000000043457)",
+          "records": 16
+        },
+        {
+          "step": "issued",
+          "records": 16
+        }
+      ]
     }
   ]
 }
