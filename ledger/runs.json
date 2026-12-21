@@ -172,6 +172,10 @@
           "records": 16
         },
         {
+          "step": "then read on its page by a separate AI reviewer, with four known-bad pages mixed in that it had to catch (it caught all four): none of the 16, nor of the 4 second versions, read as wrong or misleading; 2 read as unclear in wording, which does not hold a record",
+          "records": 16
+        },
+        {
           "step": "issued",
           "records": 16
         }

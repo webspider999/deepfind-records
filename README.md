@@ -5,7 +5,8 @@ written in the open [Negative Result Record](https://github.com/webspider999/neg
 permanent ID. The first issue (4 December 2026, UTC) is 240 clinical trials stopped early, all from ClinicalTrials.gov;
 the second (19 December 2026) adds 183 more, also from ClinicalTrials.gov; the third (20 December 2026) adds the first
 records outside medicine, 9 software, machine-learning and numerical-computing dead ends from the Null Registry, a public log
-of failed approaches. `ledger/issued.jsonl` lists every record issued since.
+of failed approaches; the fourth (21 December 2026) adds 16 more from the Null Registry, gives 4 of the third issue's records
+a second version and withdraws 1, with its reason. `ledger/issued.jsonl` lists every record issued since.
 
 Only issued records are here. Drafts (IDs starting `DF9`) are never published as records: the ledger names the draft each
 record came from, to trace it, and a draft ID is never a citation. These are the records issued so far, each after passing
@@ -34,7 +35,7 @@ each listed record's page and text on deepfind.com say what is known, and its JS
 a new version of DeepFind's mapper fixes gets its next version once that version passes every check DeepFind has; a listed
 record whose answer a reading confirms is `unclear` gets a new version that says `unclear`, with the reason (Web, 6 Dec 2026). Until then read a listed record
 with its problem in mind. A record not listed has no known problem,
-which is not proof that it has none; the 9 Null Registry records are checked by none of the classes, so their not being
+which is not proof that it has none; the 24 Null Registry records that stand are checked by none of the classes, so their not being
 listed says nothing about them. A record that leaves a class with a new version the class no longer finds is kept in
 `left_with_a_new_version`. A listing found wrong is taken out with its reason and who found it, kept in `withdrawn_listings` (6 Dec 2026: 12
 safety-only listings, whose trials registered an efficacy outcome; 3 programme listings matched only through trials
@@ -90,7 +91,11 @@ never issued: DeepFind's records of those two studies take ordinary numbers.
   passed the model's check, 184 were read as ok blind, and 183 were issued. For the third (run 50638611643, Null Registry
   mapper 0.6): 31 entries read, 31 records made, all counting against their claim; 30 passed the model's check, 23 were read
   as ok blind, 15 were left after the 8 whose first line cuts the middle out of the source's sentence were held, and 9
-  after 6 that a reading of each record's page found misleading were held. The file is an approved document: a run's lines, or a change to a
+  after 6 that a reading of each record's page found misleading were held. For the fourth (run 50708505216, Null Registry
+  mapper 0.7): 31 entries read, 31 records made, all counting against their claim; 29 passed the model's check, 20 were read
+  as ok blind, 4 of those became second versions of records already issued, and the 16 left were issued once a reading of
+  each page found none of the 20 wrong or misleading. DF000000043263 was withdrawn: the model's check found its claim
+  misleading in its first version and in the version that would have replaced it. The file is an approved document: a run's lines, or a change to a
   step's words, are approved in the commit that makes them (`--approve-docs`).
 - `registry/clinicaltrials-gov.json`: for each ClinicalTrials.gov record, what DeepFind's search and connector read
   beside it from its registry entry: the other names the registry gives the interventions the record names (Nexavar for
