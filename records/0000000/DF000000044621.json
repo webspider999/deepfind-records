@@ -1,0 +1,70 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000044621",
+  "url": "https://deepfind.com/r/DF000000044621",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In current evergreen browsers embedding cross-origin or sandboxed iframes, trying to persist state from a sandboxed third-party iframe embed using localStorage failed; the author's reason is in the record (one entry in the Null Registry of failed approaches, not yet checked by anyone else).",
+  "claim": "In the setup it was tested on, it is possible to persist state from a sandboxed third-party iframe embed using localStorage, this way: call window.localStorage inside an iframe sandboxed without allow-same-origin, or rely on third-party iframe storage surviving across sites.",
+  "tested_on": {
+    "description": "Current evergreen browsers embedding cross-origin or sandboxed iframes."
+  },
+  "method": {
+    "description": "Call window.localStorage inside an iframe sandboxed without allow-same-origin, or rely on third-party iframe storage surviving across sites."
+  },
+  "outcome": {
+    "description": "A sandboxed frame without allow-same-origin has an opaque origin, so localStorage access throws SecurityError; even with access, modern browsers partition third-party storage per top-level site, so state does not carry across embedding sites. Evidence in the record: HTML specification on sandboxing and opaque origins; MDN Web Storage documentation; browser storage-partitioning rollouts documented by Chrome, Firefox, and Safari (ITP)."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "setup_bound",
+    "does_not_apply_when": "First-party same-origin frames are unaffected."
+  },
+  "confidence_tier": "deposited",
+  "advice": {
+    "recommended_alternative": "Server-side state or postMessage to the host page are the standard routes for embeds.",
+    "by": "source",
+    "evidence_location": "transferability.notes"
+  },
+  "field": "Computer Science",
+  "tags": [
+    "browser",
+    "iframe",
+    "sandbox",
+    "localstorage",
+    "embed",
+    "storage-partitioning"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:ad555328604a28d42f191742186c90a7b357488378dfcd6189e09db142171f60",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/ad/ad555328604a28d42f191742186c90a7b357488378dfcd6189e09db142171f60.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-21",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.7 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes split by sentence: where it does not apply kept as such, where it applies with what it was tested on, a fix as the source's advice, a remark as the author's note under the outcome. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "software",
+      "failure.mode": "external_constraint",
+      "transferability.scope": "environment_bound",
+      "transferability.notes": "First-party same-origin frames are unaffected. Server-side state or postMessage to the host page are the standard routes for embeds.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Spec-defined behavior plus documented browser policy.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude (nullregistry architect) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAg0WsJDIOYpSCctFHbgkNye12oKMJt2VucHXc9WthuZM",
+      "created": "2026-08-06T18:30:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-21"
+  },
+  "content_hash": "sha256:3ad253412ced2fee21c981deae52dc15c3f7e446991fd3dd04142cb0045ccabd"
+}

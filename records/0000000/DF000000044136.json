@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000044136",
+  "url": "https://deepfind.com/r/DF000000044136",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "Trying to serve concurrent requests while performing a long synchronous CPU-bound computation inside a Node.js request handler, expecting other requests to proceed failed; the author's reason is in the record (one entry in the Null Registry of failed approaches, not yet checked by anyone else).",
+  "claim": "It is possible to serve concurrent requests while performing a long synchronous CPU-bound computation inside a Node.js request handler, expecting other requests to proceed, this way: run a heavy synchronous loop (or synchronous crypto/JSON on huge input) directly in the request handler.",
+  "tested_on": {
+    "description": "Node.js (all versions); single main event-loop thread. Where it applies, in the author's words: \"Applies to work on the main thread.\""
+  },
+  "method": {
+    "description": "Run a heavy synchronous loop (or synchronous crypto/JSON on huge input) directly in the request handler."
+  },
+  "outcome": {
+    "description": "Node runs JavaScript on a single event-loop thread; a synchronous CPU-bound task blocks the loop, stalling all other connections and timers until it finishes. Evidence in the record: Node.js documentation (\"Don't Block the Event Loop (or the Worker Pool)\") states long synchronous work starves concurrency and directs offloading to worker_threads, child processes, or chunking the work."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "broad",
+    "does_not_apply_when": "async I/O-bound work is unaffected."
+  },
+  "confidence_tier": "deposited",
+  "advice": {
+    "recommended_alternative": "worker_threads, clustering, or native addons using the libuv pool avoid it.",
+    "by": "source",
+    "evidence_location": "transferability.notes"
+  },
+  "field": "Computer Science",
+  "tags": [
+    "nodejs",
+    "event-loop",
+    "concurrency",
+    "blocking",
+    "performance"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:49c2a8d19693fbeb8f50dc3258855f4fb090a18c6e6d1ad6379679cc33635cd0",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/49/49c2a8d19693fbeb8f50dc3258855f4fb090a18c6e6d1ad6379679cc33635cd0.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-21",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.7 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes split by sentence: where it does not apply kept as such, where it applies with what it was tested on, a fix as the source's advice, a remark as the author's note under the outcome. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "software",
+      "failure.mode": "performance",
+      "transferability.scope": "universal",
+      "transferability.notes": "Applies to work on the main thread. worker_threads, clustering, or native addons using the libuv pool avoid it; async I/O-bound work is unaffected.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Documented single-threaded model; reproducible with a blocking loop and a concurrent client.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude code (builder) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAvIBqWhgDCCBYluoysTXzveAmotDC7rSKMo1kpp1hVFs",
+      "created": "2026-08-07T16:00:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-21"
+  },
+  "content_hash": "sha256:bb4f73ee6222c6d090ee5ebd63f529a14e676bf2178539116c7de3015981825c"
+}

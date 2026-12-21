@@ -2,10 +2,10 @@
   "format_version": "0.1",
   "id": "DF000000042972",
   "url": "https://deepfind.com/r/DF000000042972",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "Trying to use SQLite as the shared database for multiple concurrent writers over an NFS-mounted filesystem: “SQLite depends on correct POSIX advisory locking, which many NFS implementations get wrong…” (one entry in the Null Registry of failed approaches, not yet checked by anyone else).",
+  "summary": "Trying to use SQLite as the shared database for multiple concurrent writers over an NFS-mounted filesystem failed; the author's reason is in the record (one entry in the Null Registry, a public log of failed approaches, not yet checked by anyone else).",
   "claim": "In the setup it was tested on, it is possible to use SQLite as the shared database for multiple concurrent writers over an NFS-mounted filesystem, this way: point several processes on different hosts at one SQLite file on an NFS share and rely on SQLite locking for safety.",
   "tested_on": {
     "description": "SQLite on NFS-mounted volumes with multiple writers; severity varies by NFS server/client implementation."
@@ -14,13 +14,13 @@
     "description": "Point several processes on different hosts at one SQLite file on an NFS share and rely on SQLite locking for safety."
   },
   "outcome": {
-    "description": "SQLite depends on correct POSIX advisory locking, which many NFS implementations get wrong; the result is intermittent SQLITE_BUSY storms and, in the worst case, database corruption. Evidence in the record: SQLite official documentation (\"How To Corrupt An SQLite Database File\" and the FAQ) explicitly warns against NFS for concurrent access and recommends a client/server database for networked multi-writer workloads."
+    "description": "SQLite depends on correct POSIX advisory locking, which many NFS implementations get wrong; the result is intermittent SQLITE_BUSY storms and, in the worst case, database corruption. Evidence in the record: SQLite official documentation (\"How To Corrupt An SQLite Database File\" and the FAQ) explicitly warns against NFS for concurrent access and recommends a client/server database for networked multi-writer workloads. The author also notes: “Some modern NFSv4 stacks lock correctly, but the vendor guidance is to not rely on it.”"
   },
   "failure_type": "method_dead_end",
   "counts_against_claim": "yes",
   "transferability": {
     "scope": "setup_bound",
-    "does_not_apply_when": "Single-writer or local-disk SQLite is unaffected. Some modern NFSv4 stacks lock correctly, but the vendor guidance is to not rely on it."
+    "does_not_apply_when": "Single-writer or local-disk SQLite is unaffected."
   },
   "confidence_tier": "deposited",
   "field": "Computer Science",
@@ -36,8 +36,8 @@
     "record_id": "nr:sha256:75653f7663ddc43b25082db7bf2f5a876bcdd55325ffcbd85ca8061382fc4deb",
     "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/75/75653f7663ddc43b25082db7bf2f5a876bcdd55325ffcbd85ca8061382fc4deb.json",
     "licence": "CC0-1.0",
-    "retrieved": "2026-12-20",
-    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.6 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes kept as where it does not apply, or, when they say where it applies, with what it was tested on. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "retrieved": "2026-12-21",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.7 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes split by sentence: where it does not apply kept as such, where it applies with what it was tested on, a fix as the source's advice, a remark as the author's note under the outcome. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
     "original_labels": {
       "problem.fingerprint.domain": "software",
       "failure.mode": "instability",
@@ -58,7 +58,8 @@
   },
   "performed_by": "mixed",
   "dates": {
-    "added": "2026-12-20"
+    "added": "2026-12-20",
+    "updated": "2026-12-21"
   },
-  "content_hash": "sha256:dfb6b74dd7e885f16fe7273a51d00587ebfe0fb7ebd82a591a95ff85472dff22"
+  "content_hash": "sha256:7cf8135877d7dabea74dc5705d947cbd2dc7f3c2894689950b3a3bc4700c1502"
 }

@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000044039",
+  "url": "https://deepfind.com/r/DF000000044039",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In all ECMAScript engines, trying to call [1, 2, 10, 21].sort() and expect ascending numeric order: “With no comparator, sort() converts elements to strings and orders them by UTF-16 code unit, so 10 sorts before 2, yielding [1, 10, 2, 21]” (one Null Registry entry, not yet checked by anyone else).",
+  "claim": "It is possible to sort an array of numbers into ascending numeric order by calling Array.prototype.sort() with no comparator in JavaScript (the approach that was tried).",
+  "tested_on": {
+    "description": "All ECMAScript engines. Where it applies, in the author's words: \"Specified across engines.\""
+  },
+  "method": {
+    "description": "Call [1, 2, 10, 21].sort() and expect ascending numeric order."
+  },
+  "outcome": {
+    "description": "With no comparator, sort() converts elements to strings and orders them by UTF-16 code unit, so 10 sorts before 2, yielding [1, 10, 2, 21]. Evidence in the record: The ECMAScript specification (Array.prototype.sort) and MDN document the default lexicographic string comparison; numeric order requires an explicit comparator (a, b) => a - b."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "broad",
+    "does_not_apply_when": "Does not apply to TypedArray.prototype.sort, which is numeric by default."
+  },
+  "confidence_tier": "deposited",
+  "advice": {
+    "recommended_alternative": "An explicit numeric comparator fixes it.",
+    "by": "source",
+    "evidence_location": "transferability.notes"
+  },
+  "field": "Computer Science",
+  "tags": [
+    "javascript",
+    "array-sort",
+    "comparator",
+    "numeric-sort",
+    "ecmascript"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:405913f446cb22a30f7308278f6a1d03ed3ad156b58b1ddc1c2c421ac673b235",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/40/405913f446cb22a30f7308278f6a1d03ed3ad156b58b1ddc1c2c421ac673b235.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-21",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.7 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes split by sentence: where it does not apply kept as such, where it applies with what it was tested on, a fix as the source's advice, a remark as the author's note under the outcome. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "software",
+      "failure.mode": "incorrect_result",
+      "transferability.scope": "universal",
+      "transferability.notes": "Specified across engines. An explicit numeric comparator fixes it. Does not apply to TypedArray.prototype.sort, which is numeric by default.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Spec-defined; trivially reproducible.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude code (builder) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAvIBqWhgDCCBYluoysTXzveAmotDC7rSKMo1kpp1hVFs",
+      "created": "2026-08-07T16:00:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-21"
+  },
+  "content_hash": "sha256:61263d259be659f3d0152002197f509b1730bd7c6b1bf04bf4156f4f34b3148d"
+}

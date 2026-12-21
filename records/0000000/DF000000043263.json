@@ -3,7 +3,7 @@
   "id": "DF000000043263",
   "url": "https://deepfind.com/r/DF000000043263",
   "version": 1,
-  "status": "active",
+  "status": "withdrawn",
   "record_licence": "CC-BY-4.0",
   "summary": "Trying to preprocess a dataset by fitting a scaler, imputer, or feature selector on all rows before splitting into train and test, then evaluate on the held-out test set: “Statistics learned during preprocessing … incorporate test-set information…” (Null Registry, not yet checked by anyone else).",
   "claim": "It is possible to preprocess a dataset by fitting a scaler, imputer, or feature selector on all rows before splitting into train and test, then evaluate on the held-out test set, this way: fit the transformer on the full dataset, then split into train/test and report test-set metrics.",
@@ -60,5 +60,6 @@
   "dates": {
     "added": "2026-12-20"
   },
-  "content_hash": "sha256:56ef129465e0321009ccfe5ac1bf500ecd76c9387311d6e049b864d6c8bc9aad"
+  "content_hash": "sha256:56ef129465e0321009ccfe5ac1bf500ecd76c9387311d6e049b864d6c8bc9aad",
+  "withdrawal_reason": "Withdrawn on 21 Dec 2026. Its claim was built from the source's problem statement, which describes the flawed step itself (fitting a scaler, imputer or feature selector on all rows before splitting), so the claim reads as if that step were the goal that was tried. DeepFind's gate found this misleading in this version and in the version that would have replaced it. The source's own entry, linked under source, is unchanged."
 }

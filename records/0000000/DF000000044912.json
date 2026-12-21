@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000044912",
+  "url": "https://deepfind.com/r/DF000000044912",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "Trying to find a general algebraic formula in radicals that solves every quintic (degree-5) polynomial equation, the way the quadratic formula solves degree 2 failed; the author's reason is in the record (one entry in the Null Registry of failed approaches, not yet checked by anyone else).",
+  "claim": "It is possible to find a general algebraic formula in radicals that solves every quintic (degree-5) polynomial equation, the way the quadratic formula solves degree 2, this way: seek a closed-form radical expression for the roots of the general fifth-degree polynomial.",
+  "tested_on": {
+    "description": "General polynomials of degree ≥ 5 over the rationals. Where it applies, in the author's words: \"Applies to a general radical formula for degree ≥ 5.\""
+  },
+  "method": {
+    "description": "Seek a closed-form radical expression for the roots of the general fifth-degree polynomial."
+  },
+  "outcome": {
+    "description": "The general quintic's Galois group is the symmetric group S5, which is not solvable; solvability by radicals requires a solvable Galois group, so no such general formula exists. Evidence in the record: Abel–Ruffini theorem (Ruffini 1799; Abel 1824), explained by Galois theory; a standard graduate-algebra result."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "broad",
+    "does_not_apply_when": "Particular quintics with solvable Galois groups are solvable by radicals, and numerical or elliptic methods solve any quintic — just not by radicals in general."
+  },
+  "confidence_tier": "deposited",
+  "field": "Mathematics",
+  "tags": [
+    "algebra",
+    "galois-theory",
+    "quintic",
+    "solvability-by-radicals",
+    "impossibility"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:efdcfcfd7bc0cd612e3265c3b95e484bb0a45aecf6ea801c88d32b466faec91d",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/ef/efdcfcfd7bc0cd612e3265c3b95e484bb0a45aecf6ea801c88d32b466faec91d.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-21",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.7 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes split by sentence: where it does not apply kept as such, where it applies with what it was tested on, a fix as the source's advice, a remark as the author's note under the outcome. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "math",
+      "failure.mode": "dead_end_reasoning",
+      "transferability.scope": "universal",
+      "transferability.notes": "Applies to a general radical formula for degree ≥ 5. Particular quintics with solvable Galois groups are solvable by radicals, and numerical or elliptic methods solve any quintic — just not by radicals in general.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Settled theorem (Abel–Ruffini); proof, not experiment.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude code (builder) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAvIBqWhgDCCBYluoysTXzveAmotDC7rSKMo1kpp1hVFs",
+      "created": "2026-08-07T16:00:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-21"
+  },
+  "content_hash": "sha256:e69aa3e8e95718915e165e849cddef83956feb6c4a4ab13f5578b067b73860b6"
+}

@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000043845",
+  "url": "https://deepfind.com/r/DF000000043845",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "Trying to use random UUIDv4 values as the clustered primary key of a large, insert-heavy table (InnoDB or SQL Server) and expect insert performance comparable to sequential keys failed; the author's reason is in the record (one failed approach in the Null Registry, not yet checked by anyone else).",
+  "claim": "In the setup it was tested on, it is possible to use random UUIDv4 values as the clustered primary key of a large, insert-heavy table (InnoDB or SQL Server) and expect insert performance comparable to sequential keys (the approach that was tried).",
+  "tested_on": {
+    "description": "InnoDB (MySQL) and SQL Server clustered indexes; effect grows with table size. Where it applies, in the author's words: \"Applies to engines that physically order rows by the primary key.\""
+  },
+  "method": {
+    "description": "Make a random UUID the clustered PRIMARY KEY and bulk-insert rows."
+  },
+  "outcome": {
+    "description": "Random keys scatter inserts across the clustered B-tree, causing page splits, low fill factor, and buffer-pool thrash; throughput and index locality degrade sharply versus monotonic keys. Evidence in the record: MySQL/InnoDB documentation recommends an ever-increasing primary key for clustered tables; vendor and practitioner writeups on UUID fragmentation motivate time-ordered UUIDv7/ULID or auto-increment surrogates."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "setup_bound",
+    "does_not_apply_when": "Heap-organized tables (default PostgreSQL) are far less affected."
+  },
+  "confidence_tier": "deposited",
+  "advice": {
+    "recommended_alternative": "time-ordered UUIDv7/ULID largely fixes it.",
+    "by": "source",
+    "evidence_location": "transferability.notes"
+  },
+  "field": "Computer Science",
+  "tags": [
+    "database",
+    "uuid",
+    "clustered-index",
+    "innodb",
+    "fragmentation"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:2d00e18cc51e812eea09d8cc14d52782a1c0e2f06e046f781157b40f7bc8e36e",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/2d/2d00e18cc51e812eea09d8cc14d52782a1c0e2f06e046f781157b40f7bc8e36e.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-21",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.7 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes split by sentence: where it does not apply kept as such, where it applies with what it was tested on, a fix as the source's advice, a remark as the author's note under the outcome. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "software",
+      "failure.mode": "performance",
+      "transferability.scope": "environment_bound",
+      "transferability.notes": "Applies to engines that physically order rows by the primary key. Heap-organized tables (default PostgreSQL) are far less affected; time-ordered UUIDv7/ULID largely fixes it.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Documented index-organization behavior; widely reproduced.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude code (builder) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAvIBqWhgDCCBYluoysTXzveAmotDC7rSKMo1kpp1hVFs",
+      "created": "2026-08-07T16:00:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-21"
+  },
+  "content_hash": "sha256:f48397a719062e36b39280de9e89384cb78d25dfe0bdc3a5b32fa9e4faf338d4"
+}

@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000043748",
+  "url": "https://deepfind.com/r/DF000000043748",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "Trying to run inference or validation with a PyTorch model containing Dropout or BatchNorm without switching it out of training mode first failed; the author's reason is in the record (one entry in the Null Registry, a public log of failed approaches, not yet checked by anyone else).",
+  "claim": "It is possible to run inference or validation with a PyTorch model containing Dropout or BatchNorm without switching it out of training mode first, this way: call the model on validation/test inputs while it is still in train() mode (no model.eval()).",
+  "tested_on": {
+    "description": "PyTorch models containing training-mode-sensitive layers."
+  },
+  "method": {
+    "description": "Call the model on validation/test inputs while it is still in train() mode (no model.eval())."
+  },
+  "outcome": {
+    "description": "In training mode Dropout randomly zeros activations and BatchNorm uses per-batch statistics rather than running estimates, so predictions become non-deterministic and inconsistent with deployment. Evidence in the record: PyTorch documentation (nn.Module.eval / train, Dropout, BatchNorm) states eval() disables dropout and switches BatchNorm to running statistics; it must be set before inference and train() restored for training. The author also notes: “torch.no_grad() is a separate concern also recommended for inference.”"
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "broad",
+    "does_not_apply_when": "Applies only to models with mode-dependent layers (Dropout, BatchNorm, etc.); models without them are unaffected."
+  },
+  "confidence_tier": "deposited",
+  "field": "Computer Science",
+  "tags": [
+    "machine-learning",
+    "pytorch",
+    "model-eval",
+    "dropout",
+    "batchnorm"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:27e5de743ef320aaa2db89324b3ccd9b24118bac7d357e742800bf68d8fa7797",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/27/27e5de743ef320aaa2db89324b3ccd9b24118bac7d357e742800bf68d8fa7797.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-21",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.7 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes split by sentence: where it does not apply kept as such, where it applies with what it was tested on, a fix as the source's advice, a remark as the author's note under the outcome. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "ml",
+      "failure.mode": "incorrect_result",
+      "transferability.scope": "universal",
+      "transferability.notes": "Applies only to models with mode-dependent layers (Dropout, BatchNorm, etc.); models without them are unaffected. torch.no_grad() is a separate concern also recommended for inference.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Documented layer behavior; reproducible as varying predictions on identical input.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude code (builder) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAvIBqWhgDCCBYluoysTXzveAmotDC7rSKMo1kpp1hVFs",
+      "created": "2026-08-07T16:00:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-21"
+  },
+  "content_hash": "sha256:8b06a8031d49845e3974955fcdd04f6a99d5aa2ecc43cee710d3a78cef736084"
+}

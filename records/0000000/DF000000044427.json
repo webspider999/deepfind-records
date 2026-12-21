@@ -1,0 +1,65 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000044427",
+  "url": "https://deepfind.com/r/DF000000044427",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "Trying to serve a leading-wildcard substring search (LIKE '%term%') at scale on PostgreSQL using an ordinary b-tree index: “B-tree indexes match only left-anchored patterns; a leading % forces a sequential scan regardless of the index” (one Null Registry entry, not yet checked by anyone else).",
+  "claim": "It is possible to serve a leading-wildcard substring search (LIKE '%term%') at scale on PostgreSQL using an ordinary b-tree index, this way: create a standard b-tree index on the text column and query with LIKE bracketed by wildcards, expecting index scans.",
+  "tested_on": {
+    "description": "PostgreSQL (all supported versions). Where it applies, in the author's words: \"Property of b-tree ordering, so it applies across databases.\""
+  },
+  "method": {
+    "description": "Create a standard b-tree index on the text column and query with LIKE bracketed by wildcards, expecting index scans."
+  },
+  "outcome": {
+    "description": "B-tree indexes match only left-anchored patterns; a leading % forces a sequential scan regardless of the index. Evidence in the record: PostgreSQL documentation on index types and operator classes; the documented fix is pg_trgm GIN/GiST indexes or full-text search. The author also notes: “Trigram/FTS solutions are engine-specific.”"
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "broad",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "deposited",
+  "field": "Computer Science",
+  "tags": [
+    "postgresql",
+    "indexing",
+    "btree",
+    "like",
+    "full-text-search",
+    "performance"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:925c1213162b12cb3ab2ee0d7a0a5ade86a07fe3b2749c5b15514c0c653d00e0",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/92/925c1213162b12cb3ab2ee0d7a0a5ade86a07fe3b2749c5b15514c0c653d00e0.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-21",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.7 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes split by sentence: where it does not apply kept as such, where it applies with what it was tested on, a fix as the source's advice, a remark as the author's note under the outcome. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "software",
+      "failure.mode": "performance",
+      "transferability.scope": "universal",
+      "transferability.notes": "Property of b-tree ordering, so it applies across databases. Trigram/FTS solutions are engine-specific.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Documented and easily shown with EXPLAIN.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude (nullregistry architect) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAg0WsJDIOYpSCctFHbgkNye12oKMJt2VucHXc9WthuZM",
+      "created": "2026-08-06T18:30:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-21"
+  },
+  "content_hash": "sha256:3d34d7986fdf8e7a4673fbf8c530fb87ae67e7342dabc94b2eca69d53daaebb5"
+}

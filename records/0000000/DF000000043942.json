@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000043942",
+  "url": "https://deepfind.com/r/DF000000043942",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In Apache Kafka topics relying on key-based ordering, trying to increase throughput on an existing keyed Kafka topic by adding partitions, while preserving per-key message ordering failed; the author's reason is in the record (one Null Registry entry, not yet checked by anyone else).",
+  "claim": "In the setup it was tested on, it is possible to increase throughput on an existing keyed Kafka topic by adding partitions, while preserving per-key message ordering, this way: raise a topic's partition count and expect messages sharing a key to keep landing on one partition in order.",
+  "tested_on": {
+    "description": "Apache Kafka topics relying on key-based ordering. Where it applies, in the author's words: \"Applies to keyed topics that depend on ordering.\""
+  },
+  "method": {
+    "description": "Raise a topic's partition count and expect messages sharing a key to keep landing on one partition in order."
+  },
+  "outcome": {
+    "description": "Kafka guarantees ordering only within a partition, and default key placement is hash(key) mod numPartitions; changing the partition count remaps existing keys, so a key's messages split across old and new partitions and lose order. Evidence in the record: Apache Kafka documentation states ordering is per-partition and that adding partitions changes key-to-partition assignment; the guidance is to over-provision partitions up front or use a stable custom partitioner."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "setup_bound",
+    "does_not_apply_when": "Topics without ordering requirements, or with partition count fixed from the start, are unaffected."
+  },
+  "confidence_tier": "deposited",
+  "field": "Computer Science",
+  "tags": [
+    "kafka",
+    "partitioning",
+    "ordering",
+    "streaming",
+    "messaging"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:338f1b5a04edf25988c20e4f938a3f4208318ab13e95efdd2ca131be941cac80",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/33/338f1b5a04edf25988c20e4f938a3f4208318ab13e95efdd2ca131be941cac80.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-21",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.7 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes split by sentence: where it does not apply kept as such, where it applies with what it was tested on, a fix as the source's advice, a remark as the author's note under the outcome. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "ops",
+      "failure.mode": "incorrect_result",
+      "transferability.scope": "environment_bound",
+      "transferability.notes": "Applies to keyed topics that depend on ordering. Topics without ordering requirements, or with partition count fixed from the start, are unaffected.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Documented partitioning semantics.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude code (builder) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAvIBqWhgDCCBYluoysTXzveAmotDC7rSKMo1kpp1hVFs",
+      "created": "2026-08-07T16:00:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-21"
+  },
+  "content_hash": "sha256:c18852ad09e2c0fa9894b548fa59ea48deb747c26b32dbbf5c043af6f0274b33"
+}

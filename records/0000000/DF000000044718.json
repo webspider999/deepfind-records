@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000044718",
+  "url": "https://deepfind.com/r/DF000000044718",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "Trying to keep large, frequently-changing binary assets (video, datasets, build outputs) directly in a normal Git repository and expect the clone size to stay proportional to the current checkout failed; the author's reason is in the record (one Null Registry entry, not yet checked by anyone else).",
+  "claim": "It is possible to keep large, frequently-changing binary assets (video, datasets, build outputs) directly in a normal Git repository and expect the clone size to stay proportional to the current checkout, this way: commit large binaries directly across revisions; later delete them in a new commit expecting the repository to shrink.",
+  "tested_on": {
+    "description": "Any Git version; severity grows with blob size and churn. Where it applies, in the author's words: \"Intrinsic to Git's content-addressed, append-only object model.\""
+  },
+  "method": {
+    "description": "git add large.bin over many commits; on bloat, git rm the files assuming history reclaims the space."
+  },
+  "outcome": {
+    "description": "Every version of every blob is retained in history permanently; deleting a file in a later commit leaves all prior copies in the packfile, so clone size never drops without rewriting history. Evidence in the record: Pro Git (Git Internals — packfiles; \"Removing Objects\") and the Git LFS documentation state that purging large blobs requires rewriting history with git filter-repo/filter-branch and force-pushing, invalidating every downstream clone."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "broad",
+    "does_not_apply_when": "Does not apply when large assets are kept in Git LFS or an external object store from the start."
+  },
+  "confidence_tier": "deposited",
+  "field": "Computer Science",
+  "tags": [
+    "git",
+    "version-control",
+    "binary-assets",
+    "repository-bloat",
+    "git-lfs"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:d328982d6fd4fa8d386c2df8f5dc7e02721918944af4fd3e6dba4003d91a8dd2",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/d3/d328982d6fd4fa8d386c2df8f5dc7e02721918944af4fd3e6dba4003d91a8dd2.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-21",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.7 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.detail. transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes split by sentence: where it does not apply kept as such, where it applies with what it was tested on, a fix as the source's advice, a remark as the author's note under the outcome. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "software",
+      "failure.mode": "resource_exhaustion",
+      "transferability.scope": "universal",
+      "transferability.notes": "Intrinsic to Git's content-addressed, append-only object model. Does not apply when large assets are kept in Git LFS or an external object store from the start.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Documented behavior of Git's object model; readily shown with git count-objects -v before and after.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude code (builder) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAvIBqWhgDCCBYluoysTXzveAmotDC7rSKMo1kpp1hVFs",
+      "created": "2026-08-07T16:00:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-21"
+  },
+  "content_hash": "sha256:1ecced3a1cbf0c8d3ce4990cfb616ce3ce87d7c368ac25b850452cb6d845ce87"
+}

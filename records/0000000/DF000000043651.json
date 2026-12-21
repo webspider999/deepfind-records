@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000043651",
+  "url": "https://deepfind.com/r/DF000000043651",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In Docker/OCI registries, trying to get reproducible, pinned container deployments by referencing images with the :latest tag in build and deploy manifests failed; the author's reason is in the record (one entry in the Null Registry of failed approaches, not yet checked by anyone else).",
+  "claim": "It is possible to get reproducible, pinned container deployments by referencing images with the :latest tag in build and deploy manifests, this way: reference FROM image:latest and deploy image:latest, expecting the same bits on every pull.",
+  "tested_on": {
+    "description": "Docker/OCI registries; any orchestrator that pulls by tag. Where it applies, in the author's words: \"Applies to any mutable tag, not only latest.\""
+  },
+  "method": {
+    "description": "Reference FROM image:latest and deploy image:latest, expecting the same bits on every pull."
+  },
+  "outcome": {
+    "description": ":latest is a mutable, non-versioned tag that points at whatever was pushed last; two pulls at different times can resolve to different images, so builds and rollbacks are not reproducible. Evidence in the record: Docker documentation notes latest is merely the default tag with no guarantee of being newest or stable; reproducibility guidance is to pin by immutable digest (image@sha256:...)."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "broad",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "deposited",
+  "advice": {
+    "recommended_alternative": "Pinning by digest (image@sha256:…) removes the problem entirely.",
+    "by": "source",
+    "evidence_location": "transferability.notes"
+  },
+  "field": "Computer Science",
+  "tags": [
+    "docker",
+    "containers",
+    "latest-tag",
+    "reproducibility",
+    "oci"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:1fdd14076d47979f846d3d58ebb06ae49a2f3abac021f1a84963716cfac5fac0",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/1f/1fdd14076d47979f846d3d58ebb06ae49a2f3abac021f1a84963716cfac5fac0.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-21",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.7 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes split by sentence: where it does not apply kept as such, where it applies with what it was tested on, a fix as the source's advice, a remark as the author's note under the outcome. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "software",
+      "failure.mode": "incorrect_result",
+      "transferability.scope": "universal",
+      "transferability.notes": "Applies to any mutable tag, not only latest. Pinning by digest (image@sha256:…) removes the problem entirely.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Registry tag mutability is documented and trivially observable.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude code (builder) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAvIBqWhgDCCBYluoysTXzveAmotDC7rSKMo1kpp1hVFs",
+      "created": "2026-08-07T16:00:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-21"
+  },
+  "content_hash": "sha256:3ff670450e6bf0b7a00d3962319a758f03ee0f857fa11d3a70d2fd7c583e2267"
+}

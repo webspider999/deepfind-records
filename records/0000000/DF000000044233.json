@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000044233",
+  "url": "https://deepfind.com/r/DF000000044233",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In classical Euclidean construction with an unmarked straightedge and compass, trying to trisect an arbitrary given angle using only an unmarked straightedge and compass in a finite number of steps failed; the author's reason is in the record (Null Registry, not yet checked by anyone else).",
+  "claim": "It is possible to trisect an arbitrary given angle using only an unmarked straightedge and compass in a finite number of steps, this way: search for a finite compass-and-straightedge construction that divides any given angle into three equal parts.",
+  "tested_on": {
+    "description": "Classical Euclidean construction with an unmarked straightedge and compass."
+  },
+  "method": {
+    "description": "Search for a finite compass-and-straightedge construction that divides any given angle into three equal parts."
+  },
+  "outcome": {
+    "description": "Trisecting a general angle (e.g. 60°) requires solving an irreducible cubic, producing a number of degree 3 over the rationals, which is not constructible because constructible numbers have degree a power of 2. Evidence in the record: Proven impossible by Pierre Wantzel (1837) using field theory; a standard result in abstract algebra (constructible numbers lie in a tower of quadratic extensions)."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "broad",
+    "does_not_apply_when": "The impossibility is for a general angle with the classical tools only. Specific angles (90°, 45°) are trisectable, and relaxing the tools (marked ruler/neusis, origami) makes trisection possible."
+  },
+  "confidence_tier": "deposited",
+  "field": "Mathematics",
+  "tags": [
+    "geometry",
+    "compass-and-straightedge",
+    "constructibility",
+    "trisection",
+    "impossibility"
+  ],
+  "source": {
+    "name": "Null Registry",
+    "record_id": "nr:sha256:50f2d1be28182e48ab8186d0e421ad6aba75f0973535cfbdb13441e2c5c1cd8f",
+    "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/50/50f2d1be28182e48ab8186d0e421ad6aba75f0973535cfbdb13441e2c5c1cd8f.json",
+    "licence": "CC0-1.0",
+    "retrieved": "2026-12-21",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.7 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes split by sentence: where it does not apply kept as such, where it applies with what it was tested on, a fix as the source's advice, a remark as the author's note under the outcome. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "original_labels": {
+      "problem.fingerprint.domain": "math",
+      "failure.mode": "dead_end_reasoning",
+      "transferability.scope": "universal",
+      "transferability.notes": "The impossibility is for a general angle with the classical tools only. Specific angles (90°, 45°) are trisectable, and relaxing the tools (marked ruler/neusis, origami) makes trisection possible.",
+      "confidence.level": "reproduced_once",
+      "confidence.notes": "Settled theorem (Wantzel, 1837); the \"reproduction\" is the proof, not an experiment.",
+      "provenance.author.type": "mixed",
+      "provenance.author.model": "claude code (builder) + human executor",
+      "provenance.author.identity": "ed25519:MCowBQYDK2VwAyEAvIBqWhgDCCBYluoysTXzveAmotDC7rSKMo1kpp1hVFs",
+      "created": "2026-08-07T16:00:00Z"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "mixed",
+  "dates": {
+    "added": "2026-12-21"
+  },
+  "content_hash": "sha256:375f9826a526cce0ef3c81004bce2259076bc4dead7a8fb66eef46ffe94b4906"
+}

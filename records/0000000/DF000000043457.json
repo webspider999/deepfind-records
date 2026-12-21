@@ -2,10 +2,10 @@
   "format_version": "0.1",
   "id": "DF000000043457",
   "url": "https://deepfind.com/r/DF000000043457",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "Trying to use the test set as the selection signal across many trials and quote its score as the final result: “Each decision made using the test set leaks information about it…” (one entry in the Null Registry, a public log of failed approaches, not yet checked by anyone else).",
+  "summary": "In any supervised model-selection workflow, trying to use the test set as the selection signal across many trials and quote its score as the final result failed; the author's reason is in the record (one entry in the Null Registry, a public log of failed approaches, not yet checked by anyone else).",
   "claim": "It is possible to tune hyperparameters and select models by repeatedly evaluating candidates on the same held-out test set, then report that test score as the final estimate of generalization (the approach that was tried).",
   "tested_on": {
     "description": "Any supervised model-selection workflow. Where it applies, in the author's words: \"Applies whenever the same data drives both selection and final evaluation.\""
@@ -20,9 +20,14 @@
   "counts_against_claim": "yes",
   "transferability": {
     "scope": "broad",
-    "does_not_apply_when": "A test set used exactly once, or nested CV, avoids it."
+    "does_not_apply_when": null
   },
   "confidence_tier": "deposited",
+  "advice": {
+    "recommended_alternative": "A test set used exactly once, or nested CV, avoids it.",
+    "by": "source",
+    "evidence_location": "transferability.notes"
+  },
   "field": "Computer Science",
   "tags": [
     "machine-learning",
@@ -36,8 +41,8 @@
     "record_id": "nr:sha256:ed603bcdd6f91041fe9a28de37c0e6aa1e423bdfaf53f2aa56ad67eb3b84cf79",
     "url": "https://github.com/therealcodyinman/nullregistry/blob/22f7eca9de4f590f4a1043dc768f029ffc59b075/registry/records/ed/ed603bcdd6f91041fe9a28de37c0e6aa1e423bdfaf53f2aa56ad67eb3b84cf79.json",
     "licence": "CC0-1.0",
-    "retrieved": "2026-12-20",
-    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.6 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes kept as where it does not apply, or, when they say where it applies, with what it was tested on. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
+    "retrieved": "2026-12-21",
+    "changes": "Rewritten into this format by the DeepFind Null Registry mapper 0.7 from the signed record file at commit 22f7eca9de4f (its content hash and Ed25519 signature were checked). Claim built by DeepFind from problem.statement and approach.summary; summary sentence written by DeepFind from the record's own fields. Outcome is failure.point and failure.evidence; method is approach.summary (the record has no approach.detail). transferability.scope renamed (universal to broad, environment_bound to setup_bound, data_bound to sample_bound); transferability.notes split by sentence: where it does not apply kept as such, where it applies with what it was tested on, a fix as the source's advice, a remark as the author's note under the outcome. The author's own confidence level is kept below and not used: DeepFind sets the tier from verification records.",
     "original_labels": {
       "problem.fingerprint.domain": "ml",
       "failure.mode": "incorrect_result",
@@ -58,7 +63,8 @@
   },
   "performed_by": "mixed",
   "dates": {
-    "added": "2026-12-20"
+    "added": "2026-12-20",
+    "updated": "2026-12-21"
   },
-  "content_hash": "sha256:fd730ed7f6349f9cb7da726dce8b2f67015814682ee468699fe4ef3dd0bae153"
+  "content_hash": "sha256:43d7ab169c3a5747df279b8ca8f27f4dbadc930af0fb2c45d80f3b6af2256570"
 }
