@@ -71,7 +71,9 @@ Every record issued so far was:
 The ledger (`ledger/issued.jsonl`), one line per issued ID and version, only ever added to (the check workflow fails a
 change that removes or edits a line), says, for every ID and version, which draft it came from, which run, which mapper, the
 result of each check above (the gate's `ok`, the scans, the gold set) and the label of the blind read, which DeepFind's
-own logs expand. `ledger/reserved.json` holds running numbers 1 and 2, the format's two worked examples' IDs, which are
+own logs expand. A withdrawal has its own line in `ledger/withdrawn.jsonl` (the ID, the version withdrawn, the date, the
+reason, which is the record's own `withdrawal_reason`, and who found the problem); a withdrawn record changes only its
+status and gains that reason, and keeps its file and page. `ledger/reserved.json` holds running numbers 1 and 2, the format's two worked examples' IDs, which are
 never issued: DeepFind's records of those two studies take ordinary numbers.
 
 ## Layout
@@ -81,6 +83,7 @@ never issued: DeepFind's records of those two studies take ordinary numbers.
 - `versions/<number // 1000, as 7 digits>/<ID>/v<N>.json`: every earlier version of a corrected record, as it was issued,
   never edited
 - `ledger/issued.jsonl`: one line per issued ID and version, never edited
+- `ledger/withdrawn.jsonl`: one line per withdrawn record, never edited
 - `ledger/reserved.json`: the two numbers never issued (the format's worked examples' IDs)
 - `ledger/runs.json`: each mapper run that issued records: what it read and made, written from the run's own files by the
   step that issues IDs, and how the issued records were chosen (`selection`). For the first run: 51,970 trials read,

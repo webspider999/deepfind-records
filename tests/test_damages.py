@@ -329,3 +329,62 @@ def test_the_workflow_runs_every_guard_and_the_snapshot_keeps_its_caveats(tmp_pa
     notes = (out / "notes.md").read_text()
     for words in ("not a rate", "known problem", "not every failed attempt there is", "How the issued ones were chosen"):
         assert words in notes, words
+
+
+# 21 Dec 2026: the store's first withdrawal (DF000000043263) had no ledger line; GitHub's check_history refused the push
+# to main, which no local check had run against the remote main
+REASON = "Withdrawn for a made-up reason in a test, long enough to be a reason and never pushed anywhere at all."
+
+
+def withdraw(d, line=True, reason=REASON, also=None):
+    p = rec_path(d)
+    r = json.loads(p.read_text())
+    r["status"], r["withdrawal_reason"] = "withdrawn", reason
+    if also:
+        also(r)
+    p.write_text(json.dumps(r, indent=2, ensure_ascii=False) + "\n")
+    reg = d / "registry" / "clinicaltrials-gov.json"   # a withdrawn trial keeps no entry there (check_store's rule)
+    g = json.loads(reg.read_text())
+    if g["records"].pop(RID, None) is not None:
+        reg.write_text(json.dumps(g, indent=1, ensure_ascii=False) + "\n")
+    if line:
+        w = d / "ledger" / "withdrawn.jsonl"
+        w.write_text(w.read_text() + json.dumps({"id": RID, "version": r["version"], "event": "withdrawn",
+                                                  "date": "2026-12-21", "reason": REASON,
+                                                  "found_by": "a test"}) + "\n")
+
+
+def test_a_withdrawal_with_its_ledger_line_passes(store):
+    d, before = store
+    withdraw(d)
+    commit(d, "withdraw")
+    assert checks(d, before)[:2] == (0, 0), checks(d, before)[2][-1500:]
+
+
+WITHDRAWAL_DAMAGES = [
+    ("W1", "withdrawn with no ledger line", lambda d: withdraw(d, line=False), "no line in ledger/withdrawn.jsonl"),
+    ("W2", "the ledger's reason is not the record's", lambda d: withdraw(d, reason=REASON + " Changed."),
+     "its version or reason is not"),
+    ("W3", "withdrawn and its claim edited too", lambda d: withdraw(d, also=lambda r: r.update(claim=r["claim"] + " x")),
+     "changed beyond its status and the reason"),
+    ("W4", "a published withdrawal line removed", lambda d: (d / "ledger" / "withdrawn.jsonl").write_text(""),
+     "ledger/withdrawn.jsonl: a line already published was changed or removed"),
+]
+
+
+@pytest.mark.parametrize("name,what,damage,expect", WITHDRAWAL_DAMAGES, ids=[x[0] for x in WITHDRAWAL_DAMAGES])
+def test_a_damage_to_a_withdrawal_fails_the_checks(store, name, what, damage, expect):
+    d, before = store
+    damage(d)
+    commit(d, name)
+    rc_store, rc_history, out = checks(d, before)
+    assert (rc_store or rc_history) and expect in out, (name, out[-1500:])
+
+
+def test_what_is_committed_passes_check_history_against_the_remote_main():
+    # run before every push: the workflow compares a push with the remote main it lands on, which no other test did
+    main = sh(ROOT, "git", "rev-parse", "--verify", "-q", "origin/main").stdout.strip()
+    if not main:
+        pytest.skip("no origin/main in this checkout")
+    out = sh(ROOT, sys.executable, "-I", "tools/check_history.py", "--before", main)
+    assert out.returncode == 0, out.stdout[-1500:]

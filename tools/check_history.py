@@ -13,6 +13,8 @@ Against <commit> (the push's `before`, or a pull request's base):
 4. An issued record's file changes only with a new ledger line for its ID in the same push (a new version), and is
    never removed or moved; the version it replaces is kept, byte for byte, under versions/ (round 5, 6 Dec 2026).
 5. A kept earlier version (versions/...) never changes and is never removed.
+6. ledger/withdrawn.jsonl only grows. A record withdrawn in the push (a new line there) may change only its status, to
+   withdrawn, and gain its withdrawal_reason (21 Dec 2026: the first withdrawal had no ledger line).
 Prints what changed, never record text. A <commit> that is not in the history (a new branch, a force push) fails: the
 store's main allows neither.
 """
@@ -38,6 +40,10 @@ def compare(old, new):
     if nl[:len(ol)] != ol:
         errs.append("ledger/issued.jsonl: a line already published was changed or removed")
     added = {json.loads(x)["id"] for x in nl[len(ol):] if x.strip()}
+    ow, nw = (old.get("ledger/withdrawn.jsonl") or "").splitlines(), (new.get("ledger/withdrawn.jsonl") or "").splitlines()
+    if nw[:len(ow)] != ow:
+        errs.append("ledger/withdrawn.jsonl: a line already published was changed or removed")
+    withdrawn_now = {json.loads(x)["id"] for x in nw[len(ow):] if x.strip()}
     if old["ledger/reserved.json"]:
         o = {r["number"]: r for r in json.loads(old["ledger/reserved.json"])["reserved"]}
         n = {r["number"]: r for r in json.loads(new["ledger/reserved.json"] or '{"reserved": []}')["reserved"]}
@@ -84,6 +90,12 @@ def compare(old, new):
         rid = path.rsplit("/", 1)[-1][:-5]
         if path not in new["records"]:
             errs.append(f"{path}: an issued record's file was removed or moved")
+        elif new["records"][path] != text and rid not in added and rid in withdrawn_now:
+            a, b = json.loads(text), json.loads(new["records"][path])
+            if b.get("status") != "withdrawn" or "withdrawal_reason" not in b or \
+                    {k: v for k, v in a.items() if k not in ("status", "withdrawal_reason")} != \
+                    {k: v for k, v in b.items() if k not in ("status", "withdrawal_reason")}:
+                errs.append(f"{path}: withdrawn, but changed beyond its status and the reason")
         elif new["records"][path] != text and rid not in added:
             errs.append(f"{path}: an issued record changed with no new ledger line for it")
         elif new["records"][path] != text:
@@ -100,7 +112,7 @@ def compare(old, new):
 
 def snapshot(commit):
     files = {p: at(commit, p) for p in ("ledger/issued.jsonl", "ledger/reserved.json", "ledger/runs.json",
-                                        "known-problems.json")}
+                                        "ledger/withdrawn.jsonl", "known-problems.json")}
     ls = git("ls-tree", "-r", "--name-only", commit, "records").stdout.split()
     files["records"] = {p: at(commit, p) for p in ls if p.endswith(".json")}
     lv = git("ls-tree", "-r", "--name-only", commit, "versions").stdout.split()

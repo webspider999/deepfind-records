@@ -78,6 +78,37 @@ def changed_fields(a: dict, b: dict) -> list:
     return sorted(k for k in (set(a) | set(b)) - UNCOMPARED if a.get(k) != b.get(k))
 
 
+def check_withdrawals(files: dict) -> list:
+    """ledger/withdrawn.jsonl: one line for each withdrawn record, its reason the record's own (21 Dec 2026: the store's
+    first withdrawal, DF000000043263, had no ledger line, and check_history rightly refused the push)"""
+    errors, seen = [], {}
+    path = os.path.join(ROOT, "ledger", "withdrawn.jsonl")
+    lines = [json.loads(l) for l in open(path, encoding="utf-8") if l.strip()] if os.path.exists(path) else []
+    for i, w in enumerate(lines, 1):
+        where = f"ledger/withdrawn.jsonl line {i}"
+        if set(w) != {"id", "version", "event", "date", "reason", "found_by"} or w.get("event") != "withdrawn":
+            errors.append(f"{where}: not the fields a withdrawal line holds")
+            continue
+        if w["id"] in seen:
+            errors.append(f"{where}: {w['id']} withdrawn twice")
+        seen[w["id"]] = w
+        if w["id"] not in files:
+            errors.append(f"{where}: {w['id']} has no record file")
+            continue
+        rec = json.load(open(files[w["id"]], encoding="utf-8"))
+        if rec.get("status") != "withdrawn":
+            errors.append(f"{where}: {w['id']} is not withdrawn")
+        if rec.get("version") != w["version"] or rec.get("withdrawal_reason") != w["reason"]:
+            errors.append(f"{where}: its version or reason is not {w['id']}'s own")
+        if not FIRST_ISSUE <= str(w["date"]) <= TODAY.isoformat() or len(w["reason"]) < 40 or not w["found_by"]:
+            errors.append(f"{where}: its date, reason or finder is missing or out of range")
+    for df_id, p in files.items():
+        rec = json.load(open(p, encoding="utf-8"))
+        if rec.get("status") == "withdrawn" and df_id not in seen:
+            errors.append(f"{df_id}: withdrawn, with no line in ledger/withdrawn.jsonl")
+    return errors
+
+
 def check_versions(by_id: dict, files: dict, nrr) -> list:
     errors, kept = [], {}
     vroot = os.path.join(ROOT, "versions")
@@ -229,6 +260,7 @@ def main():
         if df_id not in files:
             errors.append(f"{df_id}: in the ledger, no record file")
     errors += check_versions(by_id, files, nrr)
+    errors += check_withdrawals(files)
 
     runs_doc = json.load(open(os.path.join(ROOT, "ledger", "runs.json"), encoding="utf-8"))
     runs = {r["run"]: r for r in runs_doc["runs"]}
