@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000046658",
+  "url": "https://deepfind.com/r/DF000000046658",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "An open-label phase 3 extension of azeliragon 5 mg daily in mild Alzheimer's disease, with no comparison group, was stopped \"due to a lack of efficacy at the 5 mg azeliragon dose\"; its own primary outcome was side effects (297 enrolled, registry entry).",
+  "claim": "Azeliragon 5 mg once daily for up to 2 years slows decline in people with mild Alzheimer's disease.",
+  "tested_on": {
+    "description": "People with mild Alzheimer's disease who had completed the phase 3 azeliragon trial STEADFAST.",
+    "sample_size": 297,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 open-label extension, one group, no placebo: azeliragon (TTP488) 5 mg by mouth once daily for up to 2 years.",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Not due to safety but due to a lack of efficacy at the 5 mg azeliragon dose.\" With no comparison group, this extension could not show whether the drug works. Its primary outcome was the number of people with at least one side effect that began on treatment: azeliragon 193 (n=297). The placebo-controlled trial NCT02080364 was stopped with the same reason."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Another Study"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The claim was not tested here: there was no comparison group. See NCT02080364 for the placebo-controlled trial."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "Azeliragon"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "Azeliragon",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02916056"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02916056",
+    "url": "https://clinicaltrials.gov/study/NCT02916056",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Not due to safety but due to a lack of efficacy at the 5 mg azeliragon dose.",
+      "briefTitle": "2-Year Extension Study of Azeliragon in Subjects With Alzheimer's Disease (STEADFAST Extension)",
+      "officialTitle": "Open Label Extension Study for Continued Safety and Efficacy Evaluation of Azeliragon in Patients With Mild Alzheimer's Disease",
+      "briefSummary": "This is an open-label extension study in patients with mild Alzheimer's disease who have completed participation in the azeliragon Phase 3 (STEADFAST) trial. Patients will receive azeliragon 5 mg/day for up to 2 years.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 297,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-06-01"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2018-06-01"
+  },
+  "content_hash": "sha256:0c5f270bbb248832963adf6294848046bb33927e2372663c71b811879d3f9d6e",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT02916056: protocol section and posted results",
+    "evidence_quote": "Not due to safety but due to a lack of efficacy at the 5 mg azeliragon dose."
+  }
+}

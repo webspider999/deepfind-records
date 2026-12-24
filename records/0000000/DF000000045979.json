@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000045979",
+  "url": "https://deepfind.com/r/DF000000045979",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A blinded phase 3 extension of pioglitazone 0.8 mg daily in mild cognitive impairment due to Alzheimer's disease was stopped with 40 people and no efficacy data collected; reason given: \"Lack of efficacy of the drug; no safety concern\" (registry entry).",
+  "claim": "Pioglitazone 0.8 mg once daily for 24 months slows cognitive decline more than placebo in people with mild cognitive impairment due to Alzheimer's disease.",
+  "tested_on": {
+    "description": "High-risk people who had completed the earlier trial NCT01931566 with a diagnosis of mild cognitive impairment due to Alzheimer's disease.",
+    "sample_size": 40,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 blinded extension, quadruple-blind, not randomised: pioglitazone 0.8 mg or placebo by mouth once daily for at least 2 years.",
+    "design": "non-randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Lack of efficacy of the drug; no safety concern\". This extension measured no efficacy: its posted primary outcome (a cognitive composite at month 24) has 0 people analysed, because \"data was not collected for this outcome measure\". The \"lack of efficacy\" was not shown here; the earlier trial it follows, NCT01931566, was stopped with the same reason."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Another Study"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The claim was not tested here: no efficacy data were collected. The earlier trial NCT01931566 tested the drug for prevention in cognitively normal people, not in people with mild cognitive impairment."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Mild Cognitive Impairment Due to Alzheimer's Disease",
+    "Pioglitazone"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Pioglitazone",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02284906"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02284906",
+    "url": "https://clinicaltrials.gov/study/NCT02284906",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy of the drug; no safety concern",
+      "briefTitle": "AD-4833/TOMM40_303 Extension Study of the Safety and Efficacy of Pioglitazone to Slow Cognitive Decline in Participants With Mild Cognitive Impairment Due to Alzheimer Disease",
+      "officialTitle": "A Blinded Long-term Extension Study to Evaluate the Safety and Efficacy of Pioglitazone (AD-4833 Sustained Release 0.8 mg Daily) to Slow the Progression of Cognitive Decline in Subjects Who Have Completed the AD-4833/TOMM40_301 Study With Diagnosis of Mild Cognitive Impairment Due to Alzheimer Disease",
+      "briefSummary": "The purpose of this study is to evaluate the effect of pioglitazone at 24 months compared with placebo on cognitive decline in high-risk participants who have completed the AD-4833/TOMM40_301 study [NCT01931566] with an adjudicated diagnosis of mild cognitive impairment (MCI) due to Alzheimer's Disease (AD).",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2019-07-02"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2018-05-08"
+  },
+  "content_hash": "sha256:e1638054c45274e120c53e6f9405adc89aab21f6b007a8298d0c616a0413a41f",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT02284906: protocol section and posted results",
+    "evidence_quote": "Lack of efficacy of the drug; no safety concern"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000046270",
+  "url": "https://deepfind.com/r/DF000000046270",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In a phase 3 trial, crenezumab infusions every 4 weeks were tested against placebo on the CDR-SB scale in prodromal to mild Alzheimer's disease; it was stopped after an interim analysis found success \"unlikely\" (813 enrolled, registry entry).",
+  "claim": "Intravenous crenezumab every 4 weeks for 100 weeks slows decline on the CDR-SB scale more than placebo in people with prodromal to mild Alzheimer's disease.",
+  "tested_on": {
+    "description": "People with prodromal to mild Alzheimer's disease.",
+    "sample_size": 813,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3, randomised, double-blind, parallel groups: crenezumab 60 mg/kg or placebo by intravenous infusion every 4 weeks for 100 weeks.",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"This study was discontinued due to an interim analysis in this study, which indicated that Crenezumab was unlikely to meet its primary endpoint.\" Posted primary result, change in CDR-SB at week 105 (least-squares mean; 0 to 18): crenezumab 3.59 (n=86), placebo 3.42 (n=88). Higher CDR-SB scores are worse. The posted difference (placebo minus crenezumab) is -0.17, with a 95% confidence interval from -0.86 to 0.53, which includes no difference. Because of the early stop, far fewer people were analysed at week 105 than were treated."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only at 60 mg/kg every 4 weeks, in prodromal to mild Alzheimer's disease."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "Crenezumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "Crenezumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02670083"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02670083",
+    "url": "https://clinicaltrials.gov/study/NCT02670083",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "This study was discontinued due to an interim analysis in this study, which indicated that Crenezumab was unlikely to meet its primary endpoint.",
+      "briefTitle": "A Study Evaluating the Efficacy and Safety of Crenezumab Versus Placebo in Participants With Prodromal to Mild Alzheimer's Disease (AD).",
+      "officialTitle": "A Phase III, Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Efficacy And Safety Study of Crenezumab in Patients With Prodromal to Mild Alzheimer's Disease.",
+      "briefSummary": "This randomized, double-blind, placebo-controlled, parallel group study will evaluate the efficacy and safety of crenezumab versus placebo in participants with prodromal to mild AD. Participants will be randomized 1:1 to receive either intravenous (IV) infusion of crenezumab or placebo every 4 weeks (Q4W) for 100 weeks. The final efficacy and safety assessment will be performed 52 weeks after the last crenezumab dose. Participants will then have the option to enter the Open Label Extension (OLE) study if eligible. Participants who do not enter the OLE study will have additional follow-up visits at 16 and 52 weeks after the last dose, primarily for safety and also for limited efficacy assessments.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 813,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2020-07-16"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2019-05-31"
+  },
+  "content_hash": "sha256:75eadd73ea5d61275d7bafb83a3bd3aade5f6f8aea323386ef770ef598b751fd",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT02670083: protocol section and posted results",
+    "evidence_quote": "This study was discontinued due to an interim analysis in this study, which indicated that Crenezumab was unlikely to meet its primary endpoint."
+  }
+}

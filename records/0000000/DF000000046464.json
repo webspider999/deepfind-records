@@ -1,0 +1,130 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000046464",
+  "url": "https://deepfind.com/r/DF000000046464",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In a phase 3 trial, lanabecestat 20 or 50 mg daily was tested against placebo on cognition (ADAS-Cog13) over 78 weeks in mild Alzheimer's disease dementia; it was stopped for futility (1,722 enrolled, registry entry).",
+  "claim": "Lanabecestat 20 mg or 50 mg once daily slows cognitive decline (ADAS-Cog13 at week 78) more than placebo in people with mild Alzheimer's disease dementia.",
+  "tested_on": {
+    "description": "People with mild Alzheimer's disease dementia.",
+    "sample_size": 1722,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3, randomised, triple-blind, delayed start: lanabecestat (LY3314814, AZD3293) 20 mg, 50 mg or placebo by mouth once daily; after 78 weeks the placebo groups were to switch to lanabecestat, until week 156.",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"An independent assessment concluded the trial was not likely to meet the primary endpoint upon completion and therefore, trial stopped for futility.\" Posted primary result, change in ADAS-Cog13 at week 78 (least-squares mean; 0 to 85): 20 mg 8.93 (n=471), 50 mg 6.20 (n=464), placebo 6.42 (n=460); p=0.129 for 20 mg and p=0.903 for 50 mg against placebo. Higher ADAS-Cog scores are worse."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only at 20 and 50 mg once daily, in mild Alzheimer's disease dementia."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "Lanabecestat"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia",
+      "id": "MeSH:D003704"
+    },
+    {
+      "type": "condition",
+      "name": "Brain Diseases",
+      "id": "MeSH:D001927"
+    },
+    {
+      "type": "condition",
+      "name": "Neurodegenerative Diseases",
+      "id": "MeSH:D019636"
+    },
+    {
+      "type": "condition",
+      "name": "Central Nervous System Diseases",
+      "id": "MeSH:D002493"
+    },
+    {
+      "type": "condition",
+      "name": "Nervous System Diseases",
+      "id": "MeSH:D009422"
+    },
+    {
+      "type": "condition",
+      "name": "Mental Disorders",
+      "id": "MeSH:D001523"
+    },
+    {
+      "type": "condition",
+      "name": "Tauopathies",
+      "id": "MeSH:D024801"
+    },
+    {
+      "type": "drug",
+      "name": "Lanabecestat",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02783573"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02783573",
+    "url": "https://clinicaltrials.gov/study/NCT02783573",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "An independent assessment concluded the trial was not likely to meet the primary endpoint upon completion and therefore, trial stopped for futility.",
+      "briefTitle": "A Study of Lanabecestat (LY3314814) in Participants With Mild Alzheimer's Disease Dementia",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled and Delayed-Start Study of LY3314814 in Mild Alzheimer's Disease Dementia",
+      "briefSummary": "The main purpose of this study is to evaluate the efficacy of the study drug known as lanabecestat in participants with mild Alzheimer's disease (AD) dementia.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 1722,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2019-12-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2018-09-28"
+  },
+  "content_hash": "sha256:3158df6e524df8bd2c081bcc01d1e1abcac34603a67afa6c11cf794fb5a99333",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT02783573: protocol section and posted results",
+    "evidence_quote": "An independent assessment concluded the trial was not likely to meet the primary endpoint upon completion and therefore, trial stopped for futility."
+  }
+}

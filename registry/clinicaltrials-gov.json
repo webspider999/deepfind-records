@@ -13254,6 +13254,809 @@
      ]
     }
    ]
+  },
+  "DF000000045106": {
+   "nct": "NCT00602680",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000077265",
+     "term": "Donepezil"
+    }
+   ],
+   "arms": [
+    {
+     "label": "1",
+     "type": "experimental",
+     "interventions": [
+      "SSR180711C"
+     ]
+    },
+    {
+     "label": "2",
+     "type": "experimental",
+     "interventions": [
+      "SSR180711C"
+     ]
+    },
+    {
+     "label": "3",
+     "type": "experimental",
+     "interventions": [
+      "SSR180711C"
+     ]
+    },
+    {
+     "label": "4",
+     "type": "placebo comparator",
+     "interventions": [
+      "placebo"
+     ]
+    },
+    {
+     "label": "5",
+     "type": "active comparator",
+     "interventions": [
+      "donepezil"
+     ]
+    }
+   ]
+  },
+  "DF000000045203": {
+   "nct": "NCT00605046",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Asses [123I] AV151 and SPECT imaging",
+     "type": "experimental",
+     "interventions": [
+      "SPECT scan"
+     ]
+    }
+   ]
+  },
+  "DF000000045397": {
+   "nct": "NCT01117948",
+   "interventions": [
+    {
+     "intervention": "Lornoxicam",
+     "other_names": [
+      "Telos",
+      "Xefo"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C059451",
+     "term": "lornoxicam"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Lornoxicam",
+     "type": "experimental",
+     "interventions": [
+      "Lornoxicam"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000045494": {
+   "nct": "NCT01712074",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000633777",
+     "term": "SAM-760"
+    }
+   ],
+   "arms": [
+    {
+     "label": "30 mg QD of PF-05212377",
+     "type": "experimental",
+     "interventions": [
+      "PF-05212377 (SAM-760)"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000045591": {
+   "nct": "NCT01852110",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "MK-7622 High Dose - 45 mg (Stage 1)",
+     "type": "experimental",
+     "interventions": [
+      "MK-7622",
+      "AChEI"
+     ]
+    },
+    {
+     "label": "Placebo (Stage 1)",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo",
+      "AChEI"
+     ]
+    },
+    {
+     "label": "MK-7622 Low Dose - 5 mg (Stage 2)",
+     "type": "experimental",
+     "interventions": [
+      "MK-7622",
+      "AChEI"
+     ]
+    },
+    {
+     "label": "MK-7622 Mid Dose - 15 mg (Stage 2)",
+     "type": "experimental",
+     "interventions": [
+      "MK-7622",
+      "AChEI"
+     ]
+    },
+    {
+     "label": "MK-7622 High Dose - 45 mg (Stage 2)",
+     "type": "experimental",
+     "interventions": [
+      "MK-7622",
+      "AChEI"
+     ]
+    },
+    {
+     "label": "Placebo (Stage 2)",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo",
+      "AChEI"
+     ]
+    }
+   ]
+  },
+  "DF000000045688": {
+   "nct": "NCT01931566",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000077205",
+     "term": "Pioglitazone"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Low Risk Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Pioglitazone placebo"
+     ]
+    },
+    {
+     "label": "High Risk Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Pioglitazone placebo"
+     ]
+    },
+    {
+     "label": "High Risk Pioglitazone",
+     "type": "experimental",
+     "interventions": [
+      "Pioglitazone"
+     ]
+    }
+   ]
+  },
+  "DF000000045785": {
+   "nct": "NCT02080364",
+   "interventions": [
+    {
+     "intervention": "Azeliragon",
+     "other_names": [
+      "TTP488"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000655744",
+     "term": "azeliragon"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Azeliragon 5mg",
+     "type": "experimental",
+     "interventions": [
+      "Azeliragon"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000045882": {
+   "nct": "NCT02245737",
+   "interventions": [
+    {
+     "intervention": "Lanabecestat",
+     "other_names": [
+      "AZD3293",
+      "LY3314814"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000608388",
+     "term": "lanabecestat"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Lanabecestat 20 milligrams (mg)",
+     "type": "experimental",
+     "interventions": [
+      "Lanabecestat"
+     ]
+    },
+    {
+     "label": "Lanabecestat 50 mg",
+     "type": "experimental",
+     "interventions": [
+      "Lanabecestat"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000045979": {
+   "nct": "NCT02284906",
+   "interventions": [
+    {
+     "intervention": "Pioglitazone",
+     "other_names": [
+      "AD-4833"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000077205",
+     "term": "Pioglitazone"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Pioglitazone 0.8 mg",
+     "type": "experimental",
+     "interventions": [
+      "Pioglitazone"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000046076": {
+   "nct": "NCT02477800",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000600266",
+     "term": "aducanumab"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Low Dose",
+     "type": "experimental",
+     "interventions": [
+      "Aducanumab (BIIB037)",
+      "Placebo"
+     ]
+    },
+    {
+     "label": "High Dose",
+     "type": "experimental",
+     "interventions": [
+      "Aducanumab (BIIB037)",
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000046173": {
+   "nct": "NCT02484547",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000600266",
+     "term": "aducanumab"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Low Dose",
+     "type": "experimental",
+     "interventions": [
+      "Aducanumab (BIIB037)",
+      "Placebo"
+     ]
+    },
+    {
+     "label": "High Dose",
+     "type": "experimental",
+     "interventions": [
+      "Aducanumab (BIIB037)",
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000046270": {
+   "nct": "NCT02670083",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C573372",
+     "term": "crenezumab"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Crenezumab",
+     "type": "experimental",
+     "interventions": [
+      "Crenezumab"
+     ]
+    }
+   ]
+  },
+  "DF000000046367": {
+   "nct": "NCT02760602",
+   "interventions": [
+    {
+     "intervention": "Solanezumab",
+     "other_names": [
+      "LY2062430"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C550616",
+     "term": "solanezumab"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Solanezumab",
+     "type": "experimental",
+     "interventions": [
+      "Solanezumab"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "experimental",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000046464": {
+   "nct": "NCT02783573",
+   "interventions": [
+    {
+     "intervention": "Lanabecestat",
+     "other_names": [
+      "AZD3293",
+      "LY3314814"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000608388",
+     "term": "lanabecestat"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Lanabecestat 20 milligrams (mg)",
+     "type": "experimental",
+     "interventions": [
+      "Lanabecestat"
+     ]
+    },
+    {
+     "label": "Lanabecestat 50 mg",
+     "type": "experimental",
+     "interventions": [
+      "Lanabecestat"
+     ]
+    },
+    {
+     "label": "Placebo/ Lanabecestat 20 mg",
+     "type": "experimental",
+     "interventions": [
+      "Lanabecestat",
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Placebo/ Lanabecestat 50 mg",
+     "type": "experimental",
+     "interventions": [
+      "Lanabecestat",
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000046561": {
+   "nct": "NCT02791191",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000719000",
+     "term": "LY3202626"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Dose 1 LY3202626",
+     "type": "experimental",
+     "interventions": [
+      "LY3202626"
+     ]
+    },
+    {
+     "label": "Dose 2 LY3202626",
+     "type": "experimental",
+     "interventions": [
+      "LY3202626"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "experimental",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000046658": {
+   "nct": "NCT02916056",
+   "interventions": [
+    {
+     "intervention": "Azeliragon 5mg",
+     "other_names": [
+      "TTP488"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000655744",
+     "term": "azeliragon"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Azeliragon 5 mg",
+     "type": "experimental",
+     "interventions": [
+      "Azeliragon 5mg"
+     ]
+    }
+   ]
+  },
+  "DF000000046755": {
+   "nct": "NCT02956486",
+   "interventions": [
+    {
+     "intervention": "Elenbecestat",
+     "other_names": [
+      "E2609"
+     ]
+    }
+   ],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Core Study: Elenbecestat 50 mg",
+     "type": "experimental",
+     "interventions": [
+      "Elenbecestat"
+     ]
+    },
+    {
+     "label": "Core Study: Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Open-label Extension Phase: Elenbecestat 50 mg",
+     "type": "experimental",
+     "interventions": [
+      "Elenbecestat"
+     ]
+    }
+   ]
+  },
+  "DF000000046852": {
+   "nct": "NCT03131453",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000628578",
+     "term": "Umibecestat"
+    }
+   ],
+   "arms": [
+    {
+     "label": "CNP520 50 mg",
+     "type": "experimental",
+     "interventions": [
+      "CNP520 50mg"
+     ]
+    },
+    {
+     "label": "CNP520 15 mg",
+     "type": "experimental",
+     "interventions": [
+      "CNP520 15mg"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Matching placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000046949": {
+   "nct": "NCT03289143",
+   "interventions": [
+    {
+     "intervention": "Semorinemab",
+     "other_names": [
+      "MTAU9937A",
+      "RG6100",
+      "RO7105705"
+     ]
+    },
+    {
+     "intervention": "[18F]GTP1",
+     "other_names": [
+      "RO6880276"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000710691",
+     "term": "(18F)GTP1"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Dose 1 Semorinemab",
+     "type": "experimental",
+     "interventions": [
+      "Semorinemab",
+      "[18F]GTP1"
+     ]
+    },
+    {
+     "label": "Dose 2 Semorinemab",
+     "type": "experimental",
+     "interventions": [
+      "Semorinemab",
+      "[18F]GTP1"
+     ]
+    },
+    {
+     "label": "Dose 3 Semorinemab",
+     "type": "experimental",
+     "interventions": [
+      "Semorinemab",
+      "[18F]GTP1"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo",
+      "[18F]GTP1"
+     ]
+    }
+   ]
+  },
+  "DF000000047046": {
+   "nct": "NCT03352557",
+   "interventions": [
+    {
+     "intervention": "BIIB092",
+     "other_names": [
+      "Formally known as BMS 986168"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000707052",
+     "term": "gosuranemab"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Low-dose BIIB092",
+     "type": "experimental",
+     "interventions": [
+      "BIIB092"
+     ]
+    },
+    {
+     "label": "Medium-dose BIIB092",
+     "type": "experimental",
+     "interventions": [
+      "BIIB092"
+     ]
+    },
+    {
+     "label": "High-dose BIIB092",
+     "type": "experimental",
+     "interventions": [
+      "BIIB092"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000047143": {
+   "nct": "NCT04619420",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "JNJ-63733657 Low-dose",
+     "type": "experimental",
+     "interventions": [
+      "JNJ-63733657"
+     ]
+    },
+    {
+     "label": "JNJ-63733657 High-dose",
+     "type": "experimental",
+     "interventions": [
+      "JNJ-63733657"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000047240": {
+   "nct": "NCT05267535",
+   "interventions": [
+    {
+     "intervention": "Piromelatine 20 mg",
+     "other_names": [
+      "Neu-P11"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C581609",
+     "term": "N-(2-(5-methoxy-indol-3-yl)-ethyl)-4-oxo-4H-pyran-2-carboxamide"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Piromelatine 20 mg",
+     "type": "experimental",
+     "interventions": [
+      "Piromelatine 20 mg"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000047337": {
+   "nct": "NCT06079190",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "GSK4527226 Dose 1",
+     "type": "experimental",
+     "interventions": [
+      "GSK4527226"
+     ]
+    },
+    {
+     "label": "GSK4527226 Dose 2",
+     "type": "experimental",
+     "interventions": [
+      "GSK4527226"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
   }
  }
 }

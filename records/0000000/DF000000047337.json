@@ -1,0 +1,120 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000047337",
+  "url": "https://deepfind.com/r/DF000000047337",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial of GSK4527226 (AL101), given by infusion at two doses against placebo in early Alzheimer's disease, was stopped for futility at a planned interim analysis; its efficacy outcome compares dose 1 with placebo (367 enrolled, registry entry).",
+  "claim": "Intravenous GSK4527226 (AL101) at dose 1 slows decline on the CDR-SB scale more than placebo in people with early Alzheimer's disease.",
+  "tested_on": {
+    "description": "People with early Alzheimer's disease, including mild cognitive impairment and mild dementia due to Alzheimer's disease.",
+    "sample_size": 367,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups, 3 arms: GSK4527226 (AL101) at two doses or placebo, by intravenous infusion; the primary outcome is CDR-SB for dose 1 against placebo across weeks 52, 64 and 76. The entry does not say how large either dose is.",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"The study was terminated early due to meeting pre-specified efficacy futility criteria at planned interim analysis.\" No results are posted."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The efficacy outcomes in the entry are for dose 1 only, so this does not show that dose 2 failed. The entry does not say how large either dose is."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "GSK4527226"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia",
+      "id": "MeSH:D003704"
+    },
+    {
+      "type": "condition",
+      "name": "Brain Diseases",
+      "id": "MeSH:D001927"
+    },
+    {
+      "type": "condition",
+      "name": "Central Nervous System Diseases",
+      "id": "MeSH:D002493"
+    },
+    {
+      "type": "condition",
+      "name": "Nervous System Diseases",
+      "id": "MeSH:D009422"
+    },
+    {
+      "type": "condition",
+      "name": "Mental Disorders",
+      "id": "MeSH:D001523"
+    },
+    {
+      "type": "drug",
+      "name": "GSK4527226",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT06079190"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT06079190",
+    "url": "https://clinicaltrials.gov/study/NCT06079190",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was terminated early due to meeting pre-specified efficacy futility criteria at planned interim analysis.",
+      "briefTitle": "Efficacy and Safety of GSK4527226 [AL101] in Participants With Early Alzheimer's Disease",
+      "officialTitle": "A Phase 2, Parallel Group, Randomized, Double- Blind, Placebo-Controlled, 3-Arm, Multicenter Treatment Study to Evaluate the Efficacy and Safety of GSK4527226 [AL101] Intravenous Infusion Compared With Placebo in Patients With Early Alzheimer's Disease",
+      "briefSummary": "The aim of this study is to assess the efficacy and safety of GSK4527226 in participants with early Alzheimer's Disease (AD) (including mild cognitive impairment [MCI] and mild dementia due to AD) of 2 dose levels of GSK4527226 compared to placebo.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 367,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-09-17"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2026-08-18"
+  },
+  "content_hash": "sha256:ead17700ccb1cff936a5beffa16363f22113ec9538ac40f0362143b91b1c0b9f",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT06079190: protocol section (no results posted)",
+    "evidence_quote": "The study was terminated early due to meeting pre-specified efficacy futility criteria at planned interim analysis."
+  }
+}

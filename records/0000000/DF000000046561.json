@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000046561",
+  "url": "https://deepfind.com/r/DF000000046561",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In a phase 2 trial, LY3202626 3 or 12 mg daily was tested on tau build-up seen on brain PET scans against placebo in mild Alzheimer's disease dementia; it was stopped for a \"Low likelihood\" of a significant effect (316 enrolled, registry entry).",
+  "claim": "LY3202626 3 mg or 12 mg once daily for 52 weeks slows the build-up of tau on brain PET scans (¹⁸F-AV-1451 SUVr) more than placebo in people with mild Alzheimer's disease dementia.",
+  "tested_on": {
+    "description": "People with mild Alzheimer's disease dementia.",
+    "sample_size": 316,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, triple-blind, parallel groups: LY3202626 3 mg, 12 mg or placebo by mouth once daily for 52 weeks. The primary outcome is a brain scan measure, not memory or function.",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Low likelihood of identifying a statistically significant treatment effect.\" Posted primary result, mean change in tau PET SUVr at 52 weeks: 3 mg 0.02 (n=15), 12 mg 0.03 (n=15), placebo 0.01 (n=11); p=0.418 for 3 mg and p=0.231 for 12 mg against placebo. Only a small part of the 316 enrolled had the scans needed for this result. Cognition at 52 weeks (ADAS-Cog13, a secondary outcome, higher is worse): 3 mg 3.05 (n=17), 12 mg 1.88 (n=19), placebo 2.97 (n=15); p=0.970 and p=0.586 against placebo."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result is about tau on brain scans in a small analysed group, at 3 and 12 mg once daily."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "LY3202626"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "LY3202626",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02791191"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02791191",
+    "url": "https://clinicaltrials.gov/study/NCT02791191",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Low likelihood of identifying a statistically significant treatment effect.",
+      "briefTitle": "A Study of LY3202626 on Disease Progression in Participants With Mild Alzheimer's Disease Dementia",
+      "officialTitle": "Effect of LY3202626 on Alzheimer's Disease Progression as Measured by Cerebral ¹⁸F-AV-1451 Tau-PET in Mild Alzheimer's Disease Dementia",
+      "briefSummary": "The main purpose of this study is to evaluate the safety and the effect on brain tau of the study drug LY3202626 in participants with mild Alzheimer's disease (AD) dementia.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 316,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-04-19"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2018-07-02"
+  },
+  "content_hash": "sha256:c00f6f5ea1e6b223dc7ca58e3434ee674b93f651d24d0e8c8833610b6f9f6550",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT02791191: protocol section and posted results",
+    "evidence_quote": "Low likelihood of identifying a statistically significant treatment effect."
+  }
+}

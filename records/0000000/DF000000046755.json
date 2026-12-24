@@ -1,0 +1,106 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000046755",
+  "url": "https://deepfind.com/r/DF000000046755",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In a phase 3 trial, elenbecestat 50 mg daily was tested against placebo on the CDR-SB scale in early Alzheimer's disease; it was stopped for \"no evidence of potential efficacy\" and side effects \"worse than placebo\" (registry entry).",
+  "claim": "Elenbecestat 50 mg once daily for 24 months slows decline on the CDR-SB scale more than placebo in people with early Alzheimer's disease.",
+  "tested_on": {
+    "description": "People with early Alzheimer's disease.",
+    "sample_size": 2212,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 (MissionAD1), randomised, quadruple-blind, parallel groups: elenbecestat (E2609) 50 mg or placebo by mouth once daily for 24 months, then an open-label extension.",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Due to an unfavorable risk-benefit ratio including no evidence of potential efficacy, and the adverse event profile of E2609 being worse than placebo.\" Posted primary result, change in CDR-SB up to month 24 (least-squares mean; 0 to 18): elenbecestat 1.99 (n=1,053), placebo 2.17 (n=1,078); p=0.385. Higher CDR-SB scores are worse. The entry says the data of this trial and its sister trial NCT03036280 would be pooled, so the enrolment and the results may cover both."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative",
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only at 50 mg once daily, in early Alzheimer's disease."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "Elenbecestat"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia",
+      "id": "MeSH:D003704"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction",
+      "id": "MeSH:D060825"
+    },
+    {
+      "type": "drug",
+      "name": "Elenbecestat",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02956486"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02956486",
+    "url": "https://clinicaltrials.gov/study/NCT02956486",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Due to an unfavorable risk-benefit ratio including no evidence of potential efficacy, and the adverse event profile of E2609 being worse than placebo.",
+      "briefTitle": "A 24-Month Study to Evaluate the Efficacy and Safety of Elenbecestat (E2609) in Participants With Early Alzheimer's Disease",
+      "officialTitle": "A Placebo-Controlled, Double-Blind, Parallel-Group, 24 Month Study With an Open-Label Extension Phase to Evaluate the Efficacy and Safety of Elenbecestat (E2609) in Subjects With Early Alzheimer's Disease",
+      "briefSummary": "The name of this trial is MissionAD1. This phase 3 study consists of a Core and Open Label Extension (OLE) Phase in participants with Early Alzheimer's Disease (EAD), and will be conducted to evaluate the efficacy and safety of E2609. The Core is a 24-month treatment, multicenter, double blind, placebo controlled parallel group study. The OLE is a 24-month treatment, one group study. The data for the studies E2609-G000-301 (NCT02956486, MissionAD1) and E2609-G000-302 (NCT03036280, MissionAD2) will be pooled.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 2212,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-02-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2020-01-15"
+  },
+  "content_hash": "sha256:8e144f16071b25d0d8ad971599dc44e1860afa85d4f9335f10ae27d9dd0c863a",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT02956486: protocol section and posted results",
+    "evidence_quote": "Due to an unfavorable risk-benefit ratio including no evidence of potential efficacy, and the adverse event profile of E2609 being worse than placebo."
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000046367",
+  "url": "https://deepfind.com/r/DF000000046367",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial of solanezumab in prodromal Alzheimer's disease was stopped after 26 people with no efficacy data analysed; the sponsor cited \"Insufficient scientific evidence\" that it would show a meaningful benefit (registry entry).",
+  "claim": "Intravenous solanezumab every 4 weeks for 2 years slows cognitive decline (ADAS-Cog14) more than placebo in people with prodromal Alzheimer's disease.",
+  "tested_on": {
+    "description": "People with prodromal Alzheimer's disease; 26 were enrolled.",
+    "sample_size": 26,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3, randomised, triple-blind, parallel groups: solanezumab (LY2062430) or placebo by intravenous infusion once every 4 weeks, planned for up to 2 years. The entry does not give the dose.",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Insufficient scientific evidence that solanezumab would likely demonstrate a meaningful benefit to participants with prodromal AD as defined by study protocol.\" The posted primary outcome has 0 people analysed (\"no data collected\"), so this trial did not test the claim. The entry does not say what evidence the decision rests on."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "No Context"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The claim was not tested here: the trial stopped after 26 people with no efficacy data analysed."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "Solanezumab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "Solanezumab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02760602"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02760602",
+    "url": "https://clinicaltrials.gov/study/NCT02760602",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Insufficient scientific evidence that solanezumab would likely demonstrate a meaningful benefit to participants with prodromal AD as defined by study protocol.",
+      "briefTitle": "A Study of Solanezumab (LY2062430) in Participants With Prodromal Alzheimer's Disease",
+      "officialTitle": "A 24-Month, Phase 3, Multicenter, Placebo-Controlled Study of Efficacy and Safety of Solanezumab Versus Placebo in Prodromal Alzheimer's Disease",
+      "briefSummary": "The main purpose of this study is to investigate the safety and efficacy of the study drug solanezumab in participants with prodromal Alzheimer's disease (AD).",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 26,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2019-10-10"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2017-05"
+  },
+  "content_hash": "sha256:c0f3c22dfde46f30641045dd4b2a0a13fdc13c9509649b909e64529c55f81bf8",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT02760602: protocol section and posted results",
+    "evidence_quote": "Insufficient scientific evidence that solanezumab would likely demonstrate a meaningful benefit to participants with prodromal AD as defined by study protocol."
+  }
+}

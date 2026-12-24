@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000045106",
+  "url": "https://deepfind.com/r/DF000000045106",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2 trial of SSR180711C for thinking and memory in mild Alzheimer's disease was stopped after enrolling 1 person, so the drug was not tested; the sponsor gave \"Insufficient expected benefit risk\" (registry entry).",
+  "claim": "SSR180711C given for 4 weeks improves cognitive performance in people with mild Alzheimer's disease.",
+  "tested_on": {
+    "description": "People with mild Alzheimer's disease; only 1 person was enrolled.",
+    "sample_size": 1,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: three doses of SSR180711C, placebo, or donepezil as an active comparator, each for 4 weeks. The entry does not give the doses.",
+    "design": "randomised trial",
+    "preregistered": null
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Insufficient expected benefit risk\". One person was enrolled and no results are posted, so this trial holds no evidence on whether the drug works. The reason is the sponsor's expectation; the entry does not say what evidence it rests on."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "No Context"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The claim was not tested: only 1 person was enrolled."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "SSR180711C"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "SSR180711C",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00602680"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00602680",
+    "url": "https://clinicaltrials.gov/study/NCT00602680",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Insufficient expected benefit risk",
+      "briefTitle": "Effect on Cognitive Performance and Safety/Tolerability of SSR180711C in Mild Alzheimer's Disease",
+      "officialTitle": "A Multicenter, Double-blind, Parallel-group, Placebo-controlled Study of the Effect on Cognitive Performance and Safety/Tolerability of SSR180711C for 4 Weeks, Using Donepezil as Calibrator, in Patients With Mild Alzheimer's Disease",
+      "briefSummary": "The primary objective of the study is to assess the effect of 3 doses of SSR180711C on cognitive performance in patients with mild Alzheimer's Disease (AD). Other objectives are to assess the safety/tolerability of SSR180711C in patients with mild AD.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 1,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2009-07-20"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2008-07"
+  },
+  "content_hash": "sha256:4c9016bcc3ec6e4884a31b9f0b3e55a5fc9e0348b3e1ae34fd128e85334f7e1e",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT00602680: protocol section (no results posted)",
+    "evidence_quote": "Insufficient expected benefit risk"
+  }
+}

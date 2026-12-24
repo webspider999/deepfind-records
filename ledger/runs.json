@@ -180,6 +180,40 @@
           "records": 16
         }
       ]
+    },
+    {
+      "run": "alz-written-2026-12-23",
+      "mapper": "written by claude-opus-5-6 for DeepFind, instructions alzheimers-registry-1",
+      "source": "ClinicalTrials.gov",
+      "trials_read": 26,
+      "records": 25,
+      "counts_against_claim": {
+        "yes": 19,
+        "unclear": 6,
+        "no": 0
+      },
+      "selection": [
+        {
+          "step": "records it wrote from them, one at a time; one trial was left out, because its posted results show more deaths on placebo than on the drug",
+          "records": 25
+        },
+        {
+          "step": "then left out: 2 that are not about Alzheimer's disease on its own (one studied people with schizophrenia, one tested a swallowing sensor in people with several conditions)",
+          "records": 23
+        },
+        {
+          "step": "then passed another language model's check (Claude Opus 5.5) of each record, as issued, against its registry entry",
+          "records": 23
+        },
+        {
+          "step": "then read as ok, as issued, by a separate AI reviewer; its first reading had four known-bad records mixed in that it had to catch (it caught all four)",
+          "records": 23
+        },
+        {
+          "step": "issued",
+          "records": 23
+        }
+      ]
     }
   ]
 }

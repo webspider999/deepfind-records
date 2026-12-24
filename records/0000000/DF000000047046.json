@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000047046",
+  "url": "https://deepfind.com/r/DF000000047046",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In a phase 2 trial, BIIB092 infusions were tested against placebo in mild cognitive impairment due to Alzheimer's disease or mild Alzheimer's disease; it was stopped for \"lack of efficacy\" after the placebo-controlled period (654 enrolled, registry entry).",
+  "claim": "Intravenous BIIB092 slows decline on the CDR-SB scale at week 78 more than placebo in people with mild cognitive impairment due to Alzheimer's disease or mild Alzheimer's disease.",
+  "tested_on": {
+    "description": "People with mild cognitive impairment due to Alzheimer's disease or with mild Alzheimer's disease.",
+    "sample_size": 654,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: BIIB092 low dose (125 mg every 4 weeks or 375 mg every 12 weeks), 600 mg or 2000 mg every 4 weeks, or placebo, by intravenous infusion. The primary outcome was safety; efficacy was a secondary outcome.",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"The study (NCT03352557) was terminated based on lack of efficacy following the placebo-controlled period readout.\" Posted secondary result, mean change in CDR-SB at week 78 (0 to 18): low dose 2.10 (n=98), 600 mg 2.23 (n=91), 2000 mg 1.76 (n=174), placebo 1.71 (n=170). Higher CDR-SB scores are worse. No statistical test is posted for it."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested in mild cognitive impairment due to Alzheimer's disease or mild Alzheimer's disease, by intravenous infusion at these doses."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "BIIB092"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction",
+      "id": "MeSH:D060825"
+    },
+    {
+      "type": "drug",
+      "name": "BIIB092",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03352557"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03352557",
+    "url": "https://clinicaltrials.gov/study/NCT03352557",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study (NCT03352557) was terminated based on lack of efficacy following the placebo-controlled period readout.",
+      "briefTitle": "Phase 2 Study of BIIB092 in Participants With Early Alzheimer's Disease",
+      "officialTitle": "Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Assess the Safety, Tolerability, and Efficacy of BIIB092 in Subjects With Mild Cognitive Impairment Due to Alzheimer's Disease or With Mild Alzheimer's Disease",
+      "briefSummary": "The primary objective of the placebo-controlled period is to evaluate the safety and tolerability of BIIB092 in participants with mild cognitive impairment (MCI) due to Alzheimer's disease (AD) or with mild AD. The secondary objectives of the placebo-controlled period are to evaluate the efficacy of multiple doses of BIIB092 in slowing cognitive and functional impairment in participants with MCI due to AD or with mild AD, and to evaluate the immunogenicity of BIIB092 after multiple doses in participants with MCI due to AD or with mild AD.\n\nThe primary objective of the long-term extension period is to evaluate the long-term safety and tolerability of BIIB092 in participants with MCI due to AD or with mild AD.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 654,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-11-08"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2021-08-30"
+  },
+  "content_hash": "sha256:0c3df3233a23fdaa9a923d8dcf6d14733e8a02611d5da9b8a0c99c5d73c917ca",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT03352557: protocol section and posted results",
+    "evidence_quote": "The study (NCT03352557) was terminated based on lack of efficacy following the placebo-controlled period readout."
+  }
+}

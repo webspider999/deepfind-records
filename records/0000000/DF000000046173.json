@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000046173",
+  "url": "https://deepfind.com/r/DF000000046173",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial of monthly aducanumab in early Alzheimer's disease was stopped after a futility analysis, but its posted results then favoured the high dose over placebo on the CDR-SB scale (p=0.0120; 1,643 enrolled, registry entry).",
+  "claim": "In trial 221AD302, monthly intravenous aducanumab slows decline on the CDR-SB scale at week 78 more than placebo in people with early Alzheimer's disease.",
+  "tested_on": {
+    "description": "People with early Alzheimer's disease.",
+    "sample_size": 1643,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 (221AD302), randomised, quadruple-blind, parallel groups: aducanumab (BIIB037) at a low or a high dose, or placebo, by monthly intravenous infusion. The entry does not give the doses in milligrams.",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Study was discontinued based on futility analysis done and not based on safety concerns. Follow-up visits and closing out study activities are completed\". Posted primary result, mean change in CDR-SB at week 78 (0 to 18): low dose 1.47 (n=290), high dose 1.35 (n=299), placebo 1.74 (n=288); p=0.0901 for the low dose and p=0.0120 for the high dose against placebo. Higher CDR-SB scores are worse. The futility stop and the posted result point different ways, so this record is marked unclear. The sister trial NCT02477800 posted no statistically significant difference from placebo at either dose."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Interim Analysis"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Not evidence that aducanumab fails: the posted high-dose result favours the drug."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "Aducanumab (BIIB037)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "Aducanumab (BIIB037)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02484547"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02484547",
+    "url": "https://clinicaltrials.gov/study/NCT02484547",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study was discontinued based on futility analysis done and not based on safety concerns. Follow-up visits and closing out study activities are completed",
+      "briefTitle": "221AD302 Phase 3 Study of Aducanumab (BIIB037) in Early Alzheimer's Disease",
+      "officialTitle": "A Phase 3 Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Evaluate the Efficacy and Safety of Aducanumab (BIIB037) in Subjects With Early Alzheimer's Disease",
+      "briefSummary": "The primary objective of the study is to evaluate the efficacy of monthly doses of aducanumab in slowing cognitive and functional impairment as measured by changes in the Clinical Dementia Rating-Sum of Boxes (CDR-SB) score as compared with placebo in participants with early AD. Secondary objectives are to assess the effect of monthly doses of aducanumab as compared with placebo on clinical progression as measured by Mini-Mental State Examination (MMSE), AD Assessment Scale-Cognitive Subscale (13 items) [ADAS-Cog 13], and AD Cooperative Study-Activities of Daily Living Inventory (Mild Cognitive Impairment version) [ADCS-ADL-MCI].",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 1643,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-09-02"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2019-08-05"
+  },
+  "content_hash": "sha256:6a3a1fb3f6542575b634d736cfdb54c0d76a2ff439350df9816bb81c88a2c732",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT02484547: protocol section and posted results",
+    "evidence_quote": "Study was discontinued based on futility analysis done and not based on safety concerns. Follow-up visits and closing out study activities are completed"
+  }
+}

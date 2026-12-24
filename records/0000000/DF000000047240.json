@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000047240",
+  "url": "https://deepfind.com/r/DF000000047240",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In a phase 2/3 trial, piromelatine 20 mg nightly did no better than placebo on cognition (ADAS-Cog14) at 26 weeks in mild dementia due to Alzheimer's disease, in people who do not carry one specific polymorphism (216 enrolled, registry entry).",
+  "claim": "Piromelatine 20 mg once daily at bedtime improves cognition (ADAS-Cog14 at week 26) more than placebo in people with mild dementia due to Alzheimer's disease who do not carry the 2:107,510,000-107,540,000 polymorphism.",
+  "tested_on": {
+    "description": "People with mild dementia due to Alzheimer's disease who are 2:107,510,000-107,540,000 polymorphism non-carriers.",
+    "sample_size": 216,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2/3, randomised, quadruple-blind, parallel groups, delayed start: piromelatine (Neu-P11) 20 mg tablets or placebo once daily before bed. The primary comparison was at week 26.",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Treatment with 20 mg piromelatine did not demonstrate efficacy over treatment with placebo based on analysis with the ADAS-Cog 14 subscale and with other cognitive and neuropsychiatric parameters.\" Posted primary result, mean change in ADAS-Cog14 at 26 weeks: piromelatine -1.9 (n=105), placebo -2 (n=103). A negative change is an improvement, so both groups improved by about the same. No statistical test is posted."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only at 20 mg once daily, in mild dementia, and only in people who do not carry the named polymorphism."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "Piromelatine"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "Piromelatine",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05267535"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05267535",
+    "url": "https://clinicaltrials.gov/study/NCT05267535",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Treatment with 20 mg piromelatine did not demonstrate efficacy over treatment with placebo based on analysis with the ADAS-Cog 14 subscale and with other cognitive and neuropsychiatric parameters.",
+      "briefTitle": "Piromelatine 20 mg in Participants With Mild Dementia Due to Alzheimer's Disease",
+      "officialTitle": "Randomized, Delayed Start, Double Blind, Parallel Group, Placebo Controlled, Multicenter Study of Piromelatine 20 mg in Participants With Mild Dementia Due to Alzheimer's Disease",
+      "briefSummary": "Randomized efficacy and safety study of piromelatine 20 mg versus placebo in participants with mild dementia due to Alzheimer's disease (AD) who are 2:107,510,000-107,540,000 polymorphism non-carriers with the primary objective to compare the effect of piromelatine to that of placebo on the AD Assessment Scale cognitive subscale (ADAS-cog14) at Week 26 of double-blind treatment.",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 216,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-09-09"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2024-12-12"
+  },
+  "content_hash": "sha256:3496404d7f923acf1caf1e018fa9f84271cb68e7c1efbc0dc03d54c9fea6b49a",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT05267535: protocol section and posted results",
+    "evidence_quote": "Treatment with 20 mg piromelatine did not demonstrate efficacy over treatment with placebo based on analysis with the ADAS-Cog 14 subscale and with other cognitive and neuropsychiatric parameters."
+  }
+}

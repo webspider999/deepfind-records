@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000045591",
+  "url": "https://deepfind.com/r/DF000000045591",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In a phase 2 trial, MK-7622 45 mg daily added to an acetylcholinesterase inhibitor was tested on cognition (ADAS-Cog11) against placebo in mild to moderate Alzheimer's disease; it was stopped for futility (240 enrolled, registry entry).",
+  "claim": "Adding MK-7622 45 mg once daily to an acetylcholinesterase inhibitor improves cognition (ADAS-Cog11 at week 12) more than adding placebo in people with mild to moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "People with mild to moderate Alzheimer's disease already taking an acetylcholinesterase inhibitor (donepezil or rivastigmine are among those named).",
+    "sample_size": 240,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, triple-blind, parallel groups, about 26 weeks. Stage 1 compared MK-7622, raised to 45 mg once daily, with placebo. Stage 2 (5, 15 and 45 mg) never started.",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Stage 1 interim analysis of efficacy met the criteria for early trial termination (futility). The trial was terminated at Stage 1; did not proceed to Stage 2.\" Posted primary result for stage 1, mean change in ADAS-Cog11 at week 12 (0 to 70): MK-7622 45 mg 0.39 (n=119), placebo 0.21 (n=120); p=0.7623. Higher ADAS-Cog scores are worse. People who stopped the study drug because of an adverse event: MK-7622 19 (n=119), placebo 7 (n=120)."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only at 45 mg once daily, on top of an acetylcholinesterase inhibitor. The 5 and 15 mg arms were planned and never run."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "MK-7622"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "MK-7622",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01852110"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01852110",
+    "url": "https://clinicaltrials.gov/study/NCT01852110",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Stage 1 interim analysis of efficacy met the criteria for early trial termination (futility). The trial was terminated at Stage 1; did not proceed to Stage 2.",
+      "briefTitle": "Efficacy and Safety of MK-7622 as Adjunct Therapy in Participants With Alzheimer's Disease (MK-7622-012)",
+      "officialTitle": "A Seamless Phase IIa/IIb, Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel Group Trial to Evaluate the Efficacy and Safety of MK-7622 as an Adjunctive Therapy for Symptomatic Treatment in Subjects With Alzheimer's Disease",
+      "briefSummary": "The purpose of this multicenter trial is to assess the efficacy and safety of MK-7622 compared with placebo as adjunctive therapy to acetylcholinesterase inhibitors (AChEIs) for the symptomatic treatment of participants with mild to moderate Alzheimer's Disease (AD). The trial consists of two stages: Stage 1 and Stage 2. In Stage 1, participants will be randomized to receive either placebo or MK-7622 45 mg once daily. In Stage 2, participants will be randomized to receive either placebo or MK-7622 (dose: 5, 15 or 45 mg once daily). Participants will be enrolled in only one stage; the duration of each stage is approximately 26 weeks. Interim analyses will be performed in both Stage 1 and Stage 2 to determine whether the trial should continue. The primary study hypotheses are the following: Stage 1 - MK-7622 45 mg once daily is superior to placebo with respect to improving cognition in participants with mild to moderate AD as assessed by mean change from baseline in the 11-item Alzheimer's Disease Assessment Scale-Cognitive Subscale (ADAS-Cog11) at Week 12; Stage 2 - At least one of the top two doses of MK-7622 (15 mg once daily, 45 mg once daily) is superior to placebo with respect to improving cognition in participants with mild to moderate AD as assessed by mean change from baseline in ADAS-Cog11 at Week 12.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 240,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2018-09-18",
+      "resultReferencePmids": [
+        "29955661"
+      ]
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2016-04-11"
+  },
+  "content_hash": "sha256:c8f861b4317f3931b839d0d64414e8752fc0c81669d82227200befa15de19774",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT01852110: protocol section and posted results",
+    "evidence_quote": "Stage 1 interim analysis of efficacy met the criteria for early trial termination (futility). The trial was terminated at Stage 1; did not proceed to Stage 2."
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000046852",
+  "url": "https://deepfind.com/r/DF000000046852",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 2/3 trial of CNP520 (15 or 50 mg daily) to prevent Alzheimer's symptoms in people at risk was stopped \"due to safety issues\"; the registry does not say which, or whether the drug caused them (1,145 enrolled, registry entry).",
+  "claim": "CNP520 15 mg or 50 mg once daily can be used safely to delay the first symptoms of Alzheimer's disease in people at risk.",
+  "tested_on": {
+    "description": "People without symptoms who were at risk of Alzheimer's disease because of their age, APOE genotype and raised amyloid.",
+    "sample_size": 1145,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2/3, randomised, quadruple-blind, parallel groups: CNP520 50 mg, 15 mg or placebo by mouth once daily.",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"The study was terminated due to safety issues.\" Posted mean change in a composite cognitive test score (APCC, scored 0 to 100, higher is better). Week 26: 50 mg -3.1 (n=160), 15 mg -2.9 (n=79), placebo -1.7 (n=162). Last visit on treatment: 50 mg -2.2 (n=269), 15 mg -0.8 (n=144), placebo -1.3 (n=275). Last visit off treatment: 50 mg -0.8 (n=255), 15 mg -0.8 (n=124), placebo -0.8 (n=260). No statistical test is posted. Too few diagnoses were seen for the time-to-diagnosis outcome to be analysed. Because the entry does not name the safety issue or say the drug caused it, this record is marked unclear."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "No Context"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Does not cover treatment of people who already have symptoms. The entry does not name the safety issue."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimers Disease",
+    "CNP520"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "CNP520",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03131453"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03131453",
+    "url": "https://clinicaltrials.gov/study/NCT03131453",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was terminated due to safety issues.",
+      "briefTitle": "A Study of CNP520 Versus Placebo in Participants at Risk for the Onset of Clinical Symptoms of Alzheimer's Disease",
+      "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Parallel Group Study to Evaluate the Efficacy and Safety of CNP520 in Participants at Risk for the Onset of Clinical Symptoms of Alzheimer's Disease (AD).",
+      "briefSummary": "The purpose of this study is to determine the effects of CNP520 on cognition, global clinical status, and underlying AD pathology, as well as the safety of CNP520, in people at risk for the onset of clinical symptoms of AD based on their age, APOE genotype and elevated amyloid.",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 1145,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-08-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2020-03-26"
+  },
+  "content_hash": "sha256:c764067d1c593f04a1b72e735766c5b21074fac21bdabf3ce58243a3b535b9df",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT03131453: protocol section and posted results",
+    "evidence_quote": "The study was terminated due to safety issues."
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000046949",
+  "url": "https://deepfind.com/r/DF000000046949",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In a phase 2 trial, three doses of semorinemab were tested against placebo on the CDR-SB scale in prodromal to mild Alzheimer's disease; there was no \"evidence of clinical efficacy\" at any dose (457 enrolled, registry entry).",
+  "claim": "Intravenous semorinemab slows decline on the CDR-SB scale at week 73 more than placebo in people with prodromal to mild Alzheimer's disease.",
+  "tested_on": {
+    "description": "People with prodromal to mild Alzheimer's disease.",
+    "sample_size": 457,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, triple-blind, parallel groups: semorinemab (MTAU9937A, RO7105705) at three doses or placebo, by intravenous infusion, then an optional 96-week open-label extension. The entry does not give the doses.",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Study was terminated during Open Label Extension period because analyses of placebo-controlled Blinded portion of study did not show any evidence of clinical efficacy or modulation of accumulation of tau PET signal at any of the doses studied.\" The stop came during the extension, after the blinded part was analysed. Posted efficacy result (the other three primary outcomes are about safety), mean change in CDR-SB at week 73 (0 to 18): dose 1 2.36 (n=77), dose 2 2.36 (n=113), dose 3 2.41 (n=74), placebo 2.19 (n=105); p=0.6147, p=0.5778 and p=0.5136 against placebo. Higher CDR-SB scores are worse."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested in prodromal to mild Alzheimer's disease, at three doses the entry does not name."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "Semorinemab"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "condition",
+      "name": "Brain Diseases",
+      "id": "MeSH:D001927"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia",
+      "id": "MeSH:D003704"
+    },
+    {
+      "type": "condition",
+      "name": "Neurodegenerative Diseases",
+      "id": "MeSH:D019636"
+    },
+    {
+      "type": "condition",
+      "name": "Neurocognitive Disorders",
+      "id": "MeSH:D019965"
+    },
+    {
+      "type": "drug",
+      "name": "Semorinemab",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03289143"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT03289143",
+    "url": "https://clinicaltrials.gov/study/NCT03289143",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study was terminated during Open Label Extension period because analyses of placebo-controlled Blinded portion of study did not show any evidence of clinical efficacy or modulation of accumulation of tau PET signal at any of the doses studied.",
+      "briefTitle": "A Study to Evaluate the Efficacy and Safety of Semorinemab in Patients With Prodromal to Mild Alzheimer's Disease",
+      "officialTitle": "A Phase II, Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Efficacy, and Safety Study of MTAU9937A in Patients With Prodromal to Mild Alzheimer's Disease",
+      "briefSummary": "This was a phase II, randomized, placebo-controlled, double-blind study to evaluate the efficacy and safety of Semorinemab in participants with prodromal to mild Alzheimer's disease. An optional 96-week open-label extension period was available to participants who completed the double-blind treatment period and who, in the judgment of the investigator, would potentially benefit from open-label Semorinemab treatment.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 457,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-03-16"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2021-01-15"
+  },
+  "content_hash": "sha256:695132ceab18c96f69b6ba353eda760319b6b6101347af42bca39d9c308790b9",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT03289143: protocol section and posted results",
+    "evidence_quote": "Study was terminated during Open Label Extension period because analyses of placebo-controlled Blinded portion of study did not show any evidence of clinical efficacy or modulation of accumulation of tau PET signal at any of the doses studied."
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000045203",
+  "url": "https://deepfind.com/r/DF000000045203",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 test of [123I] AV151 brain scans (SPECT) as a marker of amyloid was stopped because scans showed \"no visual difference\" between people with Alzheimer's disease and healthy volunteers; the registry lists only 1 person enrolled (registry entry).",
+  "claim": "SPECT scans with the tracer [123I] AV151 look different in people with Alzheimer's disease and in healthy volunteers.",
+  "tested_on": {
+    "description": "People with Alzheimer's disease and healthy volunteers of similar age. The registry gives the enrolment as 1.",
+    "sample_size": 1,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1, open label. The tracer [123I] AV151 was given and the brain scanned with SPECT, as a possible marker of beta-amyloid. This tests an imaging agent, not a treatment.",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Scans showed no visual difference between affected subjects & healthy volunteers\". No results are posted. The entry gives an enrolment of 1, which does not fit a comparison of two groups, so how many people were scanned is not clear."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is about one imaging tracer read by eye on SPECT. It says nothing about a treatment, and the number of people scanned is not clear."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer Disease",
+    "[123I] AV151",
+    "SPECT",
+    "beta-amyloid imaging"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "[123I] AV151",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00605046"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00605046",
+    "url": "https://clinicaltrials.gov/study/NCT00605046",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Scans showed no visual difference between affected subjects & healthy volunteers",
+      "briefTitle": "Evaluation of [123I] AV151 and SPECT in Subjects w/ AD in Comparison to Healthy Subjects",
+      "officialTitle": "Evaluation of [123I] AV151 and SPECT as a Marker of Beta-amyloid Protein Deposition in Subjects With Alzheimer Disease (AD) in Comparison to Healthy Subjects",
+      "briefSummary": "Purpose:\n\nThe main objectives of this proposal are as follows:\n\nTo assess the dynamic uptake and washout of 123-I AV151, a potential imaging biomarker for β-amyloid burden in brain, using single photon emission computed tomography (SPECT) in similarly aged healthy controls and Alzheimer's (AD) subjects\n\nTo perform blood metabolite characterization of 123-I AV151 in healthy and AD subjects to determine the metabolic fate and nature of metabolites in assessment of 123-I AV151 as a single photon computed tomography (SPECT) brain imaging agent\n\nEvaluate the test/retest reproducibility of 123-I AV151 and SPECT in AD subjects and healthy controls",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 1,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2010-10-06"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2008-06"
+  },
+  "content_hash": "sha256:81cf8eec16b3564062d71c11e00ea44831fab82a04a2e98f9a6ffb524cf709a1",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT00605046: protocol section (no results posted)",
+    "evidence_quote": "Scans showed no visual difference between affected subjects & healthy volunteers"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000045397",
+  "url": "https://deepfind.com/r/DF000000045397",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In a phase 2 trial, lornoxicam 8 mg twice daily for 6 months was tested against placebo on cognition in mild to moderate probable Alzheimer's disease; it was stopped for \"Lack of Efficacy\" (219 enrolled, registry entry).",
+  "claim": "Lornoxicam 8 mg twice daily for 6 months improves cognition (ADAS-cog+) more than placebo in people with mild to moderate probable Alzheimer's disease.",
+  "tested_on": {
+    "description": "People with mild to moderate probable Alzheimer's disease.",
+    "sample_size": 219,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, triple-blind, parallel groups: lornoxicam 8 mg tablets or placebo, by mouth twice daily for 6 months, with an optional 6-month open-label part.",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Lack of Efficacy\". Posted primary result, mean change in ADAS-cog+ (15 items, 0 to 95, higher is worse) from baseline to 26 weeks: lornoxicam -0.05 (n=93), placebo -0.89 (n=98). No statistical test is posted."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only at 8 mg twice daily for 6 months, in mild to moderate probable Alzheimer's disease, in people not taking acetylcholinesterase inhibitors or memantine."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer´s Disease",
+    "Lornoxicam"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Lornoxicam",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01117948"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01117948",
+    "url": "https://clinicaltrials.gov/study/NCT01117948",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of Efficacy",
+      "briefTitle": "Efficacy and Safety of Lornoxicam in Patients With Mild to Moderate Probable Alzheimer´s Disease.",
+      "officialTitle": "A Multicentre Double-blind, Placebo-controlled, Randomised, Parallel-group Study to Evaluate the Efficacy and Safety of Lornoxicam in Patients With Mild to Moderate Probable Alzheimer´s Disease.",
+      "briefSummary": "Study title: A multicentre double-blind, placebo-controlled, randomised, parallel-group study to evaluate the safety and efficacy of Lornoxicam in patients with mild to moderate probable Alzheimer's Disease.\n\nStudy phase: II\n\nIndication: Alzheimer´s Disease\n\nInvestigational product, dose schedule and route of administration: Lornoxicam (8 mg) tablets to be taken orally two times daily (BID) for a period of 6 months.\n\nReference product, dose, schedule and route of administration: Placebo (8 mg) tablets to be taken orally two times daily (BID) for a period of 6 months.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 219,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2013-02-06"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2011-04"
+  },
+  "content_hash": "sha256:c24df564ea1bd171f2bb7037790d4344d01357ce9e10ed1acbe165ebca0c93b8",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT01117948: protocol section and posted results",
+    "evidence_quote": "Lack of Efficacy"
+  }
+}

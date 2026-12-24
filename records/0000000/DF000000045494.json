@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000045494",
+  "url": "https://deepfind.com/r/DF000000045494",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In a phase 2 trial, PF-05212377 30 mg daily added to donepezil was tested on cognition (ADAS-cog13) against placebo in mild-to-moderate Alzheimer's disease with neuropsychiatric symptoms; it was stopped for futility (186 enrolled, registry entry).",
+  "claim": "Adding PF-05212377 30 mg once daily to donepezil improves cognition (ADAS-cog13 at week 16) more than adding placebo in people with mild-to-moderate Alzheimer's disease who have neuropsychiatric symptoms.",
+  "tested_on": {
+    "description": "People with mild-to-moderate Alzheimer's disease and existing neuropsychiatric symptoms, on a stable daily dose of donepezil.",
+    "sample_size": 186,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups, 18 weeks: PF-05212377 (SAM-760) 30 mg or placebo once daily, both added to donepezil; a 4-week run-in, 12 weeks of treatment and a 2-week washout.",
+    "design": "randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"The study was terminated October 23, 2015 as pre-specified, interim analysis futility criteria were met. The termination was not due to safety concerns.\" Posted primary result, change in ADAS-cog13 at week 16 (least-squares mean; 0 to 85): PF-05212377 0.111 (n=78), placebo -0.584 (n=86); p=0.4256. Neuropsychiatric symptoms (NPI total, a secondary outcome) at week 16: PF-05212377 -3.990 (n=78), placebo -6.184 (n=87); p=0.2027. On both scales an increase means worse."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only at 30 mg once daily, on top of donepezil, for 12 weeks, in people with neuropsychiatric symptoms."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's Disease",
+    "PF-05212377 (SAM-760)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "PF-05212377 (SAM-760)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01712074"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01712074",
+    "url": "https://clinicaltrials.gov/study/NCT01712074",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was terminated October 23, 2015 as pre-specified, interim analysis futility criteria were met. The termination was not due to safety concerns.",
+      "briefTitle": "Study Evaluating TheSafety And Efficacy Of PF-05212377 Or Placebo In Subjects With Alzheimer's Disease With Existing Neuropsychiatric Symptoms On Donepezil",
+      "officialTitle": "A Randomized, 18-week, Placebo-controlled, Double-blind, Parallel Group Study Of The Safety And Efficacy Of Pf-05212377 (Sam-760) In Subjects With Mild-to-moderate Alzheimer's Disease With Existing Neuropsychiatric Symptoms On A Stable Daily Dose Of Donepezil",
+      "briefSummary": "This study will evaluate safety and efficacy of PF-05212377 in subjects with mild-to-moderate Alzheimer's Disease with existing neuropsychiatric symptoms on a stable dose of Donepezil. The 4-week run-in will minimize placebo effect. The 12-week treatment period is considered the minimum length necessary to reliably evaluate the effect PF-05212377 on cognition and and neuropsychiatric symptoms in this population. The 2-week washout will allow to monitor re-emergence of neuropsychiatric and cognitive symptoms.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 186,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-03-20"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2015-09"
+  },
+  "content_hash": "sha256:ce2612d28b5e38d51746f6cb602c5eaaa819d454475f6215bc1cba7503e4c669",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT01712074: protocol section and posted results",
+    "evidence_quote": "The study was terminated October 23, 2015 as pre-specified, interim analysis futility criteria were met. The termination was not due to safety concerns."
+  }
+}

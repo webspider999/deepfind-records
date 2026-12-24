@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000045688",
+  "url": "https://deepfind.com/r/DF000000045688",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In a phase 3 trial, pioglitazone 0.8 mg daily was tested against placebo to delay mild cognitive impairment due to Alzheimer's disease in cognitively normal people at high risk; it was stopped for \"Lack of efficacy\" (registry entry).",
+  "claim": "Pioglitazone 0.8 mg sustained release once daily delays the onset of mild cognitive impairment due to Alzheimer's disease, compared with placebo, in cognitively normal people at high risk.",
+  "tested_on": {
+    "description": "Cognitively normal people. The pioglitazone comparison was in those a biomarker algorithm placed at high risk of mild cognitive impairment within 5 years. The 3,494 enrolled include a low-risk group who all took placebo.",
+    "sample_size": 3494,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups: pioglitazone 0.8 mg sustained release or placebo by mouth once daily for up to 5 years in high-risk people. A second aim, separate from the drug, was to test the risk algorithm.",
+    "design": "randomised trial",
+    "preregistered": false
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Lack of efficacy of the drug; no safety concern\". Posted primary result for the drug, time to diagnosis (restricted mean, days; longer is better) in high-risk non-Hispanic/Latino Caucasian participants: pioglitazone 1261.24 (n=1,430), placebo 1238.67 (n=1,406); p=0.307."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Does not cover treatment of people who already have Alzheimer's disease, or doses other than 0.8 mg once daily."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Mild Cognitive Impairment Due to Alzheimer's Disease",
+    "Pioglitazone"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Pioglitazone",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01931566"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT01931566",
+    "url": "https://clinicaltrials.gov/study/NCT01931566",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 23 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and all numbers are the registry's and were checked against the entry by code. The stop-reason categories are the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy of the drug; no safety concern",
+      "briefTitle": "Biomarker Qualification for Risk of Mild Cognitive Impairment (MCI) Due to Alzheimer's Disease (AD) and Safety and Efficacy Evaluation of Pioglitazone in Delaying Its Onset",
+      "officialTitle": "A Double Blind, Randomized, Placebo Controlled, Parallel Group Study to Simultaneously Qualify a Biomarker Algorithm for Prognosis of Risk of Developing Mild Cognitive Impairment Due to Alzheimer's Disease (MCI Due to AD) and to Test the Safety and Efficacy of Pioglitazone (AD-4833 SR 0.8 mg QD) to Delay the Onset of MCI Due to AD in Cognitively Normal Subjects",
+      "briefSummary": "The purpose of this study is to qualify the biomarker risk algorithm for prognosis of the risk of developing Mild Cognitive Impairment due to Alzheimer's Disease (MCI-AD), and also to evaluate the efficacy of pioglitazone compared with placebo to delay the onset of MCI-AD in cognitively-normal participants who are at high-risk for developing MCI within 5 years.",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 3494,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2019-09-16"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2018-09-06"
+  },
+  "content_hash": "sha256:576e1e68bbaa5d0a8b33f60677e658e27ab9c29642300afe3f110ebeb452c387",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-registry-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT01931566: protocol section and posted results",
+    "evidence_quote": "Lack of efficacy of the drug; no safety concern"
+  }
+}
