@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The trial was cut short: about 34% of the planned 1650 people were randomised, and fewer than half of them have a posted result at month 24. The significant worsening is reported for 25 mg; the result for 5 mg has no test in the abstract or the entry. It says nothing about people who already have symptoms, or about other drugs of this kind."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "briefTitle": "An Efficacy and Safety Study of Atabecestat in Participants Who Are Asymptomatic at Risk for Developing Alzheimer's Dementia",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 557,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-04-29",
+      "officialTitle": "A Phase 2b/3 Randomized, Double-blind, Placebo-Controlled, Parallel Group, Multicenter Study Investigating the Efficacy and Safety of JNJ-54861911 in Subjects Who Are Asymptomatic At Risk for Developing Alzheimer's Dementia",
+      "whyStopped": "Change in benefit-risk profile for individuals with early sporadic Alzheimer Disease because of elevations in liver enzymes in subjects receiving atabecestat",
+      "briefSummary": "The purpose of this study is to evaluate whether treatment with atabecestat slows cognitive decline compared with placebo treatment, as measured by a composite cognitive measure, the Preclinical Alzheimer Cognitive Composite (PACC), in amyloid-positive participants who are asymptomatic at risk for developing Alzheimer's dementia."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02569398",
+    "record_id": "NCT02569398",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 33464300",
+    "evidence_quote": "Change From Baseline in Preclinical Alzheimer Cognitive Composite (PACC) Score at Endpoint (Month 24)"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2018-12-20"
+  },
+  "summary": "In a phase 2b/3 trial, atabecestat 5 or 25 mg daily was tested against placebo on cognition (PACC) in cognitively normal, amyloid-positive older adults; it was stopped for raised liver enzymes, and 25 mg worsened cognition (557 enrolled, registry entry and published paper).",
+  "claim": "Atabecestat 5 mg or 25 mg once daily slows cognitive decline (Preclinical Alzheimer Cognitive Composite at month 24), compared with placebo, in cognitively normal older adults with raised brain amyloid.",
+  "tested_on": {
+    "description": "557 adults aged 60 to 85 with no clinical impairment (global Clinical Dementia Rating of 0) and evidence of amyloid build-up on a scan or in spinal fluid. They had no symptoms and were considered at risk of Alzheimer's dementia. People taking a cholinesterase inhibitor or memantine were left out.",
+    "sample_size": 557,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2b/3, randomised, double-blind, parallel groups: atabecestat 5 mg, atabecestat 25 mg or placebo, one tablet once daily, planned for up to 54 months. People first assigned to 10 mg went on to 5 mg after a protocol change.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. The entry's reason: \"Change in benefit-risk profile for individuals with early sporadic Alzheimer Disease because of elevations in liver enzymes in subjects receiving atabecestat\"; its participant notes say these were seen in this study and in a second atabecestat study (NCT02406027). Posted primary result, mean change from baseline in the PACC z-score at month 24 (higher is better): 5 mg -0.417 (n=73), 25 mg -1.096 (n=64), placebo 0.096 (n=74); no statistical test is posted. The published paper reports that 25 mg was significantly worse than placebo on the PACC at month 6 (difference -1.09, 95% CI -1.66 to -0.53) and at month 12 (-1.62, 95% CI -2.49 to -0.76), and on a second cognitive test, the RBANS, at month 3; its abstract gives no test for 5 mg, but the authors call the worsening dose-related. Serious adverse events: 18 of 189 on 5 mg, 26 of 183 on 25 mg, 9 of 185 on placebo. Among them, drug-induced liver injury in 3 of 183 people on 25 mg and none on 5 mg or placebo, and raised hepatic enzymes in 3 of 183 on 25 mg, 2 of 189 on 5 mg and none of 185 on placebo. In the participant flow, 6 of 183 people on 25 mg, 1 of 189 on 5 mg and none of 185 on placebo left the study because of an adverse event. The paper also reports more neuropsychiatric adverse events on atabecestat, and evidence that the cognitive worsening and the adverse events reversed after treatment stopped."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "atabecestat",
+    "beta-secretase inhibitor",
+    "prevention"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "atabecestat"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02569398",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33464300/"
+  },
+  "id": "DF000000056552",
+  "url": "https://deepfind.com/r/DF000000056552",
+  "content_hash": "sha256:78d93ce9f93267dc5c18ad2a94f713877600e40b43c90fa84bd0682f27344eaf"
+}

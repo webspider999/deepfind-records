@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, triple-blind, crossover: each person was to get levetiracetam and placebo by mouth twice daily for 4 weeks each, in random order, with a 4-week break without treatment between them. The published paper gives the levetiracetam dose as 125 mg twice daily. Approved Alzheimer's medicines, such as donepezil and memantine, were allowed at a stable dose.",
+    "preregistered": true
+  },
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A small trial of one low dose for only 4 weeks: 34 people were randomised, 28 completed it and 22 were analysed on each treatment for the primary outcome. It does not cover higher doses or longer treatment, and it does not settle whether people with epileptiform activity benefit. The trial was too small to settle the question."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Levetiracetam for Alzheimer's Disease-Associated Network Hyperexcitability",
+      "officialTitle": "Phase 2a Levetiracetam Trial for AD-Associated Network Hyperexcitability",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 34,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2022-05-16",
+      "briefSummary": "Patients with Alzheimer's disease (AD) can have seizures in addition to losing their memory and other mental functions (referred to as cognitive functions). The seizures, and other examples of overactive electrical activity in the brain that is not noticeable, contribute to the loss of cognitive function. Studies in animal models of AD suggest that a drug that prevents seizures called levetiracetam may reduce neuronal over-excitation and improve cognition. Based on this evidence, the investigators propose to determine if levetiracetam can be used to treat patients with AD. The investigators developed novel instruments for this population that will also be used in future large-scale clinical trials.\n\nThe current study will last for 12 weeks and will involve people with AD. Participants will be initially examined with an overnight brain wave study to assess for silent epileptic (seizure-like) activity. Presence of epileptic activity on the screening exam is not required to enter the trial. Participants will then be assigned to groups in a randomized manner. One group will receive levetiracetam for 4 weeks, then no drug for 4 weeks, and then placebo for 4 weeks. For another group, the order of treatments will be reversed. The cognitive abilities of participants will be retested every 4 weeks and compared to those at the beginning. The cognitive tests include a virtual-reality navigation test of memory and computerized tests of mental flexibility and problem solving. The participants will be monitored with a magnetoencephalogram (MEG) with simultaneous EEG (M/EEG) at each visit. M/EEG is a highly effective non-invasive method for identifying brain regions of epileptic activity. The investigators will need to recruit 36 randomized participants to test the study hypotheses. This study will take place at the University of California, San Francisco (UCSF) and the University of Minnesota."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02002819",
+    "record_id": "NCT02002819",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 34570177",
+    "evidence_quote": "Changes in Executive Function as Measured by the NIH EXAMINER Computer Battery"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2020-07-21"
+  },
+  "summary": "In a small phase 2 crossover trial, levetiracetam 125 mg twice daily was tested against placebo on executive function (NIH EXAMINER) over 4 weeks in Alzheimer's disease; there was no statistically significant difference (34 enrolled, registry entry and published paper).",
+  "claim": "Levetiracetam 125 mg twice daily improves executive function (NIH EXAMINER composite score after 4 weeks of treatment) more than placebo in people with Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 45 to 80 with probable Alzheimer's disease dementia and an MMSE score of 18 or more, a Clinical Dementia Rating below 2, or both. Silent epileptic activity on brain recordings was looked for but was not required to join. The published paper gives a mean age of 62.3 years, and reports that 13 of the 34 people had such activity.",
+    "sample_size": 34,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean change in executive function on the NIH EXAMINER composite score after 4 weeks of treatment (no fixed range; higher is better): levetiracetam -0.06 (n=22), placebo -0.14 (n=22); difference 0.07 (95% confidence interval -0.18 to 0.32), p=0.55. The published paper also reports no change in secondary measures overall. Among participants with epileptiform activity (silent, seizure-like brain activity) it reports that levetiracetam improved a Stroop interference naming test (P = .046) and a virtual route learning test (P = .02); it calls these findings exploratory. In that subgroup the entry posts no statistically significant difference on the ADAS-Cog, a test of overall cognition (p=0.30); only 9 people were analysed for this and for the Stroop test.",
+    "p_value": 0.55,
+    "effect": {
+      "measure": "Mean Difference (Net), Levetiracetam minus Placebo: Changes in Executive Function as Measured by the NIH EXAMINER Computer Battery",
+      "value": 0.07,
+      "interval_low": -0.18,
+      "interval_high": 0.32,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "levetiracetam",
+    "antiseizure drug"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "levetiracetam"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02002819",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34570177/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000050344",
+  "url": "https://deepfind.com/r/DF000000050344",
+  "content_hash": "sha256:59413cdc7f921230cd4e10bf958eead2880664b3acf7547755df7afde414768f"
+}

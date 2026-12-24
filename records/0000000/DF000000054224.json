@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups: ALZ-801 265 mg tablets by mouth, once daily in the evening for the first 2 weeks and then twice daily, or placebo tablets twice daily, for 78 weeks. Other Alzheimer's medicines were not part of the tested treatment; the analysis was adjusted for them.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "It does not cover people with one or no copy of APOE4, other doses, treatment beyond 78 weeks, or moderate to severe Alzheimer's disease. The subgroup result in mild cognitive impairment is not a confirmed benefit, because the primary outcome in the whole group was not met. Of those who started, 132 of 163 on ALZ-801 and 148 of 162 on placebo completed."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "An Efficacy and Safety Study of ALZ-801 in APOE4/4 Early AD Subjects",
+      "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind, Placebo-controlled Study of the Efficacy, Safety and Biomarker Effects of ALZ-801 in Subjects With Early Alzheimer's Disease and APOE4/4 Genotype",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 325,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2026-09-29",
+      "briefSummary": "This study is being conducted to evaluate the safety and efficacy of ALZ-801 in Early Alzheimer's disease (AD) subjects with the APOE4/4 genotype. This is a double-blind, randomized trial with one dose of ALZ-801 compared to placebo."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT04770220",
+    "record_id": "NCT04770220",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 41015981",
+    "evidence_quote": "Primary Cognitive Efficacy Endpoint (ADAS-Cog13)"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2024-07-29"
+  },
+  "summary": "In a phase 3 trial, ALZ-801 (valiltramiprosate) 265 mg twice daily was tested against placebo on cognition (ADAS-Cog13) over 78 weeks in APOE4/4 early Alzheimer's disease; there was no statistically significant difference (325 enrolled, registry entry and published paper).",
+  "claim": "ALZ-801 (valiltramiprosate) 265 mg twice daily slows cognitive decline (ADAS-Cog13 at week 78) more than placebo in people with early Alzheimer's disease and two copies of the APOE4 gene variant.",
+  "tested_on": {
+    "description": "People aged 50 to 80 with mild cognitive impairment or mild dementia due to Alzheimer's disease, all with two copies of the APOE4 gene variant (APOE4/4), and an MMSE score of 22 to 30. People taking memantine could not join.",
+    "sample_size": 325,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary efficacy result, change from baseline in ADAS-Cog13 at week 78 (least-squares mean change; scale 0 to 85; higher is worse): ALZ-801 3.89 (n=162), placebo 4.40 (n=158); difference -0.51, p=0.6058. No confidence interval is posted. The two key secondary outcomes, daily living (A-IADL-W, p=0.9966) and the Clinical Dementia Rating sum of boxes (p=0.3090), showed no statistically significant difference either. Because the primary outcome was not met, the entry calls the key secondary comparisons descriptive only, and it labels the following p-values nominal. In the prespecified subgroup with mild cognitive impairment (MMSE above 26), ADAS-Cog13 worsened by 1.97 with ALZ-801 (n=67) and 4.10 with placebo (n=58), p=0.0416; the four other clinical measures there were also numerically better with ALZ-801, but only one had a p-value below 0.05 (disability scale DAD p=0.0161, Clinical Dementia Rating p=0.0533, MMSE p=0.0795, A-IADL-W p=0.2682). In the mild dementia subgroup it worsened by 5.66 with ALZ-801 (n=95) and 4.79 with placebo (n=100), p=0.3945. Hippocampal volume on MRI fell less with ALZ-801: -345.0 microlitres (n=146) against -418.5 (n=144) with placebo, p=0.0174. The other primary outcome was safety. Nausea was recorded in 42 of 163 people on ALZ-801 and 8 of 162 on placebo, vomiting in 16 of 163 and 2 of 162, and 11 people on ALZ-801 and 2 on placebo left because of an adverse event; other safety counts are in the entry. Serious adverse events, by the entry's table: ALZ-801 15 of 163, placebo 13 of 162; no deaths.",
+    "p_value": 0.6058,
+    "effect": {
+      "measure": "Least Squares Mean Difference, ALZ-801 minus Placebo: Primary Cognitive Efficacy Endpoint (ADAS-Cog13)",
+      "value": -0.51
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "ALZ-801",
+    "valiltramiprosate",
+    "APOE4"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "valiltramiprosate"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04770220",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41015981/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000054224",
+  "url": "https://deepfind.com/r/DF000000054224",
+  "content_hash": "sha256:916ed212093735e6e9eab8c06fd4972bb95b142b1ad0b6e98c260e6be6c3dc78"
+}

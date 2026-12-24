@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2/3, randomised, quadruple-blind, parallel groups: icosapent ethyl (a purified omega-3 fatty acid) 4 g daily or matching gel capsule placebo, for 18 months.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The primary outcome was a brain blood flow measure, so it does not show whether the treatment prevents or delays Alzheimer's disease. It does not cover people with cognitive impairment, other doses or longer use. Values for 23 people were filled in from their baseline scan, and 17 people without a baseline scan could not be analysed. The entry says COVID-19 closures affected study visits and that the sample lacked racial, ethnic and gender diversity."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Brain Amyloid and Vascular Effects of Eicosapentaenoic Acid",
+      "officialTitle": "Impact of Icosapent Ethyl on Alzheimers Disease Biomarkers in Preclinical Adults",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 131,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2024-11-26",
+      "briefSummary": "The number of Americans diagnosed with Alzheimer's disease (AD) is expected to triple by 2050. Compared to the general population, Veterans have a greater risk of AD, likely in part due to their increased incidence of traumatic brain injury, post-traumatic stress disorder, depression, and other vascular-related health issues. Based on available data, 423,000 new cases of AD are anticipated in Veterans by 2020. Thus, the discovery of effective therapies to prevent or delay the onset of AD in Veterans is critical. The goal of this study is to evaluate the efficacy of a purified form of the omega-3 fatty acid eicosapentaenoic acid (EPA) called icosapent ethyl (IPE), on improving brain blood flow, spinal fluid markers of AD pathology, and cognitive performance in middle-aged, cognitively-healthy Veterans with increased risk of AD. If IPE delays the onset of AD by even 5 years, the incidence of AD would be reduced by 50% in this population and could have a profound effect on Veteran quality of life and healthcare costs."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02719327",
+    "record_id": "NCT02719327",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Regional Cerebral Blood Flow Using Arterial Spin-labeling MRI"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2023-09-29"
+  },
+  "summary": "In a phase 2/3 prevention trial, icosapent ethyl 4 g daily was tested against placebo on brain blood flow (MRI, posterior cingulate) at 18 months in cognitively healthy veterans aged 50 to 75; there was no statistically significant difference (131 enrolled, registry entry).",
+  "claim": "Icosapent ethyl 4 g daily improves blood flow in the posterior cingulate gyrus (arterial spin-labelling MRI at 18 months) more than placebo in cognitively healthy veterans aged 50 to 75 in an Alzheimer's prevention trial.",
+  "tested_on": {
+    "description": "Cognitively healthy United States veterans aged 50 to 75, without dementia or mild cognitive impairment. The entry describes them as at increased risk of Alzheimer's disease. People with diabetes or significant atherosclerotic cardiovascular disease could not join.",
+    "sample_size": 131,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean blood flow in the left and right posterior cingulate gyrus at 18 months (a mean value, not a change; in the entry's unit, mL/g/min; the entry does not say which direction is better, but its hypothesis was that icosapent ethyl would improve blood flow): icosapent ethyl 55.7 (n=54), placebo 54.5 (n=60); difference adjusted for age and baseline blood flow -2.18 (95% confidence interval -5.36 to 0.99), p=0.17. The entry does not say which group this difference is measured from, so its sign cannot be matched to the plain means. A secondary result, a cognitive composite score (ADCS-PACC, higher is better), also showed no statistically significant difference: p=0.48. In spinal fluid at 18 months, amyloid beta 1-42 (p=0.12) and total tau (p=0.07) did not differ significantly; phosphorylated tau, where higher is associated with risk of Alzheimer's disease, averaged 20.2 pg/mL with icosapent ethyl (n=41) and 18.8 pg/mL with placebo (n=45). The adjusted difference in phosphorylated tau, on a log scale with placebo as the reference, was 0.045 (95% confidence interval 0.004 to 0.061), p=0.05, so it was higher, the less favourable direction, with icosapent ethyl. Serious adverse events, by the entry's table: icosapent ethyl 9 of 63, placebo 7 of 68; deaths, in the same order: 0, 1.",
+    "p_value": 0.17
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "icosapent ethyl",
+    "omega-3 fatty acid",
+    "prevention"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "icosapent ethyl"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02719327"
+  },
+  "confidence_tier": "registry",
+  "id": "DF000000051896",
+  "url": "https://deepfind.com/r/DF000000051896",
+  "content_hash": "sha256:718ccd3187aa3476a8818e307dae0c4d996ec38b57bd2e1f41626d7e7bd36f93"
+}

@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, double-blind, parallel groups: carriers got crenezumab or matching placebo, under the skin every 2 weeks or into a vein every 4 weeks, for at least 260 weeks. The published paper says the dose under the skin began at 300 mg and rose to 720 mg every 2 weeks, with a later optional increase to 60 mg/kg into a vein every 4 weeks. A separate group of family members without the mutation all got placebo, were not randomised, and were not part of the primary comparison.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only carriers of this one inherited mutation from one family group were tested, before symptoms. It does not cover Alzheimer's disease without this mutation, people who already have symptoms, or higher doses. The dose was raised and the route could change during the trial, so it does not show the effect of any single dose; the published paper says that most who reached the highest dose did so only after year 4."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "A Study of Crenezumab Versus Placebo in Preclinical Presenilin1 (PSEN1) E280A Mutation Carriers to Evaluate Efficacy and Safety in the Treatment of Autosomal-Dominant Alzheimer's Disease (AD), Including a Placebo-Treated Non-Carrier Cohort",
+      "officialTitle": "A Double-Blind, Placebo-Controlled Parallel-Group Study in Preclinical PSEN1 E280A Mutation Carriers Randomized to Crenezumab or Placebo, and in Non-Randomized, Placebo-Treated Non-Carriers From the Same Kindred, to Evaluate the Efficacy and Safety of Crenezumab in the Treatment of Autosomal-Dominant Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 252,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2024-07-30",
+      "briefSummary": "This study consists of 2 periods: \\[1\\] Study Period A - evaluating the efficacy and safety of Crenezumab versus Placebo in participants who carry the PSEN1 E280A autosomal-dominant mutation and do not meet the criteria for mild cognitive impairment due to AD or dementia due to AD and are thus, in a preclinical phase of AD. Participants will be randomised in a 1:1 ratio to receive either Crenezumab or Placebo subcutaneously (every 2 weeks) or intravenously (every 4 weeks) for at least 260 weeks. A cohort of participants (non-mutation carriers) will also be enrolled and will be dosed solely on Placebo and \\[2\\] Study Period B - Participants will be offered the opportunity to continue to receive study drug until the results of the study are known and post trial access to Crenezumab is started or development of Crenezumab is discontinued."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01998841",
+    "record_id": "NCT01998841",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Abstract or full text of PMID 41579901; numbers from the registry entry's posted results",
+    "evidence_quote": "The annualised rate of change in the API ADAD composite was -1·10 (SE 0·29) in the crenezumab group and -1·43 (0·29) in the placebo group (between-group difference 0·33 [95% CI -0·48 to 1·13]; p=0·43)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2023-08-08"
+  },
+  "summary": "In a phase 2 trial, crenezumab given for at least 260 weeks was tested against placebo on yearly change in cognition (API ADAD composite and FCSRT Cueing Index) in cognitively unimpaired PSEN1 E280A carriers; neither differed significantly (84 analysed per group, registry entry and published paper).",
+  "claim": "Crenezumab, given for at least 260 weeks (up to 720 mg under the skin every 2 weeks or 60 mg/kg into a vein every 4 weeks), slows cognitive decline (yearly change in the API ADAD composite and the FCSRT Cueing Index) more than placebo in cognitively unimpaired carriers of the PSEN1 E280A mutation.",
+  "tested_on": {
+    "description": "People aged 30 to 60 from one Colombian family group who carry the PSEN1 E280A mutation, which causes inherited early-onset Alzheimer's disease. They did not have mild cognitive impairment or dementia when they joined.",
+    "sample_size": 169,
+    "sample_unit": "mutation carriers who started"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary results are yearly rates of change from baseline up to about week 416, estimated with a random coefficient regression model. API ADAD composite cognitive test (points per year; 0 to 100; higher is better): crenezumab -1.10 (n=84), placebo -1.42 (n=84); difference 0.33 (95% confidence interval -0.48 to 1.13), p=0.43. Free and Cued Selective Reminding Task (FCSRT) Cueing Index (points per year; 0 to 1; higher is better): crenezumab -0.03 (n=84), placebo -0.04 (n=84); difference 0.008 (95% confidence interval -0.003 to 0.02), p=0.16. Neither difference was statistically significant. The published paper reports no significant effect on the removal of amyloid plaques or on other clinical outcomes; some amyloid beta measures in blood and spinal fluid did change more with crenezumab. In the first study period, serious adverse events were recorded in 23 of 84 carriers on crenezumab and 21 of 84 on placebo."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "crenezumab",
+    "anti-amyloid monoclonal antibody"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "crenezumab"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01998841",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41579901/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000050247",
+  "url": "https://deepfind.com/r/DF000000050247",
+  "content_hash": "sha256:0c77fb087b2a946c05b13b30c0ed02d4f9a873585bbb3a292486954aedcd056b"
+}

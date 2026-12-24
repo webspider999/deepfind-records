@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups, 12 weeks: AVP-786 capsules raised over 3 weeks to deudextromethorphan 28 mg with quinidine 4.9 mg twice daily, or to deudextromethorphan 42.63 mg with quinidine 4.9 mg twice daily, each then taken for 9 weeks, or matched placebo twice daily.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers 12 weeks, of which 9 were at the full dose; it does not cover longer treatment, other doses, or agitation in other kinds of dementia. The primary result does not describe the randomised people who had no aggressive behaviour at the start, because the analysis left them out. 173 of 198 people on 28 mg, 163 of 186 on 42.63 mg and 191 of 217 on placebo completed."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Assessment of the Efficacy, Safety, and Tolerability of AVP-786 (Deudextromethorphan Hydrobromide [d6-DM]/Quinidine Sulfate [Q]) for the Treatment of Agitation in Patients With Dementia of the Alzheimer's Type",
+      "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind, Placebo-controlled, Parallel-design Study to Assess the Efficacy, Safety, and Tolerability of AVP-786 (Deudextromethorphan Hydrobromide [d6-DM]/Quinidine Sulfate [Q]) for the Treatment of Agitation in Patients With Dementia of the Alzheimer's Type",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 601,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2026-12-14",
+      "briefSummary": "This study was conducted to evaluate the efficacy, safety, and tolerability of AVP-786 compared to placebo, for the treatment of agitation in participants with dementia of the Alzheimer's type."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03393520",
+    "record_id": "NCT03393520",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Change From Baseline to Week 12 in the CMAI Composite Score"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2023-12-14"
+  },
+  "summary": "In a phase 3 trial, AVP-786 (deudextromethorphan 28 or 42.63 mg with quinidine 4.9 mg) twice daily did not differ significantly from placebo on agitation (CMAI) at week 12 in people with Alzheimer's dementia, agitation and aggressive behaviour at the start (601 enrolled in all, registry entry).",
+  "claim": "AVP-786 (deudextromethorphan 28 mg or 42.63 mg with quinidine 4.9 mg) twice daily reduces agitation (CMAI total score at week 12) more than placebo in people with agitation in Alzheimer's disease dementia (trial 17-AVP-786-305).",
+  "tested_on": {
+    "description": "People aged 50 to 90 with probable Alzheimer's disease and moderate to severe agitation for at least 2 weeks that interfered with daily routine. The primary analysis covers only those who also had aggressive behaviour on the CMAI at the start.",
+    "sample_size": 601,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline in the Cohen-Mansfield Agitation Inventory (CMAI) total score at week 12 in people with aggressive behaviour at the start (least-squares mean; 29 to 203; higher is worse): 28 mg -20.7 (n=127), 42.63 mg -19.7 (n=126), placebo -18.0 (n=144). Difference from placebo: 28 mg -2.8 (95% confidence interval -6.0 to 0.5), p=0.096; 42.63 mg -1.7 (95% confidence interval -4.9 to 1.5), p=0.302. On the secondary outcome, change in the clinician's rating of agitation severity (CGIS-Agitation; 1 to 7; higher is worse), the 28 mg dose was better than placebo, -1.3 against -0.9 (p=0.002); the 42.63 mg dose was not significantly different, -1.1 (p=0.056). Serious adverse events, by the entry's table: 28 mg 7 of 197, 42.63 mg 8 of 186, placebo 5 of 216; deaths, in the same order: 1, 0, 3."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "AVP-786",
+    "deudextromethorphan",
+    "quinidine",
+    "agitation"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "deudextromethorphan and quinidine"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03393520"
+  },
+  "confidence_tier": "registry",
+  "id": "DF000000052769",
+  "url": "https://deepfind.com/r/DF000000052769",
+  "content_hash": "sha256:1ee62e9048cf3e48ea155015657f4d9986537573ca68fd8529734ace454832ca"
+}

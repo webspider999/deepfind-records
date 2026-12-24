@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups: TRx0237 16 mg/day, TRx0237 8 mg/day, or control tablets, all by mouth twice daily for 52 weeks. The entry says some control tablets contained a urinary discolorant; the published paper names it as methylthioninium chloride 4 mg twice weekly, intended to be inactive. Afterwards everyone could take 16 mg/day, open label, for another 12 months."
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The control was not a plain placebo: the published paper says it contained a low dose of a related compound and had activity of its own, which it infers from comparison with placebo groups of other trials, so this is not a clean comparison with no treatment. The primary outcomes cover 16 mg/day only; 8 mg/day was compared only in secondary outcomes, for which the entry posts no test. It does not cover use together with cholinesterase inhibitors or memantine, or people with a negative amyloid scan. Of the 266 people on control and 252 on 16 mg/day, 215 and 194 completed the 52 weeks."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Safety and Efficacy of TRx0237 in Subjects With Alzheimer's Disease Followed by Open-Label Treatment",
+      "officialTitle": "Randomized, Double-Blind, Placebo-Controlled, Three-Arm, 12-Month, Safety and Efficacy Study of TRx0237 Monotherapy in Subjects With Alzheimer's Disease Followed by a 12-Month Open-Label Treatment",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 598,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2025-09-04",
+      "briefSummary": "The purpose of this study is to determine the safety and efficacy of TRx0237 16 mg/day and 8 mg/day in the treatment of subjects with Alzheimer's Disease compared to placebo. In addition, an open-label, delayed-start phase is included to demonstrate a disease-modifying effect of TRx0237."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03446001",
+    "record_id": "NCT03446001",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "PMID 41570392, for the result of the comparison; registry entry, posted results, for the group values"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2023-04-04"
+  },
+  "summary": "In a phase 3 trial, hydromethylthionine mesylate 16 mg/day did not differ significantly from control tablets (some with low-dose related drug) on cognition or daily function at week 52 in mild cognitive impairment or Alzheimer's dementia (598 enrolled, all arms, registry entry and published paper).",
+  "claim": "Hydromethylthionine mesylate (TRx0237) 16 mg/day, taken without other Alzheimer's drugs, slows decline in cognition (ADAS-cog11) and daily function (ADCS-ADL23) over 52 weeks more than control tablets (some with low-dose methylthioninium chloride) in people with mild cognitive impairment or mild to moderate dementia due to Alzheimer's disease.",
+  "tested_on": {
+    "description": "People under 90 with probable Alzheimer's disease or mild cognitive impairment due to Alzheimer's, a positive amyloid PET scan and an MMSE score of 16 to 27. They could not have taken a cholinesterase inhibitor or memantine for at least 60 days. The published paper says somewhat under half had mild cognitive impairment and the rest had mild to moderate dementia.",
+    "sample_size": 598,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary results compare only 16 mg/day with control, as least-squares mean change from baseline at week 52. ADAS-cog11 (0 to 70; higher is worse): 16 mg/day 1.34 (n=189), control 1.71 (n=198). ADCS-ADL23 (0 to 78; higher is better): 16 mg/day -0.62 (n=191), control -0.77 (n=204). A third primary outcome counted side effects: serious adverse events in 18 of 252 people on 16 mg/day and 17 of 266 on control; other adverse events in 131 and 146. The entry posts no test of the difference; the published paper gives p-values of 0.5601 for ADAS-cog11 and 0.7431 for ADCS-ADL23, and puts the lack of a difference down to symptomatic activity in the control arm. Its other results were mixed. Among the results significantly in favour of 16 mg/day were a blood marker of nerve damage (neurofilament light chain) at 52 weeks and, in people with mild cognitive impairment, a cognition score at 78 and 104 weeks in those who started 16 mg/day early rather than after 52 weeks. In that same group daily function did not differ significantly (p-values 0.6015 and 0.7323), and no such cognition difference was seen in mild to moderate dementia. The paper also reports significantly less grey matter shrinkage at 52 and 104 weeks (8 and 16 mg/day taken together) and, in mild cognitive impairment only, a favourable difference in a blood marker of tau (pTau217) at 104 weeks. Whole brain volume at 52 weeks did not differ significantly in the whole trial (p-value 0.8359)."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "hydromethylthionine mesylate",
+    "tau aggregation inhibitor"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "hydromethylthionine mesylate"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03446001",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41570392/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000052963",
+  "url": "https://deepfind.com/r/DF000000052963",
+  "content_hash": "sha256:4c7b9b0ec82609529673c9cdab1fdf575f5cac39b42a9ee4fcb38c8b9a453f4b"
+}

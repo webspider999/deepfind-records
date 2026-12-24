@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2/3, randomised, quadruple-blind, parallel groups: fosgonimeton 40 mg or placebo, injected under the skin once daily for 26 weeks. The entry also reports a 70 mg group; it is not part of the primary analysis, and the published paper says randomisation to it was stopped during the trial.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The primary result covers 26 weeks at 40 mg in people not taking a cholinesterase inhibitor. It does not cover the 70 mg dose alone, longer treatment, or people before dementia. A separate analysis in the paper, of 173 people who were taking a cholinesterase inhibitor, with both doses pooled, also found no significant difference in cognition or daily function. In the primary analysis group, 122 of 143 people on fosgonimeton and 128 of 144 on placebo completed."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "ATH-1017 for Treatment of Mild to Moderate Alzheimer's Disease",
+      "officialTitle": "A Randomized, Placebo-Controlled, Double-Blind Study of ATH-1017 Treatment in Subjects With Mild to Moderate Alzheimer's Disease",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 554,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2025-04-04",
+      "briefSummary": "This study is designed to evaluate safety and efficacy of fosgonimeton (ATH-1017) in the treatment of mild to moderate Alzheimer's disease with a randomized treatment duration of 26-weeks."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT04488419",
+    "record_id": "NCT04488419",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "PMID 41393340, for the result of the comparison; registry entry, posted results, for the group values"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2024-07-15"
+  },
+  "summary": "In a phase 2/3 trial, fosgonimeton 40 mg injected daily did not differ significantly from placebo on a combined score of cognition and daily function at week 26 in mild to moderate Alzheimer's disease without cholinesterase inhibitors (287 analysed, registry entry and published paper).",
+  "claim": "Fosgonimeton (ATH-1017) 40 mg injected under the skin once daily improves a combined score of cognition and daily function (Global Statistical Test at week 26) more than placebo in people with mild to moderate Alzheimer's disease who are not taking a cholinesterase inhibitor (LIFT-AD trial).",
+  "tested_on": {
+    "description": "People aged 55 to 85 with probable Alzheimer's disease, mild to moderate dementia and an MMSE score of 14 to 24. The primary analysis covers only people not taking a cholinesterase inhibitor; memantine was not allowed.",
+    "sample_size": 549,
+    "sample_unit": "participants who started, all arms"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, Global Statistical Test score at week 26 (least-squares mean change from baseline, as a z-score averaging cognition on ADAS-Cog11 and daily function on ADCS-ADL23; higher is worse): fosgonimeton 40 mg -0.208 (n=143), placebo -0.126 (n=144). The entry posts no statistical test. The published paper reports a difference of -0.08 (p = 0.70), and no significant difference on the two parts of the score: ADAS-Cog11 (p = 0.35) and ADCS-ADL23 (p = 0.61). The paper also reports a nominally significant change in one exploratory blood biomarker, p-tau217, but not in three others (NfL, GFAP and p-tau181). Among everyone who was dosed, 10.7% on 40 mg and 4.6% on placebo left the study because of side effects, mostly injection site reactions. Serious adverse events, by the entry's table: 40 mg 11 of 224, 70 mg 3 of 107, placebo 15 of 218; no deaths."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "fosgonimeton",
+    "ATH-1017"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "fosgonimeton"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04488419",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41393340/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000053836",
+  "url": "https://deepfind.com/r/DF000000053836",
+  "content_hash": "sha256:3bb3a013dc8120cb318a1a800239b99b6167c99aca6fab2a97df26c6c84e01c9"
+}

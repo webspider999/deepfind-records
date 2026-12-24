@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: ladostigil 10 mg or placebo as identical-looking capsules, once daily by mouth, for 36 months. Assignment was 1 to 1, stratified by APOE4 genotype, at centres in Austria, Germany and Israel.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only one dose was tested, and only before dementia, so this does not cover higher doses or people who already have Alzheimer's dementia. Few people progressed in either group, and about half in each group did not complete the study (51 completed on ladostigil, 48 on placebo); people who progressed to Alzheimer's disease left the study at that point and count among those who did not complete it."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "A 3 Year Study to Evaluate the Safety and Efficacy of Low Dose Ladostigil in Patients With Mild Cognitive Impairment",
+      "officialTitle": "A 36-month, Multi-centre, Randomized, Double Blind, Placebo-controlled Study to Evaluate the Safety and Efficacy of Low Dose Ladostigil in Patients With Mild Cognitive Impairment (MCI)",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 210,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2017-06-15",
+      "briefSummary": "The purpose of this study is to determine whether treatment with the investigational drug ladostigil will delay the onset of Alzheimer's disease(AD) in patients with Mild Cognitive Impairment (MCI). MCI is now recognized as a precursor to AD and clinical tools are available to assess cognitive performance at this earlier stage. Ladostigil is currently under investigation for the treatment of AD. In this study, the investigators will be examining ladostigil at a lower dose level. At this dose level, ladostigil has been shown to reduce signs of early memory loss in animals. Thus, in this study the investigators are attempting to determine if earlier invention with a lower dose of ladostigil will significantly reduce initial memory loss and delay the subsequent progression to more serious cognitive dysfunction."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01429623",
+    "record_id": "NCT01429623",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "PMID 31492718, for the result of the comparison; registry entry, posted results, for the group values"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2016-09"
+  },
+  "summary": "In a phase 2 trial, ladostigil 10 mg daily was tested against placebo on progression from mild cognitive impairment to Alzheimer's disease over 36 months; there was no statistically significant difference (registry entry and published paper).",
+  "claim": "Ladostigil 10 mg once daily lowers the risk of progressing to Alzheimer's disease within 36 months more than placebo in people with mild cognitive impairment.",
+  "tested_on": {
+    "description": "People aged 55 to 85 with mild cognitive impairment, not Alzheimer's dementia: a Clinical Dementia Rating (CDR) of 0.5, an MMSE score above 24 and a low score on a memory test. The published paper says they also had shrinkage of the medial temporal lobe, a brain area used in memory.",
+    "sample_size": 210,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, number of people who progressed from mild cognitive impairment to Alzheimer's disease (a CDR score of 1 or more) over 36 months: ladostigil 14 (n=99), placebo 21 (n=103). The published paper reports a non-significant comparison (log-rank test p = 0.162). The posted odds ratio is 1.55 (95% confidence interval 0.74 to 3.25); the entry does not say which way it runs, but the posted counts give the same figure when the odds of progressing on placebo are divided by the odds on ladostigil, so a figure above 1 favours ladostigil. The interval includes no difference. The paper also reports no significant effects on the secondary scales of cognition, daily function and mood. It reports that whole-brain and hippocampus volumes, which are brain scan measures, decreased more with placebo than with ladostigil (p = 0.025 and p = 0.043); the registry entry agrees for the whole brain but says there was no such difference for the hippocampus. Serious adverse events over 36 months, by the entry's table: ladostigil 26 of 103, placebo 28 of 107; deaths, in the same order: 1, 0.",
+    "effect": {
+      "measure": "Odds Ratio (OR), odds of progressing on placebo divided by the odds on ladostigil: Conversion From Mild Cognitive Impairment to Alzheimer's Disease Compared to Placebo",
+      "value": 1.55,
+      "interval_low": 0.74,
+      "interval_high": 3.25,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "ladostigil"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "ladostigil"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01429623",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31492718/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000049568",
+  "url": "https://deepfind.com/r/DF000000049568",
+  "content_hash": "sha256:73fc7abd8cb92bd3a5e44caab6dfa93a50d5378fd9eca60ee720d2fd435b3a47"
+}

@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: benfotiamine 600 mg a day by mouth (300 mg in the morning and 300 mg in the evening) or placebo, for one year. Stable Alzheimer's drugs could be continued.",
+    "preregistered": true
+  },
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A small pilot trial, sized to detect a 3-point difference on ADAS-Cog, so a smaller effect could have been missed. It does not cover other doses, longer treatment, moderate or severe Alzheimer's disease, or people without a positive amyloid scan."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Benfotiamine in Alzheimer's Disease: A Pilot Study",
+      "officialTitle": "Benfotiamine in Alzheimer's Disease: A Pilot Study",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 71,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2022-06-28",
+      "briefSummary": "General Investigational Plan\n\nStudy Objectives The goal of this proposal is to determine whether enhancing brain glucose utilization minimizes cognitive decline in patients with Amnestic Mild Cognitive Impairment (AMCI) or mild Alzheimer's disease (AD) dementia. We propose a proof of concept double-blind, placebo controlled pilot study to determine if increasing brain thiamine availability with the investigational new drug benfotiamine, will minimize the decline in glucose utilization and slow the cognitive decline associated with the progression AMCI/AD dementia.\n\nSpecifically, our objectives are two-fold:\n\n* To test whether increasing brain thiamine by administering 600 mg per day (300 mg/morning and 300 mg/evening) of benfotiamine for one year can slow cognitive decline in these patients as measured with the Alzheimer's Disease Assessment Scale (ADAS-COG).\n* To determine whether increasing brain thiamine availability with 600 mg (300 mg/morning and 300 mg/evening) per day of benfotiamine for one year can slow the decline in brain glucose metabolism in these patients as measured with Fluorodeoxyglucose Positron Emission Tomography(FGPET) in the posterior cingulate.\n\nWe will also carry out the following secondary objectives:\n\n* Assess if there are differences in secondary clinical outcome measures (NPI, ADCSADL, CDR, Buschke) between benfotiamine and placebo groups and whether specific cognitive domains (ie: activities of daily living, learning and memory verbal memory, behavioral, etc.) are driving these changes.\n* Compare ADAS-COG change scores in the benfotiamine and placebo groups within and between strata that were defined by initial cognitive impairment, to attempt to identified the population that most benefits from benfotiamine.\n* Compare changes in glucose utilization between the benfotiamine and placebo groups in secondary Regions of Interest (ROIs) including the hippocampus, prefrontal regions and entorhinal cortex.\n* Compare changes in whole brain glucose utilization between the benfotiamine and placebo groups using statistical parametric mapping (SPM).\n* Assess the correlation between changes in glucose utilization with changes in ADAS Cog.\n* Determine if ApoE4 genotype alters the response to benfotiamine."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02292238",
+    "record_id": "NCT02292238",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 33074237",
+    "evidence_quote": "Change From Baseline in ADAS-Cog Score"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2020-09-08"
+  },
+  "summary": "In a small phase 2 pilot trial, benfotiamine 300 mg twice daily was tested against placebo on cognition (ADAS-Cog) over 1 year in amyloid-positive mild cognitive impairment or mild Alzheimer's dementia; no statistically significant difference (71 enrolled, registry entry and published paper).",
+  "claim": "Benfotiamine 300 mg twice daily slows cognitive decline (ADAS-Cog at 1 year) more than placebo in people with amnestic mild cognitive impairment or mild dementia due to Alzheimer's disease and a positive amyloid scan.",
+  "tested_on": {
+    "description": "People aged 60 or older with amnestic mild cognitive impairment or probable Alzheimer's dementia, a positive amyloid PET scan and an MMSE score of 21 or more, living at home. Stable Alzheimer's drugs were allowed.",
+    "sample_size": 71,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean change in ADAS-Cog at 1 year (0 to 70; higher is worse): benfotiamine 1.39 (n=34), placebo 3.26 (n=36); p=0.125, against a stated threshold of 0.05. The published paper gives a p-value of 0.162 for these same means, in everyone randomised, and 0.125 with one placebo patient left out who had taken benfotiamine. With that patient left out, the paper's text gives two other tests as significant (p = 0.035 and p = 0.049), but a note under its results table gives higher values, which appear to be for the same tests and are not significant (0.056 and 0.069); in everyone randomised, no test was significant. One secondary outcome, the change in the global Clinical Dementia Rating score at 1 year, favoured benfotiamine: 0.05 (n=34) against 0.22 (n=36) with placebo (a posted mean change; higher is worse), p=0.0337; the paper reports no significant difference on the sum-of-boxes version of this scale (p = 0.078). The other four posted secondary outcomes (brain glucose use, daily functioning, neuropsychiatric symptoms and a memory test) showed no statistically significant difference. The paper also reports a smaller rise in blood levels of AGE, a group of sugar-related compounds, with benfotiamine (p = 0.044), measured in a small part of the group. It reports a better FDG PET pattern score at one year (p = 0.002), but the groups already differed on it at the start and the change over the year did not differ (p = 0.638). The authors still describe the drug as possibly effective. Serious adverse events, by the entry's table: benfotiamine 3 of 34, placebo 3 of 36; no deaths.",
+    "p_value": 0.125,
+    "effect": {
+      "measure": "Mean Difference (Net), Placebo minus Benfotiamine: Change From Baseline in ADAS-Cog Score",
+      "value": 1.8691
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "benfotiamine"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Benfotiamine"
+    },
+    {
+      "type": "condition",
+      "name": "Mild cognitive impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02292238",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33074237/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000051120",
+  "url": "https://deepfind.com/r/DF000000051120",
+  "content_hash": "sha256:7e9e5ac79cac19e486f702e74185b6b52c754136a47e324547f44e2c7e14fa69"
+}

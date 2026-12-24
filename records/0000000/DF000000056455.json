@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "People were treated for about 7 months on average (both trials together), not the planned 5 to 8 years, so this does not show whether longer treatment prevents or delays Alzheimer's disease. The trial's other aim, to delay mild cognitive impairment or dementia due to Alzheimer's disease, could not be tested and is not part of the claim. The authors say that the early stop kept them from reaching any of the planned objectives, and that the long-term effects of umibecestat remain unknown. The significance tests come from two trials pooled, not from this one alone. The authors read the worsening as a mild, reversible side effect that does not point to loss of nerve cells; close to half of the people had no assessment after stopping. It says nothing about other doses or about people who already have symptoms. The CAD106 vaccine cohort was also ended early, after the umibecestat decision; this result is not about CAD106 and does not count against it."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "briefTitle": "A Study of CAD106 and CNP520 Versus Placebo in Participants at Risk for the Onset of Clinical Symptoms of Alzheimer's Disease",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 480,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2021-07-08",
+      "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Two-cohort, Parallel Group Study to Evaluate the Efficacy of CAD106 and CNP520 in Participants at Risk for the Onset of Clinical Symptoms of Alzheimer's Disease.",
+      "briefSummary": "The purpose of this study was to test whether two investigational drugs called CAD106 and CNP520, administered separately, could slow down the onset and progression of clinical symptoms associated with Alzheimer's disease (AD) in participants at the risk to develop clinical symptoms based on their age and genotype."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02565511",
+    "record_id": "NCT02565511",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 39320017",
+    "evidence_quote": "Change in the Alzheimer's Prevention Initiative Composite Cognitive (APCC) Test Score"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2020-04-30"
+  },
+  "summary": "In a phase 2/3 prevention trial, umibecestat (CNP520) 50 mg daily was tested against placebo in cognitively unimpaired APOE4 homozygotes aged 60 to 75; it was stopped early for mildly worse cognition, which later reversed, brain volume loss and weight loss (registry entry and published paper).",
+  "claim": "In Generation Study 1, umibecestat (CNP520) 50 mg once daily preserves cognition (API composite cognitive score) better than placebo during treatment in cognitively unimpaired APOE4 homozygotes aged 60 to 75.",
+  "tested_on": {
+    "description": "415 people aged 60 to 75 without cognitive impairment who carry two copies of the APOE4 gene and so have a raised risk of Alzheimer's disease; they had no diagnosis of Alzheimer's disease or mild cognitive impairment. Treatment with cholinesterase inhibitors or memantine was not allowed."
+  },
+  "method": {
+    "description": "Phase 2/3, randomised, quadruple-blind, two separate cohorts. Cohort II, judged here: umibecestat (CNP520) 50 mg capsules once daily (251 people) or matching placebo (164 people), planned for 5 to 8 years. Cohort I: CAD106 vaccine 450 µg with alum by injection into a muscle at weeks 1, 7 and 13 and then every 13 weeks (42 people), or placebo with alum (23 people).",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. The entry says: \"The study was terminated due to unexpected changes in cognitive function, brain volume loss, and body weight loss.\" The published paper says this followed a planned review by the data monitoring committee of umibecestat data pooled from this trial and its sister trial, Generation Study 2. Posted primary result, mean change from baseline in the API composite cognitive score (0 to 100; higher is better), umibecestat against placebo: week 26 -3.3 (n=154) against -1.0 (n=105); week 52 0.3 (n=64) against 2.2 (n=36); week 78 -4.1 (n=7) against 2.4 (n=8); week 104 -6.7 (n=3), with no placebo value; last visit on treatment -1.7 (n=179) against 0.1 (n=125); last visit off treatment -0.1 (n=166) against 0.2 (n=90). The entry posts no statistical test. The other primary outcome, time to a diagnosis of mild cognitive impairment or dementia due to Alzheimer's disease, could not be analysed because few events occurred; the estimated share without an event was 0.98 on umibecestat and 0.98 on placebo at week 26, 0.93 and 0.95 at week 52, and 0.88 and 0.85 at week 78 (18 and 9 people left), unchanged at week 104. Treatment lasted 7.0 months on average in the two trials. The published paper pools both trials, so it also covers a 15 mg dose and people with one APOE4 copy, whom this trial did not have. Among the 1090 people treated for at least 3 months it reports a small but statistically significant worsening against placebo on the API composite cognitive score and on the RBANS cognitive battery (lower is worse; mean change -3.0 against -0.2 at the last visit on treatment), not on the Clinical Dementia Rating sum of boxes. The worsening was there by week 13, did not grow with longer treatment, and was no longer significant some months after the drug was stopped (RBANS -1.5 against -1.0). Harm in this trial: annualised whole brain volume change at week 26 was -0.9318% on umibecestat (n=145) and -0.4616% on placebo (n=104); weight decrease was reported as an adverse event in 7 of 249 against 1 of 163 people, abnormal dreams in 19 of 249 against 5 of 163, and anxiety in 11 of 249 against 0 of 163; serious adverse events in 8 of 249 against 7 of 163. In the pooled paper the mean weight change on treatment was -2.2 kg against -0.7 kg; weight and brain volume partly recovered after the drug was stopped."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects",
+    "Interim Analysis"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "umibecestat",
+    "CNP520",
+    "BACE-1 inhibitor",
+    "prevention"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "umibecestat"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02565511",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39320017/"
+  },
+  "id": "DF000000056455",
+  "url": "https://deepfind.com/r/DF000000056455",
+  "content_hash": "sha256:4a01a5336f5517d40068bbc16a12c63c3756ba3e97ddf436c796b7ad6c9de0dd"
+}

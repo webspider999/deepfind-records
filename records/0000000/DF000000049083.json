@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: PF-04447943 25 mg tablets or matching placebo tablets, by mouth, every 12 hours for 12 weeks. The published paper describes PF-04447943 as a phosphodiesterase 9A inhibitor and says cholinesterase inhibitors and memantine were excluded during the trial.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One dose for 12 weeks only, so it does not cover other doses or longer treatment. It does not cover use together with a cholinesterase inhibitor or memantine, severe Alzheimer's disease, or people before dementia."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "A Study Of PF-04447943 Compared To Placebo In Subjects With Mild To Moderate Alzheimer's Disease",
+      "officialTitle": "A PHASE 2 MULTICENTER, DOUBLE BLIND, PLACEBO CONTROLLED, PARALLEL GROUP STUDY OF PF-04447943 IN SUBJECTS WITH MILD TO MODERATE ALZHEIMER'S DISEASE",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 191,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2020-11-19",
+      "briefSummary": "The purpose of this study is to evaluate the effects of PF-04447943 compared to placebo on cognitive, behavioral and overall symptoms of Alzheimer's disease; evaluate the safety and tolerability of PF-0444793 compared to placebo; and determine the levels of PF-04447943 in the plasma over the course of the study."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00930059",
+    "record_id": "NCT00930059",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 24801218",
+    "evidence_quote": "Change From Baseline in Alzheimer's Disease Assessment Scale-Cognitive Subscale 70 (ADAS-Cog 70) at Week 12"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2010-09-22"
+  },
+  "summary": "In a phase 2 trial, PF-04447943 25 mg every 12 hours was tested against placebo on cognition (ADAS-Cog 70) over 12 weeks in mild to moderate Alzheimer's disease; there was no statistically significant difference (191 enrolled, registry entry and published paper).",
+  "claim": "PF-04447943 25 mg every 12 hours improves cognition (ADAS-Cog 70 at week 12) more than placebo in people with mild to moderate Alzheimer's disease who are not taking a cholinesterase inhibitor or memantine.",
+  "tested_on": {
+    "description": "People aged 55 to 85 with mild to moderate Alzheimer's disease (MMSE score 14 to 26) in good general health. Nobody could have used donepezil, rivastigmine, galantamine or memantine within 12 weeks of the start. People with a history of stroke or a seizure disorder could not join.",
+    "sample_size": 191,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline in ADAS-Cog 70 at week 12 (least-squares mean change; 0 to 70; higher is worse, so a negative change is an improvement): PF-04447943 -1.91 (n=80), placebo -1.60 (n=93); difference -0.31 (90% confidence interval -1.52 to 0.90), p=0.3353. The entry says this test was one-sided with a 0.05 threshold. The other posted primary outcome was only the score at baseline: 22.66 with PF-04447943 and 21.87 with placebo. The published paper reports no statistically significant difference on the two secondary measures either, the Neuropsychiatric Inventory and the Clinical Global Impression-Improvement scale. It reports more diarrhoea (5.5% against 3%), nausea (5.5% against 1%) and stopping because of adverse events (6.6% against 2%) with PF-04447943 than with placebo. Serious adverse events, by the entry's table: PF-04447943 3 of 91, placebo 4 of 100.",
+    "p_value": 0.3353,
+    "effect": {
+      "measure": "LS mean difference, PF-04447943 minus Placebo: Change From Baseline in Alzheimer's Disease Assessment Scale-Cognitive Subscale 70 (ADAS-Cog 70) at Week 12",
+      "value": -0.31,
+      "interval_low": -1.52,
+      "interval_high": 0.9,
+      "interval_level": 90
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "PF-04447943",
+    "phosphodiesterase 9A inhibitor"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "PF-04447943"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00930059",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/24801218/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000049083",
+  "url": "https://deepfind.com/r/DF000000049083",
+  "content_hash": "sha256:4ed96861fdacf4438828ff8ca3500a5f7d94856cc7b6f804440e40416bc99f2e"
+}

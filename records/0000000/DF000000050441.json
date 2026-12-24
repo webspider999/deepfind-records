@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, double-blind, parallel groups: idalopirdine 10 mg, idalopirdine 30 mg or matching placebo, each taken by mouth once daily for 24 weeks. Everyone also took donepezil 10 mg a day. The 30 mg dose was tested first, and a dose had to beat placebo on cognition and on either daily functioning or global impression to count as effective.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers only 24 weeks of 10 mg or 30 mg a day added to donepezil. It does not cover higher doses, idalopirdine without donepezil or with another cholinesterase inhibitor or memantine, severe Alzheimer's disease, or people before dementia."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Idalopirdine in Patients With Mild-moderate Alzheimer's Disease Treated With Donepezil",
+      "officialTitle": "Randomised, Double-blind, Parallel-group, Placebo-controlled, Fixed-dose Study of Idalopirdine in Patients With Mild-moderate Alzheimer's Disease Treated With Donepezil",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 858,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2018-02-20",
+      "briefSummary": "To establish efficacy of Idalopirdine as adjunctive therapy to donepezil for symptomatic treatment of patients with mild-to-moderate Alzheimer's disease (AD)."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02006641",
+    "record_id": "NCT02006641",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 29318278",
+    "evidence_quote": "Change in Cognition"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2016-12"
+  },
+  "summary": "In a phase 3 trial, idalopirdine 10 or 30 mg daily added to donepezil was tested against placebo on cognition (ADAS-Cog) over 24 weeks in mild to moderate Alzheimer's disease; neither dose showed a statistically significant advantage (858 enrolled, registry entry and published paper).",
+  "claim": "Idalopirdine 10 mg or 30 mg once daily added to donepezil improves cognition (ADAS-Cog change at week 24) more than adding placebo in people with mild to moderate Alzheimer's disease (STARBEAM trial).",
+  "tested_on": {
+    "description": "Outpatients aged 50 or older with probable Alzheimer's disease of mild to moderate severity, on stable donepezil treatment and with a reliable caregiver. People taking memantine, or who had taken it in the 2 months before screening, could not join.",
+    "sample_size": 858,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change in ADAS-Cog total score from baseline to week 24 (least-squares mean change; scale 0 to 70; higher is worse): idalopirdine 30 mg 1.27 (n=275), idalopirdine 10 mg 0.55 (n=282), placebo 0.64 (n=278). Difference from placebo for 30 mg 0.63 (95% confidence interval -0.38 to 1.65), p=0.2223; for 10 mg -0.09 (95% confidence interval -1.10 to 0.92), p=1.000; a negative difference favours idalopirdine, and both p-values are corrected for multiple testing. The published paper says that the 10 mg dose was not formally compared with placebo, because the 30 mg dose had shown no significant effect. Serious adverse events, by the entry's table: 10 mg 13 of 285, 30 mg 15 of 281, placebo 12 of 282; deaths, in the same order: 0, 1, 1.",
+    "p_value": 0.2223,
+    "effect": {
+      "measure": "Mean Difference (Final Values), Idalopirdine 30 mg minus Placebo: Change in Cognition",
+      "value": 0.63,
+      "interval_low": -0.38,
+      "interval_high": 1.65,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "idalopirdine",
+    "5-HT6 receptor antagonist"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "idalopirdine"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02006641",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29318278/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000050441",
+  "url": "https://deepfind.com/r/DF000000050441",
+  "content_hash": "sha256:e4b8fe468ccf93675c6613acb27b9a711c4315d71ecd357f4dd8886f720f2bac"
+}

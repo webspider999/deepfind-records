@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, double-blind, parallel groups: carriers stayed on the treatment they had been randomised to in the main trial, crenezumab (720 mg under the skin every 2 weeks or 60 mg/kg into a vein every 4 weeks) or matching placebo, for at least 260 weeks. They had up to three brain scans with the tau tracer [18F]GTP1: the first between weeks 130 and 224 of the main trial, the second between weeks 248 and 260, and an optional third. A group without the mutation, all on placebo, was also scanned but was not part of the primary comparison.",
+    "preregistered": true
+  },
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a result about a brain scan marker in one brain region, not about memory or daily function. The first tau scan was taken after at least 130 weeks of treatment, so any earlier effect on tau could not be seen. It was a small group who chose to join, and it does not cover people without this mutation, people with symptoms, or other doses. With 44 and 39 people, the substudy was too small to settle the question."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Tau Positron Emission Tomography (PET) Longitudinal Substudy Associated With: Study of Crenezumab Versus Placebo in Preclinical Presenilin1 (PSEN1) E280A Mutation Carriers in the Treatment of Autosomal-Dominant Alzheimer's Disease",
+      "officialTitle": "Tau PET Longitudinal Substudy Associated With: A Double-Blind, Placebo-Controlled Parallel-Group Study in Preclinical PSEN1 E280A Mutation Carriers Randomized to Crenezumab or Placebo, and in Non-randomized, Placebo-treated Non-carriers From the Same Kindred, to Evaluate the Efficacy and Safety of Crenezumab in the Treatment of Autosomal-Dominant Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 114,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2024-03-15",
+      "briefSummary": "This substudy will evaluate the effect of crenezumab on the longitudinal tau burden in a subgroup of preclinical Presenilin1 (PSEN1) E280A mutation carriers and non-carriers, who were enrolled in study NCT01998841 (GN28352). Participants will receive up to three intravenous (IV) injections of \\[\\^18F\\] Genentech Tau Probe 1 (GTP1) and will undergo a tau positron emission tomography (PET) scan after each IV injection of \\[18\\^F\\]GTP1. The purpose of this substudy is to increase the understanding of disease progression in the preclinical stage of familial Alzheimer's Disease (AD)."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03977584",
+    "record_id": "NCT03977584",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Annualized Rate of Change in Tau Burden"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2022-04-19"
+  },
+  "summary": "In a small tau PET substudy of a larger phase 2 trial, crenezumab was tested against placebo on yearly change in tau signal in the entorhinal cortex in preclinical PSEN1 E280A mutation carriers; there was no statistically significant difference (44 and 39 carriers analysed, registry entry).",
+  "claim": "Crenezumab (720 mg under the skin every 2 weeks or 60 mg/kg into a vein every 4 weeks) slows the build-up of tau in the entorhinal cortex (yearly change in [18F]GTP1 PET signal) more than placebo in preclinical PSEN1 E280A mutation carriers.",
+  "tested_on": {
+    "description": "Carriers of the PSEN1 E280A mutation, which causes an inherited (autosomal-dominant) form of Alzheimer's disease, who were already taking part in the main crenezumab trial (NCT01998841) and agreed to tau scans. The entry describes them as preclinical: to join the main trial they could not have mild cognitive impairment or dementia due to Alzheimer's disease.",
+    "sample_size": 83,
+    "sample_unit": "mutation carriers who started"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, yearly rate of change in tau PET signal in the entorhinal cortex from the first tau scan, up to week 149 (mean SUVR per year from a random coefficient regression model; the entry does not say which direction is better, but describes tau as a protein that builds up in Alzheimer's disease and damages brain cells): crenezumab 0.0124 (n=44), placebo 0.0254 (n=39); difference -0.0130 (95% confidence interval -0.0327 to 0.0068), p=0.1953.",
+    "p_value": 0.1953,
+    "effect": {
+      "measure": "Difference in Annualized Rate of Change, Crenezumab - Mutation Carriers minus Placebo - Mutation Carriers: Annualized Rate of Change in Tau Burden",
+      "value": -0.013,
+      "interval_low": -0.0327,
+      "interval_high": 0.0068,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "crenezumab",
+    "tau PET"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "crenezumab"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03977584"
+  },
+  "confidence_tier": "registry",
+  "id": "DF000000053545",
+  "url": "https://deepfind.com/r/DF000000053545",
+  "content_hash": "sha256:ea65e6956510b495a1ea8d998c98b72a1e445e5ee52000caee3891d330cbd8f8"
+}

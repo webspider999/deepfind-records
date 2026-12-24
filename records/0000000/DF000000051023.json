@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, double-blind, parallel groups: BI 409306 tablets 10 mg, 25 mg or 50 mg once daily or 25 mg twice daily, or matching placebo, by mouth for 12 weeks, after a 2-week single-blind placebo run-in. Cholinesterase inhibitors and memantine were not allowed in the 3 months before screening.",
+    "preregistered": true
+  },
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Small groups: 16 to 20 people analysed per dose for the primary outcome; the published paper says 288 people were planned and 128 were randomised. The same paper reports the opposite ADAS-cog11 result in the twin trial NCT02337907, where 25 mg twice daily was significantly worse than placebo. Tested for 12 weeks only and up to 50 mg a day, so it does not cover longer treatment or higher doses. It does not cover people who already have dementia, or use together with a cholinesterase inhibitor or memantine."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Alzheimer Disease Proof of Concept Study With BI 409306 Versus Placebo",
+      "officialTitle": "A Multi-centre, Double-blind, Parallel-group, Randomized Controlled Study to Investigate the Efficacy, Safety and Tolerability of Orally Administered BI 409306 During a 12-week Treatment Period Compared to Placebo in Patients With Alzheimer Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 128,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2018-11-28",
+      "briefSummary": "The study is designed to compare the effects of 4 different doses of orally administered BI 409306 to placebo in patients with Alzheimers Disease"
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02240693",
+    "record_id": "NCT02240693",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Abstract or full text of PMID 30755255; numbers from the registry entry's posted results",
+    "evidence_quote": "A prespecified pooled analysis of the primary endpoint revealed no significant changes in NTB total composite z-score at week 12 in the BI 409306 treatment groups compared with placebo, with similar findings observed in the individual studies."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2017-10-09"
+  },
+  "summary": "In a phase 2 trial, BI 409306 at four oral doses of 10 to 50 mg daily was tested against placebo on a cognitive test battery over 12 weeks in prodromal Alzheimer's disease; no significant difference, but too few people to settle it (128 enrolled of 288 planned, registry entry and published paper).",
+  "claim": "BI 409306 at 10 mg, 25 mg or 50 mg once daily or 25 mg twice daily improves cognition (Neuropsychological Test Battery total z-score at week 12) more than placebo in people with prodromal Alzheimer's disease (trial 1289.5).",
+  "tested_on": {
+    "description": "People aged 55 or over with prodromal Alzheimer's disease, not dementia: an MMSE score of 24 or more, a global Clinical Dementia Rating of 0 or 0.5, poor memory on testing, and signs of Alzheimer's disease in spinal fluid or on an amyloid scan. They had not taken prescribed Alzheimer's drugs in the 3 months before screening.",
+    "sample_size": 128,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline in the Neuropsychological Test Battery total z-score at week 12 (least-squares mean; a positive change is an improvement): 10 mg once daily 0.35 (n=20), 25 mg once daily 0.20 (n=19), 50 mg once daily 0.26 (n=16), 25 mg twice daily 0.32 (n=18), all BI 409306 doses together 0.29 (n=73), placebo 0.27 (n=39). Difference from placebo (95% confidence interval, p-value not adjusted for multiple tests): 10 mg once daily 0.07 (-0.074 to 0.223, p=0.3236); 25 mg once daily -0.07 (-0.220 to 0.082, p=0.3694); 50 mg once daily -0.02 (-0.171 to 0.139, p=0.8374); 25 mg twice daily 0.05 (-0.106 to 0.199, p=0.5484); all doses together 0.01 (-0.092 to 0.121, p=0.7905). The second posted primary result combines this trial with its twin NCT02337907, which was in mild Alzheimer's disease; it also showed no statistically significant difference for any dose, with p=0.6492 for all doses together. One posted secondary result favoured the drug: change in ADAS-cog11 (0 to 70; higher is worse) was -1.27 (n=19) with 25 mg twice daily and 1.24 (n=38) with placebo, p=0.0209, not adjusted for multiple tests; the other three doses did not differ significantly from placebo on it, and no dose did on the other two posted secondary scales (CDR-SB and daily living)."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "BI 409306",
+    "phosphodiesterase 9 inhibitor",
+    "prodromal Alzheimer's disease"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "BI 409306"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02240693",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30755255/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000051023",
+  "url": "https://deepfind.com/r/DF000000051023",
+  "content_hash": "sha256:13c0616148aedd38084a3b4429e92f7a1409e0b15386f15c26f44667483cb986"
+}

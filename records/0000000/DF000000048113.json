@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, triple-blind, parallel groups: simvastatin 40 mg nightly for 1 month, then 80 mg nightly for 8 months, or matching placebo nightly for 9 months. Spinal fluid was taken at the start and at month 9."
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The primary result is about a spinal fluid marker only; the trial did not test whether simvastatin prevents or delays Alzheimer's disease. It does not cover people who already have dementia, other statins, or use beyond 9 months."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Evaluating Simvastatin's Potential Role in Therapy",
+      "officialTitle": "Effect of Statins on Pathobiology of Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 103,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2019-03-05",
+      "briefSummary": "The purpose of this study is to see how simvastatin, a cholesterol-lowering drug, affects processes related to the development of Alzheimer's disease, including: 1) levels of a substance called beta-amyloid-42 found in the spinal fluid surrounding the brain, 2) blood flow in the brain, 3) inflammation in the brain, and 4) cognitive function."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00486044",
+    "record_id": "NCT00486044",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Change in Cerebrospinal Fluid (CSF) Beta-amyloid-42"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2009-06"
+  },
+  "summary": "In a phase 2 trial (ESPRIT), simvastatin, raised to 80 mg nightly, was tested against placebo on spinal fluid beta-amyloid-42 over 9 months in adults with a parent with Alzheimer's disease; there was no statistically significant difference (100 randomised, registry entry).",
+  "claim": "Simvastatin 40 mg nightly for 1 month, then 80 mg nightly for 8 months, changes spinal fluid beta-amyloid-42 levels at 9 months more than placebo in middle-aged adults without dementia who have a parent with Alzheimer's disease.",
+  "tested_on": {
+    "description": "Adults aged 35 to 69 who had a parent with Alzheimer's disease and no history of dementia themselves. They were not taking cholesterol-lowering medicine, and people at high vascular risk, for whom placebo would not be ethical, could not join.",
+    "sample_size": 100,
+    "sample_unit": "participants randomised"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean change in spinal fluid beta-amyloid-42 from baseline to 9 months (ng/L; the entry does not say which direction is better): simvastatin -5.2 (n=48), placebo -3.1 (n=45); p=0.966. Among the secondary outcomes, delayed word recall (mean change in adjusted words recalled) did not differ significantly: simvastatin 0.40 (n=48), placebo 0.26 (n=46); p=0.210. Nor did a blood marker of inflammation, hs-CRP (p=0.113). Blood flow in one brain region, the posterior cingulate cortex, did differ in a smaller MRI part of the trial: mean change 4.09 mL/100 g/min with simvastatin (n=24) and -5.08 with placebo (n=17); p=0.015.",
+    "p_value": 0.966
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "simvastatin",
+    "statin",
+    "prevention"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "simvastatin"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00486044"
+  },
+  "confidence_tier": "registry",
+  "id": "DF000000048113",
+  "url": "https://deepfind.com/r/DF000000048113",
+  "content_hash": "sha256:729f6f0b7daada366a6f108ddd8610297e2e79c55bc8d358694ce6ced47320d1"
+}

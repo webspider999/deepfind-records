@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2/3, randomised, quadruple-blind, parallel groups: insulin (Humulin R U-100) 20 IU or placebo, breathed in through the nose from a metered-dose device twice daily, after breakfast and dinner, for 12 months. After that, everyone received the insulin open label for 6 months.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers one dose of one type of insulin, given with one nasal device for 12 blinded months. It does not cover other doses, other insulins or devices, or moderate to severe Alzheimer's disease. The first 49 people, who used the earlier device, are not in the main result, and the paper says that problems with the nasal device make the result harder to interpret. The primary result is for both diagnoses together, not for each one separately."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "The Study of Nasal Insulin in the Fight Against Forgetfulness (SNIFF)",
+      "officialTitle": "Therapeutic Effects of Intranasally-Administered Insulin in Adults With Amnestic Mild Cognitive Impairment (aMCI) or Mild Alzheimer's Disease (AD)",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 240,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2024-11-20",
+      "briefSummary": "An urgent need exists to find effective treatments for Alzheimer's disease (AD) that can arrest or reverse the disease at its earliest stages. The emotional and financial burden of AD to patients, family members, and society is enormous, and is predicted to grow exponentially as the median population age increases. Current FDA-approved therapies are modestly effective at best. This study will examine a novel therapeutic approach using intranasal insulin (INI) that has shown promise in short-term clinical trials. If successful, information gained from the study has the potential to move INI forward rapidly as a therapy for AD. The study will also provide evidence for the mechanisms through which INI may produce benefits by examining key cerebral spinal fluid (CSF) biomarkers and hippocampal/entorhinal atrophy. These results will have considerable clinical and scientific significance, and provide therapeutically-relevant knowledge about insulin's effects on AD pathophysiology. Growing evidence has shown that insulin carries out multiple functions in the brain, and that insulin dysregulation may contribute to AD pathogenesis.\n\nThis study will examine the effects of intranasally-administered insulin on cognition, entorhinal cortex and hippocampal atrophy, and cerebrospinal fluid (CSF) biomarkers in amnestic mild cognitive impairment (aMCI) or mild AD. It is hypothesized that after 12 months of treatment with INI compared to placebo, subjects will improve performance on a global measure of cognition, on a memory composite and on daily function. In addition to the examination of CSF biomarkers and hippocampal and entorhinal atrophy, the study aims to examine whether baseline AD biomarker profile, gender, or Apolipoprotein epsilon 4 (APOE-ε4) allele carriage predict treatment response.\n\nIn this study, 240 people with aMCI or AD will be given either INI or placebo for 12 months, following an open-label period of 6 months where all participants will be given active drug. The study uses insulin as a therapeutic agent and intranasal administration focusing on nose to brain transport as a mode of delivery."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01767909",
+    "record_id": "NCT01767909",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "PMID 32568367, for the result of the comparison; registry entry, posted results, for the group values"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2018-12-11"
+  },
+  "summary": "In a phase 2/3 trial, intranasal insulin 20 IU twice daily was tested against placebo on cognition (ADAS-Cog-12) over 12 months in amnestic mild cognitive impairment or mild Alzheimer's disease; there was no statistically significant difference (240 enrolled, registry entry and published paper).",
+  "claim": "Intranasal insulin 20 IU twice daily slows cognitive decline (ADAS-Cog-12 change at month 12) more than placebo in people with amnestic mild cognitive impairment or mild Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 55 to 85 with either amnestic mild cognitive impairment or probable Alzheimer's disease, an MMSE score of 20 or higher, a Clinical Dementia Rating of 0.5 to 1, and a low delayed memory score. They needed a study partner. People with diabetes that needed medicine, and people who had ever used insulin or another diabetes drug, could not join.",
+    "sample_size": 240,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, modelled change in ADAS-Cog-12 from baseline to month 12, the blinded phase (least-squares mean change; 0 to 80; higher is worse): insulin 3.893 (n=121), placebo 3.867 (n=119). The entry posts no statistical test; the published paper reports a difference of 0.0258 points (95% CI, -1.771 to 1.822; P = .98), and no differences on the other clinical or spinal fluid outcomes. At month 18, after 6 months in which both groups took insulin, the change from baseline was 7.091 in the group that began on insulin and 6.164 in the group that began on placebo, with no test posted. In the 12-month blinded phase, serious adverse events were recorded in 18 of 121 people on insulin and 10 of 119 on placebo. The published paper says 289 people were randomised; the first 49 used an earlier device that did not work reliably, and the main analysis covers the 240 who used the second device."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "intranasal insulin"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "insulin (intranasal)"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01767909",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32568367/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000049956",
+  "url": "https://deepfind.com/r/DF000000049956",
+  "content_hash": "sha256:b2fcae5dd8abddee427d1f8943e8824cbe6ecd47c24b19a2f084fba19dfcb162"
+}

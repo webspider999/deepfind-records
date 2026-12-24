@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: tilavonemab 300 mg, 1000 mg or 2000 mg, or placebo, each by intravenous infusion every 4 weeks for 96 weeks. Drugs for Alzheimer's symptoms were allowed if the dose had been stable for at least 12 weeks before randomisation.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "It does not cover moderate or severe Alzheimer's disease, people without amyloid on a PET scan, people with no symptoms, other doses, or treatment longer than 96 weeks. Not everyone had a CDR-SB score at week 96: the numbers in brackets show how many did, out of 108 to 116 per group."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "A Study to Evaluate the Efficacy and Safety of ABBV-8E12 in Participants With Early Alzheimer's Disease",
+      "officialTitle": "A Phase 2 Multiple Dose, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of ABBV-8E12 in Subjects With Early Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 453,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2022-08-26",
+      "briefSummary": "This study seeks to evaluate the efficacy and safety of ABBV-8E12 in participants with early Alzheimer's disease (AD)."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02880956",
+    "record_id": "NCT02880956",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 36730056",
+    "evidence_quote": "Change From Baseline Over Time in CDR-SB Score"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2021-07-28"
+  },
+  "summary": "In a phase 2 trial, tilavonemab 300, 1000 or 2000 mg every 4 weeks was tested against placebo on CDR-SB over 96 weeks in early Alzheimer's disease, including mild cognitive impairment; no dose showed a statistically significant difference (453 enrolled, registry entry and published paper).",
+  "claim": "Tilavonemab (ABBV-8E12) 300 mg, 1000 mg or 2000 mg by infusion every 4 weeks slows decline (CDR-SB at week 96) more than placebo in amyloid-positive people with mild cognitive impairment or mild Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 55 to 85 who met clinical criteria for mild cognitive impairment or probable Alzheimer's disease, with a positive amyloid PET scan, a global Clinical Dementia Rating of 0.5, an MMSE score of 22 to 30 and low delayed memory (RBANS Delayed Memory Index of 85 or lower).",
+    "sample_size": 453,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline in CDR-SB at week 96 (least-squares mean; 0 to 18; higher is worse): 300 mg 2.47 (n=85), 1000 mg 2.48 (n=91), 2000 mg 2.70 (n=81), placebo 2.54 (n=85). Difference from placebo: 300 mg -0.07 (95% confidence interval -0.834 to 0.686, p=0.848); 1000 mg -0.06 (-0.810 to 0.684, p=0.869); 2000 mg 0.16 (-0.603 to 0.925, p=0.679). The values at weeks 24, 48 and 72 are left out here; they, too, showed no statistically significant difference at any dose. The other primary outcome counted adverse events: 94 of 108 people on 300 mg, 108 of 116 on 1000 mg, 104 of 113 on 2000 mg and 108 of 116 on placebo had at least one adverse event that began during treatment; its other rows are left out. Serious adverse events, by the entry's table: 300 mg 19 of 108, 1000 mg 22 of 116, 2000 mg 17 of 113, placebo 26 of 116; deaths, in the same order: 2, 2, 1, 1."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "tilavonemab",
+    "anti-tau monoclonal antibody"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "tilavonemab"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02880956",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36730056/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000052284",
+  "url": "https://deepfind.com/r/DF000000052284",
+  "content_hash": "sha256:ba45918a5965038c27edc94674d8450efd164d78f93688cbf5fb77d6d0519edf"
+}

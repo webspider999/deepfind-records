@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups: valproate tablets by mouth, starting at 250 mg daily and raised by body weight and tolerability to 10 to 12 mg/kg daily, or matching placebo, for 2 years, followed by a 2-month washout. The published paper says stable cholinesterase inhibitors and memantine were allowed, and that most people were taking them."
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This tested prevention only; it does not cover treating agitation or psychosis that is already present. It does not cover higher doses or earlier stages of the disease; the published paper gives a mean modal dose of only 250 mg a day and calls the blood levels relatively low. Many people stopped early: 122 of 313 completed 24 months while still taking their study medication. The paper says about 17% developed agitation or psychosis against about 50% expected, so the trial had less power than planned."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Valproate in Dementia (VALID)",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled Trial of Valproate to Attenuate the Progression of Alzheimer's Disease (AD)",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 313,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2014-09-25",
+      "briefSummary": "The purpose of this trial is to demonstrate whether valproate therapy delays the emergence of agitation and/or psychosis in outpatients with probable Alzheimer's disease (AD) who have not experienced agitation and psychosis in their illness. A secondary aim is to determine whether valproate therapy delays the progression of cognitive and functional measures of the illness. This trial will also assess the tolerability and safety of low-dose, long-term valproate therapy. Valproate, an anticonvulsant drug, was selected because of its possible symptomatic efficacy for agitation in AD, known safety profile in numerous clinical populations, and in view of recent data supporting its neuroprotective potential in AD."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00071721",
+    "record_id": "NCT00071721",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 21810649",
+    "evidence_quote": "Presence of Agitation and/or Psychosis Measured by the Neuropsychiatric Inventory (NPI) Combined With an Assessment of the Clinical Significance of Behavioral Change Rated by the Study Clinician"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2009-12"
+  },
+  "summary": "In a phase 3 trial, valproate at a target of 10 to 12 mg/kg daily was tested against placebo to delay agitation or psychosis over 24 months in Alzheimer's disease without either symptom at entry; there was no statistically significant difference (313 enrolled, registry entry and published paper).",
+  "claim": "Valproate at a target dose of 10 to 12 mg/kg daily delays the emergence of agitation or psychosis over 24 months more than placebo in people with Alzheimer's disease who have not had either symptom.",
+  "tested_on": {
+    "description": "Outpatients aged 55 to 90 with probable Alzheimer's disease and an MMSE score of 12 to 20, living in the community, who had not had agitation or psychosis since their illness began. The published paper describes them as having moderate Alzheimer's disease.",
+    "sample_size": 313,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, number of people with agitation or psychosis within 24 months (judged by the study clinician, using the Neuropsychiatric Inventory; fewer is better): valproate 25 of 153, placebo 29 of 160; hazard ratio 0.958, p=0.88. The published paper reports that valproate also did not slow cognitive or functional decline, and that several side effects were more common with it: somnolence in 42.5% of people on valproate and 28.8% on placebo, gait disturbance in 33.3% and 18.8%, and stopping because of adverse events in 16.3% and 7.5%. Serious adverse events were not more common: the entry records them in 51 of 153 people on valproate and 62 of 160 on placebo. In the subset with brain scans, whole-brain volume fell by 3.5% over 12 months with valproate and 1.4% with placebo (P < .001), and hippocampal volume also fell more with valproate.",
+    "p_value": 0.88,
+    "effect": {
+      "measure": "Cox Proportional Hazard, Valproate compared with Placebo: Presence of Agitation and/or Psychosis Measured by the Neuropsychiatric Inventory (NPI) Combined With an Assessment of the Clinical Significance of Behavioral Change Rated by the Study Clinician",
+      "value": 0.958
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "valproate"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "valproate"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00071721",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/21810649/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000047434",
+  "url": "https://deepfind.com/r/DF000000047434",
+  "content_hash": "sha256:d90685e736c9922b7d711075658ea0730b628a7f977e955059a09956e9e7d843"
+}

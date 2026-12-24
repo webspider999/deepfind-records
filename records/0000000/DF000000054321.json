@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups: simufilam 100 mg tablets or matching placebo, by mouth twice daily for 52 weeks. Alzheimer's medicines already in use were allowed if the dose had been stable for at least 12 weeks.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only one dose and one year of treatment, so it does not cover other doses or longer use. It does not cover severe Alzheimer's disease or people before clinical stage 4. Of 403 people randomised to simufilam and 401 to placebo, 310 and 325 completed. The favourable p-tau181 finding did not appear in the sister trial in the same paper, REFOCUS (NCT05026177). The paper also says the blood test used for entry did not reliably exclude people with a negative amyloid scan."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Simufilam 100 mg for Mild-to-Moderate Alzheimer's Disease",
+      "officialTitle": "A Phase 3, Randomized, Double-blind, Placebo-controlled, Parallel-group, 52-week Study Evaluating the Safety and Efficacy of Simufilam 100 mg Tablets in Subjects With Mild-to-Moderate Alzheimer's Disease",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 804,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2025-05-25",
+      "briefSummary": "A 52-week safety and efficacy study of simufilam (PTI-125) given twice daily to participants with mild-to-moderate Alzheimer's disease (AD) for 52 weeks. Approximately 750 participants will be randomized (1:1) to receive either placebo or 100 mg tablets of simufilam, twice daily, for 52 weeks. Clinic visits will occur 4 weeks after the baseline visit, and then every 12 weeks until the end of the study. The safety of simufilam, and its efficacy in enhancing cognition and slowing cognitive and functional decline will be evaluated."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT04994483",
+    "record_id": "NCT04994483",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 41500915",
+    "evidence_quote": "Change From Baseline in the 12-item Alzheimer's Disease Assessment Scale - Cognitive Subscale (ADAS-Cog12)"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2024-10-02"
+  },
+  "summary": "In a phase 3 trial (RETHINK-ALZ), simufilam 100 mg twice daily was tested against placebo on cognition (ADAS-Cog12) and daily living (ADCS-ADL) at week 52 in mild-to-moderate Alzheimer's disease; neither differed significantly (804 enrolled, registry entry and published paper).",
+  "claim": "Simufilam 100 mg twice daily slows decline in cognition (ADAS-Cog12) and daily living (ADCS-ADL) at week 52 more than placebo in people with mild-to-moderate Alzheimer's disease (RETHINK-ALZ).",
+  "tested_on": {
+    "description": "People aged 50 to 87 with mild-to-moderate Alzheimer's disease (clinical stage 4 or 5), evidence of Alzheimer's pathology, an MMSE score of 16 to 27 and a global Clinical Dementia Rating of 0.5, 1 or 2. Smokers and people who had smoked in the past 3 years could not join.",
+    "sample_size": 804,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted co-primary results, least-squares mean change from baseline to week 52. Cognition, ADAS-Cog12 (0 to 80; higher is worse): simufilam 2.79 (n=306), placebo 3.19 (n=320); difference -0.39 (95% confidence interval -1.37 to 0.59), p=0.4308. Daily living, ADCS-ADL (0 to 78; lower is worse): simufilam -3.26 (n=306), placebo -3.76 (n=320); difference 0.51 (95% confidence interval -0.68 to 1.70), p=0.4034. The published paper reports that the secondary outcomes were not met either. It also reports favourable findings in people in the highest half of screening plasma p-tau181 levels, but from exploratory post hoc analyses that it calls nominal. Serious adverse events were recorded in 52 of 399 people on simufilam and 36 of 398 on placebo, and dizziness in 21 of 399 and 1 of 398; the entry posts no test for these."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "simufilam"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "simufilam"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04994483",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41500915/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000054321",
+  "url": "https://deepfind.com/r/DF000000054321",
+  "content_hash": "sha256:0e9e6ee01d29cf23c3a565fa26825d40b43ef1b40afbadd6f01a519335374f6c"
+}

@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups: aripiprazole tablets once daily, started at 2 mg and raised as needed up to 5 mg (weeks 3 to 4), 10 mg (weeks 5 to 6) or 15 mg (weeks 7 to 10), or placebo, for 10 weeks. An open-label extension on aripiprazole followed, with no placebo group."
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers 10 weeks of flexible dosing up to 15 mg a day. It does not cover fixed doses, longer treatment compared with placebo, or people living in institutions. 88 of 106 people on aripiprazole and 84 of 102 on placebo completed the 10 weeks."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Aripiprazole in the Treatment of Patients With Psychosis Associated With Dementia of Alzheimer's Type",
+      "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo Controlled Flexible Dose Study of Aripiprazole in the Treatment of Patients With Psychosis Associated With Dementia of Alzheimer's Type",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 232,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2013-12-02",
+      "briefSummary": "The primary objective of the study is to compare the efficacy of aripiprazole with placebo in patients with psychosis associated with Alzheimer's dementia."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01438060",
+    "record_id": "NCT01438060",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 16160622",
+    "evidence_quote": "Change From Baseline in Neuropsychiatric Inventory (NPI) Psychosis Subscale Score at Week 10 in Acute Phase"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2010-07"
+  },
+  "summary": "In a phase 3 trial, aripiprazole 2 to 15 mg once daily was tested against placebo on psychosis (NPI Psychosis Subscale) at week 10 in Alzheimer's disease with delusions or hallucinations; there was no statistically significant difference (208 randomised, registry entry and published paper).",
+  "claim": "Aripiprazole 2 to 15 mg once daily reduces psychotic symptoms (NPI Psychosis Subscale at week 10) more than placebo in people with psychosis associated with Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 55 to 95 with Alzheimer's disease who were not living in an institution, had delusions or hallucinations for at least one month, an MMSE score of 6 to 24, and a caregiver.",
+    "sample_size": 208,
+    "sample_unit": "participants randomised"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean change from baseline in the NPI Psychosis Subscale at week 10 (0 to 24; higher is worse): aripiprazole -6.55 (n=103), placebo -5.52 (n=100); difference -1.02 (95% confidence interval -2.49 to 0.44), p=0.169. Mean scores at the start were 12.29 and 12.12. The published paper reports significantly greater improvement with aripiprazole on the Psychosis and Core subscales of the Brief Psychiatric Rating Scale, which were not the primary outcome. The entry also posts a secondary result on the Mini Mental State Examination (0 to 30; higher is better) that was worse with aripiprazole: mean change -0.81 (87 people) against 0.53 with placebo (82 people) at week 10, p=0.001. During the 10 weeks 4 of 105 people on aripiprazole and 0 of 102 on placebo died; the entry posts no test for this. In the entry's adverse event table, serious adverse events in those 10 weeks were recorded in 16 of 105 people on aripiprazole and 8 of 102 on placebo.",
+    "p_value": 0.169,
+    "effect": {
+      "measure": "Mean Difference (Final Values), Aripiprazole minus Placebo: Change From Baseline in Neuropsychiatric Inventory (NPI) Psychosis Subscale Score at Week 10 in Acute Phase",
+      "value": -1.02,
+      "interval_low": -2.49,
+      "interval_high": 0.44,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "aripiprazole",
+    "psychosis"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "aripiprazole"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01438060",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/16160622/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000049665",
+  "url": "https://deepfind.com/r/DF000000049665",
+  "content_hash": "sha256:da1040275695f3ca986cd3c91d9a4020d9ac66abe51f926e30c31d0830b8fad9"
+}

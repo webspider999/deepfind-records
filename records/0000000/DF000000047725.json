@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups: rosiglitazone extended-release tablets 2 mg once daily, 8 mg once daily (4 mg for the first 4 weeks), or placebo, for 48 weeks, then 6 weeks in which everybody got placebo. Everybody stayed on their own acetylcholinesterase inhibitor. ADAS-Cog and CDR-SB were each tested in three overlapping populations, with a hierarchical testing procedure.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only at 2 mg and 8 mg once daily for 48 weeks and only on top of an acetylcholinesterase inhibitor, so it says nothing about use alone, longer treatment, severe disease or people before dementia. Many people left early: 361 of 487 completed on placebo, 351 of 490 on 2 mg and 328 of 491 on 8 mg."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Rosiglitazone (Extended Release Tablets) As Adjunctive Therapy In Subjects With Mild To Moderate Alzheimer's Disease",
+      "officialTitle": "A 54 Week, Double-blind, Randomised, Placebo-controlled, Parallel Group Study to Investigate the Effects of Rosiglitazone (Extended Release Tablets) as Adjunctive Therapy to Acetylcholinesterase Inhibitors on Cognition and Overall Clinical Response in APOE4-stratified Subjects With Mild to Moderate Alzheimer's Disease",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 1468,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2017-09-05",
+      "briefSummary": "Rosiglitazone (RSG) has been tested in clinical studies and is approved by the FDA as a treatment for type II diabetes mellitus, a disease that occurs when the body is unable to effectively use glucose. RSG XR, the investigational drug used in this study, is an extended-release form of RSG.\n\nThis study tests whether RSG XR safely provides clinical benefit to people with mild to moderate Alzheimer's disease (AD) when combined with one of the currently approved AD medications, Aricept®, Razadyne® or Exelon®. RSG XR is a new approach to AD therapy and this study tests a new way to treat AD by testing whether one's genetic makeup affects the response to the study drug. Clinical data suggesting that RSG may benefit AD patients was first seen in a small study performed at the University of Washington and then from a larger GSK study conducted in Europe and New Zealand. In the first study, subjects receiving RSG once daily for 6 months scored significantly better on 3 tests of memory and thought than those who did not receive RSG. In the GSK study, those that appeared to benefit most from treatment with RSG XR had a specific genetic pattern. They did not have the gene that caused them to produce the protein apolipoprotein E e4 (APOE e4). Subjects who have the APOE e4 gene may have two copies, one from each parent, or they may have only one APOE e4 gene meaning that they inherited either the APOE e2 or APOE e3 version of the gene, instead of APOE e4, from one of their parents. Subjects with one copy of the APOE e4 gene remained at their same level of thinking ability while those with two copies of the APOE e4 gene, continued to worsen during the 6-month treatment. The current study will more directly test the effectiveness or RSG XR on people who either have or lack the APOE e4 gene."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00348140",
+    "record_id": "NCT00348140",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 21592048",
+    "evidence_quote": "Change From Baseline in ADAS-Cog Total Score at Week 48, as a Function of APOE ε4 Status in Full Population Cohort"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2009-03-20"
+  },
+  "summary": "In phase 3, rosiglitazone 2 or 8 mg daily added to a cholinesterase inhibitor was tested against placebo on cognition (ADAS-Cog) and function (CDR-SB) over 48 weeks in mild to moderate Alzheimer's disease; no statistically significant difference (1,468 enrolled, registry entry and published paper).",
+  "claim": "Rosiglitazone extended release 2 mg or 8 mg once daily, added to any approved acetylcholinesterase inhibitor (REFLECT-3), improves cognition (ADAS-Cog) and global function (CDR-SB) at week 48 more than adding placebo in people with mild to moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 to 90 with probable Alzheimer's disease and an MMSE score of 10 to 26, on an acetylcholinesterase inhibitor for at least 6 months and on a stable dose for at least 2 months. They were grouped by whether they carried the APOE e4 gene variant. People with heart failure, or with type 2 diabetes treated with insulin or certain other diabetes drugs, could not join.",
+    "sample_size": 1468,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary results, change from baseline to week 48 (least-squares mean; higher is worse on both scales). ADAS-Cog (0 to 70), full population: 2 mg 3.8 (n=343, p=0.763 against placebo), 8 mg 3.8 (n=331, p=0.800 against placebo), placebo 3.9 (n=361). ADAS-Cog, everyone except people with two copies of APOE e4: 2 mg 3.6 (n=302, p=0.783 against placebo), 8 mg 3.8 (n=274, p=0.940 against placebo), placebo 3.8 (n=303). ADAS-Cog, people without APOE e4: 2 mg 3.5 (n=142, p=0.739 against placebo), 8 mg 4.0 (n=137, p=0.343 against placebo), placebo 3.2 (n=145). CDR-SB (0 to 18), full population: 2 mg 1.8 (n=349, p=0.557 against placebo), 8 mg 1.8 (n=331, p=0.404 against placebo), placebo 1.9 (n=360). CDR-SB, everyone except people with two copies of APOE e4: 2 mg 1.8 (n=311, p=0.913 against placebo), 8 mg 1.7 (n=272, p=0.481 against placebo), placebo 1.8 (n=302). CDR-SB, people without APOE e4: 2 mg 1.7 (n=144, p=0.611 against placebo), 8 mg 1.7 (n=138, p=0.741 against placebo), placebo 1.8 (n=146). Side effects were more common at the higher dose. Swelling of the limbs (peripheral oedema) was recorded in 91 of 491 people on 8 mg, 32 of 490 on 2 mg and 9 of 487 on placebo, and anaemia in 25 of 491, 10 of 490 and 2 of 487; 78, 49 and 46 people left because of an adverse event. Serious adverse events, by the entry's table: 2 mg 58 of 490, 8 mg 66 of 491, placebo 60 of 487; deaths, in the same order: 11, 11, 9.",
+    "p_value": 0.8,
+    "effect": {
+      "measure": "Mean Difference (Net), RSG XR 8mg minus Placebo: Change From Baseline in ADAS-Cog Total Score at Week 48, as a Function of APOE ε4 Status in Full Population Cohort",
+      "value": -0.1,
+      "interval_low": -1.1,
+      "interval_high": 0.9,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "rosiglitazone"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "rosiglitazone"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00348140",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/21592048/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000047725",
+  "url": "https://deepfind.com/r/DF000000047725",
+  "content_hash": "sha256:6ad42472df21541cf4ae52db3019ce412df89e9501bd9653f4a20e0da3922d88"
+}

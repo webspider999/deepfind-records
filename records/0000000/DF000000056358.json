@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This was a safety trial with small groups, not set up to show an effect on cognition, and the sponsor says that the early stop limits what can be read from it. People who left the parent trial early were not included. It says nothing about people with dementia or about other drugs of this kind."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "briefTitle": "An Extension Study to Evaluate the Long-Term Safety and Tolerability of JNJ-54861911 in Participants in the Early Alzheimer's Disease Spectrum",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 90,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-04-29",
+      "officialTitle": "A Randomized, Two-Period, Double-Blind Placebo-Controlled and Open-Label, Multicenter Extension Study to Determine the Long-Term Safety and Tolerability of JNJ-54861911 in Subjects in the Early Alzheimer's Disease Spectrum",
+      "briefSummary": "The purpose of this study is to evaluate the long-term safety and tolerability of JNJ-54861911 in participants in the early Alzheimer's disease (AD \\[progressive brain disease that slowly destroys memory and thinking skills, and eventually even the ability to carry out the simplest tasks\\]) spectrum that have completed a Phase 1b or Phase 2 clinical trial with JNJ-54861911, who are willing to continue their assigned treatment."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02406027",
+    "record_id": "NCT02406027",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 32410694",
+    "evidence_quote": "Number of Participants With Treatment-emergent Adverse Events (TEAEs) and Serious TEAEs"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2018-06-28"
+  },
+  "summary": "In a phase 2 extension trial, atabecestat 10 or 25 mg daily was tested against placebo for safety in preclinical or prodromal Alzheimer's disease; the sponsor stopped every atabecestat trial over raised liver enzymes, not this one alone (90 enrolled, registry entry and published paper).",
+  "claim": "Atabecestat 10 mg or 25 mg once daily is safe and well tolerated as long-term treatment, compared with placebo over 12 months and then open label, in people with preclinical or prodromal Alzheimer's disease.",
+  "tested_on": {
+    "description": "90 people aged 50 to 85 in the early Alzheimer's spectrum, before dementia: either no symptoms but biomarker signs of the disease, or mild cognitive impairment due to Alzheimer's disease. All had just completed an earlier, 6-month trial of atabecestat (NCT02260674).",
+    "sample_size": 90,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, double-blind, parallel groups, extension of a 6-month parent trial: atabecestat 10 mg, atabecestat 25 mg or placebo by mouth once daily for 52 weeks, with people staying on active drug or placebo as in the parent trial. Those on 25 mg had first been assigned 50 mg: the dose was cut because of liver signals in the parent trial. An open-label phase followed, with atabecestat 5 mg or 25 mg once daily for everyone; those who had been on placebo were assigned to one of the two doses at random.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. The entry gives no reason. The published paper, which covers this trial and its parent trial (NCT02260674), reports that the sponsor stopped dosing in all atabecestat trials because raised liver enzymes kept occurring, in these two trials and in the parallel EARLY trial (NCT02569398); so the stop does not rest on this trial alone. It came in the open-label phase: 77 of the 90 people had by then finished the placebo-controlled year. In the double-blind year, a liver enzyme (ALT or AST) rose above 3 times the upper limit of normal in 2 of 29 people on 10 mg, 1 of 26 on 25 mg and 0 of 35 on placebo (smaller rises occurred in all groups); after the switch from placebo to open-label atabecestat, in 1 of 15 on 5 mg and 3 of 14 on 25 mg. In two of the people who switched from placebo, liver enzyme rises were reported as serious adverse events, and both stopped treatment. The paper says that no case met the criteria for severe drug-induced liver injury (Hy's law) and that nearly all had no symptoms and resolved. Posted result, primary outcome, people with any adverse event in the double-blind year: 10 mg 15 of 29, 25 mg 21 of 26, placebo 22 of 35; with a serious one: 4, 4 and 3. No statistical test is posted. Open-label phase, any and serious: placebo to 5 mg 10 and 2 of 15, placebo to 25 mg 11 and 4 of 14, 10 mg to 5 mg 19 and 0 of 26, 25 mg throughout 16 and 1 of 22. Cognition was a further measure: the paper reports numerically worse RBANS total scores (lower is worse) than placebo: 10 mg -4.05 (90% confidence interval -8.68 to 0.59, p=0.1499), 25 mg -5.60 (90% confidence interval -10.47 to -0.72, p=0.0600). Neither was significant at the usual 5% level, but the authors see a trend towards worse cognition, in line with other drugs of this kind, and say that in the EARLY trial 25 mg worsened cognition significantly against placebo. Differences on the MMSE were minimal. Atabecestat did lower amyloid beta in spinal fluid."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Another Study"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "atabecestat",
+    "BACE1 inhibitor",
+    "liver enzymes",
+    "mild cognitive impairment"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "atabecestat"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02406027",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32410694/"
+  },
+  "id": "DF000000056358",
+  "url": "https://deepfind.com/r/DF000000056358",
+  "content_hash": "sha256:c297d0c68076538673b11befec13d9d3d2851e860939c39b155b742d6fbe8a33"
+}

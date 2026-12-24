@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: nicotine patches worn during waking hours, raised from 3.5 mg to 21 mg over the first 5 weeks, kept at 21 mg up to month 24, then tapered over 3 weeks; or matching placebo patches. Memantine and cholinesterase inhibitors were allowed if stable.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Many people dropped out: 91 of 171 in the nicotine group and 106 of 177 in the placebo group completed the study. The result does not cover people who already have Alzheimer's dementia, regular tobacco or nicotine users, other doses, or a group chosen by an amyloid test."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Memory Improvement Through Nicotine Dosing (MIND) Study",
+      "officialTitle": "Long-Term Nicotine Treatment of Mild Cognitive Impairment",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 348,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2026-09-17",
+      "briefSummary": "The purpose of the study is to see if daily transdermal nicotine is able to produce a significant cognitive, clinical and functional improvement in participants with MCI. Neuronal nicotinic receptors have long been known to play a critical role in memory function in preclinical studies, with nicotine improving attention, learning, and memory function.\n\nThe study will enroll 380 participants for a 2 year period. Participants will be randomized (50:50) to either the transdermal nicotine, beginning at 7mg/day, and increasing to 21mg/day, or placebo skin patch."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02720445",
+    "record_id": "NCT02720445",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Cogstate Battery International Shopping List Test - Total Immediate Recall (ISLT-TIR)"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2025-09-16"
+  },
+  "summary": "In a phase 2 trial, nicotine skin patches, raised to 21 mg daily, were tested against placebo patches on immediate word recall (ISLT) at month 24 in mild cognitive impairment; there was no statistically significant difference (348 enrolled, registry entry).",
+  "claim": "Nicotine skin patches, raised to 21 mg daily and worn during waking hours, improve immediate word recall (International Shopping List Test at month 24) more than placebo patches in people with mild cognitive impairment.",
+  "tested_on": {
+    "description": "People aged 55 to 90 with mild cognitive impairment: a memory concern, low delayed story recall, an MMSE score of 24 to 30 and a global Clinical Dementia Rating of 0.5, but not Alzheimer's dementia. People who had regularly used tobacco or other nicotine products in the past year could not join. The listed entry criteria do not ask for a positive amyloid test.",
+    "sample_size": 348,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, International Shopping List Test total immediate recall at month 24 (least-squares mean score, not a change; 0 to 36; higher is better), everyone randomised: nicotine 16.9526 (n=171), placebo 16.5858 (n=177); difference 0.367 (95% confidence interval -0.783 to 1.516), p=0.530. In people who completed the study and kept to treatment: nicotine 17.5906 (n=71), placebo 17.4738 (n=73); difference 0.117 (95% confidence interval -1.273 to 1.5068), p=0.868. Dizziness was recorded in 29 of 171 people on nicotine and 8 of 176 on placebo, and 28 and 17 people left because of an adverse event. Serious adverse events, by the entry's table: nicotine 27 of 171, placebo 24 of 176; deaths, in the same order: 1, 1.",
+    "p_value": 0.53,
+    "effect": {
+      "measure": "Mean Difference (Final Values), Nicotine minus Placebo, everyone randomised: Cogstate Battery International Shopping List Test - Total Immediate Recall (ISLT-TIR)",
+      "value": 0.367,
+      "interval_low": -0.783,
+      "interval_high": 1.516,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "nicotine",
+    "mild cognitive impairment"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "nicotine"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02720445"
+  },
+  "confidence_tier": "registry",
+  "id": "DF000000051993",
+  "url": "https://deepfind.com/r/DF000000051993",
+  "content_hash": "sha256:06c20842a07ae4408a495f139291798ca5664d78b3844308762fd6fa41ae8c86"
+}

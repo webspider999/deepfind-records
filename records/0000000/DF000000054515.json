@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 1/2, randomised, triple-blind, in two parts. Part 1 gave 5 once-weekly one-hour infusions of TB006 at 140 mg, 420 mg or 1000 mg, or placebo, to find a safe dose. Part 2 compared TB006 1000 mg once weekly by one-hour infusion with matching placebo; the entry does not state the number of infusions in part 2. The efficacy analysis also took in the part 1 people who had received 1000 mg or placebo.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers only 1000 mg weekly, followed for 104 days; the entry does not say how many weekly doses were given in part 2, so dosing may have ended before day 104. The 140 mg and 420 mg doses were given only to small part 1 groups and have no efficacy test. It does not cover longer treatment or people before dementia."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Study to Assess the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of TB006 in Participants With Alzheimer's Disease",
+      "officialTitle": "A Seamless Phase 1b/2a Double-blind, Randomized, Multiple Dose, Multi-center, Sequential Dose-escalation Study to Assess the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics and Efficacy of TB006 in Patients With Mild to Severe Alzheimer's Disease",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 154,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2023-11-18",
+      "briefSummary": "Part 1 of this study will be conducted to determine the safety, tolerability, and pharmacokinetic (PK) profile of multiple doses of TB006, as well as the maximum tolerated dose of TB006, and to assess the immunogenicity of TB006 (production of anti-TB006 antibody). Part 2 of this study will be conducted to determine the clinical efficacy of TB006 in participants with mild to severe Alzheimer's Disease."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT05074498",
+    "record_id": "NCT05074498",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Part 2: Change From Baseline Through Day 104 on the Clinical Dementia Rating Scale - Sum of Boxes Total Score"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2022-10-13"
+  },
+  "summary": "In a phase 1/2 trial, TB006 1000 mg weekly by infusion was tested against placebo on a dementia rating (CDR Sum of Boxes) through day 104 in mild to severe Alzheimer's disease; there was no statistically significant difference (67 on TB006 and 72 on placebo analysed, registry entry).",
+  "claim": "TB006 1000 mg once weekly by intravenous infusion slows decline on the Clinical Dementia Rating Sum of Boxes through day 104 more than placebo in people with mild to severe Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 or older with probable Alzheimer's disease and an MMSE score of 24 or less, able to walk. The entry's title says mild to severe Alzheimer's disease; in part 2, people were balanced between the groups by mild or moderate disease. The efficacy analysis covered the 129 people of part 2 and part 1 people given 1000 mg or placebo (12 started).",
+    "sample_size": 141,
+    "sample_unit": "participants given TB006 1000 mg or placebo in either part"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary efficacy result, least-squares mean change in Clinical Dementia Rating Sum of Boxes from baseline through day 104 (0 to 18; higher is worse): TB006 1000 mg 0.01 (n=67), placebo 0.35 (n=72); difference -0.35 (95% confidence interval -0.741 to 0.047), p=0.0838. The difference leaned towards TB006 but was not statistically significant. Secondary clinical results at day 104 leaned the same way, with no test posted: 22.4% of people on TB006 and 15.3% on placebo improved by at least 1 point on the same scale, and the mean change in MMSE score (0 to 30; higher is better) was 1.0 and 0.6. Adverse events in part 2 were more common on TB006: 28 of 63 people against 17 of 66 on placebo, and serious ones in 4 against 1, also with no test posted. All the other primary outcomes were safety, drug level and antibody measures in the small part 1 groups and are left out here; the entry posts no statistical test for them. One person on TB006 died in part 2, and none on placebo.",
+    "p_value": 0.0838,
+    "effect": {
+      "measure": "Least square mean difference, Part 2: TB006 1000 mg qw minus Part 2: Placebo: Part 2: Change From Baseline Through Day 104 on the Clinical Dementia Rating Scale - Sum of Boxes Total Score",
+      "value": -0.35,
+      "interval_low": -0.741,
+      "interval_high": 0.047,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "TB006"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "TB006"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05074498"
+  },
+  "confidence_tier": "registry",
+  "id": "DF000000054515",
+  "url": "https://deepfind.com/r/DF000000054515",
+  "content_hash": "sha256:57b0c39665571b17c9c73d761c0ce02b4648f09e7af072738ae2f2d3effe1523"
+}

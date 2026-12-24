@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: troriluzole capsules by mouth, 140 mg once daily for 2 weeks and then 280 mg once daily for 46 weeks, or matching placebo for 48 weeks. Stable Alzheimer's medicines were continued. People who completed the 48 weeks could then take troriluzole in an open-label extension.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers only 280 mg daily for 48 weeks. It does not cover other doses, severe Alzheimer's disease, or people before dementia. Many left early: 130 of 178 on troriluzole and 133 of 172 on placebo completed the 48 weeks."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Study of BHV-4157 in Alzheimer's Disease",
+      "officialTitle": "A Phase 2 Randomized Double-Blind Placebo-Controlled Trial to Evaluate the Efficacy and Safety of BHV-4157 in Patients With Mild to Moderate Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 350,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2023-12-06",
+      "briefSummary": "Preclinical models suggest that riluzole, the active metabolite of BHV-4157, may protect from AD-related pathology and cognitive dysfunction. Titrated dose of BHV-4157 to 280 mg, or placebo, were administered orally once daily. Duration of treatment is 48 weeks in double-blind phase. There is also a screening period of up to 42 days; and a 4-week post-treatment observation period. Eligible participants who completed the double-blind treatment phase had the opportunity to receive open-label troriluzole for up to 48 weeks in an open-label extension (OLE) phase."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03605667",
+    "record_id": "NCT03605667",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Change From Baseline in Alzheimer's Disease Assessment Scale-Cognitive Subscale (ADAS-Cog) Total Score at Week 48"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2021-12-23"
+  },
+  "summary": "In a phase 2 trial, troriluzole 280 mg daily was tested against placebo on cognition (ADAS-Cog) and a dementia rating (CDR Sum of Boxes) at week 48 in mild to moderate Alzheimer's disease; neither differed significantly (350 enrolled, registry entry).",
+  "claim": "Troriluzole 280 mg once daily slows decline (ADAS-Cog and Clinical Dementia Rating Sum of Boxes at week 48) more than placebo in people with mild to moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 to 85 with probable Alzheimer's disease dementia and an MMSE score of 14 to 24, living in the community in the United States. They were on stable Alzheimer's medicines (a cholinesterase inhibitor, memantine or both), or on none because these could not be used or had failed.",
+    "sample_size": 350,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Two posted primary results, least-squares mean change from baseline to week 48. ADAS-Cog total score (0 to 70; higher is worse): troriluzole 6.7 (n=119), placebo 6.7 (n=127); difference 0.0 (95% confidence interval -1.8 to 1.8), p=0.9809. Clinical Dementia Rating Sum of Boxes (0 to 18; higher is worse): troriluzole 2.1 (n=118), placebo 1.9 (n=127); posted difference -0.2 (95% confidence interval -0.8 to 0.3), p=0.4474; by the group means, people on troriluzole worsened slightly more, so the minus sign does not favour the drug. The secondary outcomes with a posted test (hippocampal volume, daily activities, neuropsychiatric symptoms and MMSE) also showed no statistically significant difference. A post hoc count of responders (little or no worsening on ADAS-Cog together with limited hippocampal shrinkage) in people with mild disease and the APOE e4 gene variant favoured troriluzole: 14 of 45 against 4 of 44 with placebo, p=0.0161. This was one unplanned analysis in a small subgroup; hippocampal volume in all people with mild disease did not differ significantly (p=0.2240). In the blinded phase, serious adverse events were recorded in 24 of 178 people on troriluzole and 14 of 171 on placebo. In the same phase 14 people on troriluzole and 3 on placebo left because of an adverse event.",
+    "p_value": 0.9809,
+    "effect": {
+      "measure": "Least square mean difference, Troriluzole compared with Placebo: Change From Baseline in Alzheimer's Disease Assessment Scale-Cognitive Subscale (ADAS-Cog) Total Score at Week 48",
+      "value": 0.0,
+      "interval_low": -1.8,
+      "interval_high": 1.8,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "troriluzole",
+    "BHV-4157"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "troriluzole"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03605667"
+  },
+  "confidence_tier": "registry",
+  "id": "DF000000053351",
+  "url": "https://deepfind.com/r/DF000000053351",
+  "content_hash": "sha256:0a54c7fbd94a732918f456f6b9e458d6d6c217411b38a8e9c521c004e34c28f2"
+}

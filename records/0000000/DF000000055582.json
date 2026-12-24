@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The placebo comparison lasts 24 weeks only, because the placebo group then switched to SAM-531; most people had not finished the later 28 weeks when the trial was stopped. It does not cover SAM-531 added to donepezil or other Alzheimer's drugs, or other doses. The reference drug donepezil did not differ significantly from placebo on the primary outcome either."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "briefTitle": "Study Comparing 3 Dosage Levels Of SAM-531 In Outpatients With Mild To Moderate Alzheimer Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 526,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2013-01-31",
+      "officialTitle": "A 52-Week, Two-Period, Multicenter, Randomized, Double-Blind, Donepezil-Referenced, Placebo-Controlled, Efficacy And Safety Study Of 3 Dosage Levels Of SAM-531 In Outpatients With Mild To Moderate Alzheimer Disease",
+      "whyStopped": "See termination reason in detailed description.",
+      "briefSummary": "The study will evaluate the efficacy and safety of an investigational drug called SAM-531 at three dosage levels. Subjects will receive either one of the 3 dosage levels of SAM-531, donepezil or placebo for the first 24 weeks of the study (period I). Subjects who receive placebo for period I will be assigned to receive the highest dose of SAM-531 SAM-531 for the remaining 28 weeks of the study, while subjects who received one of the three SAM-531 dosage levels or donepezil in period I will continue with the same study drug (period II)."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00895895",
+    "record_id": "NCT00895895",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Change From Baseline in the Alzheimer's Disease Assessment Scale-Cognition (ADAS-Cog) Total Score at Week 24"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2011-05"
+  },
+  "summary": "In a phase 2 trial, SAM-531 1.5, 3 or 5 mg once daily was tested against placebo on cognition (ADAS-Cog) at week 24 in mild to moderate Alzheimer's disease; neither any dose nor the check drug donepezil was significantly better; stopped for futility (526 enrolled, registry entry).",
+  "claim": "SAM-531 1.5 mg, 3 mg or 5 mg once daily improves cognition (ADAS-Cog total score at week 24) more than placebo in people with mild to moderate Alzheimer's disease who take no other cognitive enhancer.",
+  "tested_on": {
+    "description": "People aged 50 or older with probable mild to moderate Alzheimer's disease (MMSE 12 to 24). Memantine, cholinesterase inhibitors, ginkgo biloba and huperzine A were not allowed in the 3 months before the baseline visit.",
+    "sample_size": 526,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, triple-blind, parallel groups: SAM-531 1.5 mg, 3 mg or 5 mg capsules once daily, donepezil (5 mg, could go up to 10 mg after day 42) as a reference arm, or placebo. The first 24 weeks were placebo-controlled; for the remaining 28 weeks the placebo group was switched to SAM-531 5 mg and the others stayed on their treatment.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Terminated. The entry says the study was stopped \"due to a 6 month interim analysis: all of the 3 SAM-531 dosage levels were declared futile. There were no safety concerns.\" Posted primary result, ADAS-Cog total score (0 to 70; higher is worse), mean at baseline and at week 24: SAM-531 1.5 mg 24.1 and 24.2 (n=98), 3 mg 23.6 and 23.5 (n=100), 5 mg 22.6 and 21.9 (n=101), donepezil 23.4 and 22.4 (n=103), placebo 23.6 and 23.8 (n=99). Adjusted difference from placebo in the change from baseline: 1.5 mg 0.7 (95% CI -1.0 to 2.3; p=0.424), 3 mg -0.2 (95% CI -1.8 to 1.5; p=0.849), 5 mg -0.5 (95% CI -2.2 to 1.1; p=0.520); no statistically significant difference on any dose. Donepezil did not differ significantly from placebo either: -1.0 (95% CI -2.6 to 0.7; p=0.258). Daily living (DAD), behaviour (NPI), clinical global change and the share of responders at week 24 also showed no statistically significant difference between any SAM-531 dose and placebo; donepezil had more responders than placebo (20.7% against 9.2%; p=0.037). Of the many computerised cognitive test measures, two differed from placebo at the usual threshold, with no correction for multiple tests stated: 3 mg gave faster correct responses in pattern recognition (p=0.007) and 1.5 mg gave lower reaction time accuracy (p=0.032). Serious adverse events in the first 24 weeks: 1.5 mg 7 of 102, 3 mg 8 of 103, 5 mg 4 of 103, donepezil 4 of 104, placebo 7 of 106."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative",
+    "Interim Analysis"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "confidence_tier": "registry",
+  "tags": [
+    "Alzheimer's disease",
+    "SAM-531"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "SAM-531"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00895895"
+  },
+  "id": "DF000000055582",
+  "url": "https://deepfind.com/r/DF000000055582",
+  "content_hash": "sha256:f667b37a3d85874dfe6d13fab83a6037da47e5486cb8c046aed34ddc79808738"
+}

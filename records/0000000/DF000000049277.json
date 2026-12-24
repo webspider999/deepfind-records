@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, double-blind, parallel groups: gantenerumab 105 mg, gantenerumab 225 mg or placebo, injected under the skin every 4 weeks for 104 weeks, with an option of up to 2 more years. The entry says dosing in these blinded parts was stopped after a planned futility interim analysis; some people then joined an open-label extension with gantenerumab up to 1200 mg.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers only 105 mg and 225 mg every 4 weeks; it does not test higher doses, which were given only in the open-label part without a placebo group. Because dosing was stopped early, the posted week 104 result covers fewer than half of the people randomised. It does not cover people with dementia, and 225 mg was not tested in people with two copies of APOE e4. The published paper suggests, from exploratory analyses, that higher doses may be needed."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "A Study of Gantenerumab in Participants With Prodromal Alzheimer's Disease",
+      "officialTitle": "Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Two Year Study to Evaluate the Effect of Subcutaneous RO4909832 on Cognition and Function in Prodromal Alzheimer's Disease With Option for up to an Additional Two Years of Treatment and an Open-Label Extension With Active Study Treatment",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 799,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2021-12-13",
+      "briefSummary": "This multi-center, randomized, double-blind, placebo-controlled parallel-group study will evaluate the effect of gantenerumab (RO4909832) on cognition and functioning and the safety and pharmacokinetics in participants with prodromal Alzheimer's Disease. Participants will be randomized to receive subcutaneous (SC) injections of either gantenerumab or placebo. Participants who consent to be part of the sub study will undergo positron emission tomography (PET) scanning to assess brain amyloid. The anticipated time on study treatment is 104 weeks in Part 1, with an option for an additional up to 2 years of treatment in Part 2, followed by an open-label extension (Part 3) until July 2020.\n\nThe dosing for Parts 1 and 2 was stopped after a planned futility interim analysis showed a low probability of meeting the primary outcome measure with the doses studied. The study has converted to open-label to investigate higher gantenerumab doses."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01224106",
+    "record_id": "NCT01224106",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Abstract or full text of PMID 29221491; numbers from the registry entry's posted results",
+    "evidence_quote": "No differences between groups in the primary (least squares mean [95% CI] CDR-SB change from baseline 1.60 [1.28, 1.91], 1.69 [1.37, 2.01], and 1.73 [1.42, 2.04] for placebo, gantenerumab 105 mg, and gantenerumab 225 mg, respectively) or secondary clinical endpoints were observed."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2020-09-10"
+  },
+  "summary": "In a phase 3 trial, gantenerumab 105 or 225 mg every 4 weeks was tested against placebo on CDR Sum of Boxes at week 104 in prodromal Alzheimer's disease; there was no statistically significant difference and dosing was stopped for futility (799 enrolled, registry entry and published paper).",
+  "claim": "Gantenerumab 105 mg or 225 mg injected under the skin every 4 weeks slows decline in cognition and daily function (CDR Sum of Boxes at week 104) more than placebo in people with prodromal Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 to 85 with prodromal Alzheimer's disease, a screening MMSE score of 24 or above and a recent gradual decrease in memory noticed by a study partner. They were not receiving memantine or cholinesterase inhibitors. The published paper says low amyloid-beta in spinal fluid was required, and that people with two copies of APOE e4 could be given only 105 mg or placebo.",
+    "sample_size": 799,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary efficacy result, mean change in CDR Sum of Boxes from baseline to week 104 (0 to 18; higher is worse): gantenerumab 105 mg 1.41 (n=105), 225 mg 1.47 (n=100), placebo 1.19 (n=104); p=0.6744 for 105 mg and p=0.4494 for 225 mg against placebo. The published paper reports least-squares mean changes of 1.69 for 105 mg, 1.73 for 225 mg and 1.60 for placebo. Of three spinal-fluid biomarkers posted in the registry entry, only phosphorylated tau differed at both doses: it changed by -4.78% with 105 mg (n=71) and -7.34% with 225 mg (n=66) against 2.77% with placebo (n=72) at week 104; p=0.0084 and p=0.0003. Total tau differed only at 225 mg (p=0.0903 for 105 mg, p=0.0434 for 225 mg) and amyloid-beta 1-42 at neither dose (p=0.9734 and p=0.0629). The published paper counts total tau as lower than placebo at 105 mg too (p = 0.05). The published paper reports brain swelling on scans (ARIA-E) in 6.6% on 105 mg and 13.5% on 225 mg against 0.8% on placebo. The other primary outcome, adverse events in the open-label extension without a placebo group, is left out."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "gantenerumab",
+    "monoclonal antibody",
+    "prodromal Alzheimer's disease"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "gantenerumab"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01224106",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29221491/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000049277",
+  "url": "https://deepfind.com/r/DF000000049277",
+  "content_hash": "sha256:da2c3bf779f077fac48a4cf0019ffc9893c903b5c470091658264b08331e22df"
+}

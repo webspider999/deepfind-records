@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups: solanezumab by intravenous infusion every 4 weeks (400 mg, then 800 mg, then 1600 mg), or placebo infusions every 4 weeks, for about 240 weeks. After that, both groups could receive solanezumab 1600 mg every 4 weeks in an open-label extension.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "It does not cover people who already have symptoms, mild cognitive impairment or dementia, people without brain amyloid, or other antibodies against amyloid. The published paper says that the trial began at 400 mg and that the dose was raised to 1600 mg by a protocol change in 2017, when about 970 people had already enrolled, so most people joined before the higher dose was in use. In the placebo-controlled period, 172 of 578 people given solanezumab and 167 of 591 given placebo did not complete."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Clinical Trial of Solanezumab for Older Individuals Who May be at Risk for Memory Loss",
+      "officialTitle": "Anti-Amyloid Treatment in Asymptomatic Alzheimer's Disease (A4 Study)",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 1169,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2026-08-21",
+      "briefSummary": "The purpose of this study is to test whether an investigational drug called solanezumab can slow the progression of memory problems associated with brain amyloid (protein that forms plaques in the brains of people with Alzheimer Disease \\[AD\\])."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02008357",
+    "record_id": "NCT02008357",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 37458272",
+    "evidence_quote": "Change From Baseline of the Preclinical Alzheimer Cognitive Composite (PACC) Score"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2023-06-08"
+  },
+  "summary": "In a phase 3 trial, solanezumab raised to 1600 mg every 4 weeks was tested against placebo on cognition (PACC score) over about 240 weeks in people with brain amyloid but no cognitive impairment; no statistically significant difference was found (1,169 enrolled, registry entry and published paper).",
+  "claim": "Solanezumab, raised in steps to 1600 mg by intravenous infusion every 4 weeks, slows cognitive decline (Preclinical Alzheimer Cognitive Composite at about week 240) more than placebo in people aged 65 to 85 who have brain amyloid on a PET scan but no cognitive impairment.",
+  "tested_on": {
+    "description": "People aged 65 to 85 with brain amyloid on a PET scan but without symptoms: a global Clinical Dementia Rating of 0 and an MMSE score of 25 to 30. The published paper calls this preclinical Alzheimer's disease. People taking a prescription acetylcholinesterase inhibitor or memantine could not join.",
+    "sample_size": 1169,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change in the Preclinical Alzheimer Cognitive Composite at about week 240 (least-squares mean change; a sum of four z-scores; a rise means improvement): solanezumab -1.43 (n=564), placebo -1.13 (n=583); difference -0.30 (95% confidence interval -0.816 to 0.220), p=0.260, with numerically more decline on solanezumab. A second primary analysis at week 336, in the open-label extension, was not done: the entry says it was not conducted \"because no treatment difference was observed at the end of the double-blind (placebo-controlled) period\". The published paper also reports that amyloid on brain PET rose by a mean of 11.6 centiloids with solanezumab and 19.3 centiloids with placebo; this was not the primary outcome. Serious adverse events in the placebo-controlled period, by the entry's table: solanezumab 171 of 572, placebo 156 of 591; deaths, in the same order: 6, 7.",
+    "p_value": 0.26,
+    "effect": {
+      "measure": "LS Mean difference (Final Values), Solanezumab minus Placebo: Change From Baseline of the Preclinical Alzheimer Cognitive Composite (PACC) Score",
+      "value": -0.3,
+      "interval_low": -0.816,
+      "interval_high": 0.22,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "solanezumab",
+    "anti-amyloid",
+    "preclinical Alzheimer's disease"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "solanezumab"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02008357",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37458272/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000050635",
+  "url": "https://deepfind.com/r/DF000000050635",
+  "content_hash": "sha256:319f0d5bd553046239b9023c78ad3d34a2823630f446159a794f01d958307479"
+}

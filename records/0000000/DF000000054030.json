@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: AL002 15 mg/kg, 40 mg/kg or 60 mg/kg, or placebo, each by infusion into a vein every 4 weeks. The published paper says people were treated for 48 to 96 weeks. The entry does not say which other Alzheimer's medicines people took.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Few people had a score at week 96: the published paper says treatment lasted 48 to 96 weeks, and by the entry's participant flow 51 of 97, 53 of 94 and 50 of 77 people on 15, 40 and 60 mg/kg completed the study, against 72 of 88 on placebo. These group sizes do not match the analysis groups (89, 87, 92), and the entry does not say why. It does not cover other doses, later stages of Alzheimer's disease or, in the entry's results, people with two copies of APOE e4."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "A Phase 2 Study to Evaluate Efficacy and Safety of AL002 in Participants With Early Alzheimer's Disease",
+      "officialTitle": "A Phase 2 Randomized, Double-Blind, Placebo-Controlled, Multicenter Study to Evaluate the Efficacy and Safety of AL002 in Participants With Early Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 356,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2025-10-29",
+      "briefSummary": "A phase 2 randomized, double blind, placebo controlled study evaluating the efficacy and safety of AL002 in participants with Early Alzheimer's Disease."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT04592874",
+    "record_id": "NCT04592874",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 41787076",
+    "evidence_quote": "Disease Progression as Measured by the Clinical Dementia Rating - Sum of Boxes (CDR-SB) Score"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2024-09-12"
+  },
+  "summary": "In a phase 2 trial, the antibody AL002 (15, 40 or 60 mg/kg every 4 weeks) was tested against placebo on disease progression (CDR-SB) up to week 96 in early Alzheimer's disease; there was no statistically significant difference at any dose (356 enrolled, registry entry and published paper).",
+  "claim": "AL002 at 15, 40 or 60 mg/kg by infusion every 4 weeks slows disease progression (CDR-SB change at week 96) more than placebo in people with early Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 to 85 with early Alzheimer's disease and evidence of brain amyloid, an MMSE score of 20 or more and a CDR global score of 0.5 to 1.0. The entry excludes people with two copies of the APOE e4 gene (e4/e4). It counts 356 people; the published paper counts 381.",
+    "sample_size": 356,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline in CDR-SB at week 96 (least-squares mean; scale 0 to 18; higher is worse): 15 mg/kg 3.17, 40 mg/kg 3.61, 60 mg/kg 3.31, placebo 3.48. Difference from placebo: 15 mg/kg -0.31 (95% confidence interval -1.61 to 0.98, p=0.6341); 40 mg/kg 0.13 (-1.18 to 1.43, p=0.8489); 60 mg/kg -0.17 (-1.49 to 1.15, p=0.7975). The analysis covered 89, 87, 92 and 88 people, but only 20, 18, 18 and 26 had a week 96 score. Earlier changes, posted without tests, in the order 15, 40, 60 mg/kg, placebo: week 24 1.02, 0.80, 1.07, 1.15; week 48 1.68, 1.61, 1.95, 1.68; week 72 2.61, 2.93, 2.12, 2.25. The entry records brain swelling or fluid on scans (ARIA-E, non-serious events) in 21 of 97, 22 of 94 and 17 of 77 people on 15, 40 and 60 mg/kg, against 1 of 88 on placebo. Small bleeds or iron deposits on scans (ARIA-H, non-serious events) were recorded in 28 of 97, 28 of 94 and 21 of 77 people in the same order, against 4 of 88 on placebo."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "AL002",
+    "TREM2 agonistic antibody"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "AL002"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04592874",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41787076/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000054030",
+  "url": "https://deepfind.com/r/DF000000054030",
+  "content_hash": "sha256:01bf0c7bdf383bc17cbd90e2595a94fb0a45fd9b870fe3c4802cbc5879b484e4"
+}

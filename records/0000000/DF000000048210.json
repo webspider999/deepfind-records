@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: ELND005 250 mg, 1000 mg or 2000 mg, or matching placebo, by mouth twice daily for 78 weeks. The 1000 mg and 2000 mg groups were discontinued before the end of the study; the published paper says this followed an imbalance of infections and deaths. The efficacy analysis therefore compares only 250 mg with placebo."
+  },
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The efficacy result covers 250 mg twice daily only; it says nothing about whether 1000 mg or 2000 mg works, or about people before dementia or with severe disease. Of those who started, 52 of 88 on 250 mg and 53 of 83 on placebo completed. The published paper's own evidence statement says that, because the samples were small, the trial gives too little evidence to support or refute a benefit."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "ELND005 in Patients With Mild to Moderate Alzheimer's Disease",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Dose-Ranging, Safety and Efficacy Study of Oral ELND005 (AZD-103) in Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 353,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2019-11-01",
+      "briefSummary": "The purpose of this study is to evaluate the dose-related safety and efficacy of multiple oral dosages of ELND005 as treatment for Alzheimer's disease (AD)."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00568776",
+    "record_id": "NCT00568776",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 21917766",
+    "evidence_quote": "Change From Baseline to Week 78 in Neuropsychological Test Battery (NTB) Z-score (Full Analysis Set; FAS)"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2010-05"
+  },
+  "summary": "In phase 2, ELND005 250 mg twice daily did not differ significantly from placebo on cognition or daily living at week 78 in mild to moderate Alzheimer's disease (84 and 82 people), too few to settle it; two higher doses were stopped for safety (registry entry and published paper).",
+  "claim": "ELND005 (scyllo-inositol) 250 mg twice daily slows decline in cognition (Neuropsychological Test Battery) and daily living (ADCS-ADL) at week 78 more than placebo in people with mild to moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 to 85 with probable Alzheimer's disease and an MMSE score of 16 to 26. Stable doses of cholinesterase inhibitors and memantine were allowed. People with a history of stroke or seizure could not join.",
+    "sample_size": 351,
+    "sample_unit": "participants who started, all arms"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary results, mean change from baseline to week 78, everyone who took at least one dose and had a later visit (full analysis set). Cognition, Neuropsychological Test Battery Z-score (typically -3 to 3; lower is worse): ELND005 250 mg -0.350 (n=84), placebo -0.383 (n=82); difference 0.03 (95% confidence interval -0.14 to 0.21), p=0.71. Daily living, ADCS-ADL (0 to 78; lower is worse): ELND005 250 mg -10.861 (n=84), placebo -9.467 (n=82); difference -1.39 (95% confidence interval -5.41 to 2.62), p=0.49. In people who completed all visits and kept to treatment (per protocol set): cognition -0.222 (n=49) against -0.369 (n=47) with placebo, p=0.17; daily living -8.987 (n=49) against -9.635 (n=47) with placebo, p=0.77. The secondary outcomes ADAS-Cog (p=0.18), Clinical Dementia Rating sum of boxes (p=0.54) and Neuropsychiatric Inventory (p=0.65) showed no statistically significant difference either. The published paper also reports, with 250 mg, a small but significant increase in the volume of the brain's ventricles (p = 0.049) and a significant fall in one form of amyloid beta in spinal fluid (p = 0.009). No efficacy result is posted for 1000 mg or 2000 mg. Serious adverse events were recorded in 19 of 88 people on 250 mg, 20 of 89 on 1000 mg, 21 of 91 on 2000 mg and 11 of 83 on placebo.",
+    "p_value": 0.71,
+    "effect": {
+      "measure": "Mean Difference (Final Values), ELND005 250 mg BID minus Placebo BID: Change From Baseline to Week 78 in Neuropsychological Test Battery (NTB) Z-score (Full Analysis Set; FAS)",
+      "value": 0.03,
+      "interval_low": -0.14,
+      "interval_high": 0.21,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "ELND005",
+    "scyllo-inositol",
+    "amyloid anti-aggregation agent"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "ELND005"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00568776",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/21917766/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000048210",
+  "url": "https://deepfind.com/r/DF000000048210",
+  "content_hash": "sha256:a2dc4d15d2a4e3c5af158e8b8f7e662ca9ba683c2f4d2c7afcc2ba02a52adfdf"
+}

@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The primary outcome is a brain scan marker, not symptoms. Tested at one dose for 1 year in moderate disease; this says nothing about earlier or severe stages, or longer treatment. Of 277 people randomised in the entry (278 in the paper), 217 completed, and only those with a usable scan at least 6 months after starting treatment were in the primary analysis."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "A Clinical Study Evaluating the Effects of Memantine on Brain Atrophy in Patients With Alzheimer's Disease",
+      "phases": [
+        "PHASE4"
+      ],
+      "enrollmentInfo": {
+        "count": 277,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2012-09-03",
+      "officialTitle": "A 1-year Randomised, Double-blind Placebo-controlled Study to Evaluate the Effects of Memantine on Rate of Brain Atrophy in Patients With Alzheimer's Disease",
+      "briefSummary": "Pre-clinical studies have demonstrated that memantine can decrease the neuronal toxicity associated with excessive glutamate release and calcium overload in neurons. Previous studies have shown that memantine helps to treat the symptoms of Alzheimer's Disease (AD). In AD, the rate of brain tissue loss, or atrophy, is faster than in normal aging and this seems to go hand in hand with some of the symptoms of the disease. This suggests that memantine treatment in AD could provide both symptomatic improvement and neuro-protective effects. The purpose of this study was to show whether memantine, in addition to providing symptomatic benefits, can slow the rate of brain atrophy as assessed using magnetic resonance imaging (MRI) technology."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00862940",
+    "record_id": "NCT00862940",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 22269160",
+    "evidence_quote": "Total Brain Atrophy Rate Estimated Using Brain Boundary Shift Integral (BBSI)"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2009-04"
+  },
+  "summary": "In a phase 4 trial, memantine 10 mg twice daily was tested against placebo on the rate of whole-brain shrinkage on MRI over 1 year in moderate Alzheimer's disease; there was no statistically significant difference (277 enrolled, registry entry and published paper).",
+  "claim": "Memantine 10 mg twice daily slows the rate of total brain atrophy on MRI (brain boundary shift integral, over 1 year) more than placebo in people with moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "Outpatients aged 50 or older with probable Alzheimer's disease of moderate severity (MMSE 12 to 20), with or without a stable cholinesterase inhibitor.",
+    "sample_size": 277,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 4, randomised, double-blind, parallel groups: memantine tablets, raised by 5 mg a day each week to 10 mg twice daily, or placebo tablets twice daily, for 1 year. People already on a cholinesterase inhibitor at a stable dose kept it unchanged; randomisation was stratified by its use. Brain volume was measured on repeated MRI scans.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, total brain atrophy rate over 1 year (mean mL per year, brain boundary shift integral; a higher rate means faster loss of brain tissue): memantine 15.24 (n=110), placebo 15.32 (n=118); adjusted mean difference -0.04 (95% confidence interval -2.60 to 2.52), p=0.9754. Secondary outcomes: yearly change in total hippocampal volume -218 mm³ with memantine and -220 mm³ with placebo (p=0.842); MMSE change (lower is worse) -0.50 and -0.74 (p=0.602); a verbal fluency score (higher is better) favoured memantine, 0.78 against -0.90 (p=0.034). Serious adverse events: 17 of 133 on memantine, 20 of 144 on placebo.",
+    "p_value": 0.9754
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "memantine",
+    "brain atrophy",
+    "MRI"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Memantine"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00862940",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/22269160/"
+  },
+  "id": "DF000000055485",
+  "url": "https://deepfind.com/r/DF000000055485",
+  "content_hash": "sha256:ebb5f70f0550261bf78e0510ebb52671d097b37d62bda07974072d25413159c7"
+}

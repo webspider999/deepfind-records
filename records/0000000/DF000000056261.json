@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The trial was sized to find a fall in aggression from 37% to 19%, so a smaller benefit could have been missed. The control group also got material and weekly calls, so this does not show how the training compares with no support at all. It was given before aggression began and says nothing about treating people who are already aggressive, or people in care homes or with advanced dementia. The entry counts 78 of 114 people in each group as completing the year."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Aggression Prevention Training for Caregivers of Persons With Dementia (APT)",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 239,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2020-12-11",
+      "officialTitle": "Aggression Prevention Training for Caregivers of Persons With Dementia (APT)",
+      "briefSummary": "This study will evaluate whether a home-based targeted education and skill training (Aggression Prevention Training or APT) will reduce aggression in persons with dementia (PWD) and pain/pain-related features more than usual care plus supportive telephone calls. Half of the participants will receive APT and half will receive supportive telephone calls."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02380703",
+    "record_id": "NCT02380703",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 32115311",
+    "evidence_quote": "Number of Participants With Aggression as Per the Cohen Mansfield Agitation Inventory, Aggression Subscale"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2018-10-23"
+  },
+  "summary": "In a randomised trial, home training for caregivers did not differ significantly from enhanced usual care in preventing aggression over 1 year in people with dementia who had pain, depression or a strained caregiver relationship (228 randomised, registry entry and published paper).",
+  "claim": "Aggression Prevention Training, 6 to 8 weekly home sessions for caregivers, lowers the number of people with dementia who become aggressive within one year (Cohen-Mansfield Agitation Inventory, aggression subscale) more than enhanced usual primary care with 8 weekly support calls, in people with dementia who have pain, depression or a strained relationship with their caregiver.",
+  "tested_on": {
+    "description": "People with a documented diagnosis of dementia of any type, living in the community with an unpaid caregiver, who had pain, depression or a strained relationship with that caregiver and had not been aggressive in the month before entry. People with advanced dementia or in long-term care were left out."
+  },
+  "method": {
+    "description": "Randomised, single-blind (outcome assessor), parallel groups: Aggression Prevention Training (6 to 8 weekly sessions, mainly at home and mainly for the caregiver, on recognising and treating pain, pleasant activities and communication) or enhanced usual primary care (printed material, notice of pain and depression to the primary care provider, and 8 weekly support calls to the caregiver). Followed for one year.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Completed. Posted result, primary outcome, number of people with dementia in whom aggression was present within one year (Cohen-Mansfield Agitation Inventory, aggression subscale, reported by the caregiver; fewer is better): Aggression Prevention Training 29 of 114, enhanced usual primary care 23 of 114; hazard ratio 1.34, 95% CI 0.78 to 2.32, p=0.29. The published paper reports no significant difference between the groups in any secondary outcome either: pain, depression, anxiety, behaviour problems, relationship quality, caregiver burden and positive caregiving. In the paper's analysis of the 52 people who had not screened positive for pain, both depression and the quality of the relationship got worse under enhanced usual primary care, and neither changed significantly with the training. Deaths posted: 7 of 114 in each group; serious adverse events 15 of 114 with the training and 18 of 114 with enhanced usual primary care.",
+    "p_value": 0.29
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "Dementia",
+    "Aggression Prevention Training",
+    "caregiver training",
+    "aggression"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Aggression Prevention Training"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02380703",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32115311/"
+  },
+  "id": "DF000000056261",
+  "url": "https://deepfind.com/r/DF000000056261",
+  "content_hash": "sha256:1ea4b55a3cf8f4fbf80b2b2c1557269866662627cc11f1e7ade4435e3dc85476"
+}

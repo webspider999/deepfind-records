@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a stop for harm, not a finding that the drug lacks effect: the trial was too short and too small to judge cognition, with 24 of 70 people completing and one person on 70 mg with week 26 scores. The entry gives no statistical comparison of liver events between the arms and does not say that the drug caused them; the counts are small. It does not cover lower doses, shorter use or other beta-secretase inhibitors."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "briefTitle": "Study of LY2886721 in Mild Cognitive Impairment Due to Alzheimer's Disease or Mild Alzheimer's Disease",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 70,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2018-05-18",
+      "officialTitle": "Assessment of Safety, Tolerability, and Pharmacodynamic Effects of LY2886721 in Patients With Mild Cognitive Impairment Due to Alzheimer's Disease or Mild Alzheimer's Disease",
+      "whyStopped": "Study terminated due to abnormal liver biochemical tests in some participants.",
+      "briefSummary": "The purpose of this Phase 1/Phase 2 study is to evaluate how the body handles the drug and the drug's effect on the body of participants with mild cognitive impairment (MCI) due to Alzheimer's Disease (AD) or mild AD and who test positive for amyloid plaque."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01561430",
+    "record_id": "NCT01561430",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Change From Baseline to 12 Weeks in Cerebrospinal Fluid (CSF) Amyloid Beta (Aβ)1-40 and Aβ1-42 Concentrations"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2013-08"
+  },
+  "summary": "In a phase 1/2 trial, LY2886721 15, 35 or 70 mg daily was tested against placebo in amyloid-positive mild cognitive impairment or mild Alzheimer's disease; it was stopped for abnormal liver tests in some participants, although spinal fluid amyloid beta fell (70 enrolled, registry entry).",
+  "claim": "LY2886721 at 15 mg, 35 mg or 70 mg once daily for 26 weeks can be given to people with mild cognitive impairment due to Alzheimer's disease or mild Alzheimer's disease without abnormal liver tests that stop treatment.",
+  "tested_on": {
+    "description": "70 people aged 55 or older with mild cognitive impairment due to Alzheimer's disease (MMSE 27 to 30) or mild Alzheimer's disease (MMSE 20 to 26), all with a scan positive for amyloid.",
+    "sample_size": 70,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1/2, randomised, triple-blind, parallel groups: LY2886721 15 mg, 35 mg or 70 mg, or placebo, capsules once daily for a planned 26 weeks. A stable dose of a cholinesterase inhibitor or memantine was allowed. Enrolment to the 15 mg arm was closed early because of findings in another study (NCT01534273); the 9 people already in it went on.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Terminated. The entry says: \"Study terminated due to abnormal liver biochemical tests in some participants.\" It puts the number at 4 participants and does not say which arms they were in. Adverse events in the entry's table, as people affected on 15 mg, 35 mg, 70 mg and placebo: liver function test abnormal 1 of 9, 2 of 23, 1 of 18 and 0 of 20; gamma-glutamyltransferase increased 1 of 9, 0 of 23, 3 of 18 and 0 of 20; alanine aminotransferase increased, alkaline phosphatase increased and hepatic function abnormal in 1 of 18, 1 of 18 and 1 of 18 on 70 mg and in nobody else. So liver terms appear in every LY2886721 group and in nobody on placebo. One person can be counted under more than one term. Serious adverse events: 1 of 9, 2 of 23, 0 of 18 and 0 of 20; none was a liver event. An adverse event led 3 of 18 people on 70 mg and 1 of 20 on placebo to leave, and nobody on the lower doses. The stop was not for lack of effect on amyloid. Posted primary result, least-squares mean percent change from baseline in spinal fluid at week 12: amyloid beta 1-40, 15 mg -31.8 (n=7), 35 mg -57.7 (n=9), 70 mg -58.9 (n=5), placebo 3.7 (n=11); amyloid beta 1-42, -34.4 (n=7), -52.0 (n=9), -60.7 (n=5) and 6.5 (n=12). The entry posts no statistical test. The other primary outcome, the same measure at week 26, was not collected."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Safety and Side Effects"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "confidence_tier": "registry",
+  "tags": [
+    "Alzheimer's disease",
+    "LY2886721",
+    "beta-secretase inhibitor",
+    "liver safety"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "LY2886721"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01561430"
+  },
+  "id": "DF000000055873",
+  "url": "https://deepfind.com/r/DF000000055873",
+  "content_hash": "sha256:e4dfc4414b4b316a310b518c0aa1a0e9427e4fc9a21c1ddff4c3471018d4c3f0"
+}

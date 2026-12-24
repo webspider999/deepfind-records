@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only at 0.5 mg/kg every 13 weeks for 18 months, in carriers of APOE e4 with mild to moderate dementia; it does not cover higher doses, non-carriers, earlier stages or longer treatment. This trial's own result was flat on both main outcomes. The record is marked unclear as evidence against the claim because of the reason for the stop, which lies in two other trials. Only 285 of 441 people on placebo and 398 of 658 on bapineuzumab completed the study; the sponsor's stop was the most common reason for leaving (14.8% and 13.5%). The authors call the early stop the major limitation and say it could have helped to hide an effect. They also argue that it does not explain the result: enrolment was complete, the two groups' values were similar, and people who completed the study showed no significant difference either."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "briefTitle": "Study Evaluating the Safety and Efficacy of Bapineuzumab in Alzheimer Disease Patients",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 1100,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2016-06-10",
+      "officialTitle": "A Phase Iii, Multicenter, Randomized, Double-blind, Placebo-controlled, Parallel Group, Efficacy And Safety Trial Of Bapineuzumab (Aab 001, Eln115727) In Subjects With Mild To Moderate Alzheimer Disease Who Are Apolipoprotein E 4 Carriers",
+      "whyStopped": "The study was terminated on August 6, 2012, because 2 large Phase 3 studies showed no clinical benefit. This decision was not based on any new safety concerns.",
+      "briefSummary": "This is a study to evaluate the efficacy and safety of multiple doses of bapineuzumab in patients with mild to moderate Alzheimer Disease. Patients will receive either bapineuzumab or placebo. Each patient's participation will last approximately 1.5 years."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00676143",
+    "record_id": "NCT00676143",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 27176461",
+    "evidence_quote": "Change From Baseline in Alzheimer's Disease Assessment Scale-Cognitive (ADAS-Cog)/11 Subscale Total Score at Week 78"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2012-11"
+  },
+  "summary": "In a phase 3 trial in APOE e4 carriers with mild to moderate Alzheimer's disease, bapineuzumab 0.5 mg/kg showed no significant advantage over placebo on ADAS-Cog/11 or DAD at week 78; stopped, fully enrolled, as two other trials showed no benefit (1,100 enrolled, registry entry and published paper).",
+  "claim": "Bapineuzumab 0.5 mg/kg by intravenous infusion every 13 weeks slows decline in cognition (ADAS-Cog/11) and daily function (DAD) at week 78 more than placebo in APOE e4 carriers with mild to moderate Alzheimer's disease (study 3133K1-3001).",
+  "tested_on": {
+    "description": "1,100 people aged 50 to 88 with probable Alzheimer's disease of mild to moderate stage (MMSE 16 to 26) who carry the APOE e4 gene variant. A stable cholinesterase inhibitor or memantine was allowed.",
+    "sample_size": 1100,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups: bapineuzumab 0.5 mg/kg or placebo, each by intravenous infusion about every 13 weeks through week 65, up to 6 doses, with follow-up to week 78. Stable cholinesterase inhibitors or memantine could be continued.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Terminated. The entry says: \"The study was terminated on August 6, 2012, because 2 large Phase 3 studies showed no clinical benefit. This decision was not based on any new safety concerns.\" The stop therefore rested on two other trials of the same drug, which the published paper calls studies 301 and 302, not on this trial's data. Enrolment was already complete. Posted co-primary results, least-squares mean change from baseline at week 78. ADAS-Cog/11 (0 to 70; higher is worse): bapineuzumab 7.32 (n=414), placebo 7.31 (n=300); difference 0.02 (95% confidence interval -1.18 to 1.22), p=0.979. DAD (0 to 100; higher is better): bapineuzumab -14.89 (n=411), placebo -14.94 (n=301); difference 0.04 (95% confidence interval -2.51 to 2.60), p=0.973. Both p-values are for week 78, from a model of all visits. Neither difference was statistically significant. The published paper also reports no statistically significant effect on amyloid in the brain (scans in only 27 people at week 71) or on phosphorylated tau in spinal fluid. The trial was sized for 90% power to detect a difference of 2.21 points on ADAS-Cog/11 and 5.39 on DAD. Harm: serious adverse events in 137 of 654 on bapineuzumab and 77 of 439 on placebo. The published paper reports brain swelling or fluid seen on scans (ARIA-E) in 16.7% on bapineuzumab and 2.1% on placebo, and 9.0% against 7.3% leaving the study because of adverse events."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Another Study"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "bapineuzumab",
+    "monoclonal antibody",
+    "immunotherapy"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "bapineuzumab"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00676143",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27176461/"
+  },
+  "id": "DF000000055291",
+  "url": "https://deepfind.com/r/DF000000055291",
+  "content_hash": "sha256:d0b5677229f3770b1693db502925c3244bbd9293093fb3eadc29f80b95291ae2"
+}

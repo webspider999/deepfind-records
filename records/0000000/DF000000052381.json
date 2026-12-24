@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, crossover: after a 2-week placebo run-in, each person took intepirdine 35 mg by mouth once daily in one 2-week treatment period and placebo in the other, in random order. Everybody stayed on an acetylcholinesterase inhibitor. Gait speed was measured on an electronic walkway.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "There is no separate result for people with Alzheimer's disease. The trial tested walking and not memory or thinking, and lasted only 2 weeks per treatment in a small group. It says nothing about other doses, longer treatment, use without a cholinesterase inhibitor, or people without gait problems."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Study Evaluating Intepirdine (RVT-101) on Gait and Balance in Subjects With Dementia",
+      "officialTitle": "A Phase 2, Double-blind, Randomized, Placebo-controlled Crossover Study Evaluating the Effect of RVT-101 on Gait and Balance in Subjects With Alzheimer's Disease, Dementia With Lewy Bodies, or Parkinson's Disease Dementia",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 38,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2020-04-28",
+      "briefSummary": "This study seeks to evaluate the effect of intepirdine (RVT-101) on gait and balance in patients with Alzheimer's Disease, Dementia with Lewy Bodies or Parkinson's Disease Dementia."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02910102",
+    "record_id": "NCT02910102",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Change From Baseline in Gait Speed (cm/Sec) Measurements From Baseline to the End of Each Double-blind Treatment Period Based on Computerized Gait Assessment Tools."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2017-11"
+  },
+  "summary": "In a phase 2 crossover trial, intepirdine 35 mg daily added to a cholinesterase inhibitor was tested against placebo on walking speed over 2 weeks in Alzheimer's, Lewy body or Parkinson's disease dementia with gait impairment; no statistically significant difference (38 enrolled, registry entry).",
+  "claim": "Intepirdine 35 mg once daily for 2 weeks, added to a cholinesterase inhibitor, improves gait speed more than adding placebo in people with gait impairment and Alzheimer's disease, dementia with Lewy bodies or Parkinson's disease dementia.",
+  "tested_on": {
+    "description": "People aged 50 to 89 with Alzheimer's disease, dementia with Lewy bodies or Parkinson's disease dementia, an MMSE score of 14 to 26, impaired gait, and stable acetylcholinesterase inhibitor treatment. The entry does not say how many had each type of dementia.",
+    "sample_size": 38,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary results, change from baseline in gait speed at the end of each 2-week period (least-squares mean, cm/sec; a positive change is faster walking). Walking only: intepirdine -0.43 (n=36), placebo 1.47 (n=37); difference -1.90 (95% confidence interval -6.04 to 2.23), p=0.3565. Walking while performing another task: intepirdine 1.46 (n=36), placebo 1.63 (n=37); difference -0.17 (95% confidence interval -3.73 to 3.38), p=0.9220. Results are for the three types of dementia together.",
+    "p_value": 0.3565,
+    "effect": {
+      "measure": "Mean Difference (Final Values), RVT-101 35 mg minus Placebo: Change From Baseline in Gait Speed (cm/Sec) Measurements From Baseline to the End of Each Double-blind Treatment Period Based on Computerized Gait Assessment Tools.",
+      "value": -1.9,
+      "interval_low": -6.04,
+      "interval_high": 2.23,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "intepirdine",
+    "RVT-101",
+    "gait"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "intepirdine"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02910102"
+  },
+  "confidence_tier": "registry",
+  "id": "DF000000052381",
+  "url": "https://deepfind.com/r/DF000000052381",
+  "content_hash": "sha256:a096ad000f3fa154a5d9861829c4a6417ec8154acb9a43709f68d4a4c6ff81d0"
+}

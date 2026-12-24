@@ -1,0 +1,103 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, triple-blind, parallel groups: lithium carbonate or placebo daily for 12 weeks. Lithium started at 150 mg a day and could be raised in steps of 150 mg every 2 weeks to at most 600 mg a day, depending on response, side effects and blood level. Antipsychotics or antidepressants were stopped where feasible, but people who did not wish to stop them could stay on them; lorazepam up to 1 mg a day was allowed as needed.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A small trial of low doses for 12 weeks, so it does not cover higher doses, longer treatment, or people without agitation. Fewer people finished than started: 29 of 38 on lithium and 29 of 39 on placebo. The published paper says a larger trial may be warranted for behavioural symptoms that overlap with mania; this result does not settle that."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Treatment of Psychosis and Agitation in Alzheimer's Disease",
+      "officialTitle": "Treatment of Psychosis and Agitation in Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 77,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2024-05-02",
+      "briefSummary": "Clinically, many patients with AD show no response or minimal response to antipsychotics for symptoms of agitation/aggression or psychosis, or they have intolerable side effects on these medications. Antipsychotics have a wide range of side effects, including the risk of increased mortality (60-70% higher rate of death on antipsychotic compared to placebo) that led to an FDA black box warning for patients with dementia; a more recent review and meta-analysis showed a 54% increased risk of mortality. In addition, some patients show only partial response to antipsychotics and symptoms persist. For these reasons, the investigators need to study alternative treatment strategies. Currently, there is no FDA-approved medication for the treatment of psychosis or agitation in AD.\n\nThe investigators innovative project will examine the efficacy and side effects of low dose lithium treatment of agitation/aggression with or without psychosis in 80 patients with AD in a randomized, doubleblind, placebo-controlled, 12-week trial (essentially a Phase II trial). The results will determine the potential for a large-scale clinical trial (Phase III) to establish the utility of lithium in these patients."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02129348",
+    "record_id": "NCT02129348",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 34059401",
+    "evidence_quote": "Change in Neuropsychiatric Inventory (NPI) Agitation/Aggression Domain Score"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2020-01"
+  },
+  "summary": "In a phase 2 trial, low-dose lithium, 150 to 600 mg daily, was tested against placebo on agitation and aggression (NPI domain score) over 12 weeks in Alzheimer's disease; there was no statistically significant difference (77 enrolled, registry entry and published paper).",
+  "claim": "Lithium 150 to 600 mg daily reduces agitation and aggression (NPI agitation/aggression domain score over 12 weeks) more than placebo in people with Alzheimer's disease and agitation.",
+  "tested_on": {
+    "description": "Outpatients with possible or probable Alzheimer's disease, agitation or aggression at entry (a score of 4 or more on that part of the Neuropsychiatric Inventory, NPI), with or without psychosis, and an MMSE score of 5 to 26. People with current major depression, bipolar disorder or major kidney or heart risks for lithium could not join.",
+    "sample_size": 77,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change in the NPI agitation/aggression domain score over 12 weeks (least-squares mean; score 0 to 12, higher is worse; the published paper shows that these changes are reductions, so a larger number means more improvement): lithium 3.2 (n=38), placebo 2.5 (n=39); difference 0.7 (95% confidence interval -1.4 to 2.7), p=0.53. The main secondary result, the number of people who met the definition of a responder at week 12, was 12 of 38 on lithium and 7 of 39 on placebo, p=0.26. On the Clinical Global Impression of behaviour change, 12 of 38 on lithium and 8 of 39 on placebo were much or very much improved (p=0.25). On a separate exploratory rating of global change (behaviour, cognition and function), given only in the published paper, moderate or marked improvement was seen in 10 of 38 on lithium and 0 of 39 on placebo (p <0.001). The authors urge caution because cognition and daily function did not improve, and the paper's percentages do not all match these counts. The paper also reports more improvement on delusions and irritability with lithium in exploratory analyses, not corrected for multiple comparisons. Serious adverse events, by the entry's table: lithium 11 of 38, placebo 11 of 39; no deaths.",
+    "p_value": 0.53,
+    "effect": {
+      "measure": "Treatment Effect Difference, Lithium Treatment Group minus Placebo Group: Change in Neuropsychiatric Inventory (NPI) Agitation/Aggression Domain Score",
+      "value": 0.7,
+      "interval_low": -1.4,
+      "interval_high": 2.7,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "lithium",
+    "agitation"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "lithium"
+    },
+    {
+      "type": "condition",
+      "name": "agitation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02129348",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34059401/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000050829",
+  "url": "https://deepfind.com/r/DF000000050829",
+  "content_hash": "sha256:2803d5e120daea1125cd24746966984afdcedbd3d07d0efb98a939489ba76ecd"
+}

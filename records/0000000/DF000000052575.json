@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 1/2, randomised, double-blind, crossover: S-equol 50 mg capsules twice daily for one month and matching placebo twice daily for one month, in random order, with no washout between the two.",
+    "preregistered": true
+  },
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a result about one blood marker, not about symptoms or the course of the disease. Each treatment lasted only one month, with no washout, so effects of S-equol could have carried over into the placebo month. It does not cover APOE4 carriers, other doses or longer use. The trial was small. It does not settle the question."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "S-Equol in Alzheimer's Disease 2 Trial",
+      "officialTitle": "S-Equol in Alzheimer's Disease 2 (SEAD2) Trial",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2024-07-25",
+      "briefSummary": "By doing this study researchers hope to learn if S-equol, a compound that acts like estrogen in the body, causes an increase in mitochondrial activity. Researchers also hope to determine the safety and tolerability of a therapeutic dose of S-equol and whether or not it influences cognition."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03101085",
+    "record_id": "NCT03101085",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Cytochrome Oxidase/Citrate Synthase (COX/CS) Activity"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2021-03-01"
+  },
+  "summary": "In a small phase 1/2 crossover trial, S-equol 50 mg twice daily was tested against placebo on a blood marker of mitochondrial activity (platelet COX/CS) after one month each in people with Alzheimer's disease without APOE4; no significant difference (40 enrolled, registry entry).",
+  "claim": "S-equol 50 mg twice daily for one month raises mitochondrial activity in platelets (cytochrome oxidase/citrate synthase ratio) more than placebo in people with Alzheimer's disease who do not carry APOE4.",
+  "tested_on": {
+    "description": "People aged 50 to 90 with a diagnosis of Alzheimer's disease who do not carry the APOE4 gene variant, live outside a nursing home and had no medication changes in the past 30 days. The entry does not give the stage of disease.",
+    "sample_size": 40,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, cytochrome oxidase/citrate synthase activity in platelets at the end of each treatment (mean, in 1/(seconds multiplied by micromoles)): S-equol 0.0000195 (n=39), placebo 0.0000245 (n=39), the same people on both; mean difference, S-equol minus placebo, -0.0000049, p>0.05 (paired t-test). The trial set out to see whether S-equol increases this activity, so a higher value was the hoped-for direction. Tests of memory and thinking were secondary outcomes; the entry posts their scores but no statistical test."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "S-equol",
+    "estrogen receptor beta agonist"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "S-equol"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03101085"
+  },
+  "confidence_tier": "registry",
+  "id": "DF000000052575",
+  "url": "https://deepfind.com/r/DF000000052575",
+  "content_hash": "sha256:702d3675c89b8d0c1229a6d9d009cd0fe7957ec7fb9ddb4a701ffa42a729503c"
+}

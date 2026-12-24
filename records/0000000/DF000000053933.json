@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: bryostatin or placebo by intravenous infusion over 45 minutes, 7 doses over 12 weeks, then a second identical course starting 30 days after the first. In the bryostatin group, two weekly doses of 24 micrograms were followed by 20 micrograms every other week. A cholinesterase inhibitor was allowed if the dose had been stable for at least 3 months; memantine was not allowed.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Many people left early: 33 of 61 on bryostatin and 40 of 61 on placebo completed the study, so the week 28 result rests on about half of those randomised. It does not cover other doses, use together with memantine, or people with an MMSE-2 score below 10 or above 18. The overall result does not settle whether people with scores of 10 to 14 benefit."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Bryostatin Treatment of Moderately Severe Alzheimer's Disease",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Phase 2 Study Assessing Safety, Tolerability and Long-term Efficacy of Bryostatin in the Treatment of Moderately Severe Alzheimer's Disease Subjects Not Receiving Memantine Treatment",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 122,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2024-07-31",
+      "briefSummary": "To evaluate the safety, tolerability, and long-term efficacy of bryostatin 1 (hereafter referred to as bryostatin) for the treatment of moderately severe Alzheimer's disease (AD)."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT04538066",
+    "record_id": "NCT04538066",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "PMID 37742657, for the result of the comparison; registry entry, posted results, for the group values"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2022-11-16"
+  },
+  "summary": "In a phase 2 trial, two 12-week courses of bryostatin 20 micrograms by infusion were tested against placebo on cognition (SIB) at week 28 in moderately severe Alzheimer's disease without memantine; no statistically significant difference overall (122 enrolled, registry entry and published paper).",
+  "claim": "Two 12-week courses of bryostatin 20 micrograms by intravenous infusion improve cognition (Severe Impairment Battery at week 28) more than placebo in people with moderately severe Alzheimer's disease (MMSE-2 score of 10 to 18) who are not taking memantine.",
+  "tested_on": {
+    "description": "People aged 55 to 85 with probable Alzheimer's dementia, an MMSE-2 score of 10 to 18, a baseline Severe Impairment Battery score of at least 60 and a cognitive deficit for at least 2 years. They had never taken memantine or had been off it for at least 90 days.",
+    "sample_size": 122,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary efficacy result, Severe Impairment Battery (SIB) at week 28 among people who completed that week (least-squares mean; scale 0 to 100; higher is better; the entry does not say so, but these are changes from baseline, going by how the paper reports this scale): bryostatin 1.7 (n=31), placebo 0.2 (n=34). The entry posts no statistical test. The published paper says that results for both MMSE groups together were not statistically significant. It also reports that in the subgroup with MMSE scores of 10 to 14 bryostatin was significantly better than placebo from week 13 to week 42, and that the subgroup with scores of 15 to 18 showed no significant benefit; these were not the primary comparison, and the paper labels the subgroup's results at weeks 13, 28, 30 and 42 as exploratory or done after the fact, while weeks 9, 15, 20 and 24 were secondary endpoints set in advance. The other primary outcome was safety: serious adverse events that began during treatment numbered 4 with bryostatin (n=59) and 4 with placebo (n=58); other safety counts are in the entry."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "bryostatin 1"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "bryostatin 1"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04538066",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37742657/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000053933",
+  "url": "https://deepfind.com/r/DF000000053933",
+  "content_hash": "sha256:60ab10a3e1cb91fd7e4ddfa60a416e241e107c50aa203632a3cc4b5cee19a151"
+}

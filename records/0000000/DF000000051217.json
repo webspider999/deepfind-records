@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, double-blind, parallel groups: BI 409306 tablets 10 mg, 25 mg or 50 mg once daily or 25 mg twice daily, or matching placebo, by mouth for 12 weeks, after a 2-week single-blind placebo run-in. Some people also took a cholinesterase inhibitor at a stable dose. A donepezil arm was dropped by a protocol amendment after 5 people had joined it.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested for 12 weeks only and up to 50 mg a day, so it does not cover longer treatment or higher doses. It does not cover moderate or severe Alzheimer's disease, or use together with memantine. The donepezil arm was dropped, so the trial gives no comparison with donepezil. The worse ADAS-cog11 result at 25 mg twice daily was not repeated in the twin trial in prodromal Alzheimer's disease (NCT02240693); the published paper reports no sign of a benefit with both trials combined."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "BI 409306 in Patients With Cognitive Impairment Due to Alzheimer's Disease.",
+      "officialTitle": "A Multi-centre, Double-blind, Parallel-group, Randomised Controlled Study to Investigate Efficacy, Safety and Tolerability of Orally Administered BI 409306 During a 12-week Treatment Period Compared to Placebo in Patients With Cognitive Impairment Due to Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 329,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2018-11-14",
+      "briefSummary": "The study is designed to compare the effects of BI 409306 compared to placebo in patients with cognitive impairment due to Alzheimer's Disease"
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02337907",
+    "record_id": "NCT02337907",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Abstract or full text of PMID 30755255; numbers from the registry entry's posted results",
+    "evidence_quote": "A prespecified pooled analysis of the primary endpoint revealed no significant changes in NTB total composite z-score at week 12 in the BI 409306 treatment groups compared with placebo, with similar findings observed in the individual studies."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2017-10-10"
+  },
+  "summary": "In a phase 2 trial, BI 409306 at four oral doses of 10 to 50 mg daily was tested against placebo on a cognitive test battery over 12 weeks in mild Alzheimer's disease; there was no statistically significant difference (registry entry and published paper).",
+  "claim": "BI 409306 at 10 mg, 25 mg or 50 mg once daily or 25 mg twice daily improves cognition (Neuropsychological Test Battery total z-score at week 12) more than placebo in people with mild Alzheimer's disease (trial 1289.7).",
+  "tested_on": {
+    "description": "People aged 55 or over with early signs of dementia of the Alzheimer type, described in the entry as mild Alzheimer's disease; the published paper gives an MMSE score of 18 to 26 and a total Clinical Dementia Rating (CDR) of 1 or more. A stable dose of a cholinesterase inhibitor was allowed but not required; people taking memantine could not join.",
+    "sample_size": 329,
+    "sample_unit": "participants who started, all arms"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline in the Neuropsychological Test Battery total z-score at week 12 (least-squares mean; positive numbers are above the baseline mean, and the entry of the twin trial NCT02240693 says a positive change is an improvement): 10 mg once daily 0.13 (n=54), 25 mg once daily 0.17 (n=50), 50 mg once daily 0.16 (n=55), 25 mg twice daily 0.01 (n=55), all BI 409306 doses together 0.12 (n=214), placebo 0.15 (n=101). Difference from placebo (95% confidence interval, p-value not adjusted for multiple tests): 10 mg once daily -0.02 (-0.163 to 0.124, p=0.7907); 25 mg once daily 0.02 (-0.125 to 0.171, p=0.7622); 50 mg once daily 0.01 (-0.130 to 0.152, p=0.8789); 25 mg twice daily -0.14 (-0.285 to 0.006, p=0.0609); all doses together -0.03 (-0.135 to 0.074, p=0.5687). The second posted primary result combines this trial with its twin, which was in prodromal Alzheimer's disease; it also showed no statistically significant difference for any dose, with p=0.6492 for all doses together. One secondary result was worse with the drug: change in ADAS-cog11 (0 to 70; higher is worse) was 2.29 (n=55) with 25 mg twice daily and -0.18 (n=101) with placebo, p=0.0088, not adjusted for multiple tests; the other three doses did not differ significantly from placebo on it. The other secondary outcomes, ADCS-ADL (daily functioning) and CDR-SB (dementia severity), showed no statistically significant difference at any dose. No result is posted for the 5 people on donepezil. Serious adverse events, by the entry's table: 10 mg once daily 1 of 55, 25 mg once daily 3 of 53, 50 mg once daily 1 of 55, 25 mg twice daily 3 of 55, placebo 8 of 106; deaths, in the same order: 1, 0, 0, 0, 0."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "BI 409306",
+    "phosphodiesterase 9 inhibitor"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "BI 409306"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02337907",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30755255/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000051217",
+  "url": "https://deepfind.com/r/DF000000051217",
+  "content_hash": "sha256:64a14756b4bfd31a0943e5e678724d40829781ba5f8c1320d8dd8c8e4e4c239e"
+}

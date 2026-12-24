@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A small trial: 28 and 29 of the 37 people in each group were in the brain volume analysis, and the authors ask for caution for that reason. The primary outcomes were brain volumes on MRI, not symptoms. It does not cover other doses, use without donepezil, earlier stages, longer treatment, or people with Alzheimer's disease and major depression."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Progression Delaying Effect of Escitalopram in Alzheimer's Disease",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 74,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2014-06-13",
+      "officialTitle": "Multi-center, Randomized, Placebo-controlled, Double-blind Clinical Trial of Escitalopram on the Progression Delaying Effect in Alzheimer's Disease",
+      "briefSummary": "This study aimed to test whether escitalopram would slow the brain atrophy in patients with mild to moderate AD over the 52-week period."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00702780",
+    "record_id": "NCT00702780",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 26553313",
+    "evidence_quote": "% Change of Hippocampus Volume"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2011-09"
+  },
+  "summary": "In a randomised trial, escitalopram 20 mg daily added to donepezil did not differ significantly from placebo on brain shrinkage on MRI over 52 weeks in mild to moderate Alzheimer's disease; the authors urge caution as the trial was small (74 enrolled, registry entry and published paper).",
+  "claim": "Escitalopram 20 mg once daily added to stable donepezil slows the loss of hippocampal and whole brain volume on MRI over 52 weeks more than adding placebo in people with mild to moderate Alzheimer's disease without major depression.",
+  "tested_on": {
+    "description": "People aged 40 to 90 with probable mild to moderate Alzheimer's disease (Clinical Dementia Rating 0.5 to 2) who had taken donepezil 5 to 10 mg a day at a stable dose for at least 2 months. People with current major depression or a recent antidepressant were left out.",
+    "sample_size": 74,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Randomised, quadruple-blind, placebo-controlled, parallel groups, at four university hospitals in Korea (the entry gives no phase): escitalopram tablets once daily, 5 mg for 2 weeks, 10 mg for 2 weeks, then 20 mg for 48 weeks (37 people), or matching placebo (37 people). Everybody stayed on the donepezil dose they were already taking.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. The published paper reports no statistically significant difference between the groups in either primary outcome, the change in hippocampal volume and in whole brain volume over 52 weeks; its abstract gives no p-value for this. The entry posts the means, with no test (mean percentage change at 52 weeks; a negative number is a loss of volume): hippocampus, escitalopram -7.63 (n=28), placebo -7.28 (n=29); whole brain, escitalopram -3.27 (n=28), placebo -2.30 (n=29). Loss was larger with escitalopram on both, without a significant difference. These cover only people with a usable scan at both times. Cognition was measured too (ADAS-cog and Mini-Mental State Examination), but the abstract gives no result for it, and the full paper was not read. The paper also reports a lower (better) depression score (Cornell scale) with escitalopram at 28 weeks (p=0.035), which did not persist through the study. Serious adverse events in the entry: 2 of 37 people with escitalopram and 3 of 37 with placebo; dizziness was reported by 4 of 37 and 0 of 37."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "escitalopram",
+    "selective serotonin reuptake inhibitor"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "escitalopram"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00702780",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/26553313/"
+  },
+  "id": "DF000000055388",
+  "url": "https://deepfind.com/r/DF000000055388",
+  "content_hash": "sha256:255e0ac9ffa5b0bb6bdf8a2ac41a9dbf7e306cd1f2b811a0a1f091cd241975d7"
+}

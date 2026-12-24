@@ -214,6 +214,82 @@
           "records": 23
         }
       ]
+    },
+    {
+      "run": "alz-finished-2026-12-24",
+      "mapper": "written by claude-opus-5-6 for DeepFind, instructions alzheimers-finished-trials guide, 2026-12-24",
+      "source": "ClinicalTrials.gov",
+      "trials_read": 78,
+      "records": 78,
+      "counts_against_claim": {
+        "yes": 64,
+        "unclear": 14,
+        "no": 0
+      },
+      "selection": [
+        {
+          "step": "records it wrote from them, one at a time",
+          "records": 78
+        },
+        {
+          "step": "then kept only the trials whose results are posted in the registry; the others, whose results are only in a published paper, wait",
+          "records": 78
+        },
+        {
+          "step": "then held back 2 whose published paper has a correction DeepFind has not read yet",
+          "records": 76
+        },
+        {
+          "step": "then passed another language model's check (Claude Opus 5.5) of each record, as issued, against its registry entry and paper abstract",
+          "records": 76
+        },
+        {
+          "step": "then read as ok, as issued, by separate AI reviewers, with known-bad records mixed in that they had to catch (they caught all of them)",
+          "records": 76
+        },
+        {
+          "step": "issued",
+          "records": 76
+        }
+      ]
+    },
+    {
+      "run": "alz-rest-2026-12-24",
+      "mapper": "written by claude-opus-5-6 for DeepFind, instructions alzheimers-ctgov-rest guide, 2026-12-24",
+      "source": "ClinicalTrials.gov",
+      "trials_read": 139,
+      "records": 139,
+      "counts_against_claim": {
+        "yes": 101,
+        "unclear": 38,
+        "no": 0
+      },
+      "selection": [
+        {
+          "step": "records it wrote from them, one at a time",
+          "records": 139
+        },
+        {
+          "step": "then kept only the trials whose results are posted in the registry; the others, whose results are only in a published paper, wait",
+          "records": 23
+        },
+        {
+          "step": "then held back 1 whose published paper has a correction DeepFind has not read yet",
+          "records": 22
+        },
+        {
+          "step": "then passed another language model's check (Claude Opus 5.5) of each record, as issued, against its registry entry and paper abstract",
+          "records": 22
+        },
+        {
+          "step": "then read as ok, as issued, by separate AI reviewers, with known-bad records mixed in that they had to catch (they caught all of them)",
+          "records": 22
+        },
+        {
+          "step": "issued",
+          "records": 22
+        }
+      ]
     }
   ]
 }

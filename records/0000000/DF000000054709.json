@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, triple-blind, parallel groups: AXS-05 tablets twice daily or placebo tablets twice daily, 1:1, for up to 5 weeks. The entry does not give the dose in milligrams or describe background treatment."
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers up to 5 weeks of treatment at the one schedule used. It does not cover longer use, people with Alzheimer's disease who are not agitated, or people under 65."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "A Study to Assess the Efficacy and Safety of AXS-05 in Subjects With Alzheimer's Disease Agitation",
+      "officialTitle": "ADVANCE-2: Addressing Dementia Via Agitation-Centered Evaluation 2: A Randomized, Double-blind, Placebo-controlled Trial to Assess the Efficacy and Safety of AXS-05 for the Treatment of Alzheimer's Disease Agitation",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 408,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2026-08-13",
+      "briefSummary": "This trial was a multi-center, double-blind, placebo-controlled, randomized study to evaluate the efficacy and safety of AXS-05 compared to placebo for the treatment of agitation associated with Alzheimer's disease."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT05557409",
+    "record_id": "NCT05557409",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Cohen-Mansfield Agitation Inventory (CMAI)"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2024-12-21"
+  },
+  "summary": "In the phase 3 ADVANCE-2 trial, AXS-05 (dextromethorphan and bupropion) tablets twice daily were tested against placebo on agitation (CMAI) for up to 5 weeks in people with agitation and probable Alzheimer's disease; there was no statistically significant difference (408 enrolled, registry entry).",
+  "claim": "AXS-05 (dextromethorphan and bupropion) twice daily reduces agitation (CMAI total score over up to 5 weeks) more than placebo in people aged 65 to 90 with agitation and probable Alzheimer's disease (trial ADVANCE-2).",
+  "tested_on": {
+    "description": "People aged 65 to 90 with probable Alzheimer's disease and clinically significant agitation resulting from it. People whose dementia was mainly of another type could not join.",
+    "sample_size": 408,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, Cohen-Mansfield Agitation Inventory (CMAI) total score at up to 5 weeks (least-squares mean; 29 to 203; higher is worse): AXS-05 -13.85 (n=204), placebo -12.77 (n=204); p=0.407. The entry does not label these numbers as changes from baseline, but they are below the scale's lowest score of 29, so they can only be changes; a negative change is an improvement. No confidence interval for the difference is posted. Serious adverse events, by the entry's table: AXS-05 2 of 204, placebo 0 of 204; no deaths.",
+    "p_value": 0.407
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "AXS-05",
+    "dextromethorphan",
+    "bupropion",
+    "NMDA receptor antagonist",
+    "agitation"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "AXS-05"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05557409"
+  },
+  "confidence_tier": "registry",
+  "id": "DF000000054709",
+  "url": "https://deepfind.com/r/DF000000054709",
+  "content_hash": "sha256:89dfe79919513d8b54cd07612a9fd0163f6d46c7d9525437dbdebba3919ee946"
+}

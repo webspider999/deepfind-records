@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2/3, randomised, double-blind, parallel groups: sertraline at a target dose of 100 mg daily (range 25 to 125 mg) or identical placebo for up to 24 weeks. The published paper says that only people rated as improved at week 12 stayed on their masked treatment for the second 12 weeks. Both groups received caregiver support and education.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The results given here are at 12 weeks; the results at 24 weeks were published in a separate paper and are not given here. This record does not cover doses above 125 mg daily, other antidepressants, severe Alzheimer's disease, or people in nursing homes. It is a test of treating depression, not of slowing Alzheimer's disease."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Depression in Alzheimer's Disease-2",
+      "officialTitle": "Depression in Alzheimer's Disease (DIADS-2)",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 131,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2017-04-11",
+      "briefSummary": "The purpose of this study is to learn whether treating individuals with Alzheimer's disease and depression with the anti-depressant medication sertraline (Zoloft) is helpful to people with Alzheimer's disease and to their families and caregivers."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00086138",
+    "record_id": "NCT00086138",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 20087081",
+    "evidence_quote": "Modfied Alzheimer's Disease Cooperative Study- Clinical Global Impression of Change (mADCS-CGIC)"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2009-07"
+  },
+  "summary": "In a phase 2/3 trial, sertraline (target dose 100 mg daily) was tested against placebo on a clinician's global rating of change at week 12 in Alzheimer's disease with depression; there was no statistically significant difference (131 enrolled, registry entry and published paper).",
+  "claim": "Sertraline at a target dose of 100 mg daily improves the clinician's global rating of change (mADCS-CGIC at week 12) more than placebo in people with Alzheimer's disease and depression.",
+  "tested_on": {
+    "description": "People with dementia due to Alzheimer's disease on stable treatment for it. The published paper says they had mild to moderate Alzheimer's disease (MMSE 10 to 26) and depression of Alzheimer's disease. People in nursing homes, or with clinically significant hallucinations or delusions, could not join.",
+    "sample_size": 131,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, clinician's global rating of change from baseline (mADCS-CGIC, which includes mood) at week 12, as the number of people in each category, sertraline (n=67) against placebo (n=64): much better 9 against 3, better 18 against 21, a bit better 18 against 18, no change 10 against 11, a bit worse 6 against 9, worse 5 against 2, much worse 1 against 0. Odds ratio for a rating equal to or better 1.01 (95% confidence interval 0.52 to 1.97), p=0.98. Depression remission at week 12, a secondary outcome in the entry, was reached by 33% on sertraline and 19% on placebo; p=0.11. The published paper also reports no significant difference in Cornell Scale for Depression in Dementia scores at 12 weeks (p=0.41). It reports more adverse events with sertraline than with placebo, most notably gastrointestinal and respiratory; serious adverse events occurred in 13 of 67 people on sertraline and 7 of 64 on placebo, not a significant difference (p = 0.23).",
+    "p_value": 0.98,
+    "effect": {
+      "measure": "Odds Ratio (OR), Sertraline compared with Placebo: Modfied Alzheimer's Disease Cooperative Study- Clinical Global Impression of Change (mADCS-CGIC)",
+      "value": 1.01,
+      "interval_low": 0.52,
+      "interval_high": 1.97,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "sertraline",
+    "selective serotonin reuptake inhibitor",
+    "depression"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "sertraline"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00086138",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/20087081/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000047531",
+  "url": "https://deepfind.com/r/DF000000047531",
+  "content_hash": "sha256:78481f87fd1178589ea19e6fda2c1133cef740c352e179fc56fc486d91f038b1"
+}

@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only at 12 and 40 mg daily for 78 weeks in people who already had mild to moderate dementia; it does not cover earlier stages, other doses or longer controlled treatment. The published paper says 70.2 to 72.1% of each group completed the 78 weeks. The stop rested on this trial's own results, and the authors conclude that the drug was not effective at this stage; their discussion does not put this down to the early stop. No amyloid test was required to enter; about 90% of those who were tested had a positive result, and the authors think it unlikely that people without the disease explain the result."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "briefTitle": "An Efficacy and Safety Trial of Verubecestat (MK-8931) in Mild to Moderate Alzheimer's Disease (P07738)",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 2211,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2018-10-24",
+      "officialTitle": "A Randomized, Placebo Controlled, Parallel-Group, Double Blind Efficacy and Safety Trial of MK-8931 With a Long Term Double-Blind Extension in Subjects With Mild to Moderate Alzheimer's Disease (Protocol No. MK-8931-017-10)(Also Known as SCH 900931, P07738)",
+      "briefSummary": "This study consists of two parts, Part I and Part II. The purpose of Part I of the study is to assess the efficacy and safety of verubecestat (MK-8931) compared with placebo administered for 78 weeks in the treatment of Alzheimer's Disease (AD). The primary study hypotheses for Part I are that at least one verubecestat dose is superior to placebo at 78 weeks of treatment with respect to change from baseline in Alzheimer's Disease Assessment Scale Cognitive Subscale (ADAS-Cog) score and that at least one verubecestat dose is superior to placebo at 78 weeks of treatment with respect to change from baseline in Alzheimer's Disease Cooperative Study Activities of Daily Living Inventory (ADCS-ADL) score. The first approximately 400 participants entering Part I of the study are identified as the Safety Cohort. Participants who complete Part I of the study may choose to participate in Part II, which is a long term double-blind extension to assess efficacy and safety of verubecestat administered for up to an additional 260 weeks."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01739348",
+    "record_id": "NCT01739348",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 29719179",
+    "evidence_quote": "[Part I (Base Study)] Change From Baseline in the Alzheimer's Disease Assessment Scale-Cognitive Subscale (ADAS-Cog) Score"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2017-04-14"
+  },
+  "summary": "In a phase 2/3 trial in mild to moderate Alzheimer's disease, verubecestat 12 or 40 mg daily, mostly on top of standard drugs, was not significantly better than placebo on ADAS-Cog or daily function at week 78; stopped for futility (1,958 in main analysis, registry entry and published paper).",
+  "claim": "In the EPOCH trial, verubecestat 12 mg or 40 mg once daily slows decline in cognition (ADAS-Cog) and daily function (ADCS-ADL) at week 78 more than placebo in people with mild to moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "1,958 people in the main analysis, aged 55 to 85 with probable Alzheimer's disease of mild to moderate severity and a clear decline over at least one year. Stable doses of a cholinesterase inhibitor, memantine or vitamin E could be continued; about 88% took a cholinesterase inhibitor, memantine or both."
+  },
+  "method": {
+    "description": "Phase 2/3, randomised, double-blind, parallel groups: verubecestat 12 mg, verubecestat 40 mg or placebo, one tablet daily for 78 weeks, with stable Alzheimer's medicines allowed. A 60 mg group (103 people) was switched to 40 mg after an early safety check. By plan, that group and the first 200 people enrolled were left out of the main analysis. People who finished could enter an extension in which everyone got verubecestat.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. The entry gives no reason. The published paper says the trial was stopped in February 2017 for futility, as its independent data and safety monitoring committee advised, after all planned people had joined and 5 months before the 78-week part was due to end. Posted co-primary results, least-squares mean change from baseline at week 78, differences given as verubecestat minus placebo. ADAS-Cog (0 to 70; higher is worse): 12 mg 7.9 (n=631), 40 mg 8.0 (n=626), placebo 7.7 (n=644); difference for 12 mg 0.2 (97.51% confidence interval -0.9 to 1.3), p=0.6287; for 40 mg 0.4 (-0.8 to 1.5), p=0.4625. ADCS-ADL (0 to 78; lower is worse, so a positive difference favours verubecestat): 12 mg -8.4 (n=627), 40 mg -8.2 (n=622), placebo -8.9 (n=636); difference for 12 mg 0.5 (-1.1 to 2.1), p=0.4925; for 40 mg 0.7 (-0.9 to 2.3), p=0.3221. None of these differences was statistically significant. The entry also lists both scales at week 104 as primary outcomes for the extension, where everyone got verubecestat; it posts no test for them, and they and the extension's side effect counts are left out here. Secondary results at week 78, for which formal testing had already ended: the CDR-SB dementia rating changed by 2.1, 2.1 and 2.1 points on 12 mg, 40 mg and placebo; hippocampal volume shrank more on verubecestat (-5.6% and -5.7%) than on placebo (-5.0%); in a scan substudy, amyloid fell slightly on 12 mg (-0.02, n=20) and 40 mg (-0.04, n=10) and did not change on placebo (0.00, n=14). Harm in the 78-week part, counting everyone treated in these groups, for 12 mg, 40 mg and placebo: any adverse event in 630 of 702, 646 of 700 and 579 of 705 people; stopping the drug because of one in 57, 64 and 42 people; serious adverse events in 134 of 702, 162 of 700 and 121 of 705; weight loss in 47 of 702, 44 of 700 and 21 of 705. The paper counts the main analysis group only (652, 652 and 653 people): suicidal ideation in 39, 38 and 21; falls and injuries in 132, 151 and 103; clinically significant rash in 30, 28 and 8; deaths in 9, 12 and 5. The entry lists two suicides in the 78-week part, both on 12 mg."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "verubecestat",
+    "MK-8931",
+    "BACE-1 inhibitor"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "verubecestat"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01739348",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29719179/"
+  },
+  "id": "DF000000055970",
+  "url": "https://deepfind.com/r/DF000000055970",
+  "content_hash": "sha256:9b9b81a0458b4fbc0ab50ccad6571aa2ab52f6cbd3f3b4eea77557d316e106ee"
+}

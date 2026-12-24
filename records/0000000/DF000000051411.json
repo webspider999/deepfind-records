@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups, 12 weeks, capsules by mouth. Lower-dose arm: 18 mg deudextromethorphan with 4.9 mg quinidine once daily in week 1 and twice daily in weeks 2 and 3, then 28 mg with 4.9 mg twice daily in weeks 4 to 12. Higher-dose arm: 28 mg with 4.9 mg once daily in week 1 and twice daily in weeks 2 and 3, then 42.63 mg with 4.9 mg twice daily in weeks 4 to 12. Placebo: matching capsules twice daily.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers these two doses for 12 weeks, with the full dose only from week 4. It does not cover other doses, longer use, or people with Alzheimer's disease who are not agitated. Of those who started, 121 of 151 on 28 mg, 146 of 161 on 42.63 mg and 192 of 210 on placebo completed."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Efficacy, Safety, and Tolerability of AVP-786 for the Treatment of Agitation in Participants With Dementia of the Alzheimer's Type",
+      "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind, Placebo-controlled Study to Assess the Efficacy, Safety, and Tolerability of AVP-786 (Deuterated [d6]-Dextromethorphan Hydrobromide [d6-DM]/Quinidine Sulfate [Q]) for the Treatment of Agitation in Patients With Dementia of the Alzheimer's Type",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 522,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2022-09-09",
+      "briefSummary": "Participants with agitation secondary to dementia of the Alzheimer's type. The diagnosis of probable Alzheimer's disease (AD) will be based on the \"2011 Diagnostic Guidelines for Alzheimer's Disease\" issued by the National Institute on Aging (NIA)-Alzheimer's Association (AA) workgroups."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02442778",
+    "record_id": "NCT02442778",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Change From Baseline to Week 12 in the Cohen-Mansfield Agitation Inventory (CMAI) Composite Score"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2019-09-09"
+  },
+  "summary": "In a phase 3 trial, AVP-786 (deudextromethorphan/quinidine) at 28/4.9 mg or 42.63/4.9 mg twice daily did not differ significantly from placebo on agitation (CMAI) at week 12 in people with agitation and probable Alzheimer's disease (522 enrolled, registry entry).",
+  "claim": "AVP-786 (deudextromethorphan/quinidine), raised to 28/4.9 mg or 42.63/4.9 mg twice daily, reduces agitation (CMAI at week 12) more than placebo in people with agitation and probable Alzheimer's disease (trial 15-AVP-786-302).",
+  "tested_on": {
+    "description": "People aged 50 to 90 with probable Alzheimer's disease, an MMSE score of 6 to 26, and moderate or severe agitation for at least 2 weeks. They lived at home, in assisted living or in a skilled nursing home.",
+    "sample_size": 522,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline in the Cohen-Mansfield Agitation Inventory (CMAI) at week 12 (unadjusted mean change; 29 to 203; higher is worse, a negative change is an improvement): 28 mg -12.7 (n=120), 42.63 mg -17.0 (n=141), placebo -16.2 (n=188). Model-adjusted difference from placebo: 28 mg 0.4 (95% confidence interval -2.7 to 3.5), p=0.789; 42.63 mg -2.0 (95% confidence interval -5.0 to 1.0), p=0.200. Most secondary results at week 12 did not differ significantly, and the few that did went both ways. The Neuropsychiatric Inventory total score (0 to 144) and its irritability score favoured 42.63 mg over placebo (adjusted differences -3.6, p=0.038, and -0.7, p=0.019), but not 28 mg (p=0.756 and p=0.888). Depression (Cornell scale; higher is worse) was significantly worse with 28 mg than with placebo (adjusted difference 0.6, p=0.038), but not with 42.63 mg (p=0.911). The secondary agitation scores did not differ significantly at either dose. Three people on 28 mg died, and none on 42.63 mg or placebo. Serious adverse events were recorded in 15 of 151 people on 28 mg, 8 of 160 on 42.63 mg and 10 of 210 on placebo, and falls that were not counted as serious in 15 of 151, 10 of 160 and 8 of 210; the entry posts no test for these."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "AVP-786",
+    "deudextromethorphan/quinidine",
+    "agitation"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "AVP-786"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02442778"
+  },
+  "confidence_tier": "registry",
+  "id": "DF000000051411",
+  "url": "https://deepfind.com/r/DF000000051411",
+  "content_hash": "sha256:b56ac8e47c5f578977d9076e33134c693cf2d7e839eccfe495ad4c415f317ab1"
+}

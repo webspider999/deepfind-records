@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups: semagacestat (60 mg for 2 weeks, 100 mg for 2 weeks, then 140 mg) or placebo, by mouth once daily. The plan was 76 weeks against placebo, after which the placebo group was switched to semagacestat until week 88. Approved Alzheimer's medicines were allowed as background treatment. Dosing was stopped early after a planned interim review."
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Dosing ended early: only 22 of 556 people on semagacestat and 34 of 555 on placebo completed the first treatment period, so few people had the full planned treatment. It does not cover other doses, people before dementia, or severe Alzheimer's disease."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Effects of LY450139, on the Progression of Alzheimer's Disease as Compared With Placebo",
+      "officialTitle": "Effect of LY450139 a y-Secretase Inhibitor, on the Progression of Alzheimer's Disease as Compared With Placebo",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 1111,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2015-02-16",
+      "briefSummary": "Alzheimer's disease (AD) is a fatal degenerative disease of the brain for which there is no cure. AD causes brain cells to die. AD is thought to be caused by an excess of beta amyloid (β-amyloid), a sticky protein in the brain that forms amyloid plaques. At autopsy, AD patients are required to have these amyloid plaques in the brain in order to have a definitive diagnosis of AD. Inhibiting the enzyme gamma-secretase (γ-secretase) lowers the production of β-amyloid. Semagacestat (LY450139) is a functional γ-secretase inhibitor and was shown to lower β-amyloid in blood and spinal fluid in humans tested thus far and in blood, spinal fluid and brain in animals tested thus far. This study used several different tests to measure the effect of semagacestat on both β-amyloid and amyloid plaques for some patients. The buildup of amyloid plaques was measured by a brain scan that takes a picture of amyloid plaques in the brain. Other tests measured the overall function of the brain and brain size in some patients. In this trial, patients who initially received placebo (inactive sugar pill) were, at a certain point in the study, switched over to active drug, semagacestat. In other words, all patients could eventually receive active drug. Each patient's participation could last approximately 2 years. Patients taking approved AD medications were permitted to participate in this study and continue taking these medications during the study. All patients who completed this study had the option to continue receiving semagacestat by participating in an open label study.\n\nPreliminary results from this study (LFBC) (and another similar study LFAN \\[NCT00594568\\]) showed semagacestat did not slow disease progression and was associated with worsening of clinical measures of cognition and the ability to perform activities of daily living. Study drug was stopped in all studies. LFBC, LFAN and open label LFBF (NCT01035138) have been amended to continue collecting safety data, including cognitive scores, for at least seven months. The CT-Registry will reflect results of analyses from the original protocol in addition to those from the amended protocol."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00762411",
+    "record_id": "NCT00762411",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Change From Baseline in Alzheimer's Disease Assessment Scale- Cognitive Subscale (ADAS-Cog11) at 76 Weeks"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2011-04"
+  },
+  "summary": "In a phase 3 trial, semagacestat 140 mg daily was tested against placebo in mild to moderate Alzheimer's disease; dosing stopped early after an interim review showed worsening on the drug, and posted cognition and function at week 76 did not differ significantly (1,111 enrolled, registry entry).",
+  "claim": "Semagacestat 140 mg once daily slows decline in cognition (ADAS-Cog11) and daily function (ADCS-ADL) at week 76 more than placebo in people with mild to moderate Alzheimer's disease (trial IDENTITY-2).",
+  "tested_on": {
+    "description": "People aged 55 or older with mild to moderate Alzheimer's disease and an MMSE score of 16 to 26. They could keep taking approved Alzheimer's medicines during the study.",
+    "sample_size": 1111,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. The entry's status is completed, but all dosing was stopped early in this trial and its sister trial (NCT00594568) \"after protocol-specified interim review showed dose-dependent cognitive/functional worsening\". Posted primary results, least-squares mean change from baseline. ADAS-Cog11 at week 76 (0 to 70; higher is worse): semagacestat 7.37 (n=555), placebo 6.77 (n=553); p=0.560. ADCS-ADL at week 76 (0 to 78; lower is worse): semagacestat -10.49 (n=555), placebo -9.77 (n=553); p=0.567. ADAS-Cog11 at 16 weeks after stopping the study drug: semagacestat 4.81 (n=312), placebo 4.85 (n=430); p=0.959. ADCS-ADL at 16 weeks after stopping: semagacestat -8.88 (n=312), placebo -7.68 (n=430); p=0.199. The n values at week 76 count everyone who took at least one dose, not the people still in the trial at that point. In the first treatment period, serious adverse events were recorded in 92 of 556 people on semagacestat and 60 of 555 on placebo. In that period 132 people on semagacestat and 40 on placebo left because of an adverse event.",
+    "p_value": 0.56
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "semagacestat",
+    "gamma-secretase inhibitor"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "semagacestat"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00762411"
+  },
+  "confidence_tier": "registry",
+  "id": "DF000000048792",
+  "url": "https://deepfind.com/r/DF000000048792",
+  "content_hash": "sha256:da206d2998a701618cf031fe741681d771d940df1c021ec832932e55932f3822"
+}

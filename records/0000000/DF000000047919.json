@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, double-blind, double-dummy, parallel groups: rosiglitazone extended release 2 mg tablet once daily; rosiglitazone extended release 4 mg once daily for 4 weeks, then 8 mg once daily; donepezil 5 mg once daily for 4 weeks, then 10 mg once daily; or placebo. Treatment lasted 24 weeks. Donepezil was there to check that the trial could detect a treatment effect, so it was not itself the treatment being tested. The entry says 581 people were randomised, although its enrolment field says 862 and the published abstract says 693 were enrolled.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested alone, without another Alzheimer's drug, so it does not cover rosiglitazone added to one. It does not cover other doses, treatment beyond 24 weeks, severe Alzheimer's disease, or people before dementia. Donepezil, the check drug, was significantly better than placebo on the CIBIC+ but not on the ADAS-Cog, so the trial did not confirm that it could detect an effect on cognition."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Rosiglitazone (Extended Release Tablets) As Monotherapy In Subjects With Mild To Moderate Alzheimer's Disease",
+      "officialTitle": "A 24-week, Double-blind, Double-dummy, Randomized, Parallel-group Study to Investigate the Effects of Rosiglitazone (Extended Release Tablets), Donepezil, and Placebo as Monotherapy on Cognition and Overall Clinical Response in APOE ε4-stratified Subjects With Mild to Moderate Alzheimer's Disease. (REFLECT-1)",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 862,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2017-05-19",
+      "briefSummary": "Rosiglitazone (RSG) has been tested and is approved as a treatment for type II diabetes mellitus, a disease that occurs when the body ineffectively uses glucose. RSG XR, the investigational drug, is an extended-release form of RSG. This study tests whether RSG XR safely provides benefit to people with mild to moderate Alzheimer's disease (AD). RSG XR is a new approach to AD therapy and this study tests whether one's genes alter the effectiveness of RSG XR. Glucose is used by cells to make energy that they need to live. Changes in the ability of cells to use of glucose can lead to diseases like diabetes. Glucose levels may be lower in the brains of AD patients, and their brain cells may also use glucose less well than in unaffected people. The proper function of brain cells may be critical to memory and thought. If brain cells use glucose poorly, this might impact AD. Drugs that help brain cells properly use glucose may help a person maintain normal memory and thinking. Data suggesting that RSG may help AD patients was first seen in a small study at the Univ. of Washington and then from a larger international GSK study. In the first study, those receiving RSG once daily for 6 months scored better on 3 tests of memory and thought than those who did not receive RSG. In the GSK study, those that benefited most from therapy with RSG XR had a specific genetic pattern. They lacked the gene that caused them to produce apolipoprotein E e4 (APOE e4). Subjects who have the APOE e4 gene may have two copies, one from each parent, or they may have only one APOE e4 gene meaning that they inherited either the APOE e2 or APOE e3 version of the gene from one parent. Subjects with one copy of the APOE e4 gene remained fairly stable while those with two copies of APOE e4 continued to worsen during the 6-month treatment. This study will directly test the effect of RSG XR on people who either have or lack the APOE e4 gene."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00428090",
+    "record_id": "NCT00428090",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 20733306",
+    "evidence_quote": "Change From Baseline (W0) in Mean ADAS-Cog Total Score at W24 as a Function of APOE e4 Status in Full Population Cohort"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2008-09-05"
+  },
+  "summary": "In a phase 3 trial, rosiglitazone extended release 2 or 8 mg once daily alone did not differ significantly from placebo on cognition (ADAS-Cog) or global change (CIBIC+) at week 24 in mild to moderate Alzheimer's disease (581 randomised, all arms, registry entry and published paper).",
+  "claim": "Rosiglitazone extended release 2 mg or 8 mg once daily as monotherapy improves cognition (ADAS-Cog) and global functioning (CIBIC+) at week 24 more than placebo in people with mild to moderate Alzheimer's disease, in particular those without the APOE e4 gene (REFLECT-1).",
+  "tested_on": {
+    "description": "People aged 50 to 90 with probable Alzheimer's disease and an MMSE score of 10 to 23, who had taken no approved Alzheimer's treatment in the last 30 days. People with type 1 diabetes, heart failure, or type 2 diabetes treated with insulin, sulfonylurea or glipizide could not join. Groups were balanced for whether people carried the APOE e4 gene.",
+    "sample_size": 581,
+    "sample_unit": "participants randomised, all arms"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result 1, change in ADAS-Cog at week 24 (least-squares mean; 0 to 70; higher is worse), full population: rosiglitazone 2 mg 1.2 (n=130), 8 mg 1.2 (n=125), placebo 2.0 (n=131); p=0.272 for 2 mg and p=0.297 for 8 mg against placebo. People without the APOE e4 gene: 2 mg -0.2 (n=69), 8 mg 0.6 (n=65), placebo 1.6 (n=63); p=0.074 for 2 mg and p=0.338 for 8 mg. Posted primary result 2, CIBIC+ rating at week 24 (least-squares mean; 1 markedly improved, 4 no change, 7 markedly worse), full population: 2 mg 4.3 (n=133), 8 mg 4.2 (n=127), placebo 4.3 (n=131); p=0.939 for 2 mg and p=0.307 for 8 mg. People without the APOE e4 gene: 2 mg 4.2 (n=71), 8 mg 4.1 (n=66), placebo 4.2 (n=63); p=0.663 for 2 mg and p=0.891 for 8 mg. In a third group, everyone except people with two copies of APOE e4, rosiglitazone also showed no statistically significant difference: ADAS-Cog p=0.131 for 2 mg and p=0.315 for 8 mg; CIBIC+ p=0.913 for 2 mg and p=0.276 for 8 mg. Donepezil 10 mg, the check arm, in the full population: ADAS-Cog 0.6 (n=56), p=0.131 against placebo; CIBIC+ 3.8 (n=56), p=0.009 against placebo, in favour of donepezil. Swelling of the limbs (peripheral oedema) was recorded in 24 of 165 people on rosiglitazone 8 mg, 6 of 166 on 2 mg and 9 of 165 on placebo. Serious adverse events, by the entry's table: rosiglitazone 2 mg 7 of 166, 8 mg 8 of 165, donepezil 6 of 83, placebo 10 of 165; deaths, in the same order: 0, 1, 0, 1."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "rosiglitazone",
+    "peroxisome proliferator-activated receptor-gamma agonist",
+    "APOE e4"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "rosiglitazone"
+    },
+    {
+      "type": "drug",
+      "name": "donepezil"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00428090",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/20733306/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000047919",
+  "url": "https://deepfind.com/r/DF000000047919",
+  "content_hash": "sha256:3e2dded0f194cda2e8d9dc9a3299b647c742b4d405aa5acdf022a10057849ccd"
+}

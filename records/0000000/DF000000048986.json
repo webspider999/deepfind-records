@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: mibampator 3 mg by mouth twice daily, which could be lowered to 1 mg if not tolerated, or placebo twice daily, for 12 weeks. People already on a cholinesterase inhibitor or memantine had to have been on it for at least 4 months, with the last 2 months stable."
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 12 weeks of treatment and one target dose, so it does not cover longer use or higher doses. It does not cover people in care homes. Of those randomised, 43 of 63 on mibampator and 49 of 69 on placebo completed the 12 weeks."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Treatment for Aggression and Agitation in Patients With Alzheimer's Disease",
+      "officialTitle": "Assessment of LY451395 for Neuropsychiatric Symptoms of Aggression and Agitation in Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 132,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2017-11-29",
+      "briefSummary": "The purpose of this study is to determine whether this drug can help symptoms of aggression and agitation in participants with Alzheimer's disease."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00843518",
+    "record_id": "NCT00843518",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "PMID 23257314, for the result of the comparison; registry entry, posted results, for the group values"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2011-06"
+  },
+  "summary": "In a phase 2 trial, mibampator 3 mg twice daily was tested against placebo on agitation and aggression (NPI-4 A/A) at week 12 in Alzheimer's disease; there was no statistically significant difference (132 enrolled, registry entry and published paper).",
+  "claim": "Mibampator (LY451395) 3 mg twice daily reduces agitation and aggression (NPI-4 A/A at week 12) more than placebo in people with Alzheimer's disease who have persistent agitation or aggression.",
+  "tested_on": {
+    "description": "People aged 60 or older living in the community with probable Alzheimer's disease, an MMSE score of 6 to 26, and disruptive or potentially harmful agitation or aggression on at least 3 days a week over the past 4 weeks.",
+    "sample_size": 132,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, least-squares mean change from baseline in the 4-item agitation/aggression subscale of the Neuropsychiatric Inventory (NPI-4 A/A) at week 12 (0 to 48; higher is worse): mibampator -5.4 (n=43), placebo -6.2 (n=50). The entry gives no statistical test. The published paper reports no statistically significant difference between the groups. A secondary result, the Frontal Systems Behavior scale total score at week 12 (least-squares mean change; higher is worse), was -2.2 (n=42) with mibampator and 2.3 (n=49) with placebo; the published paper reports a difference in favour of mibampator (p=.048 at week 12; p = 0.007 over all visits together). It says this was the only measure with a significant improvement and that it could be an artifact of the number of measures tested. More people on mibampator than on placebo took the sedative lorazepam as rescue medication (36.5% against 18.8%, p = .031)."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "mibampator",
+    "agitation",
+    "AMPA receptor potentiator"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "mibampator"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00843518",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23257314/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000048986",
+  "url": "https://deepfind.com/r/DF000000048986",
+  "content_hash": "sha256:ac5db2d668d58c1e039db76a85b5b119cd9f6cbf3f3149f3fa50b3d9dcd933a3"
+}

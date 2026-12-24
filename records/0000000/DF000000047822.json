@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, double-blind, parallel groups: MK0249 5 mg (two 2.5 mg capsules) or matching placebo by mouth once daily for 28 days. Most people stayed on their usual symptomatic Alzheimer's treatment."
+  },
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 4 weeks at one dose, so it does not cover longer treatment or other doses. It does not cover severe Alzheimer's disease or people before dementia. The published paper calls the trial a pilot. Most people were also taking another Alzheimer's drug, so it says little about MK0249 used alone."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "MK0249 for the Symptomatic Treatment of Alzheimer's Disease (MK0249-011)",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Trial to Evaluate the Safety and Efficacy of MK0249 for the Symptomatic Treatment of Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 144,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2015-02-12",
+      "briefSummary": "The purpose of this study is to test the efficacy and safety of an investigational medication for improving symptoms of Alzheimer's Disease. Subjects will receive either active medication or placebo for 28 days. Tests of memory, concentration will be included. Safety will be monitored using routine clinical and laboratory tests."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00420420",
+    "record_id": "NCT00420420",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 22272611",
+    "evidence_quote": "Week 4 Change From Baseline in Computerized Neuropsychological Test Battery (CNTB): Short CNTB Summary Score."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2008-08"
+  },
+  "summary": "In a phase 2 pilot trial, MK0249 5 mg once daily, mostly on top of other Alzheimer's drugs, was tested against placebo on cognition (short CNTB score and ADAS-Cog) over 4 weeks in mild to moderate Alzheimer's; no significant difference on either (144 enrolled, registry entry and published paper).",
+  "claim": "MK0249 5 mg once daily, with or without other Alzheimer's drugs, improves cognition (short CNTB summary score and ADAS-Cog at week 4) more than placebo in people with mild to moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 55 or older with mild to moderate Alzheimer's disease and an MMSE score of 18 to 26, not living in a skilled nursing facility. Stable symptomatic Alzheimer's drugs were allowed; the published paper says 88.2% of the patients were taking them.",
+    "sample_size": 144,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result 1, mean change in the short CNTB summary score at week 4 (0 to 100; higher is better): MK0249 0.13 (n=59), placebo -0.76 (n=62); p=0.283. Posted primary result 2, mean change in ADAS-Cog total score at week 4 (0 to 70; higher is worse): MK0249 -1.42 (n=70), placebo -1.17 (n=68); p=0.716. The secondary Cognition Summary Score did not differ significantly either (p=0.180). The published paper reports that more people had adverse events with MK0249 (41 of 73, 56.2%) than with placebo (18 of 70, 25.7%). Serious adverse events, by the entry's table: MK0249 3 of 73, placebo 1 of 70."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "MK0249",
+    "histamine subtype-3 receptor inverse agonist"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "MK0249"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00420420",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/22272611/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000047822",
+  "url": "https://deepfind.com/r/DF000000047822",
+  "content_hash": "sha256:c05bbd0e734b3ee7dc36cd8bf53210d1446fbe9254d743728c227fe380b3fdce"
+}

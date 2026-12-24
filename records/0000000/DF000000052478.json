@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, triple-blind, parallel groups: nicotinamide as two 750 mg sustained-release tablets by mouth twice daily (1500 mg twice daily), or matching placebo tablets, for 48 weeks. Spinal fluid was compared between baseline and week 48.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The primary outcome is a spinal fluid marker, not memory or daily function. The trial was small, with 19 people on nicotinamide and 19 on placebo in the primary analysis, and does not cover other doses, treatment beyond 48 weeks, or moderate or severe dementia."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Nicotinamide as an Early Alzheimer's Disease Treatment",
+      "officialTitle": "A Double-Blind-Randomized, Placebo-Controlled Adaptive Design Trial of Nicotinamide in Mild Cognitive Impairment Due to Alzheimer's Disease and Mild Alzheimer's Disease Dementia",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 46,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2023-10-17",
+      "briefSummary": "The purpose of this research study is to test whether nicotinamide, also known as vitamin B3 or niacinamide, taken in high doses, can reduce phosphorylation of tau (the protein that accumulates in neurofibrillary tangles) in people with Mild Cognitive Impairment or mild Alzheimer's disease (AD) dementia."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03061474",
+    "record_id": "NCT03061474",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 39671543",
+    "evidence_quote": "Change in P-tau 231"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2022-08-30"
+  },
+  "summary": "In a phase 2 trial, nicotinamide 1500 mg twice daily was tested against placebo on spinal fluid p-tau231 over 48 weeks in mild cognitive impairment or mild dementia due to Alzheimer's; there was no statistically significant difference (46 enrolled, registry entry and published paper).",
+  "claim": "Nicotinamide 1500 mg twice daily lowers phosphorylated tau (p-tau231) in spinal fluid over 48 weeks more than placebo in people with mild cognitive impairment or mild dementia due to Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 or over with mild cognitive impairment or mild dementia due to Alzheimer's disease, supported by spinal fluid levels of amyloid, or of tau relative to amyloid, with an MMSE score of 20 or more. Approved Alzheimer's medicines were allowed if the dose was stable.",
+    "sample_size": 46,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean change from baseline in spinal fluid p-tau231 at 48 weeks (pg/ml; higher p-tau goes with more severe disease): nicotinamide 4.71 (n=19), placebo 2.28 (n=19); p=0.6096. The entry posts these changes as positive numbers; the published paper reports them as declines, -4.7 with nicotinamide and -2.3 with placebo (p = 0.61). The other primary outcomes were safety measures. Among secondary clinical outcomes, mean change in CDR Sum of Boxes (0 to 18; higher is worse) was 0.76 (n=21) with nicotinamide and 2.18 (n=20) with placebo, p=0.0323; the published paper says this was not adjusted for multiple comparisons. ADAS-Cog13 (p=0.3233) and daily activities (ADCS-ADL-MCI; 0 to 53; higher is better) showed no statistically significant difference; mean change in daily activities leaned towards placebo, -4.05 with nicotinamide against -1.39, p=0.1008. Serious adverse events, by the entry's table: nicotinamide 2 of 24, placebo 6 of 22; no deaths.",
+    "p_value": 0.6096
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "nicotinamide"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "nicotinamide"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03061474",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39671543/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000052478",
+  "url": "https://deepfind.com/r/DF000000052478",
+  "content_hash": "sha256:dfc47e7658e73aa0ed769c7ec5962b93d8ff6321df2f26bc16771fd8ef9a3f21"
+}

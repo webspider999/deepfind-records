@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, triple-blind, parallel groups: Xanamem 10 mg capsules or matching placebo by mouth once daily for 12 weeks, with a follow-up visit 4 weeks after the last dose.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Treatment lasted only 12 weeks, at one dose, so it does not cover longer treatment or other doses. It does not cover people before dementia or with moderate or severe dementia. Because Alzheimer's disease was not confirmed by scan or spinal fluid, some people may have had another cause of dementia."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "A Phase II Study to Assess the Safety, Tolerability and Efficacy of Xanamem™ in Subjects With Mild Dementia Due to AD (XanADu)",
+      "officialTitle": "XanADu: A Phase II, Double-Blind, 12-Week, Randomised, Placebo-Controlled Study to Assess the Safety, Tolerability and Efficacy of Xanamem™ in Subjects With Mild Dementia Due to Alzheimer's Disease (AD)",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 185,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2025-02-03",
+      "briefSummary": "This XanADu Phase II study in mild Alzheimer's Disease (AD) is to assess the safety, tolerability and efficacy of Xanamem in subjects with mild dementia due to Alzheimer's Disease. Subjects will be randomized to receive either 10mg once daily Xanamem or Placebo at a 1:1 ratio in a double-blinded fashion."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02727699",
+    "record_id": "NCT02727699",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "PMID 38848180, for the result of the comparison; registry entry, posted results, for the group values"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2019-03-15"
+  },
+  "summary": "In a phase 2 trial, Xanamem 10 mg once daily was tested against placebo on cognition (ADAS-Cog v14) and a composite score (ADCOMS) at week 12 in mild Alzheimer's dementia; a later paper says it failed to meet its primary endpoints (185 enrolled, registry entry and published paper).",
+  "claim": "Xanamem 10 mg once daily improves cognition (ADAS-Cog v14) and a composite clinical score (ADCOMS) at week 12 more than placebo in people with mild dementia due to Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 or older with mild dementia due to probable Alzheimer's disease and an MMSE score of 20 to 26. The diagnosis was clinical; the published paper says amyloid scans were not used to select people. A stable dose of a cholinesterase inhibitor or memantine was allowed but not required.",
+    "sample_size": 185,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary results, mean change from baseline to week 12. ADAS-Cog v14 (0 to 90; higher is worse): Xanamem -1.5 (n=86), placebo -0.7 (n=92). ADCOMS (0 to 1.97; lower is better): Xanamem 0.02472 (n=86), placebo 0.01908 (n=92). The entry posts no test of either difference. A published paper on 72 of the participants states in its introduction that the whole trial did not meet its primary and secondary endpoints, without giving figures for it. That paper looked again at 34 people with high plasma pTau181 and found no statistically significant difference on another scale, the CDR-SB (p = 0.09), though its authors call the size of that difference potentially clinically meaningful; it saw no such effect on ADCOMS or ADAS-Cog. A combined cognitive and functional score, chosen after the fact, favoured Xanamem in the same 34 people (p = 0.01, not corrected for multiple comparisons). Serious adverse events, by the entry's table: Xanamem 4 of 91, placebo 4 of 94; no deaths."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "Xanamem",
+    "11beta-HSD1 inhibitor"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Xanamem"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02727699",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38848180/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000052090",
+  "url": "https://deepfind.com/r/DF000000052090",
+  "content_hash": "sha256:e6104f2fb60e7d26fa5cf4bd25f5a31bdd901bade8c419d15b0cd44206f513ef"
+}

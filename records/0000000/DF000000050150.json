@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, double-blind, parallel groups: idalopirdine 30 mg, idalopirdine 60 mg or matching placebo, by mouth once daily for 24 weeks. Everybody also took donepezil 10 mg daily.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers 24 weeks of 30 mg or 60 mg once daily on top of donepezil. It does not cover use without donepezil, longer treatment, use together with memantine, severe Alzheimer's disease or people before dementia."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Study of Idalopirdine in Patients With Mild - Moderate Alzheimer's Disease Treated With Donepezil",
+      "officialTitle": "Randomised, Double-blind, Parallel-group, Placebo-controlled, Fixed-dose Study of Idalopirdine in Patients With Mild - Moderate Alzheimer's Disease Treated With Donepezil",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 933,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2017-09-19",
+      "briefSummary": "To establish efficacy of idalopirdine as adjunctive therapy to donepezil for symptomatic treatment of patients with mild-to-moderate Alzheimer's disease (AD)."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01955161",
+    "record_id": "NCT01955161",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 29318278",
+    "evidence_quote": "Change in Cognition"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2016-07"
+  },
+  "summary": "In a phase 3 trial, idalopirdine 30 or 60 mg daily added to donepezil was tested against adding placebo on cognition (ADAS-cog) at week 24 in mild to moderate Alzheimer's disease; there was no statistically significant difference (933 enrolled, registry entry and published paper).",
+  "claim": "In the STARSHINE trial, idalopirdine 30 mg or 60 mg once daily added to donepezil improves cognition (ADAS-cog at week 24) more than adding placebo in people with mild to moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "Outpatients aged 50 or older with probable Alzheimer's disease of mild to moderate severity, on stable donepezil treatment, with a caregiver. People taking memantine could not join.",
+    "sample_size": 933,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change in ADAS-cog total score from baseline to week 24 (least-squares mean change; 0 to 70; higher is worse): idalopirdine 30 mg 0.47 (n=310), 60 mg 0.18 (n=308), placebo 0.13 (n=304). Difference from placebo: 0.33 for 30 mg (95% confidence interval -0.59 to 1.26), p=0.9591, and 0.05 for 60 mg (95% confidence interval -0.88 to 0.98), p=1.000; the p-values are corrected for multiple testing. The two key secondary outcomes, daily functioning (ADCS-ADL23) and clinical global impression of change (ADCS-CGIC), also showed no statistically significant difference at either dose. A raised liver enzyme (gamma-glutamyltransferase) was recorded in 17 of 313 people on 30 mg, 15 of 309 on 60 mg and 1 of 308 on placebo. Serious adverse events, by the entry's table: 30 mg 18 of 313, 60 mg 20 of 309, placebo 12 of 308; deaths, in the same order: 1, 3, 1."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "idalopirdine"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "idalopirdine"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01955161",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29318278/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000050150",
+  "url": "https://deepfind.com/r/DF000000050150",
+  "content_hash": "sha256:23d957d9f4b8323a4a123d8f4e15c5ed8cc730ce2d4986be3a6d048241b525b8"
+}

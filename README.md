@@ -7,7 +7,9 @@ the second (19 December 2026) adds 183 more, also from ClinicalTrials.gov; the t
 records outside medicine, 9 software, machine-learning and numerical-computing dead ends from the Null Registry, a public log
 of failed approaches; the fourth (21 December 2026) adds 16 more from the Null Registry, gives 4 of the third issue's records
 a second version and withdraws 1, with its reason; the fifth (24 December 2026) adds 23 stopped trials in Alzheimer's
-disease, the first records an AI model wrote (below) and the first that can say `unclear`. `ledger/issued.jsonl` lists every record issued since.
+disease, the first records an AI model wrote (below) and the first that can say `unclear`; the sixth and seventh (24
+December 2026) add 98 Alzheimer's trials that an AI model wrote from the registry's posted results and, for most, the
+published paper, 86 of them trials that ran to a result: the first records here of trials that were not stopped early. `ledger/issued.jsonl` lists every record issued since.
 
 Only issued records are here. Drafts (IDs starting `DF9`) are never published as records: the ledger names the draft each
 record came from, to trace it, and a draft ID is never a citation. These are the records issued so far, each after passing
@@ -19,20 +21,24 @@ found since are in `known-problems.json`.
 
 The 23 records of the fifth issue were written one by one by an AI model, Claude Opus 5.6, from each trial's full
 ClinicalTrials.gov entry, with its posted results; the earlier trial records were made by DeepFind's mapper, a program with
-fixed rules. Each says so in `source.changes` and `extraction`, and the same model read the registry's stop reason
-(`stop_reasons_by`). Code checked every quoted phrase and number against the entry, a different model checked each record
-against it, and a separate AI reviewer that had not seen them read them all. No person has checked them one by one.
+fixed rules. The 98 records of the sixth and seventh issues were written the same way by the same model, from the entry's
+posted results and, where the record links one, the published paper. Each says so in `source.changes` and `extraction`, and the same model read the registry's stop reason
+(`stop_reasons_by`). A trial that ran to a result has no stop reason: there the model judged from the result whether it
+counts against the claim. Code checked quoted phrases and numbers against the entry and, in the sixth and seventh issues,
+the paper; a different model checked each record against the entry and the paper's abstract; and separate AI reviewers that
+had not written them read them all. No person has checked them one by one.
 
 ## Known problems
 
 Most records count against their claim. In 6 of the fifth issue the answer is `unclear`: the trial never tested the claim,
-its reason does not say enough, or its stop and its posted result point different ways. No record that does not count
+its reason does not say enough, or its stop and its posted result point different ways. In 22 of the
+sixth and seventh issues it is `unclear`, mostly because the trial does not settle it: a pilot, or too small, say. No record that does not count
 against its claim (`no`) has been issued yet. Reviews after the first issue found problems in some of the records. `known-problems.json` (also at https://deepfind.com/known-problems.json)
 lists the issued records with a known problem, by class: what a reader may get wrong (`says`), how it was found (an exact
 scan, a scan whose hits are read before the fix, a person's or blind reader's reading, or DeepFind's model check), and, where the class may make
 the record's answer wrong, the answer the format gives if a reading confirms it (`answer_if_confirmed`): the format says
 evidence from outside a trial never counts against its claim. Every class is a check on ClinicalTrials.gov records:
-217 of the 446 have at least one. For 10 of them the answer is or may be
+217 of the 544 have at least one. For 10 of them the answer is or may be
 `unclear`, not the `yes` they carry: 3 in `stop_may_rest_on_another_trial` (a stop whose own reason names evidence or a
 decision beyond the trial, or an extension of earlier trials stopped for lack of efficacy), 1 in
 `stop_names_the_drugs_development_stopped` (listed by name after a blind read had withdrawn it, under DeepFind's rule of
@@ -73,7 +79,7 @@ A known limit of the first corrections (Web, 6 Dec 2026): in 28 of the 66 versio
 
 Every record issued so far was:
 
-1. mapped from its source by DeepFind's pipeline, or, in the fifth issue, written from its source by an AI model the record
+1. mapped from its source by DeepFind's pipeline, or, from the fifth issue on, written from its source by an AI model the record
    names (each record's `source.changes` says what was done);
 2. passed by the gate: a model (Claude Opus 5.5) read it against its source and found it not misleading;
 3. found by none of the pipeline's scans for mistakes found before, and named by no open finding in its gold set;
@@ -113,7 +119,10 @@ never issued: DeepFind's records of those two studies take ordinary numbers.
   alz-written-2026-12-23, Claude Opus 5.6): 26 trial entries read in full, 25 records written (one trial was left out: it
   stopped for deaths, and its posted results show more of them on placebo than on the drug), 23 left once 2 that are not
   about Alzheimer's disease on its own were held; all 23, in their final text, passed the model's check and were read as
-  ok. The file is an approved document: a run's lines, or a change to a
+  ok. For the sixth (run alz-finished-2026-12-24, Claude Opus 5.6): 78 records written of finished phase 2 and 3
+  trials with posted results, 2 held because their paper has a correction DeepFind has not read yet, 76 issued. For the
+  seventh (run alz-rest-2026-12-24, the same model): 139 written from the rest of the registry's Alzheimer's trials, 116
+  held because their results are only in a published paper, 1 for an unread correction, 22 issued. The file is an approved document: a run's lines, or a change to a
   step's words, are approved in the commit that makes them (`--approve-docs`).
 - `registry/clinicaltrials-gov.json`: for each ClinicalTrials.gov record, what DeepFind's search and connector read
   beside it from its registry entry: the other names the registry gives the interventions the record names (Nexavar for

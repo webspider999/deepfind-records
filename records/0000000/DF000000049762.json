@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, triple-blind, parallel groups: sodium oligomannate 900 mg a day (three 150 mg capsules twice a day), 600 mg a day (two 150 mg capsules and one placebo capsule twice a day), or placebo capsules, for 24 weeks. These doses are as the published paper gives them; the registry entry instead gives 900 mg and 600 mg as the amount taken twice a day. The paper describes a 4-week screening and washout period first. The registry entry spells the drug \"sodium oligo-mannurarate\".",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers only 600 mg and 900 mg a day for 24 weeks, and does not cover adding the drug to Alzheimer's medicines that have to be continued. It says nothing about longer treatment, severe Alzheimer's disease, or people before dementia."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Safety, Efficacy and Dose Titration of Sodium Oligo-mannurarate Capsule on Mild to Moderate Alzheimer's Disease",
+      "officialTitle": "Phase II Study of Sodium Oligo-mannurarate Capsule on Mild to Moderate Alzheimer Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 255,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2015-01-27",
+      "briefSummary": "The primary purpose of this study is to determine whether sodium oligo-mannurarate capsule is effective and safe in the treatment of mild to moderate alzheimer' disease, and to determine the best therapeutic dose of sodium oligo-mannurarate capsule."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01453569",
+    "record_id": "NCT01453569",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Abstract or full text of PMID 32928279; numbers from the registry entry's posted results",
+    "evidence_quote": "Comparing with the placebo group (n = 83, change - 1.45), the ADAS-cog12 score change in the GV-971 600-mg group (n = 76) was - 1.39 (p = 0.89) and the GV-971 900-mg group (n = 83) was - 2.58 (p = 0.30)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2013-08"
+  },
+  "summary": "In a phase 2 trial, sodium oligomannate (GV-971) 600 or 900 mg a day was tested against placebo on cognition (ADAS-cog12) over 24 weeks in mild to moderate Alzheimer's disease; neither dose differed significantly (255 enrolled, registry entry and published paper).",
+  "claim": "Sodium oligomannate (GV-971) 600 mg or 900 mg a day, in two doses, improves cognition (ADAS-cog12 at week 24) more than placebo in people with mild to moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 to 85 with probable Alzheimer's disease and an MMSE score of 10 to 24. People whose Alzheimer's medicines could not be stopped were not allowed in. The published paper says the trial was carried out in China.",
+    "sample_size": 255,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean change in ADAS-cog/12 from baseline to week 24 (0 to 75; higher is worse, so a negative change is an improvement): 900 mg -2.58 (n=83), 600 mg -1.39 (n=76), placebo -1.45 (n=83). The entry posts no statistical test. The published paper reports p=0.30 for 900 mg and p=0.89 for 600 mg against placebo, so neither difference was statistically significant. The paper also reports a secondary result in favour of 900 mg: more responders on the clinician's impression of change (CIBIC-Plus), 92.77% against 79.52% with placebo (p < 0.05). A responder was anyone rated as improved or unchanged. Counting only improvement (marked, moderate and minimal), the posted counts are about the same: 0, 13 and 29 of 83 people on 900 mg against 3, 6 and 32 of 83 on placebo. On 600 mg there were fewer responders than on placebo, not significantly (68.4% against 79.5%, p = 0.11). Daily living (ADCS-ADL) and neuropsychiatric (NPI) scores did not differ significantly for either dose. Serious adverse events, by the entry's table: 900 mg 3 of 86, 600 mg 6 of 84, placebo 6 of 85."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "sodium oligomannate",
+    "GV-971"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "sodium oligomannate"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01453569",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32928279/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000049762",
+  "url": "https://deepfind.com/r/DF000000049762",
+  "content_hash": "sha256:a8fc842b4ea3aee5717ae1f90c75457f5e67edcae17c7ca0521fc3a572833815"
+}

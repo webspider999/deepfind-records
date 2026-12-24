@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: ladostigil capsules or placebo capsules twice daily for 26 weeks. Ladostigil was raised over 21 days through 40 mg and 60 mg to 80 mg twice daily from day 22. After week 26, everyone was to take ladostigil open label for another 26 weeks. The entry describes the trial as a proof of concept study."
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers only 26 weeks of blinded treatment at one target dose. It does not cover other doses, use together with a cholinesterase inhibitor or memantine, severe Alzheimer's disease, or people before dementia. Of 101 people who started ladostigil and 99 who started placebo, 80 and 77 completed the study."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Safety and Efficacy Study of Ladostigil in Mild to Moderate Probable Alzheimer's Disease",
+      "officialTitle": "A 6-Month Prospective, Multi-Center, Double-Blind, Placebo-Controlled, Randomized, Adaptive-Trial-Design Study to Evaluate the Safety and Efficacy of 80mg b.i.d Ladostigil in Patients With Mild to Moderate Probable Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 200,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2020-07-30",
+      "briefSummary": "For many, Alzheimer's disease is the number one medical issue facing our aging society. It is a late onset neurodegenerative disease, frequently under diagnosed, that impairs memory and cognitive performance. There are no known treatments that can either prevent or reverse its progression. Consequently, there still remains a need to evaluate treatments which can better stabilize the symptoms of this disease. These symptoms frequently include decreased functional capacity and negative psychological attributes (e,g, depression, anxiety) in association with the memory and cognition deficits. This current study is being done to assess an investigational compound that has been designed to not only improved the cognitive status of affected patients but to also better manage all symptoms. Hence, the ultimate goal is to provide patients with an improved quality of life by slowing the progression of this neurodegenerative disease"
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01354691",
+    "record_id": "NCT01354691",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "ADAS-Cog: Alzheimer's Disease Assessment Scale-Cognitive Subscale"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2013-03"
+  },
+  "summary": "In a phase 2 trial, ladostigil, raised to 80 mg twice daily, was tested against placebo on cognition (ADAS-Cog) at 26 weeks in mild to moderate Alzheimer's disease; there was no statistically significant difference (200 enrolled, registry entry).",
+  "claim": "Ladostigil, raised to 80 mg twice daily, improves cognition (ADAS-Cog change at week 26) more than placebo in people with mild to moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 60 to 85 with probable Alzheimer's disease and an MMSE score of 14 to 24, living at home or in a nursing home without continuous nursing care. They had never taken rivastigmine, and had stopped any donepezil, galantamine or memantine four weeks before screening.",
+    "sample_size": 200,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change in ADAS-Cog from baseline to week 26 (mean change; 0 to 70; higher is worse): ladostigil -0.27 (n=99), placebo 0.19 (n=96); p<0.67, as the entry writes it. The entry posts no difference between the groups and no confidence interval. Serious adverse events, by the entry's table: ladostigil 7 of 100, placebo 7 of 98; deaths, in the same order: 0, 2."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "ladostigil"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "ladostigil"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01354691"
+  },
+  "confidence_tier": "registry",
+  "id": "DF000000049471",
+  "url": "https://deepfind.com/r/DF000000049471",
+  "content_hash": "sha256:ec87a0c4eefc2008c9a3b5e8178638459a02504daba64f55525466d25f1c1182"
+}

@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups: DHA 2 g a day, as two 950 mg capsules (each with about 510 mg DHA) twice a day, or matching placebo capsules, for 18 months. By design, 60% were to receive DHA and 40% placebo. Stable cholinesterase inhibitors and memantine could be continued."
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "It does not cover other doses, treatment longer than 18 months, severe Alzheimer's disease, people before dementia, or people who already take in more DHA. Of 402 people randomised, 295 completed the trial while taking the study medication. The entry and the paper disagree on which arm had which average."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "DHA (Docosahexaenoic Acid), an Omega 3 Fatty Acid, in Slowing the Progression of Alzheimer's Disease",
+      "officialTitle": "A Randomized Double-Blind Placebo-Controlled Trial Of The Effects Of Docosahexaenoic Acid (DHA) In Slowing The Progression Of Alzheimer's Disease",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 402,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2014-09-25",
+      "briefSummary": "The purpose of this study is to determine whether chronic DHA (Docosahexaenoic Acid) supplementation slows the progression of cognitive and functional decline in mild to moderate Alzheimer's disease (AD)."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00440050",
+    "record_id": "NCT00440050",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "PMID 21045096, for the result of the comparison; registry entry, posted results, for the group values"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2009-05"
+  },
+  "summary": "In a phase 3 trial, DHA (docosahexaenoic acid) 2 g a day was tested against placebo on cognition (ADAS-cog) and severity (CDR sum of boxes) over 18 months in mild to moderate Alzheimer's disease; there was no statistically significant difference (402 enrolled, registry entry and published paper).",
+  "claim": "DHA (docosahexaenoic acid) 2 g a day slows decline in cognition (ADAS-cog) and overall severity (CDR sum of boxes) over 18 months more than placebo in people with mild to moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 or older with mild to moderate Alzheimer's disease (MMSE score 14 to 26), living in the community, who took in no more than 200 mg of DHA a day and used no fish oil or omega 3 supplements. Stable use of a cholinesterase inhibitor or memantine was allowed.",
+    "sample_size": 402,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. The published paper reports the two primary outcomes over 18 months, as the average rise in score (higher is worse on both). ADAS-cog (0 to 70): 7.98 points with DHA (95% confidence interval 6.51 to 9.45; 238 people) and 8.27 with placebo (6.72 to 9.82; 164 people), P = .41. CDR sum of boxes (0 to 18): 2.87 with DHA and 2.93 with placebo, P = .68. The registry entry posts no statistical test and shows the same averages on the opposite arms: ADAS-cog 8.27 with DHA and 7.98 with placebo; CDR sum of boxes 2.93 and 2.87. Neither version shows a benefit of DHA. The paper's full text also reports that, in a planned subgroup of people without APOE e4, ADAS-cog and Mini Mental State Examination scores worsened less with DHA (P = .03 for each, not adjusted for multiple tests), but the CDR sum of boxes, daily living and brain shrinkage showed no such effect. Serious adverse events, by the entry's table: DHA 76 of 238, placebo 50 of 164."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "docosahexaenoic acid",
+    "omega-3 fatty acid"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "docosahexaenoic acid"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00440050",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/21045096/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000048016",
+  "url": "https://deepfind.com/r/DF000000048016",
+  "content_hash": "sha256:46c4368254f3ebfbfb10670ee376dc7e59ba8d23ace2a0c144dfb437a0c3498f"
+}

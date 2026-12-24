@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, double-blind, parallel groups: immune globulin 10% at 400 mg/kg or 200 mg/kg, or placebo (0.25% human albumin at 4 mL/kg or 2 mL/kg), infused into a vein every 2 weeks for 70 weeks. The two placebo groups were combined for the analysis. Everyone was to continue their approved Alzheimer's medication."
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers only these two doses for 70 weeks, on top of approved Alzheimer's medication. It does not cover higher doses, severe Alzheimer's disease, or people before dementia. Of those who started, 104 of 127 on 400 mg/kg, 102 of 135 on 200 mg/kg, 49 of 58 on the larger placebo volume and 47 of 63 on the smaller one completed the study."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "A Phase 3 Study Evaluating Safety and Effectiveness of Immune Globulin Intravenous (IGIV 10%) for the Treatment of Mild-to-Moderate Alzheimer´s Disease",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Two Dose Arm, Parallel Study of the Safety and Effectiveness of Immune Globulin Intravenous (Human), 10% (IGIV, 10%) for the Treatment of Mild-to-Moderate Alzheimer´s Disease",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 390,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2021-05-19",
+      "briefSummary": "The purpose of this study was to evaluate the efficacy and safety of 2 doses of Immune Globulin Intravenous (IGIV), 10% administered every 2 weeks as an intravenous (IV) infusion compared with placebo in participants with mild to moderate Alzheimer's disease (AD)."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00818662",
+    "record_id": "NCT00818662",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 28381506",
+    "evidence_quote": "Change From Baseline at 18 Months in the Alzheimer´s Disease Assessment Scale- Cognitive Subscale (ADAS-Cog)"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2012-12-10"
+  },
+  "summary": "In a phase 3 trial, immune globulin 200 or 400 mg/kg infused every 2 weeks, added to approved Alzheimer's drugs, was tested against placebo on ADAS-Cog (cognition) and ADCS-ADL (function) at 18 months in mild to moderate Alzheimer's disease; neither dose was significantly better (entry and paper).",
+  "claim": "Intravenous immune globulin (IGIV 10%) 200 mg/kg or 400 mg/kg every 2 weeks, added to approved Alzheimer's medication, slows decline in cognition (ADAS-Cog) and daily functioning (ADCS-ADL) at 18 months more than placebo in people with mild to moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 to 89 with probable Alzheimer's disease, an MMSE score of 16 to 26, and stable doses of approved Alzheimer's medication for at least 3 months. People with diabetes, or with a raised medical risk from immune globulin, could not join.",
+    "sample_size": 383,
+    "sample_unit": "participants who started, all arms"
+  },
+  "outcome": {
+    "description": "Completed. Two posted primary results, both mean change from baseline to 18 months. ADAS-Cog (0 to 70; higher is worse): 400 mg/kg 7.4 (n=105), 200 mg/kg 8.9 (n=100), placebo 8.4 (n=95); adjusted difference from placebo for 400 mg/kg -0.8 (95% confidence interval -3.1 to 1.5), p=0.476, and for 200 mg/kg 0.7 (-1.6 to 3.0), p=0.530. ADCS-ADL (0 to 78; lower is worse): 400 mg/kg -11.4 (n=104), 200 mg/kg -12.4 (n=102), placebo -11.4 (n=95); adjusted difference for 400 mg/kg 0.4 (-2.9 to 3.7), p=0.812, and for 200 mg/kg -0.9 (-4.3 to 2.5), p=0.602. The adjusted differences also allow for missing scores, so they do not equal the gaps between the means shown. A secondary result, the clinician's global rating of change at 9 months, was worse with 200 mg/kg than with placebo (p=0.028) but not with 400 mg/kg (p=0.306); at 18 months neither dose differed significantly. Serious adverse events, by the entry's table: 400 mg/kg 21 of 127, 200 mg/kg 32 of 135, placebo 26 of 121."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "immune globulin intravenous",
+    "immunotherapy"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "immune globulin intravenous (human)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00818662",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28381506/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000048889",
+  "url": "https://deepfind.com/r/DF000000048889",
+  "content_hash": "sha256:516c4ae88a4ac321add7726eb09b17d42a82a420fe6e0c9f982150fff6711f94"
+}

@@ -2,7 +2,7 @@
  "about": "What DeepFind's search and connector read beside each issued ClinicalTrials.gov record, each the registry's own words: the other names of the interventions the record names, the registry's MeSH headings for its interventions, and the trial's arms as the registry lists them. It is not part of any record. Written by deepfind-pipeline ctgov/names.py; read by the site's search.",
  "source": {
   "name": "ClinicalTrials.gov",
-  "entries_read": "pipeline run 48827860566, retrieved 2026-12-11",
+  "entries_read": "pipeline run 48827860566, retrieved 2026-12-11; for the 98 records of 24 December 2026 from DF000000047434 on, pipeline run 51588058943, retrieved 2026-12-24",
   "licence": "ClinicalTrials.gov terms and conditions; MeSH headings are the U.S. National Library of Medicine's, as the registry gives them"
  },
  "records": {
@@ -14054,6 +14054,3425 @@
      "type": "placebo comparator",
      "interventions": [
       "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000047434": {
+   "nct": "NCT00071721",
+   "interventions": [
+    {
+     "intervention": "Valproate",
+     "other_names": [
+      "Depakene, Depakote"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D014635",
+     "term": "Valproic Acid"
+    }
+   ],
+   "arms": [
+    {
+     "label": "1",
+     "type": "experimental",
+     "interventions": [
+      "Valproate"
+     ]
+    },
+    {
+     "label": "2",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000047531": {
+   "nct": "NCT00086138",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D020280",
+     "term": "Sertraline"
+    }
+   ],
+   "arms": [
+    {
+     "label": "1",
+     "type": "experimental",
+     "interventions": [
+      "Sertraline (Zoloft)"
+     ]
+    },
+    {
+     "label": "2",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000047628": {
+   "nct": "NCT00265148",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000077154",
+     "term": "Rosiglitazone"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Rosiglitazone",
+     "type": "experimental",
+     "interventions": [
+      "Rosiglitazone"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "other",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000047725": {
+   "nct": "NCT00348140",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Arm 1",
+     "type": "experimental",
+     "interventions": [
+      "Rosiglitazone Extended Release 2mg"
+     ]
+    },
+    {
+     "label": "Arm 2",
+     "type": "experimental",
+     "interventions": [
+      "Rosiglitazone Extended Release 8mg"
+     ]
+    },
+    {
+     "label": "Arm 3",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000047822": {
+   "nct": "NCT00420420",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C574738",
+     "term": "MK-0249"
+    }
+   ],
+   "arms": [
+    {
+     "label": "MK0249",
+     "type": "experimental",
+     "interventions": [
+      "MK0249"
+     ]
+    },
+    {
+     "label": "placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Comparator: Placebo (unspecified)"
+     ]
+    }
+   ]
+  },
+  "DF000000047919": {
+   "nct": "NCT00428090",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000077154",
+     "term": "Rosiglitazone"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Rosiglitazone",
+     "type": "experimental",
+     "interventions": [
+      "Rosiglitazone"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "other",
+     "interventions": [
+      "Rosiglitazone"
+     ]
+    }
+   ]
+  },
+  "DF000000048016": {
+   "nct": "NCT00440050",
+   "interventions": [
+    {
+     "intervention": "DHA (Docosahexaenoic Acid)",
+     "other_names": [
+      "Neuromins"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D004281",
+     "term": "Docosahexaenoic Acids"
+    }
+   ],
+   "arms": [
+    {
+     "label": "1.",
+     "type": "experimental",
+     "interventions": [
+      "DHA (Docosahexaenoic Acid)"
+     ]
+    },
+    {
+     "label": "2.",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000048113": {
+   "nct": "NCT00486044",
+   "interventions": [
+    {
+     "intervention": "Simvastatin",
+     "other_names": [
+      "Zocor"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D019821",
+     "term": "Simvastatin"
+    }
+   ],
+   "arms": [
+    {
+     "label": "simvastatin",
+     "type": "experimental",
+     "interventions": [
+      "Simvastatin"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000048210": {
+   "nct": "NCT00568776",
+   "interventions": [
+    {
+     "intervention": "ELND005",
+     "other_names": [
+      "scyllo-inositol"
+     ]
+    },
+    {
+     "intervention": "ELND005",
+     "other_names": [
+      "scyllo-inositol"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C009217",
+     "term": "scyllitol"
+    }
+   ],
+   "arms": [
+    {
+     "label": "1",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo Control"
+     ]
+    },
+    {
+     "label": "2",
+     "type": "active comparator",
+     "interventions": [
+      "ELND005"
+     ]
+    },
+    {
+     "label": "3",
+     "type": "active comparator",
+     "interventions": [
+      "ELND005"
+     ]
+    },
+    {
+     "label": "4",
+     "type": "active comparator",
+     "interventions": [
+      "ELND005"
+     ]
+    }
+   ]
+  },
+  "DF000000048307": {
+   "nct": "NCT00594568",
+   "interventions": [
+    {
+     "intervention": "LY450139",
+     "other_names": [
+      "semagacestat"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C484278",
+     "term": "N2-((2S)-2-(3,5-difluorophenyl)-2-hydroxyethanoyl)-N1-((7S)-5-methyl-6-oxo-6,7-dihydro-5H-dibenzo(b,d)azepin-7-yl)-L-alaninamide"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "100 mg LY450139",
+     "type": "experimental",
+     "interventions": [
+      "LY450139"
+     ]
+    },
+    {
+     "label": "140 mg LY450139",
+     "type": "experimental",
+     "interventions": [
+      "LY450139"
+     ]
+    }
+   ]
+  },
+  "DF000000048404": {
+   "nct": "NCT00708552",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C548140",
+     "term": "3-benzenesulfonyl-8-piperazin-1-ylquinoline"
+    },
+    {
+     "id": "MeSH:D000077265",
+     "term": "Donepezil"
+    }
+   ],
+   "arms": [
+    {
+     "label": "SB-742457 - 15mg",
+     "type": "experimental",
+     "interventions": [
+      "SB-742457"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "SB-742457 - 35mg",
+     "type": "experimental",
+     "interventions": [
+      "SB-742457"
+     ]
+    },
+    {
+     "label": "Donepezil",
+     "type": "active comparator",
+     "interventions": [
+      "Donepezil"
+     ]
+    }
+   ]
+  },
+  "DF000000048598": {
+   "nct": "NCT00742417",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Albutein 5%",
+     "type": "experimental",
+     "interventions": [
+      "Albutein 5%"
+     ]
+    },
+    {
+     "label": "Control",
+     "type": "sham comparator",
+     "interventions": [
+      "Control"
+     ]
+    }
+   ]
+  },
+  "DF000000048695": {
+   "nct": "NCT00744978",
+   "interventions": [
+    {
+     "intervention": "Varenicline",
+     "other_names": [
+      "Chantix, Champix"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000068580",
+     "term": "Varenicline"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Varenicline",
+     "type": "experimental",
+     "interventions": [
+      "Varenicline"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000048792": {
+   "nct": "NCT00762411",
+   "interventions": [
+    {
+     "intervention": "LY450139",
+     "other_names": [
+      "Semagacestat"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C484278",
+     "term": "N2-((2S)-2-(3,5-difluorophenyl)-2-hydroxyethanoyl)-N1-((7S)-5-methyl-6-oxo-6,7-dihydro-5H-dibenzo(b,d)azepin-7-yl)-L-alaninamide"
+    }
+   ],
+   "arms": [
+    {
+     "label": "LY450139",
+     "type": "experimental",
+     "interventions": [
+      "LY450139"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000048889": {
+   "nct": "NCT00818662",
+   "interventions": [
+    {
+     "intervention": "Immune Globulin Intravenous (Human), 10% (IGIV, 10%) 400 mg/kg",
+     "other_names": [
+      "Gammagard Liquid",
+      "KIOVIG"
+     ]
+    },
+    {
+     "intervention": "Immune Globulin Intravenous (Human), 10% (IGIV, 10%) 200 mg/kg",
+     "other_names": [
+      "Gammagard Liquid"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D005719",
+     "term": "gamma-Globulins"
+    }
+   ],
+   "arms": [
+    {
+     "label": "IGIV, 10% 400mg/kg",
+     "type": "experimental",
+     "interventions": [
+      "Immune Globulin Intravenous (Human), 10% (IGIV, 10%) 400 mg/kg"
+     ]
+    },
+    {
+     "label": "IGIV, 10% 200mg/kg",
+     "type": "experimental",
+     "interventions": [
+      "Immune Globulin Intravenous (Human), 10% (IGIV, 10%) 200 mg/kg"
+     ]
+    },
+    {
+     "label": "Human Albumin 0.25% Solution - 4 mL/kg",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo solution: Human Albumin 0.25% - 4 mL/kg"
+     ]
+    },
+    {
+     "label": "Human Albumin 0.25% Solution - 2 mL/kg",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo solution: Human Albumin 0.25% - 2 mL/kg"
+     ]
+    }
+   ]
+  },
+  "DF000000048986": {
+   "nct": "NCT00843518",
+   "interventions": [
+    {
+     "intervention": "LY451395",
+     "other_names": [
+      "mibampator"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C512030",
+     "term": "N-((2-(4'-(2-(methylsulfonyl)amino)ethyl)(1,1'-biphenyl)-4-yl)propyl)-2-propanesulfonamide"
+    }
+   ],
+   "arms": [
+    {
+     "label": "LY451395",
+     "type": "experimental",
+     "interventions": [
+      "LY451395"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000049083": {
+   "nct": "NCT00930059",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C572323",
+     "term": "6-(4-methyl-1-(pyrimidin-2-ylmethyl)pyrrolidin-3-yl)-1-(tetrahydro-2H-pyran-4-yl)-1,5-dihydro-4H-pyrazolo(3,4-d)pyrimidin-4-one"
+    }
+   ],
+   "arms": [
+    {
+     "label": "PF-04447943",
+     "type": "experimental",
+     "interventions": [
+      "PF-04447943"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000049180": {
+   "nct": "NCT01172145",
+   "interventions": [
+    {
+     "intervention": "Modafinil",
+     "other_names": [
+      "Provigil"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000077408",
+     "term": "Modafinil"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Cholinesterase inhibitor only",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Cholinesterase Plus Modafinil",
+     "type": "experimental",
+     "interventions": [
+      "Modafinil"
+     ]
+    }
+   ]
+  },
+  "DF000000049277": {
+   "nct": "NCT01224106",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C571128",
+     "term": "gantenerumab"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Placebo (Parts 1 and 2)",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Gantenerumab 105 mg (Parts 1 and 2)",
+     "type": "experimental",
+     "interventions": [
+      "Gantenerumab"
+     ]
+    },
+    {
+     "label": "Gantenerumab 225 mg (Parts 1 and 2)",
+     "type": "experimental",
+     "interventions": [
+      "Gantenerumab"
+     ]
+    },
+    {
+     "label": "Placebo (Parts 1 and 2) switched to Gantenerumab Up to 1200mg (Part 3 Open-Label Extension [OLE])",
+     "type": "placebo comparator",
+     "interventions": [
+      "Gantenerumab"
+     ]
+    },
+    {
+     "label": "Gantenerumab Up to 1200 mg (Part 3 Open-Label Extension [OLE])",
+     "type": "experimental",
+     "interventions": [
+      "Gantenerumab"
+     ]
+    }
+   ]
+  },
+  "DF000000049374": {
+   "nct": "NCT01227564",
+   "interventions": [
+    {
+     "intervention": "ACC-001 3 μg/ QS-21 50 μg",
+     "other_names": [
+      "Vanutide Cridificar"
+     ]
+    },
+    {
+     "intervention": "ACC-001 10 μg/ QS-21 50 μg",
+     "other_names": [
+      "Vanutide Cridificar"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000603458",
+     "term": "vanutide cridificar"
+    },
+    {
+     "id": "MeSH:C078785",
+     "term": "saponin QA-21V1"
+    }
+   ],
+   "arms": [
+    {
+     "label": "ACC-001 3 μg/ QS-21 50 μg",
+     "type": "experimental",
+     "interventions": [
+      "ACC-001 3 μg/ QS-21 50 μg"
+     ]
+    },
+    {
+     "label": "ACC-001 10 μg/ QS-21 50 μg",
+     "type": "experimental",
+     "interventions": [
+      "ACC-001 10 μg/ QS-21 50 μg"
+     ]
+    },
+    {
+     "label": "Placebo- Phosphate buffered saline (PBS)",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo- Phosphate buffered saline (PBS)"
+     ]
+    }
+   ]
+  },
+  "DF000000049471": {
+   "nct": "NCT01354691",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "ladostigil hemitartrate",
+     "type": "experimental",
+     "interventions": [
+      "ladostigil hemitartrate"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "ladostigil hemitartrate"
+     ]
+    }
+   ]
+  },
+  "DF000000049568": {
+   "nct": "NCT01429623",
+   "interventions": [
+    {
+     "intervention": "ladostigil hemitartrate",
+     "other_names": [
+      "ladostigil",
+      "Ladostigil capsules"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C423264",
+     "term": "(N-propargyl-(3R) aminoindan-5-yl)-ethyl methyl carbamate"
+    }
+   ],
+   "arms": [
+    {
+     "label": "ladostigil hemitartrate",
+     "type": "experimental",
+     "interventions": [
+      "ladostigil hemitartrate"
+     ]
+    },
+    {
+     "label": "Placebo Control",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000049665": {
+   "nct": "NCT01438060",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000068180",
+     "term": "Aripiprazole"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Aripiprazole (BMS-337039)",
+     "type": "experimental",
+     "interventions": [
+      "Aripiprazole (BMS-337039)"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000049762": {
+   "nct": "NCT01453569",
+   "interventions": [
+    {
+     "intervention": "Sodium oligo-mannurarate 600mg",
+     "other_names": [
+      "Sodium oligo-mannurarate low dose"
+     ]
+    },
+    {
+     "intervention": "Sodium oligo-mannurarate 900mg",
+     "other_names": [
+      "Sodium oligo-mannurarate high dose"
+     ]
+    }
+   ],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "sodium oligo-mannurarate 900mg",
+     "type": "experimental",
+     "interventions": [
+      "Sodium oligo-mannurarate 900mg"
+     ]
+    },
+    {
+     "label": "sodium oligo-mannurarate 600mg",
+     "type": "experimental",
+     "interventions": [
+      "Sodium oligo-mannurarate 600mg"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000049859": {
+   "nct": "NCT01481558",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D065908",
+     "term": "Transcranial Direct Current Stimulation"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Sham tDCS",
+     "type": "sham comparator",
+     "interventions": [
+      "Transcranial direct current stimulation"
+     ]
+    },
+    {
+     "label": "Transcranial direct current stimulation",
+     "type": "experimental",
+     "interventions": [
+      "Transcranial direct current stimulation"
+     ]
+    }
+   ]
+  },
+  "DF000000049956": {
+   "nct": "NCT01767909",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D007328",
+     "term": "Insulin"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Insulin (Humulin® R U-100)",
+     "type": "experimental",
+     "interventions": [
+      "Insulin (Humulin® R U-100)"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000050053": {
+   "nct": "NCT01922258",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000591922",
+     "term": "brexpiprazole"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Brexpiprazole, OPC-34712"
+     ]
+    },
+    {
+     "label": "Brexpiprazole (flexible dose range 0.5 to 2 mg)",
+     "type": "experimental",
+     "interventions": [
+      "Brexpiprazole, OPC-34712"
+     ]
+    }
+   ]
+  },
+  "DF000000050150": {
+   "nct": "NCT01955161",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C568612",
+     "term": "(2-(6-fluoro-1H-indol-3-yl)-ethyl)-(3-(2,2,3,3-tetrafluoropropoxy)benzyl)amine"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Idalopirdine 30 mg",
+     "type": "experimental",
+     "interventions": [
+      "Idalopirdine"
+     ]
+    },
+    {
+     "label": "Idalopirdine 60 mg",
+     "type": "experimental",
+     "interventions": [
+      "Idalopirdine"
+     ]
+    }
+   ]
+  },
+  "DF000000050247": {
+   "nct": "NCT01998841",
+   "interventions": [
+    {
+     "intervention": "Crenezumab",
+     "other_names": [
+      "MABT5102A"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C573372",
+     "term": "crenezumab"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Mutation Carriers: Crenezumab",
+     "type": "experimental",
+     "interventions": [
+      "Crenezumab"
+     ]
+    },
+    {
+     "label": "Mutation Carriers: Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Non-carriers of Mutation: Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000050344": {
+   "nct": "NCT02002819",
+   "interventions": [
+    {
+     "intervention": "levetiracetam",
+     "other_names": [
+      "Keppra"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000077287",
+     "term": "Levetiracetam"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Levetiracetam-Placebo",
+     "type": "experimental",
+     "interventions": [
+      "levetiracetam"
+     ]
+    },
+    {
+     "label": "Placebo-Levetiracetam",
+     "type": "experimental",
+     "interventions": [
+      "levetiracetam"
+     ]
+    }
+   ]
+  },
+  "DF000000050441": {
+   "nct": "NCT02006641",
+   "interventions": [
+    {
+     "intervention": "Idalopirdine",
+     "other_names": [
+      "Lu AE58054"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C568612",
+     "term": "(2-(6-fluoro-1H-indol-3-yl)-ethyl)-(3-(2,2,3,3-tetrafluoropropoxy)benzyl)amine"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Idalopirdine 10 mg",
+     "type": "experimental",
+     "interventions": [
+      "Idalopirdine"
+     ]
+    },
+    {
+     "label": "Idalopirdine 30 mg",
+     "type": "experimental",
+     "interventions": [
+      "Idalopirdine"
+     ]
+    }
+   ]
+  },
+  "DF000000050538": {
+   "nct": "NCT02006654",
+   "interventions": [
+    {
+     "intervention": "Idalopirdine",
+     "other_names": [
+      "Lu AE58054"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C568612",
+     "term": "(2-(6-fluoro-1H-indol-3-yl)-ethyl)-(3-(2,2,3,3-tetrafluoropropoxy)benzyl)amine"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Idalopirdine 60 mg (or 30 mg)",
+     "type": "experimental",
+     "interventions": [
+      "Idalopirdine"
+     ]
+    }
+   ]
+  },
+  "DF000000050635": {
+   "nct": "NCT02008357",
+   "interventions": [
+    {
+     "intervention": "Solanezumab",
+     "other_names": [
+      "LY2062430"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C550616",
+     "term": "solanezumab"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Solanezumab/Solanezumab",
+     "type": "experimental",
+     "interventions": [
+      "Solanezumab"
+     ]
+    },
+    {
+     "label": "Placebo/Solanezumab",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo",
+      "Solanezumab"
+     ]
+    }
+   ]
+  },
+  "DF000000050732": {
+   "nct": "NCT02079909",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "T-817MA-H",
+     "type": "experimental",
+     "interventions": [
+      "T-817MA-H"
+     ]
+    },
+    {
+     "label": "T-817MA-L",
+     "type": "experimental",
+     "interventions": [
+      "T-817MA-L"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000050829": {
+   "nct": "NCT02129348",
+   "interventions": [
+    {
+     "intervention": "Lithium",
+     "other_names": [
+      "lithium carbonate"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D008094",
+     "term": "Lithium"
+    },
+    {
+     "id": "MeSH:D016651",
+     "term": "Lithium Carbonate"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Lithium Treatment Group",
+     "type": "active comparator",
+     "interventions": [
+      "Lithium"
+     ]
+    },
+    {
+     "label": "Placebo Group",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000050926": {
+   "nct": "NCT02167256",
+   "interventions": [
+    {
+     "intervention": "AZD0530 100mg daily",
+     "other_names": [
+      "saracatinib"
+     ]
+    },
+    {
+     "intervention": "AZD0530 125mg daily",
+     "other_names": [
+      "saracatinib"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C515233",
+     "term": "saracatinib"
+    }
+   ],
+   "arms": [
+    {
+     "label": "AZD0530 100mg daily",
+     "type": "experimental",
+     "interventions": [
+      "AZD0530 100mg daily",
+      "AZD0530 125mg daily"
+     ]
+    },
+    {
+     "label": "AZD0530 Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000051023": {
+   "nct": "NCT02240693",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000630656",
+     "term": "BI 409306"
+    }
+   ],
+   "arms": [
+    {
+     "label": "BI 409306 dose 1",
+     "type": "experimental",
+     "interventions": [
+      "BI 409306",
+      "Placebo"
+     ]
+    },
+    {
+     "label": "BI 409306 dose 2",
+     "type": "experimental",
+     "interventions": [
+      "Placebo",
+      "BI 409306"
+     ]
+    },
+    {
+     "label": "BI 409306 dose 3",
+     "type": "experimental",
+     "interventions": [
+      "BI 409306",
+      "Placebo"
+     ]
+    },
+    {
+     "label": "BI 409306 dose 4",
+     "type": "experimental",
+     "interventions": [
+      "BI 409306",
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000051120": {
+   "nct": "NCT02292238",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C013835",
+     "term": "benphothiamine"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Benfotiamine",
+     "type": "experimental",
+     "interventions": [
+      "Benfotiamine"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Benfotiamine"
+     ]
+    }
+   ]
+  },
+  "DF000000051217": {
+   "nct": "NCT02337907",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000630656",
+     "term": "BI 409306"
+    },
+    {
+     "id": "MeSH:D000077265",
+     "term": "Donepezil"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Placebo comparator",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "BI 409306 dose 1",
+     "type": "experimental",
+     "interventions": [
+      "Placebo",
+      "BI 409306"
+     ]
+    },
+    {
+     "label": "BI 409306 dose 2",
+     "type": "experimental",
+     "interventions": [
+      "Placebo",
+      "BI 409306"
+     ]
+    },
+    {
+     "label": "BI 409306 dose 3",
+     "type": "experimental",
+     "interventions": [
+      "Placebo",
+      "BI 409306"
+     ]
+    },
+    {
+     "label": "Active Comparator Donepezil",
+     "type": "active comparator",
+     "interventions": [
+      "Placebo",
+      "Donepezil"
+     ]
+    },
+    {
+     "label": "BI 409306 dose 4",
+     "type": "experimental",
+     "interventions": [
+      "Placebo",
+      "BI 409306"
+     ]
+    }
+   ]
+  },
+  "DF000000051314": {
+   "nct": "NCT02431468",
+   "interventions": [
+    {
+     "intervention": "Bryostatin 1",
+     "other_names": [
+      "bryostatin"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C046785",
+     "term": "bryostatin 1"
+    },
+    {
+     "id": "MeSH:D054713",
+     "term": "Bryostatins"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Bryostatin 1 20ug",
+     "type": "experimental",
+     "interventions": [
+      "Bryostatin 1"
+     ]
+    },
+    {
+     "label": "Bryostatin 1 40ug",
+     "type": "experimental",
+     "interventions": [
+      "Bryostatin 1"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000051411": {
+   "nct": "NCT02442778",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "AVP-786-28",
+     "type": "experimental",
+     "interventions": [
+      "AVP-786-18",
+      "AVP-786-28"
+     ]
+    },
+    {
+     "label": "AVP-786-42.63",
+     "type": "experimental",
+     "interventions": [
+      "AVP-786-28",
+      "AVP-786-42.63"
+     ]
+    }
+   ]
+  },
+  "DF000000051508": {
+   "nct": "NCT02580305",
+   "interventions": [
+    {
+     "intervention": "SUVN-502",
+     "other_names": [
+      "Masupirdine"
+     ]
+    },
+    {
+     "intervention": "Donepezil",
+     "other_names": [
+      "Namzaric"
+     ]
+    },
+    {
+     "intervention": "Memantine",
+     "other_names": [
+      "Namenda XR®"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000621657",
+     "term": "1-((2-bromophenyl)sulfonyl)-5-methoxy-3-((4-methyl-1-piperazinyl)methyl)-1H-indole dimesylate monohydrate"
+    },
+    {
+     "id": "MeSH:D000077265",
+     "term": "Donepezil"
+    },
+    {
+     "id": "MeSH:C000610194",
+     "term": "Namzaric"
+    },
+    {
+     "id": "MeSH:D008559",
+     "term": "Memantine"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Experimental: SUVN-502 Low dose (50 mg)",
+     "type": "active comparator",
+     "interventions": [
+      "SUVN-502",
+      "Donepezil",
+      "Memantine"
+     ]
+    },
+    {
+     "label": "Experimental: SUVN-502 High dose (100 mg)",
+     "type": "active comparator",
+     "interventions": [
+      "SUVN-502",
+      "Donepezil",
+      "Memantine"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo",
+      "Donepezil",
+      "Memantine"
+     ]
+    }
+   ]
+  },
+  "DF000000051605": {
+   "nct": "NCT02585934",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C548140",
+     "term": "3-benzenesulfonyl-8-piperazin-1-ylquinoline"
+    }
+   ],
+   "arms": [
+    {
+     "label": "RVT-101",
+     "type": "experimental",
+     "interventions": [
+      "RVT-101"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000051702": {
+   "nct": "NCT02615002",
+   "interventions": [
+    {
+     "intervention": "Piromelatine",
+     "other_names": [
+      "Neu-P11"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C581609",
+     "term": "N-(2-(5-methoxy-indol-3-yl)-ethyl)-4-oxo-4H-pyran-2-carboxamide"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Piromelatine 5 mg",
+     "type": "experimental",
+     "interventions": [
+      "Piromelatine"
+     ]
+    },
+    {
+     "label": "Piromelatine 20 mg",
+     "type": "experimental",
+     "interventions": [
+      "Piromelatine"
+     ]
+    },
+    {
+     "label": "Piromelatine 50 mg",
+     "type": "experimental",
+     "interventions": [
+      "Piromelatine"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000051896": {
+   "nct": "NCT02719327",
+   "interventions": [
+    {
+     "intervention": "icosapent ethyl (IPE)",
+     "other_names": [
+      "Vascepa"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C035276",
+     "term": "eicosapentaenoic acid ethyl ester"
+    }
+   ],
+   "arms": [
+    {
+     "label": "icosapent ethyl (IPE)",
+     "type": "experimental",
+     "interventions": [
+      "icosapent ethyl (IPE)"
+     ]
+    },
+    {
+     "label": "placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "gel cap placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000051993": {
+   "nct": "NCT02720445",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D061485",
+     "term": "Tobacco Use Cessation Devices"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Nicotine Transdermal Patch",
+     "type": "experimental",
+     "interventions": [
+      "Nicotine Transdermal Patch"
+     ]
+    },
+    {
+     "label": "Placebo Patch",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo Patch"
+     ]
+    }
+   ]
+  },
+  "DF000000052090": {
+   "nct": "NCT02727699",
+   "interventions": [
+    {
+     "intervention": "Xanamem™",
+     "other_names": [
+      "UE2343"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000621522",
+     "term": "UE2343"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Xanamem™",
+     "type": "experimental",
+     "interventions": [
+      "Xanamem™"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo (for Xanamem™)"
+     ]
+    }
+   ]
+  },
+  "DF000000052187": {
+   "nct": "NCT02788513",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "BI 425809 dose 1",
+     "type": "experimental",
+     "interventions": [
+      "BI 425809 dose 1",
+      "Placebo"
+     ]
+    },
+    {
+     "label": "BI 425809 dose 2",
+     "type": "experimental",
+     "interventions": [
+      "BI 425809 dose 2",
+      "Placebo"
+     ]
+    },
+    {
+     "label": "BI 425809 dose 3",
+     "type": "experimental",
+     "interventions": [
+      "BI 425809 dose 3",
+      "Placebo"
+     ]
+    },
+    {
+     "label": "BI 425809 dose 4",
+     "type": "experimental",
+     "interventions": [
+      "BI 425809 dose 4",
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000052284": {
+   "nct": "NCT02880956",
+   "interventions": [
+    {
+     "intervention": "ABBV-8E12",
+     "other_names": [
+      "Tilavonemab"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000628586",
+     "term": "tilavonemab"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "placebo for ABBV-8E12"
+     ]
+    },
+    {
+     "label": "ABBV-8E12 300 mg",
+     "type": "experimental",
+     "interventions": [
+      "ABBV-8E12"
+     ]
+    },
+    {
+     "label": "ABBV-8E12 1000 mg",
+     "type": "experimental",
+     "interventions": [
+      "ABBV-8E12"
+     ]
+    },
+    {
+     "label": "ABBV-8E12 2000 mg",
+     "type": "experimental",
+     "interventions": [
+      "ABBV-8E12"
+     ]
+    }
+   ]
+  },
+  "DF000000052381": {
+   "nct": "NCT02910102",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C548140",
+     "term": "3-benzenesulfonyl-8-piperazin-1-ylquinoline"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Sequence AB",
+     "type": "other",
+     "interventions": [
+      "RVT-101 35 mg",
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Sequence BA",
+     "type": "other",
+     "interventions": [
+      "RVT-101 35 mg",
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000052478": {
+   "nct": "NCT03061474",
+   "interventions": [
+    {
+     "intervention": "Nicotinamide",
+     "other_names": [
+      "Niacinamide"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D009536",
+     "term": "Niacinamide"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Nicotinamide",
+     "type": "experimental",
+     "interventions": [
+      "Nicotinamide"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo Comparator"
+     ]
+    }
+   ]
+  },
+  "DF000000052575": {
+   "nct": "NCT03101085",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D060754",
+     "term": "Equol"
+    }
+   ],
+   "arms": [
+    {
+     "label": "S-equol First, Then Placebo",
+     "type": "other",
+     "interventions": [
+      "S-equol and Placebo"
+     ]
+    },
+    {
+     "label": "Placebo First, Then S-equol",
+     "type": "other",
+     "interventions": [
+      "Placebo and S-equol"
+     ]
+    }
+   ]
+  },
+  "DF000000052672": {
+   "nct": "NCT03282916",
+   "interventions": [
+    {
+     "intervention": "Valacyclovir",
+     "other_names": [
+      "Valtrex"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000077483",
+     "term": "Valacyclovir"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Valacyclovir",
+     "type": "active comparator",
+     "interventions": [
+      "Valacyclovir"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000052769": {
+   "nct": "NCT03393520",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "AVP-786-28 milligram (mg)",
+     "type": "experimental",
+     "interventions": [
+      "AVP-786"
+     ]
+    },
+    {
+     "label": "AVP-786-42.63 mg",
+     "type": "experimental",
+     "interventions": [
+      "AVP-786"
+     ]
+    }
+   ]
+  },
+  "DF000000052866": {
+   "nct": "NCT03402659",
+   "interventions": [
+    {
+     "intervention": "neflamapimod",
+     "other_names": [
+      "VX-745"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C464966",
+     "term": "VX-745"
+    }
+   ],
+   "arms": [
+    {
+     "label": "neflamapimod",
+     "type": "experimental",
+     "interventions": [
+      "neflamapimod"
+     ]
+    },
+    {
+     "label": "placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000052963": {
+   "nct": "NCT03446001",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C011010",
+     "term": "hydromethylthionine"
+    }
+   ],
+   "arms": [
+    {
+     "label": "TRx0237 16 mg/day",
+     "type": "experimental",
+     "interventions": [
+      "TRx0237 16 mg/day"
+     ]
+    },
+    {
+     "label": "Control",
+     "type": "placebo comparator",
+     "interventions": [
+      "Control"
+     ]
+    },
+    {
+     "label": "TRx0237 8 mg/day",
+     "type": "experimental",
+     "interventions": [
+      "TRx0237 8 mg/day"
+     ]
+    }
+   ]
+  },
+  "DF000000053060": {
+   "nct": "NCT03486938",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D013607",
+     "term": "Tablets"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Placebo Oral Tablet",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo Oral Tablet"
+     ]
+    },
+    {
+     "label": "AGB101 220 mg tablet",
+     "type": "experimental",
+     "interventions": [
+      "AGB101 220 mg tablet"
+     ]
+    }
+   ]
+  },
+  "DF000000053157": {
+   "nct": "NCT03533257",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000723627",
+     "term": "sodium phenylbutyrate and taurursodiol"
+    },
+    {
+     "id": "MeSH:C075773",
+     "term": "4-phenylbutyric acid"
+    },
+    {
+     "id": "MeSH:C031655",
+     "term": "ursodoxicoltaurine"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Active (AMX0035)",
+     "type": "active comparator",
+     "interventions": [
+      "AMX0035"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000053254": {
+   "nct": "NCT03560245",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D054713",
+     "term": "Bryostatins"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Bryostatin 20µg",
+     "type": "experimental",
+     "interventions": [
+      "Bryostatin"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000053351": {
+   "nct": "NCT03605667",
+   "interventions": [
+    {
+     "intervention": "troriluzole",
+     "other_names": [
+      "BHV-4157"
+     ]
+    }
+   ],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "BHV-4157",
+     "type": "experimental",
+     "interventions": [
+      "troriluzole"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo oral capsule"
+     ]
+    }
+   ]
+  },
+  "DF000000053448": {
+   "nct": "NCT03625622",
+   "interventions": [
+    {
+     "intervention": "AR1001 10mg",
+     "other_names": [
+      "mirodenafil 10mg"
+     ]
+    },
+    {
+     "intervention": "AR1001 30mg",
+     "other_names": [
+      "Mirodenafil 30mg"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C528396",
+     "term": "mirodenafil"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "AR1001 - 10 mg",
+     "type": "active comparator",
+     "interventions": [
+      "AR1001 10mg"
+     ]
+    },
+    {
+     "label": "AR1001 - 30 mg",
+     "type": "active comparator",
+     "interventions": [
+      "AR1001 30mg"
+     ]
+    }
+   ]
+  },
+  "DF000000053545": {
+   "nct": "NCT03977584",
+   "interventions": [
+    {
+     "intervention": "Crenezumab",
+     "other_names": [
+      "MABT5102A"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C573372",
+     "term": "crenezumab"
+    },
+    {
+     "id": "MeSH:C000710691",
+     "term": "(18F)GTP1"
+    }
+   ],
+   "arms": [
+    {
+     "label": "[^18F]GTP1 in Mutation Carriers: Crenezumab",
+     "type": "experimental",
+     "interventions": [
+      "Crenezumab",
+      "[^18F]GTP1"
+     ]
+    },
+    {
+     "label": "[^18F]GTP1 in Mutation Carriers: Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo",
+      "[^18F]GTP1"
+     ]
+    },
+    {
+     "label": "[^18F]GTP1 in Non-carriers of Mutation: Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo",
+      "[^18F]GTP1"
+     ]
+    }
+   ]
+  },
+  "DF000000053642": {
+   "nct": "NCT04018092",
+   "interventions": [
+    {
+     "intervention": "Active NIR-PBM",
+     "other_names": [
+      "Photobiomodulation",
+      "Transcranial Near Infrared Stimulation"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D028022",
+     "term": "Low-Level Light Therapy"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Active NIR-PBM",
+     "type": "experimental",
+     "interventions": [
+      "Active NIR-PBM"
+     ]
+    },
+    {
+     "label": "Sham NIR-PBM",
+     "type": "sham comparator",
+     "interventions": [
+      "Sham NIR-PBM"
+     ]
+    }
+   ]
+  },
+  "DF000000053739": {
+   "nct": "NCT04191486",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C503102",
+     "term": "1-(3-(2-(1-benzothiophen-5-yl) ethoxy) propyl)-3-azetidinol maleate"
+    }
+   ],
+   "arms": [
+    {
+     "label": "T-817MA (448 mg)",
+     "type": "experimental",
+     "interventions": [
+      "T-817MA"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000053836": {
+   "nct": "NCT04488419",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Dosage",
+     "type": "experimental",
+     "interventions": [
+      "ATH-1017"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000053933": {
+   "nct": "NCT04538066",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C046785",
+     "term": "bryostatin 1"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Bryostatin 1",
+     "type": "active comparator",
+     "interventions": [
+      "Bryostatin 1"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000054030": {
+   "nct": "NCT04592874",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "AL002 Dose 1",
+     "type": "experimental",
+     "interventions": [
+      "AL002"
+     ]
+    },
+    {
+     "label": "AL002 Dose 2",
+     "type": "experimental",
+     "interventions": [
+      "AL002"
+     ]
+    },
+    {
+     "label": "AL002 Dose 3",
+     "type": "experimental",
+     "interventions": [
+      "AL002"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000054127": {
+   "nct": "NCT04623242",
+   "interventions": [
+    {
+     "intervention": "Gantenerumab",
+     "other_names": [
+      "RO4909832"
+     ]
+    },
+    {
+     "intervention": "Solanezumab",
+     "other_names": [
+      "LY2062430"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C571128",
+     "term": "gantenerumab"
+    },
+    {
+     "id": "MeSH:C550616",
+     "term": "solanezumab"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Gantenerumab",
+     "type": "experimental",
+     "interventions": [
+      "Gantenerumab"
+     ]
+    },
+    {
+     "label": "Solanezumab",
+     "type": "experimental",
+     "interventions": [
+      "Solanezumab"
+     ]
+    },
+    {
+     "label": "Matching placebo (Gantenerumab)",
+     "type": "placebo comparator",
+     "interventions": [
+      "Matching Placebo (Gantenerumab)"
+     ]
+    },
+    {
+     "label": "Matching Placebo (Solanezumab)",
+     "type": "placebo comparator",
+     "interventions": [
+      "Matching Placebo (Solanezumab)"
+     ]
+    }
+   ]
+  },
+  "DF000000054224": {
+   "nct": "NCT04770220",
+   "interventions": [
+    {
+     "intervention": "Experimental: ALZ-801",
+     "other_names": [
+      "tramiprosate prodrug",
+      "valiltramiprosate"
+     ]
+    }
+   ],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "ALZ-801",
+     "type": "experimental",
+     "interventions": [
+      "Experimental: ALZ-801",
+      "Placebo Comparator: Placebo"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo Comparator: Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000054321": {
+   "nct": "NCT04994483",
+   "interventions": [
+    {
+     "intervention": "Simufilam",
+     "other_names": [
+      "PTI-125"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000719508",
+     "term": "Simufilam"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Simufilam 100 mg",
+     "type": "experimental",
+     "interventions": [
+      "Simufilam"
+     ]
+    }
+   ]
+  },
+  "DF000000054418": {
+   "nct": "NCT05063539",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "0.75 Milligram (mg) LY3372689",
+     "type": "experimental",
+     "interventions": [
+      "LY3372689"
+     ]
+    },
+    {
+     "label": "3 mg LY3372689",
+     "type": "experimental",
+     "interventions": [
+      "LY3372689"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000054515": {
+   "nct": "NCT05074498",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000715407",
+     "term": "TB006"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Part 1: TB006",
+     "type": "experimental",
+     "interventions": [
+      "TB006"
+     ]
+    },
+    {
+     "label": "Part 1: Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Part 2: TB006",
+     "type": "experimental",
+     "interventions": [
+      "TB006"
+     ]
+    },
+    {
+     "label": "Part 2: Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000054612": {
+   "nct": "NCT05307692",
+   "interventions": [
+    {
+     "intervention": "Seltorexant",
+     "other_names": [
+      "JNJ-42847922"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000655226",
+     "term": "seltorexant"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Seltorexant",
+     "type": "experimental",
+     "interventions": [
+      "Seltorexant"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000054709": {
+   "nct": "NCT05557409",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "AXS-05",
+     "type": "experimental",
+     "interventions": [
+      "AXS-05"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000054806": {
+   "nct": "NCT05619692",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "SAGE-718",
+     "type": "experimental",
+     "interventions": [
+      "SAGE-718"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "SAGE-718-matching Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000054903": {
+   "nct": "NCT05771428",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "ABBV-552: 1 mg",
+     "type": "experimental",
+     "interventions": [
+      "ABBV-552"
+     ]
+    },
+    {
+     "label": "ABBV-552: 5 mg",
+     "type": "experimental",
+     "interventions": [
+      "ABBV-552"
+     ]
+    },
+    {
+     "label": "ABBV-552: 15 mg",
+     "type": "experimental",
+     "interventions": [
+      "ABBV-552"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo for ABBV-552"
+     ]
+    }
+   ]
+  },
+  "DF000000055097": {
+   "nct": "NCT00469456",
+   "interventions": [
+    {
+     "intervention": "Memantine",
+     "other_names": [
+      "Namenda®"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D008559",
+     "term": "Memantine"
+    }
+   ],
+   "arms": [
+    {
+     "label": "1",
+     "type": "active comparator",
+     "interventions": [
+      "Memantine"
+     ]
+    },
+    {
+     "label": "2",
+     "type": "placebo comparator",
+     "interventions": [
+      "placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000055194": {
+   "nct": "NCT00667810",
+   "interventions": [
+    {
+     "intervention": "bapineuzumab",
+     "other_names": [
+      "AAB-001"
+     ]
+    },
+    {
+     "intervention": "bapineuzumab",
+     "other_names": [
+      "AAB-001"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C545458",
+     "term": "bapineuzumab"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Bapineuzumab 0.5 mg/kg",
+     "type": "experimental",
+     "interventions": [
+      "bapineuzumab"
+     ]
+    },
+    {
+     "label": "Bapineuzumab 1.0 mg/kg",
+     "type": "experimental",
+     "interventions": [
+      "bapineuzumab"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000055291": {
+   "nct": "NCT00676143",
+   "interventions": [
+    {
+     "intervention": "bapineuzumab",
+     "other_names": [
+      "AAB-001"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C545458",
+     "term": "bapineuzumab"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Bapineuzumab 0.5 mg/kg",
+     "type": "experimental",
+     "interventions": [
+      "bapineuzumab"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000055388": {
+   "nct": "NCT00702780",
+   "interventions": [
+    {
+     "intervention": "escitalopram",
+     "other_names": [
+      "Lexapro"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000089983",
+     "term": "Escitalopram"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Escitalopram",
+     "type": "experimental",
+     "interventions": [
+      "escitalopram"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000055485": {
+   "nct": "NCT00862940",
+   "interventions": [
+    {
+     "intervention": "Memantine",
+     "other_names": [
+      "Ebixa®"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D008559",
+     "term": "Memantine"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Memantine",
+     "type": "experimental",
+     "interventions": [
+      "Memantine"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000055582": {
+   "nct": "NCT00895895",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C581984",
+     "term": "SAM-531"
+    },
+    {
+     "id": "MeSH:D000077265",
+     "term": "Donepezil"
+    }
+   ],
+   "arms": [
+    {
+     "label": "1",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "2",
+     "type": "experimental",
+     "interventions": [
+      "SAM-531 1.5 mg"
+     ]
+    },
+    {
+     "label": "3",
+     "type": "experimental",
+     "interventions": [
+      "SAM-531 3.0 mg"
+     ]
+    },
+    {
+     "label": "4",
+     "type": "experimental",
+     "interventions": [
+      "SAM-531 5.0 mg"
+     ]
+    },
+    {
+     "label": "5",
+     "type": "active comparator",
+     "interventions": [
+      "Donepezil"
+     ]
+    }
+   ]
+  },
+  "DF000000055679": {
+   "nct": "NCT00946530",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Bright Light",
+     "type": "experimental",
+     "interventions": [
+      "Bright light"
+     ]
+    },
+    {
+     "label": "Control",
+     "type": "placebo comparator",
+     "interventions": [
+      "Control"
+     ]
+    }
+   ]
+  },
+  "DF000000055776": {
+   "nct": "NCT01142336",
+   "interventions": [
+    {
+     "intervention": "Simvastatin",
+     "other_names": [
+      "Zocor"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D019821",
+     "term": "Simvastatin"
+    },
+    {
+     "id": "MeSH:D000073893",
+     "term": "Sugars"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Simvastatin",
+     "type": "experimental",
+     "interventions": [
+      "Simvastatin"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000055873": {
+   "nct": "NCT01561430",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000596181",
+     "term": "N-(3-(2-amino-4a,5,7,7a-tetrahydro-4H-furo(3,4-d)(1,3)thiazin-7a-yl)-4-fluorophenyl)-5-fluoropicolinamide"
+    }
+   ],
+   "arms": [
+    {
+     "label": "15 mg LY2886721",
+     "type": "experimental",
+     "interventions": [
+      "LY2886721"
+     ]
+    },
+    {
+     "label": "35 mg LY2886721",
+     "type": "experimental",
+     "interventions": [
+      "LY2886721"
+     ]
+    },
+    {
+     "label": "70 mg LY2886721",
+     "type": "experimental",
+     "interventions": [
+      "LY2886721"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000055970": {
+   "nct": "NCT01739348",
+   "interventions": [
+    {
+     "intervention": "Verubecestat (Part I and Part II)",
+     "other_names": [
+      "SCH 900931"
+     ]
+    },
+    {
+     "intervention": "Verubecestat (Part I and Part II)",
+     "other_names": [
+      "SCH 900931"
+     ]
+    },
+    {
+     "intervention": "Verubecestat (Part I and Part II)",
+     "other_names": [
+      "SCH 900931"
+     ]
+    },
+    {
+     "intervention": "Verubecestat (Part II)",
+     "other_names": [
+      "SCH 900931"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000613570",
+     "term": "verubecestat"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Arm A. Verubecestat 12 mg [Part I]; 12 mg [Part II]",
+     "type": "experimental",
+     "interventions": [
+      "Verubecestat (Part I and Part II)"
+     ]
+    },
+    {
+     "label": "Arm B. Verubecestat 40 mg [Part I]; 40 mg [Part II]",
+     "type": "experimental",
+     "interventions": [
+      "Verubecestat (Part I and Part II)"
+     ]
+    },
+    {
+     "label": "Arm C. Verubecestat 60mg/40mg [Part I]; 40 mg [Part II]",
+     "type": "experimental",
+     "interventions": [
+      "Verubecestat (Part I and Part II)"
+     ]
+    },
+    {
+     "label": "Arm D. Placebo [Part I]; Verubecestat 40 mg [Part II]",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo (Part I)",
+      "Verubecestat (Part II)"
+     ]
+    }
+   ]
+  },
+  "DF000000056067": {
+   "nct": "NCT01953601",
+   "interventions": [
+    {
+     "intervention": "Verubecestat 12 mg (Parts 1 and 2)",
+     "other_names": [
+      "MK-8931"
+     ]
+    },
+    {
+     "intervention": "Verubecestat 40 mg (Parts 1 and 2)",
+     "other_names": [
+      "MK-8931"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000613570",
+     "term": "verubecestat"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Arm A. Verubecestat 12 mg (Part 1); 12 mg (Part 2)",
+     "type": "experimental",
+     "interventions": [
+      "Verubecestat 12 mg (Parts 1 and 2)"
+     ]
+    },
+    {
+     "label": "Arm B. Verubecestat 40 mg (Part 1); 40 mg (Part 2)",
+     "type": "experimental",
+     "interventions": [
+      "Verubecestat 40 mg (Parts 1 and 2)"
+     ]
+    },
+    {
+     "label": "Arm C. Placebo (Part 1); Verubecestat 40 mg (Part 2)",
+     "type": "placebo comparator",
+     "interventions": [
+      "Verubecestat 40 mg (Parts 1 and 2)",
+      "Placebo (Part 1)"
+     ]
+    }
+   ]
+  },
+  "DF000000056164": {
+   "nct": "NCT02000583",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D015444",
+     "term": "Exercise"
+    },
+    {
+     "id": "MeSH:D059039",
+     "term": "Standard of Care"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Aerobic Exercise Group",
+     "type": "experimental",
+     "interventions": [
+      "Aerobic Exercise"
+     ]
+    },
+    {
+     "label": "Control Group",
+     "type": "other",
+     "interventions": [
+      "Standard of Care"
+     ]
+    }
+   ]
+  },
+  "DF000000056261": {
+   "nct": "NCT02380703",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Aggression Prevention Training (APT)",
+     "type": "experimental",
+     "interventions": [
+      "Aggression Prevention Training (APT)"
+     ]
+    },
+    {
+     "label": "Enhanced Usual Primary Care (EU-PC)",
+     "type": "placebo comparator",
+     "interventions": [
+      "Enhanced Usual Primary Care (EU-PC)"
+     ]
+    }
+   ]
+  },
+  "DF000000056358": {
+   "nct": "NCT02406027",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000634126",
+     "term": "atabecestat"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Double-blind Treatment Phase: JNJ-54861911, 10 mg",
+     "type": "experimental",
+     "interventions": [
+      "JNJ-54861911, 10 mg"
+     ]
+    },
+    {
+     "label": "Double-blind Treatment Phase: JNJ-54861911, 25 mg",
+     "type": "experimental",
+     "interventions": [
+      "JNJ-54861911, 25 mg"
+     ]
+    },
+    {
+     "label": "Double-blind Treatment Phase: Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Open-label Phase: JNJ-54861911, 5 mg",
+     "type": "active comparator",
+     "interventions": [
+      "JNJ-54861911, 10 mg",
+      "JNJ-54861911, 5 mg"
+     ]
+    },
+    {
+     "label": "Open-label Phase: JNJ-54861911, 25 mg",
+     "type": "active comparator",
+     "interventions": [
+      "JNJ-54861911, 25 mg"
+     ]
+    }
+   ]
+  },
+  "DF000000056455": {
+   "nct": "NCT02565511",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000628578",
+     "term": "Umibecestat"
+    },
+    {
+     "id": "MeSH:C041524",
+     "term": "aluminum sulfate"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Cohort I (CAD106)",
+     "type": "experimental",
+     "interventions": [
+      "CAD106 Immunotherapy",
+      "Alum"
+     ]
+    },
+    {
+     "label": "Cohort I (CAD106 Placebo)",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo to CAD106",
+      "Alum"
+     ]
+    },
+    {
+     "label": "Cohort II (CNP520)",
+     "type": "experimental",
+     "interventions": [
+      "CNP520"
+     ]
+    },
+    {
+     "label": "Cohort II (CNP520 Placebo)",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo to CNP520"
+     ]
+    }
+   ]
+  },
+  "DF000000056552": {
+   "nct": "NCT02569398",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000634126",
+     "term": "atabecestat"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Group 1",
+     "type": "experimental",
+     "interventions": [
+      "Atabecestat, 5 mg"
+     ]
+    },
+    {
+     "label": "Group 2",
+     "type": "experimental",
+     "interventions": [
+      "Atabecestat, 25 mg"
+     ]
+    },
+    {
+     "label": "Group 3",
+     "type": "experimental",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000056649": {
+   "nct": "NCT03359902",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Initial tVNS",
+     "type": "experimental",
+     "interventions": [
+      "Transcutaneous vagal nerve stimulation",
+      "Sham stimulation"
+     ]
+    },
+    {
+     "label": "Initial Sham",
+     "type": "experimental",
+     "interventions": [
+      "Transcutaneous vagal nerve stimulation",
+      "Sham stimulation"
+     ]
+    }
+   ]
+  },
+  "DF000000056746": {
+   "nct": "NCT03443973",
+   "interventions": [
+    {
+     "intervention": "Gantenerumab",
+     "other_names": [
+      "RO4909832"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C571128",
+     "term": "gantenerumab"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Gantenerumab",
+     "type": "experimental",
+     "interventions": [
+      "Gantenerumab"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000056843": {
+   "nct": "NCT03444870",
+   "interventions": [
+    {
+     "intervention": "Gantenerumab",
+     "other_names": [
+      "RO4909832"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C571128",
+     "term": "gantenerumab"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Gantenerumab",
+     "type": "experimental",
+     "interventions": [
+      "Gantenerumab"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000056940": {
+   "nct": "NCT04117178",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000077265",
+     "term": "Donepezil"
+    },
+    {
+     "id": "MeSH:D008559",
+     "term": "Memantine"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Standard of care",
+     "type": "active comparator",
+     "interventions": [
+      "Measurement of serum level of anti-dementia drug"
+     ]
+    },
+    {
+     "label": "Intervention arm",
+     "type": "experimental",
+     "interventions": [
+      "Donepezil",
+      "Memantine",
+      "Measurement of serum level of anti-dementia drug"
+     ]
+    }
+   ]
+  },
+  "DF000000057037": {
+   "nct": "NCT05026177",
+   "interventions": [
+    {
+     "intervention": "Simufilam",
+     "other_names": [
+      "PTI-125"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000719508",
+     "term": "Simufilam"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Simufilam 50 mg",
+     "type": "experimental",
+     "interventions": [
+      "Simufilam"
+     ]
+    },
+    {
+     "label": "Simufilam 100 mg",
+     "type": "experimental",
+     "interventions": [
+      "Simufilam"
+     ]
+    }
+   ]
+  },
+  "DF000000057134": {
+   "nct": "NCT05504811",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Experimental: FitMi AD Exercise Program",
+     "type": "experimental",
+     "interventions": [
+      "FitMi AD"
+     ]
+    },
+    {
+     "label": "Active Comparator: Conventional booklet of exercise program",
+     "type": "active comparator",
+     "interventions": [
+      "Conventional exercise program"
      ]
     }
    ]

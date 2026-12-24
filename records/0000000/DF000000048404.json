@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, double-blind, parallel groups: SB-742457 15 mg tablet, SB-742457 35 mg tablet, donepezil capsule (5 mg for 4 weeks, then 10 mg), or matching placebo, each taken by mouth once daily in the evening for 24 weeks. Donepezil was included as an active comparator. Before randomisation there was a placebo run-in period.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested alone, so it does not cover SB-742457 added to donepezil or another Alzheimer's drug; the same paper reports a second trial (NCT00710684) of adding it to donepezil, which also missed its overall criteria for success but found a significant ADAS-Cog difference at 35 mg. It does not cover other doses, treatment beyond 24 weeks, severe Alzheimer's disease, or people before dementia. Donepezil, included as a check, did not differ significantly from placebo on ADAS-Cog either, and the published paper says the trial may have had problems with assay sensitivity, that is, its ability to detect a real effect."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Study of SB-742457 or Donepezil Versus Placebo in Subjects With Mild-to-moderate Alzheimer's Disease",
+      "officialTitle": "Study AZ3110865, a Study Comparing SB-742457 or Donepezil Versus Placebo in Subjects With Mild-to-moderate Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 576,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2018-07-27",
+      "briefSummary": "The study is designed to investigate the efficacy, safety and tolerability of SB-742457 versus placebo in subjects with mild-to-moderate Alzheimer's disease. SB-742457 is an experimental treatment which increases the levels of certain chemicals in the brain that are often decreased in patients with Alzheimer's disease."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00708552",
+    "record_id": "NCT00708552",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 29854923",
+    "evidence_quote": "Change From Baseline in Alzheimer's Disease Assessment Scale - Cognitive Subscale (ADAS-Cog) Total Score at Week 24"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2010-03-09"
+  },
+  "summary": "In a phase 2 trial, SB-742457 15 or 35 mg once daily, given alone, was tested against placebo on cognition (ADAS-Cog) and global change (CIBIC+) at week 24 in mild to moderate Alzheimer's disease; no statistically significant difference at either dose (registry entry and published paper).",
+  "claim": "SB-742457 15 mg or 35 mg once daily, taken without another Alzheimer's drug, improves cognition (ADAS-Cog) and the clinician's global rating (CIBIC+) at week 24 more than placebo in people with mild to moderate Alzheimer's disease (trial AZ3110865).",
+  "tested_on": {
+    "description": "People aged 50 to 85 with probable mild to moderate Alzheimer's disease and a documented 6-month history of symptoms. People taking medication for Alzheimer's disease could not join. The published paper gives an MMSE score of 10 to 26.",
+    "sample_size": 574,
+    "sample_unit": "participants who started, all arms"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result 1, change in ADAS-Cog at week 24 (least-squares mean; 0 to 70; higher is worse): SB-742457 15 mg 0.8 (n=124), 35 mg 0.4 (n=115), placebo -0.3 (n=116); p=0.159 for 15 mg and p=0.410 for 35 mg against placebo. Posted primary result 2, CIBIC+ rating at week 24 (least-squares mean; 1 marked improvement, 4 no change, 7 markedly worse): 15 mg 4.2 (n=125), 35 mg 3.9 (n=117), placebo 4.0 (n=118); p=0.254 for 15 mg and p=0.394 for 35 mg against placebo. Donepezil, the active comparator: ADAS-Cog -0.5 (n=123), p=0.821 against placebo; CIBIC+ 3.7 (n=127), p=0.049 against placebo, in favour of donepezil. Serious adverse events, by the entry's table: 15 mg 7 of 145, 35 mg 3 of 133, donepezil 10 of 151, placebo 7 of 145; deaths, in the same order: 0, 1, 1, 1."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "SB-742457",
+    "5-HT6 receptor antagonist"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "SB-742457"
+    },
+    {
+      "type": "drug",
+      "name": "donepezil"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00708552",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29854923/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000048404",
+  "url": "https://deepfind.com/r/DF000000048404",
+  "content_hash": "sha256:157401ae1a9186c9f8488862535d87aebbbcdfb38ea683e440992376e3587c96"
+}

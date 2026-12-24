@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups: brexpiprazole tablets once daily, raised from 0.25 mg to 1 mg a day and then adjusted to 0.5, 1 or 2 mg a day by effect and tolerability, or matching placebo, for 12 weeks. The published paper says that stable Alzheimer's disease medications were permitted.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The dose was flexible, so this does not show how a fixed 2 mg a day, or any dose above 2 mg, would do. It does not cover use beyond 12 weeks, people with Alzheimer's disease without agitation, or effects on cognition. The same published paper reports a sister trial (NCT01862640) in which a fixed 2 mg a day was significantly better than placebo on the CMAI, while 1 mg a day was not."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Safety and Tolerability Study of Flexible Dosing of Brexpiprazole in the Treatment of Subjects With Agitation Associated With Dementia of the Alzheimer's Type",
+      "officialTitle": "A Phase 3, 12-week, Multicenter, Randomized, Double-blind, Placebo-controlled Trial to Evaluate the Efficacy, Safety, and Tolerability of Flexible Dosing of Brexpiprazole (OPC-34712) in the Treatment of Subjects With Agitation Associated With Dementia of the Alzheimer's Type",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 270,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2020-11-20",
+      "briefSummary": "To compare the efficacy of flexible dosing of brexpiprazole with placebo in subjects with agitation associated with dementia of the Alzheimer's type"
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01922258",
+    "record_id": "NCT01922258",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 31708380",
+    "evidence_quote": "Change From Baseline to Week 12/Early Termination in the Cohen-Mansfield Agitation Inventory (CMAI) Total Score"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2017-03"
+  },
+  "summary": "In a phase 3 trial, brexpiprazole at a flexible 0.5 to 2 mg daily was tested against placebo on agitation (CMAI) at week 12 in people with agitation and Alzheimer's dementia; there was no statistically significant difference (270 enrolled, registry entry and published paper).",
+  "claim": "Brexpiprazole at a flexible dose of 0.5 to 2 mg once daily reduces agitation (CMAI total score at week 12) more than placebo in people with agitation associated with dementia of the Alzheimer's type.",
+  "tested_on": {
+    "description": "People aged 55 to 90 with probable Alzheimer's disease, an MMSE score of 5 to 22, and agitation that needed drug treatment in the investigator's judgement after non-drug measures had been tried. They lived in a care institution, or elsewhere but not alone.",
+    "sample_size": 270,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change in the Cohen-Mansfield Agitation Inventory (CMAI) total score at week 12 (least-squares mean change from baseline; scale 29 to 203; higher is worse): brexpiprazole -18.9 (n=131), placebo -16.5 (n=135); difference -2.34 (95% confidence interval -5.49 to 0.82), p=0.1454. The published paper reports two results that favoured brexpiprazole but were not the primary test: a secondary measure, agitation severity rated by clinicians (CGI-S; difference -0.31, nominal p = 0.016), and a post hoc comparison of people raised to the maximum 2 mg a day with similarly titrated placebo patients (difference -5.06, p = 0.012). In the entry, 9 people on brexpiprazole and 2 on placebo left because of an adverse event. Serious adverse events, by the entry's table: brexpiprazole 7 of 132, placebo 6 of 137; deaths, in the same order: 0, 1.",
+    "p_value": 0.1454,
+    "effect": {
+      "measure": "Treatment Difference, Brexpiprazole (Flexible Dose Range 0.5 to 2 mg/Day) minus Placebo (Flexible Dose Range 0.5 to 2 mg/Day): Change From Baseline to Week 12/Early Termination in the Cohen-Mansfield Agitation Inventory (CMAI) Total Score",
+      "value": -2.34,
+      "interval_low": -5.49,
+      "interval_high": 0.82,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "brexpiprazole",
+    "atypical antipsychotic",
+    "agitation"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "brexpiprazole"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01922258",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31708380/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000050053",
+  "url": "https://deepfind.com/r/DF000000050053",
+  "content_hash": "sha256:c56791d4b5fe83a6837f1b9d8274bd766266df14771ed47a124878fa70392d58"
+}

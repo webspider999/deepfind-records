@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A small trial of 2 weeks with one short morning session a day; it says nothing about longer daily exposure, evening light, longer treatment or care homes. Both groups got sleep hygiene advice, so light without it was not tested. People were not chosen for poor sleep, and results for Alzheimer's disease alone are not given."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Light Treatment for Sleep/Wake Disturbances in Alzheimer's Disease",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 118,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2018-10-03",
+      "officialTitle": "Light Treatment for Sleep/Wake Disturbances in Alzheimer's Disease",
+      "briefSummary": "The aim of this study is to demonstrate the efficacy of timed exposure to bright light for the treatment of disturbed nighttime sleep and daytime wake in community-dwelling dementia patients and their caregivers, and to determine if there are genetic relationships between memory problems and sleep problems"
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00946530",
+    "record_id": "NCT00946530",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 22406033",
+    "evidence_quote": "Total Sleep Time"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2010-12"
+  },
+  "summary": "In a randomised trial, 30 minutes of bright light each morning for 2 weeks was tested against dim light, both with sleep advice, in people with Alzheimer's disease or other memory impairment; total sleep fell significantly more with bright light (54 patients, registry entry and published paper).",
+  "claim": "Bright white light (about 4,200 lux) for 30 minutes every morning, given at home for 2 weeks with sleep hygiene advice, lengthens total sleep time more than dim red light with the same advice in people with Alzheimer's disease or other memory impairment.",
+  "tested_on": {
+    "description": "People living at home with a caregiver. The entry asks for probable Alzheimer's disease; the published paper says that people with mild cognitive impairment, other dementia or other diagnosed memory impairment were also taken in. A sleep complaint was not required."
+  },
+  "method": {
+    "description": "Randomised, triple-blind, parallel groups: bright white light (about 4200 lux) or dim red light (about 90 lux) from a light box at home, 30 minutes a day, starting within 30 minutes of getting up, for 2 weeks. Caregivers sat beside the patient and got the same light. Everyone also got sleep hygiene advice by telephone. Sleep was measured with a wrist activity monitor.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, total sleep time at 2 weeks (mean minutes; longer was the aim), people with memory impairment: bright light 393 (n=31), dim light 420 (n=23). The entry posts no test. The published paper gives 434 minutes before treatment with bright light and 428 with dim light, and reports that sleep time declined significantly more with bright light (p<0.05). Time in bed also fell more with bright light, which the paper links to getting up earlier. Time awake after falling asleep, sleep efficiency and insomnia symptoms as rated by caregivers did not change significantly with bright light. Caregivers, who got the same light: bright 398 (n=31), dim 409 (n=23); the paper reports no significant difference between the lights in their sleep."
+  },
+  "failure_type": "opposite_result",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "Memory impairment",
+    "bright light",
+    "light therapy",
+    "sleep"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Bright light therapy"
+    },
+    {
+      "type": "condition",
+      "name": "Sleep Initiation and Maintenance Disorders"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00946530",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/22406033/"
+  },
+  "id": "DF000000055679",
+  "url": "https://deepfind.com/r/DF000000055679",
+  "content_hash": "sha256:7df39840f3d49db1ce4cfce5922cfd1aa61a63b8527ae187ecf14ee97fc88715"
+}

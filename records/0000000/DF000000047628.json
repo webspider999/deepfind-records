@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, double-blind, parallel groups: rosiglitazone extended-release tablets, 4 mg once daily for 1 month and then 8 mg once daily, or matching placebo. The primary outcome was measured at month 12. The published paper says treatment lasted 12 months and that brain glucose metabolism was measured with FDG-PET scans."
+  },
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The primary outcome was a brain scan measure, so the main result is about glucose metabolism and not about symptoms. The trial was small: 40 people were randomised to each group, 31 in each completed it, and fewer than 30 per group had scan data at month 12. It does not cover other doses, longer treatment, people with diabetes, severe disease or people before dementia."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Brain Imaging Study Of Rosiglitazone Efficacy And Safety In Alzheimer's Disease",
+      "officialTitle": "Effects of Avandia on Cognition and Cerebral Glucose Utilisation in Subjects With Mild to Moderate Alzheimer's Disease (AD).",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 80,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2020-11-18",
+      "briefSummary": "This is a placebo-controlled study evaluating the effects of rosiglitazone on functional brain activity and cognition in patients with mild to moderate Alzheimer's Disease (AD)."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00265148",
+    "record_id": "NCT00265148",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 20930300",
+    "evidence_quote": "Change From Baseline (Day 1) in Global and Regional Indices of Cerebral Metabolic Rate of Glucose (CMRglu) at Month 12"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2008-07-10"
+  },
+  "summary": "In a small phase 2 trial, rosiglitazone extended release, raised to 8 mg once daily, was tested against placebo on brain glucose metabolism (FDG-PET) over 12 months in mild to moderate Alzheimer's disease; no significant difference (80 enrolled, registry entry and published paper).",
+  "claim": "Rosiglitazone extended release, raised to 8 mg once daily, reduces the decline in brain glucose metabolism (FDG-PET index at month 12) more than placebo in people with mild to moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 to 85 with Alzheimer's disease and an MMSE score of 16 to 26, with a permanent caregiver. People living alone or in a nursing home, or with diabetes or a history of stroke or other cerebrovascular disease, could not join.",
+    "sample_size": 80,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline to month 12 in the index of cerebral glucose metabolism (arithmetic mean, mg per cubic centimetre; the entry says the index is directly proportional to the true metabolic rate of glucose, so a negative change is a fall), rosiglitazone against placebo: grey matter -0.0887 (n=27) against -0.2793 (n=25), p=0.1695; posterior cingulate gyrus -0.0786 (n=27) against -0.3143 (n=25), p=0.1057; frontal lobe -0.1131 (n=27) against -0.3087 (n=25), p=0.1833; parietal lobe -0.1175 (n=27) against -0.3081 (n=25), p=0.1644; posterior temporal lobe -0.1122 (n=27) against -0.2771 (n=25), p=0.1509; cerebellum -0.0248 (n=25) against -0.2523 (n=22), p=0.2041; medial temporal lobe -0.0349 (n=27) against -0.1950 (n=25), p=0.1445. The p-values come from adjusted (least-squares) means; for grey matter, the global index, the adjusted difference was 0.1334 (95% confidence interval -0.0583 to 0.3251). Cognition was a secondary outcome: the change in ADAS-Cog at month 12 (0 to 70; higher is worse) was 6.6 (n=31) with rosiglitazone and 5.7 (n=31) with placebo, p=0.2627. Another secondary outcome, percent change in brain volume (more negative means more shrinkage), was worse with rosiglitazone at month 6, -1.4 (n=28) against -0.9 with placebo (n=21), p=0.0129, but did not differ significantly at month 12, p=0.5607. The published paper calls the rates of brain atrophy similar in the two groups. It suggests that rosiglitazone is associated with an early increase in whole-brain glucose metabolism, but not with slower progression over the year. Serious adverse events, by the entry's table: rosiglitazone 4 of 40, placebo 6 of 40; no deaths.",
+    "p_value": 0.1695,
+    "effect": {
+      "measure": "Mean Difference (Net), Rosiglitazone minus Placebo, grey matter: Change From Baseline (Day 1) in Global and Regional Indices of Cerebral Metabolic Rate of Glucose (CMRglu) at Month 12",
+      "value": 0.1334,
+      "interval_low": -0.0583,
+      "interval_high": 0.3251,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "rosiglitazone"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "rosiglitazone"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00265148",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/20930300/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000047628",
+  "url": "https://deepfind.com/r/DF000000047628",
+  "content_hash": "sha256:4b7785698b17055a3a93c9d0ccef2316b2ca2e7cab4142d64458c149d6b2d2ca"
+}

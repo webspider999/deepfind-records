@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only as injections under the skin at up to 510 mg every 2 weeks for 116 weeks. The main result was measured at the planned time, so the end of the programme does not explain it. The authors point out that less amyloid was removed than expected and suggest that faster or fuller removal may be needed, which this trial did not test. It says nothing about higher doses, longer treatment, people without symptoms, or moderate to severe dementia. The China extension was stopped before anyone reached week 116, so it gave no result."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "briefTitle": "Efficacy and Safety Study of Gantenerumab in Participants With Early Alzheimer's Disease (AD)",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 1053,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-01-30",
+      "officialTitle": "A Phase III, Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Efficacy, and Safety Study of Gantenerumab in Patients With Early (Prodromal to Mild) Alzheimer's Disease",
+      "whyStopped": "Decision to terminate development of Gantenerumab for treatment of prodromal/mild/early-stage Alzheimer's disease following results of a pre-planned analysis of the safety and efficacy of Gant in Graduate I&II (WN29922/WN39658).",
+      "briefSummary": "This randomized, double-blind, placebo-controlled, parallel-group study will evaluate the efficacy and safety of gantenerumab versus placebo in participants with early (prodromal to mild) AD. All participants must show evidence of beta-amyloid pathology. Eligible participants will be randomized 1:1 to receive either subcutaneous (SC) injection of gantenerumab or placebo. The primary efficacy assessment will be performed at the end of the double blind period at week 116. Participants will then be offered to enter into an open-label extension (OLE). Participants not willing to go to the OLE will participate in a long term follow-up period for up to 50 weeks after the last gantenerumab dose."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03444870",
+    "record_id": "NCT03444870",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 37966285",
+    "evidence_quote": "DBT Period: Change From Baseline to Week 116 in Global Outcome, as Measured by CDR-SB"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2023-02-17"
+  },
+  "summary": "In the phase 3 GRADUATE I trial, gantenerumab injections up to 510 mg every 2 weeks did not slow decline (CDR-SB at week 116) significantly more than placebo in early Alzheimer's disease; the trial and drug programme were then ended (985 randomised globally, registry entry and published paper).",
+  "claim": "Gantenerumab injected under the skin, stepped up to 510 mg every 2 weeks, slows decline (Clinical Dementia Rating Sum of Boxes at week 116) more than placebo in people with mild cognitive impairment or mild dementia due to Alzheimer's disease (GRADUATE I trial).",
+  "tested_on": {
+    "description": "985 people aged 50 to 90 in the global part with mild cognitive impairment or mild dementia due to Alzheimer's disease (prodromal to mild), a Mini-Mental State score of 22 or higher, and amyloid build-up shown by a brain scan or a spinal fluid test. Those on symptomatic Alzheimer's medicines had to be on a stable dose."
+  },
+  "method": {
+    "description": "Phase 3, randomised, double-blind, parallel groups: gantenerumab or matching placebo, injected under the skin, up to week 114. Gantenerumab was given every 4 weeks at 120 mg, then 255 mg, then 510 mg (3 doses of each), and from week 36 at 510 mg every 2 weeks. Stable symptomatic Alzheimer's medicines could be continued. A later extension enrolled 68 more people in China.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. The entry's reason: \"Decision to terminate development of Gantenerumab for treatment of prodromal/mild/early-stage Alzheimer's disease following results of a pre-planned analysis of the safety and efficacy of Gant\" (gantenerumab) in the GRADUATE I and II trials. That includes this trial's own primary result, which was measured at the planned 116 weeks. Posted primary result, adjusted mean change from baseline in CDR-SB at week 116 (0 to 18, higher is worse): gantenerumab 3.35 (n=499), placebo 3.65 (n=485); difference, gantenerumab minus placebo, -0.31 (95% CI -0.66 to 0.05), p=0.0954, not statistically significant. The other primary outcome in the entry, the same measure in the China extension, has no result, because the trial was ended before anyone there reached week 116. Other clinical outcomes at week 116: the activities scale FAQ had p=0.0425 in favour of gantenerumab, but ADAS-Cog13 had p=0.0544 and ADCS-ADL p=0.1729; under the trial's fixed order of tests none counts as significant once the primary outcome was missed. On amyloid scans in a subgroup, the change at week 116 was -57.38 centiloids with gantenerumab (n=49) and 9.06 with placebo (n=41), p<0.0001, so the drug lowered amyloid; the paper says that it removed less than expected, that 28.0% of those on gantenerumab became amyloid-negative, and that the build-up of tau on brain scans, over both GRADUATE trials, was similar to placebo. Phosphorylated tau in spinal fluid, also a marker only, changed by -25.2% with gantenerumab (n=89) and 1.1% with placebo (n=84), p<0.001. On MRI at week 116 the whole brain had shrunk more and the fluid-filled ventricles had grown more with gantenerumab than with placebo; the authors say that this may not mean loss of nerve cells. Harm on brain scans, as the paper counts it for this trial: brain swelling or fluid (ARIA-E) in 119 of 497 on gantenerumab and 8 of 476 on placebo, with symptoms in 26 and 0; any new small bleeds or iron deposits (ARIA-H) in 118 of 497 and 59 of 476, though new ARIA-H on its own was no more frequent on the drug (46 and 55). The entry posts lower counts, ARIA-E in 105 and 5 and ARIA-H in 40 and 6; the paper notes that some scan findings did not have to be reported as adverse events. Serious adverse events: 76 of 503 on gantenerumab and 95 of 481 on placebo; deaths: 3 of 503 and 11 of 481 (10 of 481 in the paper). An adverse event ended the injections in 47 of 503 on gantenerumab and 10 of 481 on placebo (paper), and led 29 of 499 and 7 of 486 to leave the double-blind part (entry). The paper adds that both trials pooled gave a difference of -0.26 (95% CI -0.51 to -0.01), outside the planned order of tests, from which it draws no firm conclusion.",
+    "p_value": 0.0954
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "gantenerumab",
+    "anti-amyloid antibody",
+    "mild cognitive impairment"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "gantenerumab"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03444870",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37966285/"
+  },
+  "id": "DF000000056843",
+  "url": "https://deepfind.com/r/DF000000056843",
+  "content_hash": "sha256:f0e9dce8b8c653038c57b4f5463a78646d56c859f7ac0b47f73a2b002df845e2"
+}

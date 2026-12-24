@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, double-blind, parallel groups: BI 425809 tablets 2 mg, 5 mg, 10 mg or 25 mg, or matching placebo, by mouth once daily for 12 weeks. Some people also took a cholinesterase inhibitor at a stable dose. The primary analysis tested six dose-response models against a one-sided alpha of 0.05, adjusted for multiple tests.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested for 12 weeks only and at 2 to 25 mg once daily, so it does not cover longer treatment or other doses. It does not cover people before dementia, severe Alzheimer's disease, or use together with memantine."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "BI 425809 in Patients With Cognitive Impairment Due to Alzheimer's Disease.",
+      "officialTitle": "A Multi-centre, Double-blind, Parallel-group, Randomised Controlled Study to Investigate Efficacy and Safety of Orally Administered BI 425809 During a 12-week Treatment Period Compared to Placebo in Patients With Cognitive Impairment Due to Alzheimer's Disease.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 611,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2020-11-06",
+      "briefSummary": "The study is designed to compare the effects of BI 425809 compared to placebo in patients with cognitive impairment due to Alzheimer's Disease."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02788513",
+    "record_id": "NCT02788513",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 36709275",
+    "evidence_quote": "Change From Baseline in Alzheimer's Disease Assessment Scale-Cognitive Subscale 11 Item (ADAS-Cog11) Total Score After 12 Weeks of Treatment"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2019-10-11"
+  },
+  "summary": "In a phase 2 trial, BI 425809 at 2, 5, 10 or 25 mg once daily was tested against placebo on cognition (ADAS-Cog11) over 12 weeks in mild to moderate Alzheimer's disease dementia; there was no statistically significant dose-response or difference (610 randomised, registry entry and published paper).",
+  "claim": "BI 425809 at 2 mg, 5 mg, 10 mg or 25 mg once daily improves cognition (ADAS-Cog11 at week 12) more than placebo in people with mild to moderate Alzheimer's disease dementia.",
+  "tested_on": {
+    "description": "People aged 55 or over with probable Alzheimer's disease dementia, described in the published paper as mild to moderate, with an MMSE score of 15 to 26. A stable dose of a cholinesterase inhibitor was allowed but not required; people on other prescribed drugs for Alzheimer's dementia could not join.",
+    "sample_size": 610,
+    "sample_unit": "participants randomised, all arms"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline in ADAS-Cog11 at week 12 (mean; 0 to 70; higher is worse, and a negative change is an improvement): 2 mg 0.026 (n=121), 5 mg 0.175 (n=120), 10 mg 0.699 (n=121), 25 mg -0.174 (n=119), placebo 0.138 (n=118). None of the six dose-response models was statistically significant (one-sided, adjusted): p=0.9931, p=0.9225, p=0.9287, p=0.7646, p=0.9335 and p=0.8199. Modelled difference from placebo (95% confidence interval, p-value not adjusted): 2 mg 0.05 (-1.09 to 1.18, p=0.9340); 5 mg 0.30 (-0.84 to 1.44, p=0.6041); 10 mg 0.76 (-0.38 to 1.90, p=0.1926); 25 mg -0.02 (-1.16 to 1.12, p=0.9739). A secondary result, change in daily living (ADCS-ADL; 0 to 78; higher is better), was worse than placebo at the two higher doses: 10 mg -1.145 (n=110; p=0.047) and 25 mg -1.828 (n=116; p=0.005) against 0.261 (n=111) with placebo, not adjusted for multiple tests. The published paper did not interpret this as a clinically meaningful difference. The other secondary result, the clinician's global rating (CIBIC+), did not differ significantly from placebo at any dose. Serious adverse events, by the entry's table: 2 mg 5 of 123, 5 mg 4 of 122, 10 mg 4 of 122, 25 mg 4 of 123, placebo 5 of 120; no deaths."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "BI 425809",
+    "glycine transporter-1 inhibitor"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "BI 425809"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02788513",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36709275/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000052187",
+  "url": "https://deepfind.com/r/DF000000052187",
+  "content_hash": "sha256:86a10fc3590e7df1f1814b5b36c82bf9ac4abd3ce240b825613bd8aa18c3af91"
+}

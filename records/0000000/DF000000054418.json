@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, double-blind, parallel groups: ceperognastat 0.75 mg, ceperognastat 3 mg or placebo, by mouth once daily for up to 124 weeks. The analysis was adjusted for use of cholinesterase inhibitors or memantine at the start. The published paper gives the success criterion as a 60% or greater probability of at least 25% slower progression than placebo.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only at 0.75 mg and 3 mg once daily. The primary result does not cover people with high tau levels, people without symptoms, or moderate or severe dementia. In the 3 mg group 70 of 109 people completed the double-blind period, against 86 of 110 with 0.75 mg and 89 of 108 with placebo."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "A Study of LY3372689 to Assess the Safety, Tolerability, and Efficacy in Participants With Alzheimer's Disease",
+      "officialTitle": "Assessment of Safety, Tolerability, and Efficacy of LY3372689 in Early Symptomatic Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 327,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2026-06-12",
+      "briefSummary": "The purpose of this study is to assess the safety, tolerability and effect of study drug LY3372689 in participants with early symptomatic Alzheimer's Disease"
+    },
+    "url": "https://clinicaltrials.gov/study/NCT05063539",
+    "record_id": "NCT05063539",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 42441396",
+    "evidence_quote": "Change From Baseline to End Time Point in Integrated Alzheimer's Disease Rating Scale (iADRS) (Intermediate (Low-medium) Tau Population)"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2025-05-22"
+  },
+  "summary": "In a phase 2 trial, ceperognastat 0.75 or 3 mg daily was tested against placebo on cognition and function (iADRS) at week 100 in early symptomatic Alzheimer's disease with low to medium brain tau; neither dose showed a benefit and 3 mg was worse (registry entry and published paper).",
+  "claim": "Ceperognastat (LY3372689) 0.75 mg or 3 mg once daily slows decline in cognition and daily function (iADRS at week 100) more than placebo in people with early symptomatic Alzheimer's disease and low to medium tau levels on a brain scan.",
+  "tested_on": {
+    "description": "People aged 60 to 85 with early symptomatic Alzheimer's disease: a gradual change in memory for at least 6 months, an MMSE score of 22 to 30, a CDR global score of 0.5 to 1.0 and a flortaucipir (tau) PET scan that met the study's criteria. The primary result covers only those with low to medium tau levels, not those with high levels.",
+    "sample_size": 327,
+    "sample_unit": "participants who started, all arms"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline in iADRS at week 100 in people with low to medium tau (posterior mean difference from placebo, Bayesian model; scale 0 to 144; higher is better): 0.75 mg (n=86) 1.68 (95% credible interval -0.375 to 3.771) and 3 mg (n=85) -3.20 (95% credible interval -5.354 to -1.042), against placebo (n=84). The interval for 0.75 mg includes no difference; the one for 3 mg lies wholly on the side of a worse score than placebo. The published paper gives the changes from baseline as -8.39 with 0.75 mg, -13.27 with 3 mg and -10.07 with placebo. A secondary result, change in CDR-SB at week 76 in the same people (least-squares mean; 0 to 18; higher is worse), was 0.91 with 0.75 mg (p=0.665) and 2.14 with 3 mg (p=0.001) against 1.05 with placebo. The published paper reports less whole brain volume loss with both doses than with placebo and a smaller rise in tau in one brain region with 3 mg (P = .04), but no benefit on the secondary clinical outcomes. It also reports serious adverse events in 13 people (12.0%) with 0.75 mg, 29 (26.4%) with 3 mg and 17 (15.7%) with placebo.",
+    "effect": {
+      "measure": "Posterior Mean Difference, 3 mg minus Placebo: Change From Baseline to End Time Point in Integrated Alzheimer's Disease Rating Scale (iADRS) (Intermediate (Low-medium) Tau Population)",
+      "value": -3.2,
+      "interval_low": -5.354,
+      "interval_high": -1.042,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "opposite_result",
+  "tags": [
+    "Alzheimer's disease",
+    "ceperognastat",
+    "OGA inhibitor"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "ceperognastat"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05063539",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42441396/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000054418",
+  "url": "https://deepfind.com/r/DF000000054418",
+  "content_hash": "sha256:6011355d7eb5e155d991216836d558515dd4ed57f7f7b78ed85debb54a2d5bc9"
+}

@@ -1,0 +1,105 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This compares two ways of setting the dose and does not show whether donepezil or memantine themselves work. Too few people took memantine to judge it. Blood levels were mostly measured only once, and for 42% of the intervention arm the level gave no reason to change the dose. More people dropped out of standard care (16 of 65) than of the intervention arm (9 of 67), and standard care ended with 49 people where 55 were planned; that plan was made for the target range, not for cognition. By chance 31% of the intervention arm and 57% of standard care were women (p = 0.005); adjusting for this afterwards gave the same results. It does not cover repeated monitoring, longer follow-up, or people already on long-term treatment."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Monitoring Anti-Dementia Drugs by Serum Levels",
+      "phases": [
+        "PHASE4"
+      ],
+      "enrollmentInfo": {
+        "count": 132,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-02-10",
+      "officialTitle": "Monitoring Anti-Dementia Drugs by Serum Levels: Importance of Serum Levels, Drug-monitoring, Side-effects, Clinical Efficacy and Compliance (Translation of Official Danish Title)",
+      "briefSummary": "The main objective of the MONANTI study is twofold:\n\nFirstly, to determine the serum concentration (SC) the anti-dementia drugs donepezil and memantine in a broadly defined clinical population of patients suffering from dementia treated with the two drugs in question. Secondly, to determine whether adjustment of treatment of anti-dementia medication based on measurements of the SC will benefit patients in terms of cognitive performance, activities of daily living (ADL), frequency and severity of side effects.\n\nThe reason for conduction of this study is that the relationship between serum-level of anti-dementia drugs, clinical efficacy, compliance and side effects has only been scarcely investigated.\n\nBoth a previously published study and a preliminary (pilot)study conducted imply that roughly 50 % of patients on donepezil have SC outside the recommended therapeutic reference range (TRR).\n\nThus, MONANTI will investigate if this is indeed the case in a broadly comprised population of patients with dementia treated with donepezil or memantine. In addition, MONANTI will link SC to co-morbidity, level of compliance, medication interactions. It is hypothesized that the efficacy of anti-dementia drugs can be significantly improved by adjustment of treatment according to SC. Also, it is hypothesized that the burden of side effects can be reduced in patients in whom too high SC are detected, if dose reduction or change of treatment drug is done.\n\nMONANTI is a randomized study, in which the assessor is blinded to avoid related biases to the extent possible.\n\nTo meet the enrollment criteria eligible participants must:\n\nA) be newly diagnosed with either Alzheimer's disease dementia, dementia with Lewy-bodies or Parkinson's disease with dementia and B) be scheduled for treatment with either donepezil or memantine. C) not meet a list of (exclusion) criteria, which have been set up in order to avoid blur and biases of the results.\n\nD) be able to give written informed consent to participation in presence of a close relative.\n\nAfter enrollment the participants will be randomly assigned to one of two study groups. In the first of these, the control group, the participants receive standard treatment and follow-up at the outpatient clinic. In addition, all participants in the control group who complete the trial will have a blood sample collected at the final visit to measure the SC of the anti-dementia drug along with a genetic test for a few key genes thought to be relevant for the study (two liver enzymes (cyp2D6, cyp3A4/5, APOE-genotype, butyrylcholine-esterase K-variant).\n\nIn the other group, the intervention group, the participators will be closely monitored for side effects after prescription of anti-dementia drugs. All participants in the intervention group will be offered a measurement of the SC in case they experience drug side effects within 2 months of treatment initiation. All participants in the intervention group will have a measurement of the SC done at the 6 months visit. The measured SC will be compared to the TRR of the drug in question. This information, along with details from the clinical assessment at the 6 month visit will be used to guide the decision of whether or not to adjust treatment. All decisions on treatment adjustment during the trial are done by the PI according to details in the protocol.\n\nAll participants in the intervention group are evaluated again at a 12 month visit, identical to that of the control groups.\n\nTo assess the possible effects of SC guided treatment adjustment six clinical tests/rating scales will be used (MMSE, ACE, NPI-Q, DAD, CGI, GDS). The tests/rating scales will be administered both at the enrollement visit and one year later at the final 12 month follow-up visit.\n\nTo measure the effect of donepezil on brain cholinergic function approx. 30 participants will be recruited for electroencephalography (EEG). These participants will have an EEG done at enrollment and after 12 months.\n\nIn addition to the above mentioned quantitative study a qualitative study with relatives of enrolled participants is planned.\n\nAll the needed approvals have been obtained according to Danish law (approval by the Danish Data Protection Agency, Scientific Ethics Committee for Region Sjaelland, The Danish Medical Agencies)."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT04117178",
+    "record_id": "NCT04117178",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 40034344",
+    "evidence_quote": "Change of Mini Mental State Examination (MMSE) Test Result"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2023-02-16"
+  },
+  "summary": "In a phase 4 trial, donepezil or memantine doses guided by blood levels did not differ significantly from usual dosing on cognition (ACE, MMSE) at 12 months in new Alzheimer's or Lewy body dementia, nor did more people reach the target level (132 enrolled, registry entry and published paper).",
+  "claim": "Adjusting the dose of donepezil or memantine by measured blood levels (therapeutic drug monitoring) improves cognition (Addenbrooke's Cognitive Examination and MMSE at 12 months) more than standard dose adjustment by clinical judgement in people newly diagnosed with Alzheimer's disease dementia or dementia with Lewy bodies.",
+  "tested_on": {
+    "description": "People newly diagnosed with dementia and about to start donepezil or memantine at one outpatient memory clinic in Denmark: 125 with Alzheimer's disease and 7 with dementia with Lewy bodies. People with Parkinson's disease dementia could join, but none did.",
+    "sample_size": 132,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 4, randomised, single-blind (the person who assessed the outcomes; participants and the treating doctor knew the group), parallel groups. All participants started donepezil (planned dose 10 mg a day) or memantine (20 mg a day); almost all started on donepezil. Intervention arm: blood level measured at the 6-month visit, or earlier if side effects were suspected, and the dose adjusted by it, up to donepezil 20 mg or memantine 30 mg a day. Standard care arm: dose adjusted by clinical judgement alone. Follow-up 12 months.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. Posted primary results at 12 months. Mean change in Addenbrooke's Cognitive Examination (0 to 100; higher is better): blood-level guidance -4.02 (n=58), standard care -3.76 (n=49). Mean change in MMSE (0 to 30; higher is better): -0.90 and -0.27. People with a blood level inside the target range: 23 of 58 and 23 of 49; outside it: 35 and 26. So the guidance did not bring more people into the target range, its own first aim. The entry posts no tests; the published paper reports no statistically significant difference on any of these (p values 0.86, 0.34 and 0.42). A fourth primary outcome, how regularly the drug was taken, was completely regular in 55 and 48 people, regular in 1 and 1, less regular in 2 and 0 and irregular in 0 and 0, and the paper gives no test for it. Of the secondary outcomes in the paper, only depression score differed (GDS, 0 to 15; higher is worse): 0.79 with blood-level guidance and -0.57 with standard care (p < 0.01, not adjusted for multiple comparisons). Side effects of the drugs were reported by 22 of 67 and 19 of 65 people (p = 0.71); 3 and 11 people left the study because of side effects they could not tolerate (p = 0.02). Serious adverse events: 7 of 67 with blood-level guidance and 6 of 65 with standard care; 2 people died in each arm.",
+    "p_value": 0.86
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "donepezil",
+    "memantine",
+    "therapeutic drug monitoring"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "therapeutic drug monitoring"
+    },
+    {
+      "type": "drug",
+      "name": "donepezil"
+    },
+    {
+      "type": "drug",
+      "name": "memantine"
+    },
+    {
+      "type": "condition",
+      "name": "Lewy Body Disease"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04117178",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40034344/"
+  },
+  "id": "DF000000056940",
+  "url": "https://deepfind.com/r/DF000000056940",
+  "content_hash": "sha256:1286909e68709eef882b4dff4c66a7848c77367b3a47c059745f7151d0f19d15"
+}

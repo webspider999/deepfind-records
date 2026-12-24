@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A 12-week trial at one dose; it says nothing about longer treatment, other doses, or people with an MMSE score below 10 or above 19. The primary result leaned towards memantine and the caregiver-rated outcome was significant, so a small effect on communication is not ruled out."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Effect of Memantine on Functional Communication in Patients With Alzheimer's Disease",
+      "phases": [
+        "PHASE4"
+      ],
+      "enrollmentInfo": {
+        "count": 265,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2009-12-24",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled Evaluation of the Efficacy of Memantine on Functional Communication in Patients With Alzheimer's Disease (AD)",
+      "briefSummary": "The objective of this study is to evaluate the effect of memantine versus placebo on functional communication in patients with Alzheimer's Disease"
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00469456",
+    "record_id": "NCT00469456",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 21955815",
+    "evidence_quote": "Change From Baseline in Functional Linguistic Communication Inventory (FLCI) at Week 12"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2008-11"
+  },
+  "summary": "In a phase 4 trial in Alzheimer's (MMSE 10 to 19), memantine 10 mg twice daily was not significantly better than placebo on the primary outcome, functional communication (FLCI) at 12 weeks; the one secondary outcome, rated by caregivers, favoured memantine (registry entry and published paper).",
+  "claim": "Memantine 10 mg twice daily improves functional communication (Functional Linguistic Communication Inventory at week 12) more than placebo in people with Alzheimer's disease and an MMSE score of 10 to 19.",
+  "tested_on": {
+    "description": "265 outpatients enrolled, aged 50 or older with probable Alzheimer's disease and an MMSE score of 10 to 19, native English speakers, who had not taken commercial memantine before. Centres were in Australia, New Zealand and South Africa."
+  },
+  "method": {
+    "description": "Phase 4, randomised, triple-blind, parallel groups: memantine 10 mg by mouth twice daily or placebo twice daily for 12 weeks, after up to 2 weeks in which everyone took placebo. The entry does not say whether other Alzheimer's medicines were allowed.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline in the Functional Linguistic Communication Inventory at week 12 (least-squares mean; 0 to 87; higher is better): memantine 0.7 (n=133), placebo -0.6 (n=124); difference 1.3 (95% confidence interval -0.1 to 2.8), p=0.070. The one secondary outcome favoured memantine: change in two combined parts of the ASHA FACS communication scale (0 to 196; higher is better), which the published paper says was answered by caregivers, was 0.5 with memantine and -5.3 with placebo (p=0.022). On the strength of that caregiver-rated outcome, the paper's authors conclude that memantine improved functional communication in moderate disease. Serious adverse events: 4 of 135 on memantine, 13 of 129 on placebo.",
+    "p_value": 0.07
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "memantine",
+    "communication"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Memantine"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00469456",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/21955815/"
+  },
+  "id": "DF000000055097",
+  "url": "https://deepfind.com/r/DF000000055097",
+  "content_hash": "sha256:4bffdd1a0f4ef50bce81939b61da38ac32a21acb4cf21540a1bb605dc0b58862"
+}

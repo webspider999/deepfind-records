@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: bryostatin 20 micrograms, bryostatin 40 micrograms or placebo by intravenous infusion over 45 minutes, 7 doses over 12 weeks. The first two weekly doses were 24 or 48 micrograms, followed by 20 or 40 micrograms every other week. Of 147 people randomised, 141 were dosed.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One 12-week course was tested, so this does not cover other doses, longer or repeated courses, or milder Alzheimer's disease. Many people stopped early: 38 of 46 completed on 20 micrograms, 29 of 47 on 40 micrograms and 39 of 48 on placebo. Many took memantine, and the published paper reports a preset exploratory analysis in which bryostatin did better without it, so the overall result does not settle its effect in people who are not taking memantine."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "A Study Assessing Bryostatin in the Treatment of Moderately Severe to Severe Alzheimer's Disease",
+      "officialTitle": "A Randomized, Double-Blind,Placebo-Controlled, Phase 2 Study Assessing the Safety, Tolerability and Efficacy of Bryostatin in the Treatment of Moderately Severe to Severe Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 147,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2018-07-06",
+      "briefSummary": "This is a randomized double-blind placebo-controlled study comparing different doses of bryostatin for the treatment of moderately severe to severe Alzheimer's disease. The study is 15 weeks in duration, including a safety and efficacy evaluation 30 days after the last dose of study drug."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02431468",
+    "record_id": "NCT02431468",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Abstract or full text of PMID 30530975; numbers from the registry entry's posted results",
+    "evidence_quote": "Primary improvement of Severe Impairment Battery (SIB) scores at 13 weeks was not significant (p = 0.134) in the FAS, although in the CAS, the SIB comparison favored 20 μg bryostatin compared to placebo patients (p < 0.07)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2017-02"
+  },
+  "summary": "In a phase 2 trial, bryostatin 20 or 40 micrograms by infusion did not differ significantly from placebo on cognition (SIB score) at week 13 in moderately severe to severe Alzheimer's disease (full analysis set); completers on 20 micrograms leaned in its favour (registry entry and published paper).",
+  "claim": "Bryostatin 20 or 40 micrograms, given as 7 intravenous infusions over 12 weeks, improves cognition (Severe Impairment Battery at week 13) more than placebo in people with moderately severe to severe Alzheimer's disease, with or without memantine.",
+  "tested_on": {
+    "description": "People aged 55 to 85 with probable Alzheimer's disease, an MMSE-2 score of 4 to 15 and a cognitive deficit for at least 2 years. Cholinesterase inhibitors and memantine were allowed at a dose stable for at least 3 months.",
+    "sample_size": 141,
+    "sample_unit": "participants who started, all arms"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary efficacy result, change in the Severe Impairment Battery (SIB) score at week 13 (mean change from baseline; scale 0 to 100; higher is better), full analysis set: 20 micrograms 1.6 (n=38), 40 micrograms 0.8 (n=33), placebo -0.4 (n=42). Completers only: 1.6 (n=38), 0.8 (n=33) and -0.7 (n=42). The published paper, which used a one-sided test with alpha of 0.10, reports that the primary improvement was not significant in the full analysis set (p = 0.134), but that among completers the comparison favoured 20 micrograms over placebo (p < 0.07); completers were the second of two analysis groups set in advance, so the threshold was met for 20 micrograms in one of the two, and the authors say they do not take reaching it as statistical significance. It reports no efficacy at 40 micrograms. The entry's own p-value field appears to repeat the planned threshold and is not used here. At the follow-up 30 days after treatment, posted under the same outcome, the changes in the full analysis set were 2.3 (n=27), 0.6 (n=22) and -2.7 (n=29), and among completers 2.3 (n=27), 0.9 (n=20) and -2.7 (n=29), in the same order; the paper reports that this follow-up favoured 20 micrograms over placebo (one-sided, p = 0.050 in the full set and p = 0.029 in completers). The other primary outcome was safety: adverse events that began during treatment occurred in 30 of 46, 39 of 47 and 28 of 48 people, and serious ones in 1, 6 and 3, on 20 micrograms, 40 micrograms and placebo in that order; one person, on 40 micrograms, died; other safety counts are in the entry."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "bryostatin 1"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "bryostatin 1"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02431468",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30530975/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000051314",
+  "url": "https://deepfind.com/r/DF000000051314",
+  "content_hash": "sha256:b01548a5c5370e6028bde4fa91a85aaffe84fe409f404b69aac2fabb35921fda"
+}

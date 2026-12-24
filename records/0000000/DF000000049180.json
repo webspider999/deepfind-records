@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 3, randomised, triple-blind, parallel groups: modafinil 100 mg in the morning for the first week, then 200 mg in the morning for the remaining seven weeks, or placebo on the same schedule. Everybody stayed on a cholinesterase inhibitor."
+  },
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A very small trial, with 11 people per group in the entry (22 in all); the published paper says 23 were randomised. The published paper says that larger trials are needed to confirm the lack of an effect. It does not cover other doses, more than 8 weeks of treatment, modafinil without a cholinesterase inhibitor, or severe Alzheimer's disease."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Treatment of Apathy in Alzheimer's Disease With Modafinil",
+      "officialTitle": "Treatment of Apathy in Alzheimer's Disease With Modafinil",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 22,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2011-03-04",
+      "briefSummary": "This study examined the effects of modafinil on apathetic symptomatology, performance of activities of daily living (ADLs) and caregiver burden in individuals with Alzheimer's disease (AD)."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01172145",
+    "record_id": "NCT01172145",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "PMID 22687392, for the result of the comparison; registry entry, posted results, for the group values"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2007-09"
+  },
+  "summary": "In a very small phase 3 trial, modafinil 200 mg daily added to a cholinesterase inhibitor was tested against placebo on apathy at 8 weeks in mild to moderate Alzheimer's disease with high apathy; there was no statistically significant difference (22 enrolled, registry entry and published paper).",
+  "claim": "Modafinil, raised to 200 mg each morning and added to a cholinesterase inhibitor, reduces apathy (Frontal Systems Behavior Scale at 8 weeks) more than adding placebo in people with mild to moderate Alzheimer's disease and high levels of apathy.",
+  "tested_on": {
+    "description": "People aged 65 to 95 with mild to moderate probable Alzheimer's disease and clinically elevated apathy on the Frontal Systems Behavior Scale, on a stable dose of a cholinesterase inhibitor for at least 30 days. People with major depression could not join.",
+    "sample_size": 22,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, apathy on the Frontal Systems Behavior Scale (mean T-score, not a change; higher is worse; 65 or more marks a clinically significant problem): at baseline modafinil 95.64 (n=11), placebo 88.91 (n=11); after 8 weeks modafinil 89.09 (n=11), placebo 82.09 (n=11). The entry posts no test of the 8-week scores. The published paper reports that apathy fell in both groups and that modafinil gave no statistically significant extra reduction (P = .932)."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "modafinil",
+    "apathy"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "modafinil"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01172145",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/22687392/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000049180",
+  "url": "https://deepfind.com/r/DF000000049180",
+  "content_hash": "sha256:e2faed880458e43ea9e7eabe5faee5732b595ec95db7b3cd9cf4111cd4221a79"
+}

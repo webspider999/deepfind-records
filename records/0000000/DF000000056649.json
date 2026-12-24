@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested as a single session only, with memory measured on the same day; this says nothing about repeated or longer stimulation, other settings, daily function or the course of the disease. The order was uneven for a memory test given twice: 41 people began with sham and 18 with stimulation. The entry planned for 60 people to detect an effect size of 0.604, so a smaller effect could have been missed. The difference leaned towards stimulation but was not significant, so this small trial does not settle the question."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Treatment of Mild Cognitive Impairment With Transcutaneous Vagal Nerve Stimulation",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 59,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-10-24",
+      "officialTitle": "Treatment of Mild Cognitive Impairment With Transcutaneous Vagal Nerve Stimulation",
+      "briefSummary": "Patients with amnestic mild cognitive impairment (MCI) often have compromised quality of life (QOL). Cognitive impairment is a major contributor to decrements in QOL and progression of MCI often leads to loss of independence and withdrawal from social participation. MCI, in many patients, is an early expression of neurodegenerative disease. Patients with MCI frequently convert to Alzheimer's disease (AD) (12-16 percent by some estimates per year). Treatments for MCI are of limited scope and availability and of limited effectiveness. Thus, there is great need for treatments that can improve cognition and extend QOL in patients with MCI. The investigators propose to investigate the effect of a non-invasive and safe intervention that should have direct influence on brain systems underlying AD, transcutaneous vagal nerve stimulation (tVNS)."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03359902",
+    "record_id": "NCT03359902",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Rey Auditory Verbal Learning Test (Total Delayed Recall)"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2022-05-31"
+  },
+  "summary": "In a small sham-controlled crossover trial, one session of transcutaneous vagal nerve stimulation at the ear gave no statistically significant gain in delayed word recall (Rey Auditory Verbal Learning Test) over sham in people with mild cognitive impairment (59 enrolled, registry entry).",
+  "claim": "One session of transcutaneous vagal nerve stimulation at the outer ear (20 Hz, 100 microsecond pulses) improves delayed word recall (Rey Auditory Verbal Learning Test) more than sham stimulation of the earlobe in people with mild cognitive impairment.",
+  "tested_on": {
+    "description": "59 people aged 60 to 89 with amnestic mild cognitive impairment or mild Alzheimer's disease who were still independent in daily life. The entry also allowed healthy older adults as a control group and posts no separate result for them. Its baseline section says that a Clinical Dementia Rating sum of boxes of at least one half was needed for the diagnosis of mild cognitive impairment and to take part, but the mean it gives for the 18 people who began with stimulation is just under one half, so some of them scored lower.",
+    "sample_size": 59,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "No phase given, randomised, double-blind, crossover: one session of transcutaneous vagal nerve stimulation through electrodes on the outer ear (20 Hz, 100 microsecond pulse width) and one session of sham stimulation through electrodes on the earlobe, in random order, at least 72 hours apart. Delayed recall was tested 30 minutes after five learning trials of a 15-word list.",
+    "design": "randomised crossover trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean number of words recalled after 30 minutes on the Rey Auditory Verbal Learning Test (0 to 15; more words is better): stimulation 7.83 (n=58), sham 6.43 (n=58). The same people had both sessions. The difference of 1.4 words, in favour of stimulation, was not statistically significant (p=0.11, mixed model allowing for order and carryover). The entry reports no deaths and no serious adverse events with either.",
+    "p_value": 0.11
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "registry",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "transcutaneous vagal nerve stimulation"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Transcutaneous vagal nerve stimulation"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03359902"
+  },
+  "id": "DF000000056649",
+  "url": "https://deepfind.com/r/DF000000056649",
+  "content_hash": "sha256:480a78262ed5c871a98abba8f6e4a4b336b190b0ef6f5ff1c6a7d1fd0f8a39ea"
+}

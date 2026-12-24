@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2/3 in the entry (the published paper calls it phase 2b), randomised, quadruple-blind, parallel groups: one AGB101 220 mg tablet or a matching placebo tablet by mouth once daily for 78 weeks. Cholinesterase inhibitors and memantine were allowed at a stable dose.",
+    "preregistered": true
+  },
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The published paper says the trial was first planned to be adequately powered with 830 people, 415 per group being the minimum needed to detect a 30% relative reduction, and was then cut to 160 because of limited funds and the need for early efficacy data to plan a larger trial. It says its conclusions are limited by the small sample and can only guide future research. The confidence interval is wide: it leaves room for a sizeable benefit or a sizeable harm. Week 78 scores were missing for 25 of 81 people on AGB101 and 15 of 83 on placebo. It does not cover other doses, longer treatment, or people with dementia."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Study of AGB101 in Mild Cognitive Impairment Due to Alzheimer's Disease",
+      "officialTitle": "A Multicenter, Randomized, Double-blind, Placebo-controlled Study Evaluating the Efficacy and Safety of AGB101on Slowing Progression of Mild Cognitive Impairment Due to Alzheimer's Disease",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 164,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2024-05-17",
+      "briefSummary": "The primary objective of the study is to evaluate the efficacy of AGB101 on slowing cognitive and functional impairment as measured by changes in the Clinical Dementia Rating-Sum of Boxes (CDR-SB) score as compared with placebo in participants with mild cognitive impairment due to Alzheimer's Disease (MCI due to AD) also known as prodromal AD. Participants will be randomized to receive placebo or AGB101 (220 mg), once daily for 78 weeks. Secondary objectives are to assess the effect of AGB101 compared with placebo on clinical progression as measured by Mini-Mental State Examination (MMSE) and Functional Activities Questionnaire (FAQ)."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03486938",
+    "record_id": "NCT03486938",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "PMID 38356475, for the result of the comparison; registry entry, posted results, for the group values"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2022-11-02"
+  },
+  "summary": "In a phase 2/3 trial, AGB101 (low-dose levetiracetam) 220 mg daily was tested against placebo on cognition and function (CDR-SB) at week 78 in mild cognitive impairment due to Alzheimer's; no significant difference, but 164 people were too few to settle it (registry entry and published paper).",
+  "claim": "AGB101 (extended-release levetiracetam) 220 mg once daily slows cognitive and functional decline (CDR-SB at week 78) more than placebo in people with mild cognitive impairment due to Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 55 to 85 with mild cognitive impairment due to Alzheimer's disease, not dementia: a Clinical Dementia Rating of 0.5, a memory complaint, an MMSE score of 24 to 30 and a positive amyloid PET scan. People with a seizure disorder or who used anticonvulsants could not join.",
+    "sample_size": 164,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline to week 78 in the Clinical Dementia Rating Scale Sum of Boxes (mean; possible change -18 to 18; a positive change is worse): AGB101 0.9 (n=81), placebo 1.1 (n=83); the entry posts no statistical test. The published paper, which adjusts for missing scores, reports a mean change of 1.12 with AGB101 and 1.22 with placebo; the difference was -0.10 (95% confidence interval -0.85 to 0.58), which was not statistically significant. It also reports a planned analysis by ApoE-4 status, not adjusted for missing scores, in which both intervals include no difference: -0.45 (-1.43 to 0.53) in noncarriers and -0.10 (-0.92 to 0.72) in carriers. The entry records serious adverse events in 13 of 78 people on AGB101 and 10 of 83 on placebo; two people on AGB101 and none on placebo died."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "AGB101",
+    "levetiracetam",
+    "mild cognitive impairment"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "levetiracetam"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03486938",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38356475/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000053060",
+  "url": "https://deepfind.com/r/DF000000053060",
+  "content_hash": "sha256:1e899ad51d26486c36eeb9ab286fd89c69b241a64d400465d53cb2f06f8b9878"
+}

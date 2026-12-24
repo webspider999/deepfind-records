@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 14 and 16 people were analysed, so a modest difference could have been missed, and the fewer days of exercise in the sensor group may have affected the result. The trial measured physical function only; it says nothing about cognition, daily living or mood. Both groups exercised, so it does not show whether exercise helps compared with no exercise. It does not cover longer programmes, supervised exercise or moderate and severe dementia. The entry posts no confidence intervals for the differences."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "FitMi AD Home Therapy for Individuals With MCI or Mild Dementia Due to Alzheimer's Disease",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 31,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-07-20",
+      "officialTitle": "FitMi AD: a Safe and Motivating Computer-guided Exercise System for Individuals With MCI or Mild Dementia Due to Alzheimer's Disease",
+      "briefSummary": "This study will investigate the efficacy of a newly developed exercise device (FitMi AD) for individuals with mild cognitive impairment (MCI) or mild dementia due to Alzheimer's disease. FitMi AD uses embedded sensors that can track and record the patient's direction and degree of movement while performing exercises described on a computer."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT05504811",
+    "record_id": "NCT05504811",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Change in Functional Reach Test"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2025-03-12"
+  },
+  "summary": "In a very small randomised trial, 3 months of sensor-guided home exercise (FitMi AD) was not significantly better than exercise from a booklet on reach, mobility or chair stands in mild cognitive impairment or mild Alzheimer's dementia; too few people to settle it (31 enrolled, registry entry).",
+  "claim": "Home exercise guided by FitMi AD motion sensors and a tablet, at least 30 minutes a day for 3 months, improves physical function (functional reach, Timed Up and Go, 30-second chair stand) more, compared with conventional exercise from a booklet, in people with mild cognitive impairment or mild dementia due to Alzheimer's disease.",
+  "tested_on": {
+    "description": "31 people aged 50 or older with mild cognitive impairment (Clinical Dementia Rating 0.5) or mild dementia (rating 1) due to Alzheimer's disease, who did not use a wheelchair as their main way of moving about and had a relative or friend able to answer questions. The entry does not say how many had each stage. Two sites in the entry's participant flow.",
+    "sample_size": 31,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Randomised, single-blind (outcome assessors), parallel groups: exercises done by moving FitMi pucks with motion sensors, described and monitored on a tablet computer, or conventional exercises from a printed booklet. Both groups were asked to exercise at least 30 minutes a day for 3 months. Physical function was tested before and right after treatment.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. Posted primary results, mean change from before treatment to about 3 months. Functional reach (centimetres reached while standing): FitMi AD -0.21 (n=14), booklet -0.16 (n=16); p=0.96. Timed Up and Go (seconds to stand up and walk a short distance): FitMi AD -0.50 (n=14), booklet -1.05 (n=16); p=0.63. 30-second chair stand (number of stands): FitMi AD -0.07 (n=14), booklet -0.19 (n=16); p=0.59. A longer reach, a shorter time and more stands are better. Mean days of exercise over the 3 months: FitMi AD 43.31 (n=15), booklet 60.87 (n=16), with no test posted: people with the sensor system, which was meant to motivate them, exercised on fewer days. Pain, physical activity, depression and sleep were also registered as outcomes, but the entry posts no data for them. No deaths or serious adverse events were recorded (0 of 15 with FitMi AD, 0 of 16 with the booklet)."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "registry",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "FitMi AD",
+    "home exercise",
+    "motion sensors",
+    "non-drug"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "FitMi AD computer-guided home exercise"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05504811"
+  },
+  "id": "DF000000057134",
+  "url": "https://deepfind.com/r/DF000000057134",
+  "content_hash": "sha256:3135e172403b8a2c58a271daf73c2c0a0dbdecfe48325acea035ac5246398abc"
+}

@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The trial's own result showed no significant advantage on either main outcome; it is marked as unclear evidence because the trial was stopped after another simufilam trial had failed. It was cut short: the published paper says about 45% of week 76 data were missing and had to be modelled, and it treats that time point as exploratory. In a scan sub-study 21% of people had no amyloid at the start, and the paper says some may not have had Alzheimer's disease. It does not cover other doses, treatment before dementia or treatment longer than 76 weeks."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "briefTitle": "Simufilam 50 mg or 100 mg for Mild-to-Moderate Alzheimer's Disease",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 1125,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-09-22",
+      "officialTitle": "A Phase 3, Randomized, Double-blind, Placebo-controlled, Parallel-group, 76-week Study Evaluating the Safety and Efficacy of Two Doses of Simufilam in Subjects With Mild-to-Moderate Alzheimer's Disease",
+      "whyStopped": "Sponsor decision",
+      "briefSummary": "A 76-week safety and efficacy study of simufilam (PTI-125) given twice daily to participants with mild-to-moderate Alzheimer's disease (AD) for 76 weeks. Approximately 1083 participants will be randomized (1:1:1) to receive either placebo, 50 mg tablets of simufilam, or 100 mg tablets of simufilam, twice daily, for 76 weeks. Clinic visits will occur 4 weeks after the baseline visit, and then every 12 weeks until the end of the study. The safety of simufilam, and its efficacy in enhancing cognition and slowing cognitive and functional decline will be evaluated."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT05026177",
+    "record_id": "NCT05026177",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 41500915",
+    "evidence_quote": "Change From Baseline in the 12-item Alzheimer's Disease Assessment Scale - Cognitive Subscale (ADAS-Cog12)"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2024-12-30"
+  },
+  "summary": "In a phase 3 trial, simufilam 50 or 100 mg twice daily was not significantly better than placebo on cognition (ADAS-Cog12) or daily living at week 76 in mild to moderate Alzheimer's; stopped early after another simufilam trial failed (1,125 enrolled, registry entry and published paper).",
+  "claim": "Simufilam 50 mg or 100 mg twice daily slows decline in cognition (ADAS-Cog12) and daily living (ADCS-ADL) more than placebo over 76 weeks in people with mild to moderate Alzheimer's disease (REFOCUS-ALZ).",
+  "tested_on": {
+    "description": "1,125 people aged 50 to 87 with mild to moderate Alzheimer's disease (MMSE 16 to 27) and evidence of Alzheimer's pathology, mostly from a blood test (plasma p-tau181). Stable background Alzheimer's drugs were allowed. The primary analysis covers those with p-tau181 of at least 44 pg/mL or other evidence of amyloid.",
+    "sample_size": 1125,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3, randomised, quadruple-blind, parallel groups: simufilam 50 mg, simufilam 100 mg or matching placebo tablets twice daily for 76 weeks, with background Alzheimer's drugs continued at a stable dose where people took them.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. The entry's reason is \"Sponsor decision\"; the published paper says the trial was ended when negative results of another simufilam trial, RETHINK-ALZ, were disclosed, with 22% of participants still active and 53% having completed week 76. Posted co-primary results, least-squares mean change from baseline to week 76. ADAS-Cog12 (0 to 80; higher is worse): 50 mg 5.71 (n=167), 100 mg 5.65 (n=181), placebo 5.26 (n=188); difference from placebo 0.45 (95% CI -0.96 to 1.86; p=0.5335) for 50 mg and 0.38 (95% CI -0.99 to 1.76; p=0.5836) for 100 mg. ADCS-ADL (0 to 78; lower is worse): 50 mg -7.20 (n=169), 100 mg -6.87 (n=179), placebo -5.63 (n=187); difference -1.57 (95% CI -3.30 to 0.17; p=0.0763) for 50 mg and -1.24 (95% CI -2.93 to 0.46; p=0.1530) for 100 mg. No statistically significant difference on either outcome; all four differences lean towards placebo. The published paper reports no significant difference on the secondary outcomes either. In a predefined subgroup with mild disease it reports slower cognitive decline on 100 mg than on placebo from week 28 through week 64 (p=0.019, nominal), gone at week 76 and not seen in RETHINK-ALZ; 50 mg differed nominally only at week 4. Serious adverse events: 50 mg 61 of 376, 100 mg 43 of 374, placebo 45 of 373. Deaths: 6 of 376 on 50 mg, 2 of 374 on 100 mg, 3 of 373 on placebo. Left the study because of an adverse event: 33 of 376 on 50 mg, 33 of 374 on 100 mg, 17 of 375 on placebo.",
+    "p_value": 0.5836
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Another Study",
+    "Business or Administrative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "simufilam"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "simufilam"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05026177",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41500915/"
+  },
+  "id": "DF000000057037",
+  "url": "https://deepfind.com/r/DF000000057037",
+  "content_hash": "sha256:952abed378e0ebbb0e16bea11efd203677452a191543e74c8a690bd8d642e33c"
+}

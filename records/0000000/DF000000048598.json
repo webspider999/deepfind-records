@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind according to the entry (the paper says patients and raters were blinded), two groups: 18 plasma exchanges with 5% human albumin as the replacement fluid (two a week for three weeks, one a week for six weeks, then one every two weeks for three months) or simulated exchanges on the same schedule, then 6 months of follow-up. Everyone was already on a stable cholinesterase inhibitor. The entry labels the design single group, but people were randomised 1:1 to the two groups."
+  },
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The primary outcome was a spinal fluid marker, so the primary result does not show whether plasma exchange changes symptoms. It was a small trial: 42 people were randomised, and 18 with plasma exchange and 19 with sham were analysed. It does not cover other albumin doses or schedules, albumin combined with immunoglobulin, people not on a cholinesterase inhibitor, or other stages of the disease. On the primary outcome the figures leaned towards plasma exchange, but not significantly, and the trial was too small to settle the question."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Efficacy and Safety of Plasma Exchange With 5% Albumin in Beta-amyloid Peptide Clearance in Cerebral Spinal Fluid",
+      "officialTitle": "Phase II Study to Evaluate the Efficacy and Safety of Plasma Exchange With 5% Albumin in Beta-amyloid Peptide Clearance in Cerebral Spinal Fluid, and Its Effects in Patients With Mild-moderate Alzheimer's Disease.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 42,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2016-06-14",
+      "briefSummary": "The purpose of this study was to evaluate the efficacy and safety of plasma exchange with 5% albumin in beta-amyloid peptide clearance in cerebrospinal fluid, and its effects in patients with mild-moderate Alzheimer's disease."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00742417",
+    "record_id": "NCT00742417",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "PMID 27911295, for the result of the comparison; registry entry, posted results, for the group values"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2011-03"
+  },
+  "summary": "In a small phase 2 trial, plasma exchange with 5% albumin was tested against sham on spinal fluid amyloid (CSF Aβ1-42) in mild to moderate Alzheimer's disease on a cholinesterase inhibitor; no statistically significant difference (42 enrolled, registry entry and published paper).",
+  "claim": "A course of 18 plasma exchanges with 5% albumin raises the level of amyloid beta 1-42 in spinal fluid (change from baseline to after the last exchange) more than sham exchanges in people with mild to moderate Alzheimer's disease on a stable cholinesterase inhibitor.",
+  "tested_on": {
+    "description": "People aged 55 to 85 with Alzheimer's disease, an MMSE score of 18 to 26 and stable cholinesterase inhibitor treatment for the previous three months. People with heart disease, uncontrolled high blood pressure or difficult access to a vein could not join.",
+    "sample_size": 42,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change in CSF Aβ1-42 from baseline to after the last plasma exchange (least-squares mean, pg/mL; the entry does not say which direction is better), measured with two test kits: Innotest, plasma exchange 75.3, sham -45.5; The Genetics Company, plasma exchange -86.2, sham -283.0 (n=18 and n=19). The entry gives no test between the groups. The published paper reports p = 0.072 for the Innotest result, which is not statistically significant, and gives no result for the second kit. Its secondary results, not corrected for multiple comparisons, went both ways. Plasma exchange was significantly better on naming and semantic verbal fluency, but not on general cognition (MMSE, ADAS-Cog), where the paper describes trends in its favour (p = 0.081 and p = 0.094). It was significantly worse than sham on behaviour (Neuropsychiatric Inventory) during treatment (p = 0.028) and, according to the paper's results section, also during follow-up (p = 0.048), although its discussion says that the differences faded in that phase, and its abstract gives the opposite direction from its results table; daily function during treatment tended to be worse (p = 0.050). The paper reports adverse events related to the study procedures in 15 of 19 people with plasma exchange and 5 of 20 with sham (p = 0.002). Serious adverse events, by the entry's table: plasma exchange 3 of 19, sham 2 of 20."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "plasma exchange",
+    "albumin",
+    "amyloid beta"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "plasma exchange"
+    },
+    {
+      "type": "drug",
+      "name": "human albumin 5%"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00742417",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27911295/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000048598",
+  "url": "https://deepfind.com/r/DF000000048598",
+  "content_hash": "sha256:02171d773ea8ac854c394d15040891e2ec93c0a7e128c8e680969777891598d0"
+}

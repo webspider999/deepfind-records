@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The main result is about brain amyloid, not about whether exercise prevents or delays dementia. It does not cover people who already have cognitive impairment or dementia, exercise for longer than 52 weeks, or other kinds or intensities of exercise. The paper says its participants were almost all White, non-Hispanic and highly educated, and that a true effect could have been missed."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Alzheimer's Prevention Through Exercise",
+      "phases": [
+        "NA"
+      ],
+      "enrollmentInfo": {
+        "count": 117,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2020-07-28",
+      "officialTitle": "Effect of Aerobic Exercise on Pathophysiology of PreClinical Alzheimer's Disease",
+      "briefSummary": "The purpose of this study is to learn about the possible benefits of aerobic exercise in controlling or reducing the amount of amyloid present in the brain, reducing changes in brain structure that may lead to Alzheimer's Disease (AD), and increasing cognitive ability in individuals that have amyloid deposits and are at risk to develop AD."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02000583",
+    "record_id": "NCT02000583",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 33444359",
+    "evidence_quote": "Amyloid Burden"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2019-12-31"
+  },
+  "summary": "In older adults without cognitive impairment but with elevated or near-threshold brain amyloid, 52 weeks of supervised aerobic exercise was tested against exercise education alone on amyloid (PET); there was no statistically significant difference (117 enrolled, registry entry and published paper).",
+  "claim": "Supervised aerobic exercise for 150 minutes a week over 52 weeks reduces brain amyloid accumulation (florbetapir PET) more than exercise education alone in underactive, cognitively normal adults aged 65 or older with elevated or just below-threshold brain amyloid.",
+  "tested_on": {
+    "description": "117 underactive adults aged 65 or older without cognitive impairment (Clinical Dementia Rating 0). The published paper reports that 79 had elevated brain amyloid on PET and 38 had levels just below that threshold. They were cognitively normal, not people with dementia.",
+    "sample_size": 117,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Randomised 2 to 1, parallel groups, single-blind (outcome assessors only): aerobic exercise building up to 150 minutes a week over 3 to 5 days a week for 52 weeks, at a community facility under trained staff (n=78), or an education control that got standard exercise information and no support for exercising (n=39). Amyloid was measured by florbetapir PET at the start and at week 52.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Completed. The published paper reports the primary result, mean change in global brain amyloid (PET uptake ratio, SUVR; higher is more amyloid) from the start to week 52: exercise 0.01 (standard deviation 0.06, 74 people), education control 0.01 (0.04, 35 people), p-value 0.93. The registry entry posts mean levels with no statistical test: exercise 1.20 at the start and 1.21 at follow-up (n=74), control 1.22 and 1.22 (n=35); the paper gives these same levels with the two arms the other way round. The paper also reports no statistically significant difference in whole brain volume (p-value 0.12), hippocampal volume (0.42), executive function (0.83), verbal memory (0.69) or visuospatial function (0.30). Fitness improved more with exercise (peak oxygen uptake up 11% against 1% in the control group). Serious adverse events in the registry entry: 8 of 78 with exercise, 4 of 39 with control; no deaths.",
+    "p_value": 0.93
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "aerobic exercise",
+    "prevention",
+    "amyloid PET"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "aerobic exercise"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02000583",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33444359/"
+  },
+  "id": "DF000000056164",
+  "url": "https://deepfind.com/r/DF000000056164",
+  "content_hash": "sha256:1a8f2b90a0125476eaee9abc35169323e697fe87967bba08bd9a45c02416b180"
+}

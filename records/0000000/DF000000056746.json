@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only as injections under the skin at up to 510 mg every 2 weeks for 116 weeks. The main result was measured at the planned time, so the end of the programme does not explain it. The authors point out that less amyloid was removed than expected and suggest that faster or fuller removal may be needed, which this trial did not test. It says nothing about higher doses, longer treatment, people without symptoms, or moderate to severe dementia. An open-label follow-on had only 27 people and no control group."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "briefTitle": "Safety and Efficacy Study of Gantenerumab in Participants With Early Alzheimer's Disease (AD)",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 975,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-01-17",
+      "officialTitle": "A Phase III, Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Efficacy, and Safety Study of Gantenerumab in Patients With Early (Prodromal to Mild) Alzheimer's Disease",
+      "whyStopped": "Decision to terminate development of Gantenerumab for treatment of prodromal/mild/early stage Alzheimer's disease following results of a pre-planned analysis of the safety and efficacy of Gant in Graduate I&II (WN29922/WN39658).",
+      "briefSummary": "This randomized, double-blind, placebo-controlled, parallel group study will evaluate the efficacy and safety of gantenerumab versus placebo in participants with early (prodromal to mild) AD. All participants must show evidence of beta-amyloid pathology. Eligible participants will be randomized 1:1 to receive either subcutaneous (SC) injection of gantenerumab or placebo. The primary efficacy assessment will be performed at the end of the double blind period at week 116. Participants will then be offered to enter into an open-label extension (OLE). Participants not willing to go to the OLE will participate in a long term follow-up period for up to 50 weeks after the last gantenerumab dose."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03443973",
+    "record_id": "NCT03443973",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked by code against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 37966285",
+    "evidence_quote": "DBT Period: Change From Baseline to Week 116 in Global Outcome, as Measured by CDR-SB"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2022-11-28"
+  },
+  "summary": "In the phase 3 GRADUATE II trial, gantenerumab injections up to 510 mg every 2 weeks did not slow decline (CDR-SB at week 116) significantly more than placebo in early Alzheimer's disease; the trial and drug programme were then ended (975 enrolled, registry entry and published paper).",
+  "claim": "Gantenerumab injected under the skin, stepped up to 510 mg every 2 weeks, slows decline (Clinical Dementia Rating Sum of Boxes at week 116) more than placebo in people with mild cognitive impairment or mild dementia due to Alzheimer's disease (GRADUATE II trial).",
+  "tested_on": {
+    "description": "975 people aged 50 to 90 with mild cognitive impairment or mild dementia due to Alzheimer's disease (prodromal to mild), a Mini-Mental State score of 22 or higher, and amyloid build-up shown by a brain scan or a spinal fluid test. Those on symptomatic Alzheimer's medicines had to be on a stable dose.",
+    "sample_size": 975,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3, randomised, double-blind, parallel groups: gantenerumab or matching placebo, injected under the skin, up to week 114. Gantenerumab was given every 4 weeks at 120 mg, then 255 mg, then 510 mg (3 doses of each), and from week 36 at 510 mg every 2 weeks. Stable symptomatic Alzheimer's medicines could be continued.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. The entry's reason: \"Decision to terminate development of Gantenerumab for treatment of prodromal/mild/early stage Alzheimer's disease following results of a pre-planned analysis of the safety and efficacy of Gant\" (gantenerumab) in the GRADUATE I and II trials. That includes this trial's own primary result: the double-blind part had run its planned 116 weeks, and what was cut short was the open-label follow-on. Posted primary result, adjusted mean change from baseline in CDR-SB at week 116 (0 to 18, higher is worse): gantenerumab 2.82 (n=497), placebo 3.01 (n=477); difference, gantenerumab minus placebo, -0.19 (95% CI -0.55 to 0.17), p=0.2998, not statistically significant. Five safety counts from an open-label follow-on (27 people, no control group) are also listed as primary and are left out here. Of the three ranked secondary clinical outcomes at week 116, ADAS-Cog13 (p=0.0273) and the activities scale FAQ (p=0.0438) favoured gantenerumab, as did the shorter ADAS-Cog11 (p=0.0260), while ADCS-ADL did not differ significantly (p=0.2918); under the trial's fixed order of tests none counts as significant once the primary outcome was missed. On amyloid scans in a subgroup, the change at week 116 was -48.00 centiloids with gantenerumab (n=40) and 8.46 with placebo (n=44), p<0.0001, so the drug lowered amyloid; the paper says that it removed less than expected, that 26.8% of those scanned on gantenerumab and none on placebo became amyloid-negative, and that the build-up of tau on brain scans was similar to placebo. Whole-brain volume fell more with gantenerumab than with placebo, which the authors say may not mean a loss of nerve cells. Harm: brain swelling or fluid on MRI (ARIA-E) in 128 of 496 on gantenerumab and 18 of 470 on placebo, with symptoms in 24 and 2 (paper); small brain bleeds or iron deposits (ARIA-H) in 109 of 496 and 57 of 470. Serious adverse events: 61 of 501 on gantenerumab and 63 of 474 on placebo; deaths: 7 and 5 (7 and 4 in the paper). Of those randomised, 19 of 498 on gantenerumab and 5 of 477 on placebo left the double-blind part because of an adverse event; the paper counts more who stopped the injections for one: 44 (8.8%) on gantenerumab and 7 (1.5%) on placebo in this trial, mostly under its rules for ARIA-H. The paper adds that both trials pooled gave a difference of -0.26 (95% CI -0.51 to -0.01), outside the planned order of tests, from which it draws no firm conclusion.",
+    "p_value": 0.2998
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "gantenerumab",
+    "anti-amyloid antibody",
+    "mild cognitive impairment"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "gantenerumab"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03443973",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37966285/"
+  },
+  "id": "DF000000056746",
+  "url": "https://deepfind.com/r/DF000000056746",
+  "content_hash": "sha256:9b208d0ef393e4358a6cb86a5209f39dd8e9ffea7664a77e986ef1334147dacc"
+}

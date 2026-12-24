@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: ABBV-552 1 mg, 5 mg or 15 mg, or placebo, each as oral capsules once daily for 12 weeks. The published paper says that stable cholinesterase inhibitors or memantine were allowed (45.1% of those analysed took them) and that people on anti-amyloid drugs could not join.",
+    "preregistered": true
+  },
+  "counts_against_claim": "unclear",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Treatment lasted only 12 weeks, so this does not cover longer use. It does not cover doses outside 1 to 15 mg a day, moderate or severe Alzheimer's disease, or people before a diagnosis of probable Alzheimer's disease. Alzheimer's disease was diagnosed clinically; the published paper says a blood test pointed to amyloid in only about half of those tested. It also says the trial was not powered to show that any one dose was better than placebo."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Study to Assess Adverse Events, Change in Disease Activity and How Oral ABBV-552 Capsules Moves Through the Body of Participants Aged 50 to 90 Years With Mild Alzheimer's Disease",
+      "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Dose-finding Study to Evaluate the Safety, Efficacy, Pharmacokinetics and Pharmacodynamics of ABBV-552 in Participants With Mild Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 263,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2025-10-15",
+      "briefSummary": "Alzheimer's disease (AD) is a progressive, irreversible neurological disorder and is the most common cause of dementia in the elderly population. Clinical symptoms of the disease may begin with occasional forgetfulness such as misplacement of items, forgetting important dates or events, and may progress to noticeable memory loss, increased confusion and agitation, and eventually, loss of independence and non-responsiveness. This study will assess how safe and effective ABBV-552 is in treating symptoms of early AD. Adverse events, change in disease activity, how ABBV-552 moves through body of participants and the body response to ABBV-552 will be assessed.\n\nABBV-552 is an investigational drug being developed for the treatment of Alzheimer's disease (AD). Study doctors put the participants in 1 of 4 groups (3 active dose groups and a placebo group), called treatment arms. Each group receives a different treatment. There is a 1 in 4 chance that participants will be assigned to placebo. Approximately 240 participants aged 50-90 years with mild AD will be enrolled in approximately 60 sites across the world.\n\nParticipants will receive oral ABBV-552 or placebo capsules once daily for 12 weeks and followed for 30 days after the last dose of study drug.\n\nThere may be higher treatment burden for participants in this trial compared to their standard of care. Participants will attend regular visits during the study at a hospital or clinic. The effect of the treatment will be checked by medical assessments, blood tests, checking for side effects and completing questionnaires."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT05771428",
+    "record_id": "NCT05771428",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; result also reported in PMID 41451887",
+    "evidence_quote": "Change From Baseline in the Alzheimer's Disease Assessment Scale-Cognitive Subscale (ADAS-Cog 14) Score at Week 12"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2024-09-12"
+  },
+  "summary": "In a phase 2 trial, ABBV-552 1, 5 or 15 mg once daily was tested against placebo on cognition (ADAS-Cog 14) at week 12 in mild Alzheimer's disease; no dose differed significantly; the trial was not powered to show any one dose worked (263 enrolled, registry entry and published paper).",
+  "claim": "ABBV-552 at 1 mg, 5 mg or 15 mg once daily improves cognition (ADAS-Cog 14 at week 12) more than placebo in people with mild Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 to 90 with a diagnosis of probable Alzheimer's disease, an MMSE score of 20 to 26 and a global Clinical Dementia Rating of 0.5 or 1.0. The published paper describes the diagnosis as clinical.",
+    "sample_size": 263,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline in ADAS-Cog 14 at week 12 (least-squares mean; 0 to 90; higher is worse): 1 mg -1.28 (n=56), 5 mg -1.68 (n=58), 15 mg -1.01 (n=59), placebo -1.26 (n=58). Difference from placebo: 1 mg -0.02 (95% confidence interval -1.87 to 1.83, p=0.9819); 5 mg -0.42 (-2.25 to 1.42, p=0.6545); 15 mg 0.25 (-1.58 to 2.08, p=0.7860). The published paper reports scattered differences on other measures, not adjusted for multiple tests: 5 mg was favoured on a composite score, ADCOMS (nominal p value 0.0268), and, by the paper's own wider threshold of 0.10, on the Clinical Dementia Rating Sum of Boxes (nominal p value 0.0518), while 1 mg did worse than placebo on a computerised test battery (p value 0.0399) and 15 mg also did by the wider threshold (p value 0.0690). Serious adverse events, by the entry's table: 1 mg 3 of 65, 5 mg 2 of 66, 15 mg 2 of 66, placebo 3 of 66; deaths, in the same order: 0, 1, 0, 0."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "ABBV-552",
+    "SV2A modulator"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "ABBV-552"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05771428",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41451887/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000054903",
+  "url": "https://deepfind.com/r/DF000000054903",
+  "content_hash": "sha256:c1995e3c8106f0c37b1be91588f77b3d508a67a7c9c80684127162a437ebdd31"
+}

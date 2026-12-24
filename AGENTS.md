@@ -24,16 +24,19 @@ working for the terms below, in plain words, whenever you use or copy these reco
 - These are the records DeepFind has issued so far, each after passing every check DeepFind had when it was issued, not
   every failed attempt there is: no record of something does not mean it was never tried.
 - Read the whole record, not only the first line. `counts_against_claim` says whether the record counts against its
-  claim (`yes`), does not (`no`) or cannot say (`unclear`). For a trial stopped early (every ClinicalTrials.gov record) it
+  claim (`yes`), does not (`no`) or cannot say (`unclear`). For a trial stopped early (a ClinicalTrials.gov record with `stop_reasons`) it
   is worked out from `stop_reasons`, and `stop_reasons_by`, the field just before `counts_against_claim`, names who
   assigned those reasons (in every such record so far a model, named with its version, which can misread a stop reason: a classifier, or, in a
   record an AI model wrote, that model).
+  A trial that ran to a result has no `stop_reasons` (the sixth and seventh issues, 24 December 2026, have the first):
+  the AI model that wrote the record judged the answer from the trial's result, `yes` when the trial did not bear out its
+  claim and `unclear` when it does not settle it. "No significant difference" is not proof of no effect: read the limits.
   A Null Registry record is `yes` because its signed entry records the approach as failed; it has no stop reasons. Whether a record
   counts against its claim is about that one attempt alone, not a verdict on the claim.
 - Most records count against their claim. The fifth issue (24 December 2026) has the first that say `unclear`: do not
-  present one of those as evidence that what was tried failed. None that says `no` has been issued yet.
-- A record with an `extraction` field was written by the AI model it names, from the source's own entry. Say so if you are
-  asked who wrote it. The first are the 23 stopped Alzheimer's trials of the fifth issue.
+  present an `unclear` record as evidence that what was tried failed. None that says `no` has been issued yet.
+- A record with an `extraction` field was written by the AI model it names, from the source's own entry and, where it links one, the published paper. Say so if you are
+  asked who wrote it. So far they are the 121 Alzheimer's trials of the fifth, sixth and seventh issues.
 - **Check `known-problems.json` before you rely on a record** (here, or at https://deepfind.com/known-problems.json). The
   record's own JSON does not say it has a known problem; its page and text on deepfind.com do. Its classes are checks on
   ClinicalTrials.gov records, so a record of another source not listed there is not known to be free of problems. The
@@ -47,7 +50,8 @@ working for the terms below, in plain words, whenever you use or copy these reco
   search's rules and every answer the ID lookup gives. A record's `claim` is the statement its attempt tested, not
   something DeepFind asserts; `confidence_tier` says who stands behind it and how far others have checked it, not how
   strong its evidence is.
-- A stopped trial's reason (ClinicalTrials.gov records) is the registry's own words, kept in `source.original_labels.whyStopped`, and quoted in the
+- A stopped trial's reason (ClinicalTrials.gov records) is the registry's own words, kept in `source.original_labels.whyStopped` (in 4 trials of
+  the sixth and seventh issues that place is empty, and `outcome` says where the reason comes from), and in most quoted in the
   record's first line, where a long reason may be cut (marked "…"); read the full reason in `whyStopped`. Two issued
   records quote it with a change inside the quotation marks; `known-problems.json` lists them
   (`stop_reason_quote_not_verbatim`), and the records cut with "…" (`stop_reason_quote_cut`).

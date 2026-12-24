@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: SAGE-718 by mouth, 1.2 mg once daily for the first 6 weeks and then 0.9 mg once daily up to day 84, or matching placebo once daily up to day 84.",
+    "preregistered": true
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The only efficacy outcome posted is one test of processing speed, so this does not cover memory or daily functioning. It says nothing about other doses, treatment longer than 84 days, or moderate or severe dementia, and gives no separate result for mild cognitive impairment and mild dementia."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "A Study to Evaluate the Effects of SAGE-718 in Participants With Mild Cognitive Impairment or Mild Dementia Due to Alzheimer's Disease (AD)",
+      "officialTitle": "A Randomized, Double-blind, Placebo-controlled Study to Evaluate the Effects of SAGE-718 in Participants With Mild Cognitive Impairment or Mild Dementia Due to Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 174,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2025-09-15",
+      "briefSummary": "The primary purpose of this study is to evaluate the effect of SAGE-718 on cognitive performance in participants with Alzheimer's Disease."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT05619692",
+    "record_id": "NCT05619692",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; result numbers from the entry were filled in by code; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Change From Baseline in the Wechsler Adult Intelligence Scale-IV (WAIS-IV) Coding Test Score"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2024-07-09"
+  },
+  "summary": "In a phase 2 trial, SAGE-718 (1.2 mg, then 0.9 mg once daily) was tested against placebo on processing speed (WAIS-IV Coding) over 84 days in mild cognitive impairment or mild dementia due to Alzheimer's disease; no statistically significant difference (174 enrolled, registry entry).",
+  "claim": "SAGE-718, 1.2 mg once daily for 6 weeks and then 0.9 mg once daily, improves processing speed (WAIS-IV Coding test at day 84) more than placebo in people with mild cognitive impairment or mild dementia due to Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 to 80 with mild cognitive impairment or mild dementia due to Alzheimer's disease: a memory complaint, a Clinical Dementia Rating of 0.5 to 1.0, a Montreal Cognitive Assessment score of 15 to 25, and essentially preserved activities of daily living. The listed entry criteria do not ask for a test showing amyloid.",
+    "sample_size": 174,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline to day 84 in the WAIS-IV Coding test score (least-squares mean; 0 to 135; higher is better): SAGE-718 5.3 (n=76), placebo 3.8 (n=80); difference 1.5 (95% confidence interval -0.64 to 3.73), p=0.1642. The secondary outcomes were about safety only. Serious adverse events, by the entry's table: SAGE-718 4 of 84, placebo 5 of 86; deaths, in the same order: 0, 1.",
+    "p_value": 0.1642,
+    "effect": {
+      "measure": "Difference in LS Means, SAGE-718 minus Placebo: Change From Baseline in the Wechsler Adult Intelligence Scale-IV (WAIS-IV) Coding Test Score",
+      "value": 1.5,
+      "interval_low": -0.64,
+      "interval_high": 3.73,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "SAGE-718",
+    "dalzanemdor"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "SAGE-718"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05619692"
+  },
+  "confidence_tier": "registry",
+  "id": "DF000000054806",
+  "url": "https://deepfind.com/r/DF000000054806",
+  "content_hash": "sha256:43cd1847aa4d636d881ca95ef202c931144c15e4c896636ff04393c9fdbb4c04"
+}

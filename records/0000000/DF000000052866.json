@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: neflamapimod 40 mg capsules or matching placebo, taken twice daily with food for 24 weeks. People already taking a single Alzheimer's drug (a cholinesterase inhibitor or memantine) stayed on it at a stable dose; taking both kinds was not allowed."
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only at 40 mg twice daily for 24 weeks, so it does not cover higher doses, longer treatment, or moderate or severe Alzheimer's disease. The spinal fluid results are secondary and are not evidence of a clinical effect."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Proof-of-Concept Study of a Selective p38 MAPK Alpha Inhibitor, Neflamapimod, in Subjects With Mild Alzheimer's Disease",
+      "officialTitle": "A Double-Blind, Placebo-Controlled Proof-of-Concept Study of a Selective p38 MAP Kinase Alpha Inhibitor, Neflamapimod, Administered for 24 Weeks in Subjects With Mild Alzheimer's Disease",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 161,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2021-10-27",
+      "briefSummary": "This is a phase 2b, double-blind, placebo controlled proof-of-concept study of a an oral small molecule selective inhibitor of p38 alpha kinase, neflamapimod, administered for 24 weeks in subjects with mild Alzheimer's disease. The primary objective is to demonstrate significant improvement relative to placebo-treatment in episodic memory function, as assessed by the Hopkins Verbal Learning Test. Secondary endpoints include Clinical Dementia Rating scale (CDR), Wechsler Memory Scale (WMS), Mini-Mental-Status-Examination (MMSE) and Cerebrospinal fluid (CSF) biomarkers of AD disease activity and progression."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03402659",
+    "record_id": "NCT03402659",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "Abstract or full text of PMID 34044875; numbers from the registry entry's posted results",
+    "evidence_quote": "No significant differences between treatment groups were observed in the primary or secondary clinical endpoints."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2019-07-31"
+  },
+  "summary": "In a phase 2 trial, neflamapimod 40 mg twice daily was tested against placebo on word recall (HVLT-R) over 24 weeks in mild cognitive impairment or mild dementia with spinal fluid signs of Alzheimer's; no statistically significant difference (161 enrolled, registry entry and published paper).",
+  "claim": "Neflamapimod 40 mg twice daily improves episodic memory (combined total and delayed recall on the Hopkins Verbal Learning Test - Revised at week 24) more than placebo in people with mild cognitive impairment or mild Alzheimer's disease and spinal fluid markers of Alzheimer's.",
+  "tested_on": {
+    "description": "People aged 55 to 85 with mild cognitive impairment or mild Alzheimer's disease, a CDR global score of 0.5 or 1.0, an MMSE score of 20 to 28, and spinal fluid markers positive for Alzheimer's disease. The published paper says 77% had a CDR global score of 0.5. One Alzheimer's drug at a stable dose was allowed.",
+    "sample_size": 161,
+    "sample_unit": "participants enrolled"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, change from baseline to week 24 in the combined z-score of total and delayed recall on the Hopkins Verbal Learning Test - Revised (mean; higher is better): neflamapimod -0.15776 (n=71), placebo -0.09679 (n=72); difference -0.06098 (95% confidence interval -0.26973 to 0.14777), p=0.564. The secondary clinical scores showed no statistically significant difference either: Wechsler Memory Scale recall p=0.823, CDR Sum of Boxes p=0.806, MMSE p=0.489 (measured 2 weeks after treatment ended). Two secondary spinal fluid markers fell with neflamapimod and rose with placebo (mean change in pg/mL): total tau -8.6 (n=62) against 10.0 (n=68), p=0.031; phospho-tau -1.1 (n=62) against 0.9 (n=68), p=0.012. The other five spinal fluid measures (two forms of amyloid beta, neurogranin, neurofilament light and the phospho-tau to amyloid ratio) showed no statistically significant difference. The paper also looked at the quarter of people with the highest drug levels: it describes trends in their favour, none of them statistically significant on word recall. In those who also took another Alzheimer's drug, its discussion calls the result on a second memory test (Wechsler) significantly better, while its results section calls this a trend from an exploratory analysis. The authors call for a longer trial at a higher dose. Serious adverse events, by the entry's table: neflamapimod 2 of 78, placebo 3 of 83; no deaths.",
+    "p_value": 0.564,
+    "effect": {
+      "measure": "Mean Difference (Final Values), Neflamapimod Arm minus Placebo Arm: Total and Delayed Recall on the Hopkins Verbal Learning Test - Revised (HVLT-R)",
+      "value": -0.06098,
+      "interval_low": -0.26973,
+      "interval_high": 0.14777,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "neflamapimod",
+    "p38 alpha kinase inhibitor"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "neflamapimod"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03402659",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34044875/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000052866",
+  "url": "https://deepfind.com/r/DF000000052866",
+  "content_hash": "sha256:2879135bd6eea592384bbab4b059fbaf587269fec5e5c4ea429503d3d7ebdfc6"
+}

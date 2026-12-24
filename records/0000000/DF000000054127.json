@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "method": {
+    "design": "randomised controlled trial",
+    "description": "Phase 2/3, randomised, quadruple-blind for active drug or placebo, parallel groups: gantenerumab under the skin every 4 weeks or solanezumab by infusion into a vein every 4 weeks, or matching placebo, with 3 people on drug for each 1 on placebo within each drug arm. By the published paper, doses were raised only midway or later in the study: gantenerumab from 225 mg to 1,200 mg and solanezumab from 400 mg to 1,600 mg. People knew which drug arm they were in, but not whether they got drug or placebo. The placebo carriers of both arms were pooled, and the primary model also drew on 69 people from the DIAN observational study. Family members without a mutation all got placebo and were not in the efficacy analysis."
+  },
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Tested only in a rare inherited form, so it says nothing about the common form of Alzheimer's disease that starts late in life. The paper says that the results do not settle the question for carriers without symptoms, and that the trial had only 8% power to detect a 30% slowing of decline. Because doses were raised late, it could not determine whether the higher doses would have helped people with symptoms. The groups were small: 39 of 52 people on gantenerumab, 36 of 52 on solanezumab and 30 of 40 carriers on placebo completed the study."
+  },
+  "field": "Medicine",
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": true,
+      "briefTitle": "Dominantly Inherited Alzheimer Network Trial: An Opportunity to Prevent Dementia. A Study of Potential Disease Modifying Treatments in Individuals at Risk for or With a Type of Early Onset Alzheimer's Disease Caused by a Genetic Mutation.",
+      "officialTitle": "A Phase II/III Randomized, Double-Blind, Placebo-Controlled, Cognitive Endpoint, Multi-Center Study of Potential Disease Modifying Therapies in Individuals at Risk for and With Dominantly Inherited Alzheimer's Disease",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 194,
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDate": "2022-09-22",
+      "briefSummary": "The purpose of this study is to assess the safety, tolerability, biomarker and cognitive efficacy of investigational products in subjects who are known to have an Alzheimer's disease-causing mutation by determining if treatment with the study drug slows the rate of progression of cognitive impairment and improves disease-related biomarkers.\n\nThis is an analysis study for an MPRP: DIAN-TU-001 Master NCT01760005"
+    },
+    "url": "https://clinicaltrials.gov/study/NCT04623242",
+    "record_id": "NCT04623242",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; result numbers from the entry were filled in by code and numbers from the paper checked against its text; classification added by DeepFind."
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-finished-trials guide, 2026-12-24",
+    "evidence_location": "PMID 34155411, for the result of the comparison; registry entry, posted results, for the group values"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-24",
+    "result": "2020-03-06"
+  },
+  "summary": "In a phase 2/3 trial, gantenerumab and solanezumab were each tested against pooled placebo on cognition (DIAN-MCE) in inherited Alzheimer's disease; neither showed a benefit, solanezumab may have been worse, and carriers without symptoms gave no clear answer (registry entry and paper).",
+  "claim": "Gantenerumab or solanezumab, given every 4 weeks at escalating doses, slows cognitive decline (DIAN-Multivariate Cognitive Endpoint, up to week 260) more than placebo in people with a mutation that causes dominantly inherited Alzheimer's disease.",
+  "tested_on": {
+    "description": "Carriers of a mutation that causes dominantly inherited Alzheimer's disease, aged 18 to 80 and within 15 years before to 10 years after the predicted or actual age when symptoms start. They had normal cognition, mild cognitive impairment or mild dementia (Clinical Dementia Rating 0 to 1); by the published paper, 60% of each drug group and 55% of the placebo group had no symptoms at the start.",
+    "sample_size": 144,
+    "sample_unit": "mutation carriers who started, all arms"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, a cognitive progression ratio from a disease progression model of four cognitive tests, drug relative to control, up to week 260: gantenerumab 1.063 (n=161, drug and control together), solanezumab 1.255 (n=160, drug and control together). The entry posts no test. The published paper says that a ratio below 1 favours the drug; the probability of that was 0.144 for gantenerumab and below 0.0001 for solanezumab, and more than 0.981 was needed. It also says that the statistical model did not reach a stable solution, but that other analyses led to the same conclusions: no difference in cognitive decline between gantenerumab and control, and a suggestion of faster decline with solanezumab. People without symptoms showed no cognitive decline during the trial. A secondary result, the change in CDR Sum of Boxes (0 to 18; higher is worse), did not differ significantly from placebo for gantenerumab (p=0.805) or solanezumab (p=0.707). Gantenerumab did lower amyloid on brain scans: the change in the PiB scan ratio at week 208 was -0.334 (n=33) against 0.306 with placebo (n=25); p<0.001. The published paper reports brain swelling or fluid on scans (ARIA-E) in 19.2% of people on gantenerumab, 2.5% on placebo and none on solanezumab."
+  },
+  "failure_type": "null_result",
+  "tags": [
+    "Alzheimer's disease",
+    "gantenerumab",
+    "solanezumab",
+    "dominantly inherited Alzheimer's disease"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "gantenerumab"
+    },
+    {
+      "type": "drug",
+      "name": "solanezumab"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04623242",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34155411/"
+  },
+  "confidence_tier": "published",
+  "id": "DF000000054127",
+  "url": "https://deepfind.com/r/DF000000054127",
+  "content_hash": "sha256:1d8042511b7e7688b1997da1f909739c61e009f71942daf981d32de78593ea07"
+}
