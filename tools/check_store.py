@@ -279,8 +279,11 @@ def main():
         # how the issued records were chosen: each step leaves no more than the one before, starting from those that
         # count against their claim, and the last is the number this run issued (L-page-36)
         sel = [s["records"] for s in r.get("selection", [])]
-        if sel and sel[0] != c.get("yes"):
-            errors.append(f"ledger/runs.json: run {run}'s selection does not start from the records counting against their claim")
+        # 23 Dec 2026: a run a model wrote is issued whole, records that cannot say among them, so it starts from all it made
+        start = r["records"] if r["mapper"].startswith("written by ") else c.get("yes")
+        if sel and sel[0] != start:
+            errors.append(f"ledger/runs.json: run {run}'s selection does not start from "
+                          + ("the records it made" if start == r["records"] else "the records counting against their claim"))
         if r.get("selection") is not None and (not sel or sel[0] > r["records"] or any(b > a for a, b in zip(sel, sel[1:]))
                                               or sel[-1] != sum(1 for e in ledger if e.get("run") == run and e.get("version") == 1)):
             errors.append(f"ledger/runs.json: run {run}'s selection does not run from its records to the IDs it issued")

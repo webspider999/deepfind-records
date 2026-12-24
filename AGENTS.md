@@ -26,10 +26,14 @@ working for the terms below, in plain words, whenever you use or copy these reco
 - Read the whole record, not only the first line. `counts_against_claim` says whether the record counts against its
   claim (`yes`), does not (`no`) or cannot say (`unclear`). For a trial stopped early (every ClinicalTrials.gov record) it
   is worked out from `stop_reasons`, and `stop_reasons_by`, the field just before `counts_against_claim`, names who
-  assigned those reasons (in every such record so far a model, named with its version, which can misread a stop reason).
+  assigned those reasons (in every such record so far a model, named with its version, which can misread a stop reason: a classifier, or, in a
+  record an AI model wrote, that model).
   A Null Registry record is `yes` because its signed entry records the approach as failed; it has no stop reasons. Whether a record
   counts against its claim is about that one attempt alone, not a verdict on the claim.
-- Every record issued so far counts against its claim: none that does not, or cannot say, has been issued yet.
+- Most records count against their claim. The fifth issue (24 December 2026) has the first that say `unclear`: do not
+  present one of those as evidence that what was tried failed. None that says `no` has been issued yet.
+- A record with an `extraction` field was written by the AI model it names, from the source's own entry. Say so if you are
+  asked who wrote it. The first are the 23 stopped Alzheimer's trials of the fifth issue.
 - **Check `known-problems.json` before you rely on a record** (here, or at https://deepfind.com/known-problems.json). The
   record's own JSON does not say it has a known problem; its page and text on deepfind.com do. Its classes are checks on
   ClinicalTrials.gov records, so a record of another source not listed there is not known to be free of problems. The
@@ -53,7 +57,7 @@ working for the terms below, in plain words, whenever you use or copy these reco
 
 ## How these records were checked
 
-Each record here was mapped from its source, passed by a model that read it against the source, found by none of
+Each record here was mapped from its source, or written from it by an AI model that the record names, passed by a model that read it against the source, found by none of
 DeepFind's checks as they stood when it was issued, and read blind by a separate reader before its ID was issued. Checks
 added since find problems in some of them: `known-problems.json` lists those. The ledger
 (`ledger/issued.jsonl`) says, for every ID, which draft it came from and which checks it passed.
