@@ -38,13 +38,13 @@ lists the issued records with a known problem, by class: what a reader may get w
 scan, a scan whose hits are read before the fix, a person's or blind reader's reading, or DeepFind's model check), and, where the class may make
 the record's answer wrong, the answer the format gives if a reading confirms it (`answer_if_confirmed`): the format says
 evidence from outside a trial never counts against its claim. Every class is a check on ClinicalTrials.gov records:
-217 of the 544 have at least one. For 10 of them the answer is or may be
+217 of the 544 have at least one. For 8 of them the answer is or may be
 `unclear`, not the `yes` they carry: 3 in `stop_may_rest_on_another_trial` (a stop whose own reason names evidence or a
 decision beyond the trial, or an extension of earlier trials stopped for lack of efficacy), 1 in
 `stop_names_the_drugs_development_stopped` (listed by name after a blind read had withdrawn it, under DeepFind's rule of
-6 Dec 2026), 3 in `stop_points_to_the_drugs_development_ended` (a stop reason that sends the reader to the registry's
+6 Dec 2026), 2 in `stop_points_to_the_drugs_development_ended` (a stop reason that sends the reader to the registry's
 Detailed Description, which says the drug's development was ended; listed by name after a specialist's reading, 11 Dec
-2026), 3 in `efficacy_claim_on_a_safety_only_trial` (an efficacy stop of a trial that registered no outcome
+2026), 2 in `efficacy_claim_on_a_safety_only_trial` (an efficacy stop of a trial that registered no outcome
 about whether the drug works) and 1 in `pilot_with_no_bar_read_as_failing_its_outcome` (listed by name after DeepFind's
 model check); one record is in two. The record itself still says `yes`, which the format's validator works out from the classifier's stop reasons;
 each listed record's page and text on deepfind.com say what is known, and its JSON does not. A listed record whose problem
