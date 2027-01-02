@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The sample was small and came from a selected, mostly White research cohort, which the authors say limits how far the result applies. TDP-43 pathology was only recorded as present or absent, so effects of severe or widespread pathology were not tested. It was seen at autopsy and may have developed late, with less time to act on cognition. People with it were also followed for longer (7.0 against 5.6 years). An earlier, larger community study cited by the authors had found faster decline with TDP-43 pathology added to Alzheimer's pathology."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13132858",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13132858/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Impact of Lewy body and limbic-predominant TDP-43 neuropathology on cognitive and neuropsychiatric trajectory in Alzheimer's disease: a retrospective neuropathological study.",
+      "authors": "Koo J, Lee H, Choi Y, Baik K, Park M, Alzheimer’s Disease Neuroimaging Initiative",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2026",
+      "doi": "10.3389/fnagi.2026.1724274",
+      "pmid": "42080118",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers in section 3.3 and Table 4; abstract, conclusion",
+    "evidence_quote": "In contrast, in our study, the presence of LATE-NC was not associated with worse cognitive function at baseline or over time."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "Autopsy cohort study in ADNI: in confirmed Alzheimer's disease, people who also had TDP-43 pathology (39 of 77) did not decline significantly faster on any of nine cognitive tests than those without it, and declined more slowly on a naming test (77 people, published paper).",
+  "claim": "In people with autopsy-confirmed Alzheimer's disease, additional TDP-43 pathology of the LATE type (limbic-predominant age-related TDP-43 encephalopathy) is associated with faster cognitive decline during life.",
+  "tested_on": {
+    "description": "77 participants of the Alzheimer's Disease Neuroimaging Initiative (ADNI) with intermediate to high Alzheimer's pathology at autopsy and at least 2 years of follow-up. Mean age at death was 82.8 years, 71% were men and 97% were White. At the first visit 9 had normal cognition, 35 mild cognitive impairment and 33 dementia.",
+    "sample_size": 77,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective cohort study that linked autopsy findings to earlier cognitive tests. TDP-43 pathology was present in 39 people and absent in 38. Lewy body pathology was present in 38, and 19 people had both. Mean follow-up was 6.3 years. Linear mixed models tested whether each pathology changed the yearly rate of decline on nine test scores. They adjusted for each other, age, sex, education, APOE ε4 status and dementia at the first visit. Results were corrected for the false discovery rate (Q).",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that TDP-43 pathology was not associated with faster decline on any of the nine tests. The estimates below are the added yearly change in standard scores, where a minus sign means faster decline. They were 0.19 (p = 0.137) for the Mini-Mental State Examination, 0.08 (p = 0.247) for the ADAS-Cog 13 and -0.09 (p = 0.078) for delayed word recall. On the Boston naming test people with TDP-43 pathology declined more slowly (0.18, p = 0.016, Q = 0.043). At the first visit they did better on both parts of the trail making test and had less sleep disturbance. Lewy body pathology, tested in the same models, was associated with faster decline on six of the nine tests, among them the Mini-Mental State Examination (-0.54, p < 0.001). Neither pathology was associated with the course of neuropsychiatric symptoms. The authors conclude that Lewy body pathology accelerated decline, whereas TDP-43 pathology was not associated with the overall cognitive course."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "TDP-43",
+    "LATE",
+    "Lewy body pathology",
+    "autopsy",
+    "cognitive decline",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "TDP-43 (LATE neuropathological change)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42080118/"
+  },
+  "id": "DF000000072848",
+  "url": "https://deepfind.com/r/DF000000072848",
+  "content_hash": "sha256:2192c44dd0dd4289ac0de5b7ef8fda2769fb542081f1d45df68acd2762a27fac",
+  "field": "Medicine"
+}

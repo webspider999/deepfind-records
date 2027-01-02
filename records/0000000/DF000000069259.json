@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The trial planned for 60 people and analysed 48, with an estimated power of about 70% for the effect size it expected, so the authors say a missed true effect cannot be excluded. The result covers a fixed zinc dose for 24 weeks in people at two centres in one Italian city, chosen for raised copper. It does not cover doses adjusted to each person's response, longer treatment, or people with dementia. The responder result rests on a cut-off applied after unblinding and does not show that zinc caused the difference."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12466942",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12466942/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Zinc Therapy in Mild Cognitive Impairment: Cognitive Stabilization in Pharmacodynamically Responsive Patients in the ZINCAiD Trial.",
+      "authors": "Squitti R, Benussi A, Fostinelli S, Geviti A, Rivolta J, Ventriglia M et al.",
+      "journal": "Biomolecules",
+      "year": "2025",
+      "doi": "10.3390/biom15091268",
+      "pmid": "41008575",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase II",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, findings; full text, section 3.2 and Table 2",
+    "evidence_quote": "In the primary zinc vs. placebo analysis, no significant differences emerged in cognitive outcomes."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-09"
+  },
+  "summary": "Randomised double-blind trial: zinc tablets for 24 weeks gave no statistically significant difference from placebo in decline on a cognitive composite score (CC2), CDR sum of boxes or MMSE in people with mild cognitive impairment due to Alzheimer's disease (48 people, published paper).",
+  "claim": "Elemental zinc by mouth, 67.5 mg a day in week 1, 135 mg a day from week 2 to 12 and then 67.5 mg a day until week 24, slows cognitive decline measured by the Cognitive Composite 2 scale (CC2) compared with placebo in people with mild cognitive impairment due to Alzheimer's disease (ZINCAiD trial).",
+  "tested_on": {
+    "description": "48 people aged 60 or older with mild cognitive impairment due to Alzheimer's disease, a global Clinical Dementia Rating of 0.5, signs of brain amyloid on a scan or in spinal fluid, and serum copper not bound to ceruloplasmin above 1.6 μmol/L, from two centres in Brescia, Italy.",
+    "sample_size": 48,
+    "sample_unit": "people analysed (33 zinc, 15 placebo)"
+  },
+  "method": {
+    "description": "Randomised, double-blind, placebo-controlled phase II trial with 2:1 allocation: 33 people on zinc sulfate tablets and 15 on placebo in the analysis. The zinc dose was 67.5 mg a day of elemental zinc in the first week, 135 mg a day from week 2 to 12 and 67.5 mg a day from week 13 to 24. The primary outcome was the change in CC2 (a higher score is worse), which combines ADAS-3 with the cognitive part of the Clinical Dementia Rating Sum of Boxes (CDR-SoB). CDR-SoB and the Mini-Mental State Examination (MMSE) were secondary. Mixed-effects models were used, with Bonferroni correction for the three outcomes.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports that both groups got significantly worse over 24 weeks on all three outcomes and that zinc and placebo did not differ significantly on any (CC2, CDR-SoB and MMSE, each p = 1 after Bonferroni correction). In a post hoc analysis of 39 people, the 12 on zinc whose serum ceruloplasmin fell by 20% or more by week 12 declined less than the other 27, a mix of zinc non-responders and placebo (CC2 change 0.77 and 2.82, p = 0.006; CDR-SoB 0.52 and 1.81, p = 0.002; MMSE -1.34 and -3.46, p = 0.012). That comparison was not randomised, and the authors call it exploratory. Nine people stopped the study early. Mild adverse events, mostly of the stomach and gut, were reported in eight people, four of whom withdrew. Two serious adverse events occurred, both on placebo. The authors conclude that zinc stabilised cognition in the responder subgroup, note a lack of efficacy in the zinc against placebo comparison, and call for larger trials."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "zinc",
+    "copper",
+    "ceruloplasmin"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Zinc sulfate"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41008575/"
+  },
+  "id": "DF000000069259",
+  "url": "https://deepfind.com/r/DF000000069259",
+  "content_hash": "sha256:ddafb304cfe24b5e97327b6b13ac07fdb2d7222dce62d385997bc270492c7872",
+  "field": "Medicine"
+}

@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say the study may be too small to detect differences between groups. Many of the cases without impairment or with mild impairment had plaques and tangles, so this was not a comparison with pathology-free brains, unlike the earlier study. The authors also examined a neighbouring frontal area and changed the staining protocol slightly. It covers one cortical area in very old people at death. It does not test variants of the LR11 gene SORL1 or whether low LR11 raises amyloid."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3424248",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3424248/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Neuronal LR11 expression does not differentiate between clinically-defined Alzheimer's disease and control brains.",
+      "authors": "Sager KL, Wuu J, Herskowitz JH, Mufson EJ, Levey AI, Lah JJ",
+      "journal": "PloS one",
+      "year": "2012",
+      "doi": "10.1371/journal.pone.0040527",
+      "pmid": "22927900",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Table 2",
+    "evidence_quote": "LR11 expression was highly variable in all three diagnostic groups, with no significant group differences."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012"
+  },
+  "summary": "Post-mortem study that tried to confirm an earlier finding of reduced LR11 protein in frontal cortex neurons in Alzheimer's disease found no statistically significant difference between clinically diagnosed Alzheimer's, mild cognitive impairment and unimpaired cases (43 people, published paper).",
+  "claim": "LR11 (SorLA) protein in frontal cortex pyramidal neurons is lower in people with a clinical diagnosis of Alzheimer's disease or mild cognitive impairment before death than in people without cognitive impairment, when cases are chosen by clinical diagnosis alone.",
+  "tested_on": {
+    "description": "Post-mortem frontal cortex (Brodmann's area 10) from 43 people in the Religious Orders Study: 14 with no cognitive impairment, 15 with mild cognitive impairment and 14 with mild or moderate Alzheimer's disease by their last clinical diagnosis before death. Mean age at death was 86.6 years and 37% were men.",
+    "sample_size": 43,
+    "sample_unit": "people (post-mortem brains)"
+  },
+  "method": {
+    "description": "Brain sections were stained with an antibody to LR11. In about 100 layer V pyramidal neurons per case, a researcher blinded to clinical stage measured the percentage of the cell surface area that was stained. The three groups were compared with mixed models analysis. The authors set the level of significance at 0.01 because of the many tests. Western blots of whole frontal cortex were a second measure.",
+    "design": "post-mortem brain tissue study"
+  },
+  "outcome": {
+    "description": "The published paper reports a mean LR11-stained area of 49.2% in people without cognitive impairment, 54.6% in mild cognitive impairment and 45.4% in Alzheimer's disease, with no statistically significant difference between groups (p = 0.42). Low LR11, meaning a mean stained area below the authors' cut-off of 33%, was seen in 3 of 14, 2 of 15 and 4 of 14 cases (p = 0.59). Western blots of whole tissue also showed no significant difference (p = 0.19). LR11 was not significantly associated with plaque frequency or Braak score. Its association with tangle frequency (p = 0.023) and with working memory (p = 0.034) did not reach the authors' 0.01 level. This contrasts with the authors' own earlier studies, which reported reduced LR11 in Alzheimer's disease and in some people with mild cognitive impairment. They conclude that evidence is emerging that reduced LR11 expression is not required for the development of Alzheimer's disease.",
+    "p_value": 0.42
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "LR11",
+    "SorLA",
+    "SORL1",
+    "replication",
+    "post-mortem brain"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "LR11 (SorLA)"
+    },
+    {
+      "type": "gene",
+      "name": "SORL1"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/22927900/"
+  },
+  "id": "DF000000079250",
+  "url": "https://deepfind.com/r/DF000000079250",
+  "content_hash": "sha256:a4cc521821451621d72ec04a3922e6eed29d382756ec17218737dcd01b748aec",
+  "field": "Medicine"
+}

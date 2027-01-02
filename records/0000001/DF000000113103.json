@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In a pilot trial, high-polyphenol snacks, online speed training or both, compared with control snacks and games, were tested on a cognitive score at 3 months in people aged 60 or over with low education and no dementia; no statistically significant difference (registry entry and published paper).",
+  "claim": "Three months of home-delivered high-polyphenol (MIND) foods, online speed of processing training, or both improve a cognitive composite score more, compared with low-polyphenol snacks and ordinary online games, in people aged 60 or over with 12 or fewer years of education and no dementia.",
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia prevention",
+    "MIND foods",
+    "polyphenols",
+    "speed of processing training",
+    "non-drug",
+    "pilot trial"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "high-polyphenol (MIND) foods"
+    },
+    {
+      "type": "other",
+      "name": "speed of processing training"
+    }
+  ],
+  "id": "DF000000113103",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A pilot built to detect only a large effect (0.6 standard deviations), so smaller ones cannot be ruled out. Three months is short, and the authors note that the control games may not have been inert. It did not measure who developed dementia, and it says nothing about a full change of diet, longer training or people who already have cognitive impairment."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "MINDSpeed Food and Brain Training RCT",
+      "officialTitle": "MIND Food and Speed of Processing Training in Older Adults With Low Education, The MINDSpeed Alzheimer's Disease Prevention Pilot Trial",
+      "enrollmentInfo": {
+        "count": 212,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-03-07",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03419052",
+    "record_id": "NCT03419052",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 40442881",
+    "evidence_quote": "Executive Cognitive Function Composite Score"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-03-08"
+  },
+  "tested_on": {
+    "description": "One hundred and eighty people were randomised (the entry counts 212 enrolled, including some excluded before groups were assigned). They were aged 60 or over in and around Marion County, United States, with 12 or fewer years of education and no reported diagnosis of dementia or Alzheimer's disease. This was a prevention trial: they were chosen because low education goes with a higher risk of dementia."
+  },
+  "method": {
+    "description": "Randomised, double-blind (investigators and outcome assessors), two-by-two factorial, 12 weeks at home with a tablet computer: high-polyphenol snacks plus speed training (43 people), high-polyphenol snacks plus control games (46), control snacks plus speed training (45), or control snacks plus control games, the double control (46). Everybody was asked to play at least 75 minutes a week.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. The registry title calls this a pilot trial and the authors call it a stage 1b trial of feasibility; its goals for recruitment, staying in and adherence were met. Posted primary result, executive cognitive composite score right after the 12 weeks (higher is better; the published paper shows these as mean changes since baseline): snacks plus training 0.211 (n=43), snacks 0.100 (n=46), training 0.142 (n=45), double control 0.196 (n=46). The entry posts no test. The published paper reports these differences from double control: both 0.015 (95% confidence interval -0.145 to 0.175; p-value 0.85), snacks -0.097 (-0.247 to 0.054; p-value 0.21), training -0.054 (-0.211 to 0.102; p-value 0.49). At 6 months there was no significant difference either. Memory improved more with the high-polyphenol snacks in a secondary analysis, but no longer significantly so once people tested by telephone were left out. Serious adverse events: 9 of 43 with both, 18 of 46 with snacks, 16 of 45 with training and 21 of 46 with double control; the paper found no significant difference."
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03419052",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40442881/"
+  },
+  "url": "https://deepfind.com/r/DF000000113103",
+  "content_hash": "sha256:3eb53268806798c0b68839813fab079ff7ec981c3d3fcb388db8c1ced7fcb048"
+}

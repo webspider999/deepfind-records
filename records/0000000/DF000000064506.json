@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "It covers blood pressure in the last years of life only. The authors had no data on blood pressure in midlife or on how long or how severe high blood pressure had been, and say that an association with these is possible. The last reading was on average about 3 years before death. People who agree to an autopsy at these centres are mostly white and highly educated and do not represent the general population. Blood pressure medicine use was self-reported. The model adjusted for plaques and tangles, so it asks about an association beyond those. Bleeding in the brain was not the main outcome; a secondary look at microbleeds found no significant trend. Symptoms were not studied. Being observational, it cannot show whether treating blood pressure changes amyloid in vessels."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11357201",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357201/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Late-Life Blood Pressure and Cerebral Amyloid Angiopathy: Findings from the U.S. National Alzheimer's Coordinating Center Uniform Dataset.",
+      "authors": "Sin MK, Dowling NM, Roseman JM, Ahmed A, Zamrini E",
+      "journal": "Neurology international",
+      "year": "2024",
+      "doi": "10.3390/neurolint16040061",
+      "pmid": "39195563",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; numbers in full text, Tables 1 and 2 (Models 1 and 2)",
+    "evidence_quote": "In conclusion, we found no evidence of an association between SBP and CAA."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-07"
+  },
+  "summary": "In autopsies from US Alzheimer's centres, average systolic blood pressure over the last four visits before death was not significantly associated with how severe amyloid in the walls of brain blood vessels was (odds ratio 1.00 for 140 mmHg or more against under 120, 2510 people, published paper).",
+  "claim": "Higher systolic blood pressure in late life (average of the last four readings before death, 140 mmHg or more against under 120 mmHg) is associated with more severe cerebral amyloid angiopathy, the build-up of amyloid in the walls of brain blood vessels, at autopsy.",
+  "tested_on": {
+    "description": "2510 deceased participants of Alzheimer's Disease Research Centers in the United States, in the National Alzheimer's Coordinating Center (NACC) data from 2005 to 2023. They were with and without dementia, 51.4% male and 94.1% white, and 39.6% died at 90 or older. Cerebral amyloid angiopathy was found in 1580 of them (62.9%): mild in 759, moderate in 529 and severe in 292.",
+    "sample_size": 2510,
+    "sample_unit": "deceased people with autopsy and four late-life blood pressure readings"
+  },
+  "method": {
+    "description": "Analysis of already collected cohort and autopsy data (NACC). The last four yearly blood pressure readings before death were averaged and grouped as under 120, 120 to 139 and 140 mmHg or more. Pulse pressure, the gap between the upper and lower reading, was grouped as under 50 or 50 mmHg or more. Amyloid in vessel walls was graded as none, mild, moderate or severe. A regression model for ordered grades adjusted for age at death, sex, APOE e4, tangle stage, plaque score, blood pressure medicine and small infarcts.",
+    "design": "cohort study with autopsy"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between late-life systolic pressure and the severity of cerebral amyloid angiopathy. Against under 120 mmHg, the adjusted odds ratio of a more severe grade was 1.002 (95% interval 0.797 to 1.260, p = 0.9896) for 140 mmHg or more and 0.906 (0.737 to 1.115, p = 0.3510) for 120 to 139 mmHg. Without adjustment, the grades did not differ significantly by blood pressure group either (p = 0.482). High pulse pressure was not significantly associated with severity (odds ratio 0.910, 0.750 to 1.104, p = 0.3379). In the systolic pressure model, carrying APOE e4 (1.795, 1.526 to 2.111), male sex, and more plaques and tangles were each associated with more severe amyloid angiopathy. The authors conclude that they found no evidence of an association between systolic blood pressure and cerebral amyloid angiopathy.",
+    "p_value": 0.9896,
+    "effect": {
+      "measure": "adjusted odds ratio of a more severe grade of cerebral amyloid angiopathy, mean systolic pressure 140 mmHg or more against under 120 mmHg (above 1 = more severe with higher pressure)",
+      "value": 1.002,
+      "interval_low": 0.797,
+      "interval_high": 1.26,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "cerebral amyloid angiopathy",
+    "blood pressure",
+    "hypertension",
+    "pulse pressure",
+    "autopsy",
+    "NACC"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Late-life systolic blood pressure"
+    },
+    {
+      "type": "condition",
+      "name": "Cerebral Amyloid Angiopathy"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39195563/"
+  },
+  "id": "DF000000064506",
+  "url": "https://deepfind.com/r/DF000000064506",
+  "content_hash": "sha256:52b4c4c1edacdd0725cecf28cc8aeaebe1fbff7ab9d0b367d8f6f440bb41b53d",
+  "field": "Medicine"
+}

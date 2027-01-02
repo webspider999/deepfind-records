@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "An experiment in mice does not show what happens in people. Tau pathology here is produced by viral overexpression of human wild-type tau in one hippocampus rather than by the disease, and no behavioural outcomes were measured; Gallyas silver staining showed deposits only at neuritic plaques and not in neuronal cell bodies. Treatment began after plaques were established and ran for 5 months with one antibody at one exposure level; earlier treatment, a longer course, another anti-amyloid antibody or a different measure of neuron loss, such as neuron counts rather than dentate gyrus area, were not tested. With 15 and 16 mice per group a small effect on degeneration is not ruled out, and the paper reports no p value or group means for this comparison."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7681991",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7681991/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Anti-Aβ antibodies bound to neuritic plaques enhance microglia activity and mitigate tau pathology.",
+      "authors": "Laversenne V, Nazeeruddin S, Källstig EC, Colin P, Voize C, Schneider BL",
+      "journal": "Acta neuropathologica communications",
+      "year": "2020",
+      "doi": "10.1186/s40478-020-01069-3",
+      "pmid": "33225991",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, passive immunization does not rescue tau hyperphosphorylation or hippocampal degeneration in 5xFAD/AAV-tau model; also stated in the abstract",
+    "evidence_quote": "The measured ratio was similar in the mAb11-treated and control sham-treated groups of 5xFAD/AAV-tau mice, which suggests that passive anti-Aβ immunization did not alleviate the degeneration of the hippocampus observed in the ipsilateral side (Fig. 6g)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-11"
+  },
+  "summary": "Controlled experiment in 5xFAD mice given human tau in the CA3 hippocampus by virus: five months of continuous anti-amyloid beta antibody mAb11, begun after plaques were established, did not significantly reduce tau-induced degeneration of the dentate gyrus (31 mice, published paper).",
+  "claim": "Continuous passive immunisation with the anti-amyloid beta antibody mAb11, begun after amyloid plaques are established, reduces tau-induced degeneration of the dentate gyrus in 5xFAD mice overexpressing human wild-type 4R0N tau in the CA3 hippocampus.",
+  "tested_on": {
+    "description": "Hemizygous 5xFAD transgenic mice on a B6SJL background, carrying mutant human amyloid precursor protein and presenilin 1 transgenes, injected at 11 weeks of age in the right CA3 hippocampus with an AAV8 vector expressing human wild-type 4R0N tau; groups were age-matched and balanced for sex. Wild-type littermates injected with the same vector served as a comparison group for other outcomes.",
+    "sample_size": 31,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment. One week after the tau vector injection, at 12 weeks of age, mice were implanted subcutaneously with an encapsulated cell device holding myoblasts engineered to secrete the anti-amyloid beta antibody mAb11, which binds oligomeric and fibrillar amyloid beta; sham-treated mice received a capsule with unmodified myoblasts. Plasma antibody reached about 58 micrograms per millilitre by week 20, and brains were collected 5 months after implantation. Degeneration was measured as the ratio of the dentate gyrus area on the injected side to that on the uninjected side on coronal sections, and compared between 15 sham-treated and 16 mAb11-treated 5xFAD mice injected with the tau vector by unpaired two-tailed Student's t test. Human tau (HT7), phosphorylated tau (AT8), amyloid (4G8) and the microglial markers Iba1 and CD68 were measured by immunohistochemistry.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that the ratio of dentate gyrus area between the injected and uninjected hippocampus was similar in mAb11-treated and sham-treated mice, so the treatment did not significantly reduce the degeneration caused by tau overexpression, and that phosphorylated tau (AT8) immunoreactivity also did not differ between the groups in either hippocampus. Favourable effects were seen on other measures: human tau (HT7) immunoreactivity fell significantly in the injected hippocampus of treated 5xFAD mice but not in wild-type mice given the same vector, tau-positive dystrophic neurites around plaques were significantly reduced, and the coverage of plaques by Iba1- and CD68-positive microglia significantly increased. Total amyloid area was unchanged, with fewer but larger and more compact plaques (average plaque area 303 square micrometres in sham-treated against 495 in treated mice). The authors conclude that anti-amyloid beta immunisation enhances microglial activity around neuritic plaques and mitigates part of the tau-induced pathological manifestations, while not significantly reducing tau-induced neurodegeneration in the dentate gyrus."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid beta immunotherapy",
+    "tau",
+    "microglia",
+    "5xFAD mouse",
+    "dentate gyrus",
+    "neurodegeneration"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "mAb11 anti-amyloid beta monoclonal antibody"
+    },
+    {
+      "type": "model",
+      "name": "5xFAD mouse with AAV-mediated human 4R0N tau overexpression"
+    },
+    {
+      "type": "protein",
+      "name": "tau"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33225991/"
+  },
+  "id": "DF000000099523",
+  "url": "https://deepfind.com/r/DF000000099523",
+  "content_hash": "sha256:1a014511ae226cdf09c5b1762b3fb2ce93b03ac7a71c7006003bde29e4b25cba",
+  "field": "Medicine"
+}

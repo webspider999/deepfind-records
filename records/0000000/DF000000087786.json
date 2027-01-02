@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The groups were small and not randomised, and baseline fractional anisotropy of the hippocampal cingulum differed across the groups (0.34, 0.38 and 0.34; p = 0.05). The authors say that very small effects could have been missed, but that medium effects right after training are unlikely. The intervals at 3 months were wider. Only three tracts were measured, so changes elsewhere in the brain would not be seen. The result does not cover training longer than 10 weeks, younger or unimpaired people, or people with moderate or severe dementia. Two of the 11 people in cognitive training had no usable training data."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5357643",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5357643/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "No Evidence That Short-Term Cognitive or Physical Training Programs or Lifestyles Are Related to Changes in White Matter Integrity in Older Adults at Risk of Dementia.",
+      "authors": "Fissler P, Müller HP, Küster OC, Laptinskaya D, Thurm F, Woll A et al.",
+      "journal": "Frontiers in human neuroscience",
+      "year": "2017",
+      "doi": "10.3389/fnhum.2017.00110",
+      "pmid": "28373835",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusion; estimates in Results, Table 2",
+    "evidence_quote": "First, we found no evidence that short-term cognitive and physical training programs do affect the integrity of hippocampus-related and prefrontal white matter tracts in older adults at risk of dementia."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017"
+  },
+  "summary": "In a small non-randomised trial, 10 weeks of computer-based cognitive training or of physical exercise did not significantly change white matter on brain scans, compared with a waiting-list group, in older adults with memory problems at risk of dementia (39 people analysed, published paper).",
+  "claim": "Ten weeks of computer-based cognitive training or of mixed physical exercise raises white matter integrity, measured as fractional anisotropy in the genu of the corpus callosum, fornix and hippocampal cingulum, compared with a waiting-list control in older adults at risk of dementia.",
+  "tested_on": {
+    "description": "Adults aged 55 or older in Ulm and Konstanz, Germany, with memory complaints and measured or clinically apparent memory impairment. People with moderate or severe dementia were excluded. 47 people joined the scan part and 39 were analysed: 11 in cognitive training, 12 in physical training and 16 controls. Group mean ages were 70.5 to 74.0 years.",
+    "sample_size": 39,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Controlled trial without randomisation. Groups were balanced for age, sex, education and a screening score. Cognitive training was 50 one-hour home computer sessions on sound processing and working memory. Physical training was 20 one-hour group sessions plus 30 home sessions of 20 minutes, with aerobic, strength, coordination, balance and flexibility exercises. Controls continued daily life as usual. Diffusion MRI before, after and 3 months later gave a combined fractional anisotropy score for the three tracts. Mixed-effects models compared the changes.",
+    "design": "non-randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant effect of either training on the combined white matter score. Effect sizes (Hedges' g, positive favours training) right after training were -0.09 for cognitive training (95% CI -0.43 to 0.22, p = 0.57) and 0.03 for physical training (95% CI -0.41 to 0.47, p = 0.85). At 3 months they were -0.14 (95% CI -0.90 to 0.57, p = 0.41) and -0.18 (95% CI -0.79 to 0.40, p = 0.49). None of the three single tracts changed significantly either (all p at least 0.16). Neither training significantly improved overall cognition compared with controls. Cognitive training skills rose in the cognitive training group (p = 0.008) and physical fitness rose in the exercise group (p = 0.02). At baseline, better physical fitness went with higher fornix values (r = 0.35, p = 0.03). The authors conclude that they found no evidence that short-term training affects these tracts, and that long-term activity might."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia risk",
+    "cognitive training",
+    "physical exercise",
+    "white matter",
+    "diffusion MRI"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Computer-based cognitive training"
+    },
+    {
+      "type": "other",
+      "name": "Multimodal physical training"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28373835/"
+  },
+  "id": "DF000000087786",
+  "url": "https://deepfind.com/r/DF000000087786",
+  "content_hash": "sha256:77e93fb24e0d85de9da4b88e572a7af5ec01f4a675ad5078f72c6f7ded8d9f3c",
+  "field": "Medicine"
+}

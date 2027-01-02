@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The groups were small and the contactin 5 values varied widely, so a difference in level is not excluded. Only cortex was examined, and only at death. The study measured the total amount of the protein, not its location in the cell, its processing or its function. It did not test whether variants of the CNTN5 gene affect the risk of Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3618446",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3618446/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Prion protein is decreased in Alzheimer's brain and inversely correlates with BACE1 activity, amyloid-β levels and Braak stage.",
+      "authors": "Whitehouse IJ, Miners JS, Glennon EB, Kehoe PG, Love S, Kellett KA et al.",
+      "journal": "PloS one",
+      "year": "2013",
+      "doi": "10.1371/journal.pone.0059554",
+      "pmid": "23577068",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers from the abstract and section Results, Table 1",
+    "evidence_quote": "If CNTN5 has a role in the development of AD it appears not to be related to CNTN5 expression level."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "Post-mortem study: the level of contactin 5, a protein whose gene had been linked to Alzheimer's disease, did not differ significantly between Alzheimer's and control cortex, with widely varying values, and did not correlate with amyloid (24 against 24 brains, published paper).",
+  "claim": "The level of contactin 5 (CNTN5) protein in the cortex differs between people with sporadic Alzheimer's disease and age-matched controls, and correlates with the amount of amyloid beta.",
+  "tested_on": {
+    "description": "Post-mortem cortex from 24 people with sporadic Alzheimer's disease (mean age 82.5 years) and 24 controls without dementia (mean age 76.5 years), from the South West Dementia Brain Bank in Bristol, UK.",
+    "sample_size": 48,
+    "sample_unit": "people (post-mortem brains)"
+  },
+  "method": {
+    "description": "Case-control comparison of post-mortem tissue. Contactin 5 was measured by immunoblotting, an antibody test for protein, relative to actin. Group levels were compared. One-tailed Spearman correlations were run with plaque load and with soluble and insoluble amyloid beta. Prion protein was measured in the same samples.",
+    "design": "case-control study (post-mortem brain tissue)"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in contactin 5 between Alzheimer's and control brains. The abstract gives p = 0.217 and Table 1 gives p = 0.167. The table's mean was higher in Alzheimer's disease but with a wide spread: 2.78 ± 0.96 against 1.00 ± 0.17 arbitrary units (mean ± standard error). Contactin 5 also did not correlate significantly with plaque load (rs = 0.040, p = 0.393), soluble amyloid beta (rs = 0.113, p = 0.223) or insoluble amyloid beta (rs = 0.169, p = 0.125). The other protein tested, prion protein, was 49% lower in Alzheimer's disease (p = 0.014) and correlated inversely with all three amyloid measures. The authors conclude that if contactin 5 has a role in Alzheimer's disease, it appears not to be related to its expression level. They add that its place within the cell may still be altered."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "contactin 5",
+    "CNTN5",
+    "amyloid",
+    "post-mortem brain",
+    "protein expression"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "contactin 5 (CNTN5)"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23577068/"
+  },
+  "id": "DF000000080414",
+  "url": "https://deepfind.com/r/DF000000080414",
+  "content_hash": "sha256:229d871b32229b95833e671510c36fc6ce7dc31b5f907063b0187b65cdd410a6",
+  "field": "Medicine"
+}

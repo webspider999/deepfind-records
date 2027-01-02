@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors state that the sample was too small to detect modest differences and that few participants had very large lesion volumes. They stress that the findings do not suggest that white matter lesions are benign, since a large body of literature links them to worse cognition. There was no brain imaging of a cognitively normal comparison group. The study looked at one time point in a convenience sample, mostly with controlled blood pressure. It does not cover people with dementia, stroke or severe small vessel disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5790236",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5790236/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Impaired memory is more closely associated with brain beta-amyloid than leukoaraiosis in hypertensive patients with cognitive symptoms.",
+      "authors": "Smith EE, Muzikansky A, McCreary CR, Batool S, Viswanathan A, Dickerson BC et al.",
+      "journal": "PloS one",
+      "year": "2018",
+      "doi": "10.1371/journal.pone.0191345",
+      "pmid": "29381739",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, Table 2",
+    "evidence_quote": "White matter hyperintensity volume, silent brain infarcts and microbleeds were not associated with neuropsychological test scores."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018"
+  },
+  "summary": "In people over 60 with high blood pressure and early cognitive symptoms but no dementia, the volume of white matter lesions on MRI showed no statistically significant association with executive function, processing speed or memory scores (67 people, published paper).",
+  "claim": "In older people with hypertension and cognitive symptoms without dementia, a larger volume of white matter hyperintensities on MRI is associated with worse executive function and slower psychomotor processing speed.",
+  "tested_on": {
+    "description": "67 people older than 60 years (mean age 75.0 years, 49% women) with a history of treated hypertension and a Clinical Dementia Rating of 0.5. 22 had mild cognitive impairment and 45 had subjective cognitive concerns only. None had dementia or a history of symptomatic stroke. They came from a US Alzheimer's Disease Research Center.",
+    "sample_size": 67,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study. White matter hyperintensity volume was measured on 3.0 T MRI as a percentage of intracranial volume. Amyloid was measured by PET with Pittsburgh Compound B. Tests of episodic memory, executive function and processing speed were turned into z scores, where lower is worse. Linear regression was adjusted for age and years of education.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between white matter lesion volume and any cognitive score. For each increase of 1% of intracranial volume, the change in z score was -0.16 for executive function (95% CI -0.50 to 0.18, p = 0.35), -0.04 for processing speed (95% CI -0.32 to 0.24, p = 0.77) and -0.02 for memory (95% CI -0.40 to 0.36, p = 0.91). The abstract says the same of silent brain infarcts and microbleeds. In contrast, each 0.1 unit more amyloid on PET went with a 0.14 lower memory score (95% CI -0.28 to -0.01, p = 0.04). The authors note that this would not remain significant after correction for three cognitive outcomes. Amyloid was not significantly associated with executive function (p = 0.07) or speed (p = 0.21). The authors say this suggests a prominent role for Alzheimer pathology in the cognitive symptoms of such patients, and call their findings exploratory.",
+    "p_value": 0.35,
+    "effect": {
+      "measure": "change in executive function z score per increase of 1% of intracranial volume in white matter hyperintensities (negative means worse)",
+      "value": -0.16,
+      "interval_low": -0.5,
+      "interval_high": 0.18,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "hypertension",
+    "white matter hyperintensities",
+    "mild cognitive impairment",
+    "amyloid PET",
+    "executive function"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "White matter hyperintensity volume"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29381739/"
+  },
+  "id": "DF000000090987",
+  "url": "https://deepfind.com/r/DF000000090987",
+  "content_hash": "sha256:4f907d39bdb87b5f612d7fd75447369abee8802afabe3e46a7e682587cce86a8",
+  "field": "Medicine"
+}

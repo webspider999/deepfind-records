@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers total plasma clusterin measured with one ELISA at one time point, in clinically diagnosed people at one Swedish clinic. It does not cover clusterin in spinal fluid, prediction of later disease, or clusterin gene variants. Some comparison groups were small, such as 12 people with Parkinson's disease dementia. The paper gives no sensitivity, specificity or exact p-value for Alzheimer's disease against controls."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3509147",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3509147/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "No diagnostic value of plasma clusterin in Alzheimer's disease.",
+      "authors": "Silajdžić E, Minthon L, Björkqvist M, Hansson O",
+      "journal": "PloS one",
+      "year": "2012",
+      "doi": "10.1371/journal.pone.0050237",
+      "pmid": "23209684",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; levels from Table 1",
+    "evidence_quote": "In the current study, we did not observe increased plasma levels in AD subjects compared to controls and we have found that plasma clusterin levels could not discriminate AD subjects from healthy controls, nor with subjects with other dementias."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012"
+  },
+  "summary": "In a Swedish memory clinic study, plasma clusterin measured by ELISA did not differ significantly between people with Alzheimer's disease, healthy controls and people with other dementias, so it could not tell them apart (127 people with Alzheimer's and 171 controls, published paper).",
+  "claim": "The plasma level of clusterin distinguishes people with Alzheimer's disease from healthy controls and from people with other dementias.",
+  "tested_on": {
+    "description": "People recruited at the memory disorder clinic of Skåne University Hospital, Malmö, Sweden: 127 with probable Alzheimer's disease (mean age 75), 171 healthy controls (mean age 74), 82 with other dementias (34 Lewy body dementia, 12 Parkinson's disease with dementia, 17 frontotemporal dementia, 19 vascular dementia) and 30 with depression. Diagnoses were clinical.",
+    "sample_size": 298,
+    "sample_unit": "people (127 with Alzheimer's disease and 171 controls)"
+  },
+  "method": {
+    "description": "Case-control comparison of banked, non-fasting EDTA plasma. Clusterin was measured in duplicate with a commercial ELISA. Groups were compared with a Kruskal-Wallis test, then Mann-Whitney tests on each pair with Bonferroni adjustment. Regression tested the relation with the Mini-Mental State Examination (MMSE, higher is better).",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports that plasma clusterin \"did not differ between controls and patients with AD, DLB, VaD, FTD or PDD\". Mean levels were 33.3 µg/ml (SD 4.8) in controls, 33.3 (3.9) in Alzheimer's disease, 33.2 (4.4) in Lewy body dementia, 33.3 (2.1) in frontotemporal dementia, 35.0 (4.5) in vascular dementia and 34.1 (3.4) in Parkinson's disease with dementia. People with depression had a higher level, 38.6 (5.6), than controls and the Alzheimer's, Lewy body and frontotemporal groups (p<0.001). In Alzheimer's disease clusterin was only weakly correlated with MMSE score (r² 0.041, p = 0.03), with higher clusterin going with better scores. The authors conclude that their results suggest plasma clusterin levels have no diagnostic value for Alzheimer's disease."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "clusterin",
+    "plasma biomarker",
+    "diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Clusterin"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23209684/"
+  },
+  "id": "DF000000079638",
+  "url": "https://deepfind.com/r/DF000000079638",
+  "content_hash": "sha256:a64156f89517e55ab35a1a1a22b0b217bde98e8f956c54a90a327be9142b0ede",
+  "field": "Medicine"
+}

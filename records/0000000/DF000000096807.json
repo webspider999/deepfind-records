@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers one prime and boost schedule, one dose of each vector, two immunogens and two starting ages, 13 and 22 weeks. Groups held 4 or 7 mice of both sexes with no power calculation, so a real benefit could have been missed; survival in fact favoured the vaccinated mice, 60% against 30%, without reaching significance. The vaccines raised no detectable tau-specific T cell or antibody response, so the result speaks to this regimen and not to tau immunotherapy that does raise antibodies. Tau was measured as AT8 phosphorylation in hippocampus and dorsal dentate gyrus at a single time point, and tangle counts, amyloid and memory were not measured, only motor capacity. This is a study in mice and does not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7157204",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7157204/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Tauopathy Analysis in P301S Mouse Model of Alzheimer Disease Immunized With DNA and MVA Poxvirus-Based Vaccines Expressing Human Full-Length 4R2N or 3RC Tau Proteins.",
+      "authors": "García-Arriaza J, Marín MQ, Merchán-Rubira J, Mascaraque SM, Medina M, Ávila J et al.",
+      "journal": "Vaccines",
+      "year": "2020",
+      "doi": "10.3390/vaccines8010127",
+      "pmid": "32183198",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections 3.4 MVA-Tau4R2N does not Reduce Significantly Hyperphosphorylated Tau in the Brains of Vaccinated Transgenic P301S Mice and 3.5, with Figures 5 and 6",
+    "evidence_quote": "Immunization of transgenic P301S mice, a mouse model for tauopathies, with a DNA-Tau prime/MVA-Tau boost approach showed no significant differences in the hyperphosphorylation of tau, motor capacity and survival rate, when compared to non-vaccinated mice."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-03"
+  },
+  "summary": "Controlled experiment in transgenic P301S tau mice: DNA prime and modified vaccinia virus Ankara boost vaccines carrying human tau 4R2N or 3RC gave no statistically significant difference in hyperphosphorylated tau, rotarod performance or survival, in groups of 4 to 7 mice (published paper).",
+  "claim": "A DNA prime and modified vaccinia virus Ankara boost vaccination with vectors expressing human full-length 4R2N tau or the 3RC tau fragment, 100 micrograms of DNA into muscle followed 4 weeks later by 2 x 10^7 plaque-forming units of the MVA vector into the abdomen, lowers hyperphosphorylated tau and protects motor capacity and survival in transgenic P301S mice.",
+  "tested_on": {
+    "description": "Transgenic P301S mice, line B6;C3-Tg(Prnp-MAPT*P301S)PS19Vle/J backcrossed to C57BL/6, which carry mutant human microtubule-associated protein tau driven by the mouse prion-protein promoter. Male and female mice were used, 13 weeks old at the start of the 4R2N study and 22 weeks old at the start of the 3RC study. Wild-type C57BL/6 mice given PBS served as an extra control in the first study."
+  },
+  "method": {
+    "description": "Controlled animal experiment with a control immunisation. Mice received 100 micrograms of DNA-Tau4R2N or DNA-Tau3RC into muscle, or the empty DNA vector, and 4 weeks later a boost of 2 x 10^7 plaque-forming units of MVA-Tau4R2N or MVA-Tau3RC into the abdomen, or wild-type MVA. The 4R2N study used 4 mice per group, immunised at weeks 13 and 17 and killed at week 31. The 3RC study used 7 mice per group in the text and 6 to 7 in the Figure 6A legend, immunised at weeks 22 and 26 and killed at week 48. Hyperphosphorylated tau was measured in hippocampus by western blot as the ratio of the AT8 signal, which reads tau phosphorylated at serine 202 and threonine 205, to total tau, and in the dorsal dentate gyrus by counting cells stained for AT8. Motor capacity was measured as latency to fall from an accelerating rotarod at weeks 34, 41 and 47, and survival was followed to week 48. Tau measures were compared by one-way analysis of variance with Dunnett's correction, the rotarod by Student's t test and survival by a Kaplan-Meier log-rank test.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that in the 4R2N study hippocampal hyperphosphorylated tau was lower after DNA-Tau4R2N and MVA-Tau4R2N immunisation than in mice given the empty DNA vector and wild-type MVA, but the difference was not statistically significant. The count of cells holding hyperphosphorylated tau in the dorsal dentate gyrus was lower as well, again without statistical significance. In the 3RC study the two groups showed similar levels of hyperphosphorylated tau on western blot and similar numbers of stained cells. Latency to fall from the rotarod decreased with time in all animals, with no statistically significant difference between vaccinated and control mice at months 8, 9.5 and 11. Survival at week 48 was 60% in vaccinated mice against 30% in control mice, which the paper reports as not significant. No exact p-values are given for these comparisons. In the companion immunogenicity work in BALB/c and C57BL/6 mice, neither vaccine raised tau-specific T cell or antibody responses. The authors conclude that this well-established prime and boost regimen is not sufficient to trigger tau-specific T and B cell responses or to induce a protective effect against tauopathy in this P301S model."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "tau",
+    "active immunotherapy",
+    "vaccine",
+    "modified vaccinia virus Ankara",
+    "P301S mice",
+    "tauopathy"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "MVA-Tau4R2N and MVA-Tau3RC vaccines"
+    },
+    {
+      "type": "protein",
+      "name": "tau"
+    },
+    {
+      "type": "gene",
+      "name": "MAPT"
+    },
+    {
+      "type": "model",
+      "name": "P301S (PS19) transgenic mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32183198/"
+  },
+  "id": "DF000000096807",
+  "url": "https://deepfind.com/r/DF000000096807",
+  "content_hash": "sha256:c949e4da6d30e966da79f2d8d20195c37783768b7d1dd7f85a8164abbd5f7317",
+  "field": "Medicine"
+}

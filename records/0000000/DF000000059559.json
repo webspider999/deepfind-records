@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One dose, one route and 14 days of treatment, in male mice only, at an early stage of pathology, with 3 to 5 mice per group. Only staining of brain sections was measured, not memory, behaviour or survival, and the authors did not report drug levels in the brain for these mice. The authors say the regimen may have been too small or too short and that it will be optimised, so the result does not rule out an effect at another dose, route or duration, or in older mice. Results in mice do not show what happens in people with Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10426186",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426186/",
+    "licence": "CC BY 4.0|PUBLICDOMAINZERO 1.0",
+    "original_labels": {
+      "title": "Profiling tyrosine kinase inhibitors as AD therapeutics in a mouse model of AD.",
+      "doi": "10.1186/s13041-023-01051-9",
+      "pmid": "37580778"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, concluding paragraph; also Abstract and the results paragraphs on amyloid plaques and on tau hyperphosphorylation",
+    "evidence_quote": "In contrast to the therapeutic efficacy of ibrutinib, PD180970 did not alter amyloidogenesis or neuroinflammation but exacerbated tau hyperphosphorylation in 5xFAD mice."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "Controlled experiment in 5xFAD mice: 14 days of the tyrosine kinase inhibitor PD180970 left amyloid plaque number and gliosis unchanged and raised phosphorylated tau in the cortex, while ibrutinib in the same experiment lowered all three (3 to 5 mice per group, published paper).",
+  "claim": "PD180970, a tyrosine kinase inhibitor of breakpoint cluster region-Abelson kinase, given at 10 mg/kg into the abdomen once a day for 14 days, reduces amyloid plaque deposition, tau hyperphosphorylation and glial activation in 3.5 to 4-month-old male 5xFAD mice.",
+  "tested_on": {
+    "description": "Male 5xFAD mice aged 3.5 to 4 months, which the authors treat as a model of the early phase of Alzheimer's disease. Each treatment group held 3 to 5 mice, and the staining was quantified on 15 to 21 brain slices per group."
+  },
+  "method": {
+    "description": "Controlled animal experiment. Mice were injected into the abdomen once a day for 14 consecutive days with vehicle (10% DMSO, 40% PEG300, 5% Tween80 and 45% saline), ibrutinib 10 mg/kg, PD180970 10 mg/kg or cabozantinib 10 mg/kg. Brain sections were then stained by immunofluorescence and measured in the cortex, subiculum and hippocampal CA1 region for amyloid-beta plaques with the 4G8 antibody, the amyloid-degrading enzyme neprilysin, phosphorylated tau at Thr212 and Ser214 with AT100 and at Thr231 with AT180, the tau kinases DYRK1A and phosphorylated CDK5, microglia with Iba-1, and astrocytes with GFAP. Treatments were compared with vehicle and with each other.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that PD180970 had no significant effect on amyloid-beta plaque accumulation in the cortex or subiculum and did not affect neprilysin levels, while ibrutinib significantly reduced plaque deposition and raised neprilysin. PD180970 significantly increased phosphorylated tau at Thr212 and Ser214 in the cortex compared with vehicle and significantly raised the tau kinase DYRK1A in cortex and CA1, while it did not alter phosphorylated tau at Thr231. It did not change astrocyte staining, and no significant change in microglial staining against vehicle is reported for it, although its Iba-1 intensity and labelled area in CA1 were significantly higher than after ibrutinib. PD180970 did, like the other two drugs, significantly lower phosphorylated CDK5 in CA1. The authors conclude that PD180970 did not alter amyloidogenesis or neuroinflammation but exacerbated tau hyperphosphorylation, and that off-target effects, or a dose, period or route that was not right for this purpose, may explain why it failed where the related inhibitors nilotinib and dasatinib have worked in other models."
+  },
+  "failure_type": "opposite_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "tyrosine kinase inhibitor",
+    "PD180970",
+    "Bcr-Abl",
+    "tau phosphorylation",
+    "amyloid plaques",
+    "neuroinflammation",
+    "drug repurposing"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "PD180970"
+    },
+    {
+      "type": "protein",
+      "name": "Bcr-Abl kinase"
+    },
+    {
+      "type": "model",
+      "name": "5xFAD mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37580778/"
+  },
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "id": "DF000000059559",
+  "url": "https://deepfind.com/r/DF000000059559",
+  "content_hash": "sha256:36db0020463721b43c9f4ef30ce808dabee98127fca78d7e34ea82fffc34d3a4",
+  "field": "Medicine"
+}

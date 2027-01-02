@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers one dose, 12 months, and Japanese older adults without dementia, not people with diagnosed Alzheimer's disease. The authors name the small number of participants as a limitation, so smaller effects cannot be ruled out. Green tea drinking outside the study was not restricted, and theanine was found in blood cells of the placebo group. The trial did not measure whether matcha prevents dementia. The paper describes the sign of its estimates inconsistently, so they should not be read as favouring either group."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11364242",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11364242/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Effect of matcha green tea on cognitive functions and sleep quality in older adults with cognitive decline: A randomized controlled study over 12 months.",
+      "authors": "Uchida K, Meno K, Korenaga T, Liu S, Suzuki H, Baba Y et al.",
+      "journal": "PloS one",
+      "year": "2024",
+      "doi": "10.1371/journal.pone.0309287",
+      "pmid": "39213264",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Results, effect of 12-month matcha consumption; Table 4; Abstract, results",
+    "evidence_quote": "Other cognitive functions including the primary outcomes (MoCA-J and ADCS-MCI-ADL) showed no significant changes in the matcha group compared with the placebo control group."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "Randomised trial in Japan: 2 g of matcha green tea daily for 12 months gave no statistically significant difference from placebo in cognition (MoCA-J) or daily living scores in older adults with subjective decline or mild cognitive impairment (99 people, published paper).",
+  "claim": "In adults aged 60 to 85 with subjective cognitive decline or mild cognitive impairment, 2 g of matcha green tea powder daily for 12 months improves scores on the Montreal Cognitive Assessment (MoCA-J) and on activities of daily living (ADCS-MCI-ADL) compared with placebo.",
+  "tested_on": {
+    "description": "99 community-dwelling adults aged 60 to 85 in Japan, without dementia: 64 with subjective cognitive decline and 35 with mild cognitive impairment. Mean age 72.1 years with matcha and 71.9 with placebo. 28.6% (matcha) and 30.0% (placebo) carried APOE ε4.",
+    "sample_size": 99,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Randomised, double-blind, placebo-controlled trial over 12 months. 49 people were assigned to nine capsules a day holding 2 g of matcha (170.8 mg catechins, 48.1 mg theanine, 66.2 mg caffeine) and 50 to cornstarch capsules. Primary outcomes were MoCA-J (cognition) and ADCS-MCI-ADL (daily living), for both of which higher is better. Other cognitive tests, a computerised test battery, sleep quality (PSQI) and brain imaging were also measured. Changes from baseline were compared with a mixed-effects model.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between matcha and placebo in change to 12 months on either primary outcome: P = 0.175 for MoCA-J (estimate 0.70, SE 0.51) and P = 0.949 for ADCS-MCI-ADL (0.05, SE 0.82). MMSE-J (P = 0.242), ADAS-Jcog (P = 0.458) and RBANS (P = 0.967) did not differ significantly either, nor did amyloid PET, done in 24 people (P = 0.456). One of six computerised domain scores, social acuity (perception of facial emotion), was reported as significantly improved (difference -1.39, 95% confidence interval -2.78 to 0.002, P = 0.028), but not in the per-protocol analysis (P = 0.077). Sleep quality showed what the authors call a trend toward improvement (P = 0.088). The authors conclude that regular matcha could improve emotional perception and sleep quality, and suggest that the primary tests may not be sensitive to slight decline."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "matcha",
+    "green tea",
+    "mild cognitive impairment",
+    "subjective cognitive decline",
+    "nutrition",
+    "prevention"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Matcha green tea powder"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39213264/"
+  },
+  "id": "DF000000064603",
+  "url": "https://deepfind.com/r/DF000000064603",
+  "content_hash": "sha256:cb74e894e8403c9e0b8cf90ad7b26a8c412a6d2844791277165531e9474c6610",
+  "field": "Medicine"
+}

@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The groups were very small, so a real difference on the story tasks could have been missed. Patients passed the story questions less often than controls, without statistical significance. It covers one set of dolls-and-story questions and 15 cartoons, mild and moderate dementia, and English speakers from one clinic. People with psychosis, depression or other mood disorders were excluded. It does not show that theory of mind is intact in Alzheimer's dementia, only that these tasks did not single it out. Other theory of mind tests were not tried."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4269983",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4269983/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Can theory of mind deficits be measured reliably in people with mild and moderate Alzheimer's dementia?",
+      "authors": "Choong CS, Doody GA",
+      "journal": "BMC psychology",
+      "year": "2013",
+      "doi": "10.1186/2050-7283-1-28",
+      "pmid": "25566376",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, Cartoon joke task and Alzheimer's disease; numbers in Results and Abstract",
+    "evidence_quote": "However, as both AD groups were impaired on the control slapstick jokes in addition to the mental state ToM jokes, it cannot be inferred that this is secondary to a theory of mind deficit."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "In a small study, simplified story tasks and cartoon jokes did not isolate a theory of mind deficit in Alzheimer's dementia: story scores did not differ significantly from controls, and patients also did worse on control jokes needing no theory of mind (16 patients, 11 controls, published paper).",
+  "claim": "Simplified first- and second-order false belief stories and single-image cartoon jokes can measure a specific deficit in theory of mind (understanding what others think or believe) in people with mild to moderate Alzheimer's dementia, compared with healthy controls of similar age.",
+  "tested_on": {
+    "description": "27 adults aged 65 to 87 years, recruited through a memory clinic in the UK: 7 with mild and 9 with moderate probable Alzheimer's dementia (NINCDS/ADRDA criteria), and 11 healthy controls, spouses or relatives of people attending the clinic or a local Alzheimer's café. Mean MMSE was 22.3 in the mild group and 16.3 in the moderate group (a lower score means worse cognition).",
+    "sample_size": 27,
+    "sample_unit": "people (16 with Alzheimer's dementia, 11 controls)"
+  },
+  "method": {
+    "description": "Case-control comparison of test scores. The story task was acted out with dolls in short sentences, with questions asked as the story went on to spare memory. People who failed the factual questions were left out of its analysis, and only those who passed the first-order question went on to the second-order one. The cartoon task had five jokes on false belief, five on deception and five slapstick jokes as a control that needs no theory of mind. Groups were compared with Fisher's exact test (stories) and with Kruskal-Wallis and Mann-Whitney tests (cartoons).",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between patients and controls on the first-order story question (7 of 12 patients and 10 of 11 controls passed, p = 0.155) or the second-order one (5 of 7 and 10 of 10 passed, p = 0.154). Four of the 16 patients failed the factual questions and could not be assessed on the story task. Earlier studies had found patients worse on second-order stories, and the authors say that their simpler version may be why no difference showed here. On the cartoons, patients scored significantly lower than controls on false belief jokes (p = 0.012 across the three groups) and deception jokes (p = 0.004). They also scored lower on the control slapstick jokes (p = 0.007), and scores did not differ significantly between joke types within any group. The authors say the lower cartoon scores therefore cannot be put down to a theory of mind deficit. They conclude that the cartoon jokes are \"not a suitable test to use in this population\" and that current tests show no specific theory of mind deficit in Alzheimer's dementia, while calling the small sample a major limitation."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "theory of mind",
+    "social cognition",
+    "neuropsychological test",
+    "false belief task"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "First- and second-order false belief story task"
+    },
+    {
+      "type": "method",
+      "name": "Theory of mind cartoon joke task"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25566376/"
+  },
+  "id": "DF000000083518",
+  "url": "https://deepfind.com/r/DF000000083518",
+  "content_hash": "sha256:712876e973539b3aa46554a023ebc4044ec912442a441668cc62b99126c2a1cf",
+  "field": "Medicine"
+}

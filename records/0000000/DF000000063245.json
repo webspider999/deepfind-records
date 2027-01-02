@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that the relatively small sample may have led to a missed difference. Only four CpG sites were examined, in whole blood, at one time point and in Japanese patients. The authors did not examine how blood values relate to the brain, so the result does not cover MAPT expression or methylation in brain tissue. It does not cover tau protein in blood or spinal fluid. Clinical diagnosis was used. More patients than controls carried the APOE ε4 risk variant (27 against 7)."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11114303",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11114303/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Blood MAPT expression and methylation status in Alzheimer's disease.",
+      "authors": "Mori H, Yoshino Y, Ueno M, Funahashi Y, Kumon H, Ozaki Y et al.",
+      "journal": "PCN reports : psychiatry and clinical neurosciences",
+      "year": "2022",
+      "doi": "10.1002/pcn5.65",
+      "pmid": "38868661",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results",
+    "evidence_quote": "No significant differences in MAPT mRNA expression levels were found between AD and control subjects (AD 0.97 ± 0.49 vs. control 1.0 ± 0.64, p = 0.62)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-12"
+  },
+  "summary": "In a case-control study, tau gene (MAPT) mRNA level and DNA methylation at four sites, measured in blood, did not differ statistically significantly between 50 people with Alzheimer's disease and 50 healthy controls (published paper).",
+  "claim": "The level of MAPT messenger RNA and the DNA methylation rate at four CpG sites upstream of MAPT exon 1, measured in whole blood, differ between people with probable Alzheimer's disease and cognitively normal controls, so that they could serve as blood biomarkers.",
+  "tested_on": {
+    "description": "50 outpatients with probable Alzheimer's disease (17 men and 33 women, mean age 78.3 years, mean Mini-Mental State Examination score 19.2) from two hospitals in Ehime, Japan, and 50 controls without cognitive impairment (11 men and 39 women, mean age 76.2 years). All were unrelated Japanese people. Half of the patients took an acetylcholinesterase inhibitor.",
+    "sample_size": 100,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control study. MAPT messenger RNA in whole blood was measured by quantitative PCR relative to the reference gene GAPDH. The methylation rate of four CpG sites (places where DNA can carry a methyl mark) was measured by pyrosequencing. Groups were compared with the Mann-Whitney U test. Correlations with age, illness duration and cognitive and psychiatric scores were tested with Spearman's rank correlation and Bonferroni correction.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in blood MAPT messenger RNA between patients and controls (0.97 ± 0.49 against 1.0 ± 0.64, mean and standard deviation, p = 0.62). The average methylation rate of the four sites was 6.99 ± 1.54 in patients and 7.15 ± 1.47 in controls (p = 0.41). No single site differed statistically significantly (p = 0.33 to 0.51). Methylation was not correlated with MAPT messenger RNA. Among patients, average methylation was correlated with age of onset, a dementia severity scale (ADAS) and the Mini-Mental State Examination score, but this did not survive Bonferroni correction. MAPT messenger RNA was higher in the 25 patients taking acetylcholinesterase inhibitors than in the 25 not taking them (1.12 ± 0.59 against 0.83 ± 0.33, p = 0.049). The 25 untreated patients did not differ statistically significantly from controls either (p = 0.58). The authors conclude that these blood measures \"do not appear useful as biomarkers for AD\", or that the sites examined do not matter for MAPT expression or the disease.",
+    "p_value": 0.62
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "blood biomarker",
+    "tau",
+    "MAPT",
+    "DNA methylation",
+    "gene expression"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "MAPT"
+    },
+    {
+      "type": "method",
+      "name": "blood MAPT mRNA and CpG methylation measurement"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38868661/"
+  },
+  "id": "DF000000063245",
+  "url": "https://deepfind.com/r/DF000000063245",
+  "content_hash": "sha256:a981441fd6c7007a63c1ca6e49830d123d6feaed202dc294060466792ec2b2cf",
+  "field": "Medicine"
+}

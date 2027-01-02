@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers inherited liability to the two bowel diseases in people of European ancestry. It was not split by sex or age. It does not test bowel disease treatment, severity or flare-ups. The authors state more than 85% power to detect an odds ratio of 1.10, so smaller effects are less well covered. They say that some influence of the variants by other routes might remain."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9421062",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9421062/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Effects of ulcerative colitis and Crohn's disease on neurodegenerative diseases: A Mendelian randomization study.",
+      "doi": "10.3389/fgene.2022.846005",
+      "pmid": "36046231"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers in the Abstract and section Results",
+    "evidence_quote": "The results from three different estimation methods of MR analyses suggested that UC or CD did not play a role in the development of AD, PD, or ALS."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "Mendelian randomisation study using published genetic data: genetically predicted ulcerative colitis and Crohn's disease were not significantly associated with the risk of Alzheimer's disease in people of European ancestry (published paper).",
+  "claim": "Ulcerative colitis or Crohn's disease, as genetically predicted, causally raises the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Published genetic summary data from people of European ancestry. Ulcerative colitis: 6,968 patients and 20,464 controls. Crohn's disease: 5,956 patients and 14,927 controls. Alzheimer's disease: 71,880 cases and 383,378 controls from a published genome-wide meta-analysis.",
+    "sample_size": 455258,
+    "sample_unit": "people in the Alzheimer's disease data"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. Independent variants linked to each bowel disease at genome-wide significance were used. The inverse variance weighted method was primary, supported by the weighted median and MR-Egger methods. The analysis was repeated with variants from a second genetic study of the bowel diseases, and in the reverse direction. Significance was set at p < 0.008 to allow for six comparisons. Parkinson's disease and amyotrophic lateral sclerosis were tested in the same way.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant association with Alzheimer's disease for genetically predicted ulcerative colitis (odds ratio 1.00, 95% CI 0.99 to 1.00, p = 0.57) or Crohn's disease (odds ratio 1.00, 95% CI 0.99 to 1.00, p = 0.26). The weighted median and MR-Egger methods, and the repeat with a second set of variants, gave the same picture. In the reverse direction, genetically predicted Alzheimer's disease showed no causal effect on either bowel disease. Parkinson's disease and amyotrophic lateral sclerosis were not associated either. The authors conclude that the links seen in earlier observational studies may result from potential biases."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "ulcerative colitis",
+    "Crohn's disease",
+    "inflammatory bowel disease"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Ulcerative colitis (genetically predicted)"
+    },
+    {
+      "type": "other",
+      "name": "Crohn's disease (genetically predicted)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36046231/"
+  },
+  "id": "DF000000108059",
+  "url": "https://deepfind.com/r/DF000000108059",
+  "content_hash": "sha256:8948d256c1b0948816f4e378e16f7426bae570eb19f8886b01cfbc96c2f992de",
+  "field": "Medicine"
+}

@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The paper gives no Dementia Rating Scale scores for each group, no interval and no sensitivity or specificity. With 17 people in the frontotemporal group, a smaller difference cannot be ruled out, and its three subtypes were not analysed separately. Diagnoses were clinical, not confirmed after death. The groups differed in age, which the authors say may have influenced some results. It covers one Brazilian clinic. The Alzheimer's group had mild dementia; severity is not stated for the frontotemporal group. It does not show that thinking tests in general fail to separate the two diseases."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5619470",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5619470/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Neuropsychological differences between frontotemporal lobar degeneration and Alzheimer's disease.",
+      "authors": "Porto CS, Bahia VS, Brucki SMD, Caramelli P, Nitrini R",
+      "journal": "Dementia & neuropsychologia",
+      "year": "2008",
+      "doi": "10.1590/S1980-57642009DN20300011",
+      "pmid": "29213575",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; p-value in full text, section Results; other tests in Table 1",
+    "evidence_quote": "DRS total score and subscales were not able to differentiate FTLD from AD patients."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2008"
+  },
+  "summary": "In 56 people with Alzheimer's disease and only 17 with frontotemporal lobar degeneration in Brazil, Dementia Rating Scale scores did not differ significantly between the two diseases, although several memory, fluency and executive tests did (published paper).",
+  "claim": "Total and subscale scores on the Dementia Rating Scale differ between people with mild probable Alzheimer's disease and people with frontotemporal lobar degeneration, and so help to tell the two diseases apart.",
+  "tested_on": {
+    "description": "People seen at a university neurology unit in São Paulo, Brazil: 56 with mild probable Alzheimer's disease (mean age 72.98 years, 35 women) and 17 with frontotemporal lobar degeneration (mean age 67.64 years, 9 women). The 17 were 10 with frontotemporal dementia, 4 with progressive non-fluent aphasia and 3 with semantic dementia. Diagnoses were clinical. There were also 60 people without memory disorders as controls.",
+    "sample_size": 73,
+    "sample_unit": "people (56 with Alzheimer's disease, 17 with frontotemporal lobar degeneration)"
+  },
+  "method": {
+    "description": "Cross-sectional comparison. Everyone took the Dementia Rating Scale, a general test of thinking with subscales for areas such as memory and initiation, and a longer set of tests of memory, attention, language, visual skills and executive function. Two groups were compared with the Mann-Whitney test. The paper describes no adjustment for age and no correction for the number of tests.",
+    "design": "cross-sectional comparison study"
+  },
+  "outcome": {
+    "description": "The published paper reports that Dementia Rating Scale total scores did not differ significantly between the Alzheimer's and frontotemporal groups (p = 0.881), nor did any subscale. Both patient groups differed from controls on the scale (total score p < 0.001). Other tests did separate the two diseases. The Alzheimer's group did worse on delayed story recall (mean 1.39 against 6.81, p = 0.001), delayed recall of a word list (1.11 against 3.23, p = 0.005) and part B of the Trail Making Test (p = 0.015). The frontotemporal group did worse on letter fluency (16.55 against 25.84, p = 0.029). The authors say this suggests that the scale \"is not useful to differentiate these two groups\". They call this somewhat unexpected.",
+    "p_value": 0.881
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "frontotemporal lobar degeneration",
+    "Dementia Rating Scale",
+    "neuropsychological tests",
+    "differential diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Dementia Rating Scale"
+    },
+    {
+      "type": "condition",
+      "name": "Frontotemporal Lobar Degeneration"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29213575/"
+  },
+  "id": "DF000000089920",
+  "url": "https://deepfind.com/r/DF000000089920",
+  "content_hash": "sha256:1ff168412fe3c9607c1067be144505d6cfbed1b09348ad534d0a9999225e5c7a",
+  "field": "Medicine"
+}

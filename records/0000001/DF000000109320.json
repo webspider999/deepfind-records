@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This was an exploratory trial, and the authors name its small size and the wide range of severity as reasons for the negative result. It was sized to detect a 2.8 point MMSE difference at the higher dose, so smaller benefits could have been missed. The subgroup result was found post hoc, and the paper made no adjustment for multiple comparisons. The number of sessions in weeks 3 and 4 varied. Alzheimer's disease was not confirmed by biomarkers. The result covers one device, one stimulation site and 4 weeks of treatment, not stimulation combined with cognitive training."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9606646",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9606646/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Randomized, sham-controlled, clinical trial of repetitive transcranial magnetic stimulation for patients with Alzheimer's dementia in Japan.",
+      "authors": "Saitoh Y, Hosomi K, Mano T, Takeya Y, Tagami S, Mori N et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2022",
+      "doi": "10.3389/fnagi.2022.993306",
+      "pmid": "36313021",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Efficacy in full analysis set and as treated groups, Table 4; Abstract, results",
+    "evidence_quote": "In the FAS, there were no significant differences between the 120% RMT, 90% RMT, and Sham groups in the MMSE, ADAS-J cog, MoCA-J, CDR-J, CGIC, NPI, and EQ-5D-5L scores."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In a small randomised trial in Japan, 4 weeks of repetitive transcranial magnetic stimulation at 120% or 90% of motor threshold did not significantly improve MMSE cognition scores over sham in people with Alzheimer's dementia already given medication (40 people, published paper).",
+  "claim": "Four weeks of repetitive transcranial magnetic stimulation (10 Hz, both sides of the prefrontal cortex, at 120% or 90% of resting motor threshold) improves MMSE cognition scores more than sham stimulation in people with Alzheimer's dementia who take or have taken Alzheimer's medication.",
+  "tested_on": {
+    "description": "42 people with probable Alzheimer's dementia were enrolled at one hospital in Osaka, Japan, and 40 were analysed (25 women, 15 men, mean age 76). They had MMSE scores of 25 or below, a Clinical Dementia Rating of 1 or 2, and current or past Alzheimer's medication for over 6 months without control of cognitive function. The sham group started with better scores on two other cognition tests.",
+    "sample_size": 40,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Randomised, sham-controlled, patient- and assessor-blinded exploratory trial with three groups: stimulation at 120% of motor threshold (15 people), at 90% (13) and sham (12). Magnetic pulses were given to the prefrontal cortex on both sides on at least 8 days in the first 2 weeks, then at least once a week for 2 weeks. The primary outcome was the change in MMSE score at week 4, where higher is better. Follow-up lasted to week 28.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports that the MMSE rose by 1.5 points at 120% and 0.5 with sham (difference 1.0, 95% interval -0.7 to 2.7, p = 0.23). It fell by 0.7 at 90% (difference from sham -1.2, -3.0 to 0.5, p = 0.17). These figures are by treatment received, because two patients were given each other's dose. The analysis as randomised was also not significant. Neither dose differed significantly from sham on the ADAS-J cog or MoCA-J cognition tests, behaviour, quality of life or overall impression of change. In a post hoc analysis of people starting at MMSE 15 or above, 5 of 12 at 120% and 0 of 9 with sham improved by at least 3 points on the ADAS-J cog (p = 0.045). The mean changes in that subgroup were not significant, and the authors say the apparent benefit was gone by week 20. Two of the 42 enrolled left before treatment, and 39 of the other 40 completed the 4 weeks. Scalp pain was reported by 7, 7 and 4 people at 120%, 90% and sham. Five serious events occurred during follow-up and were judged unrelated. The authors conclude that the treatment seems safe and should be tested at 120% in mild to moderate disease.",
+    "p_value": 0.23,
+    "effect": {
+      "measure": "adjusted mean difference in MMSE change at week 4, 120% stimulation minus sham, as treated (above 0 favours stimulation)",
+      "value": 1.0,
+      "interval_low": -0.7,
+      "interval_high": 2.7,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "transcranial magnetic stimulation",
+    "rTMS",
+    "dorsolateral prefrontal cortex",
+    "sham-controlled trial",
+    "Japan"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "repetitive transcranial magnetic stimulation (rTMS)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36313021/"
+  },
+  "id": "DF000000109320",
+  "url": "https://deepfind.com/r/DF000000109320",
+  "content_hash": "sha256:3b96e81c7fc8c4d473d17c859a8d7b0c31ff1f14c354a70c0642fc6e4f7a9272",
+  "field": "Medicine"
+}

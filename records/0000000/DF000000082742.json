@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The work covers the 5XFAD mouse line and cultured mouse cortical neurons and does not show what happens in people. In the brain only heterozygous S51A mice could be studied, since homozygotes die shortly after birth, so phosphorylation there was cut by about 40%; the virus acted in excitatory forebrain neurons only, through the CaMKII promoter. Each arm used a single age (6, 12, or 6 to 8 months), group sizes were modest and given as ranges, so smaller effects on BACE1, amyloid-beta 42 or plaque load cannot be ruled out; plaque and BACE1 staining in the virus arm is shown as representative images. Amyloid-beta 42 data for the S51A cross are not shown. The result does not speak to BACE1 regulation by eIF2α phosphorylation under other stresses such as energy deprivation, nor to other effects of phosphorylated eIF2α in Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4081565",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4081565/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Genetic inhibition of phosphorylation of the translation initiation factor eIF2α does not block Aβ-dependent elevation of BACE1 and APP levels or reduce amyloid pathology in a mouse model of Alzheimer's disease.",
+      "doi": "10.1371/journal.pone.0101643",
+      "pmid": "24992504"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, and section Discussion",
+    "evidence_quote": "Despite very effective reduction of eIF2α phosphorylation in both primary neurons and 5XFAD brains, or elimination of eIF2α-mediated regulation of BACE1-YFP mRNA translation in 5XFAD brains, Aβ-dependent BACE1 elevation was not decreased."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2014"
+  },
+  "summary": "Controlled genetic experiments in mice and mouse cortical neurons: three ways of reducing or bypassing eIF2α phosphorylation did not lower amyloid-beta-dependent BACE1 elevation, brain amyloid-beta 42 or plaque load in 5XFAD mice (published paper).",
+  "claim": "Reducing phosphorylation of the translation initiation factor eIF2α blocks the amyloid-beta-dependent elevation of BACE1 and APP protein levels and reduces amyloid pathology in 5XFAD mice and in cultured mouse cortical neurons exposed to amyloid-beta 42 oligomers.",
+  "tested_on": {
+    "description": "Mixed cortical neurons cultured from embryonic day 15.5 mouse embryos, and 5XFAD transgenic mice (human APP with the Swedish, Florida and London mutations plus human PS1 with M146L and L286V) with non-transgenic littermates, about half male and half female, studied at 6 months for the virus experiments, at 12 months for the eIF2α S51A cross and at 6 to 8 months for the BACE1-YFP cross, where all mice were female."
+  },
+  "method": {
+    "description": "Controlled genetic experiments in neuron cultures and in mice. Three strategies reduced or bypassed eIF2α phosphorylation: a two-vector adeno-associated virus system expressing constitutively active GADD34, the regulatory subunit of the eIF2α phosphatase PP1c, against a GADD34 control vector lacking the activation domain, added to neurons or injected into the lateral ventricles on postnatal day 0; the non-phosphorylatable eIF2α S51A knockin mutation, as homozygous and heterozygous neurons and as 5XFAD mice heterozygous for it against 5XFAD wild-type littermates; and a BACE1-YFP transgene whose 5' untranslated region keeps only eleven nucleotides and none of the upstream open reading frames needed for control by phosphorylated eIF2α, crossed into 5XFAD mice. Neurons were given 10 µM amyloid-beta 42 oligomers or vehicle for 24 to 48 hours. BACE1, APP and the phosphorylated to total eIF2α ratio were measured by immunoblot, amyloid-beta 42 by ELISA, and fibrillar amyloid by thiazine red or thioflavin S staining; neuron triplicates were compared with a two-tailed t-test.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that in 6 month old mice the virus carrying constitutively active GADD34 reduced the phosphorylated to total eIF2α ratio by about 85 to 90% in cortex and hippocampus, yet BACE1 level in 5XFAD brain showed no statistically significant difference from the GADD34 control virus, and total amyloid-beta 42 by ELISA and fibrillar plaque signal likewise showed no statistically significant change. In 12 month old 5XFAD mice heterozygous for the eIF2α S51A mutation the ratio fell by over 40% while BACE1 was the same as in wild-type 5XFAD littermates, and amyloid-beta 42 levels were reported unchanged (data not shown). In primary neurons, 10 µM amyloid-beta 42 oligomers raised BACE1 about 2-fold; with the GADD34 virus BACE1 still rose about 2.5-fold although the ratio was cut to about 7% of control, and homozygous S51A neurons showed a similar rise with phosphorylation abolished. APP rose with amyloid-beta 42 in every condition, and the GADD34 control virus alone also raised BACE1 and APP in neurons. BACE1-YFP lacking the upstream open reading frames was significantly elevated in 5XFAD brain (p<0.05) and accumulated around plaques like endogenous BACE1. The authors conclude that amyloid-associated BACE1 elevation is not caused by translational de-repression through eIF2α phosphorylation and appears to involve a post-translational mechanism."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "BACE1",
+    "eIF2alpha phosphorylation",
+    "amyloid-beta",
+    "5XFAD mice",
+    "translational control"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "eIF2α"
+    },
+    {
+      "type": "protein",
+      "name": "BACE1"
+    },
+    {
+      "type": "gene",
+      "name": "GADD34 (PPP1R15A)"
+    },
+    {
+      "type": "model",
+      "name": "5XFAD mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/24992504/"
+  },
+  "id": "DF000000082742",
+  "url": "https://deepfind.com/r/DF000000082742",
+  "content_hash": "sha256:4d15df959ad25efe1e6b062fb0c6e3a22fc6ae0c9882cb7717a89f3a2cd4a066",
+  "field": "Medicine"
+}

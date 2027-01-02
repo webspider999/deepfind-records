@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The interval runs from 0.97 to 2.3, so a modest increase in risk is not ruled out. The study covers one common variant and would not detect multiple rare variants in the gene. Controls were blood donors without detailed age information (116 of the 601 were on average 34), some of whom may develop Alzheimer's disease later, which the authors say may confound the findings. It does not cover other ancestries. Patients were on average 53 at sampling, so the result may not describe typical late-onset disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC2753310",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2753310/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "HECTD2, a candidate susceptibility gene for Alzheimer's disease on 10q.",
+      "authors": "Lloyd SE, Rossor M, Fox N, Mead S, Collinge J",
+      "journal": "BMC medical genetics",
+      "year": "2009",
+      "doi": "10.1186/1471-2350-10-90",
+      "pmid": "19754925",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusion; same result in section Results and Table 1",
+    "evidence_quote": "The minor allele (A) frequency was increased (5.8%) compared to controls (3.9%), however, this was not statistically significant."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2009-09"
+  },
+  "summary": "UK case-control study: the HECTD2 gene variant rs12249854, linked to prion disease, was somewhat more common in Alzheimer's disease (5.8% against 3.9%), but not significantly, and a weak or moderate effect could not be excluded (320 patients, 601 controls, published paper).",
+  "claim": "The minor allele (A) of the HECTD2 gene variant rs12249854, which tags a haplotype linked to prion disease, is associated with susceptibility to Alzheimer's disease in white UK people.",
+  "tested_on": {
+    "description": "DNA from 320 people with a clinician's diagnosis of Alzheimer's disease and no known disease-causing mutation in APP, PSEN1 or PSEN2 (average age at sampling 53, 47% male), and from 601 UK blood donor controls. The paper frames the study as one of late-onset disease, but says that its patient collection is enriched for unexplained early-onset disease.",
+    "sample_size": 921,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control genetic association study of one variant that tags the haplotype across HECTD2, a gene on chromosome 10q. Allele and genotype frequencies were compared with a chi-squared test and with 1,000,000 permutations. Cases were also split by whether they carried the APOE e4 allele. The authors calculated 80% power to detect a heterozygous genotype relative risk of 1.8 with a type I error of 0.5%.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports a minor allele frequency of 5.8% in Alzheimer's disease and 3.9% in controls. The difference was not statistically significant (allelic odds ratio 1.5, 95% CI 0.97 to 2.3, P = 0.0668, or P = 0.079 by permutation). Genotype frequencies also did not differ significantly (P = 0.0648, or P = 0.051 by permutation). The rare AA genotype was seen in two cases and in no controls. Among cases the allele frequency was 5.7% in APOE e4 carriers and 5.6% in non-carriers. The authors conclude that common HECTD2 variants, as detected by this tagging variant, are \"unlikely to be strong susceptibility factors for LOAD in the UK population\". LOAD is late-onset Alzheimer's disease. They also state that they \"were unable to exclude weak or moderate effects on AD risk\".",
+    "p_value": 0.0668,
+    "effect": {
+      "measure": "allelic odds ratio for Alzheimer's disease, minor allele A of rs12249854 (above 1 means more frequent in cases)",
+      "value": 1.5,
+      "interval_low": 0.97,
+      "interval_high": 2.3,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "genetic association",
+    "HECTD2",
+    "chromosome 10q"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "HECTD2"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/19754925/"
+  },
+  "id": "DF000000077795",
+  "url": "https://deepfind.com/r/DF000000077795",
+  "content_hash": "sha256:ede877a3fc0c823d8d49286d8fbe8815aca83cb97d9fbf0b994f01fe06f5e38c",
+  "field": "Medicine"
+}

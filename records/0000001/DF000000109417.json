@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This was a small exploratory trial, and its interval includes both no benefit and a benefit of about 3 points, so it does not rule out an effect. The authors name the small sample, especially of men, the lack of a placebo and the short duration as limitations. The favourable results in women and older people are subgroup results at a 10% level. The result covers this dose, added to a cholinesterase inhibitor, for 6 months in mild disease in Japan. It does not cover hachimijiogan alone, longer use or later stages."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9616163",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9616163/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "An exploratory, open-label, randomized, multicenter trial of hachimijiogan for mild Alzheimer's disease.",
+      "authors": "Kainuma M, Ouma S, Kawakatsu S, Iritani O, Yamashita KI, Ohara T et al.",
+      "journal": "Frontiers in pharmacology",
+      "year": "2022",
+      "doi": "10.3389/fphar.2022.991982",
+      "pmid": "36313371",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results",
+    "evidence_quote": "The difference in the change of ADAS-Jcog from baseline to 6 months of the HJG and control groups was 1.29 (90% Confidence interval (CI), −0.74 to 3.32 p = 0.293)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "An open-label randomised trial tested adding the Japanese herbal medicine hachimijiogan (7.5 g a day) to a cholinesterase inhibitor in mild Alzheimer's disease, and found no statistically significant difference in cognitive change at 6 months from the inhibitor alone (69 people, published paper).",
+  "claim": "Adding hachimijiogan extract 7.5 g/day to a stable acetylcholinesterase inhibitor for 6 months slows cognitive decline on the ADAS-Jcog scale in people with mild Alzheimer's disease, compared with the inhibitor alone.",
+  "tested_on": {
+    "description": "People in Japan aged 50 to under 85 with mild Alzheimer's disease (score of 21 or more on the Mini Mental State Examination) who had taken the same dose of donepezil, galantamine or rivastigmine for more than 3 months. 77 were enrolled at 14 sites and 69 were analysed (34 with hachimijiogan, 35 controls).",
+    "sample_size": 69,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Exploratory, open-label, randomised, multicentre trial. One group took 2.5 g of hachimijiogan extract three times a day added to their acetylcholinesterase inhibitor, and the control group took only the inhibitor. There was no placebo, but the people who rated the outcomes did not know the group. The primary outcome was the change in ADAS-Jcog, a test of memory and thinking on which higher scores are worse, from baseline to 6 months. Analysis of covariance was used in the per protocol set. The trial set significance at p < 0.10 and used 90% intervals.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference in ADAS-Jcog change at 6 months (difference 1.29 in favour of hachimijiogan, 90% CI -0.74 to 3.32, p = 0.293) or at 3 months (1.98, 90% CI -0.17 to 4.14, p = 0.130). In women the difference favoured hachimijiogan and met the trial's 10% level at 3 months (3.70, p = 0.059) and 6 months (2.90, 90% CI 0.09 to 5.71, p = 0.090). In people aged 65 or over it did so at 3 months (2.35, p = 0.099) but not at 6 months (1.47, p = 0.265). In men the 6-month difference was -0.66 (p = 0.671). Daily activities, apathy and behavioural symptoms (NPI-Q) did not differ significantly between groups. One person in the hachimijiogan group stopped because of interstitial pneumonia and liver dysfunction; the authors say this person had lung disease at the start. The authors write that their data are \"not conclusive\" but still read them as showing that hachimijiogan helps cholinesterase inhibitors and delays cognitive decline.",
+    "p_value": 0.293,
+    "effect": {
+      "measure": "difference between groups in ADAS-Jcog change from baseline to 6 months (points); positive values favour hachimijiogan",
+      "value": 1.29,
+      "interval_low": -0.74,
+      "interval_high": 3.32,
+      "interval_level": 90
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "hachimijiogan",
+    "Kampo medicine",
+    "acetylcholinesterase inhibitor",
+    "randomised controlled trial"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Hachimijiogan (TJ-7)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36313371/"
+  },
+  "id": "DF000000109417",
+  "url": "https://deepfind.com/r/DF000000109417",
+  "content_hash": "sha256:1723f22c2d69fa941889446eb8b18d0492b7d014ae32c2717e17b4e401268aef",
+  "field": "Medicine"
+}

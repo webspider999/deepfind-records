@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers one tau tracer (flortaucipir) and a general Alzheimer's population. The authors say it may not apply to atypical forms of the disease or to other tracers. Scanners, protocols and cognitive tests differed between cohorts, which the authors say may favour broad regions. Regions below the cortex were not covered. Mild cognitive impairment and mild dementia were analysed together. An earlier study with another tracer found that individual regions outperformed the temporal one. The study did not test which region best shows the effect of a treatment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13490831",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13490831/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Group-level versus individualized approaches for capturing tau PET changes and clinical progression in Alzheimer's disease.",
+      "authors": "de Bruin H, Groot C, Zhu Z, van de Giessen E, Shcherbinin S, Kotari V et al.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "year": "2026",
+      "doi": "10.1002/alz.71718",
+      "pmid": "42619345",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, discussion; numbers in full text, sections 3.2 to 3.5",
+    "evidence_quote": "Contrary to our hypothesis, temporal‐meta quantification was most robustly associated with biological and clinical progression across disease stages, making it well suited for monitoring AD progression with tau PET."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-08"
+  },
+  "summary": "In 556 people with brain amyloid from seven cohorts, tau PET regions chosen for each person did not track Alzheimer's progression better than one fixed temporal region, which showed the largest yearly percentage change, though some matched it on other measures (published paper).",
+  "claim": "In amyloid-positive people without symptoms or with mild cognitive impairment or mild dementia, tau PET regions chosen individually for each person capture tau increase, cognitive decline and clinical progression better than a fixed temporal region used for everyone.",
+  "tested_on": {
+    "description": "556 amyloid-positive people with at least two flortaucipir tau PET scans: 335 cognitively unimpaired (mean age 72.93 years) and 221 with mild cognitive impairment or mild dementia (mean age 73.59 years). They came from seven cohorts, among them ADNI, the Harvard Aging Brain Study, the Amsterdam Dementia Cohort, LEARN and the placebo arm of the A4 trial.",
+    "sample_size": 556,
+    "sample_unit": "people (335 cognitively unimpaired, 221 with mild cognitive impairment or mild dementia)"
+  },
+  "method": {
+    "description": "Longitudinal comparison of already collected scans. Eleven ways to measure tau were compared: three fixed regions (Braak I, a composite temporal region called temporal-meta, and the whole cortex), seven regions chosen per person from the first scan (current Braak stage, three based on the spots with most tau, three based on regions connected to those spots), and TAU-SPEX, the share of cortex with abnormal tau. They were compared on yearly percentage change, sensitivity to change over time, and links with cognitive decline and progression to a worse diagnosis.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that yearly percentage change was higher in the fixed temporal region than in all other regions, in both groups (p < 0.001 for all comparisons). The gap was small for most approaches in unimpaired people (Cohen's d -0.18 to -0.31). In people with symptoms it was small for the connection-based regions (-0.21 to -0.26) and moderate to large for the others (-0.56 to -0.71). For sensitivity to change in unimpaired people, the individual current Braak stage (t = 9.477) was comparable with the fixed temporal region (t = 9.663) and Braak I (t = 9.986). In people with symptoms, TAU-SPEX did better than the fixed temporal region (difference in t 1.733, 95% interval 0.371 to 2.968, p = 0.019). For cognitive decline, change in individual connection-based regions explained the most variance (R2 = 0.332 and 0.406 in the two groups), but not significantly more than the fixed temporal region. For progression to a worse diagnosis, most approaches performed similarly. The authors conclude that, contrary to their hypothesis, the fixed temporal region was the most robust, and that some individual measures could serve as additional markers."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "tau PET",
+    "flortaucipir",
+    "biomarker",
+    "disease progression",
+    "regions of interest"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Individualised tau PET regions of interest"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42619345/"
+  },
+  "id": "DF000000074594",
+  "url": "https://deepfind.com/r/DF000000074594",
+  "content_hash": "sha256:d165d3bc259622b636ce0c3cc3bf4724424e692eae749e364bf44660bbcfb8e7",
+  "field": "Medicine"
+}

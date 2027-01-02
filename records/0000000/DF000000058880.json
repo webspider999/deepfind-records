@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say tea drinking was relatively rare in this population, which lowered statistical power, so modest associations are not ruled out. Tea was reported once and habits may have changed over the following two decades. The type of tea was not recorded. The authors think it was mostly black tea, so the result says little about green tea. Only people who lived to 70 or older and took part again were counted. Dementia was diagnosed without biomarkers. This is an observational study in a predominantly white population and cannot show cause."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10255461",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10255461/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "The Association between Coffee and Tea Consumption at Midlife and Risk of Dementia Later in Life: The HUNT Study.",
+      "authors": "Abbel D, Åsvold BO, Kolberg M, Selbæk G, Noordam R, Skjellegrind HK",
+      "journal": "Nutrients",
+      "year": "2023",
+      "doi": "10.3390/nu15112469",
+      "pmid": "37299431",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; Table 2 and Table A1",
+    "evidence_quote": "We found no association between tea consumption and MCI, AD, and dementia risk."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-05"
+  },
+  "summary": "Norwegian cohort study found no statistically significant association between daily cups of tea at midlife, compared with no tea, and dementia of any cause or Alzheimer's disease about 22 years later (7,381 people, published paper).",
+  "claim": "Drinking tea daily at midlife is associated with a lower risk of dementia about 22 years later than drinking no tea.",
+  "tested_on": {
+    "description": "7,381 people from the Norwegian HUNT Study, predominantly white, mean age 55.9 years at the start and 46.5% men. All took part again at age 70 or older. 985 (13.4%) had dementia of any cause, including 572 with Alzheimer's disease. At the start 4,413 drank no tea, 1,132 one cup, 1,184 two cups and 652 three or more cups a day.",
+    "sample_size": 7381,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study using HUNT survey data. Daily cups of tea and coffee were reported once by questionnaire in 1995 to 1997. Dementia and mild cognitive impairment were diagnosed by specialists in 2017 to 2019, a mean of 21.8 years later. Logistic regression compared tea amounts with no tea, adjusted for age, sex, marital status, education, smoking, alcohol, physical activity, coffee, body mass index, past heart attack or stroke, and diabetes.",
+    "design": "prospective cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports fully adjusted odds ratios for dementia, against no tea, of 0.92 (95% CI 0.74 to 1.16) for one cup, 0.92 (0.74 to 1.14) for two cups and 1.01 (0.76 to 1.33) for three or more cups a day, where a ratio below 1 means less dementia. None was statistically significant (p for trend = 0.65). Tea was also not significantly associated with Alzheimer's disease (three or more cups: relative risk 1.01, 0.71 to 1.45, p for trend = 0.68, not adjusted for body mass index, heart disease or diabetes) or with mild cognitive impairment (p for trend = 0.91). Results in women, men, and people with and without ApoE4 were not significant either. In the same study coffee overall was not associated with dementia after adjustment. Six or more cups a day of boiled coffee went with more Alzheimer's disease, and 4 to 5 cups a day of other coffee went with less dementia (odds ratio 0.71, 0.54 to 0.92). The authors conclude that tea consumption was not associated with dementia risk.",
+    "p_value": 0.65,
+    "effect": {
+      "measure": "adjusted odds ratio for dementia of any cause, three or more cups of tea a day against none; below 1 means less dementia",
+      "value": 1.01,
+      "interval_low": 0.76,
+      "interval_high": 1.33,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "tea",
+    "diet",
+    "cohort study",
+    "HUNT Study",
+    "Norway"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Tea consumption"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37299431/"
+  },
+  "id": "DF000000058880",
+  "url": "https://deepfind.com/r/DF000000058880",
+  "content_hash": "sha256:48724c125086cefcf383ec31ebbce836fc338d68e356c533885fb70261f75c8a",
+  "field": "Medicine"
+}

@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that searching by diagnosis codes may have missed cases, and that the study may have lacked the power to detect an association. The interval does not rule out a risk about 21% lower or 29% higher. Diet was reported by the person or a proxy, and only once, at age 80 or older, so diet earlier in life is not tested. Energy intake could not be adjusted for. The score measures overall diet quality, not a named diet such as the Mediterranean one. The result may not hold for other ethnic groups or places. This was not an experiment, so it does not show what changing the diet would do."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10005581",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10005581/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Prospective Study of Diet Quality and the Risk of Dementia in the Oldest Old.",
+      "authors": "Flores AC, Jensen GL, Mitchell DC, Na M, Wood GC, Still CD et al.",
+      "journal": "Nutrients",
+      "year": "2023",
+      "doi": "10.3390/nu15051282",
+      "pmid": "36904280",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; numbers in full text, section Results and Table 2",
+    "evidence_quote": "Similarly, we did not observe a significant association between diet quality and altered risks of Alzheimer’s disease and other forms of dementia. Overall, having a higher diet quality was not significantly associated with a lower risk of dementia among the oldest old during the full follow-up."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-03"
+  },
+  "summary": "Cohort study in rural Pennsylvania of people aged 80 or older: those with the highest overall diet quality did not have a significantly lower risk of dementia, or of Alzheimer's disease, than those with the lowest over a mean of 6.90 years (2,232 people, published paper).",
+  "claim": "In people aged 80 years or older without dementia, a higher overall diet quality score is associated with a lower risk of developing dementia, including Alzheimer's disease.",
+  "tested_on": {
+    "description": "2,232 people aged 80 years or older without dementia at the start (mean age 84.1 years), from the Geisinger Rural Aging Study in rural Pennsylvania, United States. Nearly all were non-Hispanic white.",
+    "sample_size": 2232,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study. Diet quality was scored once, in 2009, with a mailed 25-question dietary screening tool (0 to 100 points, higher is better). People were split into three bands of similar size by score. New dementia cases up to July 2021 were found through diagnosis codes in health records. Cox models compared the highest band with the lowest. They were adjusted for age, sex, education, body mass index, smoking, physical activity, other illnesses, living situation and further factors.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 408 new cases of dementia over a mean of 6.90 years, 141 of 766 people in the lowest diet band and 136 of 758 in the highest. The adjusted hazard ratio for the highest against the lowest band (below 1 means a lower risk) was 1.01 (95% CI 0.79 to 1.29, p for trend = 0.95). For Alzheimer's disease alone it was 1.04 (0.68 to 1.60, p for trend = 0.86), and for other forms of dementia 1.00 (0.74 to 1.35). Dementia in the first 4 years was less frequent with a better diet, but not significantly (0.80, 95% CI 0.52 to 1.22, p for trend = 0.29). After the first 4 years the ratio was 1.14 (0.84 to 1.55). The authors conclude that their findings suggest no associations between overall diet quality and the risk of dementia during the full follow-up. They ask for larger studies that start earlier in life.",
+    "p_value": 0.95,
+    "effect": {
+      "measure": "adjusted hazard ratio for dementia of any cause, highest compared with lowest third of diet quality score (below 1 means a lower risk with a better diet)",
+      "value": 1.01,
+      "interval_low": 0.79,
+      "interval_high": 1.29,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "diet quality",
+    "nutrition",
+    "oldest old",
+    "prevention"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "overall diet quality"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36904280/"
+  },
+  "id": "DF000000057231",
+  "url": "https://deepfind.com/r/DF000000057231",
+  "content_hash": "sha256:cf93816fccd9c854c21d3c11ab2b5459a167b84947b05b99b101210ad460645f",
+  "field": "Medicine"
+}

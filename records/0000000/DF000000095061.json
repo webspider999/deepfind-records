@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers amyloid status only, not dementia or a diagnosis of Alzheimer's disease, and the paper did find associations with vascular damage and brain volume. Amyloid was treated as positive or negative, and the authors say small influences on amyloid burden might not be detected. Only 83 people were amyloid positive. Tau was not measured. All participants were white British, born in the same week, mostly cognitively healthy and around 70 years old, so older people and other populations are not covered. The authors say people with more health problems were under-represented."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6744368",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6744368/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Associations between blood pressure across adulthood and late-life brain structure and pathology in the neuroscience substudy of the 1946 British birth cohort (Insight 46): an epidemiological study.",
+      "authors": "Lane CA, Barnes J, Nicholas JM, Sudre CH, Cash DM, Parker TD et al.",
+      "journal": "The Lancet. Neurology",
+      "year": "2019",
+      "doi": "10.1016/S1474-4422(19)30228-5",
+      "pmid": "31444142",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, paragraph on amyloid status",
+    "evidence_quote": "There was no evidence that blood pressure at any age was associated with amyloid status (table 3)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019-10"
+  },
+  "summary": "Cohort study of dementia-free British people born in 1946: blood pressure at ages 36, 43, 53, 60 to 64 or 69, or its change between those ages, was not significantly associated with being amyloid positive on a PET brain scan at age 69 to 71 (457 people, published paper).",
+  "claim": "Higher blood pressure, or a greater rise in blood pressure, between the ages of 36 and 69 is associated with being amyloid positive on a florbetapir PET scan at age 69 to 71 in dementia-free people.",
+  "tested_on": {
+    "description": "457 dementia-free people aged 69 to 71 with usable amyloid scans, from Insight 46, a substudy of a birth cohort of people born in mainland Britain in one week in 1946. All were white British. 83 (18%) were amyloid positive.",
+    "sample_size": 457,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Longitudinal cohort study. Seated blood pressure had been measured at ages 36, 43, 53, 60 to 64 and 69. Amyloid status, positive or negative, was read from a florbetapir PET scan with a cutoff on the standardised uptake value ratio. Logistic regression tested systolic and diastolic pressure at each age, adjusted in steps for sex, APOE ε4 status, blood pressure medication and blood pressure at 69. Change between ages was tested in separate models. White matter hyperintensity volume, whole-brain and hippocampal volume and a cognitive score (PACC) were the other outcomes.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no evidence that blood pressure at any age was associated with amyloid status. In the fullest model, which covers ages 36 to 60-64, the odds ratio for being amyloid positive per 10 mm Hg higher systolic pressure ran from 0.89 (95% CI 0.76 to 1.04, p = 0.14) at age 53 to 1.07 (0.87 to 1.32, p = 0.52) at age 36. For diastolic pressure it was 0.92 or 0.93 at ages 36 to 64, none significant. Changes in blood pressure were not associated with amyloid status either, and APOE ε4 status did not alter this (interaction p values all above 0.13). No consistent association with the cognitive score was found. Other measures did show associations: 10 mm Hg higher diastolic pressure at 53 went with a 15% larger white matter hyperintensity volume (95% CI 4 to 27, p = 0.0057), and higher diastolic pressure at 43 with a smaller whole-brain volume (p = 0.0068). The authors conclude that, if hypertension increases Alzheimer's disease risk, it does so through pathways other than amyloid, at least in those affected by their early 80s."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "blood pressure",
+    "hypertension",
+    "amyloid PET",
+    "birth cohort"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "blood pressure"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31444142/"
+  },
+  "id": "DF000000095061",
+  "url": "https://deepfind.com/r/DF000000095061",
+  "content_hash": "sha256:692c337fba51f0193063ff40ff9a6fd99f3fa3419e2359cdf019e6807dda3c24",
+  "field": "Medicine"
+}

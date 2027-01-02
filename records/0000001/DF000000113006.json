@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In an exploratory trial, four weeks of personalised tablet leisure activities before computerised cognitive training did not significantly improve cognition over the training alone in older people with mild cognitive impairment (49 enrolled, registry entry and published paper).",
+  "claim": "Four weeks of personalised leisure activities on a tablet before six weeks of computerised cognitive training improve cognition (executive function and memory) in senior living residents with mild cognitive impairment, compared with the same cognitive training alone.",
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "mild cognitive impairment",
+    "cognitive training",
+    "person-centred activities",
+    "non-drug"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "personalised computer leisure activities"
+    },
+    {
+      "type": "other",
+      "name": "computerised cognitive training"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment",
+      "id": "MeSH:D060825"
+    }
+  ],
+  "id": "DF000000113006",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call it an exploratory project and say that it was not a large trial and could have missed effects, so it does not settle the question. The tablet activities were used about 7 hours on average over the four weeks, far less than the 5 hours a week planned. It did not test the cognitive training itself, which both groups got. It does not cover supervised use, younger people, or people with dementia."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Applying a Person-Centered Approach to Enhance Cognitive Training in Senior Living Community Residents With Mild Cognitive Impairment",
+      "officialTitle": "Applying a Person-Centered Approach to Enhance Cognitive Training in Senior Living Community Residents With Mild Cognitive Impairment",
+      "enrollmentInfo": {
+        "count": 49,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-02-20",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03292705",
+    "record_id": "NCT03292705",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 32739240",
+    "evidence_quote": "Mean Change in ADL Score From Baseline to Week 10"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019-09-01"
+  },
+  "tested_on": {
+    "description": "49 residents of senior living centres in New York State with mild cognitive impairment, mean age 86, without a diagnosis of dementia. The paper says they were screened by criteria for mild cognitive impairment due to Alzheimer's disease; it reports no test for the disease itself.",
+    "sample_size": 49,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Randomised, parallel groups, single-blind by the entry (outcome assessors): four weeks of a touch-screen tablet system with music, travel, games and other content picked to personal interests, or four weeks of nothing out of the ordinary. Then both groups did the same computerised training of processing speed and attention for six weeks, four one-hour sessions a week suggested. Tests at the start, week 4, week 10 and week 23.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. The published paper reports no statistically significant difference between the groups in improvement across all visits: executive function p-value .54, episodic memory p-value .82, attitude to computers p-value .31; at week 4 alone, executive function p-value .065 (in favour of the tablet activities), the others .82 and .86. The registry entry posts its primary outcomes without tests. Mean change in daily living score (0 to 60; higher is worse) at week 10: activities first 0.00 (n=21), training alone -0.29 (n=21); at week 23 1.18 (n=22) and -0.10 (n=20). Mean executive function score (higher is better) at week 4: 0.14 (n=22) and -0.02 (n=24); week 10: 0.38 (n=22) and 0.35 (n=21); week 23: 0.20 (n=22) and 0.13 (n=20). Two secondary outcomes, posted without a test, point in opposite directions. Change in delayed visual recall (0 to 12; higher is better) was larger with training alone: week 4 0.50 with activities first and 2.76 with training alone, week 10 -0.05 and 0.86, week 23 -0.05 and 0.40. Change in visual processing time in milliseconds (lower is better) favoured activities first: week 10 -53.93 and 37.22, week 23 -57.14 and -33.71. The week 10 figure for training alone is given as posted, but its sign looks doubtful: it would mean that this group was slower after speed training and faster again by week 23. The recall change of 2.76 looks doubtful too: it equals the spread posted for the other group, and the paper reports no memory gain in either group. Executive function rose from the start in both groups. In both groups together, people whose attitude to computers improved gained more in executive function. No serious adverse events are posted in either group; one person in the training-alone group died.",
+    "p_value": 0.54
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03292705",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32739240/"
+  },
+  "url": "https://deepfind.com/r/DF000000113006",
+  "content_hash": "sha256:1ad39c06b3d2284e53723a3702f9d2fa2960f02516ef68651098066c9de23a36"
+}

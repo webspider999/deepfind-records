@@ -1,0 +1,106 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The outcome combined dementia of any cause with mild cognitive impairment, since only 4.8% had dementia, so it is not a result for Alzheimer's disease alone. The interval does not rule out a moderate rise in risk, and the authors name low power as a possible reason for the null. Teeth and gums were examined once, so later improvement or worsening was missed. Only white Western European men were studied. Men who had died or declined were less likely to attend, which the authors say may have weakened an association. Men without any teeth were excluded."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12775178",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12775178/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Periodontitis and incident cognitive decline and dementia: A 15-year prospective cohort study of older men residing in Northern Ireland.",
+      "authors": "Farsi DN, Abadalkareem R, Linden GJ, McKay GJ, McEvoy CT, McAlinden M et al.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "year": "2026",
+      "doi": "10.1177/13872877251401563",
+      "pmid": "41384827",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Periodontitis, dementia/MCI, and cognitive decline, Table 2",
+    "evidence_quote": "Logistic regression models revealed no significant associations between periodontitis and incidence of dementia or MCI."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-01"
+  },
+  "summary": "In a cohort of 642 older men in Northern Ireland, gum disease (periodontitis) was not significantly associated with dementia or mild cognitive impairment about 15 years later, though men with more teeth had a lower risk and the authors note low power (published paper).",
+  "claim": "Older men with periodontitis, a chronic bacterial gum disease, have a higher risk of developing dementia or mild cognitive impairment over the next 15 years than men with mild or no periodontitis.",
+  "tested_on": {
+    "description": "642 men in Northern Ireland from the PRIME heart disease cohort who had teeth and a Mini-Mental State score of at least 24 at the dental examination in 2001 to 2003, when they were about 60 to 70 years old. 127 had severe, 148 moderate and 367 mild or no periodontitis.",
+    "sample_size": 642,
+    "sample_unit": "men"
+  },
+  "method": {
+    "description": "Prospective cohort study with a mean follow-up of 15.6 years. Dental hygienists examined all teeth at the start. In 2018 to 2020 specialists agreed a diagnosis of normal cognition, mild cognitive impairment or dementia. Logistic regression was adjusted for age, education, social status, APOE ε4, cardiovascular disease, diabetes, hypertension, cholesterol, number of teeth, smoking and alcohol. Blood inflammatory markers and antibodies to four gum bacteria were also measured.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 31 men with dementia and 112 with mild cognitive impairment at follow-up. In the fully adjusted model the odds ratio for either diagnosis was 0.83 for severe against mild or no periodontitis (95% interval 0.45 to 1.50, p = 0.552 in Table 2; the abstract prints 0.923). It was 1.03 for moderate periodontitis (0.59 to 1.77, p = 0.923). Above 1 would mean higher risk. A fall of 3 or more points on the Mini-Mental State Examination, seen in 37 men, was also not significantly associated (severe: 1.34, 0.48 to 3.46, p = 0.562). Two findings point the other way. Each additional tooth at the start went with lower risk (0.95, 0.91 to 0.99, p = 0.023), though the authors say that other causes of tooth loss cannot be ruled out. Some inflammatory markers were higher at the start in men who later had impairment, for example interleukin-6 in those with mild cognitive impairment (p < 0.001). The authors conclude that periodontitis was not associated with onset of dementia or mild cognitive impairment, but that tooth retention was protective.",
+    "p_value": 0.552,
+    "effect": {
+      "measure": "adjusted odds ratio for dementia or mild cognitive impairment, severe periodontitis against mild or none",
+      "value": 0.83,
+      "interval_low": 0.45,
+      "interval_high": 1.5,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "mild cognitive impairment",
+    "periodontitis",
+    "oral health",
+    "cohort study",
+    "risk factor"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "periodontitis"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41384827/"
+  },
+  "id": "DF000000071102",
+  "url": "https://deepfind.com/r/DF000000071102",
+  "content_hash": "sha256:4dd4f9727588abc866291244072e762953924385d802ae044cf0626719cf8c99",
+  "field": "Medicine"
+}

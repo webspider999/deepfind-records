@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This was a test on tissue sections in the laboratory, not a scan of living people. It covers one brain region, late-stage disease and 7 people a group, and the paper gives no estimate or interval for the difference. A smaller difference is not ruled out. The authors suggest that the lower resolution of autoradiography (25 µm), together with inflammation that is spread out in Alzheimer's disease, may explain why the tracer missed the difference seen with antibody staining. Other diseases and other P2X7 tracers are not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5920098",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5920098/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Identification of the allosteric P2X_7_ receptor antagonist [^11^C]SMW139 as a PET tracer of microglial activation.",
+      "authors": "Janssen B, Vugts DJ, Wilkinson SM, Ory D, Chalon S, Hoozemans JJM et al.",
+      "journal": "Scientific reports",
+      "year": "2018",
+      "doi": "10.1038/s41598-018-24814-0",
+      "pmid": "29700413",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Autoradiography and immunohistochemical staining in post mortem human brain tissue",
+    "evidence_quote": "In autoradiography experiments, binding of [^11^C]SMW139 did not differ significantly between AD patients and controls (Fig. 10), neither in grey nor white matter, and in both AD patients and controls, tracer binding was higher in white matter than in grey matter."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-04"
+  },
+  "summary": "Post-mortem human brain tissue: the scan tracer [11C]SMW139, meant to show activated immune cells, did not bind significantly more in temporal cortex from people with Alzheimer's disease than from controls, although it did bind its target, the P2X7 receptor (14 people, published paper).",
+  "claim": "The PET tracer [11C]SMW139, which binds the P2X7 receptor, binds more in post-mortem temporal cortex from people with Alzheimer's disease than in temporal cortex from people without neurological disease.",
+  "tested_on": {
+    "description": "Frozen post-mortem temporal cortex from the Netherlands Brain Bank: 7 people with Alzheimer's disease (Braak stage 5 to 6, meaning widespread tangles) and 7 age-matched people without neurological disease (Braak stage 0 to 1).",
+    "sample_size": 14,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison of brain tissue by autoradiography, which measures a radioactive tracer on thin tissue sections. Sections were incubated with [11C]SMW139 (28 nM), alone or together with the P2X7 blocker JNJ-47965567 (10 µM). Neighbouring sections were stained with antibodies for the P2X7 receptor, amyloid, tau and markers of microglia, the brain's immune cells. Binding was quantified in grey and white matter and compared between the groups. The tracer had first been tested in rats, including rats made to produce the human receptor.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that binding of [11C]SMW139 did not differ significantly between people with Alzheimer's disease and controls, in grey or in white matter. The values are shown in a figure, and the text gives no numbers or p-value. Antibody staining for the P2X7 receptor was slightly but significantly higher in the Alzheimer's tissue. The staining did not correlate significantly with tracer binding, although the two seemed to overlap by eye. The blocker JNJ-47965567 stopped virtually all tracer binding, which supports specific binding to the receptor. In rats producing the human receptor in one striatum, tracer uptake on PET was 1.5-fold higher there than on the other side (n = 3). The authors conclude that Alzheimer's disease is probably not the appropriate neurological disease in which to study this tracer clinically. They still call it a promising tracer for other diseases with activated microglia."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "PET tracer",
+    "P2X7 receptor",
+    "microglia",
+    "neuroinflammation",
+    "autoradiography",
+    "post-mortem brain"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "[11C]SMW139 PET tracer"
+    },
+    {
+      "type": "protein",
+      "name": "P2X7 receptor"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29700413/"
+  },
+  "id": "DF000000091472",
+  "url": "https://deepfind.com/r/DF000000091472",
+  "content_hash": "sha256:26d953cd39c1c86aad32c97d04826c01ffd92482481ab7bad95364b43f823d30",
+  "field": "Medicine"
+}

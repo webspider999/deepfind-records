@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The instruments came from only 1001 people, and few variants were available, so the study could have missed an effect. The authors say that a study of soluble TREM2 at the stage of mild cognitive impairment may be better suited. They name mainly European samples and a single measurement of soluble TREM2 as limits. The result does not say that soluble TREM2 levels are normal in Alzheimer's disease, and it does not test them as a diagnostic marker. It does not cover variants in the TREM2 gene itself or treatments aimed at TREM2."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8985278",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8985278/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "CSF sTREM2 in neurological diseases: a two-sample Mendelian randomization study.",
+      "authors": "Dong MH, Zhou LQ, Tang Y, Chen M, Xiao J, Shang K et al.",
+      "journal": "Journal of neuroinflammation",
+      "year": "2022",
+      "doi": "10.1186/s12974-022-02443-9",
+      "pmid": "35382840",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, last sentence",
+    "evidence_quote": "No significant association of genetically determined CSF sTREM2 levels was found with stroke, AD, ALS, PD, epilepsy along with their subtypes (Fig. 2)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-04"
+  },
+  "summary": "Mendelian randomisation study: genetically predicted levels of soluble TREM2, a marker of brain immune cells, in spinal fluid were not significantly associated with Alzheimer's disease risk (21,982 patients and 41,944 controls, published paper).",
+  "claim": "Genetically predicted higher levels of soluble TREM2 in cerebrospinal fluid change the risk of Alzheimer's disease in people of mainly European ancestry.",
+  "tested_on": {
+    "description": "Published genome-wide summary data. Alzheimer's disease: 21,982 cases and 41,944 controls from the International Genomics of Alzheimer's Project (IGAP). Subtypes came from FinnGen: 314 people with early onset disease and 1232 with late-onset disease, with 67,781 and 67,778 healthy controls. Soluble TREM2 levels: 1001 people. The samples were mainly European.",
+    "sample_size": 63926,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. Genetic variants linked to soluble TREM2 levels in cerebrospinal fluid at genome-wide significance served as instruments. The text names three variants, which explained 11.2% of the variance in the levels. The main analysis was the inverse variance weighted method, with weighted median and MR-Egger as secondary methods. The same test was run for stroke, Parkinson's disease, amyotrophic lateral sclerosis, multiple sclerosis and epilepsy.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant association between genetically predicted soluble TREM2 levels in cerebrospinal fluid and Alzheimer's disease or its early and late onset subtypes. Its text gives no odds ratio, interval or p-value for Alzheimer's disease and refers to a figure. Stroke, Parkinson's disease, amyotrophic lateral sclerosis and epilepsy also showed no significant association. Multiple sclerosis did: odds ratio 1.038 per 1 pg/dL higher level (95% CI 1.014 to 1.064, p = 0.002), where above 1 means higher risk. The authors write that negative results must be treated with caution, because they may be due to poor statistical power as well as to biological causes. They also suggest that levels of soluble TREM2 change over the course of Alzheimer's disease, which may weaken the genetic instruments."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "soluble TREM2",
+    "microglia",
+    "cerebrospinal fluid"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "soluble TREM2"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35382840/"
+  },
+  "id": "DF000000105246",
+  "url": "https://deepfind.com/r/DF000000105246",
+  "content_hash": "sha256:6e1096e8c77a39630ff1e19cedb097e8ce89db81040e3d97e4c2279ec46bbf76",
+  "field": "Medicine"
+}

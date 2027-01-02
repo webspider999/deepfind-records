@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One knock-in mouse line and one inhibitor at one dose, with depletion of more than 80% but not complete, so residual microglia could still clear amyloid. Soluble amyloid beta was measured in cortex extracts at one time point per cohort, not as turnover or flux, and interstitial or cerebrospinal fluid amyloid was not measured. The study does not cover tau, cognition, or other mouse lines, and the sexes were not analysed separately. The result does not show what happens in people, where microglia may contribute to clearance at other stages or doses of depletion."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11621353",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11621353/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Homeostatic microglia initially seed and activated microglia later reshape amyloid plaques in Alzheimer's Disease.",
+      "doi": "10.1038/s41467-024-54779-w",
+      "pmid": "39639016"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section on microglia seeding early amyloid plaques, legend of Figure 1e, and Discussion",
+    "evidence_quote": "The observation that soluble Aβ levels remain stable when microglia are depleted, suggests that Aβ turnover and clearance is largely independent of microglia."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "Controlled experiment in App NL-G-F knock-in Alzheimer's mice: depleting microglia with the CSF1R inhibitor PLX3397 from 1 to 4 months of age lowered insoluble amyloid beta and plaque numbers but left soluble amyloid beta 40 and 42 in the cortex statistically unchanged (published paper).",
+  "claim": "Microglia clear soluble amyloid beta from the brain, so depleting microglia with the CSF1R antagonist PLX3397 from 1 to 4 months of age raises soluble amyloid beta concentrations in the cortex of App NL-G-F mice compared with mice on control chow.",
+  "tested_on": {
+    "description": "App NL-G-F knock-in mice of both sexes, which carry the humanised amyloid beta sequence with the Swedish, Arctic and Iberian familial Alzheimer's mutations at endogenous amyloid precursor protein levels, on a C57BL/6 background, treated from 1 month of age, before plaques appear, and examined at 4 months. Later cohorts were treated from 3 to 7 months of age.",
+    "sample_size": 24,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment with randomised mice. PLX3397, a CSF1R antagonist, was mixed in chow at 600 mg/kg and replaced twice weekly, against control chow, from 1 month until analysis at 4 months; depletion was more than 80% by IBA1 staining. Soluble and insoluble amyloid beta 38, 40 and 42 were measured by ELISA in randomised snap-frozen cortex extracts. Plaques were measured in the whole brain by X34 staining for fibrillar amyloid and the 82E1 antibody for all forms, and dystrophic neurites by LAMP1 staining. Groups were compared by two-tailed t-tests, with Welch correction or Mann-Whitney tests where used. The same depletion was repeated from 3 to 7 months of age, in immunodeficient Rag2 knockout mice, and in a genetic no-microglia model with and without transplanted human microglia.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that after depletion from 1 to 4 months of age the soluble cortical fractions showed no statistically significant difference for amyloid beta 40 (p = 0.1725) or amyloid beta 42 (p = 0.2571), with a small decrease in soluble amyloid beta 38 (p = 0.0098), while the insoluble fractions fell markedly for all three peptides. Plaque area and plaque number fell, average plaque size did not, and LAMP1 positive dystrophic neurites fell. After depletion from 3 to 7 months of age, soluble amyloid beta again showed no statistically significant difference (amyloid beta 38 p = 0.7964, amyloid beta 40 p = 0.5302, amyloid beta 42 p = 0.0638) and plaque area and size increased. The authors conclude that soluble amyloid beta levels remained relatively unchanged across ages and conditions, that amyloid turnover is only marginally dependent on microglia, and that microglia instead seed plaques early and compact them later.",
+    "p_value": 0.2571
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "microglia",
+    "amyloid beta",
+    "CSF1R",
+    "PLX3397",
+    "amyloid clearance",
+    "App NL-G-F mice"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "PLX3397 (pexidartinib)"
+    },
+    {
+      "type": "other",
+      "name": "microglia"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "model",
+      "name": "App NL-G-F knock-in mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39639016/"
+  },
+  "id": "DF000000065476",
+  "url": "https://deepfind.com/r/DF000000065476",
+  "content_hash": "sha256:11913684a42f01b6ec82af66f7f67f3bfafb0de0b2131d0a8bbe6f47db6373d4",
+  "field": "Medicine"
+}

@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a single measurement at one time point, so it does not test whether Lp-PLA2 activity predicts later dementia. It covers enzyme activity in plasma, not enzyme mass or activity in spinal fluid, and mild rather than advanced disease. Differences smaller than the 20 nmol/min/ml the study was powered for could have been missed. The groups differed in age, gender and education. The authors call the study small. They note that activity in controls was higher than in earlier studies and that six values above the assay's upper limit (two in Alzheimer's disease, four in mild cognitive impairment, none in controls) were cut to 300, which probably biased findings towards the null."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3580460",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3580460/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Plasma lipoprotein-associated phospholipase A2 activity in Alzheimer's disease, amnestic mild cognitive impairment, and cognitively healthy elderly subjects: a cross-sectional study.",
+      "authors": "Davidson JE, Lockhart A, Amos L, Stirnadel-Farrant HA, Mooser V, Sollberger M et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2012",
+      "doi": "10.1186/alzrt154",
+      "pmid": "23217243",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; full text, section Results, Plasma Lp-PLA2 activities, and Tables 1 and 2",
+    "evidence_quote": "Plasma Lp-PLA_2_ was not associated with a diagnosis of AD or aMCI in this cross-sectional study."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012"
+  },
+  "summary": "Cross-sectional study in Switzerland: blood activity of the enzyme Lp-PLA2 did not differ significantly between mild Alzheimer's disease, amnestic mild cognitive impairment and healthy controls, apart from a borderline higher level in mild impairment in one adjusted model (published paper).",
+  "claim": "Plasma lipoprotein-associated phospholipase A2 (Lp-PLA2) activity differs between people with mild Alzheimer's disease or amnestic mild cognitive impairment and cognitively healthy people aged 50 or over.",
+  "tested_on": {
+    "description": "People aged 50 or over in Basel, Switzerland: 78 with mild Alzheimer's disease (NINCDS-ADRDA criteria) and 59 with amnestic mild cognitive impairment (Petersen criteria) from a memory clinic, and 66 cognitively healthy controls recruited from the community.",
+    "sample_size": 203,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison. Enzyme activity was measured in stored blood plasma with a colorimetric assay. Groups were compared with ANOVA and with regression models that included age, gender and statin use, with and without LDL cholesterol. The main comparison was Alzheimer's disease against controls. The study was powered at 90% to detect a difference of 20 nmol/min/ml. Links with spinal fluid markers were exploratory.",
+    "design": "cross-sectional case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports mean Lp-PLA2 activity of 197.1 nmol/min/ml (SD 38.4) in Alzheimer's disease, 205.5 (SD 43.4) in amnestic mild cognitive impairment and 195.4 (SD 41.9) in controls. The unadjusted difference from controls was 1.7 for Alzheimer's disease (P = 0.81) and 10.1 for mild cognitive impairment (P = 0.17). After adjustment without LDL, neither group differed significantly from controls (P = 0.29 and P = 0.12). With LDL in the model, the difference was 8.3 for Alzheimer's disease (P = 0.15) and 11.6 for mild cognitive impairment (P = 0.05), which the authors call statistically significant and in need of follow-up. Activity did not correlate significantly with spinal fluid amyloid or tau, apart from a weak inverse link with amyloid beta 42 in mild cognitive impairment (r = -0.29, P = 0.03). The authors say this may be a false positive from multiple comparisons. Among people with Alzheimer's disease, APOE e4 carriers had higher activity than non-carriers (207.9 against 181.6, P = 0.003), but not significantly so after adjustment for LDL (P = 0.09). The authors conclude that plasma Lp-PLA2 was not associated with a diagnosis of Alzheimer's disease or amnestic mild cognitive impairment.",
+    "p_value": 0.81,
+    "effect": {
+      "measure": "mean difference in plasma Lp-PLA2 activity, nmol/min/ml (Alzheimer's disease minus controls, unadjusted)",
+      "value": 1.7
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "blood biomarker",
+    "Lp-PLA2"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Lipoprotein-associated phospholipase A2 (Lp-PLA2)"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23217243/"
+  },
+  "id": "DF000000080123",
+  "url": "https://deepfind.com/r/DF000000080123",
+  "content_hash": "sha256:f002ed4673bbcc3a84e11008118f674dc99a1b1668220d088a7d5cfc95fc439c",
+  "field": "Medicine"
+}

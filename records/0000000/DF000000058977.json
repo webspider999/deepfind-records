@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One dose, one mouse line and females only, with 6 to 8 P301S mice per group at most time points, so smaller effects are not ruled out. The authors did not test other doses. The mice have tau pathology without amyloid, so the result does not cover amyloid models or the two pathologies together. Memory and behaviour were not reported. Results in mice do not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10298936",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10298936/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Long-Term Pioglitazone Treatment Has No Significant Impact on Microglial Activation and Tau Pathology in P301S Mice.",
+      "doi": "10.3390/ijms241210106",
+      "pmid": "37373253"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 2 Results (2.1 to 2.3)",
+    "evidence_quote": "Long-term pioglitazone treatment had no significant effect on TSPO-PET, immunohistochemistry read-outs of microglial activation, or tau pathology levels in P301S mice."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "In female P301S mice, a model of tau pathology, about six months of pioglitazone in chow, against placebo chow, showed no statistically significant difference in microglial activation on serial TSPO-PET or in tau-positive cell counts (published paper).",
+  "claim": "Long-term pioglitazone in chow (350 mg per kg of chow, about 5.5 months) lowers microglial activation, measured by serial TSPO-PET, in female P301S tau mice compared with placebo chow.",
+  "tested_on": {
+    "description": "Female P301S mice, which express mutated human tau in neurons on a C57BL/6 background, with female C57BL/6 wild-type mice as controls. Treatment began after a baseline scan at about 2.6 months of age and the last scan was at about 8.2 months.",
+    "sample_size": 15,
+    "sample_unit": "P301S mice with a scan at the last time point"
+  },
+  "method": {
+    "description": "Controlled mouse experiment with randomisation by cage. After the baseline scan, mice received chow with pioglitazone at 350 mg per kg of chow (estimated by the authors at about 70 mg per kg body weight for a 25 g mouse) or placebo chow for 5.5 months. TSPO-PET with [18F]GE-180 was done at four time points in brainstem, cerebellum, cortex and hippocampus and compared with a mixed-effects model. At the end, tau-positive cells (AT8) and the microglia markers Iba1 and CD68 were measured in cortex and brainstem of 6 pioglitazone and 7 placebo P301S mice and compared with unpaired t-tests.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant treatment effect on the TSPO-PET signal in P301S mice. The brainstem signal rose from baseline to 8.2 months by 23% with pioglitazone (p = 0.002) and by 23% with placebo (p = 0.003). Tau-positive cells in the cortex were 120.9 ± 45.9 with pioglitazone and 143.0 ± 42.3 with placebo (p = 0.35), and in the brainstem 112.8 ± 39.1 and 99.0 ± 33.2 (p = 0.44). Iba1 and CD68 did not differ significantly in the cortex, where both tended to be lower with pioglitazone (p = 0.26 and p = 0.08), or in the brainstem (p = 0.51 and p = 0.50). The one significant treatment comparison was in wild-type mice at eight months of age (p = 0.0451). The authors conclude that pioglitazone does not significantly modulate microglial activation in response to tau pathology, in contrast to earlier findings in amyloid mouse models."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "tauopathy",
+    "pioglitazone",
+    "PPAR gamma",
+    "microglia",
+    "neuroinflammation",
+    "TSPO-PET",
+    "P301S mice"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Pioglitazone"
+    },
+    {
+      "type": "gene",
+      "name": "PPARG"
+    },
+    {
+      "type": "organism",
+      "name": "Mus musculus"
+    },
+    {
+      "type": "model",
+      "name": "P301S mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    },
+    {
+      "type": "condition",
+      "name": "Tauopathies"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37373253/"
+  },
+  "id": "DF000000058977",
+  "url": "https://deepfind.com/r/DF000000058977",
+  "content_hash": "sha256:1a539c728043c4fdc8bda2b5000488f0eb430e3743512c57d3e8eba6a085f868",
+  "field": "Medicine"
+}

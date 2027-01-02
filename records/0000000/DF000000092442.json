@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Two variants in two genes, in Scottish samples. Other variants of these genes are not covered. The authors say that the sample was small. The paper gives no odds ratios, confidence intervals or power, so a modest association cannot be ruled out. It says nothing about drugs that act on these receptors."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6064004",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6064004/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "Polymorphisms in the Cholinergic Receptors Muscarinic (CHRM2 and CHRM3) Genes and Alzheimer's Disease.",
+      "authors": "Chee LY, Cumming A",
+      "journal": "Avicenna journal of medical biotechnology",
+      "year": "2018",
+      "doi": null,
+      "pmid": "30090216",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusion; numbers in Results, tables 1, 2 and 6",
+    "evidence_quote": "This study concludes that there is no association between SNP rs6962027 of CHRM2 gene and AD, as well as between rs7511970 of CHRM3 gene and AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018"
+  },
+  "summary": "Genetic case-control study in Scotland: neither variant rs6962027 of the CHRM2 gene nor variant rs7511970 of the CHRM3 gene was significantly associated with Alzheimer's disease, in 240 patients (count in the abstract) and healthy controls, a sample the authors call small (published paper).",
+  "claim": "The variants rs6962027 of the CHRM2 gene and rs7511970 of the CHRM3 gene, which code for two muscarinic acetylcholine receptors, are associated with early-onset or late-onset Alzheimer's disease.",
+  "tested_on": {
+    "description": "240 people with Alzheimer's disease according to the abstract, with early or late onset, from Edinburgh and Aberdeen. The healthy controls came from Glasgow and from the Aberdeen Birth Cohort (196 people). The tables show somewhat fewer patients than the abstract: for example, they give 70, 99 and 39 patients with the three CHRM2 genotypes, against 102, 197 and 79 controls."
+  },
+  "method": {
+    "description": "Case-control comparison of genotype and allele frequencies. DNA from blood was amplified by PCR and genotyped with restriction enzymes. Frequencies in patients and controls were compared with chi-squared type tests at the 5% level. Men and women, and combinations of two CHRM2 variants, were also compared.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association for either variant. For CHRM2 rs6962027 the T allele frequency was 0.43 in patients and 0.47 in controls. For CHRM3 rs7511970 the A allele frequency was 0.44 in patients and 0.47 in controls (G-values 1.15 for genotypes and 0.56 for alleles, not significant; the paper's table 2 labels these patients late-onset, but the counts are those of all patients). The combination TT/TT of rs6962027 and a second CHRM2 variant, rs6969811, was found in 0.14 of patients and 0.09 of controls, which was close to but short of significance (G-value 3.65). The authors conclude that neither single variant is associated with Alzheimer's disease. They add that a weak influence of the CHRM3 variant on late-onset disease remains plausible and would need a larger sample."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "genetic association",
+    "muscarinic receptors",
+    "CHRM2",
+    "CHRM3"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "CHRM2"
+    },
+    {
+      "type": "gene",
+      "name": "CHRM3"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30090216/"
+  },
+  "id": "DF000000092442",
+  "url": "https://deepfind.com/r/DF000000092442",
+  "content_hash": "sha256:2dda7cfd55e2faa4ad8e510939edcd6c1e9b0223d2c2898d6bb520e14bffc289",
+  "field": "Medicine"
+}

@@ -1,0 +1,108 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is about inherited liability to type 2 diabetes. It does not test diabetes treatment, blood sugar control, how long someone has had diabetes, or other dementias such as vascular dementia. The authors name the small share of trait variation explained by the variants, which limits power, as a limitation of the method, and say that the intervals for fasting glucose and insulin resistance leave room for a 30% and an almost 100% higher risk. They also say the results are not necessarily valid outside European ancestry."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4469461",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4469461/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Associations between Potentially Modifiable Risk Factors and Alzheimer Disease: A Mendelian Randomization Study.",
+      "authors": "Østergaard SD, Mukherjee S, Sharp SJ, Proitsi P, Lotta LA, Day F et al.",
+      "journal": "PLoS medicine",
+      "year": "2015",
+      "doi": "10.1371/journal.pmed.1001841",
+      "pmid": "26079503",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, N.I.H., Intramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, methods and findings; full text, Results, Table 1",
+    "evidence_quote": "We saw no evidence of causal associations between glycemic traits, T2D, BMI, or educational attainment and risk of AD (all p > 0.1)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015-06"
+  },
+  "summary": "Mendelian randomisation study: genetically predicted higher risk of type 2 diabetes was not significantly associated with Alzheimer's disease risk in people of European ancestry (17,008 patients and 37,154 controls, published paper).",
+  "claim": "Genetically predicted liability to type 2 diabetes increases the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary data from stage 1 of the International Genomics of Alzheimer's Project (IGAP): 17,008 people with Alzheimer's disease and 37,154 cognitively normal elderly controls, all of European ancestry.",
+    "sample_size": 54162,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Mendelian randomisation with published genome-wide summary data. 49 genetic variants linked to type 2 diabetes at genome-wide significance served as instruments. Their associations with diabetes and with Alzheimer's disease were combined with an inverse-variance weighted approach, giving an odds ratio per 1 unit higher log-odds of diabetes. The same was done for 12 other traits, among them fasting glucose, insulin resistance, body mass index, blood lipids, systolic blood pressure, smoking and education. The corrected threshold for 13 variant sets was p = 3.8 × 10^-3.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports that genetically predicted type 2 diabetes was not significantly associated with Alzheimer's disease: odds ratio 1.02 (95% confidence interval 0.97 to 1.07, p = 0.535) in its table, given as 1.01 (0.96 to 1.07, p = 0.57) in its text. Above 1 would mean higher risk. Related traits were not significant in the main analysis either: fasting glucose 1.12 (0.97 to 1.30, p = 0.112) and insulin resistance 1.32 (0.88 to 1.98, p = 0.177) per standard deviation. After one fasting glucose variant near the gene MADD was left out, higher glucose was nominally associated with higher risk (1.19, 1.03 to 1.37, p = 0.02), which the authors say warrants a cautious interpretation. Among the other traits, higher systolic blood pressure (0.75, 0.62 to 0.91) and higher smoking quantity (0.67, 0.51 to 0.89) were associated with lower risk, though only the blood pressure result remained after correction for multiple testing. The authors state that they saw no evidence of causal associations between type 2 diabetes, glycaemic traits, body mass index or education and Alzheimer's disease.",
+    "p_value": 0.535,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease per 1 unit higher genetically predicted log-odds of type 2 diabetes (above 1 means higher risk)",
+      "value": 1.02,
+      "interval_low": 0.97,
+      "interval_high": 1.07,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "type 2 diabetes",
+    "risk factors",
+    "fasting glucose",
+    "insulin resistance"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Genetic liability to type 2 diabetes"
+    },
+    {
+      "type": "dataset",
+      "name": "International Genomics of Alzheimer's Project (IGAP)"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Type 2"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/26079503/"
+  },
+  "id": "DF000000084779",
+  "url": "https://deepfind.com/r/DF000000084779",
+  "content_hash": "sha256:d3f753c045b21abce2b0fae973f29518278391e468bcd15a93f87937a0c571da",
+  "field": "Medicine"
+}

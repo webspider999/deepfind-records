@@ -1,0 +1,108 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "All three groups received an active blood pressure drug, so the result does not show whether treating high blood pressure changes the risk of dementia. The authors say that the original random groups were no longer intact, because only people alive and in Medicare in 1999 were included, so unknown differences may remain. Blood pressure after the trial was not known, and drug use after the trial, which ended in 2002, was known only for 6086 people in 2007 to 2017. Diagnoses came from insurance claims, which can miss or misclassify dementia. Younger people and people treated through Veterans Affairs or in Canada were not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9095428",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9095428/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Risk of Developing Alzheimer's Disease and Related Dementias in ALLHAT Trial Participants Receiving Diuretic, ACE-Inhibitor, or Calcium-Channel Blocker with 18 Years of Follow-Up.",
+      "authors": "Du XL, Simpson LM, Osani MC, Yama JM, Davis BR",
+      "journal": "Journal of Alzheimer's disease & Parkinsonism",
+      "year": "2022",
+      "doi": null,
+      "pmid": "35571234",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; numbers in full text, section Results, Tables 2 and 3",
+    "evidence_quote": "The risk of ADRD did not vary significantly by 3 antihypertensive drugs in ALLHAT trial participants with 18-years of follow-up."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In 17,158 US participants of the ALLHAT blood pressure trial, the risk of Alzheimer's disease over 18 years did not differ significantly between those assigned to chlorthalidone, amlodipine or lisinopril (30.5%, 31.1% and 31.4%); there was no untreated group (published paper).",
+  "claim": "In older people with high blood pressure, the long-term risk of Alzheimer's disease and other dementias differs depending on whether they were assigned to chlorthalidone, amlodipine or lisinopril.",
+  "tested_on": {
+    "description": "17,158 US participants of the ALLHAT trial with high blood pressure and at least one other risk factor for coronary heart disease, alive, enrolled in Medicare and without a dementia diagnosis on January 1, 1999. Mean age was 73.38 years and 57.1% were women. 7,907 had been assigned to chlorthalidone, 4,636 to amlodipine and 4,615 to lisinopril.",
+    "sample_size": 17158,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Passive follow-up of a randomised, double-blind trial, using US Medicare claims data from 1999 to the end of 2017. Alzheimer's disease and other dementias were counted from diagnosis codes in the claims. Cox regression compared the three drug groups, adjusted for age, sex, education, vascular disease and other factors. Further analyses treated death as a competing event or used a stricter definition of dementia. The trial's doxazosin arm was left out because it had been stopped early.",
+    "design": "cohort study (long-term follow-up of a randomised controlled trial)"
+  },
+  "outcome": {
+    "description": "The published paper reports that Alzheimer's disease was recorded in 1485 of 7907 people on chlorthalidone, 890 of 4636 on amlodipine and 872 of 4615 on lisinopril. The adjusted hazard ratio was 1.04 (95% interval 0.94 to 1.14, p = 0.434) for chlorthalidone against amlodipine, 1.02 (0.92 to 1.13, p = 0.733) for lisinopril against amlodipine and 0.98 (0.89 to 1.08, p = 0.694) for lisinopril against chlorthalidone. Other dementias and all dementias combined did not differ significantly either. Results were similar when death was treated as a competing event and with a stricter definition of dementia. Among 6086 people with later prescription data, staying on the assigned drug or changing to others was not associated with a significantly different risk. The authors conclude that the risk of dementia did not vary significantly by the three drugs.",
+    "effect": {
+      "measure": "adjusted hazard ratio of Alzheimer's disease, chlorthalidone against amlodipine (above 1 = higher risk with chlorthalidone)",
+      "value": 1.04,
+      "interval_low": 0.94,
+      "interval_high": 1.14,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "hypertension",
+    "chlorthalidone",
+    "amlodipine",
+    "lisinopril",
+    "ALLHAT"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Chlorthalidone"
+    },
+    {
+      "type": "drug",
+      "name": "Amlodipine"
+    },
+    {
+      "type": "drug",
+      "name": "Lisinopril"
+    },
+    {
+      "type": "condition",
+      "name": "Hypertension"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35571234/"
+  },
+  "id": "DF000000105925",
+  "url": "https://deepfind.com/r/DF000000105925",
+  "content_hash": "sha256:c426c72689086b506db57e01c077ffca185a9a3d75b6afe7bfbfbe42c8ff784c",
+  "field": "Medicine"
+}

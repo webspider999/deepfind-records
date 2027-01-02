@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In a pilot trial, 26 weeks of treadmill exercise was tested against usual activity on brain glucose metabolism (FDG PET) in cognitively healthy, inactive adults at risk of Alzheimer's disease; no statistically significant difference was found (24 enrolled, registry entry and published paper).",
+  "claim": "Supervised aerobic treadmill exercise for 26 weeks, building up to 150 minutes a week, raises glucose metabolism in the posterior cingulate cortex (FDG PET) more than usual physical activity in inactive, cognitively healthy adults aged 45 to 80 at risk of Alzheimer's disease.",
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "pilot trial",
+    "aerobic exercise",
+    "treadmill exercise",
+    "prevention",
+    "FDG PET",
+    "brain glucose metabolism"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "treadmill exercise"
+    }
+  ],
+  "id": "DF000000111745",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call this a pilot built mainly to test feasibility. With 23 people analysed it was too small to rule out an effect. The primary outcome is a brain scan marker, not cognition or new cases of dementia. The better executive function score came from testers who knew the groups. It says nothing about people who already have cognitive impairment or about more than 26 weeks of exercise."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "aeRobic Exercise and Cognitive Health",
+      "officialTitle": "Aerobic Exercise for Alzheimer's Disease Prevention in At-Risk Middle-Aged Adults",
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-03-18",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02384993",
+    "record_id": "NCT02384993",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 31970062",
+    "evidence_quote": "Cerebral Glucose Metabolism as Measured by FDG PET Scanning"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016-07-19"
+  },
+  "tested_on": {
+    "description": "Physically inactive adults aged 45 to 80 (mean age about 65) without cognitive impairment, from study groups with raised family and genetic risk; the published paper says that every person analysed had a parent with Alzheimer's disease. They did not have Alzheimer's disease themselves.",
+    "sample_size": 24,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Randomised, open label, parallel groups: supervised treadmill walking, three sessions a week in the published paper (3 to 4 days a week in the entry), building up to 50 minutes a session by week 7, for 26 weeks (12 people), or usual physical activity with advice and a booklet on staying active (12 people). The staff who did the PET scans did not know the groups; the staff who did the cognitive tests did.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean glucose metabolism in the posterior cingulate cortex on FDG PET (arbitrary units; higher is more glucose use): exercise 1.50 at the start and 1.54 at 26 weeks (n=11), usual activity 1.49 and 1.52 (n=12). The entry posts no test; the published paper reports no statistically significant difference in change between the groups (p value 0.482). The paper's abstract stresses that, in both groups taken together, a gain in fitness went along with a gain in glucose metabolism, but its full text gives this link as not statistically significant (r = 0.381, p value 0.073). The two other primary outcomes measured feasibility, not effect: people in the exercise group did 99.2% of their sessions, and 11 of 12 in the exercise group and 12 of 12 in the usual activity group completed the study. Among secondary results in the paper, one test of executive function (colour-word interference) improved more with exercise (p value 0.022), as did fitness (p value 0.018), while two verbal memory scores did not differ significantly (p values 0.210 and 0.169). Nobody had a serious adverse event; hip surgery was recorded in 1 of 12 people in the exercise group and 0 of 12 in the usual activity group.",
+    "p_value": 0.482
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02384993",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31970062/"
+  },
+  "url": "https://deepfind.com/r/DF000000111745",
+  "content_hash": "sha256:68825b90ee8deb1e5168d084472738d777d5bedccfbf59de5956ae3cb9d62983"
+}

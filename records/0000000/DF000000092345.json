@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Alzheimer's pathology was inferred from one spinal fluid ratio, and no diagnosis was confirmed at autopsy. With 41 people per group and no interval given for the comparison, a smaller difference cannot be ruled out. The group with Alzheimer-type changes had a lower mean score on the MMSE thinking test (20 against 24), which should have favoured finding more EEG slowing in it, and benzodiazepine and antidepressant use was more common in it (20% against 7%, and 12% against 2%). The computer analysis used about 40 seconds of selected EEG per person at a single visit. The result does not cover early stages before dementia, change over time, or EEG with more electrodes."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6037893",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6037893/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "EEG Characteristics of Dementia With Lewy Bodies, Alzheimer's Disease and Mixed Pathology.",
+      "authors": "van der Zande JJ, Gouw AA, van Steenoven I, Scheltens P, Stam CJ, Lemstra AW",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2018",
+      "doi": "10.3389/fnagi.2018.00190",
+      "pmid": "30018548",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion",
+    "evidence_quote": "While we hypothesized that EEG disturbances would also be more outspoken in these cases, this could not be confirmed by our data."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018"
+  },
+  "summary": "An EEG study compared people with dementia with Lewy bodies who did or did not also have Alzheimer-type spinal fluid changes, and found no statistically significant difference in EEG slowing, connectivity or visual severity score (82 people, published paper).",
+  "claim": "Among people with probable dementia with Lewy bodies, those with concomitant Alzheimer's pathology (spinal fluid tau/amyloid-beta 42 ratio above 0.52) have more severe or otherwise different EEG abnormalities than those without it.",
+  "tested_on": {
+    "description": "People from the Amsterdam Dementia Cohort in the Netherlands: 41 with probable dementia with Lewy bodies and a spinal fluid tau/amyloid-beta 42 ratio above 0.52, 41 with dementia with Lewy bodies without this, and 41 with Alzheimer's disease as a further comparison group. The groups were matched for age and sex. Mean age was 69 to 71 years and most were men.",
+    "sample_size": 82,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "A comparison of matched groups using clinical data already collected at a memory clinic from 2003 to 2015. A 20-minute resting EEG was rated by eye on a 5-point severity scale (higher is worse) by raters who did not know the diagnosis. It was also analysed by computer for power in frequency bands, peak frequency, connectivity and network measures. A random forest algorithm tried to tell the groups apart.",
+    "design": "cross-sectional case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports a mean visual severity score of 2.7 in both Lewy body groups. Median peak frequency was 6.9 Hz with Alzheimer-type changes and 6.8 Hz without. Diffuse abnormalities were seen in 88% and 93%, and a slow frontal rhythm called FIRDA in 20% and 29%. No statistically significant differences were found between the two Lewy body groups. The algorithm separated them with 52% accuracy, which the authors call only just above chance. Variability of the peak frequency came closest to a difference (0.48 Hz with Alzheimer-type changes, 0.38 Hz without, p = 0.06). Both Lewy body groups had significantly more severe EEG abnormalities than the Alzheimer's group, whose severity score was 1.9. The authors had hypothesised more outspoken EEG disturbances with Alzheimer's pathology and write that their data could not confirm this. They suggest that Lewy body pathology drives the EEG abnormalities."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia with Lewy bodies",
+    "EEG",
+    "mixed pathology",
+    "cerebrospinal fluid",
+    "Amsterdam Dementia Cohort"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "concomitant Alzheimer's pathology in dementia with Lewy bodies"
+    },
+    {
+      "type": "method",
+      "name": "electroencephalography"
+    },
+    {
+      "type": "condition",
+      "name": "Lewy Body Disease"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30018548/"
+  },
+  "id": "DF000000092345",
+  "url": "https://deepfind.com/r/DF000000092345",
+  "content_hash": "sha256:ccc578ace77320efd7be9fc3731a5806c6930ec9af1c8d49b5df8832eb890983",
+  "field": "Medicine"
+}

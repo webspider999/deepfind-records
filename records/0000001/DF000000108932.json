@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The comparison groups were not matched to the patients by age: one was about 20 years old and male only, the other 100 years or older. Little was known about the health of the centenarians or how Alzheimer's disease was diagnosed. The study covers inherited variants read as present in all copies, in 96 people per group, and does not cover variants present in only some copies, other scoring methods or smaller associations. The authors say that some effect of haplogroups may remain in this type of analysis."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9584534",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9584534/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Mitochondrial DNA population variation is not associated with Alzheimer's in the Japanese population: A consistent finding across global populations.",
+      "authors": "Wong J, Steyn JS, Pienaar IS, Elson JL",
+      "journal": "PloS one",
+      "year": "2022",
+      "doi": "10.1371/journal.pone.0276169",
+      "pmid": "36264923",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, first paragraph; numbers in section Results, Variant load comparison, and Table 1",
+    "evidence_quote": "Our results do not provide any evidence for an association between levels of mildly deleterious mtDNA and the onset of AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "A case-control study of Japanese mitochondrial DNA sequences compared the load of mildly deleterious variants in people with Alzheimer's disease, healthy young men and centenarians, and found no evidence that a higher load is associated with Alzheimer's (96 patients, published paper).",
+  "claim": "Japanese people with Alzheimer's disease carry a higher load of mildly deleterious mitochondrial DNA variants (MutPred score above 0.5) than Japanese people without the disease.",
+  "tested_on": {
+    "description": "Mitochondrial DNA sequences of Japanese individuals: 96 patients with Alzheimer's disease (mean age 76.5 years), 96 centenarians and 96 healthy non-obese young males (mean age 20 years). The criteria used to diagnose Alzheimer's disease were not available to the authors.",
+    "sample_size": 288,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison of sequences already held in the Japanese mtSNP database. The variant load model adds up the predicted harmfulness of a person's variants: protein-coding variants with a MutPred score above 0.5 were counted, and transfer RNA variants were scored with MitoTIP. The three groups were compared by one-way ANOVA with a Tukey post-hoc test.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports a mean load of variants scoring above 0.5 of 0.567 in the Alzheimer's group, 0.577 in the healthy young group and 0.754 in centenarians. The three groups differed overall (p = 0.034), but this came from the centenarians, whose load was higher and not lower than in the Alzheimer's group (post-hoc p = 0.054). The paper gives no separate p-value for the Alzheimer's group against the young group. For variants in genes affecting Complex IV (p = 0.203) and for transfer RNA variants (p = 0.41) there was no statistically significant difference between the groups. The authors conclude that their results give no evidence for an association between levels of mildly deleterious mitochondrial DNA variants and the onset of Alzheimer's disease, in line with their earlier findings in UK and US cohorts."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mitochondrial DNA",
+    "variant load",
+    "genetics",
+    "Japan"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Mitochondrial DNA variant load"
+    },
+    {
+      "type": "method",
+      "name": "MutPred"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36264923/"
+  },
+  "id": "DF000000108932",
+  "url": "https://deepfind.com/r/DF000000108932",
+  "content_hash": "sha256:c2fc58936fc71042952131bc8d81011ae9bc11ae202b014beb98eb2b39aeea0e",
+  "field": "Medicine"
+}

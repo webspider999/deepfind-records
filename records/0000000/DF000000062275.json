@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers healthy volunteers at one time point, not people with Alzheimer's disease and not change over time. The e2 group had only 17 people, none with two e2 copies. The authors' power calculation for the cognitive analysis suggested 153 people. Nine people in the e3e3 group were left out of the grey matter analysis because of image faults. Memory tests and image software differed from the earlier study. The result does not question the link of APOE e4 with the risk of Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11025752",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11025752/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Impact of APOE-ε alleles on brain structure and cognitive function in healthy older adults: A VBM and DTI replication study.",
+      "authors": "Lacey C, Paterson T, Gawryluk JR, Alzheimer’s Disease Neuroimaging Initiative",
+      "journal": "PloS one",
+      "year": "2024",
+      "doi": "10.1371/journal.pone.0292576",
+      "pmid": "38635499",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Discussion; numbers in section Results and Table 1",
+    "evidence_quote": "Contrary to the hypothesis, no significant differences in grey or white matter were found between APOE-ε2 or APOE-ε4 carriers compared to APOE-ε3ε3 controls."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "In healthy older adults, carriers of the APOE e4 or e2 gene variant did not differ significantly from people with two e3 copies in grey matter volume, white matter integrity, memory or executive function (116 people, only 17 of them e2 carriers, published paper).",
+  "claim": "Among cognitively healthy older adults, APOE e4 carriers have lower and APOE e2 carriers have higher grey matter volume, white matter integrity, memory and executive function than people with two APOE e3 copies.",
+  "tested_on": {
+    "description": "116 cognitively healthy older adults from phase 3 of the Alzheimer's Disease Neuroimaging Initiative (ADNI3): 35 APOE e4 carriers, 17 APOE e2 carriers and 64 people with two e3 copies. Mean ages were 73.17, 77.31 and 74.31 years.",
+    "sample_size": 116,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison of data already collected by ADNI3, planned as a replication and extension of an earlier study by Honea and colleagues. Grey matter volume was compared across the brain on MRI, and white matter integrity with diffusion imaging (fractional anisotropy and mean diffusivity). Each carrier group was compared with the e3e3 group, with correction for multiple comparisons. Composite memory and executive function scores were compared across the three groups. Age, sex and education were adjusted for.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference in grey matter volume or in either white matter measure between e4 carriers and the e3e3 group, or between e2 carriers and the e3e3 group (p>0.05, corrected). APOE status had no significant main effect on memory and executive function together (F(4,206) = 1.51, p = 0.20). Mean memory scores were 0.78 in e2 carriers, 1.11 in the e3e3 group and 1.00 in e4 carriers. Mean executive function scores were 0.98, 0.98 and 1.09. The authors note that the earlier study had also found no significant brain differences after correction, so this part agrees with it. It had found poorer memory and working memory in e4 carriers, which this study did not repeat. The authors conclude that APOE variants do not affect brain structure and function differently in older adults free of cognitive impairment. They also say that a larger sample might have detected subtle changes."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "APOE",
+    "healthy ageing",
+    "MRI",
+    "diffusion tensor imaging",
+    "cognition",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "dataset",
+      "name": "Alzheimer's Disease Neuroimaging Initiative (ADNI)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38635499/"
+  },
+  "id": "DF000000062275",
+  "url": "https://deepfind.com/r/DF000000062275",
+  "content_hash": "sha256:ad16d17e9c7bb0dd3ba2fe6d8f0fa540ff63c8d57418dc3689db4cbb0bbd8ed5",
+  "field": "Medicine"
+}

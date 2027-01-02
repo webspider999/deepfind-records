@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The data come from European populations only and may not hold for others. The estimate for intracerebral haemorrhage rests on 6 variants and few cases, so its interval is wide and a sizeable effect either way is not ruled out. For stroke as a whole a rise of up to about 5% in the odds lies within the interval. The study tests inherited liability, not what happens after a person has developed the disease. Whether stroke raises the risk of Alzheimer's disease was not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9676950",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9676950/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Genetic predisposition to neurodegenerative diseases and risk of stroke: A Mendelian randomization study.",
+      "doi": "10.3389/fnins.2022.995045",
+      "pmid": "36419459"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; section Results, Alzheimer's disease and stroke, and Table 1",
+    "evidence_quote": "The analysis results showed no causal effects of AD on stroke, IS, or ICH."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "Mendelian randomisation study in European populations: genetic liability to Alzheimer's disease was not significantly associated with the risk of stroke, ischaemic stroke or bleeding inside the brain (published paper).",
+  "claim": "Genetic liability to Alzheimer's disease raises the risk of stroke, including ischaemic stroke and intracerebral haemorrhage, in European populations.",
+  "tested_on": {
+    "description": "Summary results of genome-wide association studies in European populations. Alzheimer's disease: four consortia with 21,982 cases and 41,944 controls. Stroke: the MEGASTROKE consortium with 40,585 cases and 406,111 controls, of which 34,217 cases were ischaemic stroke. Intracerebral haemorrhage (bleeding inside the brain): 1,545 cases and 1,481 controls."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation: gene variants linked to Alzheimer's disease stand in for the disease, and it is tested whether they also go with stroke. 19 variants were used for stroke and for ischaemic stroke, and 6 for intracerebral haemorrhage. The main method was inverse variance weighting, with weighted median, MR-Egger and MR-PRESSO as checks. After correction for multiple testing, p < 0.017 counted as significant. Parkinson's disease was tested in the same way.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant association between genetically predicted Alzheimer's disease and stroke (odds ratio 1.02, 95% CI 0.99 to 1.05, p = 0.286), ischaemic stroke (1.00, 95% CI 0.97 to 1.04, p = 0.966) or intracerebral haemorrhage (0.91, 95% CI 0.56 to 1.50, p = 0.722). An odds ratio above 1 means higher risk. The weighted median method was also not significant for any of them. The checks found no sign of bias from variants acting by other routes. Results were similar after 8 variants linked to related traits were removed. In the same paper genetically predicted Parkinson's disease was associated with stroke (odds ratio 1.04, 95% CI 1.02 to 1.07, p = 0.001) and with ischaemic stroke, but not with intracerebral haemorrhage. The authors conclude that there was no causal relation between Alzheimer's disease and stroke risk.",
+    "p_value": 0.286,
+    "effect": {
+      "measure": "odds ratio of stroke for genetically predicted Alzheimer's disease, inverse variance weighted (above 1 means higher risk)",
+      "value": 1.02,
+      "interval_low": 0.99,
+      "interval_high": 1.05,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "stroke",
+    "ischaemic stroke",
+    "intracerebral haemorrhage",
+    "Mendelian randomisation",
+    "genetic liability"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Stroke"
+    },
+    {
+      "type": "method",
+      "name": "Mendelian randomisation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36419459/"
+  },
+  "id": "DF000000109708",
+  "url": "https://deepfind.com/r/DF000000109708",
+  "content_hash": "sha256:1ce285552b09f985f61bdfc1d7dc2c11048d65eaa95806e73ca3aabe91d2a2f5",
+  "field": "Medicine"
+}

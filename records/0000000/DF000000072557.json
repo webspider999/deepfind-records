@@ -1,0 +1,106 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The trial was planned to detect only a large effect, and the wide interval leaves smaller effects in either direction open. The authors say that the dose or the length of treatment may have been insufficient. The product was changed midway to a form without a coating that protects it from stomach acid, and the substance is unstable. Diagnosis did not require proof of amyloid. The result does not cover higher doses, longer treatment, or supplements that combine it with other ingredients."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13079069",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13079069/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "A phase 2, randomized, multicenter, double-blind, placebo-controlled trial of S-adenosyl methionine in participants with mild cognitive impairment or dementia due to Alzheimer's disease.",
+      "authors": "Holper S, Barnham KJ, Churilov L, Yates P, Brodtmann A, Johns S et al.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "year": "2026",
+      "doi": "10.1002/alz.71381",
+      "pmid": "41980907",
+      "article_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase II"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 4 Discussion; numbers in section 3.2 and Table 2",
+    "evidence_quote": "SAMe supplementation did not reduce p‐tau217, p‐tau181, GFAP or NfL levels compared to placebo, nor were there any significant differences in RBANS scores or other cognitive endpoints observed."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-04"
+  },
+  "summary": "Phase 2 randomised trial in people with mild cognitive impairment or dementia due to Alzheimer's disease: S-adenosyl methionine 400 mg a day for 180 days did not significantly lower the blood marker p-tau217 compared with placebo (57 people, published paper).",
+  "claim": "In people with mild cognitive impairment or dementia due to Alzheimer's disease, oral S-adenosyl methionine 400 mg a day for 180 days lowers plasma phosphorylated tau 217 more than placebo.",
+  "tested_on": {
+    "description": "People aged 60 or over in Australia with a clinical diagnosis of mild cognitive impairment or dementia due to Alzheimer's disease. 63 were randomised. The main analysis covered 57 who took at least 80% of the study drug and gave a final blood sample, 31 on the supplement and 26 on placebo. Their median age was 77 years.",
+    "sample_size": 57,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Randomised, double-blind, placebo-controlled phase 2 trial at four sites. Participants took S-adenosyl methionine 400 mg or placebo by mouth once a day for 180 days, on top of their usual Alzheimer's care, and about half were on Alzheimer's medication. The primary outcome was the percentage change in plasma p-tau217, a blood marker of Alzheimer's changes, adjusted for the starting level. Secondary outcomes were a cognitive test battery (RBANS), other blood markers and safety.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports that p-tau217 rose by a mean of 53.22% with S-adenosyl methionine and 25.34% with placebo. The adjusted difference of 37.58 points was not statistically significant (95% CI -32.61 to 107.76, p = 0.288). RBANS scores, where higher is better, changed by -0.16 with the supplement and 1 with placebo (difference -1.44, 95% CI -5.49 to 2.60, p = 0.478). Three other blood markers (p-tau181, GFAP and neurofilament light chain) also did not differ significantly, though the authors note that the mean increases were greater with the supplement. Serious adverse events occurred in 2 people on the supplement and 1 on placebo, all judged unrelated to the study drug. The authors conclude that the supplement was safe and well tolerated but did not show disease-modifying efficacy at this dose and duration.",
+    "p_value": 0.288,
+    "effect": {
+      "measure": "adjusted difference in percentage change in plasma p-tau217 over 180 days, S-adenosyl methionine minus placebo (positive means a greater rise with S-adenosyl methionine)",
+      "value": 37.58,
+      "interval_low": -32.61,
+      "interval_high": 107.76,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "S-adenosyl methionine",
+    "SAMe",
+    "dietary supplement",
+    "p-tau217",
+    "biomarkers",
+    "mild cognitive impairment",
+    "randomised controlled trial"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "S-adenosyl methionine"
+    },
+    {
+      "type": "protein",
+      "name": "phosphorylated tau 217"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41980907/"
+  },
+  "id": "DF000000072557",
+  "url": "https://deepfind.com/r/DF000000072557",
+  "content_hash": "sha256:b9464a4ffbfa16ac487f6af78dfda46451efbaea23fd3d8044bb4c21fb1f7945",
+  "field": "Medicine"
+}

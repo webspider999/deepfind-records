@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Two doses in one line and a single dose in the other, females only, treatment of 3 and 5 months started at 5 and 7 months of age, so earlier or longer treatment and male mice are not covered. Plaque volume was the measure, not soluble amyloid species, tau, synaptic markers or neuron counts, and the first line had very little plaque to lower (about 0.1% of brain volume), which limits what a reduction could have shown. Region-level numbers are given in a figure and table rather than the text. Results in these mice do not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4946784",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4946784/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Long-Term Treatment with Liraglutide, a Glucagon-Like Peptide-1 (GLP-1) Receptor Agonist, Has No Effect on β-Amyloid Plaque Load in Two Transgenic APP/PS1 Mouse Models of Alzheimer's Disease.",
+      "doi": "10.1371/journal.pone.0158205",
+      "pmid": "27421117"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, beta-amyloid plaque load",
+    "evidence_quote": "Compared to vehicle-dosed transgenic controls, liraglutide treatment had no effect on the plaque levels in hAPP_Lon_/PS1_A246E_ and hAPP_Swe_/PS1_ΔE9_ mice."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016"
+  },
+  "summary": "In two APP/PS1 mouse lines, daily subcutaneous liraglutide for 3 or 5 months showed no statistically significant difference from vehicle in stereologically measured brain amyloid plaque volume in any affected region (published paper).",
+  "claim": "Long-term daily subcutaneous liraglutide (100 or 500 micrograms per kg per day) lowers cerebral beta-amyloid plaque load, measured by stereology, in transgenic hAPP(Lon)/PS1(A246E) and hAPP(Swe)/PS1(delta E9) mice compared with vehicle.",
+  "tested_on": {
+    "description": "Female double transgenic mice of two lines: hAPP(Lon)/PS1(A246E) mice on an FVB/N x C57Bl/6J background treated from 5 months of age for 3 months, and hAPP(Swe)/PS1(delta E9) mice on a C57Bl/6J background treated from 7 months of age for 5 months, each with vehicle-dosed wild-type littermate or background-matched controls.",
+    "sample_size": 54,
+    "sample_unit": "transgenic hAPP(Lon)/PS1(A246E) mice in the three-arm comparison"
+  },
+  "method": {
+    "description": "Controlled mouse experiment with randomisation by body weight. hAPP(Lon)/PS1(A246E) mice received vehicle (0.1% bovine serum albumin in PBS, n = 18), liraglutide 100 micrograms per kg per day (n = 18) or 500 micrograms per kg per day (n = 18) subcutaneously once daily for 3 months after dose escalation; hAPP(Swe)/PS1(delta E9) mice received vehicle (n = 20) or liraglutide 500 micrograms per kg per day (n = 22) for 5 months. Plasma liraglutide was measured to confirm exposure. Brain regional and total beta-amyloid plaque volume was measured by point counting stereology on 82E1 immunostained sections through the whole brain and compared by one-way analysis of variance. Memory was assessed by Morris water maze in the first line and by novel object recognition and active avoidance T-maze in the second.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that liraglutide did not influence plaque volume in any affected brain region in hAPP(Lon)/PS1(A246E) mice (p>0.05 for all brain regions examined), nor the summed total plaque volume or plaque load relative to total brain volume, and that vehicle-dosed and liraglutide-treated hAPP(Swe)/PS1(delta E9) mice had very similar regional and total plaque volumes (p>0.05 for all brain regions examined). Plaque load in the second line was about 40 times that of the first, and total plaque volume in vehicle-dosed hAPP(Lon)/PS1(A246E) mice was about 0.1% of total brain volume. Plasma measurements confirmed dose-dependent drug exposure, and the highest dose slightly lowered body weight gain in the second line (overall p = 0.004). On memory, vehicle-dosed and liraglutide-treated hAPP(Lon)/PS1(A246E) mice did not differ significantly in the Morris water maze (latency to platform overall p = 0.2470, time in target quadrant overall p = 0.9575; probe trial p = 0.353 and p = 0.336), and the novel object discrimination index of hAPP(Swe)/PS1(delta E9) mice was 0.56 plus or minus 0.02 at baseline and 0.56 plus or minus 0.04 at the end on liraglutide (p = 0.952). The authors conclude that long-term liraglutide did not influence cerebral plaque load in these two models and suggest that transgenic models differ in sensitivity to the treatment."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "liraglutide",
+    "GLP-1 receptor agonist",
+    "amyloid plaques",
+    "APP/PS1 mice",
+    "stereology"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Liraglutide"
+    },
+    {
+      "type": "protein",
+      "name": "Glucagon-like peptide-1 receptor"
+    },
+    {
+      "type": "organism",
+      "name": "Mus musculus"
+    },
+    {
+      "type": "model",
+      "name": "hAPP(Swe)/PS1(delta E9) mouse"
+    },
+    {
+      "type": "model",
+      "name": "hAPP(Lon)/PS1(A246E) mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27421117/"
+  },
+  "id": "DF000000086331",
+  "url": "https://deepfind.com/r/DF000000086331",
+  "content_hash": "sha256:604ea1e597fef2cec1a31853240adbbcda4b02e7cd9ba10118a89972315bb2fc",
+  "field": "Medicine"
+}

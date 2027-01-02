@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Almost all variants found were intronic, meaning outside the protein code. The authors say that the lack of rare exonic variants prevented correlation of genes with protein levels, so the idea was hardly tested for variants that change the protein. Only 14 carriers had spinal fluid data, spread over three kits that could not be combined, which lowered statistical power. The comparison group for genes was people over 90, not controls of the same age. Protein level is not enzyme activity, which was not measured. The result does not cover patients over 80 or other populations."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10093927",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10093927/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "ADAM10 Gene Variants in AD Patients and Their Relationship to CSF Protein Levels.",
+      "authors": "Agüero-Rabes P, Pérez-Pérez J, Cremades-Jimeno L, García-Ayllón MS, Gea-González A, Sainz MJ et al.",
+      "journal": "International journal of molecular sciences",
+      "year": "2023",
+      "doi": "10.3390/ijms24076113",
+      "pmid": "37047093",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; results in Abstract, sections 2.1 to 2.3 and Tables 2 to 4",
+    "evidence_quote": "These data do not support the hypothesis of genetically determined downregulation of ADAM10 associated with the development of AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-03"
+  },
+  "summary": "In a study in Spain, rare variants of the ADAM10 gene were not significantly more common in 103 people with Alzheimer's disease than in 96 cognitively healthy nonagenarians, and carriers did not have lower ADAM10 protein in spinal fluid (published paper).",
+  "claim": "Rare ADAM10 gene variants are more common in people with Alzheimer's disease than in cognitively preserved nonagenarians, and among people with Alzheimer's disease they are associated with lower ADAM10 protein levels in cerebrospinal fluid.",
+  "tested_on": {
+    "description": "103 people with dementia of the Alzheimer type from a memory clinic in Madrid, Spain, confirmed by spinal fluid biomarkers (mean age 68, 82% with a family history of dementia), and 96 cognitively preserved people aged 90 to 105. Spinal fluid was available from 83 of the patients and from 37 separate controls without Alzheimer's disease.",
+    "sample_size": 199,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control study. The coding parts of ADAM10 and the regions next to them were sequenced, and the share of people with rare variants was compared between patients and nonagenarians. ADAM10 is the main enzyme that cuts the amyloid precursor protein in a way that avoids amyloid beta. Its level in spinal fluid was measured with three ELISA kits, analysed separately, and three forms of the protein by Western blot in 45 patients and 15 controls. Variant carriers were compared with non-carriers among the patients.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports rare variants in 15.5% of patients and 12.5% of nonagenarians (p = 0.68). Only one variant, Q170H, changed the protein. It was found in three patients and one nonagenarian (p > 0.05). Rare variants were seen in 23% of patients with onset before 65 and in 8% of those with later onset (p = 0.058). The 14 patients with rare variants did not have lower spinal fluid ADAM10 by ELISA than non-carriers. By Western blot, 13 carriers and 32 non-carriers did not differ significantly in any of the three forms (p = 0.940, 0.582 and 0.225), although the one Q170H carrier tested had lower levels of all forms on that test. Patients and controls did not differ significantly in two of the three ELISA kits. In the third, patients had higher levels (7.5 against 6.7 ng/mL, p = 0.006), but the controls in that kit were younger than in the other two. Another variant, rs74016945, was more common in nonagenarians, with borderline evidence (OR 0.146, p = 0.057). The authors conclude that the data do not support genetically determined lowering of ADAM10 in the development of Alzheimer's disease.",
+    "p_value": 0.68
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "ADAM10",
+    "rare genetic variants",
+    "cerebrospinal fluid"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "ADAM10"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37047093/"
+  },
+  "id": "DF000000057813",
+  "url": "https://deepfind.com/r/DF000000057813",
+  "content_hash": "sha256:de7e6d78b1c135f87f8ba63831eaaedd4f455876b8a0473faa9a18234b189152",
+  "field": "Medicine"
+}

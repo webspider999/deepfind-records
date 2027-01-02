@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call the small sample the main limitation and say that false negative results are possible. The wide intervals do not rule out moderate effects in either direction. TNF-alpha was read in 98 cases and 106 controls only. The combined results with APOE were not corrected for multiple testing. The study covers one variant per gene in one population, and the diagnosis was clinical, without amyloid or tau markers."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6843382",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6843382/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Polymorphisms of Proinflammatory Cytokines in Relation to APOE Epsilon 4 and Risk of Alzheimer's Disease in the Lithuanian Population.",
+      "authors": "Pšemeneckienė G, Petrikonis K, Rastenytė AD",
+      "journal": "Medicina (Kaunas, Lithuania)",
+      "year": "2019",
+      "doi": "10.3390/medicina55100689",
+      "pmid": "31618972",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Conclusions; numbers in full text, Tables 3, 5 and 6",
+    "evidence_quote": "No significant differences of TNFα –850, IL1A –889, and IL6 –174 polymorphisms frequencies were found between AD and control groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019-10"
+  },
+  "summary": "In a small Lithuanian case-control study, variants of three inflammation genes (TNF-alpha -850, IL1A -889 and IL6 -174) did not differ significantly in frequency between people with Alzheimer's disease and matched controls (217 people, published paper).",
+  "claim": "The gene variants TNF-alpha -850T, IL1A -889T and IL6 -174C are each associated with the risk of Alzheimer's disease in the Lithuanian population.",
+  "tested_on": {
+    "description": "107 people with possible sporadic Alzheimer's disease (NINCDS-ADRDA criteria, mean age 73.77, 17 with early onset) and 110 controls without cognitive disorder (mean age 73.03), matched for age and gender. All were patients at one neurology department in Kaunas, Lithuania. Most were of Lithuanian origin.",
+    "sample_size": 217,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control genetic study. The three variants and APOE were read from blood DNA. Genotype and allele frequencies were compared with chi-square or Fisher's exact tests. Logistic regression adjusted for age and gender, and then also for APOE e4. The planned sample of 102 per group was meant to give 80% power to detect 18% against 35% genotype frequency.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in genotype or allele frequencies. The T allele of TNF-alpha -850 had a frequency of 9.2% in Alzheimer's disease and 7.1% in controls (p = 0.471). The T allele of IL1A -889 had 25.7% and 27.1% (p = 0.748), and the C allele of IL6 -174 had 55.1% and 56.9% (p = 0.716). Adjusted for age and gender, carrying the T allele gave an odds ratio of 1.26 (95% interval 0.59 to 2.70) for TNF-alpha and 0.86 (0.50 to 1.47) for IL1A. IL6 was not analysed further because its genotypes did not follow the expected population balance (Hardy-Weinberg equilibrium). APOE e4 was associated with higher risk (odds ratio 2.65, p = 0.001). Compared with people who had neither APOE e4 nor the IL1A T allele, the odds ratio in people with APOE e4 was 2.24 (1.01 to 4.97) with the IL1A T allele and 2.70 (1.22 to 5.99) without it, which the authors read as a lower risk, although the paper reports no direct test of the two. APOE e4 with the TNF-alpha T allele gave 5.08 (0.98 to 26.40, p = 0.053), based on 8 people. The authors conclude that the TNF-alpha and IL1A variants cannot be considered independent risk factors."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "genetic association",
+    "inflammation",
+    "cytokines"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "TNF, variant rs1799724"
+    },
+    {
+      "type": "gene",
+      "name": "IL1A, variant rs1800587"
+    },
+    {
+      "type": "gene",
+      "name": "IL6, variant rs1800795"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31618972/"
+  },
+  "id": "DF000000095546",
+  "url": "https://deepfind.com/r/DF000000095546",
+  "content_hash": "sha256:133d352945388f9bc431577ba5590c93b1a63548dfe66cf9baa2f71f9ff27234",
+  "field": "Medicine"
+}

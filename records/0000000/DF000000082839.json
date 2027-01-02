@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is an association in one US cohort. Memory was measured with a short word list, and the authors say that the cognitive measures likely have substantial error. There was no clinical diagnosis of dementia or of Alzheimer's disease. The authors note that the weights in the score came largely from studies of White populations, so the result does not cover scores built from data on Black people. Among Black participants aged 65 or older the estimate was -0.03 (95% CI -0.06 to 0.01), which leaves room for a small association at older ages."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4107377",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107377/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "Validation of a polygenic risk score for dementia in black and white individuals.",
+      "authors": "Marden JR, Walter S, Tchetgen Tchetgen EJ, Kawachi I, Glymour MM",
+      "journal": "Brain and behavior",
+      "year": "2014",
+      "doi": "10.1002/brb3.248",
+      "pmid": "25328845",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; estimates in full text, Results, Table 4",
+    "evidence_quote": "Each 0.10 unit change in the AD-GRS was associated with a −0.07 (95% CI: −0.09, −0.05; P < 0.001) SD difference in memory score among NHW aged 50+, but no significant differences among NHB (β = −0.01; 95% CI: −0.04, 0.01; P = 0.546)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2014-09"
+  },
+  "summary": "In a US cohort, a ten-gene Alzheimer's risk score was not significantly associated with memory scores in 1,459 non-Hispanic Black adults aged 50 or older, though it was in White adults, and it was associated with dementia probability in Black adults 65 or older (published paper).",
+  "claim": "A higher polygenic risk score for Alzheimer's disease, built from ten gene loci including APOE, is associated with a lower composite memory score in non-Hispanic Black adults aged 50 or older in the United States.",
+  "tested_on": {
+    "description": "1,459 non-Hispanic Black adults aged 50 or older with a memory score, from the Health and Retirement Study, a nationally representative US cohort. 8,942 non-Hispanic White adults from the same cohort were analysed alongside. Race was self-reported. Participants were not selected for dementia.",
+    "sample_size": 1459,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Analysis of cohort data collected from 2006 to 2010. The score combined risk variants at ten loci (APOE, BIN1, CLU, ABCA7, CR1, PICALM, MS4A6A, CD33, MS4A4E and CD2AP), weighted by effects published in earlier meta-analyses. Memory was measured by recall of a 10-word list, with ratings by a relative or other informant for severely impaired people. Linear models adjusted for age, sex and interview year, were run separately by race, and also tested whether the association differed by race.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association with memory in Black participants. Each 0.10 increase in the risk score went with a difference of -0.01 standard deviations in memory (95% CI -0.04 to 0.01, p = 0.546). In White participants the difference was -0.07 (95% CI -0.09 to -0.05, p < 0.001), and the two groups differed significantly (p < 0.001 for interaction). Leaving APOE out of the score gave a similar result in Black participants (-0.01, 95% CI -0.06 to 0.04, p = 0.805). The score did relate to the other main outcome, estimated dementia probability, in Black participants aged 65 or older: odds ratio 1.33 per 0.10 increase (95% CI 1.00 to 1.77, p = 0.047), against 2.22 in White participants. Without APOE it was 1.72 (95% CI 1.00 to 2.96, p = 0.051) in Black participants. The authors say that the relative effects differed by race, against their original hypothesis, while the absolute effects on dementia probability were similar.",
+    "p_value": 0.546,
+    "effect": {
+      "measure": "difference in memory score, in standard deviations, per 0.10 increase in the genetic risk score, in non-Hispanic Black participants (negative means worse memory)",
+      "value": -0.01,
+      "interval_low": -0.04,
+      "interval_high": 0.01,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "polygenic risk score",
+    "APOE",
+    "memory",
+    "ancestry"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Ten-locus Alzheimer's disease polygenic risk score"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25328845/"
+  },
+  "id": "DF000000082839",
+  "url": "https://deepfind.com/r/DF000000082839",
+  "content_hash": "sha256:8fad8e8f4e3bb03de21ace7e0ee66f36a50c2573592af3d4bb020e47bee78c95",
+  "field": "Medicine"
+}

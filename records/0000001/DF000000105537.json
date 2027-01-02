@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that 10 years of follow-up was too short to reveal differences in long-term dementia risk. Most participants were 40 to 59 years old at the start, and only 62 patients developed dementia. Most patients took statins, so the result does not describe untreated high cholesterol. Cholesterol levels and lifestyle were not available. Diagnoses came from medical codes, which may be wrong for some people. Mild cognitive impairment and some types of dementia, such as Lewy body dementia, were not counted."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9020214",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9020214/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Association of Familial Hypercholesterolemia and Statin Use With Risk of Dementia in Norway.",
+      "authors": "Mundal LJ, Igland J, Svendsen K, Holven KB, Leren TP, Retterstøl K",
+      "journal": "JAMA network open",
+      "year": "2022",
+      "doi": "10.1001/jamanetworkopen.2022.7715",
+      "pmid": "35438756",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; detailed figures in full text, Results, Table 2",
+    "evidence_quote": "We found no excess risk of dementia in patients with FH vs matched controls (HR for total dementia, 0.9; 95% CI, 0.7-1.2)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-04"
+  },
+  "summary": "In a Norwegian registry cohort, 3,520 people with inherited high cholesterol (familial hypercholesterolemia), most of them on statins, had no significant excess of new dementia, Alzheimer's disease included, over up to 10 years against 69,713 matched controls (published paper).",
+  "claim": "People with genetically verified familial hypercholesterolemia have a higher risk of developing dementia, including Alzheimer's disease, than people of the same age and sex in the general population.",
+  "tested_on": {
+    "description": "3,520 people in Norway with genetically verified familial hypercholesterolemia and 69,713 controls from the general population matched on age and sex. Mean age at the start of follow-up was 51.8 years in patients and 51.7 in controls. At the start, 78.6% of patients and 10.1% of controls took statins.",
+    "sample_size": 73233,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Registry-based prospective cohort study from 2008 to 2018. New dementia was taken from diagnosis codes in the Norwegian Patient Registry and the Cause of Death Registry, as all dementia, vascular dementia and Alzheimer's disease. Risk was compared with Cox regression adjusted for sex and age.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports dementia in 62 of 3,520 patients and 1,294 of 69,713 controls. The hazard ratio for all dementia was 0.93 (95% CI 0.72 to 1.20), where above 1 means more dementia with familial hypercholesterolemia. It was 0.9 (95% CI 0.5 to 1.6) for vascular dementia and 1.1 (95% CI 0.8 to 1.6) for Alzheimer's disease, which accounted for 35 of the 62 cases among patients. Results were similar in women (0.95) and men (0.90). By age at the start, the ratios ran from 0.86 at 70 years or older to 1.17 at 40 to 59 years, and none was statistically significant. Among patients alone, cumulative statin dose was not significantly associated with dementia (hazard ratio 1.86, 95% CI 0.69 to 5.03, for the highest against the lowest dose). The authors conclude that people with familial hypercholesterolemia have no excess risk of dementia.",
+    "effect": {
+      "measure": "hazard ratio for all dementia, familial hypercholesterolemia against matched controls (above 1 means more dementia with familial hypercholesterolemia)",
+      "value": 0.93,
+      "interval_low": 0.72,
+      "interval_high": 1.2,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "familial hypercholesterolemia",
+    "cholesterol",
+    "statins",
+    "registry study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Familial hypercholesterolemia (genetically verified)"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35438756/"
+  },
+  "id": "DF000000105537",
+  "url": "https://deepfind.com/r/DF000000105537",
+  "content_hash": "sha256:45b97ae4f285f450db57dbfeab734dd3a822fc87fafb31e4ade6b4f3940e681b",
+  "field": "Medicine"
+}

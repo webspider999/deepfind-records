@@ -1,0 +1,106 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Genetic factors explain only a small part of who gets some of these diseases, so the authors say that the result may not rule out a contribution to Alzheimer's disease. The study mainly concerned inflammation outside the brain and does not speak to inflammation within it. Diagnoses in health records were not confirmed by spinal fluid markers. Treatments for these diseases were not tested. All data came from people of European ancestry."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9946179",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9946179/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Inflammatory Diseases, Inflammatory Biomarkers, and Alzheimer Disease: An Observational Analysis and Mendelian Randomization.",
+      "authors": "Huang J, Su B, Karhunen V, Gill D, Zuber V, Ahola-Olli A et al.",
+      "journal": "Neurology",
+      "year": "2023",
+      "doi": "10.1212/WNL.0000000000201489",
+      "pmid": "36384659",
+      "article_types": [
+        "Observational Study",
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, MR (Inflammatory Diseases and AD/Dementia)",
+    "evidence_quote": "Using a 2-sample MR approach, genetically predicted risks of inflammatory diseases were not associated with higher AD risk."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-02"
+  },
+  "summary": "Mendelian randomisation study in people of European ancestry: genetic liability to autoimmune inflammatory diseases such as psoriasis and rheumatoid arthritis was not associated with a higher risk of Alzheimer's disease, although health records showed more cases in patients (published paper).",
+  "claim": "Chronic autoimmune inflammatory diseases (rheumatoid arthritis, inflammatory bowel disease, multiple sclerosis and psoriasis) causally raise the risk of Alzheimer's disease.",
+  "tested_on": {
+    "description": "For the genetic test, summary results of genome-wide association studies in people of European ancestry, with 21,982 Alzheimer's cases and 41,944 cognitively normal controls. For the observational part, 2,047,513 participants in the UK Clinical Practice Research Datalink, a health records database."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, which uses inherited gene variants as stand-ins for liability to a disease. Six inflammatory diseases were tested, with a threshold of p = 0.0083. A further analysis left out variants on chromosome 6, where immune genes are closely linked. In the health records, patients were matched by age and sex with people without these diseases and compared by Cox regression.",
+    "design": "Mendelian randomisation with a matched cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that genetically predicted inflammatory diseases were not associated with a higher risk of Alzheimer's disease or dementia. Each doubling in the odds of rheumatoid arthritis was associated with a lower risk of Alzheimer's disease (odds ratio 0.96, 95% CI 0.93 to 0.99, p = 0.006). This was not sustained when variants on chromosome 6 were left out (odds ratio 1.02, 95% CI 0.97 to 1.08, p = 0.44). In the health records, by contrast, Alzheimer's disease was more frequent in patients. The hazard ratios were 1.17 for inflammatory bowel disease (95% CI 1.15 to 1.19), 1.13 for psoriasis (95% CI 1.10 to 1.16), 1.08 for rheumatoid arthritis (95% CI 1.06 to 1.11) and 1.06 for multiple sclerosis (95% CI 1.04 to 1.07). The authors conclude that the association is unlikely to be causal and may be a result of confounding."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "autoimmune disease",
+    "inflammation",
+    "rheumatoid arthritis",
+    "inflammatory bowel disease",
+    "psoriasis",
+    "multiple sclerosis",
+    "Mendelian randomisation"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "rheumatoid arthritis"
+    },
+    {
+      "type": "other",
+      "name": "inflammatory bowel disease"
+    },
+    {
+      "type": "other",
+      "name": "psoriasis"
+    },
+    {
+      "type": "other",
+      "name": "multiple sclerosis"
+    },
+    {
+      "type": "method",
+      "name": "Mendelian randomisation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36384659/"
+  },
+  "id": "DF000000110775",
+  "url": "https://deepfind.com/r/DF000000110775",
+  "content_hash": "sha256:804a5ae7331b3a4112da8d7bc8917e0deae70a82947ba39420712b760e3dc453",
+  "field": "Medicine"
+}

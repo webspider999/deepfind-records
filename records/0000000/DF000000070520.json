@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A small group from one clinic, which the authors say may reduce statistical power and limit how far the findings apply. It covers only people who might qualify for lecanemab, not everyone with mild cognitive impairment, and not dementia. Blood flow SPECT was used, not FDG-PET, which is the scan named in the research guidelines. Alzheimer's disease was defined by spinal fluid, not by amyloid PET or brain tissue. The paper did not test combining scans with APOE genotype or blood markers."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12711529",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12711529/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Limited utility of imaging-based (N) markers in predicting cerebral spinal fluid Alzheimer's disease biomarker positivity in lecanemab-eligible mild cognitive impairment.",
+      "authors": "Kuroda T, Mori Y, Shoji D, Kubota S, Noguchi-Shinohara M, Ono K et al.",
+      "journal": "Frontiers in neurology",
+      "year": "2025",
+      "doi": "10.3389/fneur.2025.1735548",
+      "pmid": "41426983",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers in section 3.3 and Table 3",
+    "evidence_quote": "These findings suggest that it is challenging to identify MCI patients with AD pathology solely on the basis of conventional imaging information prior to biomarker testing."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "In 36 people with mild cognitive impairment who might qualify for lecanemab, brain shrinkage on MRI or low blood flow on SPECT did not pick out the 22 with Alzheimer's spinal fluid markers, being found in 20 of 22 with and 14 of 14 without them (published paper).",
+  "claim": "In people with mild cognitive impairment who may be eligible for lecanemab, signs of neurodegeneration on MRI (medial temporal shrinkage) or SPECT (reduced brain blood flow) can identify those whose spinal fluid shows Alzheimer's disease.",
+  "tested_on": {
+    "description": "36 people with mild cognitive impairment (mean age 80.3, 24 women) seen at one memory clinic in Tokyo, Japan, in 2024, who might qualify for lecanemab. By spinal fluid amyloid ratio, 22 had Alzheimer's disease and 14 did not.",
+    "sample_size": 36,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective observational study. Medial temporal shrinkage was scored by eye on MRI by two blinded neurologists, with age-specific cut-offs, and also measured by software. Blood flow in six parietal, posterior cingulate and precuneus regions was measured by SPECT. A person was positive on imaging if either scan was abnormal. The groups with and without a low spinal fluid amyloid beta 42/40 ratio (below 0.067) were compared with t-tests and chi-square tests.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports that 20 of 22 patients with Alzheimer's spinal fluid markers (90.9%) and 14 of 14 without them (100%) were positive on MRI or SPECT (p = 0.25). Being positive on both scans did not differ significantly either (40.9% against 50%, p = 0.59). On MRI alone, positive scans were significantly less common in the Alzheimer's group (8 of 22, 36.4%) than in the other group (11 of 14, 78.6%, p = 0.013). Mean shrinkage scores did not differ significantly (1.7 against 2.0, p = 0.13). SPECT alone was positive in 90.9% against 85.7% (p = 0.18). Two patients with Alzheimer's markers were negative on both scans. The authors conclude that choosing patients for spinal fluid testing by these scans may be inefficient and may miss people who could benefit from anti-amyloid therapy.",
+    "p_value": 0.25
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "MRI",
+    "SPECT",
+    "medial temporal atrophy",
+    "cerebrospinal fluid",
+    "lecanemab eligibility",
+    "diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "MRI medial temporal atrophy rating"
+    },
+    {
+      "type": "method",
+      "name": "brain perfusion SPECT"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41426983/"
+  },
+  "id": "DF000000070520",
+  "url": "https://deepfind.com/r/DF000000070520",
+  "content_hash": "sha256:0d622a12a8b623b385f3241d0efd526e80bc8133bb7d3dfd701d0287d4b02e0e",
+  "field": "Medicine"
+}

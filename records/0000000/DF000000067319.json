@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers amyloid beta levels in whole brain at one age, 250 days, in one mouse model, with the receptor removed only in neuroectodermal cells. A role for IL-23 receptors on microglia, on other immune cells or in other brain diseases is not covered, and the authors themselves say IL-23 receptor signalling may matter in settings other than Alzheimer's disease. Behaviour, plaque staining and tau were not reported for the IL-23 cross. The null comparisons come with p-values but no effect estimates or intervals, and with 9 mice per group a small reduction in amyloid beta cannot be ruled out. A few assay readings in this cohort failed for technical reasons and were left out. Being a study in mice, it does not show what happens in people, although the human expression data point the same way."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12003168",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003168/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Interleukin-12 signaling drives Alzheimer's disease pathology through disrupting neuronal and oligodendrocyte homeostasis.",
+      "doi": "10.1038/s43587-025-00816-2",
+      "pmid": "40082619"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, IL-12, not IL-23, is driving pathology in the amyloidogenic brain; p-values in the Figure 1 legend",
+    "evidence_quote": "In contrast, deleting IL-23 receptor in a similar fashion in neuroectodermal cells in APPPS1.Nestin^Cre^.Il23r^fl/fl^ mice did not result in changes in Aβ_1–40_ or Aβ_1–42_ in all protein fractions"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "Controlled experiment in APPPS1 mice, a transgenic amyloid model: deleting the IL-23 receptor in neurons, oligodendrocytes and astrocytes made no statistically significant difference to brain amyloid beta, while deleting the IL-12 receptor in those cells cut it (9 mice a group, published paper).",
+  "claim": "Deleting the IL-23 receptor gene Il23r in neuroectodermal cells, that is neurons, oligodendrocyte lineage cells and astrocytes, lowers brain amyloid beta 1-40 and amyloid beta 1-42 in APPPS1 mice at 250 days of age, compared with APPPS1 littermates that keep the receptor.",
+  "tested_on": {
+    "description": "APPPS1 mice, which carry mutant human amyloid precursor protein and presenilin 1 under a neuron-specific promoter on a C57BL/6J background, crossed to Il23r floxed mice and to Nestin-Cre mice so that exon 4 of Il23r is cut out in neuroectodermal cells. Littermates carrying the floxed gene but no Cre recombinase served as controls. Brains were taken at 250 days of age, with 9 mice per group. A parallel cross deleted the IL-12 receptor subunit beta 2 gene Il12rb2 in the same cell types.",
+    "sample_size": 18,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment with conditional gene deletion. Proteins from whole brains were extracted by solubility into a soluble TBS fraction and insoluble Triton-X and SDS fractions, and amyloid beta 1-40 and amyloid beta 1-42 were measured in each by an electrochemiluminescence ELISA. Groups were compared by two-tailed unpaired t-tests. The same work-up was applied to the IL-12 receptor deletion cross. Receptor expression was checked by single-nucleus RNA sequencing of mouse hippocampus, by public human cortex single-nucleus data and by qRT-PCR of postmortem human hippocampus, and human oligodendrocyte-like cells were treated with IL-12p70, IL-12p80 or IL-23.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that deleting the IL-23 receptor made no statistically significant difference to amyloid beta in any fraction. For amyloid beta 1-40 the p-values were 0.4377 in the soluble TBS fraction, 0.6606 in the Triton-X fraction and 0.1838 in the SDS fraction. For amyloid beta 1-42 they were 0.1066, 0.8588 and 0.69731 in the same three fractions. In the parallel cross, deleting the IL-12 receptor subunit beta 2 lowered amyloid beta 1-40 significantly in the soluble fraction (p = 0.0075) and in the Triton-X fraction (p = 0.0050), while amyloid beta 1-42 did not differ significantly, and the authors put the reduction in amyloid burden at about 50%, matching their earlier mice lacking the shared p40 subunit. Supporting the null, IL-23 receptor transcripts were faint in mouse and human brain while IL-12 receptor transcripts were present, and human oligodendrocyte-like cells released inflammatory factors in response to IL-12 but almost none in response to IL-23. The authors conclude that the earlier p40-mediated effect on Alzheimer-like pathology is carried by IL-12 signalling alone and that IL-23 plays no role.",
+    "p_value": 0.4377
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "interleukin 23",
+    "interleukin 12",
+    "neuroinflammation",
+    "APPPS1 mice",
+    "conditional knockout",
+    "animal study"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "Il23r"
+    },
+    {
+      "type": "protein",
+      "name": "interleukin-23 receptor"
+    },
+    {
+      "type": "model",
+      "name": "APPPS1 mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40082619/"
+  },
+  "id": "DF000000067319",
+  "url": "https://deepfind.com/r/DF000000067319",
+  "content_hash": "sha256:c8529ce352c6ceac138a3febdd689d98f4c10a1df3fab162b6ca05df4aecc5d5",
+  "field": "Medicine"
+}

@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The Alzheimer's data are from people of European ancestry. The authors state about 80% power to detect an effect of about 10%, so smaller effects could have been missed. They also name possible selection bias, because people prone to both diseases may have died before old age, and the exclusion of people with a history of cerebrovascular disease from the diagnosis. The result does not cover vascular dementia, stroke, or single risk factors such as blood pressure, and it does not show what treating heart disease would do."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5940751",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5940751/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Lack of genetic support for shared aetiology of Coronary Artery Disease and Late-onset Alzheimer's disease.",
+      "authors": "Grace C, Clarke R, Goel A, Farrall M, Watkins H, Hopewell JC",
+      "journal": "Scientific reports",
+      "year": "2018",
+      "doi": "10.1038/s41598-018-25460-2",
+      "pmid": "29740026",
+      "article_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Table 1",
+    "evidence_quote": "However, after exclusion of the APOE locus, the estimate of the causal effect of CAD for LOAD was attenuated and no longer significant (OR 0.94 [0.88–1.01]; p = 0.072)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-05"
+  },
+  "summary": "Mendelian randomisation study: a higher genetic risk of coronary artery disease was not significantly associated with late-onset Alzheimer's disease once the APOE gene region was left out; with it, there was a weak association (17,008 cases and 37,154 controls, published paper).",
+  "claim": "Genetically predicted coronary artery disease raises the risk of late-onset Alzheimer's disease independently of the APOE gene region.",
+  "tested_on": {
+    "description": "Summary data from two published meta-analyses of genome-wide studies: 60,801 people with coronary artery disease and 123,504 controls (CARDIoGRAMplusC4D, partly non-European), and 17,008 people with late-onset Alzheimer's disease and 37,154 controls of European ancestry (International Genomics of Alzheimer's Project).",
+    "sample_size": 54162,
+    "sample_unit": "people (17,008 cases and 37,154 controls)"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation on already collected summary data. 52 genetic variants linked to coronary artery disease were used as instruments and combined with a fixed effect model, with and without the APOE variant rs4420638 (51 variants without it). Sensitivity analyses used Egger regression and a wider set of 190 variants. Genetic correlation across the genome was estimated with LD score regression.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports that without the APOE variant there was no significant causal association: odds ratio 0.94 for late-onset Alzheimer's disease per log odds unit of coronary artery disease (95% CI 0.88 to 1.01, p = 0.072). An odds ratio above 1 would mean higher risk. With the APOE variant included, the estimate was 1.07 (1.01 to 1.15, p = 0.027), but the variants disagreed strongly with each other, and this was explained by the single APOE variant. Egger regression on all 52 variants was not significant (p = 0.846). In the wider set, the odds ratio was 0.99 (0.94 to 1.03, not significant) without APOE and 1.05 (p = 0.024) with it. The genetic correlation between the two diseases was -0.02 (p = 0.84). The authors conclude that the APOE region is the main source of shared genetics and that there is a lack of causal relevance of coronary artery disease outside it.",
+    "p_value": 0.072,
+    "effect": {
+      "measure": "odds ratio for late-onset Alzheimer's disease per log odds unit of genetically predicted coronary artery disease, APOE variant excluded",
+      "value": 0.94,
+      "interval_low": 0.88,
+      "interval_high": 1.01,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "coronary artery disease",
+    "APOE",
+    "genetics"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Coronary Artery Disease"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29740026/"
+  },
+  "id": "DF000000091763",
+  "url": "https://deepfind.com/r/DF000000091763",
+  "content_hash": "sha256:171253ec89f6dd67edca770059c1c8b14026f0ecde81ece74ce1df13b14fccd2",
+  "field": "Medicine"
+}

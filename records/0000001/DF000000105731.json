@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors put the power of the study at 63% and point to the small number of cognitively intact people (89). The result therefore does not rule out a real increase in visits. Dementia types were not separated. Visits outside the one health system were not counted, and people who died during follow-up were left out. The cohort was mostly white and highly educated, and the comparison group had also come to a memory clinic."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9059422",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9059422/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Comparing emergency department use among individuals with varying levels of cognitive impairment.",
+      "authors": "Green RK, Shah MN, Clark LR, Batt RJ, Chin NA, Patterson BW",
+      "journal": "BMC geriatrics",
+      "year": "2022",
+      "doi": "10.1186/s12877-022-03093-5",
+      "pmid": "35501721",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Results; Table 3",
+    "evidence_quote": "Multivariate logistic regression results showed that patients with MCI (odds ratio (OR) 1.62; CI = 0.87–3.00) and ADRD (OR 1.84; CI = 0.98–3.46) did not significantly differ from cognitively intact adults in any ED use."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-05"
+  },
+  "summary": "In a US memory clinic cohort, people with mild cognitive impairment or with Alzheimer's disease and related dementias had more emergency department visits than cognitively intact people, but the difference was not statistically significant (779 people, published paper).",
+  "claim": "Older adults with mild cognitive impairment or with Alzheimer's disease and related dementias use the emergency department more often within a year than cognitively intact adults seen at the same memory clinics.",
+  "tested_on": {
+    "description": "779 people living in the community in Dane County, Wisconsin, USA, seen at four memory clinics from 2014 to 2016, mean age 76.3 years. After full neuropsychological testing, 89 were cognitively intact, 372 had mild cognitive impairment and 318 had Alzheimer's disease or related dementias. Most were white (95.6%).",
+    "sample_size": 779,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective cohort study from health records. Visits to two emergency departments of one health system were counted from 6 months before to 6 months after the memory clinic visit. Groups were compared by a chi-squared test for any visit and a Kruskal-Wallis test for the number of visits. Regression models were adjusted for age, sex, race, education and number of other illnesses.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that 16.9% of cognitively intact people, 26.1% of those with mild cognitive impairment and 28.9% of those with dementia had any emergency visit (p = 0.072). The mean number of visits was 0.27, 0.41 and 0.55 (p = 0.059). In the adjusted model, the odds ratio for any visit compared with intact people was 1.62 (95% CI 0.87 to 3.00) for mild cognitive impairment. It was 1.84 (95% CI 0.98 to 3.46) for dementia. The rate ratios for number of visits were 1.38 (95% CI 0.79 to 2.41) and 1.76 (95% CI 1.00 to 3.10). Ratios above 1 mean more visits. None was statistically significant. The Results text prints other odds ratios (1.40 and 1.50), also not significant. The authors conclude that they did not find a statistically significant difference, that they were likely underpowered, and that the estimates fit earlier studies that found more emergency visits in dementia.",
+    "effect": {
+      "measure": "odds ratio for any emergency department visit in a year, Alzheimer's disease and related dementias versus cognitively intact, adjusted (above 1 means more visits)",
+      "value": 1.84,
+      "interval_low": 0.98,
+      "interval_high": 3.46,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "dementia",
+    "emergency department",
+    "health services",
+    "cohort study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Cognitive status (mild cognitive impairment, or Alzheimer's disease and related dementias) as a predictor of emergency department visits"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35501721/"
+  },
+  "id": "DF000000105731",
+  "url": "https://deepfind.com/r/DF000000105731",
+  "content_hash": "sha256:801283aafb05c7d45f8f4e7bf1e6893279d26acf1b629b1bd469f04ea3522f3b",
+  "field": "Medicine"
+}

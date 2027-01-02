@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say the lack of significant results could be related to the small groups. The main comparison was within mild cognitive impairment, without cognitively healthy people as controls. Only the superficial vessel layer around the centre of the retina was measured, not the deep layer or the vessel-free zone in the centre. No brain scans of vessel damage were available. The study was at one time point and does not cover dementia or change over time."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9995931",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9995931/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Macular vessel density in the superficial plexus is not associated to cerebrospinal fluid core biomarkers for Alzheimer's disease in individuals with mild cognitive impairment: The NORFACE cohort.",
+      "doi": "10.3389/fnins.2023.1076177",
+      "pmid": "36908784"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, Table 2",
+    "evidence_quote": "Regression analysis showed no significant association of the AT(N) groups with any of the regional macular VD measures (all, p > 0.16)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "Cross-sectional study: vessel density in the central retina, measured by an eye scan, was not significantly associated with spinal fluid biomarkers of Alzheimer's disease in people with mild cognitive impairment (144 people, published paper).",
+  "claim": "People with mild cognitive impairment and an Alzheimer's profile in cerebrospinal fluid have a higher macular vessel density in the superficial plexus on OCT angiography than those with a normal profile.",
+  "tested_on": {
+    "description": "144 people with mild cognitive impairment from the NORFACE cohort at Ace Alzheimer Center Barcelona, Spain, mean age 70.10 years, 57.64% women. By spinal fluid biomarkers 66 had a normal profile, 45 an Alzheimer profile and 33 a suspected non-Alzheimer profile.",
+    "sample_size": 144,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study. OCT angiography, an eye scan of small vessels, measured the share of area covered by vessels in four quadrants around the centre of the retina of the right eye. Amyloid beta 1-42, p181-tau and total tau were measured in cerebrospinal fluid within 12 months. Regression models were adjusted for age, APOE e4 status, vascular conditions, lung disease and smoking, with a threshold of p < 0.004 after Bonferroni correction.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant association between biomarker group and vessel density in any quadrant (all p ≥ 0.162). For the Alzheimer profile against the normal profile the p-values were 0.898 (nasal), 0.511 (superior), 0.596 (temporal) and 0.703 (inferior). None of the three spinal fluid markers correlated significantly with vessel density (all r < 0.13, p ≥ 0.133). Sex did not change the result. In an added comparison with 83 people who had memory complaints but no amyloid on a brain scan, the Alzheimer group had higher density in the temporal quadrant (p = 0.005), which was not significant after correction. The non-Alzheimer group had significantly higher density there and in the inferior quadrant. The authors conclude that vessel density was not associated with the biomarker classification and did not differ between Alzheimer's disease and other causes of cognitive decline in this cohort."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "OCT angiography",
+    "retina",
+    "cerebrospinal fluid biomarkers"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "optical coherence tomography angiography"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36908784/"
+  },
+  "id": "DF000000111163",
+  "url": "https://deepfind.com/r/DF000000111163",
+  "content_hash": "sha256:4534ef909dcb043fdde397f4b6d92b6d6b6e690c10ec0b531df7aa6b635430b1",
+  "field": "Medicine"
+}

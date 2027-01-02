@@ -1,11 +1,10 @@
 {
   "format_version": "0.1",
   "id": "DF000000002523",
-  "url": "https://deepfind.com/r/DF000000002523",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 1/2 trial, \"A Study to Evaluate Plasmin for the Creation of a Posterior Vitreous Detachment (PVD)\", measuring Presence of a Posterior Vitreous Detachment (PVD), was terminated; reason given: \"Lack of Efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "summary": "A phase 1/2 trial of plasmin injected into the eye to separate the vitreous gel from the retina (4 enrolled, no comparison group) was stopped for \"Lack of Efficacy\" (registry entry).",
   "claim": "In the trial \"A Study to Evaluate Plasmin for the Creation of a Posterior Vitreous Detachment (PVD)\", Plasmin meets this trial's primary outcome: Presence of a Posterior Vitreous Detachment (PVD).",
   "tested_on": {
     "description": "Conditions listed in the registry: Vitreoretinal Traction Syndrome",
@@ -24,11 +23,9 @@
   "stop_reasons": [
     "Negative"
   ],
-  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
-  "counts_against_claim": "yes",
   "transferability": {
     "scope": "unknown",
-    "does_not_apply_when": null
+    "does_not_apply_when": "Four people and no comparison group. The entry names 27 mg of plasmin to be made up for one injection, but not the dose steps it compared."
   },
   "confidence_tier": "registry",
   "field": "Medicine",
@@ -51,8 +48,8 @@
     "record_id": "NCT00347646",
     "url": "https://clinicaltrials.gov/study/NCT00347646",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-26",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 26 December 2026, starting from the record's earlier version. The summary, claim, descriptions and limits are the model's wording or the earlier version's; quoted words and all numbers are the registry's. The stop-reason categories are the model's reading of the entry; the registry's stop reason is kept word for word in original_labels.whyStopped.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Lack of Efficacy",
@@ -79,7 +76,16 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2007-06"
+    "result": "2007-06",
+    "updated": "2027-01-02"
   },
-  "content_hash": "sha256:447555945b47b75de47b4451b0ba78f008a0717437c47aa291fbe38e097d2d59"
+  "url": "https://deepfind.com/r/DF000000002523",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "live-corrections, 2026-12-26",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT00347646: protocol section (no results posted)"
+  },
+  "content_hash": "sha256:e5f15ff1ff3bc9c3f76d298cc28daef55e4d5a0c52549a9285990b5063262f0a",
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes"
 }

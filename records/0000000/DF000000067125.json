@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Patients were not randomly assigned and the two groups were admitted at different times. The authors name the small sample, the earlier comparison group and uncontrolled factors such as family involvement and staff expertise as limitations. The paper gives no intervals, so a modest benefit is not ruled out. Its counts of screened, excluded and analysed patients do not add up, and Table 1 gives the dropouts the other way round (1 on the general ward, 3 on the specialised ward). It covers one hospital, one ward design and four weeks for the symptom scores. It does not cover people who cannot walk or outcomes after discharge."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11942896",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11942896/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "The Influence of a Specialized Dementia Ward on the Treatment of Alzheimer's Disease Patients.",
+      "authors": "Yang Y, Huh K, Kwak YT",
+      "journal": "Journal of personalized medicine",
+      "year": "2025",
+      "doi": "10.3390/jpm15030082",
+      "pmid": "40137398",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.2; numbers in Tables 2, 3 and 4",
+    "evidence_quote": "Although the SDW group showed a trend toward greater improvement in K-MMSE, RAI-MDS, and NPI-Q scores, none reached statistical significance."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-02"
+  },
+  "summary": "At one Korean hospital, a specialised dementia ward (51 Alzheimer's patients) did not significantly improve cognition, daily function or behaviour symptoms over 4 weeks compared with a general ward (40), but more went home (58.8% vs. 37.5%, p = 0.049) (not randomised, published paper).",
+  "claim": "Admission to a specialised dementia ward improves cognition, daily function and neuropsychiatric symptoms after four weeks more than admission to a general ward in people with Alzheimer's disease in hospital for behaviour symptoms.",
+  "tested_on": {
+    "description": "51 and 40 people with Alzheimer's disease (NINCDS-ADRDA criteria) admitted to Hyoja Hospital, a geriatric hospital in South Korea, mainly for behaviour symptoms. They could walk on their own, had a Clinical Dementia Rating of 2 or less and a Korean Mini-Mental State score of 20 or less. Mean age was 75.3 years on the specialised ward and 75.7 on the general ward.",
+    "sample_size": 91,
+    "sample_unit": "people with Alzheimer's disease (51 specialised ward, 40 general ward)"
+  },
+  "method": {
+    "description": "Retrospective comparison with earlier patients, not randomised. 51 patients on the specialised ward (February 2018 to January 2019) were compared with 40 on a general ward (December 2017 to January 2018). Both wards had the same number of nurses. The specialised ward added therapy rooms, an observation room, personalised rooms and a door code, with free movement inside. Scores at admission and four weeks were compared by repeated measures ANOVA. Medicines, length of stay and place of discharge were also compared.",
+    "design": "retrospective cohort study with historical controls"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the wards in change over four weeks. The Korean Mini-Mental State score (higher is better) changed by 0.8 on the specialised ward and -0.5 on the general ward (p = 0.370). The daily function score (RAI-MDS) changed by -1.6 against 1.6 (p = 0.148) and the behaviour symptom score (NPI-Q) by -2.2 against -1.3 (p = 0.169), where a fall is an improvement. The number of psychotropic medicines (p = 0.857) and the antipsychotic dose (p = 0.492) did not differ significantly either. Mean stay was 3.2 against 4.9 months (p = 0.078). In favour of the specialised ward, 58.8% of its patients were discharged home against 37.5% (p = 0.049). Withdrawals were 1 against 3, among them one fracture and one patient who left without permission, both on the general ward. The authors conclude that clinical outcomes were comparable, and that the ward may help patients to go home."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia care",
+    "hospital ward",
+    "neuropsychiatric symptoms",
+    "non-drug treatment"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Specialised dementia ward"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40137398/"
+  },
+  "id": "DF000000067125",
+  "url": "https://deepfind.com/r/DF000000067125",
+  "content_hash": "sha256:530dbccaa441d64dca0c2aabc00fd35fb6df2fd4800446e56c60215385b20e32",
+  "field": "Medicine"
+}

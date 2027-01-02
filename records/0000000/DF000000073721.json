@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Diet was self-reported and measured once. The authors say that remaining confounding cannot be ruled out and that the results may not hold outside Nordic populations. Only about 6% of participants had more than 8 servings of sugar-sweetened drinks a week, so the study says little about very high intake of these drinks. People in the lowest sugar group more often under-reported their food (23.9%) and had diabetes (10.3%), and the authors say the risk at low intake should be interpreted with caution. An observational study cannot show cause. Alzheimer's diagnoses made after 2014 were not used."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "original_labels": {
+      "licence_checked_in": "the paper's own licence statement in PubMed Central, and Europe PMC",
+      "title": "Free Sugar Intake and Dementia Risk: A Swedish Cohort Study on Dietary Sources and Dementia Subtypes.",
+      "authors": "Zhang N, Andresen J, Janzi S, Glans I, Samuelsson J, Nägga K et al.",
+      "journal": "The Journal of nutrition",
+      "year": "2026",
+      "doi": "10.1016/j.tjnut.2026.101518",
+      "pmid": "41933838",
+      "article_types": [
+        "Journal Article"
+      ]
+    },
+    "record_id": "PMC13279334",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13279334/",
+    "licence": "CC BY 4.0"
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Associations between free sugar intake and dementia risk, Tables 2 and 3",
+    "evidence_quote": "Free sugar intake was not significantly associated with all-cause dementia or Alzheimer’s disease."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-06"
+  },
+  "summary": "In a Swedish cohort, intake of free sugar, reported once at the start, had no statistically significant association with later dementia or Alzheimer's disease, while a middling intake went with a lower risk of vascular dementia (27,786 people, published paper).",
+  "claim": "In Swedish adults aged 45 to 74 without dementia, a higher intake of free sugar is associated with a higher risk of later all-cause dementia and Alzheimer's disease than a low intake.",
+  "tested_on": {
+    "description": "27,786 people without dementia from the Malmö Diet and Cancer Study in southern Sweden, aged 45 to 74 at the start (mean 58), 61% female.",
+    "sample_size": 27786,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study. Diet was recorded once, between 1991 and 1996, with a 7-day food diary, a questionnaire and an interview. Free sugar (added sugar plus that in honey, syrups and juices) was grouped by its share of energy, from below 7.5% to above 15%. Dementia came from the Swedish patient register. Physicians checked diagnoses up to 2014, and only these were used for Alzheimer's disease and vascular dementia. Cox models adjusted for age, sex, energy intake, education, lifestyle, diet, diabetes and blood pressure medicines.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 3224 people with dementia over a median of 24.9 years, and 1129 with checked Alzheimer's disease by 2014. For Alzheimer's disease the hazard ratio (above 1 means higher risk) was 1.08 (95% CI 0.87 to 1.35) for more than 15% of energy from free sugar against less than 7.5%, P for trend 0.47. For all-cause dementia up to 2020 it was 1.03 (0.91 to 1.17), P for trend 0.64. Sugar-sweetened drinks were also not significantly associated with either. The middle group (10% to 12.5% of energy) had a lower risk of vascular dementia, 0.69 (0.51 to 0.93), and of all-cause dementia up to 2020, 0.89 (0.79 to 0.99). Among single foods, more ice cream and more table sugar went with more all-cause dementia, and more chocolate and jam with less. None of these foods was significantly associated with Alzheimer's disease. APOE e4, the main risk gene, did not significantly change the results. The authors conclude that free sugar intake was not associated with overall dementia risk.",
+    "p_value": 0.47,
+    "effect": {
+      "measure": "hazard ratio for Alzheimer's disease, more than 15% against less than 7.5% of energy from free sugar, fully adjusted (above 1 means higher risk)",
+      "value": 1.08,
+      "interval_low": 0.87,
+      "interval_high": 1.35,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "free sugar",
+    "diet",
+    "cohort study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "free sugar intake"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41933838/"
+  },
+  "id": "DF000000073721",
+  "url": "https://deepfind.com/r/DF000000073721",
+  "content_hash": "sha256:73eb920c1a73abfd7c4a2b2fd029888dcef4f53f205a91a4f1913467becd7406",
+  "field": "Medicine"
+}

@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors describe small groups, a lack of statistical power, and worse cognition at the start in the Souvenaid group (23.8 against 25.3 points). The control group did not show the expected decline in brain activity, and 24 weeks may be too short. The study measured brain signals and gives no result on memory. It does not cover longer use, later stages or people taking Alzheimer's drugs."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5065957",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5065957/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Magnetoencephalography for the Detection of Intervention Effects of a Specific Nutrient Combination in Patients with Mild Alzheimer's Disease: Results from an Exploratory Double-Blind, Randomized, Controlled Study.",
+      "authors": "van Straaten EC, de Waal H, Lansbergen MM, Scheltens P, Maestu F, Nowak R et al.",
+      "journal": "Frontiers in neurology",
+      "year": "2016",
+      "doi": "10.3389/fneur.2016.00161",
+      "pmid": "27799918",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections MEG Results and Conclusion",
+    "evidence_quote": "No consistent statistically significant intervention effects were detected."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016"
+  },
+  "summary": "Exploratory randomised trial in mild Alzheimer's disease: magnetoencephalography (MEG), a scan of the brain's magnetic activity, detected no consistent significant effect of 24 weeks of the nutrient drink Souvenaid compared with a control drink (49 people analysed, published paper).",
+  "claim": "In people with mild Alzheimer's disease not yet taking Alzheimer's drugs, 125 ml of Souvenaid daily for 24 weeks changes brain activity compared with an isocaloric control drink, and MEG can detect this.",
+  "tested_on": {
+    "description": "55 people with mild Alzheimer's disease (score of 20 or more on the Mini-Mental State Examination), aged 50 or over, drug naive, at centres in Amsterdam, Madrid and Barcelona. The MEG analysis covered 49 of them, 22 on Souvenaid and 27 on the control drink, with mean ages of 68.4 and 68.1 years. The six people from Barcelona were left out because their scanner data were not compatible.",
+    "sample_size": 49,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Randomised, double-blind, parallel-group study (Souvenir II MEG sub-study, NTR1975). People drank 125 ml daily of Souvenaid, which contains omega-3 fats, uridine, choline and vitamins, or a control drink with the same calories. Resting MEG was recorded at the start, week 12 and week 24. Peak frequency, relative power, connectivity and network measures were compared. EEG peak frequency was compared post hoc.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no consistent statistically significant effect of Souvenaid on MEG. Peak frequency, relative power and mean connectivity did not differ significantly between groups over 24 weeks. Two network measures did differ over time: normalised clustering in the alpha-2 band (p = 0.028) and tree hierarchy in the theta band (p = 0.008). They did not differ at the end of the study, and the authors suspect chance because of the number of tests. One brain region also had lower theta band connectivity with Souvenaid. EEG peak frequency did not differ either, so the authors could not replicate the EEG result of the larger Souvenir II study (259 people), which had shown a significant effect of Souvenaid on peak frequency, functional connectivity and network organisation. Five people left early, two on Souvenaid and three on control, including one in each group for a serious adverse event. No clinically relevant safety differences were found. The authors conclude that they were not able to assess the potential of MEG as a marker of the drink's effect."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "Souvenaid",
+    "Fortasyn Connect",
+    "magnetoencephalography",
+    "EEG",
+    "medical food"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Souvenaid (Fortasyn Connect)"
+    },
+    {
+      "type": "method",
+      "name": "magnetoencephalography"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27799918/"
+  },
+  "id": "DF000000086622",
+  "url": "https://deepfind.com/r/DF000000086622",
+  "content_hash": "sha256:b919155696b844aaae3506e6e7c2dd1d470753c2b9c8145502258f27876239ec",
+  "field": "Medicine"
+}

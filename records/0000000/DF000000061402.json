@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that the dataset was probably too small for deep learning and that the result should not be seen as a failure of deep learning in general. They suggest that its success might need far more data. One network design was tested, with limited tuning, on one type of MRI scan. The confidence intervals of the models overlap widely. The diagnosis itself relies on cognitive testing, which favours models that use cognitive scores. Other scans, such as PET, were not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10949809",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10949809/",
+    "licence": "CC BY 4.0|PUBLICDOMAINZERO 1.0",
+    "original_labels": {
+      "title": "Comparing a pre-defined versus deep learning approach for extracting brain atrophy patterns to predict cognitive decline due to Alzheimer's disease in patients with mild cognitive symptoms.",
+      "doi": "10.1186/s13195-024-01428-5",
+      "pmid": "38504336"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; full text, section Results",
+    "evidence_quote": "The DL model did not significantly improve the prediction of clinical disease progression in AD, compared to regression models with a single pre-defined brain region."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "Prediction study in 332 people with mild cognitive symptoms: a deep learning model using whole-brain MRI plus clinical data did not predict progression to Alzheimer's dementia or cognitive decline better than a simpler model with hippocampal volume (332 people, published paper).",
+  "claim": "In people with subjective cognitive decline or mild cognitive impairment, a deep learning model given whole-brain MRI and clinical data predicts progression to Alzheimer's dementia and cognitive decline over four years better than regression with clinical data and hippocampal volume.",
+  "tested_on": {
+    "description": "332 people with subjective cognitive decline or mild cognitive impairment from the Swedish BioFINDER-1 study, of whom 109 progressed to Alzheimer's dementia within four years. A separate check used 108 people with mild cognitive impairment from the ADNI study, of whom 23 progressed.",
+    "sample_size": 332,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Comparison of four prediction models: clinical data alone (age, sex, education, cognitive tests and APOE e4 status), clinical data plus hippocampal volume, clinical data plus 68 regional brain volumes, and a three-dimensional neural network given MRI images, maps of local brain shrinkage and clinical data. Models were trained and tested by double cross-validation. Outcomes were progression to Alzheimer's dementia, scored by the area under the curve (AUC), and the four-year slope of the Mini-Mental State Examination, scored by R2. Higher is better for both.",
+    "design": "prognostic model comparison study"
+  },
+  "outcome": {
+    "description": "The published paper reports a mean AUC for progression of 0.840 with deep learning (95% CI 0.688 to 0.957), 0.862 with clinical data and hippocampal volume (95% CI 0.728 to 0.960) and 0.850 with clinical data alone (95% CI 0.698 to 0.954). The hippocampal volume model was significantly better than deep learning (p < 0.05). Deep learning did not differ significantly from clinical data alone. For cognitive decline, deep learning had the lowest R2, 0.079, against 0.157 with hippocampal volume and 0.138 with clinical data alone, and all other models were significantly better (p < 0.05). In the ADNI group the AUC of deep learning fell to 0.799. The authors conclude that deep learning did not significantly improve prediction compared with regression using a single brain region."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "deep learning",
+    "MRI",
+    "prediction",
+    "mild cognitive impairment",
+    "hippocampal volume",
+    "machine learning"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "deep learning on structural MRI (convolutional neural network)"
+    },
+    {
+      "type": "method",
+      "name": "magnetic resonance imaging"
+    },
+    {
+      "type": "other",
+      "name": "hippocampal volume"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38504336/"
+  },
+  "id": "DF000000061402",
+  "url": "https://deepfind.com/r/DF000000061402",
+  "content_hash": "sha256:2b0c5d47ba67221f4267e08e9d991db0c58237e93145a9f7cfb75a20476f308a",
+  "field": "Medicine"
+}

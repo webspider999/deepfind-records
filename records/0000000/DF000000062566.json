@@ -1,0 +1,112 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The intervals are wide, so a moderately higher or lower risk is not ruled out. The authors name low statistical power from few infarcts, and note that infarcts are less common in ADNI than in other cohorts. Hormones were measured only once and only in blood, which may not reflect levels in the brain or spinal fluid. Body fat, insulin and sex hormones were not recorded. Most participants had mild cognitive impairment, and the prediction result is not given separately for Alzheimer's disease. The study does not test whether these hormones affect dementia itself."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11056582",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11056582/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Impact of serum leptin and adiponectin levels on brain infarcts in patients with mild cognitive impairment and Alzheimer's disease: a longitudinal analysis.",
+      "authors": "Carbone G, Bencivenga L, Santoro MA, De Lucia N, Palaia ME, Ercolano E et al.",
+      "journal": "Frontiers in endocrinology",
+      "year": "2024",
+      "doi": "10.3389/fendo.2024.1389014",
+      "pmid": "38686200",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results",
+    "evidence_quote": "Multivariate longitudinal analysis showed that age was the only significant predictor of brain infarcts development at 15-year follow-up, while serum leptin and adiponectin levels did not play a role in this population."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "In a cohort of 508 people with mild cognitive impairment (396) or Alzheimer's disease (112), baseline serum leptin and adiponectin did not significantly predict new brain infarcts on MRI over up to 15 years, though higher leptin went with infarcts already present (published paper).",
+  "claim": "Baseline serum levels of the fat-tissue hormones leptin and adiponectin predict the development of new brain infarcts on MRI in people with mild cognitive impairment or Alzheimer's disease.",
+  "tested_on": {
+    "description": "508 people from the Alzheimer's Disease Neuroimaging Initiative (ADNI): 396 with mild cognitive impairment and 112 with mild Alzheimer's disease. 58 healthy controls were used for baseline comparisons only. Mean age of the whole group of 566 was 74.8 years and 38% were women. 7.4% had at least one brain infarct at baseline.",
+    "sample_size": 508,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Longitudinal analysis of already collected ADNI data. Leptin and adiponectin were measured once, in fasting serum at baseline, with a Luminex immunoassay. Infarcts larger than 3 mm were counted on MRI repeated about every 12 months. A multivariable Cox regression tested age, sex, leptin, adiponectin, body mass index, hypertension and APOE4 carrier status as predictors of new infarcts over up to 15 years. Logistic regression tested leptin and adiponectin separately against infarcts present at baseline.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between either hormone and new brain infarcts, of which 83 were observed. The hazard ratio was 1.24 for leptin (95% interval 0.56 to 2.73, p = 0.592) and 1.48 for adiponectin (0.55 to 4.02, p = 0.434), where above 1 means higher risk. Age was the only significant predictor (hazard ratio 1.63 per 10 years, 1.16 to 2.28, p = 0.005). At baseline, higher leptin was associated with the presence of infarcts (odds ratio 2.62, 1.140 to 6.002), with a modest contribution next to age. Adiponectin was not statistically significantly associated with baseline infarcts (odds ratio 1.61, 0.358 to 7.945). The authors conclude that leptin and adiponectin \"cannot be considered predictive markers of cerebrovascular disease in this population\". They add that the low number of infarcts may have limited statistical power.",
+    "effect": {
+      "measure": "adjusted hazard ratio for a new brain infarct with higher baseline serum leptin (above 1 means higher risk; unit of leptin not stated)",
+      "value": 1.24,
+      "interval_low": 0.56,
+      "interval_high": 2.73,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "leptin",
+    "adiponectin",
+    "brain infarcts",
+    "blood biomarker",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "leptin"
+    },
+    {
+      "type": "protein",
+      "name": "adiponectin"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Brain Infarction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38686200/"
+  },
+  "id": "DF000000062566",
+  "url": "https://deepfind.com/r/DF000000062566",
+  "content_hash": "sha256:03a4568c4968d8c82502750ff61d8059dd7e74c7766be0cc820d118edd18991f",
+  "field": "Medicine"
+}

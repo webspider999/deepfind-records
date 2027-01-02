@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A very small trial, so a useful benefit cannot be ruled out: the interval at 12 weeks runs from -0.1 to 4.5 points. The authors add that the washout may have been too short, that side effects may have revealed the treatment, and that baseline imbalance may have exaggerated the differences. Alzheimer's disease as the cause was at best probable in most people. The result does not cover typical memory-led Alzheimer's disease, doses above 10 mg or treatment beyond 12 weeks."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5930935",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5930935/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "A double-blind placebo-controlled cross-over clinical trial of DONepezil In Posterior cortical atrophy due to underlying Alzheimer's Disease: DONIPAD study.",
+      "authors": "Ridha BH, Crutch S, Cutler D, Frost C, Knight W, Barker S et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2018",
+      "doi": "10.1186/s13195-018-0363-1",
+      "pmid": "29716655",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers from Table 3 and section Safety results",
+    "evidence_quote": "In our primary analysis there was no statistically significant treatment effect of donepezil on the primary outcome measure: change in MMSE at 12 weeks."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-05"
+  },
+  "summary": "Small randomised cross-over trial: donepezil, up to 10 mg a day, gave no statistically significant gain over placebo in MMSE score at 12 weeks in posterior cortical atrophy, a variant of Alzheimer's disease, though the 6-week score favoured donepezil (18 people, published paper).",
+  "claim": "Donepezil, 5 mg once daily for 6 weeks and then 10 mg once daily for 6 weeks, improves the Mini-Mental State Examination score at 12 weeks compared with placebo in people with posterior cortical atrophy presumed to be due to Alzheimer's disease.",
+  "tested_on": {
+    "description": "18 people (13 women, mean age 61.6 years, range 50 to 74) with a clinical diagnosis of posterior cortical atrophy presumed due to Alzheimer's disease, from one clinic in London, UK. Mean baseline Mini-Mental State Examination was 23.9 in those who got placebo first and 22.6 in those who got donepezil first. Alzheimer's pathology was confirmed after death in two.",
+    "sample_size": 18,
+    "sample_unit": "people randomised (8 donepezil first, 10 placebo first)"
+  },
+  "method": {
+    "description": "Single-centre, double-blind, placebo-controlled cross-over trial, April 2003 to December 2011. 8 people got donepezil first and 10 placebo first, 12 weeks each, with a 2-week washout after each period. The primary outcome was the change in Mini-Mental State Examination (MMSE, higher is better) at 12 weeks. Secondary outcomes were five tests of parieto-occipital function. Because MMSE showed a carry-over effect between periods, the MMSE comparison used only the first 12-week period, by intention to treat, with bootstrap confidence intervals.",
+    "design": "randomised controlled trial (cross-over)"
+  },
+  "outcome": {
+    "description": "The published paper reports that in the first period MMSE changed at 12 weeks by 1.5 points (SD 2.7) with donepezil and -0.5 (SD 2.4) with placebo, a difference of 2.0 points in favour of donepezil that was not statistically significant (95% CI -0.1 to 4.5). At 6 weeks the difference was statistically significant, 2.5 points in favour of donepezil (95% CI 0.1 to 5.0). None of the five parieto-occipital tests improved significantly with donepezil, and digit span at 12 weeks was 0.5 digits higher on placebo (95% CI 0.1 to 0.9). Nightmares and vivid dreams occurred in eight people, seven of them only while on donepezil and none only while on placebo (p = 0.02). Gastrointestinal side effects occurred in 13 people, seven only on donepezil and four only on placebo, and one person left the study because of them. The authors conclude that this small study found no statistically significant treatment effect on the primary outcome, and say that some of the results do give evidence for a benefit on MMSE but must be interpreted cautiously.",
+    "effect": {
+      "measure": "difference in MMSE change at 12 weeks, first period, points, donepezil minus placebo (positive favours donepezil)",
+      "value": 2.0,
+      "interval_low": -0.1,
+      "interval_high": 4.5,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "posterior cortical atrophy",
+    "donepezil",
+    "cholinesterase inhibitor"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Donepezil"
+    },
+    {
+      "type": "condition",
+      "name": "Posterior Cortical Atrophy"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29716655/",
+    "registration": "https://www.isrctn.com/ISRCTN22636071"
+  },
+  "id": "DF000000091666",
+  "url": "https://deepfind.com/r/DF000000091666",
+  "content_hash": "sha256:fd365a222fb2c709b60c4393c28b19d3192defb39b6fe4960678602e39d837f1",
+  "field": "Medicine"
+}

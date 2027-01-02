@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only point mutations and small insertions or deletions were counted. Large deletions, which the authors say are more likely to be harmful, were not considered, and mutations present in under 3% of copies were not detected. The result does not say that mitochondria are unaffected in Alzheimer's disease, since copy number was lower. The data come from whole tissue after death in very old people, so changes in single cell types or earlier in life could be missed. The main text gives no estimate or interval for the missing association."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8572491",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8572491/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Characterization of mitochondrial DNA quantity and quality in the human aged and Alzheimer's disease brain.",
+      "authors": "Klein HU, Trumpff C, Yang HS, Lee AJ, Picard M, Bennett DA et al.",
+      "journal": "Molecular neurodegeneration",
+      "year": "2021",
+      "doi": "10.1186/s13024-021-00495-8",
+      "pmid": "34742335",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, mtDNA heteroplasmy levels in the cortex are higher with age",
+    "evidence_quote": "In contrast to the mtDNAcn, heteroplasmy levels were not associated with AD pathologies or cognitive function."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-11"
+  },
+  "summary": "In post-mortem human prefrontal cortex, the load of small mitochondrial DNA mutations was not associated with Alzheimer's pathology or cognitive function, though it rose with age and was weakly linked to Alzheimer's diagnosis in one other brain region (454 people, published paper).",
+  "claim": "A higher number of heteroplasmic point mutations and small insertions or deletions in mitochondrial DNA in the dorsolateral prefrontal cortex is associated with more Alzheimer's pathology and lower cognitive function before death.",
+  "tested_on": {
+    "description": "Post-mortem dorsolateral prefrontal cortex from 454 older people (mean age 89.3, 34.8% male) in the Religious Orders Study and the Rush Memory and Aging Project (ROSMAP). 67.8% had a pathologic diagnosis of Alzheimer's disease. Temporal cortex from the Mayo study and frontal pole from the Mount Sinai Brain Bank were also examined.",
+    "sample_size": 454,
+    "sample_unit": "people (post-mortem prefrontal cortex samples)"
+  },
+  "method": {
+    "description": "Analysis of whole-genome sequencing data already collected from autopsy brains. The number of heteroplasmic mutations, those present in only part of a person's mitochondrial DNA (3 to 90%), was counted for point mutations and insertions or deletions under 50 base pairs. In the prefrontal cortex the count was related to measured brain pathologies, yearly cognitive tests, sex and age by quasi-Poisson regression. In the two other cortical regions it was related to pathologic diagnosis and age.",
+    "design": "post-mortem association study"
+  },
+  "outcome": {
+    "description": "The published paper reports that the number of these mutations in the dorsolateral prefrontal cortex was not associated with Alzheimer's pathologies or cognitive function. It gives no figures for this in the main text. The number rose with age, by an estimated 1.6% per year (p = 8.0 × 10^-6), and this was replicated in the temporal cortex and frontal pole. A weak association with Alzheimer's diagnosis (direction not given in the main text) was found in the temporal cortex, but not in the prefrontal cortex or frontal pole. By contrast, the amount of mitochondrial DNA (copy number) was 7.0 to 14.2% lower in Alzheimer's disease across the cortical regions, and lower copy number was associated with tau and with worse cognition. The authors conclude that small heteroplasmic mutations are probably not involved in the development of age-related neurodegenerative diseases."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mitochondrial DNA",
+    "heteroplasmy",
+    "post-mortem brain",
+    "ageing"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Mitochondrial DNA heteroplasmy"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34742335/"
+  },
+  "id": "DF000000103403",
+  "url": "https://deepfind.com/r/DF000000103403",
+  "content_hash": "sha256:5287adeefcbf8bc0f3f235d21f4e733c54049438e35d5804df5bd823bfe1aa66",
+  "field": "Medicine"
+}

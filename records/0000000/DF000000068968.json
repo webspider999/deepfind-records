@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Complete loss of ACE1, other cell types such as astrocytes, microglia or vascular cells, and other brain regions are not covered. Older or younger mice and longer follow-up are not covered either. The study used one age (6 months), one mouse model and a partial knockdown restricted to excitatory forebrain neurons. It measured amyloid and gliosis, not cognition, neurodegeneration or vascular function. Group means and p-values are shown in figures and not stated in the text. Group sizes of about 5 to 11 per genotype leave smaller differences unresolved. Results in 5XFAD mice do not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12435669",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12435669/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "ACE1 does not influence cerebral Aβ degradation or amyloid plaque accumulation in 5XFAD mice.",
+      "doi": "10.1371/journal.pone.0330193",
+      "pmid": "40952998"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections Results (cortical amyloid beta ELISA, cortical and hippocampal plaque load) and Discussion",
+    "evidence_quote": "Our analyses revealed that neuronal ACE1 knockdown does not significantly affect amyloid plaque load and neuroinflammation in the hippocampus and cortex of 5XFAD mice at 6-months of age."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "In 6-month-old 5XFAD mice with ACE1 knocked down in excitatory forebrain neurons, cortical amyloid beta 40 and 42 levels and cortical and hippocampal plaque load and gliosis showed no statistically significant difference from littermate controls (published paper).",
+  "claim": "Partial knockdown of the enzyme ACE1 in excitatory forebrain neurons raises amyloid beta 40 and 42 levels and amyloid plaque load in the cortex and hippocampus of 5XFAD mice at 6 months of age, as expected if ACE1 degrades amyloid beta in the living brain.",
+  "tested_on": {
+    "description": "Female and male 5XFAD mice on a C57BL6 background, aged 6 months. The knockdown mice carried a conditional ACE1 allele (ACE1 FL/FL) with Cre recombinase (iCre) under the CamKII alpha promoter. They were compared with littermate 5XFAD controls that were ACE1 FL/FL without Cre or ACE1 +/+ with iCre.",
+    "sample_size": 31,
+    "sample_unit": "mice in the three-genotype cortical plaque comparison"
+  },
+  "method": {
+    "description": "Controlled mouse experiment using a newly generated conditional knockdown line. ACE1 conditional knockout mice were crossed with 5XFAD mice and with CamKII alpha iCre driver mice to lower ACE1 protein in excitatory forebrain neurons. Cre-only and floxed-only littermates served as controls. The knockdown was confirmed by immunoblot of hippocampal and cortical homogenates. Amyloid beta 40 and 42 were measured by ELISA in sequential PBS, RIPA and guanidine fractions of cortical homogenates and normalised to total protein. Amyloid plaque covered area, plaque size and plaque count were measured by Abeta42 immunofluorescence in layer 5 cortex and hippocampus. Areas covered by GFAP and Iba1, markers of glial cells, were measured in the same regions. Groups were compared by one-way analysis of variance with Tukey's post hoc test or unpaired t test, with females and males also analysed separately.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that plaque covered area, plaque size and plaque count showed no significant differences between the three genotypes in the cortex or in the hippocampus. The same held when females and males were analysed separately. Amyloid beta 40 and amyloid beta 42 levels in the PBS and RIPA soluble cortical fractions were unaltered between knockdown and control mice. The guanidine soluble fraction also showed no significant difference. ACE1 protein was significantly reduced in hippocampal and cortical homogenates of the knockdown mice, confirming the manipulation worked. GFAP and Iba1 covered areas in cortex and hippocampus showed no significant difference between genotypes, and brain and body weights were unchanged. The authors conclude that partial knockdown of neuronal ACE1 in this transgenic model does not cause a significant alteration in amyloid burden. They note that this conflicts with most in vitro studies of ACE1 cleaving amyloid beta but agrees with several in vivo and clinical reports."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "ACE1",
+    "angiotensin converting enzyme",
+    "amyloid beta",
+    "amyloid plaques",
+    "neuroinflammation",
+    "5XFAD mice",
+    "conditional knockout"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "ACE (ACE1)"
+    },
+    {
+      "type": "protein",
+      "name": "Amyloid beta"
+    },
+    {
+      "type": "organism",
+      "name": "Mus musculus"
+    },
+    {
+      "type": "model",
+      "name": "5XFAD mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40952998/"
+  },
+  "id": "DF000000068968",
+  "url": "https://deepfind.com/r/DF000000068968",
+  "content_hash": "sha256:75ca53f253313dd727b7e8ab128d669a21e1fb4a7eb16c97a89700b044aa58a7",
+  "field": "Medicine"
+}

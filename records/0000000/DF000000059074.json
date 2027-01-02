@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a study in a human neuroblastoma cell line made neuron-like with retinoic acid, not in brain tissue, animals or people. It covers one injury, glyceraldehyde 1 mM for 24 hours, one silencing method and one time window of 48 hours before the injury, so partial or slower loss of NCX1 and other injuries are not covered. The paper gives no exact p-values and no estimate of the smallest protective effect the experiments could detect, and each condition rests on at least 3 or 4 experiments in triplicate. The result does not say what NCX1 does in cells where NCX3 is working normally in vivo, and the restored ATP shows that NCX1 silencing was not inert. Knocking down a gene is not the same as blocking the exchanger with a drug."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10376230",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10376230/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Exploring the Role of NCX1 and NCX3 in an In Vitro Model of Metabolism Impairment: Potential Neuroprotective Targets for Alzheimer's Disease.",
+      "authors": "Preziuso A, Piccirillo S, Cerqueni G, Serfilippi T, Terenzi V, Vinciguerra A et al.",
+      "journal": "Biology",
+      "year": "2023",
+      "doi": "10.3390/biology12071005",
+      "pmid": "37508434",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections 3.1 Role of NCX1 and NCX3 in the Perturbation of Cell Viability and ATP Production in GA-Challenged Cells, 3.2, 3.3 and 3.4, with Figures 2 to 6",
+    "evidence_quote": "By contrast, the knocking-down of NCX1 was totally ineffective in preventing GA-induced cytotoxicity except for the increase in ATP synthesis."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-07"
+  },
+  "summary": "Cell experiment in retinoic acid-differentiated human SH-SY5Y neuron-like cells: silencing the sodium-calcium exchanger NCX1 gave no statistically significant protection against 1 mM glyceraldehyde, apart from restored ATP, while silencing NCX3 protected the same cells (published paper).",
+  "claim": "Silencing the sodium-calcium exchanger NCX1 by RNA interference protects retinoic acid-differentiated human SH-SY5Y neuron-like cells against the loss of viability, the rise in mitochondrial reactive oxygen species and the rise in amyloid beta and phosphorylated tau caused by 1 mM glyceraldehyde over 24 hours.",
+  "tested_on": {
+    "description": "Human SH-SY5Y neuroblastoma cells, ATCC CRL-2266, differentiated into neuron-like cells with 10 micromolar all-trans retinoic acid for 6 days. The authors note, citing earlier work, that these cells express NCX1 and NCX3 but not NCX2. No animals or people were studied."
+  },
+  "method": {
+    "description": "Controlled cell experiment with four conditions: untreated control, silencing alone, glyceraldehyde alone and glyceraldehyde with silencing. Cells were transfected for 48 hours with FlexiTube short interfering RNA against SLC8A1 for NCX1 or SLC8A3 for NCX3, then exposed to glyceraldehyde 1 mM for 24 hours to mimic the failure of glucose metabolism seen before amyloid and tau changes in Alzheimer's disease. Viability was measured by MTT reduction and by lactate dehydrogenase released into the medium, energy state by intracellular ATP, mitochondrial reactive oxygen species by MitoTracker CM-H2XRos at 300 nanomolar for 30 minutes, read by confocal microscopy in 50 to 100 cells per group, and amyloid beta 1-42 and phosphorylated tau by immunofluorescence. Reverse-mode exchanger activity was measured as calcium uptake in cells loaded with Fluo-4 when external sodium was replaced by potassium. A parallel arm used the inhibitor SN6 at 3 micromolar, which at that concentration acts mainly on NCX1. Each result is the mean with standard error of at least 3 or 4 experiments in triplicate, compared by one-way analysis of variance with Dunnett's post hoc test.",
+    "design": "cell experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that glyceraldehyde-treated cells in which NCX1 was silenced remained significantly different from the control groups on both viability assays, so the paper records no rescue, while silencing NCX3 returned viability to control values. Mitochondrial reactive oxygen species stayed raised after NCX1 silencing and fell significantly after NCX3 silencing. Amyloid beta 1-42 and phosphorylated tau were not modified by NCX1 silencing and significantly lower after NCX3 silencing. Reverse-mode calcium uptake, about 30% lower after glyceraldehyde, was not restored by NCX1 silencing but was restored by NCX3 silencing. The one measure that NCX1 silencing did change was intracellular ATP, which was restored towards control values, as it was by NCX3 silencing and by SN6. Significance is reported only as thresholds below 0.05, 0.01, 0.001 or 0.0001, without exact p-values. In untreated cells, silencing either exchanger produced no significant change in mitochondrial reactive oxygen species or in exchanger activity. The paper states that the changes in exchanger activity were not accompanied by altered exchanger protein expression in any condition (Figure S1), and its main text gives no figure for how far the silencing lowered NCX1 or NCX3. The authors conclude that the two isoforms act differently and that NCX3, not NCX1, is the potential target."
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "NCX1",
+    "NCX3",
+    "sodium-calcium exchanger",
+    "SH-SY5Y cells",
+    "glyceraldehyde",
+    "RNA interference",
+    "oxidative stress"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "sodium-calcium exchanger NCX1"
+    },
+    {
+      "type": "gene",
+      "name": "SLC8A1"
+    },
+    {
+      "type": "method",
+      "name": "short interfering RNA silencing"
+    },
+    {
+      "type": "model",
+      "name": "retinoic acid-differentiated SH-SY5Y cells treated with glyceraldehyde"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37508434/"
+  },
+  "id": "DF000000059074",
+  "url": "https://deepfind.com/r/DF000000059074",
+  "content_hash": "sha256:01122985c3a9a852cc843ec11f6c39b32e9a683b544972c828ed95a1512e85bc",
+  "field": "Medicine"
+}

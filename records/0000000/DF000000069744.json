@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call the sample relatively small and say that null findings may reflect low power as much as a true lack of association. Controls were about ten years younger than patients and mostly women, so adjustment for age and sex carries much weight. The study was done at one time point and cannot show whether klotho changes the course of disease. It covers only White Czech people. The authors note that the precision of the serum assay may be limited. It does not test raising klotho as a treatment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12574126",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12574126/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "KLOTHO-VS heterozygosity, α-klotho protein levels and cognitive performance in Alzheimer's disease.",
+      "authors": "Katonova A, Andel R, Jurasova V, Veverova K, Borovska S, Horakova H et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2025",
+      "doi": "10.1186/s13195-025-01878-5",
+      "pmid": "41163083",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusions; numbers in section Results, Table 2",
+    "evidence_quote": "We did not find consistent evidence for an association between CSF or serum sαKl levels and cognitive status or memory performance in our sample."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-10"
+  },
+  "summary": "In 147 Czech people, soluble alpha-klotho protein in spinal fluid or blood did not differ significantly between Alzheimer's dementia, mild cognitive impairment and controls after adjustment for age and sex, nor track memory, but the authors say statistical power was limited (published paper).",
+  "claim": "Soluble alpha-klotho protein is lower in the spinal fluid of people with Alzheimer's dementia or amnestic mild cognitive impairment due to Alzheimer's disease than in cognitively unimpaired controls, and higher levels in spinal fluid or serum go with better cognitive performance.",
+  "tested_on": {
+    "description": "147 people from the Czech Brain Aging Study: 58 with Alzheimer's dementia (mean age 74.7), 59 with amnestic mild cognitive impairment due to Alzheimer's disease (73.6) and 30 cognitively unimpaired controls (63.8). Diagnoses were backed by spinal fluid markers or amyloid PET. All participants were White and of Czech nationality. Spinal fluid values were available for 131 people and serum values for 118.",
+    "sample_size": 147,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study. Soluble alpha-klotho was measured by a commercial immunoassay in spinal fluid and serum. Group means were compared by analysis of variance, then with adjustment for age and sex. Linear regression related the protein to composite scores for memory, attention, executive function, language and visuospatial function, adjusted for age, sex and education.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports mean spinal fluid levels of 1196.3 pg/ml in dementia, 1276.4 in mild cognitive impairment and 1359.5 in controls. The groups differed before adjustment (p = 0.030, dementia against controls p = 0.028) but not significantly after adjustment for age and sex (p = 0.273). Serum levels were also lowest in dementia, without a statistically significant group difference (p = 0.172). Higher spinal fluid levels went with better memory before adjustment (beta 0.19, p = 0.025) but not significantly after it (beta 0.08, p = 0.348), and the same held for language (beta 0.24, p = 0.007 before; beta 0.08, p = 0.367 after). Serum levels showed no significant association with any cognitive domain. In a partly overlapping group of 196 people, carriers of one copy of the KL-VS variant of the klotho gene had better memory if they had mild cognitive impairment (beta 0.61, p = 0.008). The authors conclude that there was no consistent evidence linking the protein to cognitive status or memory in their sample.",
+    "p_value": 0.273
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "alpha-klotho",
+    "KL-VS",
+    "cerebrospinal fluid biomarker",
+    "blood biomarker",
+    "memory"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "soluble alpha-klotho"
+    },
+    {
+      "type": "gene",
+      "name": "KL (klotho)"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41163083/"
+  },
+  "id": "DF000000069744",
+  "url": "https://deepfind.com/r/DF000000069744",
+  "content_hash": "sha256:c90a404e62ace53ebe01b95f04fc4437bc5ad95d32fb3b307597edff459cd4d0",
+  "field": "Medicine"
+}

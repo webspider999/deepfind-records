@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 13 people had amnestic mild cognitive impairment, so a smaller difference could have been missed, and the authors call the study preliminary. The groups differed in age, controls being younger, which the authors say could have favoured finding an impairment. The paper gives no exact p-value or confidence interval for this comparison. It does not cover other types of mild cognitive impairment, people with under 4 years of schooling, or whether BADS scores predict later dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5619226",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5619226/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Study on the Behavioural Assessment of the Dysexecutive Syndrome (BADS) performance in healthy individuals, Mild Cognitive Impairment and Alzheimer's disease: A preliminary study.",
+      "authors": "Armentano CGDC, Porto CS, Brucki SMD, Nitrini R",
+      "journal": "Dementia & neuropsychologia",
+      "year": "2009",
+      "doi": "10.1590/S1980-57642009DN30200006",
+      "pmid": "29213619",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, after Table 2",
+    "evidence_quote": "No difference between healthy controls and aMCI patients was found on total scores or subitems of the BADS."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2009"
+  },
+  "summary": "In a small Brazilian case-control study, scores on the BADS, a test battery of executive function, did not differ significantly between 13 people with amnestic mild cognitive impairment and 35 healthy controls, though they did separate mild Alzheimer's from both groups (published paper).",
+  "claim": "Scores on the Behavioural Assessment of the Dysexecutive Syndrome (BADS) differ between people with amnestic mild cognitive impairment and healthy controls aged 50 or over.",
+  "tested_on": {
+    "description": "People in Brazil aged 50 or over with at least 4 years of schooling: 13 with amnestic mild cognitive impairment (Petersen criteria, mean age 73.5) and 35 healthy controls (mean age 66.7). A third group of 16 people had mild probable Alzheimer's disease (NINCDS-ADRDA criteria, mean age 78.8) and were taking anticholinesterase medicines and antidepressants.",
+    "sample_size": 48,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison at one hospital in São Paulo. Everyone took the BADS, six tasks on planning, rule following, problem solving and time judgment, with a maximum total of 24 points (higher is better). They also took a dementia rating scale, a verbal fluency test and a concentrated attention test. Groups were compared with rank tests, and after Bonferroni correction the significance level was 0.0167.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between amnestic mild cognitive impairment and controls on the BADS total score, the two standard scores or any subtest (each p>0.01). Mean total scores were 13.0 (SD 2.6) with mild cognitive impairment and 14.6 (SD 3.1) in controls. The Alzheimer's group scored 8.6 (SD 3.8), lower than both other groups (p<0.01 for each). Three subtests also separated controls from Alzheimer's: rule shift cards, zoo map and modified six elements. The authors conclude that the BADS is sensitive for telling Alzheimer's from amnestic mild cognitive impairment. They say it may not be the most suitable instrument for telling amnestic mild cognitive impairment from controls, \"either because the number of patients is small or it may lack sensitivity\"."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "executive function",
+    "neuropsychological test"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Behavioural Assessment of the Dysexecutive Syndrome (BADS)"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29213619/"
+  },
+  "id": "DF000000089629",
+  "url": "https://deepfind.com/r/DF000000089629",
+  "content_hash": "sha256:3078c05313249bc310be5a65a160060fd987e3a553172c9830889b3d11efdf42",
+  "field": "Medicine"
+}

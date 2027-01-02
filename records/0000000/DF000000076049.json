@@ -1,0 +1,111 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers one amyloid mouse line up to 9 months, which the authors call an early, prodromal-like stage, with no plaques seen in the anterior thalamic nuclei. Only glutamatergic neurons were recorded; the authors say thalamic input to GABAergic retrosplenial neurons could still be affected. They did not measure presynaptic release probability or long-term plasticity. The c-Fos staining was done in the home cage, not during a memory or navigation task, so task-evoked differences would not be seen. The interval for current magnitude still allows a fall of up to 193.95 pA in transgenic mice. Results in mice do not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13760720",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13760720/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Anterior thalamic nucleus inputs to the retrosplenial cortex are unperturbed in the hAPP-J20 mouse model of Alzheimer's disease.",
+      "authors": "Margetts-Smith G, Andrianova L, Plant AK, Kohli S, Sampaio-Baptista C, Randall AD et al.",
+      "journal": "Brain communications",
+      "year": "2026",
+      "doi": "10.1093/braincomms/fcag417",
+      "pmid": "43032132",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, subsection No change in thalamic projections to RSC glutamatergic neurons in hAPP-J20 mice, with numbers in Tables 2 and 3",
+    "evidence_quote": "At all-time points (3, 6 and 9 months) measured, we found no evidence of impairments in the synaptic strength or efficacy of the anterior thalamic nuclei projections to either granular or dysgranular subdivisions of the retrosplenial cortex."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "Controlled experiment in male and female hAPP-J20 amyloid mice at 3, 6 and 9 months: optogenetic and patch clamp measures of anterior thalamic input to the retrosplenial cortex showed no statistically significant difference from wild-type littermates (68 mice, published paper).",
+  "claim": "Amyloid pathology in heterozygous hAPP-J20 mice weakens the synaptic strength and efficacy of anterior thalamic nucleus projections to granular and dysgranular retrosplenial cortex at 3, 6 or 9 months of age, compared with wild-type littermates.",
+  "tested_on": {
+    "description": "Heterozygous hAPP-J20 mice, which overexpress mutant human amyloid precursor protein, and their wild-type littermates, on a C57BL/6J background, male and female, aged 3, 6 and 9 months. The recordings used 68 mice: 39 wild-type (11 at 3 months, 16 at 6 months, 12 at 9 months) and 29 transgenic (8, 11 and 10). A separate staining experiment used 40 of 49 mice, 18 wild-type and 22 transgenic, after 9 were excluded for poor tissue quality.",
+    "sample_size": 68,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment. Each mouse had one 250 nL injection of an adeno-associated virus carrying channelrhodopsin, titre 7.1 x 10^12 vg/mL, into the anterior thalamic nuclei. After 4 to 7 weeks, brain slices were recorded by whole-cell patch clamp while thalamic axons were stimulated with 5 ms pulses of 470 nm light. 305 of 438 recorded pyramidal cells passed quality checks. Measures were whether a cell responded, the magnitude, onset and 20 to 80% rise time of the excitatory current, the paired pulse ratio in 249 cells, and the NMDA to AMPA ratio in 127 cells. Linear mixed effects models with mouse as a random effect were compared by likelihood ratio tests. The separate mice were stained for basal c-Fos and for amyloid plaques in retrosplenial cortex, CA1 and entorhinal cortex.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that all 305 recorded pyramidal cells responded to light stimulation of thalamic axons, in both genotypes and at every age. For the magnitude of the excitatory current, adding age and genotype to a model already holding sub-region and layer did not improve the fit (chi-square(3) = 3.9, P = 0.27), and the estimate for transgenic mice was -90.72 pA (95% confidence interval -193.95 to 12.52, P = 0.085). The NMDA to AMPA ratio estimate for transgenic mice was -0.01 (-0.11 to 0.08, P = 0.818). Onset time, 20 to 80% rise time and paired pulse ratio showed no statistically significant effect of genotype either. In the separate staining experiment, basal c-Fos fell with age but genotype had no statistically significant effect in the retrosplenial cortex (F(1,34) = 0.08, P = 0.79), CA1 (F(1,34) = 0.002, P = 0.96) or entorhinal cortex (F(1,34) = 0.33, P = 0.57). Plaques were present in retrosplenial cortex and hippocampus from 6 months but were not seen in the anterior thalamic nuclei. The authors conclude that signalling from the anterior thalamic nuclei to retrosplenial glutamatergic neurons remains intact in this model.",
+    "p_value": 0.085,
+    "effect": {
+      "measure": "difference in AMPA receptor excitatory current magnitude from the mixed model, transgenic minus wild-type, in pA",
+      "value": -90.72,
+      "interval_low": -193.95,
+      "interval_high": 12.52,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid beta",
+    "hAPP-J20",
+    "retrosplenial cortex",
+    "anterior thalamic nuclei",
+    "synaptic transmission",
+    "optogenetics",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "model",
+      "name": "hAPP-J20 mouse"
+    },
+    {
+      "type": "protein",
+      "name": "Amyloid beta"
+    },
+    {
+      "type": "method",
+      "name": "optogenetic stimulation with patch clamp electrophysiology"
+    },
+    {
+      "type": "other",
+      "name": "anterior thalamic nucleus to retrosplenial cortex projection"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/43032132/"
+  },
+  "id": "DF000000076049",
+  "url": "https://deepfind.com/r/DF000000076049",
+  "content_hash": "sha256:795c647dcc1a066e502447f617a29eb6ce1f51710bc83a5463877eccbbab0619",
+  "field": "Medicine"
+}

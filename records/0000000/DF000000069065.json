@@ -1,0 +1,105 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say a small association may have gone undetected. Activity was measured in one week in late midlife, so activity earlier in life or changes over time are not covered. Blood markers were compared at about the same time as activity, and all results are associations. The sample was relatively young, white, highly educated and active. The study did not test exercise programmes, and it did not measure dementia. It does not show that physical activity has no bearing on dementia risk."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12445197",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12445197/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Objective physical activity and Alzheimer's disease burden in the population-based Rotterdam Study.",
+      "authors": "Nguyen Ho PT, Vernooij MW, Voortman T, Rodriguez-Ayllon M, Neitzel J",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "year": "2025",
+      "doi": "10.1002/alz.70655",
+      "pmid": "40965463",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results",
+    "evidence_quote": "Physical activity was not associated with plasma Aβ42/Aβ40, p‐tau217, or brain Aβ burden 7 years later."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-09"
+  },
+  "summary": "In a cohort study of cognitively unimpaired Dutch adults (mean age 63), more physical activity measured by a wrist sensor was not statistically significantly associated with blood markers of Alzheimer's disease or with brain amyloid on PET about 7 years later (242 people, published paper).",
+  "claim": "In cognitively unimpaired adults in late midlife, more accelerometer-measured physical activity is associated with a lower burden of early Alzheimer's markers: plasma Aβ42/Aβ40 and p-tau217 at about the same time, and brain amyloid on PET about 7 years later.",
+  "tested_on": {
+    "description": "242 participants without a dementia diagnosis from the population-based Rotterdam Study in the Netherlands. Mean age was 63.49 years when activity was measured and 70.14 years at the PET scan. 47.1% were women. 28.9% carried at least one APOE4 allele. 46 people (19.0%) were amyloid positive on the later scan.",
+    "sample_size": 242,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study. A wrist accelerometer was worn for 7 days and nights and gave minutes of light, moderate to vigorous and total activity and of awake sedentary time. Plasma Aβ42/Aβ40 and p-tau217 were measured by Simoa within about a year. Cortical amyloid was measured with florbetaben PET after a mean of 6.66 years. Robust regression adjusted for age, sex, APOE4, education, time gap and season, and in a second model for vascular risk factors. A compositional analysis estimated the result of swapping 30 minutes of sedentary time for activity.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between any activity measure and any marker, before or after correction for multiple testing. For brain amyloid on PET, the standardised coefficient was 0.00 for total activity (95% interval -0.04 to 0.04, p = 0.948) and 0.00 for moderate to vigorous activity (-0.05 to 0.05, p = 0.901). For awake sedentary time it was 0.03 (-0.01 to 0.07, p = 0.198). For total activity it was 0.01 for p-tau217 (-0.04 to 0.06, p = 0.642) and -0.04 for Aβ42/Aβ40 (-0.16 to 0.08, p = 0.495). Among 205 people with low p-tau217 at the start, moderate to vigorous activity was not statistically significantly associated with becoming amyloid positive (odds ratio 0.99, 0.62 to 1.57, p = 0.965). Age, sex and APOE4 did not significantly change these results. Swapping 30 minutes of sedentary time for activity was not significantly associated with any marker, though those intervals were wide (for amyloid PET with moderate to vigorous activity -0.10, -0.28 to 0.09). The authors suggest that activity \"might affect dementia risk through other pathways or in an earlier life phase\".",
+    "p_value": 0.948,
+    "effect": {
+      "measure": "standardised regression coefficient of cortical amyloid PET uptake (SUVR) about 7 years later on total physical activity (below 0 means less amyloid with more activity)",
+      "value": 0.0,
+      "interval_low": -0.04,
+      "interval_high": 0.04,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "physical activity",
+    "accelerometry",
+    "amyloid PET",
+    "p-tau217",
+    "Rotterdam Study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "physical activity"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "protein",
+      "name": "p-tau217"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40965463/"
+  },
+  "id": "DF000000069065",
+  "url": "https://deepfind.com/r/DF000000069065",
+  "content_hash": "sha256:7d4586d7698fb854a79ff39124c8aa84c0e0abc07caca1a02b43cb887fe45ebf",
+  "field": "Medicine"
+}

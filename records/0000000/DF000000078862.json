@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a study in mice and does not show what happens in people, as the authors themselves say. It covers one enzyme, one way of delivering the cells, one month of engraftment in most animals and plaque burden near the graft, not memory. The authors call it a small preclinical investigation: the key comparison rests on 5 mice against 4, so a modest benefit of MMP9 could not be ruled out. They also note that they do not know how much of the secreted proenzyme was activated, how fast it was cleared, or whether it spread far enough to reach plaques, and that a higher local dose was not tested. It does not speak to stem cells delivering other agents, or to plaque prevention rather than clearance."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3319561",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3319561/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "A preclinical assessment of neural stem cells as delivery vehicles for anti-amyloid therapeutics.",
+      "authors": "Njie eG, Kantorovich S, Astary GW, Green C, Zheng T, Semple-Rowland SL et al.",
+      "journal": "PloS one",
+      "year": "2012",
+      "doi": "10.1371/journal.pone.0034097",
+      "pmid": "22496779",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, Potential efficacy of MMP9 delivered by NSCs in amyloid clearance; the numbers are in Results, Therapeutic effects of MMP9-NSCs on amyloid deposition, and Figure 6",
+    "evidence_quote": "Despite evidence of good expression of MMP9 by these cells in culture, this approach did not result in significant reductions in Aβ burden as compared to the effects of transplanting NSCs expressing only GFP."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012"
+  },
+  "summary": "Controlled mouse experiment: neural stem cells engineered to secrete MMP9 settled in white matter rather than at plaques, and gave no statistically significant difference in nearby amyloid plaque burden against stem cells carrying GFP alone, in aged mice (published paper).",
+  "claim": "Neural stem cells engineered to secrete human MMP9, injected into the hippocampus of aged APPswe/PS1dE9 and tetAPPsi mice, migrate to amyloid plaques and lower plaque burden more than neural stem cells carrying GFP alone.",
+  "tested_on": {
+    "description": "Adult APPswe/PS1dE9 Line 85 mice aged 13 to 14 months with established plaques, and CamKII-tTa/tetAPPswe/ind mice raised to 10 months without doxycycline and then put on doxycycline to halt amyloid precursor protein production. Donor stem cells came from the subependymal zone of neonatal C57BL/6 mice, so host and donor were the same strain. The paper does not state the sex of the mice.",
+    "sample_size": 9,
+    "sample_unit": "APPswe/PS1dE9 mice"
+  },
+  "method": {
+    "description": "Controlled experiment in mice. Neural stem cells were given a lentivirus carrying human MMP9 with GFP, or GFP alone, and sorted for GFP; secretion of the proenzyme into the culture medium was confirmed on immunoblot at an estimated 3 micrograms per mL. The cell suspension was infused into one hippocampus at three depths, the other hemisphere being mock infused as an internal control. Mice were examined one month later, or two months in one tetAPPsi set. Amyloid plaque burden near the graft was measured by 6E10 staining in a region of 1.25 mm by 2 mm over five to seven sections per animal, graft size by GFP staining, and metalloproteinase activity by an in situ gelatinase assay. The key comparison held 5 mice given MMP9 cells and 4 given GFP cells. A further set of 9 tetAPPsi mice received MMP9 cells in one hemisphere and GFP cells in the other.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that plaque reduction near the graft was 28.6% in mice given MMP9 cells (n = 5, p = 0.03) and 26.4% in mice given GFP cells (n = 4, p = 0.04), and that the difference between the two was not statistically significant. Across all 9 APPswe/PS1dE9 mice, plaques near grafts were 27% lower than in the mock-infused hemisphere (p < 0.01). The authors are not inclined to conclude that the cells had any effect on amyloid, and say that the reduction may be a secondary effect of transplantation. In a separate set of 9 tetAPPsi mice given MMP9 cells in one hemisphere and GFP cells in the other, the authors report no obvious difference in plaque burden, with no test given. Most grafted cells lay in the corpus callosum rather than in the hippocampus, with a second site in the hippocampal fissure in 33% of animals, and the cells generally failed to migrate to the plaques. Metalloproteinase activity was already high around almost every plaque in both models, with no visible rise where MMP9 cells had been grafted. MMP9 cell grafts were 82.4% larger than GFP cell grafts (p < 0.01), and graft size showed no relation to plaque reduction. The authors conclude that MMP9 delivered this way had no profound therapeutic effect on plaque burden, that negative data cannot rule out a benefit in people, and that better targeting of the cells to lesions may be needed."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid beta",
+    "neural stem cells",
+    "MMP9",
+    "cell therapy",
+    "transgenic mice"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "MMP9"
+    },
+    {
+      "type": "method",
+      "name": "neural stem cell transplantation"
+    },
+    {
+      "type": "model",
+      "name": "APPswe/PS1dE9 Line 85 mice"
+    },
+    {
+      "type": "model",
+      "name": "tetAPPsi mice"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/22496779/"
+  },
+  "id": "DF000000078862",
+  "url": "https://deepfind.com/r/DF000000078862",
+  "content_hash": "sha256:37ba16ed037c2a9fa2ae241aaad0e742ac543cf1c26fb702fdc36e3a639b0448",
+  "field": "Medicine"
+}

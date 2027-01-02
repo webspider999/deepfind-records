@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The printed standard error for depression in Alzheimer's disease (0.460) is much larger than for the other symptoms and does not match the printed p-value, so the precision of this result is uncertain. This is an association, and the authors say that the results should not be read as causal. They explored patterns without a hypothesis fixed in advance and did not correct for multiple comparisons. Depression was a yes or no judgement for the whole follow-up, so its severity, timing and treatment were not tested. Function was reported by study partners. The cohort was mostly White, with high education and fewer other illnesses than the general population. Outcomes other than everyday function were not examined."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13381444",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13381444/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Neuropsychiatric symptom profile in neurocognitive disorders and their relationship with functional decline.",
+      "authors": "Zhu CW, Schneider LS, Elder GA, Soleimani L, Neugroschl J, Schimming C et al.",
+      "journal": "Frontiers in neurology",
+      "year": "2026",
+      "doi": "10.3389/fneur.2026.1805908",
+      "pmid": "42518955",
+      "article_types": [
+        "Journal Article",
+        "Observational Study"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Discussion; numbers in Table 2",
+    "evidence_quote": "On the contrary, depression, occurring in 40% or more of all groups, was not associated with worsening functional impairment in any group."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "In a US cohort study of people with mild cognitive impairment or dementia, depression was not significantly associated with a faster loss of everyday function in Alzheimer's disease, unlike apathy, psychosis and agitation (11,044 people with Alzheimer's disease, published paper).",
+  "claim": "In people with mild cognitive impairment or dementia due to Alzheimer's disease, having depression at some point during follow-up is associated with a faster decline in everyday function than never having it.",
+  "tested_on": {
+    "description": "11,044 people aged 50 or older with a primary diagnosis of Alzheimer's disease (mean age 73.5, average follow-up 4.1 years) from US Alzheimer's centres in the National Alzheimer's Coordinating Center data set. Separate groups had behavioural variant frontotemporal dementia (933) and Lewy body disease (921).",
+    "sample_size": 11044,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Longitudinal observational study using data collected at roughly yearly visits. Clinicians judged at each visit whether a person had apathy, depression, psychosis, disinhibition, irritability or agitation. Everyday function was scored with the Functional Assessment Questionnaire (0 to 30, higher is worse). Mixed models compared the yearly change in score between people who ever had a symptom and those who never had it. They adjusted for the other symptoms, dementia severity, age, sex, education, APOE type and other factors.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that depression was not significantly associated with the rate of functional decline in Alzheimer's disease (-0.169 points a year against never having it, printed standard error 0.460, p = 0.522). The same held in frontotemporal dementia (-0.110, p = 0.542) and Lewy body disease (-0.305, p = 0.109). Clinicians recorded depressed mood at some point in 51% of the people with Alzheimer's disease. Three other symptoms were associated with faster decline in Alzheimer's disease: apathy (0.761 points a year, p ≤ 0.001), psychosis (0.527, p ≤ 0.001) and agitation (0.232, p = 0.002). Disinhibition (0.089, p = 0.166) and irritability (-0.053, p = 0.503) were not. Depression did go with worse function at the start in Lewy body disease (1.132 points, p = 0.009), and narrowly missed significance for this in Alzheimer's disease (0.415, p = 0.051). The authors conclude that depression was not associated with worsening functional impairment in any group, while apathy was in Alzheimer's disease and frontotemporal dementia.",
+    "p_value": 0.522
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "depression",
+    "neuropsychiatric symptoms",
+    "functional decline",
+    "apathy",
+    "Lewy body disease",
+    "frontotemporal dementia"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "depression"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42518955/"
+  },
+  "id": "DF000000074109",
+  "url": "https://deepfind.com/r/DF000000074109",
+  "content_hash": "sha256:c7d8fbded9d57155f4243180a0bd3de82c1deb76fb52affe91ca345c0eea1089",
+  "field": "Medicine"
+}

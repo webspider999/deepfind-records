@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 10 people had Alzheimer's disease or mild cognitive impairment, and the authors say the study may have lacked power, so this group's result settles little. The authors state that the experiments closely followed earlier designs but were not direct replications. Experiment 2 was online, without eye tracking. Only strongly right-handed people were meant to be analysed. The study tested one short session and word recognition straight after it, not repeated sessions, other kinds of memory or lasting benefit."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9599909",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9599909/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "On the Effect of Bilateral Eye Movements on Memory Retrieval in Ageing and Dementia.",
+      "authors": "Polden M, Crawford TJ",
+      "journal": "Brain sciences",
+      "year": "2022",
+      "doi": "10.3390/brainsci12101299",
+      "pmid": "36291233",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 8 Discussion; results in sections 3.2 to 3.4 and 7.2 to 7.4, Tables 2 to 4 and 6 to 8",
+    "evidence_quote": "Conducting bilateral eye movements failed to induce an enhancement in memory retrieval in AD, MCI, PD and older adult populations."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-09"
+  },
+  "summary": "In two UK experiments, about 30 seconds of side-to-side eye movements did not significantly improve word recognition over a fixed gaze in healthy adults or in a small group of 10 people with Alzheimer's disease or mild cognitive impairment (published paper).",
+  "claim": "About 30 seconds of bilateral (side-to-side) eye movements just before a word recognition test improves word recognition, compared with keeping the gaze fixed, in healthy younger and older adults and in people with Alzheimer's disease or mild cognitive impairment.",
+  "tested_on": {
+    "description": "Experiment 1: 57 healthy younger adults (recruited at ages 18 to 35) and 58 healthy older adults (55 to 90), all strongly right-handed. Experiment 2: 10 people with Alzheimer's disease or mild cognitive impairment (mean age 75.6, analysed as one group), 31 with Parkinson's disease on their usual medication and 27 healthy older adults. All were recruited in the UK."
+  },
+  "method": {
+    "description": "Two experiments. In both, people saw 36 words, did a distractor task, did an eye movement task for about 30 seconds and then picked the words they recognised from a list of 72. Experiment 1 was done in person and assigned people at random to side-to-side movements, antisaccades (looking away from a target) or a fixed gaze. Experiment 2 was done online. Each person did both side-to-side movements and a fixed gaze, in counterbalanced order, 5 minutes apart. The outcomes were correct words, false words and correct minus false words (task score).",
+    "design": "controlled experiments (one between-subjects with random allocation, one within-subjects)"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant effect of eye movement condition in either experiment. Mean correct words with side-to-side movements and with a fixed gaze were 26.70 and 23.50 in younger adults (p = 0.20 across three conditions) and 23.90 and 24.21 in older adults (p = 0.91). In the 10 people with Alzheimer's disease or mild cognitive impairment they were 20.10 and 17.30 (p = 0.245). This group also picked more false words after side-to-side movements (7.30 against 5.60, p = 0.277), and its task score did not differ significantly (12.80 against 11.70, p = 0.646). Results were also not significant in Parkinson's disease (p = 0.743 for correct words) and in the older adults of Experiment 2 (p = 0.864). The authors say they failed to replicate the memory benefit reported by Christman and colleagues and that the effect may lack robustness, while noting a systematic review of 22 studies that did find a benefit and may be affected by publication bias. They add that, for the Alzheimer's and mild cognitive impairment group, the null result may be due to low power and clinical use should not be ruled out."
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "eye movements",
+    "memory",
+    "replication"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Bilateral saccadic eye movements (saccade induced retrieval effect)"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Parkinson Disease"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36291233/"
+  },
+  "id": "DF000000109126",
+  "url": "https://deepfind.com/r/DF000000109126",
+  "content_hash": "sha256:e8e1b42932ea0c9daa0099dec461ee62b81d8c7213e7f732e8aa0d7484dc2f47",
+  "field": "Medicine"
+}

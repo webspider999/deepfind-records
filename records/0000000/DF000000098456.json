@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers fluid from the brain's ventricles taken after death, not lumbar fluid from living people, in which earlier studies reported both lower and higher levels in Alzheimer's disease. The text gives no group levels, estimate or interval for Alzheimer's disease, so a smaller difference cannot be ruled out. The disease was mostly late stage, and the authors suggest that levels may change as the disease advances. They call for larger groups."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7499424",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7499424/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Post-mortem ventricular cerebrospinal fluid cell-free-mtDNA in neurodegenerative disease.",
+      "authors": "Lowes H, Kurzawa-Akanbi M, Pyle A, Hudson G",
+      "journal": "Scientific reports",
+      "year": "2020",
+      "doi": "10.1038/s41598-020-72190-5",
+      "pmid": "32943697",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; statistics from section Results",
+    "evidence_quote": "In our study, AD vCSF-cfmtDNA levels were not significantly different from matched controls."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-09"
+  },
+  "summary": "In ventricular brain fluid collected after death, the level of cell-free mitochondrial DNA was not significantly lower in people who had Alzheimer's disease than in controls, while it was lower in Parkinson's disease (40 people with Alzheimer's and 35 controls, published paper).",
+  "claim": "The level of cell-free mitochondrial DNA in post-mortem ventricular cerebrospinal fluid is lower in people with Alzheimer's disease than in controls.",
+  "tested_on": {
+    "description": "Ventricular cerebrospinal fluid taken after death from two UK tissue banks (Newcastle and Imperial College): 40 people with Alzheimer's disease and 35 controls without signs of neurodegeneration or inflammation. The other cases included 9 people with frontotemporal or vascular dementia, 11 with dementia with Lewy bodies, 8 with Parkinson's disease, 7 with motor neurone disease and 5 with progressive supranuclear palsy. Diagnoses made in life were re-assessed in brain tissue.",
+    "sample_size": 75,
+    "sample_unit": "people (40 with Alzheimer's disease and 35 controls, post-mortem samples)"
+  },
+  "method": {
+    "description": "Case-control comparison of 115 stored samples. Cell-free mitochondrial DNA was counted by qPCR of the gene MTND1, as copies per microlitre of fluid. Each disease was compared with controls by ANOVA with Dunnett's test. Levels were also compared by Braak stage (spread of tau tangles, I to VI, higher is worse) and by dementia before death.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference from controls in cell-free mitochondrial DNA for Alzheimer's disease or any other disease group (Dunnett's p > 0.05), except Parkinson's disease, where it was lower (Dunnett's p = 1.1 × 10^-4). All diseases pooled also did not differ significantly from controls. Among the disease cases, levels rose with Braak stage (Pearson's correlation 0.31, p = 0.028), and were higher at stages V/VI than at I/II. Of the 33 cases at stages V/VI, 31 had Alzheimer's disease. Levels were also higher in cases with dementia than in those without (p = 0.024). Levels did not correlate significantly with protein markers of neurodegeneration. The authors conclude that the reduction is found in Parkinson's disease but not in the other diseases, and that higher levels go with more severe disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "cell-free mitochondrial DNA",
+    "cerebrospinal fluid biomarker",
+    "post-mortem"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Cell-free mitochondrial DNA"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32943697/"
+  },
+  "id": "DF000000098456",
+  "url": "https://deepfind.com/r/DF000000098456",
+  "content_hash": "sha256:b644c60df5c06cee2a47ac60f53995db6c89e80428e8565729a22d63ad2037d8",
+  "field": "Medicine"
+}

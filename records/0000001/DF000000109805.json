@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result is about cognitive scores in people without dementia, not about the risk of Alzheimer's disease. It covers one cohort of African Americans at one time point, not cognitive decline over time. A sixth risk variant, rs3752239, was left out because of low data quality. The authors say that the lack of interactions with sex and APOE may be due to ancestry or small sample size, that methylation was measured in blood and not in brain, and that a larger sample is needed."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9691156",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9691156/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "SNP-by-CpG Site Interactions in ABCA7 Are Associated with Cognition in Older African Americans.",
+      "authors": "Chaar DL, Nguyen K, Wang YZ, Ratliff SM, Mosley TH, Kardia SLR et al.",
+      "journal": "Genes",
+      "year": "2022",
+      "doi": "10.3390/genes13112150",
+      "pmid": "36421824",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 4 Discussion; section 3.4 Genetic Associations",
+    "evidence_quote": "In this study, we found no association between known AD-associated SNPs and cognitive measures."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-11"
+  },
+  "summary": "Cohort study: five variants of the ABCA7 gene known as Alzheimer's risk variants were not significantly associated, on their own, with general cognitive function in older African Americans without dementia (634 people, published paper).",
+  "claim": "The ABCA7 Alzheimer's disease risk variants rs3764647, rs3764650, rs115550680, rs3752246 and rs4147929 are associated with general cognitive function in older African Americans without dementia.",
+  "tested_on": {
+    "description": "634 African American participants of the GENOA study (Jackson, Mississippi), aged 45 to 85 years (mean 63.3), 74.9% women, recruited as families with high blood pressure. People with a history of stroke or a Mini-Mental State Examination score below 24 were excluded.",
+    "sample_size": 634,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional analysis of data from the community-based GENOA cohort. General cognitive function was a summary score of five tests of memory, attention, language, processing speed and concentration. Its association with the number of risk alleles was tested with linear mixed models adjusted for age, sex, ancestry and family, then also for education and APOE ε2 and ε4, with a Bonferroni limit of p < 0.05/5. DNA methylation in blood at 72 sites in the ABCA7 region, and its interaction with three of the variants (rs3764647, rs115550680 and rs3752246), was tested as well in 494 of the participants.",
+    "design": "cohort study, cross-sectional analysis"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the five variants reached even the nominal limit (p < 0.05) for an association with general cognitive function, with or without adjustment for education and APOE. There was also no significant interaction of the variants with sex, APOE or education. APOE ε4 was associated with lower cognitive function in the same models. None of the 72 methylation sites was associated with cognition after correction for multiple testing, although five were nominally. Four interactions between a variant (rs3764647 or rs115550680) and a methylation site were associated with cognition (false discovery rate q < 0.1), so that methylation went with better or worse scores in some genotype groups only. The authors conclude that genetic and methylation factors in ABCA7 may act together on cognition."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "ABCA7",
+    "genetic association",
+    "cognition",
+    "African Americans",
+    "DNA methylation"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "ABCA7"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36421824/"
+  },
+  "id": "DF000000109805",
+  "url": "https://deepfind.com/r/DF000000109805",
+  "content_hash": "sha256:e1c209800c751e560fa8dce3d7685624462bd054b311dcccd57d9448286c8497",
+  "field": "Medicine"
+}

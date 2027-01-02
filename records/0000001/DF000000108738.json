@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This was an exploratory trial. The authors name the small sample and the short treatment as limits, and say that low symptom scores at the start may have hidden an effect. The trial was planned to detect a difference of 10 points only. It does not cover longer treatment, other doses, or people with moderate or severe Alzheimer's disease. The favourable result on executive function came from a secondary endpoint, in the adjusted analysis only, without correction for multiple comparisons. More people on the mixture carried APOE e4, a risk gene, and they had fewer years of education."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9544995",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9544995/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Effects of an essential amino acid mixture on behavioral and psychological symptoms of dementia and executive function in patients with Alzheimer's disease: A double-blind, randomized, placebo-controlled exploratory clinical trial.",
+      "authors": "Takada M, Tanaka S, Tanaka K, Tsukie T, Tsukamoto-Yasui M, Suzuki K et al.",
+      "journal": "International journal of geriatric psychiatry",
+      "year": "2022",
+      "doi": "10.1002/gps.5782",
+      "pmid": "35932158",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion (NPI-12 is the Neuropsychiatric Inventory, BPSD is behavioural and psychological symptoms of dementia); numbers in Table 2",
+    "evidence_quote": "There was no significant difference between the groups in NPI‐12 scores, which were used to evaluate the neuropsychiatric symptoms related to BPSD and set as the primary endpoint."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-09"
+  },
+  "summary": "In a randomised trial in Japan, 28 days of an essential amino acid mixture did not significantly reduce behavioural and psychological symptoms compared with placebo in people with mild Alzheimer's disease (36 people, published paper).",
+  "claim": "A mixture of nine essential amino acids, 4.7 g twice a day for 28 days, reduces behavioural and psychological symptoms (NPI-12 total score) more than placebo in people with mild Alzheimer's disease.",
+  "tested_on": {
+    "description": "36 Japanese patients over 65 years old with mild Alzheimer's disease (MMSE 15 to 26, CDR 0.5 to 1) and at least one marked behavioural or psychological symptom, at one hospital in Niigata. In the analysed groups mean age was 80.2 years on placebo and 82.0 on the mixture, and most were women.",
+    "sample_size": 36,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Double-blind, randomised, placebo-controlled trial. The mixture (4.7 g per portion, rich in leucine) or placebo (starch syrup powder) was taken twice a day between meals for 28 days. Dementia medicines were allowed if already established. The primary endpoint was the change in the NPI-12 total score (0 to 144, higher is worse). Secondary endpoints were cognition, executive function and dementia severity. The analysis covered 19 people on placebo and 16 on the mixture. No correction was made for multiple comparisons.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports that at day 28 the NPI-12 score had changed by -3.0 on placebo and -1.7 on the mixture. The difference of 1.3 points (95% CI -1.1 to 3.7, p = 0.268) was not statistically significant and leaned towards placebo. After adjustment it was 1.2 points (95% CI -1.7 to 4.1, p = 0.410). MMSE, Trail Making Test and CDR scores did not differ significantly either. The Frontal Assessment Battery, a test of executive function where higher is better, showed no significant difference in the simple comparison (0.5, 95% CI -0.7 to 1.7, p = 0.428). In the adjusted analysis it favoured the mixture (1.5 points, 95% CI 0.3 to 2.8, p = 0.014). Four people in each group had adverse events. One person in each group was admitted to hospital with pneumonia, and the one on the mixture also had sepsis and left the study. The authors conclude that the mixture was not effective on the primary endpoint but may improve executive function, which needs to be confirmed.",
+    "p_value": 0.268,
+    "effect": {
+      "measure": "difference in change of NPI-12 total score at day 28, amino acid mixture minus placebo (higher is worse, so above 0 favours placebo)",
+      "value": 1.3,
+      "interval_low": -1.1,
+      "interval_high": 3.7,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "essential amino acids",
+    "supplement",
+    "behavioural and psychological symptoms",
+    "executive function",
+    "randomised controlled trial"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Mixture of nine essential amino acids, 4.7 g twice a day"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35932158/"
+  },
+  "id": "DF000000108738",
+  "url": "https://deepfind.com/r/DF000000108738",
+  "content_hash": "sha256:3043293695223a04aa53217595fddea7c159f1859eb39c62763d46c3decc9f4d",
+  "field": "Medicine"
+}

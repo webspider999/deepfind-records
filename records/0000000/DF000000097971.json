@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors name a relatively small sample, a brief 12-item test, no test of smell detection, and a single time point. The text gives no estimates for the results that were not significant. The study cannot show cause. It does not rule out an indirect link through cognition, which the authors found. Other changes such as Lewy bodies or TDP-43 protein were not measured."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7360607",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7360607/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Effect of A/T/N imaging biomarkers on impaired odor identification in Alzheimer's disease.",
+      "authors": "Baek MS, Cho H, Lee HS, Lee JH, Ryu YH, Lyoo CH",
+      "journal": "Scientific reports",
+      "year": "2020",
+      "doi": "10.1038/s41598-020-68504-2",
+      "pmid": "32665636",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Comparison of A/T/N biomarkers, Association between odor identification ability and A/T/N biomarkers, and Mediation of cognitive function",
+    "evidence_quote": "After correction for covariates including total cognition scores, there was no difference in the Aβ or tau burden between the normosmia and hyposmia groups, and no correlation between CCSIT scores and Aβ or tau burden."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-07"
+  },
+  "summary": "Cross-sectional study: amyloid and tau on brain PET scans were not significantly associated with the ability to identify smells once cognition was accounted for, though they were without that adjustment, in people from normal cognition to Alzheimer's dementia (127 people, published paper).",
+  "claim": "Across the Alzheimer's disease spectrum, higher amyloid beta or tau burden on brain PET is directly associated with poorer odour identification, independently of cognitive function.",
+  "tested_on": {
+    "description": "127 people at the memory clinic of Gangnam Severance Hospital, South Korea: 40 cognitively unimpaired, 51 with mild cognitive impairment and 36 with dementia diagnosed as probable Alzheimer's disease. Of these, 72 had normal smell identification and 55 had reduced smell identification. Amyloid scans were positive in 59.",
+    "sample_size": 127,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study. Smell identification was scored with a 12-item test, where fewer than 8 correct answers counted as reduced. PET scans measured amyloid (florbetaben) and tau (flortaucipir), and MRI measured brain volumes. Groups were compared and correlations run, adjusted for age, sex, education, APOE ε4 and total cognition score, with correction for multiple comparisons. A path analysis tested direct links and links through cognition.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports that, after adjustment including cognition, regional amyloid and tau did not differ significantly between people with normal and reduced smell identification. Neither correlated significantly with the smell score. In the path analysis amyloid and tau showed no direct effect, only an indirect one through cognition. Without the adjustment for cognition, poorer smell scores did correlate with higher amyloid and tau in widespread cortical regions. Before adjustment, more people with reduced smell identification were amyloid positive (62% against 35%, p = 0.002). Brain volume was different: the entorhinal cortex was smaller in the group with reduced smell identification, and volumes of the entorhinal cortex and amygdala had a direct link to the score. The authors conclude that poor smell identification may be attributable to neurodegeneration rather than to a direct effect of amyloid or tau."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "smell identification",
+    "amyloid PET",
+    "tau PET",
+    "neurodegeneration"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "protein",
+      "name": "tau"
+    },
+    {
+      "type": "method",
+      "name": "Cross-Cultural Smell Identification Test"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32665636/"
+  },
+  "id": "DF000000097971",
+  "url": "https://deepfind.com/r/DF000000097971",
+  "content_hash": "sha256:46f257725c1e135256b6d873fa2076416a1ec5ceb1feddd0abe549a5a25d640a",
+  "field": "Medicine"
+}

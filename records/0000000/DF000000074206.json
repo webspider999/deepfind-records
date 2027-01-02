@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This does not show what happens in people. The design was cross-sectional, comparing different mice at set ages rather than following the same mice, and imaging was done after death on fixed brains, not in life. Local differences smaller than about 3 per cent in the whole group, or about 7.9 per cent in the 24 month group, cannot be ruled out. Storage time before imaging differed between the sexes at the younger ages, so the sex patterns were not spatially reproducible and should be read with care. The design was underpowered for interactions between age, sex and genotype, which were therefore not tested. Only one humanized APOE model was studied, with no amyloid or tau mutation, and the oldest mice were 25 months, so older ages are not covered. Imaging volume says nothing about cell loss, metabolism or behaviour in these mice."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13408376",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13408376/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Humanized APOE mouse brain volume increases over age irrespective of sex and APOE genotype: implications for translational validity to the human.",
+      "authors": "Raikes AC, Bhattrai A, Wang T, Wiegand JP, Brinton RD",
+      "journal": "Frontiers in neuroscience",
+      "year": "2026",
+      "doi": "10.3389/fnins.2026.1843319",
+      "pmid": "42524115",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, subsections on cohort characteristics and APOE genotype, and section Discussion, Key findings; Abstract, results and conclusion",
+    "evidence_quote": "Collectively, these findings indicate that this model does not reproduce the atrophy phenotype observed in human brain aging or Alzheimer's disease."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "Cross-sectional ex vivo MRI of 158 male and female humanized APOE mice aged 6 to 25 months found total brain volume higher in older mice and higher, not lower, in APOE4 carriers, with no brain region differing by APOE genotype (published paper).",
+  "claim": "Mice carrying humanized APOE4, compared with mice carrying humanized APOE3, show brain atrophy on magnetic resonance imaging as seen in human ageing and Alzheimer's disease.",
+  "tested_on": {
+    "description": "Male and female knock-in mice carrying humanized APOE, with genotypes APOE3 with APOE3, APOE3 with APOE4, and APOE4 with APOE4, from the MODEL-AD consortium. Mice were killed at 6, 9, 15 and 23 to 25 months of age, with 3 to 10 mice in each combination of age, sex and genotype.",
+    "sample_size": 158,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Cross-sectional imaging study of 158 mouse brains, with no treatment given. Brains were fixed by perfusion, kept in the skull and imaged by ex vivo magnetic resonance imaging with a T2-weighted sequence at 75 micrometre voxels. Images were registered to a study template and deformation based morphometry gave a measure of local volume at each voxel. Total brain volume and voxelwise volume were modelled against age, sex and genotype together, with significance set at a false discovery rate below 0.05 across 1,227,270 voxels. Interactions were left out as the design was underpowered for them. Because storage time before imaging differed between the sexes at younger ages, the authors repeated the models with storage time as a covariate, in the whole group and in the 24 month group alone, and estimated the smallest local difference the analysis could detect at 80 per cent power.",
+    "design": "cross-sectional animal imaging study"
+  },
+  "outcome": {
+    "description": "The published paper reports that total brain volume was greater in older mice across 6 to 25 months, about 2.12 cubic millimetres per month (p < 0.0001). Mice without an APOE4 allele had lower total brain volume than APOE4 carriers, by 9.48 cubic millimetres (95 per cent interval 4.72 to 14.25, p = 0.0001), the opposite direction to atrophy, and this difference was larger in the 24 month group alone. One copy and two copies of APOE4 did not differ, nor did males and females (p = 0.752). No voxel anywhere in the brain differed between APOE3 and APOE4 carriers after correction for multiple testing, in the main model or in the storage-adjusted and 24 month analyses, and the analysis could have detected local differences of about 3.0 per cent. Age effects within the brain were regional, with lower volume in older mice in the parieto-temporal cortex, cerebellar cortex and frontal lobes, and higher volume in subcortical regions. The authors conclude that this model does not reproduce the atrophy of human ageing and Alzheimer's disease and that humanized APOE alone is not enough to produce atrophy detectable by this imaging.",
+    "p_value": 0.0001,
+    "effect": {
+      "measure": "difference in total brain volume, APOE4 non-carriers minus APOE4 carriers, in cubic millimetres",
+      "value": -9.48,
+      "interval_low": -14.25,
+      "interval_high": -4.72,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "opposite_result",
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "apolipoprotein E",
+    "APOE4",
+    "brain atrophy",
+    "magnetic resonance imaging",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "model",
+      "name": "humanized APOE knock-in mouse (MODEL-AD)"
+    },
+    {
+      "type": "method",
+      "name": "ex vivo magnetic resonance imaging with deformation based morphometry"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42524115/"
+  },
+  "id": "DF000000074206",
+  "url": "https://deepfind.com/r/DF000000074206",
+  "content_hash": "sha256:23ec2ba7a19d48e5076d2be2636a7740a7cf6b2a86e29e4528e1e6d18b239847",
+  "field": "Medicine"
+}

@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Mice, not people: this says nothing directly about GABA-B receptors in human Alzheimer's disease. It covers one amyloid model that overexpresses amyloid precursor protein and presenilin-1 from birth, three ages to 12 months, and the CA1 region of the hippocampus, so other models, older animals, other brain regions and other cell types are not covered. The measurements were protein blots of tissue fractions and whole-cell currents at the soma, not electron microscopy of receptors on dendritic membranes, and the authors note that synaptosome fractions are enriched in neuronal protein and may miss changes in microglia or astrocytes, and that amyloid precursor protein may mask the GABA-B1 epitope. Receptor numbers too small to change whole-cell current or blot signal are not ruled out. The slice culture arm ran only 6 weeks, which the authors say may be too short to show synaptic change in this model."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12880907",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12880907/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "GABA_B_ Receptor signaling in CA1 Pyramidal Cells is not Regulated by Aging in the APP/PS1 Mouse Model of Amyloid Pathology.",
+      "doi": "10.1523/ENEURO.0099-23.2025",
+      "pmid": "41651661"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, subsection on GABA-B receptor signalling being largely unaffected by aging, answering the cited electron microscopy reports; also Abstract and section Results, Figure 2",
+    "evidence_quote": "Our physiology, pharmacology, and proteomic data do not support these conclusions."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "Controlled mouse experiment: baclofen-evoked GABA-B current and synaptic GABA-B1 and Kir3.2 protein in CA1 of APP/PS1 mice did not differ from wild-type at 1, 6 or 12 months, against earlier reports of loss with age; evoked GABA-B currents and presynaptic inhibition did differ (published paper).",
+  "claim": "Postsynaptic GABA-B receptor signalling in hippocampal CA1 pyramidal cells, measured as baclofen-evoked current, current density and synaptic GABA-B1 and Kir3.2 protein, is progressively lost with age in APP/PS1 amyloid mice compared with wild-type littermates.",
+  "tested_on": {
+    "description": "Male and female APP/PS1 mice (Mo/HuAPP695swe/PS1-dE9) and wild-type C57BL/6J littermates from heterozygous breeding, studied in acute hippocampal slices at 1, 6 and 12 months of age, and in organotypic slice cultures made from pups 6 to 9 days old and kept 4 to 6 weeks. Group sizes were about 4 to 15 mice and 7 to 28 cells per age and genotype depending on the measure."
+  },
+  "method": {
+    "description": "Controlled animal experiment combining electrophysiology, pharmacology, biochemistry and anatomy, with all data collected blind to genotype and group sizes set in advance by power analysis. Amyloid plaque accumulation was confirmed by staining. Whole-cell patch-clamp recordings from CA1 pyramidal cells measured the outward current evoked by the GABA-B agonist R-baclofen at 10 micromolar, blocked by the antagonist CGP-55,845 at 5 micromolar, with glutamate and GABA-A receptors blocked throughout. Peak current was also normalised to membrane capacitance as a proxy for cell size, and desensitisation was measured. Slow inhibitory postsynaptic currents were evoked by stimulation in two layers, stratum radiatum and stratum lacunosum-moleculare. Protein blots of total homogenate and purified synaptosome fractions measured GABA-B1 and Kir3.2 against GAPDH. Presynaptic function was measured as baclofen inhibition of evoked excitatory and inhibitory currents, and spine density by machine-learning counting on filled cells. All data were analysed by linear mixed-effect models with animal, slice and litter as random effects.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between genotypes in the total postsynaptic GABA-B current evoked by baclofen, or in synaptic GABA-B1 and Kir3.2 protein, at any age. GABA-B1 protein in the synaptic fraction did not differ significantly between APP/PS1 and wild-type mice at 1, 6 or 12 months, and the age-dependent fall in GABA-B1 in total homogenate and the age-dependent rise in Kir3.2 were present in both genotypes. Peak baclofen-evoked current, baclofen current density and current desensitisation in CA1 pyramidal cells also showed no statistically significant difference between genotypes at any age. The paper reports these comparisons in words only, with the statistics shown in figures, so no p-values or effect estimates can be read from the text. Several measures did differ by genotype. GABA-B receptor-mediated slow inhibitory currents were larger in APP/PS1 mice after stratum radiatum stimulation and smaller after stratum lacunosum-moleculare stimulation, so the ratio between the two layers was lower in APP/PS1 mice at every age, and decay times after stratum radiatum stimulation were faster. Baclofen inhibition of excitatory inputs was consistently weaker in APP/PS1 mice at all ages, while inhibition of inhibitory inputs was unchanged. Spontaneous excitatory current amplitude was smaller and spontaneous inhibitory current frequency higher in APP/PS1 mice, while spine density showed no statistically significant difference. The authors conclude that their physiology, pharmacology and proteomic data do not support the earlier reports of age-dependent GABA-B receptor and Kir3 loss, that their data fail to reject their null hypothesis, and that presynaptic rather than postsynaptic GABA-B signalling is the affected side in this model."
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "GABA-B receptor",
+    "Kir3 channel",
+    "APP/PS1",
+    "hippocampus",
+    "CA1 pyramidal cell",
+    "synaptic inhibition",
+    "failed replication",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "GABA-B receptor (GABA-B1 subunit)"
+    },
+    {
+      "type": "protein",
+      "name": "Kir3.2 (GIRK2) channel"
+    },
+    {
+      "type": "drug",
+      "name": "R-baclofen"
+    },
+    {
+      "type": "model",
+      "name": "APP/PS1 mice (Mo/HuAPP695swe/PS1-dE9)"
+    },
+    {
+      "type": "organism",
+      "name": "mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41651661/"
+  },
+  "id": "DF000000071587",
+  "url": "https://deepfind.com/r/DF000000071587",
+  "content_hash": "sha256:54ec44b66e95e4c0a9024bf1e5b95d7d38730bd6d116a03bfee742c8f9d3cc18",
+  "field": "Medicine"
+}

@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "All of these people had a stroke and nearly all had clearly narrowed coronary arteries, so the study does not compare them with people whose coronary arteries were healthy. Only 12 were in the severe group. The authors say that a larger sample could have given a different picture of the role of coronary narrowing, and that with many comparisons some results could be chance. It is an association at one point, after death. It does not cover people without stroke or people with Alzheimer's disease alone."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13741860",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13741860/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Coronary artery disease and cardiac pathology in cerebral small vessel disease and post-stroke dementia: Implications for Alzheimer's disease.",
+      "authors": "Hase Y, Polvikoski T, Jobson D, Premarion K, Tutter E, Kitajima E et al.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "year": "2026",
+      "doi": "10.1002/alz.71979",
+      "pmid": "42992675",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, sections 3.1 and 3.5, and Tables 1 and 4",
+    "evidence_quote": "CorA stenosis was not associated with pathological measures of cerebral SVD per se or neurodegenerative disorders."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-11"
+  },
+  "summary": "In an autopsy study of stroke survivors with and without dementia, how narrow the coronary (heart) arteries were was not statistically significantly associated with small vessel disease or Alzheimer-type changes in the brain; other heart damage was linked to dementia (75 people, published paper).",
+  "claim": "In older stroke survivors, more severe narrowing of the coronary arteries goes with more cerebral small vessel disease and more Alzheimer-type and other neurodegenerative changes in the brain.",
+  "tested_on": {
+    "description": "75 people who had a stroke and later donated their brains and heart tissue, from the Cognitive Function After Stroke (CogFAST) cohort at Newcastle, UK. Mean age was 87.1 years (range 65 to 99) and 48% were men. About 55% had developed dementia after the stroke, mostly vascular dementia, the rest mixed with Alzheimer's disease.",
+    "sample_size": 75,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Clinicopathological autopsy study within a prospective cohort. Narrowing was measured as the percentage of artery area lost, averaged over three main coronary arteries. The 75 people were grouped as mild (23, on average 65% of the area lost), moderate (40, 77%) or severe (12, 91%). Brain measures were tangle stage, plaque scores, alpha-synuclein, amyloid in blood vessels, a small vessel disease score, white matter damage and infarcts. Groups were compared by analysis of variance and other standard tests. Investigators who measured the arteries did not know the cases' identities.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant differences between the mild, moderate and severe groups in brain measures. Mean tangle (Braak) stage was 2.7, 2.9 and 2.9 and mean plaque (CERAD) score was 0.80, 1.2 and 1.4 (both P > 0.05). The small vessel disease score was 13.1, 13.0 and 13.2 (P = 0.969) and total cerebral infarcts were 4.1, 4.2 and 4.7 (P = 0.816). Dementia was present in 52%, 61% and 46% (P = 0.622). Coronary narrowing did go with a higher heart damage score (r = 0.412, P = 0.002) and with carotid artery narrowing (r = 0.275, P = 0.032), and infarcts were most numerous when both were moderately narrowed. Other heart findings were linked to dementia: hearts were lighter in people with dementia (341 g against 445 g, P < 0.001) and myocardial infarcts were more frequent (57.3% against 44.6%, P < 0.001). The authors conclude that coronary narrowing was not associated with these brain measures, and that cardiac pathology may be a factor in dementia after stroke."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "post-stroke dementia",
+    "vascular dementia",
+    "coronary artery disease",
+    "small vessel disease",
+    "autopsy"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Coronary artery stenosis"
+    },
+    {
+      "type": "condition",
+      "name": "Vascular dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Cerebral small vessel disease"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42992675/"
+  },
+  "id": "DF000000075855",
+  "url": "https://deepfind.com/r/DF000000075855",
+  "content_hash": "sha256:33771f54d6691db692be95eb052b01ca97d98792d5f390715c2fe74eedf5c095",
+  "field": "Medicine"
+}

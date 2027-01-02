@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that low statistical power may explain the lack of significant results, and that follow-up was short for many. The cohort had no group without diabetes, so the result cannot be called specific to diabetes. The score came from people of European ancestry and may fit Jewish participants less well. It used only the lead variants of a limited number of loci and not newer or genome-wide scores. The study measured cognitive scores, not new diagnoses of Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9468264",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9468264/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Alzheimer's Disease Polygenic Risk Score Is Not Associated With Cognitive Decline Among Older Adults With Type 2 Diabetes.",
+      "authors": "Manzali SB, Yu E, Ravona-Springer R, Livny A, Golan S, Ouyang Y et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2022",
+      "doi": "10.3389/fnagi.2022.853695",
+      "pmid": "36110429",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results (PRS is the polygenic risk score, LOAD is late-onset Alzheimer's disease); numbers in Table 2",
+    "evidence_quote": "As presented in Table 2, there were no significant associations of the PRS for LOAD (with and without APOE) with baseline overall functioning or longitudinal decline, in global cognition or any of the specific cognitive domains (model 1, N = 1046)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In an Israeli cohort of adults aged 65 or older with type 2 diabetes, a polygenic risk score for late-onset Alzheimer's disease was not statistically significantly associated with cognitive level or with cognitive decline over time (1,046 people, published paper).",
+  "claim": "Among cognitively normal adults aged 65 or older with type 2 diabetes, a higher polygenic risk score for late-onset Alzheimer's disease is associated with faster cognitive decline.",
+  "tested_on": {
+    "description": "1,046 Jewish adults aged 65 or older in Israel (Israel Diabetes and Cognitive Decline study) with type 2 diabetes and normal cognition at the start. Mean age was 72.5 years and 60.3% were men. Of these, 805 had at least one follow-up test. Brain MRI was done in 202 and an amyloid PET scan in 44.",
+    "sample_size": 1046,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study with tests about every 18 months, median follow-up 36 months. The score added up risk variants found in two large gene studies of Alzheimer's disease in people of European ancestry. It was calculated with and without APOE, the strongest risk gene. Outcomes were global cognition, episodic memory, attention and working memory, executive functions, and language. Models adjusted for age, sex, education and ancestry, then also for diabetes and heart-related measures. The significance threshold was 0.01 for cognition and 0.0083 for brain scans, to allow for multiple tests.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association of the score with decline in global cognition, either without APOE (estimate 0.0002 per month, standard error 0.0003, p = 0.442) or with APOE (-0.0001, standard error 0.0003, p = 0.802). A negative estimate would mean faster decline with a higher score. The association with overall level of global cognition was not significant either (p = 0.700 and p = 0.985). The same held for the four single areas of cognition, and after adjustment for diabetes and heart-related measures in 841 people. In the scan subsamples, the score was not significantly associated with grey matter, hippocampus, white matter damage or amyloid after correction for multiple tests. Before correction, a higher score without APOE went with a larger amygdala (p = 0.036) and frontal lobe (p = 0.05), against what the authors expected. The authors conclude that the combined effect of these risk genes is not associated with faster cognitive decline in older adults with type 2 diabetes, and that other pathways may be involved."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "polygenic risk score",
+    "type 2 diabetes",
+    "cognitive decline",
+    "APOE",
+    "genetics"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "Polygenic risk score for late-onset Alzheimer's disease (26 loci, with and without APOE)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36110429/"
+  },
+  "id": "DF000000108350",
+  "url": "https://deepfind.com/r/DF000000108350",
+  "content_hash": "sha256:d107b474d49e3eaed962be5df7581e5b0d60979c3da931f696a86211fd42a4d7",
+  "field": "Medicine"
+}

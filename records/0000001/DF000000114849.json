@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000114849",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 and 2 test of SNUBH-NM-333(18F) brain scans (PET) as a marker of amyloid plaques in Alzheimer's disease, with 30 people enrolled, was ended because the tracer's effect \"was judged to be insufficient\" (registry entry).",
+  "claim": "PET scans with the tracer SNUBH-NM-333(18F) show amyloid plaques well enough to be used in people with Alzheimer's disease.",
+  "tested_on": {
+    "description": "The registry lists 10 young healthy people, 10 older people with normal cognition and 10 people with Alzheimer's disease, aged 20 to 80, and gives 30 enrolled.",
+    "sample_size": 30,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1 and 2, single group, open label. The tracer was to be injected and PET/CT scans taken: whole-body scans in five of the young people, brain scans in the other five to find the best time to scan, then brain scans in the older two groups to compare how much tracer the brain kept. This tests an imaging agent, not a treatment.",
+    "design": "single-group trial"
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"SNUH-NM-333 ligand effect was judged to be insufficient.\" No results are posted, and the entry does not say how the effect was judged. DeepFind reads it as the tracer not working well enough to image amyloid, which is what the trial set out to test. (The stop reason spells the name SNUH; the rest of the entry, SNUBH.) The number enrolled equals the number planned. A PubMed search for the tracer's name on 27 December 2026 found no paper; it may have been published under another name."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is about one imaging tracer on PET, in 30 people, 10 of them with Alzheimer's disease by the registry's plan. It says nothing about other amyloid tracers or about any treatment. The registry gives no scan results, only this reason."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer Disease",
+    "SNUBH-NM-333(18F)",
+    "PET",
+    "beta-amyloid imaging"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "SNUBH-NM-333(18F)",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02149017"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT02149017",
+    "url": "https://clinicaltrials.gov/study/NCT02149017",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-27",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry by an AI model (Claude Opus 5.6) for DeepFind on 27 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and numbers are the registry's. The stop-reason category is the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "SNUH-NM-333 ligand effect was judged to be insufficient.",
+      "briefTitle": "Phase 1 and Phase 2 Clinical Trials of SNUBH-NM-333(18F)",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "statusVerifiedDate": "2014-05"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012-12"
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-unlabelled-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT02149017",
+    "evidence_quote": "SNUH-NM-333 ligand effect was judged to be insufficient."
+  },
+  "url": "https://deepfind.com/r/DF000000114849",
+  "content_hash": "sha256:d4698c7cc584f007ab5b2ed0dd9c8fd666bf8a29e15b071011475ce44abcf08f",
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes"
+}

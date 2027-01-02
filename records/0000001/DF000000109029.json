@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only missense variants in genes already linked to Alzheimer's disease were used, counted per gene. Variants outside protein-coding regions, other types of variant and larger networks were not tested. The authors call this coding of the genetic data possibly too simple. Results depended strongly on how the data were split, above all in the smallest task, where the result was close to significance. The trained models could not be inspected. Clinical diagnoses in TGenII may include errors."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9587223",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9587223/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "On the limits of graph neural networks for the early diagnosis of Alzheimer's disease.",
+      "authors": "Hernández-Lorenzo L, Hoffmann M, Scheibling E, List M, Matías-Guiu JA, Ayala JL",
+      "journal": "Scientific reports",
+      "year": "2022",
+      "doi": "10.1038/s41598-022-21491-y",
+      "pmid": "36271229",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Comparing results using different input networks, Benchmarking, and Using another dataset as input",
+    "evidence_quote": "The overall results showed that GNNs could not outperform a baseline predictor only using the APOE gene, suggesting that missense variants are not sufficient to explain disease risk beyond the APOE status."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-10"
+  },
+  "summary": "Machine learning study with genetic data from two Alzheimer's cohorts: graph neural networks using missense variants in Alzheimer's-related genes did not predict amyloid status or diagnosis significantly better than a simple model using only the APOE gene (published paper).",
+  "claim": "Graph neural networks that combine missense variants in Alzheimer's-related genes with a protein interaction network predict amyloid PET status or Alzheimer's diagnosis better than logistic regression on the APOE gene alone.",
+  "tested_on": {
+    "description": "Genetic data from two cohorts. The Alzheimer's Disease Neuroimaging Initiative (ADNI, 808 people) was used to predict amyloid PET status (726 people), and, in a subset, dementia with a positive scan against normal cognition with a negative scan. The TGenII cohort (1599 people) was used to predict a diagnosis of late-onset Alzheimer's disease."
+  },
+  "method": {
+    "description": "Computer modelling study. For each person, the number of missense variants (changes that alter a protein) in genes linked to Alzheimer's disease was placed on a protein interaction network. Five network sources were compared. Graph neural networks were trained and tested in ten splits of the data. They were compared with logistic regression on APOE alone, with logistic regression, support vector machines and random forest on the same variants, and with randomised networks. Accuracy was judged by the AUC (0.5 is chance, 1 is perfect).",
+    "design": "computational prediction study"
+  },
+  "outcome": {
+    "description": "The published paper reports that graph neural networks had slightly higher mean AUC values than the APOE-only model, but not significantly so in any task. With the network that the authors selected as best, the AUC for amyloid status was 0.6801 against 0.6406 (p = 0.1007). For dementia with a positive scan against normal cognition with a negative scan it was 0.7521 against 0.6901 (p = 0.0517). In TGenII it was 0.6733 against 0.6591 for diagnosis, also not significant. When APOE was removed from the data, every model became significantly worse, and in the dementia task the graph network then reached an AUC of 0.5554. Some results favoured the method: in ADNI it was significantly better than most of the other machine learning models on the same variants. Real protein networks also did better than randomised ones in most test splits. The authors conclude that missense variants are not sufficient to explain disease risk beyond APOE, that the graph networks could not deliver clinically relevant results for early diagnosis, and that the approach still shows potential."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "graph neural networks",
+    "machine learning",
+    "genetic prediction",
+    "APOE",
+    "missense variants",
+    "early diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "graph neural network"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "dataset",
+      "name": "ADNI"
+    },
+    {
+      "type": "dataset",
+      "name": "TGenII"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36271229/"
+  },
+  "id": "DF000000109029",
+  "url": "https://deepfind.com/r/DF000000109029",
+  "content_hash": "sha256:54aa30b34fa8770ada57a914cb921a0a196fe6750e03e26c4b7c71ac1feab92b",
+  "field": "Medicine"
+}

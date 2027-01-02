@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a binding experiment on fibrils taken from mouse brain, not a test in people or in living animals, so it shows nothing about whether lecanemab clears any fibril type or changes symptoms. One mouse supplied each fibril preparation, and the tg-SwDI folds are themselves unlikely to occur in people because they depend on the Dutch and Iowa mutations, so the relevance to human cerebral amyloid angiopathy rests on the structural match of the N-terminus rather than on human tissue tested here. Binding was weak, not shown to be absent, and the method measures relative labelling of mature fibrils, not binding to soluble protofibrils, which is what lecanemab was designed against. Antibody concentration, incubation and labelling conditions were fixed at one setting, and vascular amyloid, plaque cores and other fibril polymorphs beyond the six models were not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12152531",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12152531/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Lecanemab Binds to Transgenic Mouse Model-Derived Amyloid-β Fibril Structures Resembling Alzheimer's Disease Type I, Type II and Arctic Folds.",
+      "doi": "10.1111/nan.70022",
+      "pmid": "40495448"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Results; full text, section 3 Results and Discussion, Figures 1F and 2B",
+    "evidence_quote": "In contrast, only weak lecanemab binding was observed for murine amyloid-β fibrils with a fixed and ordered N-terminus."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "Immunogold electron microscopy on mouse-brain-derived amyloid fibrils: lecanemab bound fibril folds with a flexible N-terminus but bound those with a fixed, ordered N-terminus only weakly, significantly less than all other folds tested (published paper).",
+  "claim": "The antibody lecanemab binds amyloid-beta fibrils whose N-terminus is fixed and ordered, the DI1, DI2 and DI3 folds extracted from tg-SwDI mouse brain that are structurally similar at the N-terminus to human meningeal amyloid-beta 40 fibrils from cerebral amyloid angiopathy, as strongly as it binds folds with a flexible N-terminus.",
+  "tested_on": {
+    "description": "Amyloid-beta fibrils extracted from the brains of six transgenic mouse models of Alzheimer's disease whose fibril structures had already been solved by cryogenic electron microscopy, one mouse per model. The models were tg-APP ArcSwe at 18 months (type I fold), tg-APP Swe at 22 months and APP23 at 21 months (type II), and APP/PS1 at 33 months and ARTE10 at 24 months (murine type III, with type II also in ARTE10). The sixth was tg-SwDI at 29 months, carrying the DI1, DI2 and DI3 folds, a model of both Alzheimer's disease and cerebral amyloid angiopathy.",
+    "sample_size": 6,
+    "sample_unit": "mice, one for each mouse model"
+  },
+  "method": {
+    "description": "Laboratory binding experiment on brain-derived fibrils. Fibrils were extracted from unfixed brain tissue by sarkosyl solubilisation and repeated ultracentrifugation, then labelled on electron microscopy grids with lecanemab as the primary antibody at 2 micrograms per millilitre, followed by a gold-conjugated anti-human secondary antibody carrying 10 nm particles, and negative staining with uranyl acetate. At least about 100 high-magnification micrographs were collected for each sample, 160 of them for tg-SwDI. Fibril and gold particle positions were annotated by hand, and a particle counted as bound when its centre lay within about 44 nm of the fibril axis, a threshold set by the fibril diameter, the gold radius and the length of the antibody pair. Relative binding was scored as bound gold particles per unit fibril length. Scores were compared across samples by an omnibus test, one-way analysis of variance or Kruskal-Wallis as the distribution required, with Tukey or Bonferroni-corrected Mann-Whitney comparisons against tg-SwDI as the reference.",
+    "design": "laboratory binding experiment on brain-derived fibrils"
+  },
+  "outcome": {
+    "description": "The published paper reports that lecanemab labelled the fibrils of five of the six models clearly, those bearing the type I, type II and murine type III folds, all of which have a flexible, unstructured N-terminus. For fibrils from tg-SwDI mice, whose DI1, DI2 and DI3 folds all have well-ordered, fixed N-termini, only a few gold particles were seen, which the authors call weak or negligible binding. In the quantified comparison of bound gold particles per fibril length, binding to tg-SwDI fibrils was significantly weaker (p < 0.001) than to every other sample. The authors read this as showing that the N-terminus, where lecanemab's epitope lies between residues 1 and 16, must be flexible and unstructured to serve as an efficient binding site, and they note that labelling with another N-terminal antibody followed a similar pattern. They conclude that lecanemab is expected to be active against the common familial and sporadic Alzheimer's folds, including the Arctic mutation. They add that the N-termini of the DI1 fold and of human meningeal amyloid-beta 40 fibrils from brain affected by cerebral amyloid angiopathy are highly similar, so lecanemab may have less binding affinity in that condition. They offer this as an explanation for the low rate of amyloid-related imaging abnormalities with oedema reported with lecanemab in earlier work."
+  },
+  "failure_type": "opposite_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "lecanemab",
+    "amyloid-beta fibrils",
+    "cerebral amyloid angiopathy",
+    "immunogold electron microscopy",
+    "fibril polymorphs",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "lecanemab"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid-beta fibril (DI1, DI2, DI3 folds)"
+    },
+    {
+      "type": "method",
+      "name": "immunogold electron microscopy"
+    },
+    {
+      "type": "model",
+      "name": "tg-SwDI mice"
+    },
+    {
+      "type": "organism",
+      "name": "mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    },
+    {
+      "type": "condition",
+      "name": "Cerebral Amyloid Angiopathy"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40495448/"
+  },
+  "id": "DF000000068289",
+  "url": "https://deepfind.com/r/DF000000068289",
+  "content_hash": "sha256:691a721bac4161817ba9c5627b4344bf253cfea84cb295ac3f59795806388917",
+  "field": "Medicine"
+}

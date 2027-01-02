@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In an exploratory pilot trial, 5:2 intermittent fasting was tested against a healthy living diet on blood markers of brain insulin resistance over 8 weeks in cognitively healthy, overweight adults; no statistically significant difference (40 people analysed, registry entry and published paper).",
+  "claim": "5:2 intermittent fasting (two days a week at 480 kcal) for 8 weeks lowers markers of insulin resistance in nerve cells (pS312-IRS-1 and pY-IRS-1 in neuron-derived vesicles from blood) more, compared with a healthy living diet, in overweight, cognitively healthy adults with insulin resistance.",
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "pilot trial",
+    "intermittent fasting",
+    "calorie restriction",
+    "healthy living diet",
+    "insulin resistance",
+    "prevention"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "5:2 intermittent fasting"
+    },
+    {
+      "type": "other",
+      "name": "healthy living diet"
+    }
+  ],
+  "id": "DF000000111842",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The registry entry calls this an exploratory pilot, and the paper says that it could detect only moderate to large differences between the diets, so it cannot rule out a smaller one. Both groups changed their diet and there was no group without a diet, so it does not show that either diet has no effect. The primary outcome is a blood marker of insulin signalling, not cognition or dementia. It does not cover more than 8 weeks, or people with diabetes or cognitive impairment."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Intermittent Calorie Restriction, Insulin Resistance, and Biomarkers of Brain Function",
+      "officialTitle": "Intermittent Calorie Restriction, Insulin Resistance, and Biomarkers of Brain Function",
+      "enrollmentInfo": {
+        "count": 129,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-04-02",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02460783",
+    "record_id": "NCT02460783",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 38901423",
+    "evidence_quote": "Mean Change in Neuron-Derived Extracellular Vesicle (NDEV) Phosphorylated Serine312-insulin Receptor Substrate-1 (pS312-IRS-1)"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-12-23"
+  },
+  "tested_on": {
+    "description": "Adults aged 55 to 70 with overweight or obesity (body-mass index 27 or more) and insulin resistance, without diabetes and without cognitive impairment. They did not have Alzheimer's disease; the registry entry says that insulin resistance in midlife raises its risk."
+  },
+  "method": {
+    "description": "Randomised, open label, parallel groups: 5:2 intermittent fasting (two consecutive days a week on two shakes, 480 kcal a day in all, and the healthy living diet on the other five days; 22 people randomised) or the healthy living diet with counselling on all seven days (24 people randomised), for 8 weeks. The results cover the 20 people in each group who completed the 8 weeks.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. Posted results, primary outcomes, least-squares mean change (a decrease means less insulin resistance). pS312-IRS-1 (pg/mL): from the start to week 4, fasting 79.01 and healthy living diet 443.72; from week 4 to week 8, -337.70 and -608.92. pY-IRS-1 (arbitrary units): from the start to week 4, 5.05 and 33.88; from week 4 to week 8, -24.72 and -54.23 (n=20 and n=20). The entry posts no test. The published paper reports no statistically significant difference between the diets over time (p values 0.41 and 0.57); both markers fell over time in the two groups taken together. Fasting led to more weight loss (-4.06 kg against -2.33 kg). Some cognitive results favoured fasting (long-delay cued recall, p value 0.048, and two tests of executive function, p values 0.02 and 0.004), but the overall executive function score did not differ significantly (p value 0.10); none was adjusted for multiple testing. Amyloid and tau in spinal fluid did not change with either diet. Neurofilament light in spinal fluid, a general marker of nerve fibre damage, rose over time in the two groups taken together (p value 0.045), by 134.31 pg/mL with fasting and 30.23 with the healthy living diet, without a significant difference between the diets (p value 0.24); the authors ask later fasting trials to watch it. Constipation was reported by 3 of 20 people with fasting and 0 of 20 with the healthy living diet, loose stools by 2 of 20 and 0 of 20; nobody had a serious adverse event."
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02460783",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38901423/"
+  },
+  "url": "https://deepfind.com/r/DF000000111842",
+  "content_hash": "sha256:31c0b3a2911cc2ba7409de3d7d0978e742e6abce6815a1612e3a76012640095a"
+}

@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In a randomised trial, monthly dementia palliative care calls were tested against usual care on patients' neuropsychiatric symptoms (NPI-Q) over 24 months in moderate to severe dementia; no statistically significant difference (201 patients with caregivers, registry entry and published paper).",
+  "claim": "Monthly calls from a trained nurse or social worker to caregivers, with dementia and palliative care protocols (IN-PEACE), reduce patients' neuropsychiatric symptoms (NPI-Q severity over 24 months), compared with usual care, in people with moderate to severe dementia living at home.",
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "dementia",
+    "palliative care",
+    "care management",
+    "neuropsychiatric symptoms",
+    "caregivers",
+    "non-drug"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "IN-PEACE dementia care coordination"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia",
+      "id": "MeSH:D003704"
+    }
+  ],
+  "id": "DF000000113394",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The entry says that low symptom levels in both groups may have made an effect hard to show. Two health systems in one part of Indiana took part. The programme worked through caregivers by telephone, so the result does not cover care given in person, care homes, or people with mild dementia. It is not a result on use of emergency care, where the programme did better."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Indiana Palliative Excellence in Alzheimer's Care Efforts",
+      "officialTitle": "Indiana Palliative Excellence in Alzheimer's Care Efforts- Randomized Control Trial",
+      "enrollmentInfo": {
+        "count": 402,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-08-27",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03773757",
+    "record_id": "NCT03773757",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 39878993",
+    "evidence_quote": "Neuropsychiatric Inventory Questionnaire (NPI-Q) for Patient Symptom and Severity"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-01-07"
+  },
+  "tested_on": {
+    "description": "201 people aged 65 or older with moderate to severe dementia of any cause, living at home in central Indiana, United States, each with an English-speaking caregiver. Mean age 83.6; 67.7% were women and 43.3% African American. They were not chosen for Alzheimer's disease as such."
+  },
+  "method": {
+    "description": "Randomised, parallel groups, 24 months; the people who measured the outcomes were blinded. Programme: monthly telephone contact between the caregiver and a dementia care coordinator (nurse or social worker), who used set protocols for symptoms, caregiver distress, pain, hospital stays, advance care planning and hospice. Usual care: the patient's own clinicians, plus written information on dementia resources for the caregiver.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean severity score on the Neuropsychiatric Inventory Questionnaire (NPI-Q; 0 to 36; higher is worse): care calls 9.149 (n=99), usual care 9.39 (n=102); p=0.8719 for a different course over time. The entry calls these means over all visits; the published paper gives them as the scores at 24 months, from 9.92 and 9.41 at the start, with a difference of -0.24 (95% confidence interval -2.33 to 1.84). Overall comfort and symptoms (SM-EOLD), caregiver depression and caregiver distress did not differ significantly either. One secondary result favoured the calls: fewer emergency visits and hospital stays, in the paper 1.06 against 2.37 per patient (relative risk 0.45, 95% confidence interval 0.31 to 0.65). 83 of the 201 patients died during the study, about two in five in each group by the entry's table; at least one hospital stay was recorded as a serious event for 50 of 99 and 61 of 102. Wandering off (elopement) was recorded for more people with the calls, 26 of 99 against 15 of 102; the entry posts no test for this.",
+    "p_value": 0.8719
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03773757",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39878993/"
+  },
+  "url": "https://deepfind.com/r/DF000000113394",
+  "content_hash": "sha256:fc786d9e07d13c3ab05e716c4e1e111efaed8f334ecc847b8994638b65786472"
+}

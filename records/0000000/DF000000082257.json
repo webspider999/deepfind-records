@@ -1,0 +1,86 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers 24 weeks of one daily dose on top of Alzheimer's medication. It does not cover people who take no such medication, earlier stages, or longer use. The authors say they could not determine whether the null result came from the disease stage or from the lack of an added effect on top of approved medication. They also note that raters had no continuing training on the cognitive tests. The trial was planned to detect a difference of 1.9 points at 24 weeks, so a smaller one could have been missed. 76 people (14.4%) left early."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3978853",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3978853/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "The S-Connect study: results from a randomized, controlled trial of Souvenaid in mild-to-moderate Alzheimer's disease.",
+      "doi": "10.1186/alzrt224",
+      "pmid": "24280255"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Primary outcome measure and Table 2",
+    "evidence_quote": "Cognitive performance as assessed by ADAS-cog showed decline over time in both control and active study groups, with no significant difference between study groups (difference =0.37 points, Standard Error, SE = 0.57, p = 0.513)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "Randomised double-masked trial: the medical food Souvenaid once a day for 24 weeks, added to Alzheimer's medication, gave no statistically significant difference from a control drink in cognitive decline on ADAS-cog in mild-to-moderate Alzheimer's disease (527 people, published paper).",
+  "claim": "Souvenaid, 125 ml once daily for 24 weeks, added to stable cholinesterase inhibitor and/or memantine treatment, slows cognitive decline measured by the 11-item ADAS-cog compared with an iso-caloric control drink in people with mild-to-moderate Alzheimer's disease (S-Connect trial).",
+  "tested_on": {
+    "description": "527 people with probable Alzheimer's disease (NINCDS-ADRDA criteria) at 48 clinical centres in the United States, aged 50 or older (mean age 76.7 years, 52% women, 94% White), Mini-Mental State Examination 14 to 24 (mean 19.5), all on Alzheimer's medication at a stable dose for at least 4 months.",
+    "sample_size": 527,
+    "sample_unit": "people randomised (265 Souvenaid, 262 control)"
+  },
+  "method": {
+    "description": "Double-masked randomised controlled trial, 26 March 2009 to 3 March 2011. 265 people were assigned to Souvenaid (125 ml, 125 kcal, containing the nutrient mix Fortasyn Connect) and 262 to an iso-caloric drink without that mix, once a day for 24 weeks. The primary outcome was the 11-item ADAS-cog (0 to 70, higher is worse) at baseline, 12 and 24 weeks, analysed in all randomised people with mixed models for repeated measures. The sponsor Nutricia supplied the products and the funding.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports that ADAS-cog scores worsened in both groups with no statistically significant difference between them (difference 0.37 points, standard error 0.57, p = 0.513). The mean change at week 24 was 1.88 points (SD 6.44) with Souvenaid and 1.52 (SD 5.63) with control. The secondary outcomes did not differ significantly either: a cognitive test battery (p = 0.323), activities of daily living on the ADCS-ADL (change -3.74 and -3.66, higher is better, p = 0.767) and the Clinical Dementia Rating Sum of Boxes (change 0.77 and 0.69, higher is worse, p = 0.500). Blood levels of the nutrients changed as expected (P <0.001) and mean compliance was 94.1% and 94.5%. At least one adverse event was reported in 150 people with Souvenaid and 165 with control (p = 0.130), and serious adverse events in 27 and 34. The authors conclude that add-on Souvenaid during 24 weeks did not slow cognitive decline in people treated for mild-to-moderate Alzheimer's disease and was well tolerated.",
+    "p_value": 0.513,
+    "effect": {
+      "measure": "difference in ADAS-cog change over 24 weeks, points, Souvenaid minus control (higher is worse), standard error 0.57",
+      "value": 0.37
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Souvenaid",
+    "medical food",
+    "nutrition",
+    "add-on treatment"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Souvenaid (Fortasyn Connect)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/24280255/",
+    "registration": "https://trialsearch.who.int/Trial2.aspx?TrialID=NTR1683"
+  },
+  "id": "DF000000082257",
+  "url": "https://deepfind.com/r/DF000000082257",
+  "content_hash": "sha256:8b55594b5a840241953663455a4f841807839107190af46aca5b4117d5c876df",
+  "field": "Medicine"
+}

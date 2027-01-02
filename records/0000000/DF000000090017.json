@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One visit, one direct test, mostly mild dementia, diagnoses made clinically and not confirmed after death. The paper gives no p-value for the direct test between the two patient groups alone and no measure of diagnostic accuracy. The authors say that the sample size may have hidden small differences, and that more people with frontotemporal dementia had moderate dementia (8 against 1). The Alzheimer's group had the lower mean MMSE score (19.13 against 21.90). The result does not cover other direct tests, and does not mean that the two dementias affect daily life equally."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5619551",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5619551/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Functional profile of patients with behavioral variant frontotemporal dementia (bvFTD) compared to patients with Alzheimer's disease and normal controls.",
+      "authors": "Lima-Silva TB, Bahia VS, Carvalho VA, Guimarães HC, Caramelli P, Balthazar M et al.",
+      "journal": "Dementia & neuropsychologia",
+      "year": "2013",
+      "doi": "10.1590/S1980-57642013DN70100015",
+      "pmid": "29213825",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, first paragraph; numbers in Results, table 4",
+    "evidence_quote": "However, the DAFS-BR, as a direct measure of ADLs, did not assist in identifying differences in the functional performance profile of bvFTD and AD patients."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "Diagnostic group comparison: a performance test of daily living skills (DAFS-BR) did not separate 31 people with behavioural variant frontotemporal dementia from 31 with Alzheimer's disease of similar severity, though caregiver questionnaires did (published paper).",
+  "claim": "Directly observed performance of daily living tasks, scored with the Brazilian version of the Direct Assessment of Functional Status (DAFS-BR), differs between people with behavioural variant frontotemporal dementia and people with Alzheimer's disease of similar dementia severity.",
+  "tested_on": {
+    "description": "31 people with behavioural variant frontotemporal dementia and 31 people with Alzheimer's disease, already diagnosed at centres in Brazil and mostly with mild dementia, and 34 healthy adults. The groups were matched for age and education. Mean ages were 65.61, 68.71 and 65.41 years.",
+    "sample_size": 62,
+    "sample_unit": "people with dementia"
+  },
+  "method": {
+    "description": "Comparison of groups at one visit. Participants carried out simulated tasks in the DAFS-BR: time orientation, communication, handling money, shopping, grooming and eating. The score runs from 0 to 106 and higher is better. Caregivers of the patients filled in two questionnaires, the Disability Assessment for Dementia (DAD, higher is better) and the Pfeffer Functional Activities Questionnaire (PFAQ, higher is worse). Groups were compared with Kruskal-Wallis tests with multiple comparisons and Mann-Whitney tests.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports a mean DAFS-BR total of 70.29 in frontotemporal dementia, 66.74 in Alzheimer's disease and 93.94 in healthy adults. Both patient groups scored significantly lower than healthy adults (overall p<0.001), but the text says that no differences were noted between the two patient groups. The abstract, unlike the table of results, names worse feeding ability on the DAFS-BR in frontotemporal dementia. The caregiver questionnaires did separate the two dementias. The DAD total was 46.53 in frontotemporal dementia and 62.42 in Alzheimer's disease (p<0.001). The PFAQ was 21.23 and 10.13 (p<0.001). The effective performance part of the DAD did not differ significantly (p=0.122). The authors conclude that direct assessment was unable to clearly differentiate between the two dementias, and that people with frontotemporal dementia show greater functional impairment."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "frontotemporal dementia",
+    "differential diagnosis",
+    "activities of daily living"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Direct Assessment of Functional Status (DAFS-BR)"
+    },
+    {
+      "type": "condition",
+      "name": "Frontotemporal Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29213825/"
+  },
+  "id": "DF000000090017",
+  "url": "https://deepfind.com/r/DF000000090017",
+  "content_hash": "sha256:757c7926305e74b999698e9c5ddc200a0403e4dea9c8172b2bae4e5004ba7655",
+  "field": "Medicine"
+}

@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One time point, people of nearly the same age, all cognitively normal. Only 10 participants had no sense of smell. The authors note that tau was not measured, although other studies suggest it may be more closely linked to smell. The result does not cover older people, people with mild cognitive impairment or dementia, change in smell over time, or prediction of later cognitive decline, for which the authors say the test may still be useful."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7311798",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7311798/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Olfactory testing does not predict β-amyloid, MRI measures of neurodegeneration or vascular pathology in the British 1946 birth cohort.",
+      "authors": "Buchanan SM, Parker TD, Lane CA, Keshavan A, Keuss SE, Lu K et al.",
+      "journal": "Journal of neurology",
+      "year": "2020",
+      "doi": "10.1007/s00415-020-10004-4",
+      "pmid": "32583050",
+      "article_types": [
+        "Journal Article",
+        "Observational Study"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results; Fig. 1 and Table 4",
+    "evidence_quote": "There was no significant relationship between continuous UPSIT score and binary amyloid status, adjusting for age and sex (OR 1.04, 95% CI 0.98–1.10, p = 0.24)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-11"
+  },
+  "summary": "Cross-sectional study: a smell identification test (UPSIT) was not significantly associated with amyloid on PET scans, MRI markers of brain shrinkage or vascular damage, or cognitive scores in cognitively normal adults aged about 70 in Britain (389 people, published paper).",
+  "claim": "In cognitively normal adults aged about 70, scores on the University of Pennsylvania Smell Identification Test predict brain amyloid status on PET and other imaging and cognitive markers of preclinical Alzheimer's disease.",
+  "tested_on": {
+    "description": "389 largely healthy, cognitively normal members of the British 1946 birth cohort (Insight 46 study), mean age 70.6 years, 50.8% female. People with mild cognitive impairment, neurodegenerative conditions or conditions likely to affect smell were excluded.",
+    "sample_size": 389,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional observational study. Participants took the British version of the 40-item smell test, on which a higher score is better, and had a florbetapir amyloid-PET scan, a 3 T MRI scan and cognitive tests. Regression models tested the smell score, and groups with reduced or no sense of smell, against amyloid status, hippocampal volume, entorhinal cortex thickness, Alzheimer's signature cortical thickness, white matter hyperintensity volume and a cognitive composite, adjusted for age and sex and, where appropriate, head size.",
+    "design": "cross-sectional diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant relationship between smell score and amyloid status (odds ratio 1.04, 95% CI 0.98 to 1.10, p = 0.24). Adding the smell score to age and sex did not significantly improve prediction of amyloid status (area under the curve 0.545 with it and 0.517 without it, p = 0.466). The smell score was not significantly associated with hippocampal volume (p = 0.805), entorhinal cortex thickness (p = 0.671), Alzheimer's signature cortical thickness (p = 0.156), white matter hyperintensity volume (p = 0.609) or the cognitive composite (p = 0.657). Comparing groups with reduced smell (64.5% of participants) or no smell (2.6%) gave no significant results either. The authors conclude that the test is unlikely to be a reliable predictor of preclinical Alzheimer's disease in its very earliest stages.",
+    "p_value": 0.24,
+    "effect": {
+      "measure": "odds ratio for being amyloid positive by smell test score (continuous, higher score is better smell), adjusted for age and sex",
+      "value": 1.04,
+      "interval_low": 0.98,
+      "interval_high": 1.1,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "preclinical Alzheimer's disease",
+    "smell test",
+    "amyloid PET",
+    "MRI",
+    "screening"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "University of Pennsylvania Smell Identification Test"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32583050/"
+  },
+  "id": "DF000000097874",
+  "url": "https://deepfind.com/r/DF000000097874",
+  "content_hash": "sha256:c0a69fecb227113c90c20dcef997dd027739d2aacbbf01e99bf528e73deaf164",
+  "field": "Medicine"
+}

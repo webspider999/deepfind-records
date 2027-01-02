@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is one mouse line with a tau mutation and no amyloid, and does not show what happens in people. The authors point to earlier work in which the same deletion did promote tau aggregation in 3xTg-AD mice, which also have amyloid. They say that PS19 mice lack the part of the human tau gene to which the microRNA binds, so direct control of human tau was not tested. They also name statistical power and compensation during development as open issues. The deletion was present from birth. Raising miR-132 as a treatment was not tested in this experiment; the authors cite earlier work in which brain delivery of miR-132 reduced tau pathologies in 3xTg-AD and PS19 mice."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7553085",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7553085/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Advances and Challenges in Understanding MicroRNA Function in Tauopathies: A Case Study of miR-132/212.",
+      "authors": "Boscher E, Hernandez-Rapp J, Petry S, Keraudren R, Rainone S, Loiselle A et al.",
+      "journal": "Frontiers in neurology",
+      "year": "2020",
+      "doi": "10.3389/fneur.2020.578720",
+      "pmid": "33117266",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section A Mouse Model to Study miRNA Deficiency in Pure Tauopathies, and Figure 1",
+    "evidence_quote": "No significant differences in survival, motor deficits or body weight were observed in PS19 mice lacking miR-132/212. Age-specific effects were seen on tau expression and phosphorylation but not aggregation."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "In PS19 mice, which carry a mutant human tau gene, deleting the miR-132/212 microRNA cluster gave no statistically significant difference in survival, motor deficits or tau aggregation compared with PS19 mice that kept it (published paper).",
+  "claim": "Deleting the miR-132/212 microRNA cluster shortens survival, worsens motor deficits and increases tau aggregation in PS19 tauopathy mice.",
+  "tested_on": {
+    "description": "Male and female PS19 mice, which overexpress human tau with the P301S mutation and develop motor deficits, tau deposits and loss of neurons, studied at ages from 3 to 12 months. MicroRNAs are small molecules that turn down the output of genes. miR-132/212 is reduced in the brains of people with Alzheimer's disease and other tau diseases."
+  },
+  "method": {
+    "description": "Controlled animal experiment. PS19 mice were bred with mice lacking miR-132/212 and compared with PS19 mice that had it. Survival, clasping scores (a sign of motor deficits) and body weight were followed, with 6 to 16 mice per group. Tau amount and tau phosphorylation at Ser422 and the PHF1 epitope (Ser396/Ser404) in the cortex were measured by Western blot at different ages in 12 to 16 mice per group, and insoluble (sarkosyl-insoluble) tau in 9 to 16 mice per group, along with proteins thought to be controlled by miR-132/212.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant differences in survival or motor deficits between PS19 mice with and without miR-132/212. Differences in insoluble tau were not statistically significant either. There was a trend to more, owing to about 20% of the mice without the cluster having more aggregates. Total tau was slightly but significantly higher without the cluster at 3 months, with only a trend at 12 months. Tau phosphorylation at two sites was lower, not higher, in aged mice without the cluster. Markers of neurons, synapses and glia showed no or minimal effects. Of the proteins thought to be held down by miR-132/212, GSK-3beta, Mapk1 and Foxo3a did not differ significantly, and Mapk3, p300, Calpain 2 and Foxo1a were reduced at some ages, which the authors call unexpected. The authors conclude that the deletion had no major effects on the disease features tested, with divergent effects on tau biology."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "tauopathy",
+    "tau",
+    "microRNA",
+    "PS19 mice",
+    "animal study"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "miR-132/212 cluster"
+    },
+    {
+      "type": "model",
+      "name": "PS19 (P301S tau) mice"
+    },
+    {
+      "type": "condition",
+      "name": "Tauopathies"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33117266/"
+  },
+  "id": "DF000000098941",
+  "url": "https://deepfind.com/r/DF000000098941",
+  "content_hash": "sha256:00b84c02b97c9d75a835b4a3db3ec68d5d6858f9edb54475907efeceeea58cb9",
+  "field": "Medicine"
+}

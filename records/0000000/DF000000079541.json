@@ -1,0 +1,103 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Groups of 7 to 9 mice per genotype, and the authors state that a much larger cohort might reveal subtle differences, so small deficits are not ruled out. Only canonical, RBPj-dependent signalling in CaMKII-positive excitatory forebrain neurons was removed, so Notch signalling in glia, inhibitory neurons, other regions and by RBPj-independent routes is untouched. One deficit was found, in olfactory preference in females. The authors say the cued fear data are hard to read because mice of this age may have hearing loss. The mice carry no amyloid or tau pathology and are not a model of Alzheimer's disease, and the result does not show what Notch loss does in people or what causes gamma-secretase inhibitor side effects outside the brain."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3482205",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482205/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Loss of RBPj in postnatal excitatory neurons does not cause neurodegeneration or memory impairments in aged mice.",
+      "authors": "Sato C, Turkoz M, Dearborn JT, Wozniak DF, Kopan R, Hass MR",
+      "journal": "PloS one",
+      "year": "2012",
+      "doi": "10.1371/journal.pone.0048180",
+      "pmid": "23110206",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections Results and Discussion, Figures 2 to 5",
+    "evidence_quote": "We found that loss of RBPj in mature excitatory neurons was well tolerated, with no evidence for neurodegeneration or of learning and memory impairment in mice aged up to 18 months."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012"
+  },
+  "summary": "In mice aged 12 to 18 months, deleting RBPj in postnatal forebrain excitatory neurons, which removes all canonical Notch signalling, left cortical structure, neuron counts, gliosis, water maze learning and contextual fear memory much as in littermate controls (published paper).",
+  "claim": "Loss of canonical Notch signalling in postnatal forebrain excitatory neurons, produced by deleting RBPj, causes the age-dependent neurodegeneration and the clear learning and memory impairment seen in mice lacking gamma-secretase in the same neurons.",
+  "tested_on": {
+    "description": "Mice on a mixed C57BL6 and CD1 background, aged 12 to 18 months, both sexes. The behavioural cohort was 9 floxed controls (4 male, 5 female), 7 heterozygous (4 male, 3 female) and 8 homozygous RBPj conditional knockouts (5 male, 3 female), all littermates. A separate cohort at 6 months was used for the gene expression work.",
+    "sample_size": 8,
+    "sample_unit": "mice in the homozygous knockout group"
+  },
+  "method": {
+    "description": "Controlled animal experiment. Mice with two floxed RBPj alleles were crossed with CaMKII-Cre mice, deleting RBPj in postnatal forebrain excitatory neurons, which removes signalling by all four Notch receptors through RBPj. The deletion was confirmed by PCR of the two transcripts, immunostaining and a luciferase reporter assay in RBPj-deficient cells. At 12 to 18 months the same cohort had an hour of locomotor recording, a sensorimotor battery, the Morris water maze with cued, place and probe trials, a holeboard olfactory preference test and contextual and cued fear conditioning, all scored by a tester blind to genotype. Brains were then examined by Nissl staining, cortical thickness, brain weight and volume, and immunostaining for NeuN, MAP2, GFAP and Iba1, with cells counted by the optical dissector method. Genotypes were compared by ANOVA and repeated measures ANOVA with Bonferroni correction.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports normal brain architecture in the knockout mice, with no differences in cortical thickness, brain volume or weight, and no statistically significant difference between genotypes in NeuN-positive neuron counts, MAP2 staining, or numbers of GFAP-positive astroglia and Iba1-positive activated microglia. In the water maze, path length, latency and swimming speed in cued and place trials, platform crossings and time in the target quadrant showed no statistically significant effect of genotype, and every genotype learned the platform location. Freezing in contextual fear conditioning was alike across genotypes on day 2, and only a transient difference appeared during the first tone and shock pairing, where heterozygous mice froze more than controls, mostly among males, with male homozygous mice also differing from male controls (p = 0.036). Pointing the other way, homozygous female knockouts preferred the empty corner holes to the odorant-containing holes in the holeboard test, beyond the Bonferroni corrected level, and only wild-type mice showed the usual preference for the familiar odour over the novel one. Deletion was confirmed, with wild-type RBPj messenger RNA lower by 65 % in hippocampus and 85 % in frontal cortex. The authors conclude that loss of canonical Notch signalling is not responsible for the neurodegeneration or the learning and memory impairment of gamma-secretase-deficient mice."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "Notch signalling",
+    "RBPj",
+    "gamma-secretase",
+    "neurodegeneration",
+    "memory",
+    "mice"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "RBPJ"
+    },
+    {
+      "type": "protein",
+      "name": "Notch receptor"
+    },
+    {
+      "type": "model",
+      "name": "RBPj conditional knockout CaMKII-Cre mice"
+    },
+    {
+      "type": "organism",
+      "name": "mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23110206/"
+  },
+  "id": "DF000000079541",
+  "url": "https://deepfind.com/r/DF000000079541",
+  "content_hash": "sha256:949d35d67c6d4809f865c581c2e259e24d109f7d3b9a892faddb96ebce5555f9",
+  "field": "Medicine"
+}

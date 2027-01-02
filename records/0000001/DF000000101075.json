@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The two groups were small (10 and 15 people) and differed in age, and the paper gives no accuracy estimate for this comparison, so a modest difference could have been missed. It covers one interview at one time point. The authors say a second interview may help. The diagnosis came from the same interview that was scored, which the authors name as a possible circularity. People with severe intellectual disability were not included, and few older people without dementia were."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8086396",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8086396/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Establishing diagnostic thresholds for Alzheimer's disease in adults with Down syndrome: the Cambridge Examination for Mental Disorders of Older People with Down's Syndrome and Others with Intellectual Disabilities (CAMDEX-DS).",
+      "authors": "Beresford-Webb JA, Mak E, Grigorova M, Daffern SJ, Holland AJ, Zaman SH",
+      "journal": "BJPsych open",
+      "year": "2021",
+      "doi": "10.1192/bjo.2021.36",
+      "pmid": "33845926",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Correspondence of CAMDEX-DS scores to prodromal Alzheimer's disease and Alzheimer's disease dementia diagnoses",
+    "evidence_quote": "No significant differences in CAMDEX-DS scores were found between DSprodromal and DSmentalhealth+ groups (total score, P = 1; Section A score, P = 1; Section B score, P = 0.167; Section C1 score, P = 1; Section C2 score, P = 1) (Fig. 1)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-04"
+  },
+  "summary": "In adults with Down syndrome, scores from the CAMDEX-DS carer interview did not differ significantly between 10 people with prodromal Alzheimer's and 15 with a mental health condition but no Alzheimer's, though they did separate prodromal Alzheimer's from healthy adults (published paper).",
+  "claim": "Scores from the CAMDEX-DS informant interview separate adults with Down syndrome who have prodromal Alzheimer's disease from those who have a mental health condition but no Alzheimer's disease.",
+  "tested_on": {
+    "description": "Adults with Down syndrome from England and Scotland with mild or moderate intellectual disability: 10 with prodromal Alzheimer's disease (mean age 47.90) and 15 with a mental health condition but no suspicion of Alzheimer's (mean age 35.93). The study also had 49 adults with neither and 11 with Alzheimer's dementia, 85 in all.",
+    "sample_size": 25,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Diagnostic accuracy study. Carers answered the CAMDEX-DS interview (Cambridge Examination for Mental Disorders of Older People with Down's Syndrome and Others with Intellectual Disabilities). Its 54 questions on decline were scored from 0 to 108 in total, higher meaning more decline. A clinician sorted people into groups from the same interviews, using ICD-10 criteria. Group scores were compared with Dunn's tests and Bonferroni correction. Accuracy was worked out only where scores differed significantly.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the prodromal Alzheimer's and mental health groups on the total score (mean 11.50 against 7.40, P = 1), the memory and orientation score (2.20 against 1.07, P = 0.167) or the other three section scores (each P = 1). No accuracy analysis was therefore done for this comparison. The total score did separate healthy adults with Down syndrome from those with prodromal Alzheimer's (area under the curve 0.954, 95% CI 0.887 to 0.982, where 1 is perfect; cut-off above 3.5) and from those with Alzheimer's dementia (0.998, 95% CI 0.953 to 0.999). The memory and orientation score separated Alzheimer's dementia from mental health conditions (0.958, 95% CI 0.892 to 0.984). The authors conclude that the scores were unable to classify prodromal Alzheimer's accurately against mental health conditions, and that clinical input is still required at that early stage."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Down syndrome",
+    "prodromal Alzheimer's disease",
+    "diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "CAMDEX-DS informant interview"
+    },
+    {
+      "type": "condition",
+      "name": "Down Syndrome"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33845926/"
+  },
+  "id": "DF000000101075",
+  "url": "https://deepfind.com/r/DF000000101075",
+  "content_hash": "sha256:1c83e25237aa5ef7fda73cffbcd0da03a9361a4103da1fa89376f2c5a10814a6",
+  "field": "Medicine"
+}

@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a mouse study and does not show what happens in people. It covers one dose, five weeks, one amyloid model and one age of about eight to nine months. The authors state that their choice of markers was insufficient and that disease-specific astrocyte and microglia states, cell morphology and cell function were not measured. Gene expression was measured in deep grey matter only, not in the cortex or hippocampus where the staining was done, because that tissue had been used up. Group numbers were uneven, with only 6 mice in the 5xFAD diet group because of a storage problem, so a smaller effect could have been missed. Cognition was not measured in this paper."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10999680",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10999680/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Mode of administration influences plasma levels of active Centella asiatica compounds in 5xFAD mice while markers of neuroinflammation remain unaltered.",
+      "authors": "Speers AB, Wright KM, Brandes MS, Kedjejian N, Matthews DG, Caruso M et al.",
+      "journal": "Frontiers in neuroscience",
+      "year": "2024",
+      "doi": "10.3389/fnins.2024.1277626",
+      "pmid": "38591068",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; the same results in Abstract and in Results sections 3.2, 3.3 and 3.4",
+    "evidence_quote": "Contrary to our hypotheses however, we found little evidence that CAW has an effect on any of the selected markers of neuroinflammation."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "Centella asiatica water extract, 1,000 mg/kg a day for five weeks, showed no statistically significant change in brain GFAP or GSL I staining in 5xFAD mice and changed 2 of 12 inflammatory genes, while cortical amyloid fell in females given it in water (6 to 12 mice a group, published paper).",
+  "claim": "A water extract of Centella asiatica at 1,000 mg/kg a day for five weeks, given in drinking water or in the diet, lowers markers of neuroinflammation in the brain of 5xFAD mice.",
+  "tested_on": {
+    "description": "Male and female 5xFAD mice and their wild-type littermates, on a C57BL/6 and SJL background. The paper states that treatment began at seven to eight months of age and describes the mice as eight to nine months old. Cortex and hippocampus were stained, and deep grey matter was used for gene expression because cortical and hippocampal tissue from these animals had been used up in earlier experiments."
+  },
+  "method": {
+    "description": "Controlled animal experiment on tissue from two earlier studies by the same group. Mice received a water extract of Centella asiatica at 1,000 mg/kg a day for five weeks, either in the drinking water at 10 mg/mL or in the diet at 1% by weight, against plain water or plain AIN-93 M diet as control, giving eight treatment groups in each study, 6 to 12 mice a group. Immunohistochemistry measured amyloid-beta, the astrocyte marker GFAP and the microglia marker GSL I in cortex and hippocampus, by a blinded analyst. Expression of 12 inflammatory genes in deep grey matter was measured by quantitative PCR against GAPDH. A linear regression model with treatment, mode of delivery and genotype was fitted for each sex, with Holm-Bonferroni adjustment of the planned contrasts. Plasma levels of extract compounds were measured by mass spectrometry.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that GFAP and GSL I staining was significantly higher in control 5xFAD mice than in wild-type littermates, and that the extract did not significantly alter cortical or hippocampal GFAP or GSL I staining in 5xFAD mice, for either sex or either mode of delivery. Of the 12 inflammatory genes in deep grey matter, the extract raised C3AR1 significantly in 5xFAD females given it in the drinking water and lowered IL-1beta significantly in 5xFAD males given it in the diet, with no statistically significant change in IL-6, TNFalpha, TREM2, AIF1, CX3CR1, CX3CL1, CD36, RAGE, CCR6 or CD3E in either sex or mode. Cortical amyloid staining fell in 5xFAD females given the extract in the drinking water (p = 0.02), with no statistically significant difference in males or in the hippocampus of either sex. Seven of the 12 measured plasma compounds reached higher concentrations when the extract was given in water rather than in the diet. The authors conclude that they found little evidence of an anti-inflammatory effect, and that the cognitive benefit they reported earlier may not work through inflammation or may need other markers to show it."
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "Centella asiatica",
+    "neuroinflammation",
+    "5xFAD mice",
+    "GFAP",
+    "herbal extract"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Centella asiatica water extract"
+    },
+    {
+      "type": "model",
+      "name": "5xFAD mouse"
+    },
+    {
+      "type": "protein",
+      "name": "GFAP"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38591068/"
+  },
+  "id": "DF000000062178",
+  "url": "https://deepfind.com/r/DF000000062178",
+  "content_hash": "sha256:611837ea345be06352cee377c38d822e968159dd5964ea558765d9ce3cec9d18",
+  "field": "Medicine"
+}

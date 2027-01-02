@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors name limited statistical power, above all for the brain pathology measures, so smaller effects are not excluded. Only three gene variants were used. The study concerns inherited liability, not the disorder itself or the effect of taking opioids. It did not test the risk of Alzheimer's disease as a diagnosis. Populations not of European ancestry are not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13743915",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743915/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Genetic Liability to Opioid Use Disorder and Dementia-Related Biological Pathways: A Mendelian Randomisation Study.",
+      "authors": "Javidnia S, Cronjé HT, Karhunen V, Gill D, Bell S, Deak JD et al.",
+      "journal": "International journal of geriatric psychiatry",
+      "year": "2026",
+      "doi": "10.1002/gps.70270",
+      "pmid": "42995509",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section 3 Results",
+    "evidence_quote": "There was little evidence that genetic liability to OUD was associated with amyloid‐β, tau, or vascular phenotypes."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-11"
+  },
+  "summary": "Mendelian randomisation study using genetic data, mostly from people of European ancestry: genetic liability to opioid use disorder showed little evidence of association with amyloid, tau or blood vessel changes linked to dementia, but power was limited (published paper).",
+  "claim": "Genetic liability to opioid use disorder raises amyloid and tau levels and the burden of blood vessel damage in the brain that are linked to Alzheimer's disease and dementia.",
+  "tested_on": {
+    "description": "Summary results of published genome-wide association studies in people of predominantly European ancestry. The opioid use disorder data came from 15,251 cases and 538,935 controls. The outcome data included 11 brain pathology traits (7,804 people), amyloid and tau in spinal fluid (13,116 people) and tau in plasma (14,721 people)."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, which uses inherited gene variants as stand-ins for an exposure. Three variants, two in the OPRM1 gene and one in FURIN, stood for liability to opioid use disorder. The main analysis was inverse-variance weighted. Twenty brain and nerve damage measures and eight inflammation markers were tested, each group corrected for multiple testing at a 5% false discovery rate.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports little evidence that genetic liability to opioid use disorder was associated with amyloid, tau or vascular measures. None of the brain and nerve damage measures was significant after correction for multiple testing. Two showed weak associations in the opposite, lower direction before correction: plasma neurofilament light chain, a marker of nerve damage (beta -0.28, 95% CI -0.49 to -0.07, p = 9.99 x 10^-3), and cerebral amyloid angiopathy, amyloid in the vessel walls (beta -1.34, 95% CI -2.39 to -0.29, p = 0.013). By contrast, liability was associated with higher C-reactive protein, a blood marker of inflammation (beta 0.11, 95% CI 0.04 to 0.18), and this was seen again in a second dataset. The authors call it hypothesis-generating, since a further test (colocalisation) did not support a shared gene variant. The authors conclude that the findings do not exclude Alzheimer's disease or vascular pathways, given the limited power and only three gene variants."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "opioid use disorder",
+    "Mendelian randomisation",
+    "amyloid",
+    "tau",
+    "cerebral amyloid angiopathy",
+    "dementia"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "opioid use disorder"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "protein",
+      "name": "tau"
+    },
+    {
+      "type": "method",
+      "name": "Mendelian randomisation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42995509/"
+  },
+  "id": "DF000000075952",
+  "url": "https://deepfind.com/r/DF000000075952",
+  "content_hash": "sha256:deea7f8d4b37b094af315e1d2bfeaf4b4a6dc1bffae0eeeaea10fde65e445f03",
+  "field": "Medicine"
+}

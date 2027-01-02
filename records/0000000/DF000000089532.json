@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Very small groups, 6 and 8 people, which the authors themselves call preliminary, so the result does not rule out a difference that a larger sample would show; the two significant items hint at where one might lie. It covers one Brazilian memory clinic, moderately advanced disease, people with Alzheimer's all on a cholinesterase inhibitor, and frontotemporal cases mostly of the frontal variant, so the language variants are barely represented. The scale is answered by a relative, not by testing the patient, and the authors note that relatives may judge a patient as worse than they are. The groups differed in age by about 25 years with no adjustment, and there was no healthy comparison group, so the scale's ability to tell either dementia from normal ageing was not tested here."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5619151",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5619151/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Functional communication ability in frontotemporal lobar degeneration and Alzheimer's disease.",
+      "authors": "de Carvalho IAM, Bahia VS, Mansur LL",
+      "journal": "Dementia & neuropsychologia",
+      "year": "2008",
+      "doi": "10.1590/S1980-57642009DN20100007",
+      "pmid": "29213537",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, last paragraph; also Abstract, conclusion, and Tables 2 to 5",
+    "evidence_quote": "Although a deficit of functional communication ability in both AD and FTLD is known, the analysis presented for this sample showed that the Asha-facs could not discriminate which aspects of FTLD and AD differ, but was able to provide a profile of functional communicative deficit."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2008"
+  },
+  "summary": "Small comparison of 6 people with Alzheimer's disease and 8 with frontotemporal lobar degeneration: relatives' answers on the Asha-facs communication scale gave no statistically significant difference in any of its four domains, so it did not separate the diagnoses (published paper).",
+  "claim": "The Functional Assessment of Communication Skills for Adults (Asha-facs), answered by a close relative, separates people with frontotemporal lobar degeneration from people with Alzheimer's disease by their functional communication scores.",
+  "tested_on": {
+    "description": "14 patients seen at the Behavioral and Cognitive Neurology Unit of Hospital das Clinicas in Sao Paulo, Brazil. 6 had probable Alzheimer's disease by NINCDS-ADRDA criteria, all taking a cholinesterase inhibitor, mean age 82.50 years and mean Mini-Mental State score 12.00. 8 had frontotemporal lobar degeneration diagnosed by history, neurological and neuropsychological examination, CT or MRI, SPECT and blood tests, 6 of them the frontal variant, one progressive non-fluent aphasia and one semantic dementia, mean age 57.13 years and mean Mini-Mental State score 17.5.",
+    "sample_size": 14,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Comparison of two clinical groups. A close relative of each patient answered the Asha-facs, a 43-item scale of communication independence rated from 1, cannot perform the activity even with full assistance, to 7, fully independent, grouped in four domains: social communication (21 items), communication of basic needs (7 items), reading, writing and number concepts (10 items) and daily planning (5 items). Mean scores of the two groups were compared item by item and domain by domain. The paper reports no adjustment for age, dementia severity or multiple testing, and no healthy control group was included.",
+    "design": "comparison of two clinical groups (case-control)"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the four domain scores separated the groups: social communication 4.19 in frontotemporal lobar degeneration against 5.21 in Alzheimer's disease (p = 0.175), communication of basic needs 4.68 against 5.58 (p = 0.332), reading, writing and number concepts 3.83 against 3.61 (p = 0.846) and daily planning 3.45 against 2.85 (p = 0.438). Two of the 43 single items did differ: understanding non-literal meaning and inference, 2.43 against 6.17 (6.7 in the abstract; p = 0.017), and making basic money transactions, 4.00 against 2.17 (p = 0.004 in Table 4 and p = 0.044 in the abstract). The groups also differed in age, 57.13 against 82.50 years (p = 0.002), while education and Mini-Mental State scores did not differ significantly. The authors conclude that the scale could not discriminate which aspects of the two diseases differ, while still being useful for describing a patient's functional communication."
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "frontotemporal lobar degeneration",
+    "differential diagnosis",
+    "functional communication",
+    "Asha-facs",
+    "dementia assessment"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Functional Assessment of Communication Skills for Adults (Asha-facs)"
+    },
+    {
+      "type": "condition",
+      "name": "Frontotemporal Lobar Degeneration"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29213537/"
+  },
+  "id": "DF000000089532",
+  "url": "https://deepfind.com/r/DF000000089532",
+  "content_hash": "sha256:8b097b490f7d763e7bcfd2361babe90dac3686a1f715846c9e6370c5759d5b3b",
+  "field": "Medicine"
+}

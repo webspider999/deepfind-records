@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "It covers one short region of one gene in whole blood. It says nothing on the other 10 blood regions the study found, on panels of several marks, or on other tissues. The prediction test was done in Swedish twins only. Blood was taken at widely different times before onset, and the paper gives no separate result for samples taken shortly before onset. The prediction model included age and sex, not APOE genotype or smoking. The paper does not say for what step in methylation the hazard ratio of 1.00 is given. Mixed cell types in whole blood could blur a signal."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6721173",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6721173/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Peripheral blood DNA methylation differences in twin pairs discordant for Alzheimer's disease.",
+      "authors": "Konki M, Malonzo M, Karlsson IK, Lindgren N, Ghimire B, Smolander J et al.",
+      "journal": "Clinical epigenetics",
+      "year": "2019",
+      "doi": "10.1186/s13148-019-0729-7",
+      "pmid": "31477183",
+      "article_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, CpG methylation status of region chr10:1,405,405-366 in ADARB2 gene does not predict the disease outcome",
+    "evidence_quote": "According to the results, the disease outcome was not associated with the DNA methylation level of the region before disease onset (hazard ratio = 1.00, 95% confidence interval = 1.00–1.00, p = 0.63)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019-09"
+  },
+  "summary": "In blood taken 0.5 to 18.5 years before onset from twins of whom one later developed Alzheimer's disease, methylation of one ADARB2 gene region did not predict the disease (hazard ratio 1.00, p = 0.63), though it did differ in pairs tested after onset (120 Swedish twin pairs, published paper).",
+  "claim": "The level of DNA methylation at one region in exon 3 of the ADARB2 gene (chr10:1,405,405-366), measured in blood before symptoms, predicts which twin of a pair will develop Alzheimer's disease.",
+  "tested_on": {
+    "description": "120 twin pairs from the Swedish Twin Registry, identical and non-identical, in which one twin later developed Alzheimer's disease and the other did not. Blood had been collected 0.5 to 18.5 years before disease onset, at ages 53 to 88 years. Disease information came from national health registers, with clinical evaluation in two of the sub-studies.",
+    "sample_size": 120,
+    "sample_unit": "twin pairs, one twin of each later diagnosed with Alzheimer's disease"
+  },
+  "method": {
+    "description": "Analysis of stored blood samples from a twin cohort. Methylation (a chemical mark on DNA) of the ADARB2 region was measured by targeted bisulfite pyrosequencing. The region had been picked from an earlier step of the same study, which compared 23 Finnish twin pairs in which one twin had Alzheimer's disease. A Cox mixed effects model tested the link between methylation level and later disease, with sex and age at blood draw as fixed effects and twin relatedness as a random effect.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that methylation of the ADARB2 region before disease onset was not associated with later Alzheimer's disease (hazard ratio 1.00, 95% interval 1.00 to 1.00, p = 0.63). The same region did differ once the disease was present: in 62 Finnish and Swedish twin pairs, methylation was higher in the twin with Alzheimer's disease (Wald t value 4.68). That difference was seen in men (t value 6.10) and not clearly in women (t value 1.17), and it also varied with age, APOE genotype, smoking and type of twin. The region was also differently methylated in the anterior hippocampus of 4 people with Alzheimer's disease against 6 controls. The authors conclude that the mark is not predictive and becomes different after onset. They add that this region alone is unlikely to have value as a diagnostic marker, because levels vary widely between people and differences within pairs are small.",
+    "p_value": 0.63,
+    "effect": {
+      "measure": "hazard ratio of later Alzheimer's disease for the methylation level of the ADARB2 region (above 1 = higher risk with more methylation)",
+      "value": 1.0,
+      "interval_low": 1.0,
+      "interval_high": 1.0,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "ADARB2",
+    "DNA methylation",
+    "blood biomarker",
+    "twin study",
+    "prediction"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "ADARB2"
+    },
+    {
+      "type": "method",
+      "name": "Blood DNA methylation marker"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31477183/"
+  },
+  "id": "DF000000094964",
+  "url": "https://deepfind.com/r/DF000000094964",
+  "content_hash": "sha256:315795d9e5c580cac884c14fc5d56cec98fe07b4e63e0ec1724f5be6671b1595",
+  "field": "Medicine"
+}

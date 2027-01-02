@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One clinic, one time point, and mild to moderate dementia only, so severe dementia is not covered. The authors say the findings cannot be generalised to caregivers of people with other dementias. The sample size was set for the analysis of the scale, not for these correlations. The methods say caregivers with a history of neuropsychiatric or cognitive disorders were excluded, but the authors also list as a limitation that they did not assess this history. Only simple correlations with the total score are reported, without adjustment for the caregiver's age, sex or relationship. The study does not show whether resilience changes as the disease gets worse."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8835387",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8835387/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Factor analysis of the Resilience Scale for Brazilian caregivers of people with Alzheimer's disease.",
+      "authors": "Monteiro AMF, Simões Neto JP, Santos RL, Kimura N, Baptista MAT, Dourado MCN",
+      "journal": "Trends in psychiatry and psychotherapy",
+      "year": "2021",
+      "doi": "10.47626/2237-6089-2020-0179",
+      "pmid": "34043897",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Correlations between Resilience Scale factors and clinical variables, Table 5",
+    "evidence_quote": "The Resilience Scale was not correlated with any clinical variable."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "Among 143 caregivers of people with Alzheimer's disease in Brazil, caregiver resilience on the 25-item Resilience Scale was not significantly correlated with the patient's cognition, daily functioning, mood, awareness, behaviour or disease stage, nor with caregiver burden (published paper).",
+  "claim": "The resilience of caregivers of people with Alzheimer's disease, measured by the Resilience Scale, is related to the patient's clinical state (cognition, daily functioning, mood, awareness of disease, neuropsychiatric symptoms, dementia stage) and to caregiver burden.",
+  "tested_on": {
+    "description": "143 pairs of people with mild to moderate Alzheimer's disease and their caregivers, from one outpatient clinic in Rio de Janeiro, Brazil. The patients had a mean age of 75.2 and a mean Mini-Mental State score of 18.8, and 94 had mild and 49 moderate dementia. The caregivers had a mean age of 58.8, and 118 were women.",
+    "sample_size": 143,
+    "sample_unit": "caregiver-patient pairs"
+  },
+  "method": {
+    "description": "Cross-sectional study. Caregivers filled in the Brazilian Portuguese Resilience Scale (25 to 175, higher means more resilient) and the Zarit Burden Interview. Patients' cognition, awareness, mood, daily functioning, neuropsychiatric symptoms and dementia stage were rated with standard scales. The total resilience score was correlated with each measure (Pearson), with p-values adjusted for multiple testing. The paper also examined the structure of the Resilience Scale with factor analysis.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports that caregiver resilience, 140.3 points on average (SD 16.28), was not significantly correlated with any of the seven measures. The correlations were 0.117 with functional disability (p = 0.165), 0.081 with depressive symptoms (p = 0.334) and -0.061 with impaired awareness (p = 0.467). They were -0.038 with the Mini-Mental State score (p = 0.65), 0.051 with neuropsychiatric symptoms (p = 0.548), -0.002 with dementia stage (p = 0.985) and 0.058 with caregiver burden (p = 0.49). The paper's other aim gave a favourable result: the scale had good internal consistency in these caregivers (Cronbach's alpha 0.77) and four related factors. The authors conclude that resilience may not be related to the clinical characteristics of people with Alzheimer's disease. They add that a correlation analysis does not allow conclusions about cause."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "caregivers",
+    "resilience",
+    "Resilience Scale",
+    "caregiver burden"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "caregiver resilience (Resilience Scale)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34043897/"
+  },
+  "id": "DF000000104664",
+  "url": "https://deepfind.com/r/DF000000104664",
+  "content_hash": "sha256:37739483de2f2e2e1e8d4174885d78263116395d59f9ff51774b5f084dc45e6a",
+  "field": "Medicine"
+}

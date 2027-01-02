@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers older Canadians with a single blood measurement and about 5 years of follow-up, not exposure in early or mid life. PCB levels were lower than in a United States survey of 2001 to 2002, which the authors say may limit the possibility of finding an association. Only 108 people developed Alzheimer's disease (621 people were in that analysis), and the confidence intervals do not rule out modest increases in risk. People who died or had no follow-up data were left out, which the authors say may have biased the results. Mixtures of compounds were not analysed. An observational study cannot show cause."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6570931",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6570931/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Exposure to polychlorinated biphenyls and organochlorine pesticides and risk of dementia, Alzheimer's disease and cognitive decline in an older population: a prospective analysis from the Canadian Study of Health and Aging.",
+      "authors": "Medehouenou TCM, Ayotte P, Carmichael PH, Kröger E, Verreault R, Lindsay J et al.",
+      "journal": "Environmental health : a global access science source",
+      "year": "2019",
+      "doi": "10.1186/s12940-019-0494-2",
+      "pmid": "31200706",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Discussion, second paragraph; numbers in Results, Table 3",
+    "evidence_quote": "Our study found no association between the exposure to PCBs and OC pesticides and the incidence of dementia or AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019-06"
+  },
+  "summary": "Canadian cohort study in people aged 65 and over: blood plasma levels of 10 PCBs and 7 organochlorine pesticides were not significantly associated with later dementia or Alzheimer's disease over about 5 years, though six were linked to lower cognitive scores (669 people, published paper).",
+  "claim": "Higher plasma concentrations of polychlorinated biphenyls (PCBs) and organochlorine pesticides are associated with a higher risk of being newly diagnosed with dementia or Alzheimer's disease in people aged 65 and over.",
+  "tested_on": {
+    "description": "669 people aged 65 and over from the Canadian Study of Health and Aging who did not have dementia when their blood was taken (in 1991 to 1992 for 112 of them, at the second phase in 1996 to 1997 for 557). During follow-up 156 developed dementia, 108 of them Alzheimer's disease diagnosed by NINCDS-ADRDA criteria.",
+    "sample_size": 669,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study using stored blood samples and data of the Canadian Study of Health and Aging. PCBs and pesticides or their metabolites were measured once in plasma by gas chromatography-mass spectrometry, and 10 PCBs and 7 pesticide compounds found in at least 60% of samples were analysed one by one. Mean follow-up was 5.1 years. Risk was estimated with Cox models adjusted for plasma lipids, age, sex, education and ApoE4, and in a second model also for body mass index, smoking, alcohol, residence area, vascular score and four blood metals. A second analysis related the compounds to scores on the 100-point Modified Mini-Mental State Examination (3MS), where lower is worse.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the 17 compounds was significantly associated with the risk of dementia or of Alzheimer's disease in either model. In the fully adjusted model the hazard ratios per 1-unit log increase ranged from 0.94 to 1.23 for dementia and from 0.94 to 1.33 for Alzheimer's disease, and every 95% confidence interval included 1, for example 1.01 (0.82 to 1.23) for p,p'-DDE and Alzheimer's disease. The result for cognitive scores differed: higher levels of PCB 118, 153, 156 and 163 and of the pesticide p,p'-DDT and its metabolite p,p'-DDE were significantly associated with lower 3MS scores, without a significant interaction with time. In an analysis done afterwards, only p,p'-DDE was associated with cognitive decline related to dementia (p = 0.03). The authors conclude that these exposures were not associated with the incidence of dementia or Alzheimer's disease, and that p,p'-DDE merits further study."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "polychlorinated biphenyls",
+    "organochlorine pesticides",
+    "DDT",
+    "environmental exposure",
+    "cohort study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "polychlorinated biphenyls (PCBs)"
+    },
+    {
+      "type": "other",
+      "name": "organochlorine pesticides"
+    },
+    {
+      "type": "dataset",
+      "name": "Canadian Study of Health and Aging"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31200706/"
+  },
+  "id": "DF000000094382",
+  "url": "https://deepfind.com/r/DF000000094382",
+  "content_hash": "sha256:9a31bceba3806c9f7f74151e026a9e388c69715d928803e4eabb02c90468810c",
+  "field": "Medicine"
+}

@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study was small and exploratory, and the authors say that limited power could explain the result for familiarity. The familiar conversation always came first, raters could see who was talking, and being filmed may have changed behaviour. The topic was neutral. The authors suggest that a more personal topic might show an effect. The SOI has not been validated in Alzheimer's disease. The sample was mostly White and well educated, and the result does not cover moderate or severe dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12650542",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12650542/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Factors Associated with the Social Behaviour of People with Alzheimer's Dementia: A Video Observation Study.",
+      "authors": "Shaw J, Rodgers F, Kavustu DE, Wang Y, Assaad S, Livingston G et al.",
+      "journal": "Brain sciences",
+      "year": "2025",
+      "doi": "10.3390/brainsci15111205",
+      "pmid": "41300212",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers from full text, section 3.3, Table 5 and Appendix C",
+    "evidence_quote": "Familiarity with the conversation partner was not associated with the social behaviour of the participants with AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-11"
+  },
+  "summary": "In an exploratory video study, people with mild Alzheimer's dementia did not show significantly more appropriate social behaviour when talking with a familiar relative or friend than with an unfamiliar researcher, on two rating scales in adjusted models (19 people, published paper).",
+  "claim": "People with mild Alzheimer's dementia show more appropriate social behaviour in conversation with a familiar partner than with an unfamiliar partner.",
+  "tested_on": {
+    "description": "19 people with mild Alzheimer's dementia diagnosed at UK memory clinics (mean age 81, 11 women and 8 men, mean Addenbrooke's Cognitive Examination III score 71 of 100). Each talked with a relative or friend they saw at least monthly, and with one of two researchers they did not know.",
+    "sample_size": 19,
+    "sample_unit": "people with Alzheimer's dementia (38 conversations)"
+  },
+  "method": {
+    "description": "Within-subjects observational study with 38 filmed conversations of about 5 to 10 minutes on favourite foods. The familiar partner always came first. Raters scored social behaviour with the Measure of Participation in Conversation (MPC-D, 0 to 8) and the Social Observation Inventory (SOI, 0 to 100), where higher is more appropriate. They also scored how much support the partner gave (MSC-D). Multilevel regression compared partners, adjusted for age, cognition, place and support.",
+    "design": "within-subjects observational study"
+  },
+  "outcome": {
+    "description": "The published paper reports that familiarity with the partner was not associated with social behaviour in the fully adjusted main models. With the unfamiliar partner, scores differed by -0.14 points on the MPC-D (95% CI -0.73 to 0.46) and -1.93 on the SOI (-4.68 to 0.83), where a minus sign means lower with the unfamiliar partner. Before adjusting for support, MPC-D scores were 0.61 points higher with the unfamiliar partner (0.06 to 1.15), and the researchers gave more support than the relatives (median 14.0 against 12.0). One sensitivity analysis did favour the familiar partner: SOI scores were 1.81 lower with the unfamiliar partner (-3.54 to -0.07). More support from the partner was associated with better social behaviour on both scales, such as 0.29 points on the MPC-D per point of support (0.14 to 0.44). The authors conclude that there was little to no evidence that familiarity influenced social behaviour, and ask for larger and more diverse samples.",
+    "effect": {
+      "measure": "adjusted difference in MPC-D score, unfamiliar minus familiar partner (scale 0 to 8, higher is better)",
+      "value": -0.14,
+      "interval_low": -0.73,
+      "interval_high": 0.46,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "social behaviour",
+    "conversation",
+    "caregivers"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Familiarity with the conversation partner"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41300212/"
+  },
+  "id": "DF000000070035",
+  "url": "https://deepfind.com/r/DF000000070035",
+  "content_hash": "sha256:6a766cac9c2305f2ad18eef431712e314b90a6f2b3d0c0b6a04e4dce7f1ea5ab",
+  "field": "Medicine"
+}

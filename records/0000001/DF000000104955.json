@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The sample was small for a common gene variant, and the paper gives no interval or power, so a modest effect on risk is not ruled out. The authors say that a larger cohort would have improved the study. Only one variant was tested. The other reported risk variant, rs72807343, was not in the data. The patients had a median age of 75.7 years, so the result does not settle the earlier finding in early-onset disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8919032",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8919032/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Genetic and Molecular Evaluation of SQSTM1/p62 on the Neuropathologies of Alzheimer's Disease.",
+      "authors": "Dong W, Cui MC, Hu WZ, Zeng Q, Wang YL, Zhang W et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2022",
+      "doi": "10.3389/fnagi.2022.829232",
+      "pmid": "35296031",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Effects of rs4935 on the Risk of Alzheimer's Disease; abstract",
+    "evidence_quote": "There was no significant association of rs4935 T allele with the risk of AD after correction for age, gender, education year, and ApoE ε4 status [odds ratio (OR) = 1.121, p = 0.562]."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "Case-control genetic study in ADNI: the T allele of SQSTM1 variant rs4935 was not significantly associated with the risk of Alzheimer's disease (odds ratio 1.121, p = 0.562), though it was linked to lower spinal fluid amyloid-beta 42 in patients (125 patients and 154 controls, published paper).",
+  "claim": "The T allele of the SQSTM1 (p62) gene variant rs4935 is associated with the risk of Alzheimer's disease in participants of the ADNI 2 and ADNI GO cohorts.",
+  "tested_on": {
+    "description": "125 people with Alzheimer's disease (median age 75.7 years, 75 men and 50 women) and 154 normal controls (median age 73.4 years, 80 men and 74 women) from the Alzheimer's Disease Neuroimaging Initiative (ADNI 2 and ADNI GO).",
+    "sample_size": 279,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control genetic association study with already collected ADNI data. SQSTM1 makes p62, a protein that helps cells clear waste by autophagy. The frequency of the rs4935 T allele was compared between patients and controls by logistic regression, corrected for age, gender, years of education and APOE ε4 status. In patients only, linear regression tested the link of the T allele with amyloid-beta 42, total tau and p-tau181 in spinal fluid, with the same corrections for age, gender, years of education and APOE e4 status. Missing data were imputed.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association of the rs4935 T allele with the risk of Alzheimer's disease after correction (odds ratio 1.121, p = 0.562, no interval given). The three genotypes were spread similarly in patients and controls (TT/TC/CC 39/59/27 against 46/73/35, p = 0.961). Splitting the sample by APOE ε4 status did not change the picture. Within the patients, the T allele was associated with lower spinal fluid amyloid-beta 42 (β = -9.336, p = 0.022), the direction that goes with more amyloid in the brain. It was not significantly associated with total tau (p = 0.784) or p-tau181 (p = 0.178). The paper mentions no correction for testing several markers. An earlier study of 1,361 people with early-onset disease and 2,348 unaffected people had linked the T allele to higher risk. The authors conclude that the variant was not associated with risk, but that p62 may play a role in the disease through its link with amyloid-beta.",
+    "p_value": 0.562,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease with the rs4935 T allele (above 1 means higher risk)",
+      "value": 1.121
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "genetic association",
+    "SQSTM1",
+    "p62",
+    "autophagy",
+    "ADNI",
+    "cerebrospinal fluid biomarkers"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "SQSTM1 (p62), variant rs4935"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35296031/"
+  },
+  "id": "DF000000104955",
+  "url": "https://deepfind.com/r/DF000000104955",
+  "content_hash": "sha256:df89087d5590612c0e653c7972d526b312f390c220d3b0bda3b99cc7439d13d1",
+  "field": "Medicine"
+}

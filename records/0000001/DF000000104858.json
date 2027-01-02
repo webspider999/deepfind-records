@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Eggs were measured only once, at the start, so later changes in diet are not covered. This is an observational study and does not test the effect of adding eggs to a diet. The authors note possible errors in recalled diet, missed dementia cases and misclassified cases. Results come from three Spanish regions and may not hold for populations with other diets. The subgroup finding rests on few cases."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8906465",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8906465/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Association Between Egg Consumption and Dementia Risk in the EPIC-Spain Dementia Cohort.",
+      "authors": "Margara-Escudero HJ, Zamora-Ros R, de Villasante I, Crous-Bou M, Chirlaque MD, Amiano P et al.",
+      "journal": "Frontiers in nutrition",
+      "year": "2022",
+      "doi": "10.3389/fnut.2022.827307",
+      "pmid": "35284440",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers from section Results and Tables 2 and 3",
+    "evidence_quote": "In this prospective Mediterranean cohort of 25,015 adult participants, we found that egg consumption was not associated with risk of dementia in general or specifically with AD risk."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In 25,015 Spanish adults followed for a mean of 21.5 years, egg consumption was not significantly associated with dementia or Alzheimer's disease, though risk was lower with more eggs in people with low adherence to a Mediterranean diet (published paper).",
+  "claim": "Adults in Spain who eat more eggs have a lower risk of dementia, and of Alzheimer's disease in particular, than adults who eat few eggs.",
+  "tested_on": {
+    "description": "25,015 people (57% women) aged 30 to 70 years, recruited in 1992 to 1996 at three Spanish centres (Gipuzkoa, Navarra and Murcia) of the EPIC cohort, a large European nutrition study. Most were blood donors and apparently healthy.",
+    "sample_size": 25015,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study. Egg consumption over the previous 12 months was recorded once, at recruitment, with a diet history questionnaire. People were split into four equal groups, from 13.2 g/day or less to 37.9 g/day or more (a standard egg is 50 g). Dementia cases were found through health records and checked by neurologists. Cox models were adjusted for lifestyle, education, chronic diseases, energy intake and adherence to a Mediterranean diet.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 774 new dementia cases, of which 518 were Alzheimer's disease. Comparing the highest with the lowest egg group, the hazard ratio was 1.05 for dementia (95% interval 0.85 to 1.31, p for trend 0.93) and 0.93 for Alzheimer's disease (0.72 to 1.21, p for trend 0.50). Values below 1 mean lower risk. Neither association was statistically significant, and results were similar per egg a week and in sensitivity analyses. The link differed by diet. In people with low adherence to a Mediterranean diet, the highest egg group had a lower risk of dementia (0.52, 0.30 to 0.90, p for trend 0.10, 140 cases). For Alzheimer's disease in this subgroup the ratio was 0.52 (0.27 to 1.01, p for trend 0.13, 90 cases). The authors call these associations borderline. With medium or high adherence no significant association was seen. The authors conclude that egg consumption is associated with a lower risk of dementia only in adults with low adherence to a Mediterranean diet.",
+    "effect": {
+      "measure": "hazard ratio for Alzheimer's disease, highest versus lowest quarter of egg consumption (below 1 means lower risk with more eggs)",
+      "value": 0.93,
+      "interval_low": 0.72,
+      "interval_high": 1.21,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "diet",
+    "eggs",
+    "risk factor",
+    "cohort study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Egg consumption"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35284440/"
+  },
+  "id": "DF000000104858",
+  "url": "https://deepfind.com/r/DF000000104858",
+  "content_hash": "sha256:25f08dcb9b42375447188e2e5449c8a6f1a0a53482143e473d81ca14f575f05d",
+  "field": "Medicine"
+}

@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only men in one nursing home were studied, for 12 weeks and in small groups. The study was planned to detect an effect size of 0.59, so smaller effects on cognition cannot be ruled out. Cognition was part of the study's question, but the authors' stated hypothesis named only the physical measures and depressive symptoms. The MMSE was the only cognitive test, and the authors say that more accurate questionnaires should be used. They also say that activity outside the programme was not precisely controlled, that details such as medication were not recorded and that the study was not registered. Women, earlier or later stages, and longer training are not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10229082",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10229082/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Effect of multimodal exercise training on physical fitness indices, cognitive status, and depressive symptoms in Alzheimer's disease.",
+      "authors": "Haghighi AH, Barzoei M, Kakhak SAH, Budini F, Shahrabadi H",
+      "journal": "Dementia & neuropsychologia",
+      "year": "2023",
+      "doi": "10.1590/1980-5764-DN-2022-0008",
+      "pmid": "37261252",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, text and Table 3; Abstract, results",
+    "evidence_quote": "During the 12 weeks of the MET, there was no significant difference in the cognitive status of men with mild-to-moderate AD between the two groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "In a randomised trial in 25 men with mild-to-moderate Alzheimer's disease, 12 weeks of strength, balance and aerobic training did not significantly change the MMSE cognitive score against no exercise (p = 0.328), while strength, balance and depressive symptoms improved (published paper).",
+  "claim": "Twelve weeks of combined resistance, balance and aerobic training, three sessions a week, improves cognitive status on the Mini-Mental State Examination (MMSE) in men with mild-to-moderate Alzheimer's disease, compared with no regular exercise.",
+  "tested_on": {
+    "description": "25 men with mild-to-moderate Alzheimer's disease diagnosed by a specialist, aged 60 years or older, living in a nursing home in Sabzevar, Iran. Mean age was 69.92 years in the exercise group and 72.92 years in the control group.",
+    "sample_size": 25,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Randomised controlled trial with 12 men in the exercise group and 13 in a control group that did no regular exercise. Training lasted 12 weeks, three sessions a week, with resistance, balance and moderate aerobic exercises. Cognition was measured before and after with the MMSE, on which a higher score is better and 30 is the maximum. Strength, a 6-minute walk, agility and balance, and depressive symptoms (Geriatric Depression Scale-15) were measured too. The groups were compared by Mann-Whitney test or analysis of covariance.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the groups in MMSE score (p = 0.328). The median went from 18.00 to 19 points with exercise and stayed at 20.00 points in the control group. The distance walked in 6 minutes did not differ significantly either (p = 0.225). Other measures favoured exercise: handgrip strength (p = 0.003), upper body strength (p < 0.001), lower body strength (p = 0.015), agility and balance (p = 0.039) and depressive symptoms (p = 0.048). The depression score, on which lower is better, went from 5.17 to 4.75 with exercise and from 5.39 to 5.54 without. The text does not mention a correction for testing several outcomes, and does not report side effects. The authors conclude that the training improves strength, agility, balance and depressive symptoms, with no significant effect on aerobic endurance and cognitive status.",
+    "p_value": 0.328
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "exercise",
+    "multimodal exercise training",
+    "cognition",
+    "MMSE",
+    "nursing home",
+    "randomised controlled trial"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "multimodal exercise training"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37261252/"
+  },
+  "id": "DF000000058686",
+  "url": "https://deepfind.com/r/DF000000058686",
+  "content_hash": "sha256:ce92c23153d464e002892f839baa97d196f7001e752863e919fdf378ca2739ed",
+  "field": "Medicine"
+}

@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers seventeen variants known by the time of the study, tested one at a time and not as a combined score. The arthritis studies they came from were in people of European descent. Fourteen of the variants were tested in Stage 1 only. Small effects are not ruled out. The study did not test whether having rheumatoid arthritis, or taking anti-inflammatory drugs for it, is related to Alzheimer's risk. The authors suggest that such outside factors may explain why the two diseases seldom occur together."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3120711",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3120711/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Rheumatoid arthritis-associated polymorphisms are not protective against Alzheimer's disease.",
+      "authors": "Simmons CR, Zou F, Younkin SG, Estus S",
+      "journal": "Molecular neurodegeneration",
+      "year": "2011",
+      "doi": "10.1186/1750-1326-6-33",
+      "pmid": "21595938",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Background, last paragraph; numbers in section Results, Tables 1, 3, 5 and 6",
+    "evidence_quote": "We found that none of the seventeen alleles associated with increased RA risk were also associated with reduced AD risk."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2011-05"
+  },
+  "summary": "In a two-stage case-control study, none of seventeen genetic variants tied to rheumatoid arthritis was associated with a lower risk of Alzheimer's disease in the direction expected if arthritis risk genes were protective (published paper).",
+  "claim": "Genetic variants that raise the risk of rheumatoid arthritis are associated with a lower risk of Alzheimer's disease.",
+  "tested_on": {
+    "description": "People in Mayo Clinic case-control series in the United States. Stage 1 had 843 people with Alzheimer's disease (average age 72.4) and 1264 without it (74.3). Stage 2 had 1102 with the disease (83.5) and 2677 without it (81.0). Diagnoses were clinical (probable Alzheimer's disease) or confirmed at autopsy.",
+    "sample_size": 2107,
+    "sample_unit": "people in Stage 1 (Stage 2 had 3779 more)"
+  },
+  "method": {
+    "description": "Case-control genetic association study. Seventeen variants tied to rheumatoid arthritis in earlier genome-wide studies, or close stand-ins for them, were tested in Stage 1 with a Bonferroni correction. The three with p < 0.05 were tested again in Stage 2 and in both stages combined. Results were also corrected for age, sex and the APOE genotype. A subset of Stage 2 aged 60 to 80 was analysed because Stage 2 was older.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the seventeen alleles tied to higher rheumatoid arthritis risk was associated with reduced Alzheimer's risk. In Stage 1 fourteen variants had p-values above 0.05. Three (near BACE2, TRAF1/C5 and SALL3) were associated with Alzheimer's disease, each in the direction of higher risk. Only rs2837960 near BACE2 survived correction for multiple testing (odds ratio 1.29, above 1 means higher risk, corrected p = 0.03). In Stage 2 none of the three was significantly associated (rs2837960: odds ratio 1.011, p = 0.865). When Stage 1 was combined with the Stage 2 subset aged 60 to 80, rs2837960 was associated with higher risk after correction for age, sex and APOE (odds ratio 1.199, interval 1.032 to 1.392, p = 0.018). In that subset alone it was not (p = 0.192). The authors conclude that the results \"contest the hypothesis that genetic variants associated with RA confer protection against AD\" (RA is rheumatoid arthritis, AD is Alzheimer's disease)."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "rheumatoid arthritis",
+    "genetic association",
+    "single nucleotide polymorphism",
+    "BACE2"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "Rheumatoid arthritis risk variants (17 SNPs)"
+    },
+    {
+      "type": "gene",
+      "name": "BACE2"
+    },
+    {
+      "type": "condition",
+      "name": "Rheumatoid arthritis"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/21595938/"
+  },
+  "id": "DF000000078571",
+  "url": "https://deepfind.com/r/DF000000078571",
+  "content_hash": "sha256:1a7a6f5f9ff4a574654dc01f3fb8a2d278f3f776ed975ba9452afa785a6967bf",
+  "field": "Medicine"
+}

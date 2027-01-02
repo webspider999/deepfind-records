@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "An experiment in mice does not show what happens in people. It covers one mouse line, one virus dose into one brain region, interleukin-4 begun after plaques had started, and 6 weeks of expression; a different mouse line, an earlier start, a lower level of interleukin-4 or longer expression could behave differently, and the paper reports that an earlier study starting before plaque deposition in APP/PS1 mice found reduced pathology. Five mice per group were analysed for plaque burden, so small differences in either direction could not be ruled out, no behavioural or cognitive outcome was measured, and the authors say they could not reliably measure the autophagy marker LC3-II."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3441281",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3441281/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Hippocampal expression of murine IL-4 results in exacerbation of amyloid deposition.",
+      "authors": "Chakrabarty P, Tianbai L, Herring A, Ceballos-Diaz C, Das P, Golde TE",
+      "journal": "Molecular neurodegeneration",
+      "year": "2012",
+      "doi": "10.1186/1750-1326-7-36",
+      "pmid": "22838967",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, plaque burden analysis; also stated in the abstract",
+    "evidence_quote": "Analysis of plaque burden showed that there was a 33.5% increase in amyloid plaques in the hippocampus of mIL-4 expressing mice compared to EGFP expressing mice (Figure 2, A-E)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012-07"
+  },
+  "summary": "Controlled experiment in TgCRND8 APP transgenic mice that already had plaques: virus-driven expression of murine interleukin-4 in the hippocampus produced an M2-like glial phenotype but significantly increased amyloid plaque burden instead of lowering it (10 mice, published paper).",
+  "claim": "Expression of murine interleukin-4 in the hippocampus of TgCRND8 APP transgenic mice with pre-existing amyloid plaques lowers hippocampal amyloid beta plaque burden compared with a control virus expressing EGFP.",
+  "tested_on": {
+    "description": "TgCRND8 amyloid precursor protein transgenic mice, injected at 4 months of age, after amyloid deposition had started, and analysed at about 5.5 months; sex is not stated. Non-transgenic B6/C3H littermates injected on postnatal day 2 were used for amyloid precursor protein processing measures only.",
+    "sample_size": 10,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment. Recombinant adeno-associated virus serotype 2/1 expressing murine interleukin-4, or the same virus expressing EGFP as the control, was injected stereotaxically into the CA layer of the hippocampus of 4-month-old TgCRND8 mice (6 per group, 2 microlitres, 10 to the 10 viral genomes) and the brains were examined 6 weeks later. Amyloid plaque burden was measured on sections stained with the pan-amyloid beta antibody 33.1.1 using a positive pixel count program by a blinded observer (5 per group), and amyloid beta 40 and 42 were measured by ELISA in SDS-soluble and formic-acid-soluble brain fractions. Thioflavin S cored plaques, glial markers, amyloid precursor protein and its C-terminal fragments, apolipoprotein E, autophagy markers and phosphorylated tau were also measured. Groups were compared by two-tailed Student's t test or one-way analysis of variance.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that interleukin-4 expression established an M2-like glial phenotype (interleukin-4 messenger RNA 3.13 times control, interleukin-10 2.4 times, arginase 4 times, CD200R 4.2 times) and that amyloid plaques in the hippocampus were 33.5% higher in interleukin-4 expressing mice than in control mice (p < 0.05, t test). SDS-extractable amyloid beta 42 rose by 41% and amyloid beta 40 by 55%, and formic-acid-extractable amyloid beta 42 by 76% and amyloid beta 40 by 62% (p < 0.05). The number of Thioflavin S stained cored plaques was 15.2% higher, which was not a statistically significant difference (p = 0.0542). Amyloid precursor protein, its C-terminal fragments, prion protein, apolipoprotein E and phosphorylated tau did not differ significantly between the groups, and overall astrocyte and microglial staining did not differ significantly, although microglial activation was lower in and around the injection site. The authors conclude that short term focal interleukin-4 expression in the hippocampus leads to exacerbation of amyloid deposition in vivo, possibly through acute suppression of glial clearance, and argue for a cautious re-examination of anti-inflammatory therapies for Alzheimer's disease."
+  },
+  "failure_type": "opposite_result",
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid beta",
+    "neuroinflammation",
+    "interleukin-4",
+    "microglia",
+    "transgenic mouse model",
+    "gene therapy"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "interleukin-4"
+    },
+    {
+      "type": "model",
+      "name": "TgCRND8 amyloid precursor protein transgenic mouse"
+    },
+    {
+      "type": "method",
+      "name": "adeno-associated virus serotype 2/1 mediated hippocampal expression"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/22838967/"
+  },
+  "id": "DF000000079347",
+  "url": "https://deepfind.com/r/DF000000079347",
+  "content_hash": "sha256:b922bf999d5bc883751498c6b613ef42e5b5ab52726fe0bf76eed62aa4d51c95",
+  "field": "Medicine"
+}

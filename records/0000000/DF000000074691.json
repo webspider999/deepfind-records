@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Activity was self-reported for a single week at each age, and 30% of the men at 56 and 47% at 67 reported none. The authors say this may limit the power of the analysis at age 67. Markers were measured only at 67, so change over time is unknown. The result covers mainly white men and not women. It does not cover brain scans of amyloid or tau, or dementia. As an observational study, it cannot show cause."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13490848",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13490848/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Prospective study on physical activity and Alzheimer's disease-related biomarkers.",
+      "authors": "Iso-Markku P, Tu XM, Rissman RA, Gillespie NA, Elman JA, Fennema-Notestine C et al.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "year": "2026",
+      "doi": "10.1002/alz.71755",
+      "pmid": "42619275",
+      "article_types": [
+        "Journal Article",
+        "Twin Study"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results 3.1 and Table 2; also Abstract, results",
+    "evidence_quote": "Age 56 MET hours was not associated with the age 67 Aβ42/40 ratio or p‐tau217 in Model 1, Model 2, or Model 3 (Table 2)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-08"
+  },
+  "summary": "In 564 US men, more self-reported physical activity at age 56 or 67 was not significantly associated with the Alzheimer's blood markers p-tau217 or amyloid ratio at 67, though more activity at 56 went with lower markers of nerve damage and inflammation (published paper).",
+  "claim": "In men without cognitive impairment in midlife, more self-reported physical activity at age 56 or 67 is associated with lower p-tau217 or a higher amyloid beta 42/40 ratio in blood at age 67, which would point to less Alzheimer's pathology.",
+  "tested_on": {
+    "description": "564 men from the Vietnam Era Twin Study of Aging in the USA, all twins who had served in the military. They were cognitively unimpaired at the first visit (mean age 55.9) and gave blood at the later visit (mean age 67.3). Almost all were non-Hispanic.",
+    "sample_size": 564,
+    "sample_unit": "men (546 in the fully adjusted model for activity at age 56)"
+  },
+  "method": {
+    "description": "Prospective cohort study. The men listed their sports, fitness and recreational activity of the preceding week at both ages, and this was turned into energy expenditure (MET hours). At age 67, four blood markers were measured with ultrasensitive assays: p-tau217, the amyloid beta 42/40 ratio, NfL (nerve damage) and GFAP (inflammation of support cells). Regression models allowed for twin pairs. The full models were adjusted for age, ethnicity, body mass index, socioeconomic status, smoking, alcohol, APOE genotype, illnesses and kidney function.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that activity at age 56 was not significantly associated with p-tau217 at 67 (standardised coefficient -0.00, 95% interval -0.08 to 0.07) or with the amyloid beta 42/40 ratio (-0.02, -0.10 to 0.05) in the full model of 546 men. Activity at age 67 was not significantly associated with either marker (0.03, -0.04 to 0.11, and -0.00, -0.08 to 0.08, in 499 men). A negative coefficient means a lower marker with more activity. The other two markers went the expected way: more activity at 56 was associated with lower NfL (-0.10, -0.17 to -0.03) and lower GFAP (-0.08, -0.15 to -0.01). This was seen for moderate-to-vigorous and not for light activity, and the GFAP link was significant only in the full model. Meeting the World Health Organization activity recommendation at 56 was not significantly associated with any of the four markers. Activity at 67 was not significantly associated with NfL or GFAP in the full model. The authors conclude that evidence for physical activity \"as a significant modifier of amyloid accumulation was not found\", and that activity may act by ways that do not involve amyloid or tau.",
+    "effect": {
+      "measure": "standardised regression coefficient of p-tau217 at age 67 on activity (MET hours) at age 56, fully adjusted (below 0 = lower p-tau217 with more activity)",
+      "value": 0.0,
+      "interval_low": -0.08,
+      "interval_high": 0.07,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "physical activity",
+    "p-tau217",
+    "amyloid beta",
+    "blood biomarkers",
+    "midlife",
+    "NfL",
+    "GFAP"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Physical activity"
+    },
+    {
+      "type": "protein",
+      "name": "p-tau217"
+    },
+    {
+      "type": "protein",
+      "name": "Amyloid beta 42/40 ratio"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42619275/"
+  },
+  "id": "DF000000074691",
+  "url": "https://deepfind.com/r/DF000000074691",
+  "content_hash": "sha256:e678354ae6a14c2723d32335ec1c584bf5bf4027284d76a9a39de325c215a0d6",
+  "field": "Medicine"
+}

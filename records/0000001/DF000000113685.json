@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In a pilot trial, cognitive behavioural therapy for insomnia, compared with sleep and lifestyle education, was tested on processing speed over 1 year in 200 cognitively normal older adults with insomnia symptoms; no statistically significant difference (registry entry and published paper).",
+  "claim": "Six weekly sessions of cognitive behavioural therapy for insomnia improve speed of information processing over 1 year more, compared with sleep and lifestyle education, in cognitively normal people aged 60 to 85 with insomnia symptoms.",
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "prevention",
+    "insomnia",
+    "cognitive behavioural therapy for insomnia",
+    "non-drug",
+    "pilot trial"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "cognitive behavioural therapy for insomnia"
+    },
+    {
+      "type": "condition",
+      "name": "Insomnia"
+    }
+  ],
+  "id": "DF000000113685",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A pilot by its authors' account, able to detect a difference of about 0.31 standard deviations; it cannot rule out a smaller one. The people had normal cognition, so there was little room to improve, and one year may be too short. The controls also had weekly sessions with staff. It did not measure who developed dementia and says nothing about people with cognitive impairment."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "SIESTA: Sleep Intervention to Enhance Cognitive Status and Reduce Beta Amyloid",
+      "officialTitle": "SIESTA: Sleep Intervention to Enhance Cognitive Status and Reduce Beta Amyloid",
+      "enrollmentInfo": {
+        "count": 200,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-03-27",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03954210",
+    "record_id": "NCT03954210",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 42298279",
+    "evidence_quote": "Continuous Performance Test (CPT)"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-04-18"
+  },
+  "tested_on": {
+    "description": "People aged 60 to 85 with symptoms of insomnia at least three nights a week and normal cognition (Mini-Mental State Examination 25 or higher). They did not have dementia; the aim was to see whether treating insomnia could help prevent it."
+  },
+  "method": {
+    "description": "Randomised, single-blind by the entry (the paper says that those who collected the data did not know the groups), parallel groups: six weekly one-to-one sessions of cognitive behavioural therapy for insomnia, followed by monthly phone calls up to 1 year (100 people), or six weekly one-to-one sessions of stretching with thinking games, from March 2020 with sleep and lifestyle education instead of the games (100 people). Most sessions were by video.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. The entry and the published paper both call this a pilot meant mainly to estimate effect sizes, though the paper also calls it adequately powered. The published paper reports the primary result, a composite score for speed of information processing (higher is better), over 6 weeks and 1 year: mean difference between the groups 0.017 (95% confidence interval -0.1036 to 0.1376; p-value 0.78). Executive function (-0.0881, -0.2945 to 0.1182; p-value 0.40) and memory (0.4068, -2.3965 to 3.2101; p-value 0.77) did not differ significantly either. The entry lists four tests as primary and posts means at 6 weeks with no test of the difference, therapy first, then education: RBANS total (higher is better) 108.7 (n=95) and 111.2 (n=89), from 105.9 and 108.7 at the start, and the paper found no significant difference on it (-0.028, p-value 0.982); Stroop interference (higher is worse) -0.7 (n=93) and 1.1 (n=87); reaction time (higher is worse) 56.2 (n=90) and 55.8 (n=84); digits forward 6.9 and 6.8, digits backward 5.1 and 5 (higher is better; n=95 and n=89). For reaction time and digits forward the paper gives the two groups' means the other way round. Brain amyloid at 1 year, scanned in a subgroup, did not differ significantly. The therapy did improve insomnia as people rated it themselves: the severity score fell by 8.2 against 5.6 points (p-value 0.0003). Sleep recorded overnight in both groups did not change at 6 weeks or 1 year. No serious adverse events were posted in either group.",
+    "p_value": 0.78
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03954210",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42298279/"
+  },
+  "url": "https://deepfind.com/r/DF000000113685",
+  "content_hash": "sha256:e6ba84b1f745a5965297496e431e91cd6f09e0f4b8a55c432494da9aafdc486d"
+}

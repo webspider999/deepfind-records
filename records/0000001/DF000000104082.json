@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The test used IgG antibodies, a sign of past infection. The authors say it does not cover reactivation of a latent infection, and they suggest repeating it with IgM antibodies. The virus data came from only 1,000 people, and the variants were chosen at a looser threshold than the usual genome-wide one. The authors name low statistical power and false negatives as a limitation. For HSV-1 the interval reaches up to an odds ratio of 1.18, so a modestly higher risk is not ruled out. Only European ancestry was covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8766664",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8766664/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Multigenomics Reveals the Causal Effect of Herpes Simplex Virus in Alzheimer's Disease: A Two-Sample Mendelian Randomization Study.",
+      "authors": "Zhang Y, Qu J, Luo L, Xu Z, Zou X",
+      "journal": "Frontiers in genetics",
+      "year": "2021",
+      "doi": "10.3389/fgene.2021.773725",
+      "pmid": "35069681",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections 3.1 and 3.2, Tables 3 and 5",
+    "evidence_quote": "We found that anti-HSV-1 IgG measurements were not associated with risk of AD (OR, 0.96; 95% CI, 0.79–1.18; p = 0.736), and the same was true for HSV-2 (OR, 1.03; 95% CI, 0.94–1.12; p = 0.533)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "Mendelian randomisation study using published genetic data: genetically predicted antibody (IgG) levels against herpes simplex virus type 1 or type 2 were not significantly associated with the risk of Alzheimer's disease in people of European ancestry (published paper).",
+  "claim": "Herpes simplex virus infection, type 1 or type 2, measured as genetically predicted IgG antibodies against the virus, causally raises the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Published genetic summary data. For the virus: the French Milieu Interieur cohort of 1,000 people aged 20 to 70 years. For the disease: the International Genomics of Alzheimer's Project, people of European ancestry, with 17,008 patients and 37,154 controls in the paper's table."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. Variants linked to anti-HSV-1 IgG (6 variants) or anti-HSV-2 IgG (13 variants) at p < 1 × 10^-5 stood in for infection. Their link with Alzheimer's disease was combined with the inverse-variance weighted method, and checked with the weighted median and MR-Egger methods. Tests for outliers, heterogeneity and variants acting by other routes were added.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports that genetically predicted HSV-1 IgG was not associated with Alzheimer's risk: odds ratio 0.96 (95% CI 0.79 to 1.18, p = 0.736), where above 1 means higher risk. The same held for HSV-2 IgG: odds ratio 1.03 (95% CI 0.94 to 1.12, p = 0.533). The weighted median gave 0.97 (p = 0.833) for HSV-1 and 1.08 (p = 0.121) for HSV-2. MR-Egger gave 0.79 (p = 0.653) and 0.95 (p = 0.764). No outliers were found. The HSV-2 variants differed more from each other than expected by chance (p = 0.04). The authors conclude that HSV infection does not appear to be a genetically valid target of intervention in Alzheimer's disease.",
+    "p_value": 0.736,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease, genetically predicted anti-HSV-1 IgG, inverse-variance weighted (above 1 = higher risk)",
+      "value": 0.96,
+      "interval_low": 0.79,
+      "interval_high": 1.18,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "herpes simplex virus",
+    "infection hypothesis"
+  ],
+  "entities": [
+    {
+      "type": "organism",
+      "name": "Herpes simplex virus type 1"
+    },
+    {
+      "type": "organism",
+      "name": "Herpes simplex virus type 2"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35069681/"
+  },
+  "id": "DF000000104082",
+  "url": "https://deepfind.com/r/DF000000104082",
+  "content_hash": "sha256:acaba4c7a9ad5b64078027d358395bb5af5636047bba5c29dfe762c1927044e5",
+  "field": "Medicine"
+}

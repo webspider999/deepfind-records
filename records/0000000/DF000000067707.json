@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This was a small pilot study. The interval is very wide and includes both a much lower and a much higher risk, so it does not show that ε4 is unrelated to Alzheimer's disease in Uganda. Only three people in each group had the ε3/ε3 reference genotype. The genotypes departed from the expected balance (Hardy-Weinberg equilibrium) in both groups. The authors say that in the controls this suggests population substructure, stratification or technical artifacts. The ε4 variant was far more common than in other African ancestry data. Diagnosis was clinical, and the patients were older than the controls. The result does not cover other African populations."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12074064",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12074064/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Apolipoprotein E (APOE) and Alzheimer's disease risk in a Ugandan population: A pilot case-control study.",
+      "doi": "10.1097/MD.0000000000042407",
+      "pmid": "40355218"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; numbers in full text, Table 2",
+    "evidence_quote": "No significant association was found between the APOE genotype or allele dosage and AD risk after adjusting for age, sex, and education."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "A pilot case-control study in Uganda tested whether the APOE ε4 gene variant is more common in 45 people with Alzheimer's disease than in 42 healthy controls, and found no statistically significant association after adjusting for age, sex and education (87 people, published paper).",
+  "claim": "Carrying more copies of the APOE ε4 gene variant is associated with a higher risk of Alzheimer's disease in older adults in Uganda.",
+  "tested_on": {
+    "description": "87 people aged 60 years or older in Uganda: 45 with Alzheimer's disease diagnosed clinically (ICD-11 and DSM-5 criteria, by two psychiatrists and a neuropsychologist) and 42 cognitively healthy controls, mostly spouses of participants. The patients were older (mean 79.62 against 73.02 years).",
+    "sample_size": 87,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Pilot case-control study. APOE variants (ε2, ε3, ε4) were read from blood DNA by polymerase chain reaction. Logistic regression, adjusted for age, sex and education, tested the association of each APOE genotype and of the number of ε4 or ε2 copies with Alzheimer's disease. Further models looked at how age, ε4 and education act together.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between APOE ε4 and Alzheimer's disease. The ε4 variant made up 43.3% of APOE copies in patients and 44% in controls. For the number of ε4 copies the adjusted odds ratio was 0.81 (95% CI 0.2 to 3.35, P = .763), where above 1 would mean higher risk. The ε3/ε4 genotype against ε3/ε3 gave 0.58 (95% CI 0.09 to 3.64, P = .547). The number of ε2 copies was not significantly associated either (0.52, 95% CI 0.11 to 2.14, P = .371). In one model the predicted probability of Alzheimer's disease rose with age more clearly in ε4 carriers, and the authors give P < .05 for that interaction. After adjustment for education and sex the interaction between age and ε4 was not significant (P = .267). The authors conclude that no statistically significant relationship was observed in this cohort, that this \"may be due to the limited sample size\", and that larger studies are needed.",
+    "p_value": 0.763,
+    "effect": {
+      "measure": "adjusted odds ratio of Alzheimer's disease per copy of APOE ε4; above 1 means higher risk",
+      "value": 0.81,
+      "interval_low": 0.2,
+      "interval_high": 3.35,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "APOE",
+    "genetics",
+    "Uganda"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "APOE (ε4 allele)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40355218/"
+  },
+  "id": "DF000000067707",
+  "url": "https://deepfind.com/r/DF000000067707",
+  "content_hash": "sha256:2d5084ec8e6a36da476c73e9c9467b9570bb651c4a863d85ee546d5c5b66d141",
+  "field": "Medicine"
+}

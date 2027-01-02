@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "With 30 people the trial could not rule out a benefit over sham, and the authors name the small sample and limited statistical power as a limitation. They also say that blinding and the random sequence were not well evaluated and that the donepezil dose was not well defined. Only one stimulation pattern, 6 weeks of treatment and 6 weeks of follow-up were tested. Only 10 people had moderate disease. The paper names no single main outcome."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5464918",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5464918/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "Repetitive transcranial magnetic stimulation improves cognitive function of Alzheimer's disease patients.",
+      "authors": "Zhao J, Li Z, Cong Y, Zhang J, Tan M, Zhang H et al.",
+      "journal": "Oncotarget",
+      "year": "2017",
+      "doi": "10.18632/oncotarget.13060",
+      "pmid": "27823981",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; numbers in Results, Table 2",
+    "evidence_quote": "In this work, data from 30 AD patients revealed that there was no obvious interaction effect of time-by-group."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017-05"
+  },
+  "summary": "Small randomised trial in Alzheimer's disease, all on standard drugs: scores on three of four cognitive tests improved from baseline with 6 weeks of 20 Hz magnetic brain stimulation, but change over time did not differ significantly from sham on any of four tests (30 people, published paper).",
+  "claim": "Six weeks of daily 20 Hz repetitive transcranial magnetic stimulation over parietal and posterior temporal areas, added to cholinesterase inhibitor treatment, improves scores on cognitive tests more than sham stimulation in people with mild to moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "30 people with Alzheimer's disease by DSM-IV criteria in China (study approved by Qilu Hospital of Shandong University), with a Mini-Mental State Examination score of 18 to 26 and a Clinical Dementia Rating of 1 or 2. 17 received stimulation (12 mild, 5 moderate) and 13 sham (8 mild, 5 moderate). Mean age was 70.8 years.",
+    "sample_size": 30,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Randomised, double-blind, sham-controlled trial. The stimulation group had 30 sessions in 6 weeks (one a day, 5 days a week) of 20 Hz stimulation at three brain areas, among sites P3/P4 and T5/T6, each followed by a few cognitive tasks. The sham group had the coil placed at the same areas and heard recorded sounds without stimulation. All patients kept their basic treatment such as cholinesterase inhibitors and donepezil. ADAS-cog (higher is worse), MMSE, MoCA and the WHO-UCLA auditory verbal learning test (higher is better) were given before, right after, and 6 weeks after treatment, and analysed by repeated-measures analysis of covariance.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports that the time-by-group interaction was not statistically significant on any of the four tests: ADAS-cog p = 0.332, MMSE p = 0.557, MoCA p = 0.552, verbal learning test p = 0.667. Both groups improved. ADAS-cog went from 22.6 to 16.8 with stimulation and from 24.2 to 21.2 with sham by 6 weeks after treatment, and MMSE from 22.2 to 25.5 and from 22.8 to 24.2. Within the stimulation group the change from baseline at that time was significant for ADAS-cog (p = 0.013), MMSE (p = 0.017) and verbal learning (p = 0.039) but not MoCA (p = 0.063), and within the sham group it was not significant on any test. The text says that people with mild disease improved significantly more on ADAS-cog and MMSE than those on sham, while the table gives interaction p-values of 0.263 and 0.639 for them. Three people, two on stimulation and one on sham, had mild headache and fatigue after the first treatment. The authors themselves conclude that the stimulation improves cognition, memory and language, especially at the mild stage, and recommend it alongside cholinesterase inhibitors."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "repetitive transcranial magnetic stimulation",
+    "rTMS",
+    "cognition",
+    "sham-controlled trial",
+    "China"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "repetitive transcranial magnetic stimulation (rTMS)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27823981/"
+  },
+  "id": "DF000000088562",
+  "url": "https://deepfind.com/r/DF000000088562",
+  "content_hash": "sha256:c46a8550b47a158547a8ef4147c3c0caff882b9a3d569e392c5a0687b3be64bc",
+  "field": "Medicine"
+}

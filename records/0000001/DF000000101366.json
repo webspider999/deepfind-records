@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study was small, and the authors say that this may partly explain why it disagrees with earlier work. They add that the MMSE and ADAS-cog are global tests that may not be sensitive enough. People with the fastest and slowest decline were picked, so the group is not typical of all patients. The analysis was exploratory and not every test was corrected for multiple comparisons. It does not cover brain scans, longer follow-up, or people before dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8119968",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8119968/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "NFL strongly correlates with TNF-R1 in the plasma of AD patients, but not with cognitive decline.",
+      "authors": "Delaby C, Julian A, Page G, Ragot S, Lehmann S, Paccalin M",
+      "journal": "Scientific reports",
+      "year": "2021",
+      "doi": "10.1038/s41598-021-89749-5",
+      "pmid": "33986423",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Discussion; numbers in Results, section Association between plasma biomarkers and cognitive decline",
+    "evidence_quote": "Interestingly, we found no association between NFL and cognitive decline in AD patients, which is in contradiction with previously published work"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-05"
+  },
+  "summary": "In a two-year cohort study, blood levels of neurofilament light, a marker of nerve cell damage, at the start showed no statistically significant association with later decline on two cognitive tests in people with Alzheimer's disease (40 people, published paper).",
+  "claim": "In people with Alzheimer's disease, the plasma level of neurofilament light at baseline, or its change during follow-up, is associated with cognitive decline over two years on the MMSE and ADAS-cog scales.",
+  "tested_on": {
+    "description": "40 people with Alzheimer's disease (10 men and 30 women, mean age 78 years) from the French Cytocogma cohort, with an MMSE score between 16 and 25 at entry; 29 of the 40 were taking a symptomatic Alzheimer's treatment. They were chosen from 109 participants: 20 with the fastest and 20 with the slowest decline on the MMSE.",
+    "sample_size": 40,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study using part of an existing cohort. Neurofilament light and eight inflammation markers were measured in plasma at baseline, 12 months and 24 months. Cognition was scored with the MMSE (lower is worse) and the ADAS-cog (higher is worse). Decline was the 24-month score minus the baseline score. Links were tested with Spearman correlations.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that neurofilament light at baseline did not correlate significantly with cognitive decline during follow-up, either on the ADAS-cog (rho = 0.24, p = 0.1426) or on the MMSE (rho = -0.20, p = 0.2166). Changes in neurofilament light during follow-up were also not significantly associated with changes in the cognitive scores, in slow or in fast decliners. Some results pointed the other way. Neurofilament light correlated with the ADAS-cog score at 12 months (rho = 0.32, p = 0.0490) and at 24 months (rho = 0.35, p = 0.0333), and with the MMSE score at 24 months (rho = -0.45, p = 0.006). It also correlated with the inflammation marker TNF-R1 at 12 months (rho = 0.41) and 24 months (rho = 0.69), and at baseline (rho = 0.60). None of the inflammation markers correlated with changes in the cognitive scores. The authors state that the lack of association with decline contradicts earlier published work."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "neurofilament light",
+    "blood biomarker",
+    "cognitive decline",
+    "prognosis",
+    "inflammation"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Neurofilament light chain (plasma)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33986423/"
+  },
+  "id": "DF000000101366",
+  "url": "https://deepfind.com/r/DF000000101366",
+  "content_hash": "sha256:5a358fcb9d97bf189fafda0a0d942ce0271573d067d3a1e7a99a616e21c86cb4",
+  "field": "Medicine"
+}

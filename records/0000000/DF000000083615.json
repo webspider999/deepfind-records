@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers one Swedish memory clinic with a mean MMSE of 21 in the Alzheimer's group and plasma taken without fasting. The authors note that their patients were on average younger than in the earlier study and may have been at an earlier stage, and that the earlier study used serum. The paper gives no power calculation or confidence interval for the difference. A study at one time point does not show whether low levels come before the disease. The tests against cerebrospinal fluid markers were in small groups."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4324431",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4324431/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Antibodies against phosphorylcholine are not altered in plasma of patients with Alzheimer's disease.",
+      "authors": "Silajdžić E, Björkqvist M, Hansson O",
+      "journal": "BMC neurology",
+      "year": "2015",
+      "doi": "10.1186/s12883-015-0260-1",
+      "pmid": "25651913",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Discussion, first paragraph; numbers in Results and Table 1",
+    "evidence_quote": "Thus, our results do not substantiate the observations of Eriksson et al. [15]."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015-02"
+  },
+  "summary": "Case-control study in Sweden: plasma IgM antibodies against phosphorylcholine were not significantly lower in people with Alzheimer's disease or other dementias than in controls, not repeating an earlier report (125 people with Alzheimer's disease, 176 controls, published paper).",
+  "claim": "Plasma levels of IgM antibodies against phosphorylcholine (anti-PC) are lower in people with Alzheimer's disease than in controls without cognitive symptoms.",
+  "tested_on": {
+    "description": "People from a memory clinic in Malmö, Sweden: 125 with probable Alzheimer's disease by NINCDS-ADRDA criteria (mean age 76 years, 72% women), 19 with vascular dementia and 63 with other dementias (dementia with Lewy bodies, frontotemporal dementia or Parkinson's disease with dementia), and 176 healthy volunteers without cognitive symptoms (mean age 74 years, 63% women).",
+    "sample_size": 383,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control study. IgM antibodies against phosphorylcholine were measured in plasma with the same commercial enzyme immunoassay (CVDefine) that the earlier study by Eriksson et al. had used in serum. The groups were compared by one-way analysis of variance. Linear regression tested the relation to Mini-Mental State Examination (MMSE) scores and, in 36 controls and 31 people with Alzheimer's disease, to amyloid beta 42, total tau and phosphorylated tau in cerebrospinal fluid.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports mean antibody levels of 73.4 U/ml (SD 25.4) in Alzheimer's disease and 73.3 U/ml (SD 29.9) in controls, with 65.3 U/ml in vascular dementia and 66.2 U/ml in other dementias. The levels did not differ significantly between the groups (ANOVA, p 0.23). They were not correlated with MMSE scores in any group, nor with the cerebrospinal fluid markers in the Alzheimer's group. In controls only, they were significantly associated with total tau in cerebrospinal fluid (p < 0.012). The authors conclude that their results do not substantiate the lower levels in Alzheimer's disease and dementia reported by Eriksson et al., and that these antibodies are not useful as a biomarker for Alzheimer's disease.",
+    "p_value": 0.23
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "anti-phosphorylcholine antibodies",
+    "IgM",
+    "blood biomarker",
+    "replication",
+    "Sweden"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "IgM antibodies against phosphorylcholine (anti-PC)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25651913/"
+  },
+  "id": "DF000000083615",
+  "url": "https://deepfind.com/r/DF000000083615",
+  "content_hash": "sha256:d05d876f03b738ab70d48c6ca7d08a4b4b17b41991da5f0eff26d42a7d782fca",
+  "field": "Medicine"
+}

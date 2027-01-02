@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The finding concerns one pathological constituent, extracellular sortilin, and does not bear on the amyloid, neuritic or tau pathology these models do show. It covers three mouse lines at the stated ages, two macaque species at 29 to 34 years, and two sortilin antibodies on fixed sections plus immunoblots of frontal cortex; another antibody, another epitope, a more sensitive method, other mouse lines, older animals or other brain regions and species could give a different result, and a lack of labelling by these methods does not rule out small amounts of the fragments. Group sizes were 4 to 8 animals, and the human comparison rested on 4 brains."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5978992",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5978992/",
+    "licence": "CC BY 4.0|PUBLICDOMAINZERO 1.0",
+    "original_labels": {
+      "title": "Lack of human-like extracellular sortilin neuropathology in transgenic Alzheimer's disease model mice and macaques.",
+      "doi": "10.1186/s13195-018-0370-2",
+      "pmid": "29690919"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; also full text, section Results, extracellular sortilin deposition was not visualized in transgenic mouse and monkey brains with cerebral amyloidosis",
+    "evidence_quote": "The C-terminal sortilin antibody, which labeled senile plaques in the AD human cerebral sections, did not display extracellular immunolabeling in the transgenic mouse or aged monkey brain sections with Aβ deposition."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018"
+  },
+  "summary": "Comparative immunohistochemical study of brain tissue: a C-terminal sortilin antibody that labelled plaques in human Alzheimer's cortex showed no plaque-like extracellular labelling in APP/PS1, 5xFAD or 3xTg-AD mice or in aged macaques with amyloid plaques (mice and monkeys, published paper).",
+  "claim": "Transgenic Alzheimer's disease model mice (APP/PS1, 5xFAD and 3xTg-AD) and aged macaque monkeys with cerebral amyloid deposition reproduce the extracellular sortilin deposition at neuritic plaques seen in the human Alzheimer's brain.",
+  "tested_on": {
+    "description": "Post-mortem brain tissue from APP/PS1 mice at 14 months (8), 5xFAD mice at 8 months (4) and 3xTg-AD mice at 22 months (4), all with established cerebral amyloid pathology, plus pre-plaque mice of the same lines, C57BL/6 mice at 6 months (8) as negative controls, 4 aged rhesus and 3 aged cynomolgus monkeys (29 to 34 years) with cerebral amyloid lesions, 4 middle-aged or old rhesus monkeys without amyloid, and 4 human brains with a history of dementia, Braak stage IV or above, as positive controls.",
+    "sample_size": 16,
+    "sample_unit": "transgenic mice"
+  },
+  "method": {
+    "description": "Comparative immunohistochemical and immunoblot study. Sections from transgenic mice, monkeys and human cases were batch-processed in parallel with a rabbit antibody against the intracellular C-terminal domain of sortilin (ab16640), a goat antibody against the extracellular domain, the amyloid beta antibody 6E10, a BACE1 antibody to mark neuritic clusters, and two phospho-tau antibodies, visualised with the avidin-biotin complex method, and with double immunofluorescence for sortilin and amyloid beta. Frontal cortical lysates (4 per group) were immunoblotted for sortilin, human amyloid precursor protein and phospho-tau, quantified against GAPDH and compared by the Kruskal-Wallis test with Dunn's post hoc comparison.",
+    "design": "comparative immunohistochemical study of brain tissue"
+  },
+  "outcome": {
+    "description": "The published paper reports that the C-terminal sortilin antibody labelled neuronal somata and dendrites in all mouse and monkey brains, as in middle-aged human brain, but showed no plaque-like extracellular labelling anywhere in the brains of 14-month-old APP/PS1, 8-month-old 5xFAD or 22-month-old 3xTg-AD mice, or in aged rhesus and cynomolgus monkeys, even though adjacent sections from the same animals showed extensive 6E10-labelled amyloid plaques and BACE1-labelled neuritic clusters, and human sections processed in the same batch showed both neuronal and plaque-like sortilin labelling. On Western blots the sortilin fragment of about 15 kDa was not readily seen in any mouse cortical lysate but was present in human tissue, while the full-length sortilin band of about 100 kDa was comparable between groups. The authors conclude that the neuritic plaques of transgenic mouse brains represent an incomplete form of this pathological hallmark, and that species-related factors govern the formation of sortilin fragments."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "sortilin",
+    "neuritic plaques",
+    "animal model validity",
+    "transgenic mouse model",
+    "macaque",
+    "neuropathology"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "sortilin"
+    },
+    {
+      "type": "model",
+      "name": "APP/PS1, 5xFAD and 3xTg-AD transgenic mice"
+    },
+    {
+      "type": "organism",
+      "name": "Macaca mulatta and Macaca fascicularis"
+    },
+    {
+      "type": "method",
+      "name": "C-terminal sortilin immunohistochemistry"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29690919/"
+  },
+  "id": "DF000000091957",
+  "url": "https://deepfind.com/r/DF000000091957",
+  "content_hash": "sha256:b5063db5845b3c5853bfabb5ba7cbc8ab3230c40396ca21a11f5ec2b5dbe862d",
+  "field": "Medicine"
+}

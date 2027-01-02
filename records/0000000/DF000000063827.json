@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only two ages were tested, 3 to 4 and 9 to 10 months, so later ages are not covered, and this line may yet lose hearing after 10 months. Hearing was judged by brainstem response thresholds under anaesthesia, not by behaviour, and cochlear measures such as otoacoustic emissions or hair cell counts were not made. With 10 mice per genotype at the first assessment and 7 PS19 mice at the second, small threshold differences cannot be ruled out, and the paper reports no power calculation. Sexes were pooled and the PS19 sex balance shifted after three mice died. The result covers the PS19 tau model only, not amyloid models such as APP and PS1 or 5xFAD, in which others have reported early hearing loss. Mouse work does not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11240211",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11240211/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Auditory brainstem response audiometry in tauopathy mouse model of human Alzheimer's disease.",
+      "authors": "Burke K, Screven LA, Vicencio-Jimenez S, Lauer AM",
+      "journal": "JASA express letters",
+      "year": "2024",
+      "doi": "10.1121/10.0026602",
+      "pmid": "38980136",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 3 Results and discussion, first paragraph, and section 4 Conclusion",
+    "evidence_quote": "Compared to wild types, aging PS19 mice did not show accelerated hearing loss but did show latency differences in centrally generated ABR waveform components."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-07"
+  },
+  "summary": "Controlled animal experiment: auditory brainstem response thresholds showed no statistically significant difference between PS19 P301S tauopathy mice and wild-type mice at 3 to 4 and at 9 to 10 months, 7 to 10 mice per group, although wave 2 and wave 3 latencies were delayed (published paper).",
+  "claim": "Mice carrying the human P301S tau mutation (PS19 line) lose hearing faster with age than wild-type mice, measured as auditory brainstem response thresholds to clicks and to 8, 12, 16, 24 and 32 kHz tones at 3 to 4 months and again at 9 to 10 months, after neurofibrillary tangles appear in the brainstem.",
+  "tested_on": {
+    "description": "Male and female PS19 transgenic mice from the Jackson Laboratory, B6;C3-Tg(Prnp-MAPT*P301S)PS19Vle/J, which express 1N4R human tau with the P301S mutation under the mouse prion promoter, and wild-type control mice from the same supplier. Twenty mice were followed, 10 PS19 (five male, five female) and 10 wild type (five male, five female), tested at 3 to 4 months, before brainstem tangles form, and at 9 to 10 months, after they form.",
+    "sample_size": 7,
+    "sample_unit": "PS19 mice at the 9 to 10 month assessment, against 10 wild-type mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment in which the same mice were tested twice. Auditory brainstem responses were recorded under anaesthesia with 100 mg/kg ketamine and 20 mg/kg xylazine, body temperature held at 37 degrees Celsius, with subdermal electrodes at the vertex and bulla. Free-field clicks and 5 ms tones at 8, 12, 16, 24 and 32 kHz were presented from 90 down to 10 dB re 20 micropascals in 10 dB steps, 512 presentations averaged per level. Thresholds were read by two experienced observers who did not know the genotype or age, and waves 1 to 5 at 90 dB were measured for amplitude and latency. Genotype, age and stimulus were compared in linear mixed effects models with Tukey adjusted post hoc tests. Three PS19 mice died between the two assessments, so 7 PS19 mice (two male, five female) and 10 wild type mice contributed at 9 to 10 months.",
+    "design": "controlled animal experiment, longitudinal auditory brainstem response audiometry"
+  },
+  "outcome": {
+    "description": "The published paper reports that thresholds were similar in PS19 and wild-type mice at both ages, with no significant main effect of genotype and no significant interaction involving genotype. Averaged across stimuli and genotypes, thresholds rose slightly with age, 28.8 dB plus or minus 1.98 dB at 3 to 4 months against 32.2 dB plus or minus 2.09 dB at 9 to 10 months, F = 4.82, p = 0.03, and varied with frequency as expected, F = 41.54, p below 2.2 times ten to the minus sixteenth. Two findings went the other way for central measures. Wave 2 latency in milliseconds was longer in PS19 than wild-type mice at 9 to 10 months, 2.34 plus or minus 0.0346 against 2.25 plus or minus 0.0301, p = 0.04. Wave 3 latency was also longer at that age, 3.15 plus or minus 0.0445 against 3.01 plus or minus 0.0375, p = 0.017, and for 16 kHz tones, 3.17 plus or minus 0.0578 against 2.92 plus or minus 0.0558, p = 0.002. Wave 3 amplitude showed a genotype by age interaction, F = 7.66, p = 0.006, with a significant difference between the two ages in PS19 mice only, p = 0.0001 (the text does not say in which direction), and wave 4 amplitude showed a genotype by age interaction, F = 4.83, p = 0.029, with no significant post hoc comparison. The authors conclude that PS19 mice do not show accelerated age-related hearing loss and that the latency findings point to mild central auditory dysfunction without overt hearing loss."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "tauopathy",
+    "P301S",
+    "PS19 mice",
+    "auditory brainstem response",
+    "hearing loss",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "P301S tau"
+    },
+    {
+      "type": "gene",
+      "name": "MAPT"
+    },
+    {
+      "type": "model",
+      "name": "PS19 (B6;C3-Tg(Prnp-MAPT*P301S)PS19Vle/J) mouse"
+    },
+    {
+      "type": "method",
+      "name": "auditory brainstem response audiometry"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38980136/"
+  },
+  "id": "DF000000063827",
+  "url": "https://deepfind.com/r/DF000000063827",
+  "content_hash": "sha256:1e7a2af406162fafde061ff629d0f81f8a433485676f604b560b6c93dd528773",
+  "field": "Medicine"
+}

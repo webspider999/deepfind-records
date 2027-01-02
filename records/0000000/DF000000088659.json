@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Both markers were already close to perfect separation, so there was little room to show an improvement, and the paper gives no interval or p-value for the comparison of areas. Not every sample was measured: amyloid beta 43 was available for 50 of 66 early-onset patients and 23 of 39 older controls. The groups were clear-cut cases and healthy controls. The result does not cover mild or very early disease, the separation of Alzheimer's from other dementias, or people with onset between 63 and 67 years, who were left out."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5487529",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5487529/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Cerebrospinal Fluid Aβ43 Is Reduced in Early-Onset Compared to Late-Onset Alzheimer's Disease, But Has Similar Diagnostic Accuracy to Aβ42.",
+      "authors": "Lauridsen C, Sando SB, Møller I, Berge G, Pomary PK, Grøntvedt GR et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2017",
+      "doi": "10.3389/fnagi.2017.00210",
+      "pmid": "28701950",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, discussion; full text, section Results, Table 2",
+    "evidence_quote": "However, the level of Aβ43 in CSF shows no improvement over Aβ42 regarding diagnostic accuracy."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017"
+  },
+  "summary": "Case-control study in Norway: amyloid beta 43 in spinal fluid separated people with early- or late-onset Alzheimer's disease from controls well, but not significantly better than the established marker amyloid beta 42 (91 patients and 80 controls, published paper).",
+  "claim": "Amyloid beta 43 in cerebrospinal fluid separates people with early-onset or late-onset Alzheimer's disease from cognitively intact people of similar age group with higher diagnostic accuracy than amyloid beta 42 does.",
+  "tested_on": {
+    "description": "Ethnic Norwegians. 91 patients with Alzheimer's disease by NINCDS-ADRDA criteria: 66 aged 62 years or younger at onset and 25 aged 68 or older at onset. 80 controls: 41 aged 62 or younger and 39 aged 68 or older, either volunteers or people examined at the clinic in whom no neurological condition was found.",
+    "sample_size": 171,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control diagnostic study in one hospital in Trondheim. Amyloid beta 43 and amyloid beta 42 were measured in spinal fluid with commercial laboratory kits (ELISA). Receiver operating characteristic (ROC) curves were drawn for each peptide, separately for the younger and older groups. The areas under the curves (AUC, higher means better separation) were compared by the DeLong method. Because of multiple testing, p below 0.01 counted as significant.",
+    "design": "case-control diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference in AUC between the two peptides. In the younger groups the AUC was 0.96 for amyloid beta 43 (sensitivity 96%, specificity 89%) and 0.93 for amyloid beta 42 (92% and 84%). In the older groups it was 0.94 for amyloid beta 43 (79% and 100%) and 0.93 for amyloid beta 42 (84% and 94%). Both peptides were clearly lower in patients than in controls (p < 0.001). Amyloid beta 43, unlike amyloid beta 42, was significantly lower in early-onset than in late-onset disease (14.8 against 21.8 pg/ml, p < 0.001). The authors conclude that amyloid beta 43 shows no improvement over amyloid beta 42 in diagnostic accuracy."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "early-onset Alzheimer's disease",
+    "cerebrospinal fluid",
+    "biomarker",
+    "diagnosis",
+    "amyloid beta 43",
+    "amyloid beta 42"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "amyloid beta 43"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta 42"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28701950/"
+  },
+  "id": "DF000000088659",
+  "url": "https://deepfind.com/r/DF000000088659",
+  "content_hash": "sha256:5f9c8f9f57b595567780bc76b81837e5094a7d9f681ecee23f8f6ebc2ae6e278",
+  "field": "Medicine"
+}

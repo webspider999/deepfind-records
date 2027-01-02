@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000114946",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "In the phase 3 evoke trial, oral semaglutide 14 mg once daily was tested against placebo on a dementia rating (CDR-SB) over 104 weeks in early Alzheimer's disease; the sponsor reports it did not slow decline significantly (1,855 randomised, registry entry and company announcement).",
+  "claim": "In the evoke trial, oral semaglutide 14 mg once daily slows progression (Clinical Dementia Rating Sum of Boxes at week 104) more than placebo in people aged 55 to 85 with mild cognitive impairment or mild dementia due to Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 55 to 85 with mild cognitive impairment or mild dementia due to Alzheimer's disease, amyloid confirmed by brain scan or spinal fluid, and an MMSE score of 22 or more. Approved Alzheimer's medicines were allowed at a stable dose. People with brain scans suggesting marked small vessel disease could not join.",
+    "sample_size": 1855,
+    "sample_unit": "participants randomised"
+  },
+  "method": {
+    "description": "Phase 3, randomised 1 to 1, double-blind: oral semaglutide 14 mg or placebo once daily, on top of usual care, raised gradually to that dose, for a planned 156 weeks: 104 weeks of main treatment and a 52-week extension.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "The sponsor, Novo Nordisk, announced on 24 November 2025 that semaglutide was not superior to placebo on the primary outcome, change in the Clinical Dementia Rating Sum of Boxes (0 to 18; higher is worse) from baseline to week 104. The announcement gives no difference, interval or p value. It covers this trial and its sister trial together and says neither showed superiority. It says Alzheimer's biomarkers improved in both trials, without figures, and that this did not turn into slower progression. It calls the drug's safety in line with earlier semaglutide trials, without counts. The company said it would end the one-year extension because of the efficacy results. The registry entry, last verified 2026-07, says completed, shows no posted results and lists 1,840 participants where the announcement gives 1,855. The entry says completed although the extension was cut short. The result is also written up in a peer-reviewed paper, linked here, which gives the difference, interval and p value; this record does not repeat them, so read the paper to judge how clear the lack of effect is."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers tablets at doses up to 14 mg a day for about two years in people who already had symptoms and confirmed amyloid. It does not cover injected semaglutide, other doses, prevention in people without symptoms, or other drugs of the same kind."
+  },
+  "confidence_tier": "published",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer's disease",
+    "semaglutide",
+    "GLP-1 receptor agonist"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Semaglutide"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04777396",
+    "report": "https://doi.org/10.1016/S0140-6736(26)00459-9"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04777396",
+    "url": "https://clinicaltrials.gov/study/NCT04777396",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-26",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the registry entry and the sponsor's announcement of 24 November 2025 (https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916462); classification added by DeepFind.",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "hasResults": false,
+      "acronym": "EVOKE",
+      "enrollmentInfo": {
+        "count": 1840,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ]
+    }
+  },
+  "origin": "import",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "missing-failures, 2026-12-26",
+    "evidence_location": "Sponsor's announcement, 24 November 2025; registry entry for who joined, dates and enrolment"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-11-24"
+  },
+  "url": "https://deepfind.com/r/DF000000114946",
+  "content_hash": "sha256:6da97e2bbaa1fdb87242c43f0cdf432e4f324b75ecb5a90313743024dcbc7cb7"
+}

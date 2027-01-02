@@ -1,0 +1,86 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers genetically predicted periodontitis in mainly European populations, not other ancestries, not the severity of gum disease and not the effect of treating it. The authors used a looser threshold (5 × 10^-6) to pick the periodontitis variants, so these were more weakly tied to the disease. FinnGen cases came from diagnosis codes rather than clinical examination. The data were not split by age, so an effect in a particular period such as midlife could be missed. Some outcome groups were small, for example 444 cases of vascular dementia and 129 of frontotemporal dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11100120",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11100120/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "No genetic causal associations between periodontitis and brain atrophy or cognitive impairment: evidence from a comprehensive bidirectional Mendelian randomization study.",
+      "authors": "Deng Z, Li J, Zhang Y, Zhang Y",
+      "journal": "BMC oral health",
+      "year": "2024",
+      "doi": "10.1186/s12903-024-04367-7",
+      "pmid": "38755584",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results",
+    "evidence_quote": "Within the exploration cohort, the forward MR analysis did not reveal a causal link between periodontitis and either brain atrophy or cognitive impairment."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-05"
+  },
+  "summary": "A Mendelian randomisation study tested whether genetically predicted gum disease (periodontitis) causes brain atrophy, poorer cognition or dementia, including Alzheimer's disease, in people of mainly European descent, and found no statistically significant causal association (published paper).",
+  "claim": "Genetically predicted periodontitis is causally associated with brain atrophy (cortical thickness, cortical surface area, hippocampal volume) and with cognitive impairment, including Alzheimer's disease, in people of mainly European descent.",
+  "tested_on": {
+    "description": "Summary genetic data from published genome-wide association studies of people of predominantly European descent. Periodontitis: 17,353 cases and 28,210 controls from the GLIDE consortium (exploration cohort), and 4,434 cases and 259,234 controls from FinnGen (replication cohort). Alzheimer's disease: 85,934 cases or proxy cases and 401,577 controls."
+  },
+  "method": {
+    "description": "Two-cohort, bidirectional Mendelian randomisation, a method that uses gene variants linked to an exposure to test whether it causes an outcome. Outcomes were cortical thickness, cortical surface area, left and right hippocampal volume, four cognitive measures, and Alzheimer's disease, Lewy body dementia, vascular dementia and frontotemporal dementia. The main analysis was inverse variance weighting. P below 0.0021 counted as significant after correction for multiple tests, and P from 0.0021 to below 0.05 as suggestive. The reverse direction was also tested.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant causal association of genetically predicted periodontitis with any measure of brain atrophy or cognitive impairment in the exploration cohort. For cortical thickness the estimate was -0.005 (95% CI -0.014 to 0.004, P = 0.301), and for left hippocampal volume -5.224 (95% CI -24.303 to 13.856, P = 0.592). The replication cohort gave the same picture: cortical thickness -0.002 (95% CI -0.006 to 0.002, P = 0.263) and left hippocampal volume -6.360 (95% CI -19.149 to 6.43, P = 0.330). Early-onset and late-onset Alzheimer's disease, analysed separately in the exploration cohort, also showed no causal relationship with periodontitis. In the reverse direction, genetically predicted Alzheimer's disease was linked to lower odds of periodontitis in the exploration cohort (odds ratio 0.917, 95% CI 0.845 to 0.995, P = 0.038), which did not pass the correction for multiple tests. The authors conclude that there is a lack of substantial evidence for a causal connection in either direction."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "periodontitis",
+    "Mendelian randomisation",
+    "brain atrophy",
+    "cognitive impairment"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Periodontitis (genetically predicted)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38755584/"
+  },
+  "id": "DF000000063051",
+  "url": "https://deepfind.com/r/DF000000063051",
+  "content_hash": "sha256:c04d0a9d2692157fb91a7d2c20e1de82381075acd5ce12274ce8182de5a629b2",
+  "field": "Medicine"
+}

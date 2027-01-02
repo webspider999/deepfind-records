@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers illnesses present in later life, not in midlife, in volunteers for brain donation, who the authors say are likely healthier than the wider population. Conditions were mostly self-reported and some could be missed, and most conditions other than cancer and diabetes were uncommon, which may have limited statistical power. The authors also name possible survivorship bias, which could create an apparent negative association. Processes such as synapse loss or inflammation were not measured. The study is observational."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7615979",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7615979/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Associations between multimorbidity and neuropathology in dementia: consideration of functional cognitive disorders, psychiatric illness and dementia mimics.",
+      "authors": "Hamilton CA, Matthews FE, Attems J, Donaghy PC, Erskine D, Taylor JP et al.",
+      "journal": "The British journal of psychiatry : the journal of mental science",
+      "year": "2024",
+      "doi": "10.1192/bjp.2024.25",
+      "pmid": "38584319",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, first paragraph; numbers from section Results, Primary analysis: physical multimorbidity",
+    "evidence_quote": "We found no evidence of a positive association between physical multimorbidity and dementia-related neuropathological changes."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-06"
+  },
+  "summary": "A study of UK brain donors tested whether having two or more physical illnesses in later life is associated with more severe Alzheimer's and other dementia-related brain changes at autopsy, and found no such association (767 people, published paper).",
+  "claim": "Physical multimorbidity (two or more long-term physical conditions) in later life is associated with more severe dementia-related brain changes at autopsy, including amyloid plaques and tau tangles of Alzheimer's disease.",
+  "tested_on": {
+    "description": "767 brain donors from six sites in England and Wales (Brains for Dementia Research) who died aged at least 60 years, 439 with clinical dementia and 328 without. The mean interval from first assessment to death was 4.0 years.",
+    "sample_size": 767,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Clinicopathological cohort study on already collected data. Physical conditions came from clinical records and interviews, based on the Charlson Comorbidity Index, leaving out dementia and brain-related conditions. Brain changes were staged after death: amyloid (Thal phase), tau tangles (Braak stage), neuritic plaques (CERAD score), Lewy body disease, cerebrovascular disease and LATE (a TDP-43 brain disease). Bayesian logistic models adjusted for site and age at death, and for APOE4 in some analyses.",
+    "design": "clinicopathological cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no clear association between physical multimorbidity and amyloid stage (odds ratio 1.01, 95% interval 0.66 to 1.56; above 1 means more severe changes with multimorbidity). For tau tangle stage the association went the other way, towards less severe changes (0.56, 0.37 to 0.84). There was also no clear positive association with neuritic plaques, Lewy body disease (0.91, 0.48 to 1.65), LATE (0.73, 0.39 to 1.32) or overall cerebrovascular disease (0.98, 0.59 to 1.60). In people with multimorbidity, clinical dementia was less strongly linked to Alzheimer's pathology. In secondary analyses, brain-related conditions (Parkinson's disease, depression and other mental disorders) were associated with dementia and, together, with Lewy body disease (an association not supported once Parkinson's disease was left out), but not evidently with Alzheimer's changes. The authors conclude that physical multimorbidity alone is not associated with greater dementia-related brain changes.",
+    "effect": {
+      "measure": "odds ratio for a higher amyloid (Thal) stage with physical multimorbidity against without (above 1 means more severe)",
+      "value": 1.01,
+      "interval_low": 0.66,
+      "interval_high": 1.56,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "multimorbidity",
+    "neuropathology",
+    "brain donors",
+    "risk factors"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "physical multimorbidity"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38584319/"
+  },
+  "id": "DF000000099232",
+  "url": "https://deepfind.com/r/DF000000099232",
+  "content_hash": "sha256:50bd7834bded43cb83e209afb1f0ca9a4f671ddfc6920e525af2222225e737c5",
+  "field": "Medicine"
+}

@@ -1,0 +1,106 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 26 progression events were available to build the models, which the authors name as the main constraint. Most people gave two samples, so the slope is a two-point change and not a detailed course over time. Progression was a change of clinical diagnosis, not confirmed by Alzheimer's biomarkers. The lipid had been picked in an earlier screen of overlapping ADNI data. Both groups come from ADNI, so there was no outside validation. The result does not cover single metabolite measurements, established plasma markers such as tau, or other forms of repeated metabolite testing."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13670211",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13670211/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "No evidence that serum metabolite slopes improve held-out prediction of clinical progression in the Alzheimer's disease neuroimaging initiative.",
+      "authors": "Warrick T, Misra M, Kataria S, Patel J, Ajmera B",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2026",
+      "doi": "10.3389/fnagi.2026.1942662",
+      "pmid": "42889485",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; full text, section 3.2 and Tables 2 and 3",
+    "evidence_quote": "We found no evidence that annualized serum metabolite slopes improved held-out prediction in this sample."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "Prediction study in ADNI: adding the one-year change in a serum lipid, PC aa C42:1, to clinical predictors gave no evidence of better prediction of a later worsening of diagnosis, though few events were available (494 people, published paper).",
+  "claim": "Adding the yearly rate of change in the serum lipid PC aa C42:1 to diagnosis, memory score and APOE e4 status improves prediction of clinical progression about two years later in people without dementia.",
+  "tested_on": {
+    "description": "494 participants of the Alzheimer's Disease Neuroimaging Initiative (ADNI) without dementia at month 12, who were cognitively normal or had mild cognitive impairment. Models were built in 225 ADNI1 participants (26 progressed) and tested in 269 ADNI-GO/2 participants (50 progressed).",
+    "sample_size": 494,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Secondary analysis of already collected ADNI data. Yearly change in serum metabolites was estimated from baseline to month 12, usually from two samples. Progression was a worse diagnosis at about month 36. A logistic model with month-12 diagnosis, memory score and APOE e4 status was compared with the same model plus the PC aa C42:1 slope. The main measure was the area under the curve (AUROC), where higher is better, in the held-out group. Models with 88 or 598 metabolite slopes were exploratory.",
+    "design": "prognostic cohort study (secondary analysis)"
+  },
+  "outcome": {
+    "description": "The published paper reports a held-out AUROC of 0.758 (95% CI 0.675 to 0.838) for the clinical model and 0.759 (0.676 to 0.836) with the PC aa C42:1 slope. The change was +0.0004 (95% CI -0.013 to 0.017, p = 0.999). The two lasso models, given 88 or 598 slopes, kept none of them, so their predictions equalled the clinical model. A random forest with 598 slopes had a lower AUROC, 0.688, not a significant difference (p = 0.114). Among 233 people with mild cognitive impairment the change was +0.0009 (-0.0159 to 0.0215). The authors conclude that they found no evidence of added predictive value, and that the results cannot tell a lack of information from insufficient data.",
+    "p_value": 0.999,
+    "effect": {
+      "measure": "change in held-out AUROC, clinical model plus PC aa C42:1 slope minus clinical model (above 0 favours the added slope)",
+      "value": 0.0004,
+      "interval_low": -0.0134,
+      "interval_high": 0.0168,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "metabolomics",
+    "phosphatidylcholine",
+    "blood biomarkers",
+    "prediction",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Serum phosphatidylcholine PC aa C42:1 (yearly change)"
+    },
+    {
+      "type": "dataset",
+      "name": "ADNI"
+    },
+    {
+      "type": "condition",
+      "name": "Mild cognitive impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42889485/"
+  },
+  "id": "DF000000075661",
+  "url": "https://deepfind.com/r/DF000000075661",
+  "content_hash": "sha256:283541772094a1e72adf5e4816d2a0bb2620b66bc0cc772b6a0c71d2f058527e",
+  "field": "Medicine"
+}

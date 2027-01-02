@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The paper gives no estimate or interval for the comparison with normal markers, and the groups were small, above all in the Erlangen cohort. Follow-up was mostly 2 to 5 years, and only 99 people were scanned at 5 years. The authors say that judging amyloid by Aβ42 alone in ADNI may have placed some people with Alzheimer's disease in the pTau181 only group. The Erlangen cohort was younger, well educated and not drawn at random from the community. The result covers grey matter on MRI, not cognition or tau scans."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9992803",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9992803/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "PASSED: Brain atrophy in non-demented individuals in a long-term longitudinal study from two independent cohorts.",
+      "authors": "Haas AL, Olm P, Utz J, Siegmann EM, Spitzer P, Florvaag A et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2023",
+      "doi": "10.3389/fnagi.2023.1121500",
+      "pmid": "36909947",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, first sentence; numbers from full text, Results, sections 3.1 to 3.4",
+    "evidence_quote": "In this study, nondemented subjects with PASSED did not show a unique longitudinal atrophy pattern in comparison to nondemented subjects with AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "In people without dementia, raised spinal fluid pTau181 with normal amyloid was not associated with significantly faster grey matter loss in any brain region than normal markers or Alzheimer's markers (43 of 185 people in one cohort and 19 of 62 in another had this pattern, published paper).",
+  "claim": "People without dementia who have raised spinal fluid pTau181 but no sign of amyloid change lose grey matter faster in at least one brain region than people with normal biomarkers or people with both amyloid and tau changes.",
+  "tested_on": {
+    "description": "185 people without dementia from the Alzheimer's Disease Neuroimaging Initiative (ADNI, mean age 75): 43 with raised pTau181 only, 60 with amyloid and tau changes, 32 with amyloid change only and 50 with normal markers. A second cohort from Erlangen, Germany had 62 people with subjective or mild cognitive impairment (mean age 63): 19, 17, none and 26 in the same order.",
+    "sample_size": 185,
+    "sample_unit": "people in the first cohort (43 with raised pTau181 only), plus 62 in the second (19 with raised pTau181 only)"
+  },
+  "method": {
+    "description": "Cohort study of repeated brain MRI. Groups were formed from spinal fluid levels of Aβ42, pTau181 and total tau. In ADNI, grey matter loss across the whole brain was compared after 2 years (180 people) and 5 years (99 people) by voxel-based morphometry, with correction for multiple comparisons. A region found this way and the hippocampus were then examined in the Erlangen cohort (median follow-up 48 months), adjusted for age, education, head size and follow-up time.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no brain region in which the group with raised pTau181 only lost more grey matter than the groups with amyloid changes, with or without correction for multiple comparisons. The abstract and the discussion state the same for the comparison with normal markers. The group did lose tissue over time in the temporal and insula lobes after 2 years, and also in the frontal lobe after 5 years. People with amyloid and tau changes lost more than this group in the middle temporal and angular gyrus. In the Erlangen cohort, yearly loss in the region taken from ADNI did not differ significantly between raised pTau181 only and normal markers. It was greater with amyloid and tau changes than with raised pTau181 only (difference 3.951, 95% CI 1.769 to 6.133, p < 0.001). The authors conclude that raised pTau181 without amyloid change does not indicate a neurodegenerative disorder."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "pTau181",
+    "spinal fluid biomarker",
+    "brain atrophy",
+    "MRI"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Phosphorylated tau 181"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36909947/"
+  },
+  "id": "DF000000111066",
+  "url": "https://deepfind.com/r/DF000000111066",
+  "content_hash": "sha256:54f2c4bfa5aafeeb3cb1907ab08ca060392e0ba03f7c45152ed30a04dc662b7d",
+  "field": "Medicine"
+}

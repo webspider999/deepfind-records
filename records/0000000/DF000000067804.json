@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The intervals are wide, so a moderate protective effect is not ruled out, although the authors state that power was sufficient. The data were mainly European, and the authors say it is unclear whether the result applies to other ethnic groups. They had no individual data, so age at onset, disease subtypes and subgroups could not be studied. They could not completely rule out bias from variants that act through other routes. No treatment that raises adiponectin was tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12075267",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12075267/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Assessment of causality association between serum adiponectin levels and the risk of Alzheimer's disease and Parkinson's disease: a Mendelian randomization study.",
+      "authors": "Lin J, Lei L, Liang Q, Huang X, Ding Y, Pan L et al.",
+      "journal": "Frontiers in neurology",
+      "year": "2025",
+      "doi": "10.3389/fneur.2025.1395798",
+      "pmid": "40371086",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers in section Results, MR estimates of ADPN and AD, and Tables 1 and 3",
+    "evidence_quote": "This extensive two-way MR study found no evidence supporting a causal relationship between ADPN levels and susceptibility to AD and PD, and vice versa."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "In a two-sample Mendelian randomisation study, genetically determined levels of adiponectin, a hormone made by fat tissue, were not significantly associated with the risk of Alzheimer's disease in people of European ancestry (published paper).",
+  "claim": "Genetically determined adiponectin levels in the blood affect the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary data from earlier genome-wide studies in people of mainly European ancestry. Adiponectin data came from the ADIPOGen consortium (39,883 people). Alzheimer's data came from the International Genomics of Alzheimer's Project (17,008 patients and 37,154 controls).",
+    "sample_size": 54162,
+    "sample_unit": "people in the Alzheimer's data (17,008 patients, 37,154 controls)"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. Ten genetic variants linked to adiponectin served as stand-ins for its level. The main analysis was the inverse-variance weighted method. The weighted median, MR-Egger and a genetic risk score were used as further checks, with tests for variants that act through other routes. The reverse direction, from Alzheimer's disease to adiponectin, was also tested.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between genetically determined adiponectin and Alzheimer's disease: odds ratio 0.852 (95% CI 0.586 to 1.117, p = 0.235) in the main analysis. A ratio below 1 means lower risk with higher adiponectin. The weighted median gave 0.808 (95% CI 0.539 to 1.078, p = 0.122) and MR-Egger gave 0.740 (95% CI 0.312 to 1.168, p = 0.205). The genetic risk score gave 0.851 (95% CI 0.661 to 1.041, p = 0.100). All four estimates were below 1, but none was significant. In the reverse direction, genetic liability to Alzheimer's disease was not significantly associated with adiponectin (odds ratio 0.981, 95% CI 0.946 to 1.018, p = 0.318). Higher genetically determined adiponectin was associated with lower interleukin 1 beta, an inflammation protein (p = 0.011). The authors conclude that they found no evidence of a causal relationship between adiponectin and Alzheimer's disease in either direction.",
+    "p_value": 0.235,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease by genetically determined adiponectin, inverse-variance weighted (below 1 means lower risk with higher adiponectin)",
+      "value": 0.852,
+      "interval_low": 0.586,
+      "interval_high": 1.117,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "adiponectin",
+    "Mendelian randomisation",
+    "genetics"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "adiponectin"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40371086/"
+  },
+  "id": "DF000000067804",
+  "url": "https://deepfind.com/r/DF000000067804",
+  "content_hash": "sha256:3d532d0375cf79f030a9df9ebd94663285195bbe84b4e3064270e7d6de8dd6fa",
+  "field": "Medicine"
+}

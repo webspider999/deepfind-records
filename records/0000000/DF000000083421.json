@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers total complement 3 and factor H in spinal fluid, not their fragments, blood levels or other complement proteins. It does not rule out a use in predicting decline in mild cognitive impairment, which the authors say needs an independent cohort. ADNI volunteers are highly selected, unlike the community-based group of the earlier study. Participants were not free of medication when the fluid was taken, which the authors name as a limitation. Follow-up in the Alzheimer's group was shorter and the group smaller, so the longitudinal test there had less power."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4255518",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4255518/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Low levels of cerebrospinal fluid complement 3 and factor H predict faster cognitive decline in mild cognitive impairment.",
+      "authors": "Toledo JB, Korff A, Shaw LM, Trojanowski JQ, Zhang J",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2014",
+      "doi": "10.1186/alzrt266",
+      "pmid": "25478014",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, first paragraph; Table 1",
+    "evidence_quote": "However, no differences in CSF C3 or FH levels or the C3/FH ratio were noted between the diagnostic groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2014"
+  },
+  "summary": "In spinal fluid from 389 ADNI volunteers, complement 3 and factor H did not differ significantly between Alzheimer's disease, mild cognitive impairment and controls, not repeating an earlier finding, though in mild impairment lower levels went with faster worsening on one score (published paper).",
+  "claim": "Levels of complement 3 and factor H in cerebrospinal fluid are higher in people with Alzheimer's disease than in cognitively normal controls, rise as cognitive scores worsen, and help to tell the groups apart.",
+  "tested_on": {
+    "description": "389 participants of the first phase of the Alzheimer's Disease Neuroimaging Initiative (ADNI): 110 controls, 187 people with mild cognitive impairment and 92 people with Alzheimer's disease. Mean age was about 74 to 75 years. The diagnoses were clinical.",
+    "sample_size": 389,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Analysis of baseline spinal fluid and clinical data from ADNI. Complement 3 and factor H were measured with a bead-based immunoassay. Samples with much blood contamination were removed for the main models, which left 342 people. Regression models adjusted for age, gender and APOE e4 tested links with diagnosis. Logistic models tested whether the proteins added to the ratio of total tau to amyloid beta 1-42 in classifying people. Mixed-effects models tested links with four cognitive scores at baseline and over time, with correction for multiple comparisons.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the three groups in all 389 people. Median complement 3 was 3331.4 ng/ml in controls, 3696.0 in mild cognitive impairment and 3894.6 in Alzheimer's disease (P = 0.40). Median factor H was 1463.5, 1478.9 and 1660.5 ng/ml (P = 0.26). Adding complement 3 to the tau to amyloid ratio left the area under the curve for Alzheimer's against controls at 0.84, and adding factor H gave 0.83 against 0.84. Neither protein was associated with baseline cognitive scores in Alzheimer's disease or mild cognitive impairment. The authors say this did not validate their own earlier study, which had found raised levels in Alzheimer's disease (38 people with the disease) and a link with worse MMSE scores, but no acceptable accuracy for diagnosis. Other results did point to a link with later course. In mild cognitive impairment, lower complement 3 (P = 0.041) and lower factor H (P = 0.041) went with faster worsening on the ADAS-Cog scale, but not significantly on the three other scores. Lower factor H also went with larger lateral ventricles (adjusted P = 0.024). A link between lower complement 3 and conversion to Alzheimer's disease was lost after correction (P = 0.14). The authors conclude that the two proteins are not suitable as diagnostic markers but may have modest value for prognosis."
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "cerebrospinal fluid",
+    "biomarker",
+    "complement",
+    "ADNI",
+    "replication"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Complement C3"
+    },
+    {
+      "type": "protein",
+      "name": "Complement factor H"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25478014/"
+  },
+  "id": "DF000000083421",
+  "url": "https://deepfind.com/r/DF000000083421",
+  "content_hash": "sha256:32d2f98cdde17c194b5db906a9d1335d3c1f585fadc06ccd723edac83f504aad",
+  "field": "Medicine"
+}

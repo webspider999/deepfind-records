@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result concerns genetically predicted supplement use, not vitamin blood levels, doses or a treatment given to patients. The Alzheimer's disease data held 954 cases, and the paper does not say how small an association it could have detected. The authors note that the method depends on assumptions about the genetic variants and that the findings may apply only to populations similar to the UK Biobank. It does not settle whether an indirect link through gut bacteria exists."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11597120",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11597120/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Bidirectional Two-Sample, Two-Step Mendelian Randomisation Study Reveals Mediating Role of Gut Microbiota Between Vitamin B Supplementation and Alzheimer's Disease.",
+      "authors": "An Y, Cao Z, Du Y, Xu G, Wang J, Zheng J et al.",
+      "journal": "Nutrients",
+      "year": "2024",
+      "doi": "10.3390/nu16223929",
+      "pmid": "39599715",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, 3.1.1",
+    "evidence_quote": "The analysis showed no direct causal relationship between vitamin B_6_ supplementation alone, vitamin B_12_ supplementation alone, folic acid supplementation alone, or vitamin B complex supplementation and the risk of developing AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-11"
+  },
+  "summary": "A Mendelian randomisation study in people of European ancestry found no statistically significant direct association of genetically predicted vitamin B6, B12, folic acid or B complex supplementation with Alzheimer's disease risk, while proposing indirect links through gut bacteria (published paper).",
+  "claim": "Genetically predicted supplementation with vitamin B6, vitamin B12, folic acid or vitamin B complex tablets directly affects the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary genetic data from people of European ancestry. Vitamin supplement use came from the UK Biobank (462,933 people for vitamin B12, folic acid and B complex, 64,979 for vitamin B6). The Alzheimer's disease data also came from the UK Biobank, with 954 cases and 487,331 people without the disease.",
+    "sample_size": 488285,
+    "sample_unit": "people in the Alzheimer's disease dataset"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation in both directions. Genetic variants associated with supplement use at p < 1.0 × 10^-5 served as instruments. The main method was inverse variance weighting, with four other methods beside it. A second, two-step analysis tested whether 119 genera of gut bacteria, from the MiBioGen consortium, could mediate a link between supplements and Alzheimer's disease.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports \"no significant direct associations between individual vitamin B supplements or vitamin B complex tablets and AD risk\". The estimates are shown only in a figure and are not given in the text. In the reverse direction, genetic liability to Alzheimer's disease was not associated with supplement use. Eight genera of gut bacteria were significantly associated with Alzheimer's disease risk, with odds ratios very close to 1 (for example Bifidobacterium 0.999, 95% CI 0.998 to 1.000, p = 0.002). Vitamin B6, vitamin B12 and B complex supplementation were each associated with one of these genera. The authors conclude that there is no direct causal relationship, but that gut bacteria may mediate a link between vitamin B supplementation and a lower risk of Alzheimer's disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "vitamin B12",
+    "vitamin B6",
+    "folic acid",
+    "gut microbiota"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Vitamin B6"
+    },
+    {
+      "type": "drug",
+      "name": "Vitamin B12"
+    },
+    {
+      "type": "drug",
+      "name": "Folic acid"
+    },
+    {
+      "type": "drug",
+      "name": "Vitamin B complex"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39599715/"
+  },
+  "id": "DF000000065379",
+  "url": "https://deepfind.com/r/DF000000065379",
+  "content_hash": "sha256:5d263fa23f0666ae961edfe3248ac3e4e23424eadf2e4577566a4abdff55893b",
+  "field": "Medicine"
+}

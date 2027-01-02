@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers two doses injected into the abdominal cavity for 35 days, in female mice of one line, from about 5 months of age. It does not show what happens in people. Because brain levels were below the limit of quantification, and the free brain peak stayed under the concentration needed to half inhibit HDAC2, the experiment does not show whether inhibiting histone deacetylases in the brain would help this model. Male mice, other ages, longer treatment and routes that deliver more drug to the brain were not tested. Memory was assessed only by fear conditioning."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3724849",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3724849/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "SAHA enhances synaptic function and plasticity in vitro but has limited brain availability in vivo and does not impact cognition.",
+      "authors": "Hanson JE, La H, Plise E, Chen YH, Ding X, Hanania T et al.",
+      "journal": "PloS one",
+      "year": "2013",
+      "doi": "10.1371/journal.pone.0069964",
+      "pmid": "23922875",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section In vivo SAHA Treatment does not Rescue Fear Conditioning Deficits in Tg2576 Mice, and the legend of Figure 5",
+    "evidence_quote": "There was no effect of treatment on the percentage of time Tg2576 mice spent freezing in response to the context, altered context, or cue (p>0.05)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "Controlled mouse experiment: daily injections of the histone deacetylase inhibitor SAHA at 25 or 50 mg per kg for 35 days gave no statistically significant improvement in fear memory in female Tg2576 Alzheimer model mice, and brain levels stayed below the limit of quantification (published paper).",
+  "claim": "Daily injection of SAHA into the abdominal cavity at 25 or 50 mg per kg for 35 days rescues the contextual and cued fear memory deficits of female Tg2576 mice, which overexpress human amyloid precursor protein with the Swedish mutation.",
+  "tested_on": {
+    "description": "Female Tg2576 mice, which overexpress human amyloid precursor protein with the Swedish mutation K670N/M671L under the prion promoter, with treatment starting at about 5 months of age. Non-transgenic littermates were used to confirm the memory deficit. The same paper also treated 10 week old C57BL/6 mice, sex not reported, and used organotypic hippocampal slices from 7 to 8 day old Sprague Dawley rats for the work in dishes."
+  },
+  "method": {
+    "description": "Controlled animal experiment with three groups of Tg2576 mice: vehicle in DMSO with 14 mice, 25 mg per kg SAHA with 13 mice, and 50 mg per kg SAHA with 13 mice. SAHA was injected into the abdominal cavity once a day for 35 days in a volume of 10 ml per kg. Open field activity was measured on dosing day 32 and contextual and cued fear conditioning on dosing days 33 and 34, at least 2 hours after a dose. Freezing was compared across the three groups by one-way ANOVA, and the deficit of 14 Tg2576 mice against 15 non-transgenic littermates was tested by Student's t-test. Levels of SAHA in plasma, cerebrospinal fluid and brain were measured by mass spectrometry 1 hour after the injection on day 35 in the 50 mg per kg group, and a separate study followed single injections of 50 and 150 mg per kg.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant effect of SAHA on the percentage of time Tg2576 mice spent freezing to the conditioned context, an altered context or the cue, p greater than 0.05, and none on freezing during conditioning. Distance travelled in the open field was 38.0 plus or minus 7.7 m for vehicle, 39.6 plus or minus 6.1 m for 25 mg per kg and 34.2 plus or minus 5.2 m for 50 mg per kg, p greater than 0.05. The deficit itself was clear, as Tg2576 mice froze less than non-transgenic littermates to the context, p less than 0.001, to the altered context, p less than 0.01, and to the cue, p less than 0.05. One hour after the last 50 mg per kg dose, total plasma SAHA was 1.53 plus or minus 0.80 micromolar and cerebrospinal fluid 0.61 plus or minus 0.38 micromolar, while brain levels were below the lower limit of quantification of 0.17 micromolar. The free brain peak concentration was 0.11 micromolar, below the 0.251 micromolar at which SAHA half inhibits HDAC2. In the same paper 0.5 micromolar SAHA on rat hippocampal slices raised the amplitude of miniature excitatory currents and lowered the threshold for long-term potentiation. The authors conclude that limited brain availability may contribute to the lack of behavioural impact, and that these results do not predict effects on the brain during clinical use."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "histone deacetylase inhibitor",
+    "SAHA",
+    "vorinostat",
+    "Tg2576",
+    "mouse model",
+    "brain penetration"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "SAHA (vorinostat)"
+    },
+    {
+      "type": "protein",
+      "name": "histone deacetylase 2"
+    },
+    {
+      "type": "model",
+      "name": "Tg2576 mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23922875/"
+  },
+  "id": "DF000000081093",
+  "url": "https://deepfind.com/r/DF000000081093",
+  "content_hash": "sha256:eeb9279e2e2c44afe9ee1d03c505cef4d6573b52415ac4387eacef394d1f59fa",
+  "field": "Medicine"
+}

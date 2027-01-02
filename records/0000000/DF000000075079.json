@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result concerns insulin resistance measured once in blood, in people who already had memory complaints. It does not cover insulin resistance in midlife or in the brain, and the authors say blood measures may not reflect the brain. With 55 Alzheimer's cases the interval still allows a modestly higher or a clearly lower risk. Mixed dementia was not studied as its own group, and people who converted to Alzheimer's disease by symptoms but without matching spinal fluid markers were left out. All patients were of European (Swedish) ancestry from one clinic."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13571115",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13571115/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Insulin resistance increases the risk of conversion to the subcortical small vessel type of dementia.",
+      "authors": "Axelsson Andrén E, Kettunen P, Wallin A, Svensson J",
+      "journal": "Cerebral circulation - cognition and behavior",
+      "year": "2026",
+      "doi": "10.1016/j.cccb.2026.100561",
+      "pmid": "42733490",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.3 and Table 3; also Abstract, results",
+    "evidence_quote": "In contrast, there was no association between baseline HOMA-IR (per SD increase) and the risk of AD (Table 3)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "In Swedish memory clinic patients without dementia, higher insulin resistance (HOMA-IR) was not significantly associated with later Alzheimer's disease (55 cases, hazard ratio 0.85), but was with a small vessel type of dementia (28 cases) (352 people, published paper).",
+  "claim": "In memory clinic patients with subjective or mild cognitive impairment, higher insulin resistance in the blood (HOMA-IR) is associated with a higher risk of converting to Alzheimer's disease dementia.",
+  "tested_on": {
+    "description": "352 patients of the Gothenburg MCI study, a single memory clinic in Sweden, aged 50 to 79 years, with subjective or mild cognitive impairment at the start. 18 had diabetes. During follow-up 55 converted to Alzheimer's disease confirmed by spinal fluid markers, 28 to the subcortical small vessel type of dementia, and 269 stayed stable.",
+    "sample_size": 352,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study with visits every two years, for at most 6 years (mean 4.1 years). HOMA-IR was calculated once, at the start, from fasting insulin and fasting glucose, with higher values meaning more insulin resistance. Cox regression estimated the risk of each dementia type per standard deviation of HOMA-IR. The adjusted model included age, sex, education, diabetes, high blood pressure, smoking, body mass index, cholesterol and APOE e4.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between baseline HOMA-IR and conversion to Alzheimer's disease. The adjusted hazard ratio per standard deviation was 0.85 (95% CI 0.58 to 1.28, p = 0.43), and the unadjusted one was 0.93 (95% CI 0.67 to 1.28, p = 0.63). Per fifth of HOMA-IR the adjusted ratio was 1.07 (95% CI 0.84 to 1.36, p = 0.58). Leaving out patients with diabetes gave a similar result (0.91, 95% CI 0.62 to 1.32, p = 0.60). The authors' stated hypothesis was about the other dementia type, and it was supported. Higher HOMA-IR was associated with a higher risk of small vessel dementia (adjusted hazard ratio 1.41 per standard deviation, 95% CI 1.16 to 1.73, p < 0.001), based on 28 cases. The authors conclude that insulin resistance predicts small vessel dementia but not Alzheimer's disease in these patients. They note that this fits earlier studies in which metabolic problems in midlife mattered more for Alzheimer's disease than those in late life.",
+    "p_value": 0.43,
+    "effect": {
+      "measure": "adjusted hazard ratio for conversion to Alzheimer's disease per standard deviation higher HOMA-IR (above 1 means higher risk)",
+      "value": 0.85,
+      "interval_low": 0.58,
+      "interval_high": 1.28,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "insulin resistance",
+    "HOMA-IR",
+    "mild cognitive impairment",
+    "small vessel disease",
+    "risk factors"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "insulin resistance (HOMA-IR)"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42733490/"
+  },
+  "id": "DF000000075079",
+  "url": "https://deepfind.com/r/DF000000075079",
+  "content_hash": "sha256:1263c914331bbb08812afb6da72215af1ac7eab7bbc804426ae70e04bd137681",
+  "field": "Medicine"
+}

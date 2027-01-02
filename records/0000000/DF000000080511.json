@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One transgenic strategy on one hybrid background, with Abeta released into the secretory pathway from a BRI2 fusion rather than produced from APP, so it does not test intracellular or APP-derived Abeta species, and it leaves open whether other Abeta assemblies or longer exposure would impair cognition. Behaviour was assessed up to 17 months with this battery only; subtler or earlier deficits, other memory systems and electrophysiological measures are not covered, and an absence of a significant difference in cohorts of this size does not rule out a small effect. The first water maze cohort performed at chance, so that comparison is weak on its own. Being in mice, it does not show what happens in people, and these mice carry no tau pathology or neuronal loss."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3658944",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3658944/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Normal cognition in transgenic BRI2-Aβ mice.",
+      "authors": "Kim J, Chakrabarty P, Hanna A, March A, Dickson DW, Borchelt DR et al.",
+      "journal": "Molecular neurodegeneration",
+      "year": "2013",
+      "doi": "10.1186/1750-1326-8-15",
+      "pmid": "23663320",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results and conclusions; full text, sections Results, fear conditioning and spatial reference memory",
+    "evidence_quote": "Using established behavioral tests that reveal deficits in APP transgenic models, BRI2-Aβ1-42 mice showed completely intact cognitive performance at ages both pre and post amyloid plaque formation."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013-05"
+  },
+  "summary": "Controlled experiment in BRI2-Abeta transgenic mice, which secrete high levels of Abeta1-40, Abeta1-42 or both without APP overexpression: no statistically significant cognitive impairment against non-transgenic littermates, before or after amyloid plaques appeared (mice, published paper).",
+  "claim": "High levels of secreted Abeta1-40, Abeta1-42 or both, produced in mice from BRI2-Abeta fusion transgenes without overexpression of amyloid precursor protein, cause the memory deficits seen in APP transgenic mouse models, measured by conditioned fear, spatial reference memory in the water maze and conditioned taste aversion, compared with non-transgenic littermates.",
+  "tested_on": {
+    "description": "Hemizygous BRI2-Abeta1-40, BRI2-Abeta1-42 and bitransgenic BRI2-Abeta1-40/Abeta1-42 mice on a hybrid C57/B6//C3H background, with non-transgenic littermates as controls, male and female, from 2 breeding facilities in the United States. A cohort of 72 mice was tested at 12 months, a cohort of 27 mice from 14 months, and a separate naive cohort of 24 mice at 17 months.",
+    "sample_size": 72,
+    "sample_unit": "mice in the 12 month fear conditioning cohort"
+  },
+  "method": {
+    "description": "Controlled animal experiment comparing transgenic lines with non-transgenic littermates. Amyloid was measured post mortem by anti-Abeta immunostaining of the hippocampus and by ELISA of sequentially extracted RIPA-soluble and formic acid extractable Abeta, with immunoblots for oligomeric species, and compared with APP CRND8 mice at 4 months. Behaviour was tested in two studies. Study 1 at 12 months used delay fear conditioning, a paradigm the authors had used to detect decline in APP CRND8 and Tg2576 mice. Study 2 used a battery from 14.2 to 15.8 months: open field, rotarod, visible platform water maze, spatial reference memory in the water maze over 5 days with 4 trials of 60 s a day and a probe trial 24 h after training, and conditioned taste aversion. The water maze was repeated in a separate naive cohort at 17 months to rule out a floor effect. Data were analysed by factorial and repeated measures analysis of variance with genotype and sex as factors, with omega squared as effect size, Bonferroni adjusted planned comparisons and one-sample t tests against the 25% chance level.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that \"These data indicate that high levels of Aβ1-40 or Aβ1-42, or both produced in the absence of APP overexpression do not reproduce memory deficits observed in APP transgenic mouse models.\" In fear conditioning at 12 months, at the onset of plaque deposition, no BRI2-Abeta line differed significantly from non-transgenic littermates. In the water maze at 15.3 months all genotypes improved their search paths during training (F(4,84) = 10.8, p < 0.001) with no significant genotype effect, and probe trial memory was comparable between genotypes, although in that cohort no genotype searched the target quadrant significantly above the 25% chance level. In the naive 17 month cohort both non-transgenic and BRI2-Abeta1-42 mice again improved during training (F(4,76) = 5.8, p < 0.001) with no significant genotype difference, and both showed a significant search bias for the platform (t(10) = 2.6, p = 0.026 for BRI2-Abeta1-42 and t(12) = 2.5, p = 0.027 for non-transgenic). Conditioned taste aversion at 15.8 months was strong and resistant to extinction in all genotypes, and open field, rotarod and visible platform measures were comparable between genotypes. The amyloid pathology was present: 17 month old BRI2-Abeta1-42 mice had plaque burden and soluble and insoluble Abeta levels comparable to 4 month old APP CRND8 mice, which were cognitively impaired in the authors' earlier studies, with higher molecular weight oligomeric species on immunoblot, and Abeta1-42 levels correlated with amyloid burden (rs = 0.97, p < 0.001). The authors conclude that APP processing derivatives or overexpression of full length APP may contribute to the cognitive decline of APP transgenic models, or that amyloid aggregates may affect cognition by a mechanism not reproduced in these mice."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid beta",
+    "BRI2-Abeta mice",
+    "amyloid precursor protein",
+    "amyloid hypothesis",
+    "spatial memory",
+    "fear conditioning"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "amyloid beta 1-42"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta 1-40"
+    },
+    {
+      "type": "model",
+      "name": "BRI2-Abeta transgenic mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23663320/"
+  },
+  "id": "DF000000080511",
+  "url": "https://deepfind.com/r/DF000000080511",
+  "content_hash": "sha256:eda3521c5a6545db947290218ac93a41c10d072926c338f636cead9d561d4ab8",
+  "field": "Medicine"
+}

@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only the separate E1 and E2 domains were tested here, not the full-length protein. The work was done in a test tube, so it does not show what happens to iron in cells, animals or people. The authors note that APP may still affect iron by interacting with other proteins such as ferroportin. The protein solution turned milky during the iron-binding test, which suggests clumping. The earlier group purified its proteins differently, with a metal-binding chemical that the authors say may have speeded up iron oxidation. Results are described as equal within experimental error, without a statistical test."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3747053",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3747053/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "The amyloid precursor protein (APP) does not have a ferroxidase site in its E2 domain.",
+      "authors": "Honarmand Ebrahimi K, Dienemann C, Hoefgen S, Than ME, Hagedoorn PL, Hagen WR",
+      "journal": "PloS one",
+      "year": "2013",
+      "doi": "10.1371/journal.pone.0072177",
+      "pmid": "23977245",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results and Discussion, Figures 4 to 6",
+    "evidence_quote": "We found that this domain neither in the presence nor in the absence of the E1 domain binds Fe(II) and it is not able to catalyze the oxidation of Fe(II)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "Test-tube study that retested a report that part of the amyloid precursor protein (its E2 domain) oxidises iron, as ferritin does, found no iron oxidation above background in two assays and no significant iron binding (the full-length protein was not tested; published paper).",
+  "claim": "The E2 domain of the amyloid precursor protein (APP) has a ferroxidase site, meaning that it binds iron(II) and speeds up its oxidation to iron(III).",
+  "tested_on": {
+    "description": "Purified E2 and E1 domains of the amyloid precursor protein, made in E. coli bacteria and studied in solution. No cells, animals or people were studied."
+  },
+  "method": {
+    "description": "Biochemical experiment. Iron oxidation was measured in two ways: iron(III) taken up by transferrin (E2 at 1.6 µM, iron at 80 µM, 37°C, pH 6 to 8.5) and oxygen consumption. E2 was tested alone, with copper and with the E1 domain. Two ferritins served as positive controls and bovine serum albumin as a negative control. Iron(II) binding was measured without oxygen by isothermal titration calorimetry. Copper binding was measured to check that the protein was correctly folded.",
+    "design": "in vitro biochemical experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that iron oxidation in the transferrin assay was, within experimental error, the same with and without the E2 domain, and at no tested pH was it above background. In the oxygen test the activity of E2 and of the negative control was zero, while human H ferritin used oxygen clearly. Adding copper or the E1 domain did not bring out any activity. No significant iron(II) binding to E2 was seen, while the ferritin control bound iron. E2 did bind copper, which the authors take as a sign of correct folding. This did not reproduce the activity reported by Duce and colleagues in 2010 for the E2 domain. The authors conclude that the E2 domain of APP is not a ferroxidase and that the proposed role of APP as a ferroxidase in Alzheimer's disease must be re-evaluated."
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid precursor protein",
+    "iron",
+    "ferroxidase",
+    "replication",
+    "in vitro"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Amyloid precursor protein (E2 domain)"
+    },
+    {
+      "type": "gene",
+      "name": "APP"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23977245/"
+  },
+  "id": "DF000000081190",
+  "url": "https://deepfind.com/r/DF000000081190",
+  "content_hash": "sha256:46dc303ea034e4273ef298a034bbb8266b650f85e206047c080f5172fed99793",
+  "field": "Medicine"
+}

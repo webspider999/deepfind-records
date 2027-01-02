@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Few people adhered very closely to either diet, which the authors say may have limited power to detect an association at high adherence. Diet was recorded once, over three days, so later changes were missed. Dementia could not be seen between the clinic visit and Medicare enrolment, a mean of 15.9 years. The mean age reached was only 75.7 years, so later dementia was not captured, and the authors say that this may hide a delay in onset. Education was missing for 55.7%. Most participants were White men. Types of dementia were not separated. The study is observational and does not test a change of diet."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11428374",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11428374/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Dietary patterns and cardiorespiratory fitness in midlife and subsequent all-cause dementia: findings from the cooper center longitudinal study.",
+      "authors": "Meernik C, Eilat-Adar S, Leonard D, Barlow CE, Gerber Y, Tesler R et al.",
+      "journal": "The international journal of behavioral nutrition and physical activity",
+      "year": "2024",
+      "doi": "10.1186/s12966-024-01663-x",
+      "pmid": "39334147",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusions; numbers in Abstract, results, and section Results, Tables 2 and 3",
+    "evidence_quote": "Among a cohort of generally healthy, middle-aged adults seeking preventive care, adherence to a Mediterranean or DASH diet was not associated with subsequent all-cause dementia."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-09"
+  },
+  "summary": "In 9,095 US adults followed from midlife, closer adherence to a Mediterranean or DASH diet was not significantly associated with later dementia of any cause (Alzheimer's disease not counted separately), while higher fitness was associated with lower risk (published paper).",
+  "claim": "Closer adherence to a Mediterranean diet or a DASH (blood-pressure-lowering) diet in midlife is associated with a lower risk of later dementia of any cause, including Alzheimer's disease, in apparently healthy US adults.",
+  "tested_on": {
+    "description": "9,095 apparently healthy adults who came for preventive care at the Cooper Clinic in Dallas, US, in 1987 to 1999 and were later covered by Medicare. Mean age at baseline was 50.6 years, 77.5% were men and 96.4% were White. People with earlier dementia, heart attack or stroke were excluded.",
+    "sample_size": 9095,
+    "sample_unit": "people (1449 cases of dementia of any cause)"
+  },
+  "method": {
+    "description": "Cohort study with data from the Cooper Center Longitudinal Study linked to Medicare claims from 1999 to 2019. A 3-day food diary gave a Mediterranean score (0 to 9) and a DASH score (8 to 40), higher meaning closer adherence. Fitness was measured by a maximal treadmill test. Dementia, meaning Alzheimer's disease and related disorders or senile dementia, was taken from claims. Illness-death models gave hazard ratios adjusted for age, sex, examination year, smoking, education, fitness, calories, body mass index, glucose, cholesterol and blood pressure.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 1449 cases of dementia over a mean Medicare follow-up of 9.2 years. In the fully adjusted models, neither diet was significantly associated with dementia. The hazard ratio per standard deviation was 1.00 (95% interval 0.94 to 1.05) for the Mediterranean score and 1.02 (95% interval 0.96 to 1.08) for the DASH score. Models adjusted only for age, sex and examination year were not significant either (0.97 and 0.95). Results stayed the same with the scores split into fifths and in other sensitivity analyses. Higher fitness was associated with lower risk (0.95 per unit of fitness, 95% interval 0.92 to 0.98, in the Mediterranean model). Fitness did not significantly change the link between diet and dementia. The authors conclude that fitness, but not adherence to either diet, was associated with a lower risk of dementia.",
+    "effect": {
+      "measure": "adjusted hazard ratio of dementia of any cause per standard deviation higher Mediterranean diet score (below 1 = lower risk with closer adherence)",
+      "value": 1.0,
+      "interval_low": 0.94,
+      "interval_high": 1.05,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "Mediterranean diet",
+    "DASH diet",
+    "nutrition",
+    "midlife risk factors"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Mediterranean diet"
+    },
+    {
+      "type": "other",
+      "name": "DASH diet"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39334147/"
+  },
+  "id": "DF000000064894",
+  "url": "https://deepfind.com/r/DF000000064894",
+  "content_hash": "sha256:2c0f7ddb8eb07f90f346e66ba35eae0b70f6bd1c608f6bec11036a4aac8a7a7c",
+  "field": "Medicine"
+}

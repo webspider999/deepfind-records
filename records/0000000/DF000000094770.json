@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Few people had poor kidney function: only 4 of the 668 people with dementia had an eGFR below 30. The reference group held only 16 cases, so the intervals are wide and a moderate rise in risk cannot be ruled out. eGFR was measured once, in midlife for many. People with low eGFR die earlier and may not live long enough to be diagnosed, although an analysis for this did not change the result. People with dementia seen only by their general practitioner were missed. Cognition was not tested at the start. It covers one county in Norway and does not address people on dialysis or changes in kidney function over time."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6626412",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6626412/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Moderately increased albuminuria, chronic kidney disease and incident dementia: the HUNT study.",
+      "authors": "Gabin JM, Romundstad S, Saltvedt I, Holmen J",
+      "journal": "BMC nephrology",
+      "year": "2019",
+      "doi": "10.1186/s12882-019-1425-8",
+      "pmid": "31299931",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; numbers in full text, section Results, eGFR, and Tables 1, 2 and 4",
+    "evidence_quote": "However, eGFR was not significantly associated with dementia independent of diabetes mellitus or hypertension."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019-07"
+  },
+  "summary": "In a Norwegian cohort, lower kidney filtration rate (eGFR) was not significantly tied to later dementia or Alzheimer's disease after adjustment; high urine albumin was with dementia, but not Alzheimer's alone, in people with diabetes or treated high blood pressure (48,508 people, published paper).",
+  "claim": "In the general adult population, a lower estimated glomerular filtration rate (eGFR, a measure of how well the kidneys filter blood) is associated with a higher risk of later dementia and its subtypes, including Alzheimer's disease.",
+  "tested_on": {
+    "description": "48,508 adults aged 20 or over from Nord-Trøndelag County, Norway, who took part in the HUNT 2 health survey in 1995 to 1997 (mean age 49.5 years). By 2011, 668 had been diagnosed with dementia: 348 with Alzheimer's disease, 112 with vascular dementia, 68 with a mixture of the two and 140 with other dementia (ICD-10 criteria). Only 12.2% had an eGFR below 60.",
+    "sample_size": 48508,
+    "sample_unit": "people (668 later diagnosed with dementia, 348 of them with Alzheimer's disease)"
+  },
+  "method": {
+    "description": "Prospective cohort study linking HUNT 2 survey data with a register of dementia diagnoses from hospitals and nursing homes. eGFR was calculated once from blood creatinine at the start and grouped as above 90, 60 to 89.9, 30 to 59.9 and below 30 ml/min/1.73 m2. Cox regression compared each group with the group above 90, in four models with more and more adjustment. A further analysis treated death as a competing event. In 7,024 participants, mostly with diabetes or treated high blood pressure, albumin in the urine was tested in the same way.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between eGFR and dementia or any subtype after adjustment. With full adjustment, the hazard ratio of dementia for an eGFR of 30 to 59.9 against above 90 was 1.17 (95% interval 0.67 to 2.06), and below 30 it was 1.57 (0.51 to 4.85). For Alzheimer's disease the figures were 0.96 (0.43 to 2.12) and 0.65 (0.08 to 5.35). Before adjustment for age, the hazard ratios were very high (41.73 for dementia at 30 to 59.9), and they fell to 1.24 (0.71 to 2.16) once age, sex and education were included. The other kidney marker went the other way: among people with diabetes or treated high blood pressure, those in the highest quarter of urine albumin had more dementia (hazard ratio 1.65, 1.02 to 2.69) and more vascular dementia (3.97, 1.12 to 14.07). For Alzheimer's disease that ratio was 1.66 (0.85 to 3.24). The authors conclude that eGFR was not significantly associated with dementia independent of diabetes or high blood pressure.",
+    "effect": {
+      "measure": "hazard ratio of dementia of any type, eGFR 30 to 59.9 against above 90, fully adjusted (above 1 = higher risk with lower filtration)",
+      "value": 1.17,
+      "interval_low": 0.67,
+      "interval_high": 2.06,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "kidney function",
+    "eGFR",
+    "chronic kidney disease",
+    "HUNT study",
+    "risk factor"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Estimated glomerular filtration rate (kidney function)"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31299931/"
+  },
+  "id": "DF000000094770",
+  "url": "https://deepfind.com/r/DF000000094770",
+  "content_hash": "sha256:c60b11bb4dae119c56c3c91eb5dd022264dbdc1c4f9237d0ea18e5f4a059f332",
+  "field": "Medicine"
+}

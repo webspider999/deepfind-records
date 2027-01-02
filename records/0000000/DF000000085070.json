@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is an experiment in mice and does not show what happens in people. It covers one enrichment protocol of 10 weeks begun at 3 months of age, female mice only, one mouse line, and two measures of hypersynchrony read immediately after and 2 weeks after enrichment; the authors note they cannot exclude an acute effect on other parameters such as seizure frequency or duration. Spikes were counted by visual detection. With 10 and 11 mice per group for the recordings and about 23 to 24 per group for the seizure test, smaller differences cannot be ruled out, and seizures themselves were too few to compare. It says nothing about enrichment started earlier than 3 months, longer enrichment, later ages, male mice, or whether the memory benefit reported earlier by the same group for this protocol works through some other mechanism."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4585132",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4585132/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Environmental enrichment does not influence hypersynchronous network activity in the Tg2576 mouse model of Alzheimer's disease.",
+      "doi": "10.3389/fnagi.2015.00178",
+      "pmid": "26441640"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, paragraph Environmental Enrichment does not Affect Epileptiform Activity in Tg2576 Mice, with Figures 2C and 3; also the Abstract and Discussion",
+    "evidence_quote": "All Tg2576 mice exhibited interictal spikes (Figure 2B) which frequency did not vary across recording sessions nor housing conditions (Figure 2C; two-way ANOVA for repeated measures; age effect: p = 0.99; housing effect: p = 0.73; interaction: p = 0.43)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015"
+  },
+  "summary": "Controlled experiment in which 10 weeks of environmental enrichment from 3 months of age brought no statistically significant difference in interictal spike frequency (housing effect p = 0.73) or in pentylenetetrazole-induced seizure severity in female Tg2576 mice (published paper).",
+  "claim": "Environmental enrichment from 3 to 5.5 months of age reduces neuronal network hypersynchrony, measured as electroencephalographic interictal spike frequency and susceptibility to pentylenetetrazole-induced seizures, in female Tg2576 mice.",
+  "tested_on": {
+    "description": "Female Tg2576 mice, which overexpress the Swedish double mutant form of human APP695 under a hamster prion protein promoter, and their non-transgenic female littermates, from an in-house colony bred from Tg2576 males and C57B6/SJL F1 females; housed from 3 months of age and tested at 3, 5.5 and 6 months."
+  },
+  "method": {
+    "description": "Controlled animal experiment. At 3 months of age Tg2576 and non-transgenic females were divided into standard housing, in cages of 2 to 5 mice, or an enriched environment, a 150 by 80 by 80 cm box with objects of different size, shape, colour and material but no running wheels, in groups of 7 to 12, with objects rearranged and renewed every other day; enriched mice returned to standard cages at 5.5 months. Electrodes were implanted at 2.5 months and 24 hour electroencephalographic recordings made at 3 months (1 to 5 days before enrichment), 5.5 months (immediately after) and 6 months (2 weeks after), with interictal spikes counted visually per minute over 24 hours (standard housed Tg2576 n = 10, enriched Tg2576 n = 11, with non-transgenic mice recorded as well) and compared by two-way ANOVA for repeated measures with Bonferroni post hoc tests. One or two days after the last recording, seizure susceptibility was tested with a single intraperitoneal injection of pentylenetetrazole at 40 mg/kg (non-transgenic enriched n = 23, Tg2576 enriched n = 23, non-transgenic standard n = 29, Tg2576 standard n = 24), with behaviour videotaped for 20 min and the maximal seizure severity scored on a 0 to 8 scale by two observers blind to condition, compared by Kruskal-Wallis test with Dunn's post hoc tests.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that all Tg2576 mice showed interictal spikes and that their frequency did not vary across recording sessions or housing conditions (two-way ANOVA for repeated measures: age effect p = 0.99, housing effect p = 0.73, interaction p = 0.43), and that electroencephalographic power spectra from 1 to 100 Hz showed no statistically significant difference between housing conditions at any frequency in either genotype (two-way ANOVA, p greater than 0.86 for housing and for the interaction). No spikes were seen in non-transgenic mice at any age or housing condition. Three seizures were recorded in all, in two Tg2576 mice, both housed in standard conditions. In the seizure test, Tg2576 females had more severe pentylenetetrazole-induced seizures than non-transgenic females (Kruskal-Wallis p = 0.0012; Dunn's post hoc p less than 0.05 for both housing conditions), but severity did not differ between standard-housed and enriched Tg2576 mice (Dunn's post hoc p greater than 0.05). The authors conclude that the prevention of memory impairment by this enrichment protocol in Tg2576 mice is not due to a reduction of neuronal network hypersynchrony at early ages, and suggest the enrichment may have come too late, since hypersynchrony is already present at 1.5 months in this line.",
+    "p_value": 0.73
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "environmental enrichment",
+    "cognitive reserve",
+    "network hypersynchrony",
+    "interictal spikes",
+    "seizure susceptibility",
+    "Tg2576",
+    "animal model"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "environmental enrichment"
+    },
+    {
+      "type": "model",
+      "name": "Tg2576 mouse"
+    },
+    {
+      "type": "drug",
+      "name": "pentylenetetrazole"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/26441640/"
+  },
+  "id": "DF000000085070",
+  "url": "https://deepfind.com/r/DF000000085070",
+  "content_hash": "sha256:d2f725341221c4d56fa3551601c44afd96a22fb0ab8a36719d756d222e2925a9",
+  "field": "Medicine"
+}

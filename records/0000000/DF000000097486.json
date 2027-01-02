@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a study in mice and does not show what happens in people. It covers male mice only, one transgenic line, one dose of each antibiotic, treatment from postnatal day 14, and one endpoint age of 9 weeks. Groups held 5 to 7 mice, so a smaller effect of a single antibiotic could not be ruled out. Amyloid was measured by staining of the cortex, not by a test of memory, and the study does not say whether a single antibiotic would act at a higher dose, in females, or later in life."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7235236",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7235236/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Synergistic depletion of gut microbial consortia, but not individual antibiotics, reduces amyloidosis in APPPS1-21 Alzheimer's transgenic mice.",
+      "authors": "Dodiya HB, Frith M, Sidebottom A, Cao Y, Koval J, Chang E et al.",
+      "journal": "Scientific reports",
+      "year": "2020",
+      "doi": "10.1038/s41598-020-64797-5",
+      "pmid": "32424118",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, No impact of individual ABX on cerebral amyloidosis; also Figure 2 legend",
+    "evidence_quote": "However, we did not observe any significant differences in cerebral cortex amyloidosis between individual ABX-treated mice groups compared with vehicle-treated mice (P > 0.05)"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-05"
+  },
+  "summary": "Controlled mouse experiment: none of kanamycin, gentamicin, colistin, metronidazole or vancomycin given alone showed a statistically significant difference in cortical amyloid beta burden in male APPPS1-21 mice, although the five-antibiotic cocktail did reduce it (published paper).",
+  "claim": "Any one of kanamycin, gentamicin, colistin, metronidazole or vancomycin, given alone from postnatal day 14 until 9 weeks of age, reduces cortical amyloid beta burden and plaque size in male APPPS1-21 mice, as the cocktail of all five does.",
+  "tested_on": {
+    "description": "Male APPPS1-21 transgenic mice on a C57BL6Cj background, which carry the APP Swedish and presenilin 1 L166P transgenes and deposit amyloid in the cortex from about 6 weeks of age. Only male mice were used, because the authors had earlier seen the amyloid reduction in males only. Mice were treated from postnatal day 14 and killed at 9 weeks of age."
+  },
+  "method": {
+    "description": "Controlled experiment with seven groups of male mice. Each pup was given 200 microlitres by mouth daily from postnatal day 14 to 21 of one antibiotic, of the cocktail of all five, or of water, then the same antibiotic or cocktail diluted 1 in 50 in the drinking water until it was killed at 9 weeks. Gavage concentrations were kanamycin 4 mg/mL, gentamicin 0.35 mg/mL, colistin 8,500 U/mL, metronidazole 2.15 mg/mL and vancomycin 0.45 mg/mL. Cortical amyloid burden and plaque size were measured by staining with the 3D6 antibody and compared by one-way ANOVA with post-hoc tests. Caecal microbiota were profiled by 16S sequencing. Antibiotic levels in brain homogenates were measured by liquid chromatography mass spectrometry at postnatal day 22 and again later, against spiked brains. Groups were 5 vehicle, 5 kanamycin, 7 metronidazole, 5 gentamicin, 6 colistin, 6 vancomycin and 5 cocktail mice.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in cortical amyloid burden between any single antibiotic group and vehicle (P > 0.05). In the same experiment the cocktail lowered amyloid burden (P = 0.0012) and plaque size (P = 0.0146); the tests across all seven groups were F 6,32 = 5.276, P = 0.0007 for burden and F 6,32 = 3.394, P = 0.0105 for plaque size. The single antibiotics did change the gut: caeca were heavier than vehicle for kanamycin (P = 0.045), gentamicin (P = 0.0001) and vancomycin (P = 0.044), and gentamicin and metronidazole lowered Shannon diversity (P < 0.0001 each), while colistin changed no taxon significantly. In brain homogenates only metronidazole was found, at less than 3% of the spiked control, and kanamycin, gentamicin, colistin and vancomycin were below the limit of detection. The authors conclude that combined alteration of the gut microbial community, rather than any individual antibiotic or its entry into the brain, underlies the reduction in amyloidosis."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid beta",
+    "gut microbiome",
+    "antibiotics",
+    "transgenic mice"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "kanamycin"
+    },
+    {
+      "type": "drug",
+      "name": "gentamicin"
+    },
+    {
+      "type": "drug",
+      "name": "colistin"
+    },
+    {
+      "type": "drug",
+      "name": "metronidazole"
+    },
+    {
+      "type": "drug",
+      "name": "vancomycin"
+    },
+    {
+      "type": "model",
+      "name": "APPPS1-21 mice"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32424118/"
+  },
+  "id": "DF000000097486",
+  "url": "https://deepfind.com/r/DF000000097486",
+  "content_hash": "sha256:b631ce3158c8b3a25e407c14f3719b51362b1aadcecca082628b03d7bc76cd83",
+  "field": "Medicine"
+}

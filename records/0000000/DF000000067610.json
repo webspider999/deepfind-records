@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The markers are indirect: amyloid and tau were not measured, so the result does not say that Alzheimer's pathology plays no part in the APOE e4 effect. A small mediated share through hippocampal volume cannot be ruled out. The type of dementia was not confirmed by biomarkers. People were scanned once, at a mean age of 65 years. There were too few people with two e4 copies for a separate analysis, and the result may not hold in non-white populations. Unmeasured confounding is possible."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12063243",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12063243/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Mediation of the Association Between APOE ε4 Genotype, Cognition, and Dementia by Neuropathology Imaging Markers in the Rotterdam Study.",
+      "authors": "Claus JJ, Rosbergen MT, Labrecque JA, Vernooij MW, Wolters FJ, Ikram MA",
+      "journal": "Neurology",
+      "year": "2025",
+      "doi": "10.1212/WNL.0000000000213679",
+      "pmid": "40344552",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, Mediation by HV and Cortical Thickness, and Table 2",
+    "evidence_quote": "For dementia, there was little to no evidence of mediation by either HV (3%, p value = 0.09, OR = 1.01 [1.00–1.03]) or regional cortical thickness (0%, p value = 0.79, OR = 1.00 [0.99–1.02])."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-06"
+  },
+  "summary": "Cohort study in which hippocampal volume and cortical thickness in Alzheimer's regions explained 3% (p = 0.09) and 0% of the higher dementia risk in APOE e4 carriers, neither statistically significant, over a median 11 years (5,510 people, 349 with dementia, published paper).",
+  "claim": "Smaller hippocampal volume and a thinner cortex in Alzheimer's disease regions, measured by brain MRI before dementia, mediate the effect of carrying APOE e4 on the risk of developing dementia.",
+  "tested_on": {
+    "description": "5,510 people without dementia from the population-based Rotterdam Study in the Netherlands, mean age 65.0 years, 55.0% women, scanned between 2005 and 2009. Of these, 1,557 carried at least one APOE e4 allele. The population was predominantly white.",
+    "sample_size": 5510,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Population cohort study using data of the Rotterdam Study. Hippocampal volume, mean cortical thickness in regions typical of Alzheimer's disease, white matter damage and the presence of two or more microbleeds were measured on one 1.5 T MRI scan. People were followed for dementia until 1 January 2020. Causal mediation analysis split the effect of APOE e4 into a part that runs through each marker and a part that does not. The models were adjusted for age, sex, education, vascular risk factors and other possible confounders.",
+    "design": "population-based cohort study with causal mediation analysis"
+  },
+  "outcome": {
+    "description": "The published paper reports that APOE e4 carriers had a higher risk of dementia than non-carriers (odds ratio 2.35, 95% confidence interval 2.06 to 2.65). Hippocampal volume accounted for 3% of this effect (p = 0.086) and cortical thickness for 0% (p = 0.790). Results were similar when only Alzheimer's dementia was counted (2%, p = 0.088, and 0%, p = 0.696). APOE e4 was not significantly associated with lower hippocampal volume or thinner cortex. Microbleeds accounted for 5% (p = 0.06) and white matter damage for 1% (p = 0.29). All four markers together explained 6%, which was statistically significant (p = 0.036), as was hippocampal volume together with microbleeds (7%, p = 0.004). For cognition measured at the time of the scan, the four markers together explained 31% of a very small APOE e4 effect, not statistically significant (p = 0.442). The authors conclude that the two Alzheimer's markers showed minimal mediation for both cognition and dementia. They attribute about one-fourth of the effect on cognition to the imaging markers, mainly microbleeds."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "APOE e4",
+    "hippocampal volume",
+    "cortical thickness",
+    "mediation analysis",
+    "MRI",
+    "Rotterdam Study"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "method",
+      "name": "structural brain MRI markers (hippocampal volume, cortical thickness)"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40344552/"
+  },
+  "id": "DF000000067610",
+  "url": "https://deepfind.com/r/DF000000067610",
+  "content_hash": "sha256:e2354744a69a0e8cacb10a8e3c6d312bdaab8a13d4a3a1a0757b4dfb6c65823a",
+  "field": "Medicine"
+}

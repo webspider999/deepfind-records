@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only one insulin concentration, 1 nM, and short exposures were tested, so other doses or longer exposure are not covered. The recordings were made in slices at room temperature, so they do not show what insulin does in a living animal, and animal work does not show what happens in people. Only the slow currents in dentate gyrus granule cells of the dorsal hippocampus are covered, not fast or tonic currents, other cell types or other regions. With 17 to 28 cells per group and no power calculation or confidence interval reported, small effects cannot be ruled out. Sexes were pooled, so a sex difference would not show."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13066457",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13066457/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "GABA-activated slow spontaneous inhibitory postsynaptic currents are decreased in dorsal hippocampal dentate gyrus granule cells in an aged mouse model of Alzheimer's disease.",
+      "authors": "Netsyk O, Korol SV, Li JP, Birnir B, Jin Z",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "year": "2025",
+      "doi": "10.1177/13872877251317608",
+      "pmid": "39956943",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Results; full text, section Results, Effect of insulin on slow sIPSCs in WT and APPSwe mice, and Table 1 with its footnote",
+    "evidence_quote": "Insulin application exerted no effect on slow sIPSCs properties in any of the animal groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-03"
+  },
+  "summary": "Brain slice experiment: 1 nM insulin showed no statistically significant change in GABA-activated slow inhibitory currents in dentate granule cells of tg-APPSwe Alzheimer's model mice or wild-type mice, aged 5 to 6 or 10 to 12 months (published paper).",
+  "claim": "Insulin at 1 nM changes the frequency, amplitude, charge transfer, rise time, decay time or total current density of GABA-activated slow spontaneous inhibitory postsynaptic currents in dorsal hippocampal dentate gyrus granule cells. This holds in tg-APPSwe Alzheimer's model mice and wild-type mice aged 5 to 6 or 10 to 12 months, compared with untreated slices from the same animal and age group.",
+  "tested_on": {
+    "description": "Male and female tg-APPSwe mice, which overexpress human amyloid precursor protein isoform 695 with the Swedish mutation KM670/671NL under the murine Thy1 promoter on a C57BL/6J background, and male and female C57BL/6J wild-type mice, at 5 to 6 months (adult) and 10 to 12 months (aged). Recordings were made in dorsal hippocampal slices, not in living animals."
+  },
+  "method": {
+    "description": "Controlled experiment on brain slices, reported as an additional analysis of the same recordings used in the authors' earlier study of fast currents. Whole-cell voltage-clamp recordings at minus 60 mV from dentate gyrus granule cells in 350 micrometre coronal dorsal hippocampal slices, with excitatory transmission blocked by 3 mM kynurenic acid, one neuron per slice. Slices from each animal and age group were either untreated or given 1 nM human recombinant insulin, applied for at least 10 minutes or preincubated for at least 30 minutes. Slow currents were defined as a rise time above 5 ms. Frequency, median amplitude, median charge transfer, median rise time, median decay time and total current density normalised to cell capacitance were compared between insulin and control cells by two-way ANOVA with Fisher's LSD test, p below 0.05 counted as significant. Group sizes: 36 slices from 6 wild-type and 41 slices from 7 tg-APPSwe mice at 5 to 6 months, 47 slices from 8 wild-type and 50 slices from 13 tg-APPSwe mice at 10 to 12 months, with 17 to 28 recorded cells in each comparison group.",
+    "design": "controlled animal experiment, ex vivo brain slice electrophysiology"
+  },
+  "outcome": {
+    "description": "The published paper reports that insulin did not significantly change the share of fast and slow currents, the median rise time, the median decay time or the total current density of the slow currents in any of the four animal groups. Table 1 gives control against insulin for each group and states that no statistical significance was detected in all comparisons. For frequency in hertz the values were 0.110 plus or minus 0.012 against 0.109 plus or minus 0.009 in wild-type mice at 5 to 6 months and 0.090 plus or minus 0.008 against 0.101 plus or minus 0.008 in tg-APPSwe mice at 10 to 12 months. Amplitude in picoamperes was 29.3 plus or minus 1.1 against 28.3 plus or minus 1.6 in the aged tg-APPSwe group, and charge transfer in picocoulombs 0.86 plus or minus 0.06 against 0.93 plus or minus 0.10, all as mean plus or minus standard error. The authors conclude that insulin has negligible effects on these slow currents, in contrast to the fast and tonic currents they reported earlier in the same mice."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "insulin",
+    "GABA",
+    "inhibitory postsynaptic current",
+    "dentate gyrus",
+    "tg-APPSwe mice",
+    "hippocampus",
+    "brain slice electrophysiology"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "insulin"
+    },
+    {
+      "type": "protein",
+      "name": "GABA-A receptor"
+    },
+    {
+      "type": "model",
+      "name": "tg-APPSwe mouse"
+    },
+    {
+      "type": "organism",
+      "name": "Mus musculus"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39956943/"
+  },
+  "id": "DF000000072460",
+  "url": "https://deepfind.com/r/DF000000072460",
+  "content_hash": "sha256:0e61d41feaf5fd6ebe00508e3c2e83251592cf855bcffa4a49121c0576d3c6c1",
+  "field": "Medicine"
+}

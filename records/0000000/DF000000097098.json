@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Nobody was followed up, so later Alzheimer's disease itself was not observed. The estimates for the 13 sites are only in the paper's supplement. Risk was judged only from reports about relatives, which the authors call a rough approximation, and people have different numbers of relatives. The result covers blood and not the brain, where methylation at these sites is only weakly to moderately correlated with blood. It covers 13 sites in one gene, in middle-aged people without dementia. It does not cover people who already have Alzheimer's disease, in whom other studies reported differences."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7185210",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7185210/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "DNA methylation in APOE: The relationship with Alzheimer's and with cardiovascular health.",
+      "authors": "Mur J, McCartney DL, Walker RM, Campbell A, Bermingham ML, Morris SW et al.",
+      "journal": "Alzheimer's & dementia (New York, N. Y.)",
+      "year": "2020",
+      "doi": "10.1002/trc2.12026",
+      "pmid": "32346601",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, 3.6 APOE methylation and the risk of AD",
+    "evidence_quote": "We observed no associations between DNAm levels and AD risk in the basic or fully adjusted models after correcting for multiple testing (Table S10 in supporting information)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "In 5828 Scottish adults aged 30 to 65, DNA methylation (chemical marks on DNA) at 13 sites of the APOE gene in blood was not significantly associated with having a close relative with Alzheimer's disease, nor with general cognitive ability, after correction for multiple testing (published paper).",
+  "claim": "DNA methylation at sites in the APOE gene, measured in blood of adults aged 30 to 65, is associated with a family history of Alzheimer's disease and with cognitive ability, so that it could serve as a marker of future Alzheimer's disease.",
+  "tested_on": {
+    "description": "5828 unrelated people aged 30 to 65 (58.3% female, mean age 52.7) from Generation Scotland, a population cohort. 974 had at least one close relative with Alzheimer's disease and 4854 had none. Only three participants reported having the disease themselves, and they were left out of the family-history models.",
+    "sample_size": 5828,
+    "sample_unit": "people (fewer in the fully adjusted models)"
+  },
+  "method": {
+    "description": "Cross-sectional analysis of a population cohort. Methylation was measured at 13 sites in the APOE gene in blood taken at the baseline assessment, 2006 to 2011, with a methylation array. Family history of Alzheimer's disease in parents, siblings and grandparents was self-reported. Regression models adjusted for blood cell types, batch and analysis set, and in full models also for sex, smoking, alcohol, education and deprivation, among others. General cognitive ability was derived from four cognitive tests. The threshold was Bonferroni-corrected.",
+    "design": "cross-sectional cohort analysis"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant association between methylation at any of the 13 sites and family history of Alzheimer's disease, in the basic or the fully adjusted models, after correction for multiple testing. Methylation was not significantly associated with general cognitive ability in the fully adjusted models. Single cognitive tests were associated with methylation in the basic models but not in the fully adjusted ones. The same family-history measure did pick up the known genetic risk: carriers of the APOE ε4 variant were more often in the high-risk group (odds ratio 1.73, P = 2.3 × 10^-7, fully adjusted). Methylation at five sites differed by APOE variant. Methylation at two sites was associated with the ratio of total to HDL cholesterol, also after adjusting for APOE variant. The authors conclude that \"there is no evidence for the utility of APOE methylation as a biomarker for predicting AD or CVD\" (CVD is cardiovascular disease)."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "APOE",
+    "DNA methylation",
+    "blood biomarker",
+    "cognition",
+    "Generation Scotland"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "method",
+      "name": "blood DNA methylation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32346601/"
+  },
+  "id": "DF000000097098",
+  "url": "https://deepfind.com/r/DF000000097098",
+  "content_hash": "sha256:88fadfd3d6198a48dfed6c09d8bdefadaed61cbed33a2945cff20a251bf05497",
+  "field": "Medicine"
+}

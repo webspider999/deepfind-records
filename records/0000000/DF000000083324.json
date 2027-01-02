@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call the study likely underpowered to detect subtle changes in human FMRP, and levels varied widely between people. The human tissue shows the end stage of the disease only. Total FMRP was measured, not its phosphorylated form or its activity, which the authors say could still play a role. The young mouse groups had three animals each. The authors note that another group found higher cortical FMRP in APP/PS1 mice at 12 months. Results in mice do not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4233940",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4233940/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Fragile X mental retardation protein expression in Alzheimer's disease.",
+      "authors": "Renoux AJ, Carducci NM, Ahmady AA, Todd PK",
+      "journal": "Frontiers in genetics",
+      "year": "2014",
+      "doi": "10.3389/fgene.2014.00360",
+      "pmid": "25452762",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; section Results, Figures 2 and 3",
+    "evidence_quote": "In summary, we find no evidence to support a direct link between lower basal FMRP expression and AD pathogenesis."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2014"
+  },
+  "summary": "Study of post-mortem human brains and APP/PS1 mice: the level of the fragile X protein FMRP, thought to restrain production of the amyloid precursor protein, did not differ significantly between Alzheimer's disease and controls in either (10 patients, 10 controls, published paper).",
+  "claim": "The level of the fragile X mental retardation protein (FMRP) is lower in the frontal cortex and cerebellum of people with Alzheimer's disease, and in the brains of APP/PS1 mice, than in controls.",
+  "tested_on": {
+    "description": "Frontal cortex and cerebellum from 10 people with autopsy-confirmed Alzheimer's disease and 10 controls from the brain bank of the University of Michigan, United States. Also APP/PS1 mice, which carry two human mutations that cause familial Alzheimer's disease, aged 80 to 90 weeks (6 mutant females, 8 littermate controls of both sexes) and 8 weeks (3 and 3 females).",
+    "sample_size": 20,
+    "sample_unit": "people (post-mortem brains)"
+  },
+  "method": {
+    "description": "Case-control comparison of brain tissue. FMRP was measured by western blot in technical triplicate, relative to a reference protein, and expressed as a percentage of controls. Groups were compared with Student's t-test. Sections from a few old mice were also stained for FMRP. Tissue from three people with fragile X-associated tremor/ataxia syndrome served as a comparison in which FMRP was expected to be low.",
+    "design": "case-control study of post-mortem brain tissue, with a controlled comparison in mice"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in FMRP between people with Alzheimer's disease and controls in frontal cortex (t = 0.2836, df = 18) or cerebellum (t = 0.2837, df = 18). Leaving out the two youngest controls did not change this. In mice aged 80 to 90 weeks FMRP did not differ significantly in cortex and subcortical tissue (t = 0.358, df = 12) or in cerebellum (t = 1.300, df = 12), nor did it in 8-week-old mice (cortex t = 0.919, df = 4; cerebellum a non-significant increase, t = 2.627, df = 4). FMRP was lower the longer the time between death and tissue collection (r = -0.371). It was reduced in two of the three people with the fragile X-associated syndrome. The authors conclude that a decrease in FMRP is unlikely to be a primary contributor to Alzheimer's disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "FMRP",
+    "FMR1",
+    "amyloid precursor protein",
+    "post-mortem brain",
+    "APP/PS1 mice"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Fragile X mental retardation protein (FMRP)"
+    },
+    {
+      "type": "gene",
+      "name": "FMR1"
+    },
+    {
+      "type": "model",
+      "name": "APP/PS1 mice"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25452762/"
+  },
+  "id": "DF000000083324",
+  "url": "https://deepfind.com/r/DF000000083324",
+  "content_hash": "sha256:5c6ee0699a343fb67b467a38b209fd779fc8af2a24d076deec4221b3233257e8",
+  "field": "Medicine"
+}

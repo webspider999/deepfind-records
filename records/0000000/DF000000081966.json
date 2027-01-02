@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors name the small sample as a limitation and say a larger cohort may be needed to detect an effect. There was no autopsy follow-up, so it is not known who had Lewy bodies, the alpha-synuclein deposits found in some people with AD. Only grey matter and ventricle volumes were studied, not white matter. The result does not cover Parkinson's disease or dementia with Lewy bodies, or alpha-synuclein combined with other markers."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3877372",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3877372/",
+    "licence": "CC0 1.0",
+    "original_labels": {
+      "title": "Effects of baseline CSF α-synuclein on regional brain atrophy rates in healthy elders, mild cognitive impairment and Alzheimer's disease.",
+      "authors": "Mattsson N, Insel P, Tosun D, Zhang J, Jack CR, Galasko D et al.",
+      "journal": "PloS one",
+      "year": "2013",
+      "doi": "10.1371/journal.pone.0085443",
+      "pmid": "24392009",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results and legends of Figures 2 and 3",
+    "evidence_quote": "The effects of CSF α-synuclein on longitudinal atrophy rates were not significant after correction for multiple comparisons."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "Cohort study: the baseline spinal fluid level of the protein alpha-synuclein was not significantly associated with brain shrinkage rates on MRI in healthy elders, mild cognitive impairment or Alzheimer's disease after correction for multiple tests (74, 118 and 55 people, published paper).",
+  "claim": "The baseline cerebrospinal fluid level of alpha-synuclein is associated with the later rate of volume loss in the amygdala, brainstem, caudate or hippocampus on MRI within groups of healthy elders, people with mild cognitive impairment and people with Alzheimer's disease.",
+  "tested_on": {
+    "description": "People in the Alzheimer's Disease Neuroimaging Initiative (ADNI), recruited in the USA and Canada: 74 healthy elders, 118 with mild cognitive impairment (MCI) and 55 with probable Alzheimer's disease (AD). At baseline 65 of the MCI group and 51 of the AD group used an Alzheimer's medicine.",
+    "sample_size": 247,
+    "sample_unit": "people (74 healthy elders, 118 with mild cognitive impairment, 55 with Alzheimer's disease)"
+  },
+  "method": {
+    "description": "Analysis of already collected ADNI data. Alpha-synuclein was measured once, in spinal fluid taken at baseline. MRI scans at 1.5 Tesla were repeated for up to 48 months in healthy elders and MCI, and up to 24 months in AD. Not everyone had every scan. Mixed models tested whether the baseline level was associated with volume change, adjusted for age, sex and APOE genotype. The main test covered four regions chosen beforehand, with a false discovery rate correction within each diagnostic group. A second test covered all 48 available regions.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant effect of baseline alpha-synuclein on shrinkage rates in the four pre-chosen regions within any of the three groups after correction for multiple comparisons. Before correction there were tendencies in the AD group. Higher levels went with faster caudate shrinkage (P=0.046), and lower levels with faster brainstem shrinkage (P=0.063). With all subjects pooled across diagnoses, higher levels went with faster shrinkage in the hippocampus (uncorrected P=0.0011) but not in the other three regions. The association differed between AD and healthy elders in the brainstem (P=0.037) and the caudate (P=0.006). The caudate difference between the groups was not present after two AD subjects with high levels and large shrinkage rates were removed. Across all 48 regions nothing was significant after correction. The authors conclude that the findings were generally negative and argue against spinal fluid alpha-synuclein as a stand-alone indicator of future brain atrophy in these groups."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "alpha-synuclein",
+    "cerebrospinal fluid",
+    "brain atrophy",
+    "MRI",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Alpha-synuclein"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/24392009/"
+  },
+  "id": "DF000000081966",
+  "url": "https://deepfind.com/r/DF000000081966",
+  "content_hash": "sha256:4ea4e7b465c0a3cc8804ccab9017bf63149b1d0a9e9343e27e7fda2194e0d0a2",
+  "field": "Medicine"
+}

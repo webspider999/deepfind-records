@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers group averages at one time point, not whether the scan predicts who later declines. The mild cognitive impairment group was not split by amyloid status, and its spinal fluid tau and amyloid also did not differ significantly from the normal group. The finding does not apply to the comparison with Alzheimer's disease, which was significant but rested on 8 patients. The groups also differed by sex (women were 16 of the 58 with mild cognitive impairment, against 24 of the 49 normal adults), which the comparison did not adjust for. The paper gives no confidence interval or power calculation for the null result. It notes that an earlier study by Johnson and colleagues found higher uptake in the entorhinal cortex and parahippocampus in a combined group with mild cognitive impairment or Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6530456",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530456/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Quantitative ^18^F-AV1451 Brain Tau PET Imaging in Cognitively Normal Older Adults, Mild Cognitive Impairment, and Alzheimer's Disease Patients.",
+      "authors": "Zhao Q, Liu M, Ha L, Zhou Y, Alzheimer's Disease Neuroimaging Initiative",
+      "journal": "Frontiers in neurology",
+      "year": "2019",
+      "doi": "10.3389/fneur.2019.00486",
+      "pmid": "31156534",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; full text, section Results, Brain Tau Deposition in CN, MCI, and AD Participants",
+    "evidence_quote": "Although more deposition was observed in MCI group, the ^18^F-AV-1451 PET imaging could not differentiate the MCI patients from CN population."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "In ADNI scan data, brain uptake of the tau PET tracer 18F-AV1451 showed no statistically significant difference between 58 people with mild cognitive impairment and 49 cognitively normal older adults in any brain region (published paper).",
+  "claim": "Regional brain uptake of the tau PET tracer 18F-AV1451 distinguishes people with mild cognitive impairment from cognitively normal older adults at group level.",
+  "tested_on": {
+    "description": "People from the Alzheimer's Disease Neuroimaging Initiative (ADNI): 58 with mild cognitive impairment (mean age 77.95) and 49 cognitively normal (mean age 74.79). A further 8 people with Alzheimer's disease were scanned for comparison. Diagnoses came from the ADNI clinical core.",
+    "sample_size": 107,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison of already collected ADNI scans, downloaded in March 2017. The tracer 18F-AV1451 (it binds to clumps of tau protein) was measured 80 to 100 minutes after injection. Uptake relative to the cerebellum (SUVR, higher means more tracer) was calculated in 26 regions, with and without partial volume correction, which adjusts for brain shrinkage and signal spill. Groups were compared with a linear model adjusted for age and education.",
+    "design": "cross-sectional imaging study"
+  },
+  "outcome": {
+    "description": "The published paper reports that uptake tended to be higher in mild cognitive impairment, but no region differed significantly from cognitively normal adults, with or without partial volume correction (p > 0.05). Mean SUVR in cognitively normal adults and in mild cognitive impairment was 1.27 and 1.32 in the entorhinal cortex, 1.26 and 1.33 in the amygdala, and 1.18 and 1.21 in the parahippocampus. The authors put the increase at 2 to 9%. The scan did separate Alzheimer's disease: the 8 patients had significantly more uptake than both other groups in regions such as the amygdala, entorhinal cortex and parahippocampus (all p < 0.01). Across all participants, higher uptake went with lower scores on the MMSE memory and thinking test (correlation -0.60 in the amygdala, p < 0.001) and with higher phosphorylated tau in spinal fluid (0.48 in the entorhinal cortex, p < 0.001). The authors conclude that the scan \"could not differentiate the MCI patients from CN population\"."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "tau PET",
+    "brain imaging",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "18F-AV1451 tau PET (flortaucipir)"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31156534/"
+  },
+  "id": "DF000000094091",
+  "url": "https://deepfind.com/r/DF000000094091",
+  "content_hash": "sha256:42f3352350fe27258298ee4d766d066335000878ebc7ecbc181b59ef1bbe9791",
+  "field": "Medicine"
+}

@@ -1,26 +1,14 @@
 {
- "about": "Issued DeepFind records with a known problem, by class: what a reader may get wrong (says), how it was found, and, where the class may make the record's answer wrong, the answer the format gives if a reading of the record confirms it (answer_if_confirmed): the format says evidence from outside a trial never counts against its claim. The record itself still carries its first answer, which the format's validator works out from the classifier's stop reasons. This file is also served at https://deepfind.com/known-problems.json. withdrawn_listings gives every listing found wrong and taken out, with why; left_with_a_new_version every record that left a class with a new version of it, which the class no longer finds. lesson is an ID in DeepFind's internal lesson banks; says is complete without it. A listed record whose problem a new version of DeepFind's mapper fixes gets that version once it passes every check, its earlier version kept at its own address. A listed record whose answer a reading confirms is unclear gets a new version that says unclear, with the reason (Web, 6 Dec 2026). Until then read a listed record with its problem in mind. A record not listed has no known problem, which is not proof it has none. Every class here is a check on ClinicalTrials.gov records; the 25 issued records of other sources (Null Registry) are checked by none of them, so their not being listed says nothing about them.",
+ "about": "Issued DeepFind records with a known problem, by class: what a reader may get wrong (says), how it was found, and, where the class may make the record's answer wrong, the answer the format gives if a reading of the record confirms it (answer_if_confirmed): the format says evidence from outside a trial never counts against its claim. The record itself still carries its first answer, which the format's validator works out from the classifier's stop reasons. This file is also served at https://deepfind.com/known-problems.json. withdrawn_listings gives every listing found wrong and taken out, with why; left_with_a_new_version every record that left a class with a new version of it, which the class no longer finds. lesson is an ID in DeepFind's internal lesson banks; says is complete without it. A listed record whose problem a new version of DeepFind's mapper fixes gets that version once it passes every check, its earlier version kept at its own address. A listed record whose answer a reading confirms is unclear gets a new version that says unclear, with the reason (Web, 6 Dec 2026). Until then read a listed record with its problem in mind. A record not listed has no known problem, which is not proof it has none. Every class here is a check on ClinicalTrials.gov records; the 566 issued records of other sources (Null Registry, PubMed Central) are checked by none of them, so their not being listed says nothing about them.",
  "made_by": "deepfind-pipeline review/known_problems.py",
- "records_with_a_known_problem": 217,
- "issued": 569,
+ "records_with_a_known_problem": 209,
+ "issued": 1147,
  "classes": {
-  "stop_may_rest_on_another_trial": {
-   "lesson": "L-ctgov-62",
-   "found_by": "scan, to be read",
-   "says": "Counts against its claim on a stop whose own reason names evidence or a decision beyond this trial: another or a parent trial, the programme or the drug's development being stopped, every trial of the drug, or a regulator's demand or a market withdrawal; or it extends earlier trials of the drug, stopped for lack of efficacy, and its reason names nothing of its own. The format says evidence from outside a trial never counts against its claim, so if the stop rests on such evidence the record's answer is unclear, not yes.",
-   "ids": [
-    "DF000000009507",
-    "DF000000016491",
-    "DF000000024057"
-   ],
-   "answer_if_confirmed": "unclear"
-  },
   "efficacy_claim_on_a_safety_only_trial": {
    "lesson": "L-ctgov-63",
    "found_by": "scan, to be read",
    "says": "Counts an efficacy stop against a trial that registered no outcome about whether the drug works, primary or secondary (only safety or drug levels): nothing it was registered to measure could show it, so the judgment behind its stop may rest on another study (an extension's parent study, the programme) or on what its own investigators saw. The format says evidence from outside a trial never counts against its claim, so if the stop rests on another study the record's answer is unclear, not yes.",
    "ids": [
-    "DF000000016491",
     "DF000000022020"
    ],
    "answer_if_confirmed": "unclear"
@@ -103,7 +91,6 @@
     "DF000000021050",
     "DF000000021923",
     "DF000000022020",
-    "DF000000022990",
     "DF000000023378",
     "DF000000023863",
     "DF000000024348",
@@ -116,7 +103,6 @@
     "DF000000027452",
     "DF000000027743",
     "DF000000027840",
-    "DF000000028034",
     "DF000000028228",
     "DF000000028713",
     "DF000000030071",
@@ -179,7 +165,6 @@
     "DF000000002329",
     "DF000000003202",
     "DF000000004269",
-    "DF000000004754",
     "DF000000005336",
     "DF000000006112",
     "DF000000006403",
@@ -203,7 +188,6 @@
     "DF000000020953",
     "DF000000021050",
     "DF000000022602",
-    "DF000000022990",
     "DF000000023572",
     "DF000000023863",
     "DF000000024154",
@@ -242,7 +226,6 @@
     "DF000000039286",
     "DF000000040450",
     "DF000000040644",
-    "DF000000040838",
     "DF000000041711"
    ]
   },
@@ -287,7 +270,8 @@
    "found_by": "scan, exact",
    "says": "The registry holds posted results that the record does not show.",
    "ids": [
-    "DF000000021923"
+    "DF000000021923",
+    "DF000000036376"
    ]
   },
   "treatments_behind_and_n_more": {
@@ -348,7 +332,6 @@
     "DF000000021535",
     "DF000000022602",
     "DF000000022893",
-    "DF000000022990",
     "DF000000024154",
     "DF000000025997",
     "DF000000026482",
@@ -370,7 +353,6 @@
     "DF000000039189",
     "DF000000039577",
     "DF000000039771",
-    "DF000000040838",
     "DF000000041129",
     "DF000000041614",
     "DF000000042002"
@@ -425,7 +407,6 @@
    "says": "The first line names one of the trial's several primary outcomes as what it measured, without saying there are others; for a safety claim the outcome left out may be the safety one (the registry lists them all).",
    "ids": [
     "DF000000000874",
-    "DF000000001747",
     "DF000000002426",
     "DF000000002814",
     "DF000000005336",
@@ -440,7 +421,6 @@
     "DF000000020953",
     "DF000000022408",
     "DF000000022505",
-    "DF000000022990",
     "DF000000023766"
    ]
   },
@@ -468,15 +448,6 @@
    "ids": [
     "DF000000012611"
    ]
-  },
-  "stop_names_the_drugs_development_stopped": {
-   "lesson": "L-ctgov-62",
-   "found_by": "read by a person or a blind read",
-   "says": "Counts against its claim on a stop whose reason says the drug's development was stopped (\"Development of XL999 was stopped due to cardiac toxicities in the subjects\"): a decision beyond this trial. DeepFind reads such a stop as outside evidence unless the reason names this trial's own committee, analysis or data (6 Dec 2026), and the format says evidence from outside a trial never counts against its claim, so the record's answer is unclear, not yes.",
-   "ids": [
-    "DF000000001747"
-   ],
-   "answer_if_confirmed": "unclear"
   },
   "how_the_treatment_was_given_not_said": {
    "lesson": "L-ctgov-74",
@@ -882,6 +853,76 @@
   {
    "class": "two_treatments_read_as_one",
    "id": "DF000000021147",
+   "version": 2
+  },
+  {
+   "class": "efficacy_claim_on_a_safety_only_trial",
+   "id": "DF000000016491",
+   "version": 2
+  },
+  {
+   "class": "measure_cut",
+   "id": "DF000000004754",
+   "version": 2
+  },
+  {
+   "class": "measure_cut",
+   "id": "DF000000022990",
+   "version": 2
+  },
+  {
+   "class": "measure_cut",
+   "id": "DF000000040838",
+   "version": 2
+  },
+  {
+   "class": "one_measure_of_several_named_alone",
+   "id": "DF000000001747",
+   "version": 2
+  },
+  {
+   "class": "one_measure_of_several_named_alone",
+   "id": "DF000000022990",
+   "version": 2
+  },
+  {
+   "class": "phase_not_named",
+   "id": "DF000000022990",
+   "version": 2
+  },
+  {
+   "class": "phase_not_named",
+   "id": "DF000000040838",
+   "version": 2
+  },
+  {
+   "class": "stop_may_rest_on_another_trial",
+   "id": "DF000000009507",
+   "version": 2
+  },
+  {
+   "class": "stop_may_rest_on_another_trial",
+   "id": "DF000000016491",
+   "version": 2
+  },
+  {
+   "class": "stop_may_rest_on_another_trial",
+   "id": "DF000000024057",
+   "version": 2
+  },
+  {
+   "class": "stop_names_the_drugs_development_stopped",
+   "id": "DF000000001747",
+   "version": 2
+  },
+  {
+   "class": "stop_reason_quote_cut",
+   "id": "DF000000022990",
+   "version": 2
+  },
+  {
+   "class": "stop_reason_quote_cut",
+   "id": "DF000000028034",
    "version": 2
   }
  ]

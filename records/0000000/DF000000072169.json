@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The burden was low in this cohort (score 0 to 4, group means of 0.5 or less), and participants were highly educated and in above-average health, so the result may not hold for older people taking many medicines. Medicine use was self-reported, only the score at the start was used, and stopping a medicine because of early symptoms could hide an effect. Most participants were at early stages. Bayes factors near 1 mean the data did not settle the question. Other brain regions were not tested. This observational study cannot show cause."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12992049",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12992049/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Associations of anticholinergic burden of medication with cognitive decline and longitudinal brain atrophy in the Alzheimer's disease spectrum.",
+      "authors": "Teipel S, Grazia A, Peters O, Priller J, Schneider A, Wiltfang J et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2026",
+      "doi": "10.3389/fnagi.2026.1751326",
+      "pmid": "41853467",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers from Tables 1, 3 and 4",
+    "evidence_quote": "Again, in contrast with our a priori hypothesis, we did not find an association of anticholinergic burden with basal forebrain and hippocampus volumes."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "German memory clinic cohort, from normal cognition to Alzheimer's dementia: a higher anticholinergic burden from medicines was not significantly associated with faster shrinkage of the basal forebrain or hippocampus, though the data were inconclusive (703 people, published paper).",
+  "claim": "A higher anticholinergic burden from medicines at the start of follow-up is associated with faster loss of basal forebrain and hippocampus volume in people ranging from normal cognition to Alzheimer's dementia.",
+  "tested_on": {
+    "description": "703 people with repeated MRI in the German multicentre DELCODE study: 177 with normal cognition, 63 first-degree relatives of people with Alzheimer's dementia, 294 with subjective cognitive decline, 105 with mild cognitive impairment and 64 with Alzheimer's dementia. Mean ages ran from 66.6 to 74.8 years. For cognitive tests 794 people were analysed.",
+    "sample_size": 703,
+    "sample_unit": "people with repeated MRI"
+  },
+  "method": {
+    "description": "Cohort study. Medicines reported by participants at the start were scored with the German anticholinergic burden score, which adds 0 to 3 points for each drug that blocks the messenger acetylcholine. Volumes from 3 Tesla MRI, divided by head size, and cognitive tests were followed over time (median 2.1 to 4.1 years by group). Bayesian mixed models included diagnosis, age, sex and education. A Bayes factor above 3 counts for an association, 0.33 or lower against it, and values between are weak evidence.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that anticholinergic burden was not associated with the rate of volume change. The estimates were 0.0003 (95% credible interval -0.0007 to 0.0013) for the basal forebrain and 0.0027 (-0.003 to 0.0084) for the hippocampus. The Bayes factors were 1.05 and 0.93, close to neither side. The authors report no association with volumes at the start either (Bayes factors 0.47 for the basal forebrain and 2.36 for the hippocampus, both in the weak range). On cognition, a higher burden went with worse global scores at the start (PACC5, Bayes factor 9.0). It also went with faster worsening on the Trail Making Test part B, with weak evidence (Bayes factor 2.53, estimate 0.8018, 0.0514 to 1.5491). Change in the PACC5, a dementia rating and digit span showed no such association. The authors conclude that the burden had \"only a modest effect on cognitive decline and no effect on atrophy in brain regions that are related to the cholinergic system\"."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "anticholinergic burden",
+    "brain atrophy",
+    "basal forebrain",
+    "hippocampus"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Anticholinergic burden of medication"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41853467/"
+  },
+  "id": "DF000000072169",
+  "url": "https://deepfind.com/r/DF000000072169",
+  "content_hash": "sha256:681c78aaf2a5d3a939a08493eccf0cc2935405872cb1da7900cae3c310d81c59",
+  "field": "Medicine"
+}

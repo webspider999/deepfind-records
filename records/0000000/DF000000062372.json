@@ -1,0 +1,103 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The interval does not reach the 2.0 points that the trial took as the smallest important difference. The result covers eight sessions given by routine staff, not longer or more intensive therapy, or therapy given by specialist teams. In the therapy group, 41 of 133 people (31%) did not receive all eight sessions. The authors name COVID-19 restrictions and a mostly white British sample as limitations. People in care homes, with other dementias or with severe depression and active suicidal plans were not included."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11032547",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11032547/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Adapted problem adaptation therapy for depression in mild to moderate Alzheimer's disease dementia: A randomized controlled trial.",
+      "authors": "Howard R, Cort E, Rawlinson C, Wiegand M, Downey A, Lawrence V et al.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "year": "2024",
+      "doi": "10.1002/alz.13766",
+      "pmid": "38477423",
+      "article_types": [
+        "Randomized Controlled Trial",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section 3 Results",
+    "evidence_quote": "For primary outcome (CSDD at 6 months), no statistically significant benefit with adapted PATH on the CSDD (6 months: −0.58; 95% CI −1.71 to 0.54)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-04"
+  },
+  "summary": "Randomised trial in 336 people with mild to moderate Alzheimer's dementia and depression: an adapted talking therapy (Problem Adaptation Therapy) did not significantly lower depression scores at 6 months compared with usual care, after a small benefit at 3 months (published paper).",
+  "claim": "In people with mild to moderate dementia due to Alzheimer's disease and depression, eight sessions of adapted Problem Adaptation Therapy plus booster sessions lower depression scores on the Cornell Scale at 6 months more than treatment as usual.",
+  "tested_on": {
+    "description": "336 people in England and Wales with probable Alzheimer's disease or mixed Alzheimer's and vascular dementia, mild to moderate, living at home with a caregiver who acted as co-therapist. All scored 8 or more on the Cornell Scale for Depression in Dementia. The mean age was 77.0 years and 39.0% were men. About 56% were taking an antidepressant.",
+    "sample_size": 336,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Randomised, parallel-group trial (PATHFINDER) in 24 centres, with people allocated 1:1. Assessors did not know the allocation, but patients and caregivers did. The therapy group was offered up to eight 1-hour sessions over 12 weeks and booster sessions at 6 and 9 months, given by existing health service staff, some by phone or video because of COVID-19. The control group had usual care. The primary outcome was the Cornell Scale score (higher is worse) at 6 months.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports mean Cornell Scale scores at 6 months of 9.45 with the therapy and 10.3 with usual care, from 13 and 12.8 at the start. The adjusted difference was -0.58 points in favour of the therapy (95% CI -1.71 to 0.54) and was not statistically significant. At 3 months there was a small benefit with the therapy (-1.38 points, 95% CI -2.54 to -0.21), and also on the EQ-5D measure of quality of life. There were 56 serious adverse events in 30 patients with the therapy and 53 in 35 patients with usual care, none judged related to the treatment. The authors conclude that the therapy as given was not an effective treatment for depression in people with mild and moderate dementia, and that longer or more intensive therapy should be studied.",
+    "effect": {
+      "measure": "adjusted difference in Cornell Scale for Depression in Dementia score at 6 months, adapted PATH minus usual care, in points (negative favours the therapy)",
+      "value": -0.58,
+      "interval_low": -1.71,
+      "interval_high": 0.54,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "depression",
+    "dementia",
+    "psychological therapy",
+    "Problem Adaptation Therapy",
+    "randomised controlled trial"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "adapted Problem Adaptation Therapy (PATH)"
+    },
+    {
+      "type": "condition",
+      "name": "Depression"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38477423/",
+    "registration": "https://www.isrctn.com/ISRCTN11185706"
+  },
+  "id": "DF000000062372",
+  "url": "https://deepfind.com/r/DF000000062372",
+  "content_hash": "sha256:d5c112e42550f240161ee3ddc5f4e7141b15505a0c62f73d58aec4ba05c1bee6",
+  "field": "Medicine"
+}

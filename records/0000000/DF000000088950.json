@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only a small part of one brain region from ten patients was examined, after death. The authors say they cannot rule out reactivation in other brain regions or other sections. They note that earlier studies with more patients and regions found viral DNA more often. The study cannot show whether an infection earlier in life played a part in the disease. It does not cover other herpes viruses."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5514053",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5514053/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Polymicrobial Infections In Brain Tissue From Alzheimer's Disease Patients.",
+      "authors": "Pisa D, Alonso R, Fernández-Fernández AM, Rábano A, Carrasco L",
+      "journal": "Scientific reports",
+      "year": "2017",
+      "doi": "10.1038/s41598-017-05903-y",
+      "pmid": "28717130",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Testing HSV-1 proteins and DNA in brain tissue, and Analysis of HSV-1 and bacteria in brain samples from control subjects",
+    "evidence_quote": "We found no evidence for expression of early (ICP0) or late (ICP5) proteins of herpes simplex virus type 1 (HSV-1) in brain sections."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017-07"
+  },
+  "summary": "Post-mortem study: staining for two proteins of herpes simplex virus type 1, a sign of active infection, found none in the entorhinal cortex and hippocampus of ten people with Alzheimer's disease or eight controls, though only a small part of the brain was examined (published paper).",
+  "claim": "Herpes simplex virus type 1 is reactivated in the entorhinal cortex and hippocampus of people with Alzheimer's disease, shown by the viral proteins ICP0 and ICP5 in brain tissue.",
+  "tested_on": {
+    "description": "Post-mortem tissue of the entorhinal cortex and hippocampus from ten people with Alzheimer's disease, diagnosed by neuropathological guidelines, and from eight control subjects. The samples came from a brain tissue bank in Madrid, Spain.",
+    "sample_size": 18,
+    "sample_unit": "people (post-mortem brains: 10 with Alzheimer's disease, 8 controls)"
+  },
+  "method": {
+    "description": "Thin sections were stained with antibodies against an early (ICP0) and a late (ICP5) protein of the virus and viewed by confocal microscopy. The antibodies had been checked on infected and uninfected HeLa cells. Viral DNA was sought in frozen tissue by nested PCR, a sensitive two-step DNA test, in the ten patients and seven controls. Bacteria and fungi were looked for in the same samples.",
+    "design": "case-control study (post-mortem brain tissue)"
+  },
+  "outcome": {
+    "description": "The published paper reports that neither viral protein was found in brain sections from the ten patients or the eight controls. Viral DNA was found in one of the ten patients and in two of the seven controls. The authors note that DNA alone does not show reactivation, because the test cannot tell a dormant virus from an active infection. No statistical test is given. The same study found bacterial DNA in all ten patients and also in all seven controls, and structures resembling fungi that were much rarer in controls. The authors conclude that herpes virus reactivation did not occur in the sections examined, and that infections by several kinds of fungi and bacteria can be found in Alzheimer's brains."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "herpes simplex virus type 1",
+    "infection hypothesis",
+    "post-mortem brain",
+    "hippocampus"
+  ],
+  "entities": [
+    {
+      "type": "organism",
+      "name": "Herpes simplex virus type 1"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28717130/"
+  },
+  "id": "DF000000088950",
+  "url": "https://deepfind.com/r/DF000000088950",
+  "content_hash": "sha256:56be5644682b60ab3883853e690256fee1b17da9808186ff2fd474efcb479f93",
+  "field": "Medicine"
+}

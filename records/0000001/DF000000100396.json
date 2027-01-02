@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The test covers one dose by injection, 10 mg/kg for 14 days, in male mice of one age, 3 months, and two behavioural tests. It does not cover other doses, oral dosing, longer treatment, female mice, older PS19 mice or other measures of memory such as water maze or fear conditioning. Because no estimate or interval is given for the memory measures, a smaller benefit is not ruled out, and with 8 to 10 mice per group the study had limited power. Being a study in mice, it does not show what happens in people, and PS19 mice model tau pathology rather than Alzheimer's disease as a whole."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7963331",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7963331/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Ibrutinib modulates Aβ/tau pathology, neuroinflammation, and cognitive function in mouse models of Alzheimer's disease.",
+      "doi": "10.1111/acel.13332",
+      "pmid": "33709472"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results 2.6, Ibrutinib improves long-term memory and spinogenesis in 5xFAD mice; Discussion",
+    "evidence_quote": "In 5xFAD mice, ibrutinib improved long‐term memory and dendritic spine number, whereas in PS19 mice, ibrutinib did not alter short‐ and long‐term memory but promoted dendritic spinogenesis."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "Controlled experiment in 3-month-old male PS19 tau mice: ibrutinib 10 mg/kg daily for 14 days did not improve Y-maze or object recognition (8-10 per group), but lowered tau phosphorylation and neuroinflammation and raised spines; it improved object recognition in 5xFAD mice (published paper).",
+  "claim": "Ibrutinib, 10 mg/kg injected into the abdomen daily for 14 days, improves short-term spatial memory in the Y-maze and long-term recognition memory in the novel object recognition test in 3-month-old male PS19 tau transgenic mice, compared with vehicle.",
+  "tested_on": {
+    "description": "Three-month-old male PS19 mice, a tauopathy model carrying the human tau P301S mutation under the mouse prion protein promoter, from Jackson Laboratory. Only male mice were used, to limit hormonal effects on behaviour. The same paper also studied 5xFAD mice aged 3, 6 and 12 months, wild-type mice, cultured neurons and APP-overexpressing H4 cells."
+  },
+  "method": {
+    "description": "Controlled animal experiment. PS19 mice received ibrutinib 10 mg/kg or vehicle (5% DMSO, 30% PEG300 and 5% Tween-80) by daily injection into the abdomen for 14 consecutive days. Behaviour was then measured in the Y-maze, which the authors take as a test of short-term spatial memory, and in the novel object recognition test, which they take as a test of long-term recognition memory, with 8 to 10 mice per group. Hippocampal dendritic spines were counted after Golgi staining, and brain sections were stained for tau phosphorylation at Ser202/Thr205 and Ser214/Thr212, for phosphorylated CDK5, for the microglial marker Iba-1, the astrocyte marker GFAP and the cytokines IL-6, IL-1 beta and COX-2. Each measure was compared with the vehicle group.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that ibrutinib did not alter spontaneous alternation in the Y-maze in PS19 mice or in 5xFAD mice, and that it significantly increased the preference for the novel object in 3-month-old 5xFAD mice but not in 3-month-old PS19 mice. No numbers, test or p-value for the PS19 behaviour are given in the text, the data being shown in Figure 6. In the same PS19 mice other measures did change in the direction the authors hoped for. Apical oblique and basal shaft dendritic spine numbers in the hippocampus rose significantly. Tau phosphorylation at Ser202/Thr205 and Ser214/Thr212 and phosphorylated CDK5 fell significantly in the cortex or hippocampus, as did Iba-1, GFAP, IL-6, IL-1 beta and COX-2 staining. The authors write that ibrutinib did not improve short-term or long-term memory in 6-month-old 5xFAD mice or in 3-month-old PS19 mice, and conclude that its effect on memory is restricted to the early stage of amyloid pathology, while in PS19 mice it modulates tau pathology, neuroinflammation and spinogenesis."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "ibrutinib",
+    "Bruton's tyrosine kinase",
+    "tauopathy",
+    "PS19 mice",
+    "memory",
+    "animal study"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "ibrutinib"
+    },
+    {
+      "type": "protein",
+      "name": "Bruton's tyrosine kinase"
+    },
+    {
+      "type": "model",
+      "name": "PS19 mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33709472/"
+  },
+  "id": "DF000000100396",
+  "url": "https://deepfind.com/r/DF000000100396",
+  "content_hash": "sha256:c4bd76419245bd8a7919d7ec31c3b203ace130a19dcf6d4e1acafc27ef8363cd",
+  "field": "Medicine"
+}

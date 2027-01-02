@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One time point, so it does not show whether hypertension leads to Alzheimer's pathology later or whether high blood pressure in midlife matters. Blood pressure was measured once, and the authors say that some people in the untreated group (143 of 233 had no history of hypertension) may not truly have hypertension. The normotensive group included 79 of 181 people with a previous history of hypertension who took no medication and had normal pressure at the examination. The spinal fluid groups were small, which the authors name as a limitation. No amyloid or tau PET was done. People with dementia were excluded."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8791781",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8791781/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Cerebrospinal Fluid Biomarkers, Brain Structural and Cognitive Performances Between Normotensive and Hypertensive Controlled, Uncontrolled and Untreated 70-Year-Old Adults.",
+      "authors": "Badji A, Pereira JB, Shams S, Skoog J, Marseglia A, Poulakis K et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2021",
+      "doi": "10.3389/fnagi.2021.777475",
+      "pmid": "35095467",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results and Tables 3 and 4",
+    "evidence_quote": "No significant difference was found in any MRI or CSF markers of AD pathology/neurodegeneration when comparing normotensive and hypertensive participants, nor among hypertensive groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "Cross-sectional cohort study: dementia-free 70-year-olds with uncontrolled or untreated hypertension did not differ significantly from normotensive people in spinal fluid or MRI markers of Alzheimer's pathology, though the uncontrolled had more vascular damage (523 people, published paper).",
+  "claim": "At age 70, people without dementia whose hypertension is uncontrolled despite treatment or untreated have more Alzheimer's-type pathology (spinal fluid amyloid-beta 42 and p-tau, hippocampal volume, temporal cortical thickness) than people with normal or controlled blood pressure.",
+  "tested_on": {
+    "description": "523 people without dementia from the Gothenburg H70 Birth Cohort Studies in Sweden, all born in 1944 and examined at about 70 years. Groups: 181 normotensive, 46 with treated and controlled hypertension, 63 treated but uncontrolled, and 233 untreated. The spinal fluid analysis covered fewer people: 81, 22, 38 and 113.",
+    "sample_size": 523,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison within a population-based cohort. Groups were formed from the medical history, medication and one blood pressure measurement (raised at 140 mmHg systolic or 90 mmHg diastolic and above). Markers of Alzheimer's pathology and neurodegeneration were spinal fluid amyloid-beta 42, p-tau and neurofilament light (NfL), and hippocampal volume and temporal cortical thickness on 3T MRI. Vascular damage and 12 cognitive measures were also assessed. Results were corrected for the false discovery rate.",
+    "design": "cohort study (cross-sectional analysis)"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference in any spinal fluid or MRI marker of Alzheimer's pathology between normotensive and hypertensive people, or among the hypertensive groups. Mean spinal fluid amyloid-beta 42 was 717.87 in normotensive people, 721.84 in controlled, 731.19 in uncontrolled and 726.39 in untreated hypertension. Mean p-tau was 44.41, 48.95, 44.37 and 47.80. Hippocampal volume was lowest in the controlled group (uncorrected p = 0.0308 against normotensive people), which the authors do not count as a significant difference. Vascular damage did differ. The uncontrolled group had more white matter hyperintensities (p = 1.29e-4), more lacunes (p = 3.35e-5) and lower white matter integrity (p = 3.08e-4) than normotensive people. The controlled group also had more lacunes than normotensive people (p = 4.45e-4). Untreated people did not differ from normotensive people on any MRI marker. Most cognitive tests showed no significant group difference. The authors conclude that hypertension may contribute to cognitive decline through vascular damage rather than Alzheimer's-type pathology."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "hypertension",
+    "blood pressure",
+    "cerebrospinal fluid biomarkers",
+    "hippocampal volume",
+    "small vessel disease",
+    "population-based cohort"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Hypertension"
+    },
+    {
+      "type": "other",
+      "name": "Uncontrolled or untreated high blood pressure"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35095467/"
+  },
+  "id": "DF000000104470",
+  "url": "https://deepfind.com/r/DF000000104470",
+  "content_hash": "sha256:dffbd193e560b5bdadcf7d2b17f48fa42180dcb618b971e009b72a5f434805de",
+  "field": "Medicine"
+}

@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In a phase 1/2 pilot trial, nicotinamide riboside 500 mg twice daily for 12 weeks was tested against placebo on memory and thinking tests in amnestic mild cognitive impairment; no statistically significant difference (42 analysed, 64 enrolled, registry entry and published paper).",
+  "claim": "Nicotinamide riboside 500 mg twice daily for 12 weeks improves memory and thinking test scores more than placebo in older people with amnestic mild cognitive impairment.",
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "mild cognitive impairment",
+    "nicotinamide riboside",
+    "NAD+ precursor",
+    "dietary supplement"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "nicotinamide riboside"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment",
+      "id": "MeSH:D060825"
+    }
+  ],
+  "id": "DF000000113297",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A pilot trial that was too small to rule out an effect on cognition: its size was calculated for blood pressure and arterial stiffness, not for memory. Only people who completed were analysed. It covers 12 weeks and one dose. People were not chosen for Alzheimer's disease, and about a third of those tested had a positive blood marker for it."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "NAD Therapy for Improving Memory and Brain Blood Flow in Older Adults With Mild Cognitive Impairment",
+      "officialTitle": "NAD Therapy for Improving Memory and Brain Blood Flow in Older Adults With Mild Cognitive Impairment",
+      "enrollmentInfo": {
+        "count": 64,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-04-04",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03482167",
+    "record_id": "NCT03482167",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 42478598",
+    "evidence_quote": "Cognitive Scores at Baseline and Week 12"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-01-22"
+  },
+  "tested_on": {
+    "description": "Older adults in the United States with amnestic mild cognitive impairment (memory complaint and low memory scores, no dementia). 64 people consented, 52 were randomised and the 42 who completed were analysed. By a blood test for pTau-217, done afterwards in 37 people, 12 (32%) were positive for a marker of Alzheimer's disease.",
+    "sample_size": 64,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1/2, randomised, double-blind, parallel groups: nicotinamide riboside, a precursor of NAD+, as two 250 mg capsules twice daily (1,000 mg a day), or matching placebo, for 12 weeks. People taking medicines for dementia were not admitted.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. The published paper, which calls the trial a pilot, reports the primary result, change in ten memory and thinking scores from baseline to week 12, among completers (22 on nicotinamide riboside, 20 on placebo); both groups rose slightly on most tests, and no group-by-time interaction was statistically significant (higher is better on all; p values not corrected for the number of tests). Posted results, mean scores, baseline and then week 12: NIH Toolbox fluid cognition 84 and 84 with the drug, 87 and 89 with placebo (p value 0.398); delayed story recall (Logical Memory II) 15 and 19 against 15 and 16 (p value 0.062, the largest effect); immediate story recall 20 and 25 against 18 and 21 (p value 0.322). The other seven scores (word list learning, story and picture recognition, picture recall) gave p values from 0.118 to 0.850. Blood NAD+ about doubled with the drug. Secondary outcomes, total brain blood flow (p value 0.135) and blood pressure, did not improve significantly; in exploratory, uncorrected analyses blood flow in the left hippocampus rose more with the drug (p value 0.033). Serious adverse events: 0 of 24 with the drug, 0 of 25 with placebo. One person on the drug and three on placebo stopped because of adverse events."
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03482167",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42478598/"
+  },
+  "url": "https://deepfind.com/r/DF000000113297",
+  "content_hash": "sha256:c3525ba2128958f9c73612616e8c121cae955732f2f478d41a4dd0a11de1b905"
+}

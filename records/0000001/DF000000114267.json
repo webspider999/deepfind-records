@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In a phase 2 trial cut short after a benefit/risk review, MK-1942 5 or 15 mg twice daily added to a cholinesterase inhibitor did not differ significantly from placebo on cognition (ADAS-Cog11) at week 12 in mild to moderate Alzheimer's; too few people to settle it (99 enrolled, registry entry).",
+  "claim": "MK-1942 5 mg or 15 mg twice daily, added to a stable cholinesterase inhibitor, improves cognition (ADAS-Cog11 at week 12) more than adding placebo in people with mild to moderate Alzheimer's disease dementia.",
+  "failure_type": "stopped_early",
+  "confidence_tier": "registry",
+  "tags": [
+    "Alzheimer's disease",
+    "MK-1942",
+    "underpowered",
+    "add-on to cholinesterase inhibitor"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "MK-1942"
+    }
+  ],
+  "id": "DF000000114267",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The trial was cut short and too small to rule out an effect: only 20, 21 and 25 people were analysed for cognition, partly on incomplete data, and the intervals are wide. It says nothing about longer treatment, other doses, use without a cholinesterase inhibitor, or milder stages. The stop was not described as a stop for lack of effect."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "briefTitle": "Efficacy and Safety of MK-1942 as an Adjunct Therapy in Participants With Mild to Moderate Alzheimer's Disease Dementia (MK-1942-008)",
+      "officialTitle": "A Phase 2a/2b Randomized, Placebo-Controlled Clinical Study To Evaluate The Safety And Efficacy Of MK-1942 As Adjunctive Therapy In Participants With Mild To Moderate Alzheimer's Disease Dementia",
+      "enrollmentInfo": {
+        "count": 99,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-12-10",
+      "phases": [
+        "PHASE2"
+      ],
+      "whyStopped": "Voluntarily terminated due to benefit/risk assessment"
+    },
+    "url": "https://clinicaltrials.gov/study/NCT05602727",
+    "record_id": "NCT05602727",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Change From Baseline in the Alzheimer's Disease Assessment Scale-11-item Cognitive Subscale (ADAS-Cog11) Score at Week 12"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-09-27"
+  },
+  "tested_on": {
+    "description": "99 people aged 55 to 90 with mild to moderate Alzheimer's disease dementia (Mini-Mental State Examination score 12 to 22), all on a stable dose of a cholinesterase inhibitor for at least 3 months and with a study partner. People with a history of clinically important stroke were left out.",
+    "sample_size": 99,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, triple-blind, parallel groups: MK-1942 5 mg twice daily (35 people), MK-1942 8 mg twice daily for one week and then 15 mg twice daily (31 people), or placebo twice daily (33 people), as capsules for 12 weeks. Everyone stayed on their own cholinesterase inhibitor.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. The entry's reason: \"Voluntarily terminated due to benefit/risk assessment\"; it does not say more. Posted primary result, least-squares mean change in ADAS-Cog11 from the start to week 12 (0 to 70; higher is worse): MK-1942 5 mg 2.9 (n=20), 15 mg -0.6 (n=21), placebo 0.8 (n=25). Difference from placebo 2.1 for 5 mg (97.5% confidence interval -1.6 to 5.8; p=0.186) and -1.4 for 15 mg (97.5% confidence interval -5.2 to 2.4; p=0.400), neither statistically significant; the 5 mg group did numerically worse than placebo and the 15 mg group numerically better. On daily living (ADCS-ADL, a secondary outcome; lower is worse) both doses did numerically worse than placebo, not significantly (p=0.196 for 5 mg, p=0.081 for 15 mg). Only 13 of 35, 8 of 31 and 12 of 33 people finished; most of the others left because the sponsor ended the study. The other two primary outcomes were about safety: any adverse event in 17 of 34 people on 5 mg, 21 of 31 on 15 mg and 18 of 33 on placebo; stopping treatment because of an adverse event in 4, 6 and 3. A raised liver enzyme (alanine aminotransferase) was reported in 10 of 34 on 5 mg and 5 of 31 on 15 mg against 1 of 33 on placebo; the entry does not say whether this led to the stop. Nausea was reported in 1 of 34, 5 of 31 and 0 of 33. Serious adverse events: 1 of 34, 2 of 31 and 2 of 33; no deaths."
+  },
+  "stop_reasons": [
+    "No Context"
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05602727"
+  },
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "url": "https://deepfind.com/r/DF000000114267",
+  "content_hash": "sha256:76bb6e32cf4a3cb32dc94e142a936d51a66d9d04f78704df20323df7568d0a23"
+}

@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Two doses, one route, 6 months of treatment started at 7 months of age in one transgenic line, so earlier, shorter or differently dosed treatment is not covered, and the preparations were specific water extracts whose composition is given by chromatography of 3 batches. Being in mice, it does not show what happens in people, and the classical formula is used in traditional practice for other indications and often in other combinations. The amyloid comparisons mix two comparators, vehicle and the modified formulation, and the high dose showed no significant change against vehicle, so a harmful effect across the dose range is not established. Tau pathology in this colony appears only at 18 months, later than the end of treatment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5524904",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5524904/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "A modified formulation of Huanglian-Jie-Du-Tang reduces memory impairments and β-amyloid plaques in a triple transgenic mouse model of Alzheimer's disease.",
+      "doi": "10.1038/s41598-017-06217-9",
+      "pmid": "28740171"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, HLJDT-M but not HLJDT ameliorates deficits in spatial learning and memory in 3XTg-AD mice, and Chronic HLJDT-M but not HLJDT administration decreases plaque burden in 3XTg-AD mice",
+    "evidence_quote": "In contrast, treatment using the classical formula HLJDT did not reduce the memory impairment of 3XTg-AD mice and, rather, increased the Aβ/Fl-APP/CTFs in both animal and cell culture studies."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017"
+  },
+  "summary": "Controlled experiment in 3XTg-AD mice: classical Huanglian-Jie-Du-Tang at 1 or 2 g/kg a day for 6 months did not improve spatial memory, and at 1 g/kg raised plaque load and APP metabolites; the same formula minus Radix scutellariae improved memory and cut plaques 35% (mice, published paper).",
+  "claim": "The classical Huanglian-Jie-Du-Tang formula, which contains Radix scutellariae, given by mouth at 1 or 2 g/kg per day for 6 months, reduces spatial memory impairment and brain amyloid-beta load in 3XTg-AD mice compared with vehicle.",
+  "tested_on": {
+    "description": "Triple transgenic 3XTg-AD mice, which carry mutations leading to amyloid plaques and tau pathology, treated from 7 months of age to about 13 months, with wild type mice as a genotype control. 10 mice per group in the behaviour and ELISA analyses and 8 per group for the immunoblots.",
+    "sample_size": 10,
+    "sample_unit": "mice per group in the behaviour and ELISA analyses"
+  },
+  "method": {
+    "description": "Controlled animal experiment. 3XTg-AD mice were given the classical Huanglian-Jie-Du-Tang formula, a water extract of Rhizoma coptidis, Radix scutellariae, Cortex phellodendri and Fructus gardeniae, or the modified formulation without Radix scutellariae, each at 1 or 2 g/kg per day by mouth for 6 months, or vehicle. Spatial learning was tested in the Morris water maze over 6 days with 4 trials a day, with a visible platform task first and a probe trial 24 h after the last hidden platform day. Amyloid plaque load was measured by stereological analysis of 4G8 immunostaining on 9 sections per brain cut at 120 micrometre intervals. Detergent-soluble and formic acid-soluble Abeta1-40 and Abeta1-42 were measured by sandwich ELISA, and full length amyloid precursor protein, its C-terminal fragments and their phosphorylated forms by immunoblot. Open field testing and body weight checked tolerability. Groups were compared by analysis of variance with Bonferroni or Fisher's LSD post hoc tests.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that \"In contrast, treatment using the classical formula HLJDT did not reduce the memory impairment of 3XTg-AD mice and, rather, increased the Aβ/Fl-APP/CTFs in both animal and cell culture studies.\" In the water maze, mice given the classical formula at 1 or 2 g/kg did not differ statistically from vehicle treated transgenic mice on trial days 3 to 6 (p > 0.05), and in the probe trial the classical formula group did not differ significantly from vehicle (p > 0.05), while the modified formulation group did (p < 0.05). Plaque load was 109% higher with the classical formula at 1 g/kg than with vehicle, with no p value given in the text, whereas 2 g/kg did not influence the amyloid load; the modified formulation lowered plaque burden by about 35% at 1 g/kg (p < 0.0001). Insoluble Abeta1-42 was 195% and 271% higher in the low and high dose classical formula groups than in the matching modified formulation groups, while the high dose of the classical formula did not significantly change either Abeta species compared with vehicle. At 1 g/kg the classical formula raised full length amyloid precursor protein by 121% (p < 0.05), phosphorylated precursor protein by 120% (p < 0.001), C-terminal fragments by 126% and their phosphorylated forms by 179% (p < 0.001). Neither formula showed a statistically significant effect on body weight, total moving distance, movement duration or velocity in the open field, and both were described as well tolerated at doses up to 2 g/kg per day. The authors conclude that the modified formulation, not the classical one, is a promising herbal formulation for Alzheimer's disease, and that Radix scutellariae reduces the ability of the classical formula to lower amyloid-beta generation."
+  },
+  "failure_type": "opposite_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Huanglian-Jie-Du-Tang",
+    "traditional Chinese medicine",
+    "herbal formula",
+    "amyloid beta",
+    "amyloid precursor protein",
+    "3XTg-AD mice",
+    "Radix scutellariae"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Huanglian-Jie-Du-Tang (classical formula)"
+    },
+    {
+      "type": "drug",
+      "name": "Huanglian-Jie-Du-Tang modified formulation (HLJDT-M)"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid precursor protein"
+    },
+    {
+      "type": "model",
+      "name": "3XTg-AD mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28740171/"
+  },
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "id": "DF000000089047",
+  "url": "https://deepfind.com/r/DF000000089047",
+  "content_hash": "sha256:7cf406b37f8c3e7409d6c4f5e27cbc27e37716463df6738d1a14b706b77984b4",
+  "field": "Medicine"
+}

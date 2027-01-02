@@ -1,0 +1,105 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result is about childhood obesity only and leaves midlife obesity, which the authors say has been found to be predictive of future Alzheimer's disease, untouched. It covers people of European descent, and the authors could not break the result down by sex, ethnicity, education, or class of obesity, nor use measures of weight, height or waist. The confidence interval leaves a small increase in risk, up to about 1%, possible. The genetic instruments were chosen at a loosened threshold, so weak instrument bias may push an estimate towards the null. The authors say they remain open to a non-linear relationship between childhood body mass index and Alzheimer's disease, which this analysis would not detect. Genetically predicted obesity is a lifelong genetic tendency and not the same as having been obese as a child."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10949616",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10949616/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Childhood obesity and risk of Alzheimer's disease: a Mendelian randomization study.",
+      "authors": "Qing W, Qian Y",
+      "journal": "Archives of public health = Archives belges de sante publique",
+      "year": "2024",
+      "doi": "10.1186/s13690-024-01271-y",
+      "pmid": "38500220",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, MR analysis of childhood obesity and Alzheimer's disease",
+    "evidence_quote": "The IVW analysis yielded non-significant results, indicating no significant genetic association between childhood obesity and Alzheimer's disease (OR = 0.958, 95% CI = 0.910-1.008, p = 0.095)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-03"
+  },
+  "summary": "Two-sample Mendelian randomisation in people of European descent: genetically predicted childhood obesity showed no statistically significant association with the risk of Alzheimer's disease (21,982 Alzheimer's patients and 41,944 controls, published paper).",
+  "claim": "Genetically predicted childhood obesity, defined as a body mass index at or above the 95th percentile for age in children, raises the risk of Alzheimer's disease in later life in people of European descent.",
+  "tested_on": {
+    "description": "Summary statistics from genome-wide association studies of people of European descent. The exposure came from the Early Growth Genetics consortium: 5,530 children with a body mass index in the 95th percentile for their age and 8,318 controls below the 50th percentile. The outcome came from an Alzheimer's disease study of 21,982 patients and 41,944 controls, with a second dataset of 39,106 patients and 46,828 controls used to repeat the analysis.",
+    "sample_size": 63926,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. 15 single nucleotide polymorphisms associated with childhood obesity were used as instrumental variables. They were selected at a threshold of p below 5 x 10 to the minus 6, because too few reached 5 x 10 to the minus 8, with a minor allele frequency cutoff of 0.01 and clumping at r squared below 0.001 over 10,000 kilobases. The main estimate was inverse-variance weighted, with MR-Egger, weighted median, simple model and weighted model as further estimates. Heterogeneity was tested with Cochrane's Q, horizontal pleiotropy with the Egger intercept, and robustness with leave-one-out analysis. A parallel analysis used childhood body mass index as a continuous exposure.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports that genetically predicted childhood obesity showed no statistically significant association with Alzheimer's disease by the inverse-variance weighted method (odds ratio 0.958, 95% CI 0.910 to 1.008, p = 0.095). The point estimate is below 1, that is in the direction of lower risk, but the interval crosses 1. The other methods agreed: MR-Egger 0.959 (95% CI 0.741 to 1.241, p = 0.755), simple model 0.973 (0.866 to 1.094, p = 0.658), weighted model 0.967 (0.865 to 1.081, p = 0.563) and weighted median 0.962 (0.898 to 1.030, p = 0.265). Repeating the analysis in the second Alzheimer's dataset gave the same result. Childhood body mass index as a continuous exposure also showed no statistically significant association (odds ratio 0.989, 95% CI 0.846 to 1.152, p = 0.886). The Egger intercept was 0.000 (p = 0.992) and Cochrane's Q gave p = 0.503, so the authors report no heterogeneity and no horizontal pleiotropy. They conclude that childhood obesity does not have a causal association with the risk of developing Alzheimer's disease.",
+    "p_value": 0.095,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease per unit of genetically predicted childhood obesity, inverse-variance weighted (above 1 means higher risk)",
+      "value": 0.958,
+      "interval_low": 0.91,
+      "interval_high": 1.008,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "childhood obesity",
+    "body mass index",
+    "Mendelian randomisation",
+    "risk factor",
+    "life course"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "childhood obesity"
+    },
+    {
+      "type": "other",
+      "name": "childhood body mass index"
+    },
+    {
+      "type": "method",
+      "name": "two-sample Mendelian randomisation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38500220/"
+  },
+  "id": "DF000000061305",
+  "url": "https://deepfind.com/r/DF000000061305",
+  "content_hash": "sha256:421598890da0f892ced4c8e03b90d45a2cd16550452ae41771ed7ca7551875b3",
+  "field": "Medicine"
+}

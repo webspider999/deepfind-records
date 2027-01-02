@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call this a pilot with preliminary observations and name the small number of subjects as its main weakness. Some measures covered only 5 to 7 patients. One meal was tested, followed for 6 hours, so the study says nothing about a long-term high-fat diet. Only blood was studied, not the brain. The patients had mild to moderate disease and had stopped lipid lowering drugs and aspirin beforehand. The authors also mention that gender might influence the body mass index finding."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4449155",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4449155/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "The Postprandial Effects of a Moderately High-Fat Meal on Lipid Profiles and Vascular Inflammation in Alzheimer's Disease Patients: A Pilot Study.",
+      "authors": "Altman R, Keenan AH, Newman JW, Rutledge JC",
+      "journal": "Journal of general practice (Los Angeles, Calif.)",
+      "year": "2014",
+      "doi": "10.4172/2329-9126.1000186",
+      "pmid": "26029731",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, last paragraph; also Abstract, Conclusion",
+    "evidence_quote": "However, our results do not suggest that this inflammation is exacerbated in the postprandial state."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2014"
+  },
+  "summary": "In a small pilot study, a moderately high-fat breakfast did not set off a stronger blood inflammation response in 7 people with Alzheimer's disease than in 9 controls, though two inflammation markers were higher in patients when fasting; results on blood fats were mixed (16 people, published paper).",
+  "claim": "A single moderately high-fat meal causes a stronger rise in blood fats and vascular inflammation markers in people with mild to moderate Alzheimer's disease than in cognitively normal controls.",
+  "tested_on": {
+    "description": "7 people with probable Alzheimer's disease (3 men and 4 women, mean age 78, mean MMSE score 22.7) and 9 cognitively normal controls (3 men and 6 women, mean age 76), recruited through one centre in California, United States.",
+    "sample_size": 16,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Controlled meal test without randomisation. After a 12-hour fast, everyone ate the same breakfast of 644 kcal, about 40% of it from fat. Blood was taken fasting and at 1.5, 3.5 and 6 hours. Triglycerides, free fatty acids, oxidised fats, seven cytokines (inflammation proteins) and activated monocytes (a white blood cell) were measured. Not every measure was taken at each time. Groups were compared by two-way repeated measures ANOVA.",
+    "design": "non-randomised controlled meal test"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the groups in triglycerides at any time, in free fatty acids, or in oxidised fats (shown for fasting samples only, 5 people per group). The authors say that the rise in triglycerides after the meal was more pronounced in patients, and it was significant against fasting only in them; controls had higher levels throughout. The share of monocytes making the inflammation protein TNF-alpha was higher in patients (35.9% against 25.2% when fasting), but not significantly. The share making IL-1beta did not differ at any time. Two cytokines, IL-10 and IL-12 p70, were significantly higher in patients when fasting (p<0.05). The text says these differences were not sustained after the meal, while a figure legend says IL-12 p70 stayed elevated. At 3.5 hours, free fatty acids rose more steeply with body mass index in patients than in controls (p<0.05, 6 patients and 7 controls). Of 365 substances screened, four when fasting and five after the meal differed at first, but none after correction for multiple testing. The authors conclude that the period after the meal is not associated with an exaggerated inflammatory state in Alzheimer's patients."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "high-fat meal",
+    "inflammation",
+    "blood lipids",
+    "pilot study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Moderately high-fat meal"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/26029731/"
+  },
+  "id": "DF000000084488",
+  "url": "https://deepfind.com/r/DF000000084488",
+  "content_hash": "sha256:6c9013630286c4c4d2b9eee17dc3d0f81b9720ef0b0073894a13d39ddf38523b",
+  "field": "Medicine"
+}

@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers dementia of mixed causes, not Alzheimer's disease alone, in people living at home with a family carer. Many did not take up the offer: 62% met a peer supporter at least once and 57% attended at least one reminiscence session. Participants knew which treatment they had. The authors interpret the main effects with caution because some interactions between the two treatments were significant. Self-rated quality of life at 12 months was missing for 101 of 241 people with dementia. The result does not cover other forms of carer support or individual reminiscence."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5099314",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5099314/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Peer support and reminiscence therapy for people with dementia and their family carers: a factorial pragmatic randomised trial.",
+      "doi": "10.1136/jnnp-2016-313736",
+      "pmid": "27521377"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; full text, section Effectiveness, Tables 3 and 4",
+    "evidence_quote": "There is no evidence from the trial that either peer support or reminiscence is effective in improving the quality of life."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016"
+  },
+  "summary": "Randomised trial in England: carer peer support or group reminiscence therapy, added to usual care, did not significantly improve quality of life of family carers or people with dementia at 12 months (291 pairs, published paper).",
+  "claim": "One-to-one peer support for family carers, or joint group reminiscence therapy, added to usual care improves carers' mental health-related quality of life and the quality of life of people with dementia at 12 months.",
+  "tested_on": {
+    "description": "291 pairs of a family carer (mean age 67) and a relative with dementia (mean age 80) living at home in London, Berkshire, Norfolk and Northamptonshire, England. Dementia was defined by DSM-IV criteria. Alzheimer's disease was the most common diagnosis, followed by vascular dementia. 241 pairs completed the 12-month follow-up.",
+    "sample_size": 291,
+    "sample_unit": "pairs of a family carer and a person with dementia"
+  },
+  "method": {
+    "description": "Factorial randomised trial with blinded assessors. All received usual care. 145 carers were offered peer support from experienced carers: 12 weekly meetings, then fortnightly for 5 months. 194 pairs were offered group reminiscence therapy: 12 weekly sessions, then monthly for 7 months. Some had both, some neither. Primary outcomes were the mental score of the SF-12 for carers and the QoL-AD for people with dementia. Higher is better on both.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant main effect on either primary outcome at 12 months. Peer support against none: 0.52 points on the SF-12 (95% CI -1.28 to 2.32) and -0.08 on the QoL-AD (-1.70 to 1.56). Reminiscence against none: 0.10 on the SF-12 (-1.72 to 1.93) and 0.51 on the QoL-AD (-1.17 to 2.08). One secondary result favoured peer support: with imputed data, carers reported less criticism and conflict in the relationship (difference 1.11, 95% CI 0.00 to 2.21, p = 0.05). Another went against it: carers rated the quality of life of the person with dementia lower on the DEMQOL (-3.18, 95% CI -6.15 to -0.22, p = 0.04). Of 159 serious adverse events, 3 were attributed to reminiscence therapy. The authors conclude that the trial gives no evidence that either approach improves quality of life."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "peer support",
+    "reminiscence therapy",
+    "family carers",
+    "quality of life"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Peer support for family carers (Carer Supporter Programme)"
+    },
+    {
+      "type": "other",
+      "name": "Group reminiscence therapy (Remembering Yesterday, Caring Today)"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27521377/",
+    "registration": "https://www.isrctn.com/ISRCTN37956201"
+  },
+  "id": "DF000000086816",
+  "url": "https://deepfind.com/r/DF000000086816",
+  "content_hash": "sha256:5fac04331f668f8d6c3484292144f511e288432405df1b2d4f33a79bbb71ea1b",
+  "field": "Medicine"
+}

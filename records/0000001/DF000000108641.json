@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a mouse study and does not show what happens in people. It covers one dose, 10 days and one age. The 5xFAD mice did not show all the expected memory problems, so there was little to improve on some tests, and control females did not show normal social preference. The authors call the group sizes relatively small, and many separate comparisons were made. No amyloid or tau result is reported in this paper."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9532908",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9532908/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Effects of α5 GABA_A_ receptor modulation on social interaction, memory, and neuroinflammation in a mouse model of Alzheimer's disease.",
+      "doi": "10.1111/cns.13914",
+      "pmid": "35822698"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Conclusion; full text, Results sections 3.1 to 3.4 and Table 1",
+    "evidence_quote": "PAM and NAM failed to exert favorable behavioral effects in transgenic animals."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In 6-month-old 5xFAD mice, 10 days of MP-III-022 or PWZ-029, which raise or lower α5 GABA-A receptor activity, gave no clear gain in memory or social behaviour and some worsening, though PWZ-029 lowered some inflammation markers (published paper).",
+  "claim": "Ten days of an α5 GABA-A receptor modulator (MP-III-022, which raises receptor activity, or PWZ-029, which lowers it, each 5 mg/kg a day) improves social behaviour and memory in 6-month-old 5xFAD mice compared with solvent.",
+  "tested_on": {
+    "description": "5xFAD mice, a line with five human Alzheimer's mutations that develops amyloid plaques early, and littermates without the mutations. Both sexes, about 6 months old. The text does not give the number per group."
+  },
+  "method": {
+    "description": "Controlled experiment. Mice randomly received MP-III-022, PWZ-029 or solvent by injection into the abdomen, 5 mg/kg once a day for 10 days. They then had object recognition, three-chamber social and Morris water maze tests. Gene activity of inflammation markers was measured in hippocampus and prefrontal cortex. Groups were compared by three-way ANOVA (sex, genotype, treatment) with Sidak post hoc tests.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that neither drug led 5xFAD mice to prefer the new object (p = 0.325 to 0.560). With MP-III-022, 5xFAD females took longer to find the maze platform in training than with solvent (mean 85.544 against 52.234 seconds, p = 0.025), and males with and without the mutations no longer preferred a new mouse to a familiar one. With PWZ-029, males of both genotypes no longer preferred a mouse to an empty cage. Some results pointed the other way. MP-III-022 females found the moved platform faster on the second trial than on the first (p = 0.031), and PWZ-029 helped mice without the mutations on some tests. In the hippocampus, PWZ-029 lowered IL-6 (p = 0.015) and TNF-α (p = 0.033) gene activity in 5xFAD females and the astrocyte marker GFAP in 5xFAD males (p = 0.026). The authors conclude that the drugs had no favourable behavioural effects in the 5xFAD mice, and that the lower inflammation calls for more study."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "GABA-A receptor",
+    "5xFAD mice",
+    "memory",
+    "social behaviour",
+    "neuroinflammation"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "MP-III-022"
+    },
+    {
+      "type": "drug",
+      "name": "PWZ-029"
+    },
+    {
+      "type": "model",
+      "name": "5xFAD mice"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35822698/"
+  },
+  "id": "DF000000108641",
+  "url": "https://deepfind.com/r/DF000000108641",
+  "content_hash": "sha256:197188b6c20ec368e73085455e001203704e8ca2e66910d75cfcbcfb8f53eb1c",
+  "field": "Medicine"
+}

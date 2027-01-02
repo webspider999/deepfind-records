@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In 54 nursing homes, personalised music offered by staff was tested against usual care on agitated behaviour (Cohen-Mansfield inventory) at 4 months in residents with dementia of any type; no statistically significant difference (976 of 1,073 analysed, registry entry and published paper).",
+  "claim": "A personalised music programme run by nursing home staff (Music & Memory, METRIcAL trial part 1) lowers the frequency of agitated and aggressive behaviour (Cohen-Mansfield Agitation Inventory at 4 months) more than usual care in long-stay nursing home residents with dementia of any type.",
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "dementia",
+    "agitation",
+    "personalised music",
+    "nursing home",
+    "non-drug"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Personalised music programme (Music & Memory)"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia",
+      "id": "MeSH:D003704"
+    },
+    {
+      "type": "condition",
+      "name": "Agitation"
+    }
+  ],
+  "id": "DF000000113491",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "It tests the programme as nursing home staff carried it out: 71% of the music group had music at least once, with a median of about 22 minutes on days of use. It does not show what happens when music is given as planned, by a music therapist or by family, or during a session. Some interviews were hurried or done with staff who were not nurses. Results are for all dementia types together, not for Alzheimer's disease alone."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Music & MEmory: A Pragmatic TRial for Nursing Home Residents With ALzheimer's Disease_part1",
+      "officialTitle": "Music & MEmory: A Pragmatic TRial for Nursing Home Residents With ALzheimer's Disease_part1",
+      "enrollmentInfo": {
+        "count": 1073,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-11-16",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03821844",
+    "record_id": "NCT03821844",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 35038407",
+    "evidence_quote": "Frequency of Agitated and Aggressive Behaviors (Staff Report)"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-12-31"
+  },
+  "tested_on": {
+    "description": "976 long-stay residents with dementia of any type (483 with music, 493 with usual care) in 54 nursing homes of four companies in 10 states of the United States; mean age 80.3, 69% women. Staff picked residents whose behaviour the music might help and who liked music. For about 20% of them the homes' routine records held no active dementia diagnosis."
+  },
+  "method": {
+    "description": "Cluster randomised by nursing home (27 and 27), pragmatic, two parallel groups. Music: staff found out which music a resident liked when young, loaded it on a personal player and offered it at early signs of agitation or at times when it usually occurs, with 30 minutes a day advised. Control: usual care, which could include ambient or group music. Only the principal investigator was blinded, by the paper; behaviour was rated by interviewing nursing staff of the homes.",
+    "design": "cluster randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, adjusted mean Cohen-Mansfield Agitation Inventory total at 4 months (29 to 203; higher is worse): music 50.31 (n=483), usual care 48.04 (n=493); difference in the change from the start 1.33 (95% confidence interval -1.37 to 4.03), not statistically significant. The entry prints a p-value of < 0.05 beside this and nearly every other result, which does not fit an interval that includes zero; the published paper also reports no significant difference. Behaviour in the homes' routine records did not differ significantly either (difference -0.11, 95% confidence interval -0.30 to 0.08). In the paper 26.2% of residents with music and 29.6% with usual care took antipsychotics in the past week (difference -3.61 points, 95% confidence interval -7.22 to 0.00), which the authors call not statistically significant. In short direct observations, posted in the entry only, two results favoured music: no verbal agitation seen (difference in proportion 0.06, 95% interval 0.03 to 0.09) and pleasure seen (0.05, 0.02 to 0.07); physical agitation, anger, sadness, alertness and anxiety did not differ significantly. By the entry 37 of 532 residents with music and 31 of 541 with usual care died; it counts no serious adverse events in either group."
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03821844",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35038407/"
+  },
+  "url": "https://deepfind.com/r/DF000000113491",
+  "content_hash": "sha256:db105e1e65bef0a91800c3179529772ae20aaa6dda1ae2fa5519771fc235c335"
+}

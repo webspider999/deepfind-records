@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say both groups were relatively small, which limited statistical power, so smaller differences are not excluded. Only fairly healthy people of this age could complete 2 to 3 days of testing, and people with interfering eye disease were left out. The impaired group mixed mild cognitive impairment with Alzheimer's disease. The result does not cover younger people with Alzheimer's disease or changes followed over time."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7189586",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7189586/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Ocular biomarkers for cognitive impairment in nonagenarians; a prospective cross-sectional study.",
+      "authors": "van de Kreeke JA, Legdeur N, Badissi M, Nguyen HT, Konijnenberg E, Tomassen J et al.",
+      "journal": "BMC geriatrics",
+      "year": "2020",
+      "doi": "10.1186/s12877-020-01556-1",
+      "pmid": "32345233",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusion; numbers from section Results, Table 2",
+    "evidence_quote": "We found no significant differences between the healthy and CI nonagenarian groups for any of the studied ocular biomarkers."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-04"
+  },
+  "summary": "Cross-sectional study of people aged about 90: none of 22 eye measures of retinal layer thickness and retinal blood vessels differed significantly between those with cognitive impairment, including probable Alzheimer's disease, and healthy peers (75 people, published paper).",
+  "claim": "In people aged about 90, retinal layer thickness and retinal blood vessel measures differ between those with cognitive impairment (mild cognitive impairment or probable or possible Alzheimer's disease) and those who are cognitively healthy.",
+  "tested_on": {
+    "description": "Participants of the EMIF-AD 90+ study in Amsterdam, the Netherlands: a healthy group aged 90 or over (mean age 92.4) and an impaired group (mean age 91.9, six of them aged 85 to 90). The impaired group had amnestic mild cognitive impairment or probable or possible Alzheimer's disease. The scan analysis covered 52 healthy and 23 impaired people, the vessel analysis 50 and 24.",
+    "sample_size": 75,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison. Optical coherence tomography, a light-based scan, measured the thickness of the retina and its inner layers. Photographs of the back of the eye gave 7 blood vessel measures. The two groups were compared by linear regression corrected for age, sex and diabetes. Both groups were also compared with younger healthy controls aged 60 or over.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the 22 eye measures differed significantly between the healthy and the impaired group. The p-values ran from 0.133 to 0.987. Total retinal thickness in the inner ring averaged 323.5 μm in healthy and 317.3 μm in impaired participants (p = 0.218). The average nerve fibre layer around the optic nerve was 88.3 against 89.1 μm (p = 0.762). By contrast, 19 of the 22 measures differed between one or both of these groups and the younger controls. The authors note that these age differences resemble changes often attributed to Alzheimer's disease. They also found usable images hard to obtain: they estimate that eye markers could not be used in about 25 to 30% of people of this age. They conclude that the use of these markers in the oldest old is very limited."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "retina",
+    "optical coherence tomography",
+    "biomarker",
+    "oldest old"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "retinal layer thickness"
+    },
+    {
+      "type": "method",
+      "name": "optical coherence tomography"
+    },
+    {
+      "type": "method",
+      "name": "retinal vessel analysis (fundus photography)"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32345233/"
+  },
+  "id": "DF000000097195",
+  "url": "https://deepfind.com/r/DF000000097195",
+  "content_hash": "sha256:662639734ec8a21d973bef3f7537725aae5bc946b7c9f28457a97e66a8332d8c",
+  "field": "Medicine"
+}

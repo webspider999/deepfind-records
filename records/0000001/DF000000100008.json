@@ -1,0 +1,103 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is an association in brain donors, so it does not show that LATE pathology protects against symptoms. The significant differences appeared only after adjustment. Only 14 donors had pure LATE pathology. Many cognitive scores (MMSE) were missing (the last one before death for 82 of the 131 donors), which the authors say may have reduced power and influenced the findings. LATE pathology was recorded only as present or absent, not by stage. The NPI may miss some symptoms. Most donors had moderate to severe dementia, so early disease is not covered, nor are people with added Lewy body or marked vascular pathology."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7805786",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805786/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Neuropsychiatric symptoms in limbic-predominant age-related TDP-43 encephalopathy and Alzheimer's disease.",
+      "authors": "Liu KY, Reeves S, McAleese KE, Attems J, Francis P, Thomas A et al.",
+      "journal": "Brain : a journal of neurology",
+      "year": "2020",
+      "doi": "10.1093/brain/awaa315",
+      "pmid": "33188391",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract",
+    "evidence_quote": "After adjustment for length of follow-up, cognitive and demographic factors, mixed ADNC/LATE-NC was associated with lower total Neuropsychiatric Inventory and agitation factor scores than pure ADNC, and lower frontal factor scores than pure LATE-NC."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-12"
+  },
+  "summary": "In a study of 131 brain donors, Alzheimer's disease with added TDP-43 (LATE) pathology did not go with more neuropsychiatric symptoms than Alzheimer's pathology alone: total and agitation scores were lower with both after adjustment, and not significantly different before it (published paper).",
+  "claim": "After accounting for cognitive differences, people whose brains show both Alzheimer's disease pathology and LATE (limbic-predominant age-related TDP-43 encephalopathy) pathology have a greater burden of neuropsychiatric symptoms during life than people with either pathology alone.",
+  "tested_on": {
+    "description": "131 brain donors from the Brains for Dementia Research cohort in the United Kingdom, diagnosed by examination of the brain after death. 78 had pure Alzheimer's pathology, 14 had pure LATE pathology and 39 had both. Mean age at death was 80.3, 88.1 and 86.2 years. Nearly all had dementia. Cases with Lewy body or more than low vascular pathology were left out.",
+    "sample_size": 131,
+    "sample_unit": "brain donors"
+  },
+  "method": {
+    "description": "Longitudinal observational study of already collected brain bank data. Symptoms were rated with the Neuropsychiatric Inventory (NPI, higher is worse) at about three visits over about 30 months before death. The total score and four subscores (agitation, mood, psychosis, frontal) were the primary measures. The number of psychotropic drugs was secondary. Groups were compared with analysis of variance and with mixed effects regression, before and after adjustment for cognition, age, education, sex and time.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that the mixed group did not have a greater symptom burden on any measure. In the adjusted longitudinal models, donors with pure Alzheimer's pathology scored higher than the mixed group on the total NPI (11.5 points, 95% interval 0.5 to 22.6) and on agitation (6.3 points, 1.6 to 10.9). Donors with pure LATE pathology scored higher than the mixed group on the frontal subscore (4.5 points, 0.3 to 8.8), but not statistically significantly on the total (9.5 points, -4.5 to 23.4). None of these differences was statistically significant before adjustment (total, pure Alzheimer's against mixed: 4.9 points, -2.6 to 12.3). Mood, psychosis and the number of psychotropic drugs did not differ statistically significantly between groups. Cross-sectional comparisons of mean and maximum scores were not statistically significant either. The authors conclude that their findings \"do not support the hypothesis that LATE-NC in limbic regions in Alzheimer’s disease is associated with greater neuropsychiatric symptom burden\". They see them as more consistent with a possible protective effect on agitation and frontal symptoms, which they say needs replication. They note that an earlier study had found more agitation with the mixed pathology.",
+    "effect": {
+      "measure": "adjusted difference in total Neuropsychiatric Inventory score, pure Alzheimer's pathology minus mixed Alzheimer's and LATE pathology (points, higher is worse)",
+      "value": 11.5,
+      "interval_low": 0.5,
+      "interval_high": 22.6,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "opposite_result",
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "LATE",
+    "TDP-43",
+    "neuropsychiatric symptoms",
+    "agitation",
+    "neuropathology"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "TDP-43"
+    },
+    {
+      "type": "condition",
+      "name": "Limbic-predominant age-related TDP-43 encephalopathy"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33188391/"
+  },
+  "id": "DF000000100008",
+  "url": "https://deepfind.com/r/DF000000100008",
+  "content_hash": "sha256:3f3b68b17c3d38a514ff2a383646daf09f946670f9c7bcc3cf2ee0f76e35178d",
+  "field": "Medicine"
+}

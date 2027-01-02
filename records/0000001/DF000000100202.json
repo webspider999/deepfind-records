@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that the samples were small and had limited power to detect small or modest genetic effects (their calculation gave good power only for a per-allele effect above 2.0 in the extension, under a recessive model). In the extension study the controls were younger and healthier than the patients, which the authors give as a possible reason for the different results. The patient group of the extension grew out of the pilot, so it is not a fully separate test. Very few women drank alcohol, so the study says little about people who drink. The variants differ in frequency between populations, and the result covers only people of Taiwanese origin."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7862325",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7862325/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Association Study of Alcohol Dehydrogenase and Aldehyde Dehydrogenase Polymorphism With Alzheimer Disease in the Taiwanese Population.",
+      "authors": "Wu YY, Lee YS, Liu YL, Hsu WC, Ho WM, Huang YH et al.",
+      "journal": "Frontiers in neuroscience",
+      "year": "2021",
+      "doi": "10.3389/fnins.2021.625885",
+      "pmid": "33551739",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Genotype Frequency and Association Analysis of the Extension Study, Table 4",
+    "evidence_quote": "No association was discovered between AD and the five SNPs: rs2241894, rs1229984, rs2073478, rs886205, and rs671 in the extension study."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "In Taiwanese people, five variants in the alcohol-metabolising genes ADH1C, ADH1B, ALDH1B1 and ALDH2 were not significantly associated with Alzheimer's disease (339 patients, 2,504 younger controls), and a pilot signal for ADH1C in women was not confirmed (published paper).",
+  "claim": "In Taiwanese people, common variants in the alcohol-metabolising genes ADH1C (rs2241894), ADH1B (rs1229984), ALDH1B1 (rs2073478) and ALDH2 (rs886205 and rs671) are associated with the risk of Alzheimer's disease.",
+  "tested_on": {
+    "description": "Pilot: 157 patients with Alzheimer's disease (2011 NIA-AA criteria) and 168 controls of similar age and sex from Chang Gung Memorial Hospital, Taiwan. Extension: 339 patients (123 men, 216 women) and 2,504 healthy controls from the Taiwan Biobank. In the extension the patients were older (women 72.6 against 64.0 years, men 71.0 against 64.1).",
+    "sample_size": 2843,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Two-step case-control genetic study. Seven variants were tested in the pilot and the five available on the biobank's gene chip in the extension. Logistic regression tested dominant, additive and recessive models in men and women separately, adjusted for age, education, high blood pressure, diabetes and alcohol use. The significance level was corrected for multiple testing: 0.007 in the pilot and 0.01 in the extension.",
+    "design": "case-control genetic association study"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the five variants was significantly associated with Alzheimer's disease in the extension study, in men or in women. For ADH1C rs2241894 under the recessive model, p was 0.08 in men and 0.72 in women. For ALDH2 rs671 it was 0.29 and 0.59. In the smaller pilot, women with two copies of the T form of ADH1C rs2241894 were less often patients (odds ratio 0.25, 95% interval 0.09 to 0.75, below 1 meaning lower odds of the disease). This passed the pilot's correction for multiple testing. The other six variants in women and all seven in men showed no significant association after that correction. Blood plasma levels of the ADH1C protein, measured in 78 patients and 72 controls, were higher in patients (p = 0.03). The authors write that the study \"failed to confirm this finding in a population database\". They still call the ADH1C variant a possible protective factor in elderly Taiwanese women that needs larger, age-matched studies."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "ADH1C",
+    "ALDH2",
+    "alcohol metabolism",
+    "genetic association",
+    "Taiwan"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "ADH1C"
+    },
+    {
+      "type": "gene",
+      "name": "ADH1B"
+    },
+    {
+      "type": "gene",
+      "name": "ALDH1B1"
+    },
+    {
+      "type": "gene",
+      "name": "ALDH2"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33551739/"
+  },
+  "id": "DF000000100202",
+  "url": "https://deepfind.com/r/DF000000100202",
+  "content_hash": "sha256:6b7452e417fe865838b9eeb019972c30a1efde1b37b0f73f72e7efca1cc68703",
+  "field": "Medicine"
+}

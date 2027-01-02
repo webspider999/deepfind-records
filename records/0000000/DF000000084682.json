@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Diagnoses came from registers, so some cases will have been missed or misclassified. Blood donors are healthier than the general population, and the authors caution that they may not represent it. Most donors were young when they joined, so many had not reached the ages at which dementia is common. Smoking, alcohol, high blood pressure and blood fats were not recorded in detail. The study is about dementia diagnoses. It does not test milder cognitive impairment, which an earlier study had linked to group AB. People born outside Sweden and Denmark are not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4456384",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4456384/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "ABO Blood Group and Dementia Risk--A Scandinavian Record-Linkage Study.",
+      "authors": "Vasan SK, Rostgaard K, Ullum H, Melbye M, Hjalgrim H, Edgren G",
+      "journal": "PloS one",
+      "year": "2015",
+      "doi": "10.1371/journal.pone.0129115",
+      "pmid": "26042891",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers in full text, Table 2",
+    "evidence_quote": "Overall, our study showed no association between ABO blood group and risk of Alzheimer’s disease, vascular dementia or unspecified dementia."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015"
+  },
+  "summary": "Register study of blood donors in Sweden and Denmark: blood groups A, B and AB showed no statistically significant association with the risk of Alzheimer's disease compared with blood group O, including in donors aged 70 or older (1,598,294 people, published paper).",
+  "claim": "People with blood group A, B or AB have a different risk of being diagnosed with Alzheimer's disease than people with blood group O.",
+  "tested_on": {
+    "description": "1,598,294 blood donors born in Sweden or Denmark with a known blood group (48.8% women, median age 29.3 years at the start). They were followed for a median of 15 years. 3,615 of them were recorded with Alzheimer's disease.",
+    "sample_size": 1598294,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study linking the SCANDAT2 donor database with national patient and cause of death registers. Donors were followed from 1968 in Sweden and 1981 in Denmark until the end of 2012 at the latest. The rate of dementia diagnoses in groups A, AB and B was compared with group O by Poisson regression. Models were adjusted for sex, country, age and calendar period, and then also for diabetes, stroke and myocardial infarction. The analysis was repeated for ages 70 years or older.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant association between blood group and Alzheimer's disease. In the fully adjusted model the rate ratios compared with group O (above 1 means a higher risk) were 0.95 for A (95% CI 0.88 to 1.03), 1.01 for AB (0.87 to 1.18) and 1.06 for B (0.94 to 1.20). At age 70 or older they were 0.94 (0.86 to 1.02), 1.04 (0.88 to 1.24) and 1.02 (0.90 to 1.17). Vascular dementia showed no significant association either. For all dementia combined (9,091 cases), group A had a slightly but significantly lower risk at age 70 or older (0.93, 95% CI 0.88 to 0.98). The table also gives 0.95 (0.90 to 0.99) for group A at all ages. The authors speculate that the result in older donors may be a chance finding. They conclude that their results provide no evidence that ABO blood group influences the risk of dementia."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "ABO blood group",
+    "blood donors",
+    "risk factor"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "ABO blood group"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/26042891/"
+  },
+  "id": "DF000000084682",
+  "url": "https://deepfind.com/r/DF000000084682",
+  "content_hash": "sha256:c919c7ae1f94e21259575a5ff4741d689e3fc8dcde2f130d84cb1f5a90ce91ee",
+  "field": "Medicine"
+}

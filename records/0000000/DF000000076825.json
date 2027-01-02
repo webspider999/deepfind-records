@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that only moderate to large differences could be reliably detected and that the result is not evidence of equivalence. No sample size was calculated beforehand. The comparison group was not healthy: it included people with mood disorders, other psychiatric illness and medication effects, which may themselves affect immune cells. Cells were identified by surface markers only, without tests of their function. Blood was sampled once and spinal fluid immune cells were not studied, so the result says nothing about immune activity in the brain or about later stages of the disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13811924",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811924/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Peripheral T- and B-cell immune signatures in early Alzheimer's disease.",
+      "authors": "Cabanero-Navalon MD, Díaz-Luna MM, Boigues M, Garcia-Bustos V, Balastegui Martín H, Panos-Rubio H et al.",
+      "journal": "Frontiers in immunology",
+      "year": "2026",
+      "doi": "10.3389/fimmu.2026.2005691",
+      "pmid": "43104980",
+      "article_types": [
+        "Journal Article",
+        "Observational Study"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, sections 3.2 to 3.5, Table 2",
+    "evidence_quote": "No significant differences were detected in any lymphocyte population between biomarker-defined AD and NDC after multiple-testing correction."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "In a study in Spain, no blood T-cell or B-cell type differed significantly between 43 people with biomarker-defined early Alzheimer's disease and 18 with non-degenerative cognitive complaints after correction for multiple testing, a sample too small to rule out modest differences (published paper).",
+  "claim": "People with biomarker-defined early Alzheimer's disease have different proportions of T-cell and B-cell types in their blood from people whose cognitive complaints have no neurodegenerative cause.",
+  "tested_on": {
+    "description": "Consecutive adults seen for cognitive complaints at one hospital in Valencia, Spain, in 2025, with normal cognition or mild impairment (MMSE above 22, CDR 0 to 0.5). 43 had Alzheimer's disease by spinal fluid or blood biomarkers (mean age 68.9). 18 had complaints without a neurodegenerative cause (63.6). A third group of 18 had other dementias.",
+    "sample_size": 61,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional observational study. Flow cytometry, which counts cells by their surface markers, measured B cells, T cells and their subtypes, including regulatory, helper, follicular helper and double-negative T cells, in one blood sample. Groups were compared with correction for multiple testing (Benjamini-Hochberg), and again with adjustment for age and sex. Exploratory models looked at combinations of cells.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference in any lymphocyte population between early Alzheimer's disease and non-degenerative complaints after correction. For example, total B cells were 9.47% and 9.49%, and regulatory T cells 8.45% and 7.79%, each as a share of its parent cell group. Double-negative gamma-delta T cells, a rarer type, were lower in Alzheimer's disease (4.04% against 5.37%), but not significantly (p = 0.094 across the three groups, 0.658 after correction). A combined profile of six cell types also did not separate the two groups (adjusted p = 0.222). An exploratory model with age, sex and double-negative T cells, in the 59 people with complete data, reached an area under the curve of 0.743 (95% interval 0.605 to 0.880). This fell to 0.617 (0.462 to 0.771) in a stricter version. One cell type did differ between Alzheimer's disease and the other dementias: Th17-like regulatory T cells were lower in Alzheimer's disease after adjustment for age and sex (corrected p = 0.022). The authors conclude that these signatures \"should not be regarded as candidate biomarkers for early AD detection\"."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "T cells",
+    "B cells",
+    "peripheral immunity",
+    "flow cytometry",
+    "early Alzheimer's disease"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "peripheral blood T-cell and B-cell subsets"
+    },
+    {
+      "type": "method",
+      "name": "flow cytometry immunophenotyping"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/43104980/"
+  },
+  "id": "DF000000076825",
+  "url": "https://deepfind.com/r/DF000000076825",
+  "content_hash": "sha256:2c04bbccc017632d55b69c2157bd22481cfac1f837e60df3a27eae2f73f573a2",
+  "field": "Medicine"
+}

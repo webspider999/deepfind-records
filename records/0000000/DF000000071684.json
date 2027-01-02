@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call the study exploratory and the findings preliminary, and name the small sample as a limitation. They put the power to detect the very small change in GLP-2 over time at about 5%. Weak associations are not ruled out. The controls were on average more than 15 years younger than the people with Alzheimer's disease. The study covers one centre and total GLP-2 in blood, active and inactive forms together, not GLP-2 in the brain. It did not include people with mild cognitive impairment, and it did not test GLP-2 as a treatment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12898591",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12898591/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Potential Neuroprotective Role of GLP-2 in Alzheimer's Disease: Clinical Observations, Mechanistic Insights, and Comparison with GLP-1.",
+      "authors": "Czarnecki M, Baranowska-Bik A, Litwiniuk A, Kalisz M, Domańska A, Kurdyła A et al.",
+      "journal": "International journal of molecular sciences",
+      "year": "2026",
+      "doi": "10.3390/ijms27031609",
+      "pmid": "41684029",
+      "article_types": [
+        "Journal Article",
+        "Comparative Study"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers in Table 3",
+    "evidence_quote": "Importantly, no significant associations were observed between plasma GLP-2 levels and MMSE or CDR scores, suggesting that changes in GLP-2 concentrations were not associated with cognitive decline in our cohort."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-02"
+  },
+  "summary": "In people with Alzheimer's disease in Poland, blood levels of the gut hormone GLP-2 showed no significant correlation with the severity of cognitive impairment on the MMSE and CDR scales, although levels were higher than in controls without dementia (61 patients, published paper).",
+  "claim": "In people with Alzheimer's disease, the plasma concentration of total GLP-2 (glucagon-like peptide-2) is associated with the severity of cognitive impairment, measured by the Mini-Mental State Examination and the Clinical Dementia Rating.",
+  "tested_on": {
+    "description": "61 people with mild, moderate or severe Alzheimer's disease (39 women and 22 men, mean age 79.13 years) from one medical centre in Warsaw, Poland, and 23 controls with normal cognition (mean age 63.61 years). 34 of the people with Alzheimer's disease had complete data at 6 and 12 months.",
+    "sample_size": 61,
+    "sample_unit": "people with Alzheimer's disease"
+  },
+  "method": {
+    "description": "Observational study with a cross-sectional part and a 12-month follow-up. Total GLP-2 was measured in fasting plasma by an antibody test (ELISA). Cognition was scored on the Mini-Mental State Examination (MMSE, higher is better) and the Clinical Dementia Rating (CDR, higher is worse). Spearman correlations related GLP-2 to the scores and to metabolic measures. Levels were also compared between Alzheimer's disease and controls, and across the three visits. A regression model included age and clinical group.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that GLP-2 did not correlate significantly with the MMSE (r = 0.1261, p = 0.3328) or the CDR (r = -0.1125, p = 0.4136). Levels were similar in mild and in moderate to severe disease (2.870 and 2.628 ng/mL, p = 0.3626). Over 12 months GLP-2 did not change significantly in the 34 people followed, while their MMSE fell between the start and 6 months (p = 0.0364). GLP-2 was higher in Alzheimer's disease than in controls (2.767 against 1.941 ng/mL, p = 0.0148). In the regression with age and clinical group, neither was a significant predictor of GLP-2. GLP-2 did correlate with body mass index (r = 0.3126, p = 0.0142), body weight, insulin and insulin resistance. The authors conclude that GLP-2 was not associated with cognitive performance or its change over 12 months, and that it may be more closely linked to metabolic status than to the severity of dementia.",
+    "p_value": 0.3328
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "GLP-2",
+    "blood biomarker",
+    "cognition",
+    "insulin resistance"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "GLP-2 (glucagon-like peptide-2)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41684029/"
+  },
+  "id": "DF000000071684",
+  "url": "https://deepfind.com/r/DF000000071684",
+  "content_hash": "sha256:effdfd97875b31eeb67d40d96f6637de25c6584cceb47d436c0bbc41078b81c9",
+  "field": "Medicine"
+}

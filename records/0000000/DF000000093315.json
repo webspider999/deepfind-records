@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One dose schedule, one route, 3 months of treatment in one transgenic line, with 12 mice per group, so smaller changes in Abeta or plaque load are not ruled out. Treatment started at 6 months of age, when this line already deposits plaques, and the study says nothing about earlier or longer treatment. Only male mice were used. Being in mice, it does not show what happens in people. The cognitive benefit was measured while the drug was on board; the amyloid measures come from the end of treatment only."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6272704",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6272704/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Multigram synthesis and in vivo efficacy studies of a novel multitarget anti-Alzheimer's compound.",
+      "doi": "10.3390/molecules20034492",
+      "pmid": "25764491"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 2.3 In Vivo Studies in Transgenic APP_SL_ Mice",
+    "evidence_quote": "Oral administration for 3 months to transgenic APP_SL_ mice, a well-established animal model of AD, improved short-term memory, but did not alter brain levels of Aβ peptides nor cortical and hippocampal amyloid plaque load."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015"
+  },
+  "summary": "Controlled experiment in hAPP_SL transgenic mice given oral AVCRI104P4 for 3 months: short-term memory improved, but brain and cerebrospinal fluid Abeta levels and cortical and hippocampal amyloid plaque load showed no statistically significant change (24 mice, published paper).",
+  "claim": "Oral AVCRI104P4, a donepezil-huprine hybrid inhibiting acetylcholinesterase and BACE-1 in vitro, given daily at up to 40 mg/kg for 3 months, lowers brain and cerebrospinal fluid Abeta peptide levels and cortical and hippocampal amyloid plaque load in hAPP_SL transgenic mice compared with vehicle.",
+  "tested_on": {
+    "description": "Male APP_SL_ transgenic mice, which develop early and progressive amyloid plaque deposition in cortex and hippocampus as well as cognitive impairment, aged 6 months at the start of treatment, housed in individually ventilated cages at a facility in Austria. 24 animals were treated, 12 per group, with 8 kept in reserve.",
+    "sample_size": 24,
+    "sample_unit": "mice, 12 per group"
+  },
+  "method": {
+    "description": "Controlled animal experiment. Mice were treated daily by oral gavage with vehicle only or with AVCRI104P4 for 3 months; the Results describe a staggered rise from 10 mg/kg by 5 mg/kg weekly to a final 40 mg/kg per day, the Methods state 40 mg/kg per day. The Morris water maze was run at the end of treatment and again after a 5 day washout, scoring escape latency, swim length, swim speed, abidance in the target quadrant and target zone crossings. Abeta38, Abeta40 and Abeta42 were measured by immunosorbent assay in cerebrospinal fluid and in diethylamine and formic acid fractions of left hemisphere homogenates, the first holding non-plaque associated Abeta and the second the total including plaques. Amyloid load was stained with the 6E10 antibody and thioflavin S and quantified as plaque number, total surface area and average size in cortex and hippocampus. Learning curves were compared by two-way analysis of variance with Bonferroni post-test, single days by unpaired t-test or Mann-Whitney test, with outliers excluded by Grubb's test.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that \"Oral administration for 3 months to transgenic APP_SL_ mice, a well-established animal model of AD, improved short-term memory, but did not alter brain levels of Aβ peptides nor cortical and hippocampal amyloid plaque load.\" In the main text the authors state that treatment altered neither Abeta38, Abeta40 and Abeta42 levels in cerebrospinal fluid or in the diethylamine and formic acid brain preparations, nor the number, area and mean size of 6E10 or thioflavin S objects in cortex and hippocampus, nor plaque morphology, compared with vehicle treated controls; no numbers or test statistics are given for these comparisons, which are shown in supplementary figures. On the favourable side, treated mice reached the hidden platform in a significantly shorter time and over a significantly shorter path than vehicle treated mice on the first training day, marked p < 0.05 or p < 0.01, while swim speed, abidance in the target quadrant and target zone crossings showed no statistically significant difference, and after a 5 day washout the groups no longer differed significantly. Some treated animals had trouble keeping their head above water on that first day, which the authors ascribe to overdosing and describe as severe muscular weakness, and in HepG2 cells AVCRI104P4 was more cytotoxic than tacrine, with half-effect concentrations of 8.8 and 9.7 micromolar in the MTT and LDH assays. The authors conclude that the results point to a purely cholinergic but non disease-modifying effect and that the anti-amyloid to anticholinesterase activity ratio needs improving."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "AVCRI104P4",
+    "donepezil-huprine hybrid",
+    "multitarget compound",
+    "amyloid beta",
+    "BACE-1",
+    "acetylcholinesterase inhibitor",
+    "transgenic mice"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "AVCRI104P4"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "protein",
+      "name": "BACE-1"
+    },
+    {
+      "type": "model",
+      "name": "APP_SL_ transgenic mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25764491/"
+  },
+  "id": "DF000000093315",
+  "url": "https://deepfind.com/r/DF000000093315",
+  "content_hash": "sha256:b65fc236febbd7e1630e19f75ebf9bd11fff0e5316408918e11113347824b02b",
+  "field": "Medicine"
+}

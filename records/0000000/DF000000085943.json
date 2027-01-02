@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The groups were very small, so real differences could have been missed, and the authors call their sample relatively small. They note that earlier studies conflict, with some reporting lower and others higher levels in Alzheimer's disease, and one finding no difference in methylation in the same region. Total levels say nothing about single genes: the authors point out that differences at specific DNA sites have been shown. The assay used mixed tissue, not single cell types. Only the entorhinal cortex was measured with both methods, mostly in advanced disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4879505",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4879505/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Alterations in global DNA methylation and hydroxymethylation are not detected in Alzheimer's disease.",
+      "authors": "Lashley T, Gami P, Valizadeh N, Li A, Revesz T, Balazs R",
+      "journal": "Neuropathology and applied neurobiology",
+      "year": "2015",
+      "doi": "10.1111/nan.12183",
+      "pmid": "25201696",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; numbers in full text, section Results",
+    "evidence_quote": "No significant differences were found between AD and control cases in global levels of 5mC and 5hmC in the entorhinal cortex using immunohistochemistry and enzyme‐linked immunosorbent assays."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015-06"
+  },
+  "summary": "In a very small study of post-mortem human brains (12 people with Alzheimer's disease, 14 controls), overall levels of two chemical marks on DNA, methylation and hydroxymethylation, did not differ significantly between the groups in the entorhinal cortex (published paper).",
+  "claim": "Global levels of DNA methylation (5-methylcytosine) and hydroxymethylation (5-hydroxymethylcytosine) in the entorhinal cortex differ between people who died with Alzheimer's disease and people who died without neurological disease.",
+  "tested_on": {
+    "description": "Post-mortem brain tissue from the Queen Square Brain Bank in London, UK: 12 people with Alzheimer's disease confirmed after death (mean age 68.17 years), two of them with familial forms, and 14 controls without dementia or neurological disease (mean age 75.93 years). Some controls had early Alzheimer's-type changes in the brain.",
+    "sample_size": 26,
+    "sample_unit": "people whose brains were studied (12 with Alzheimer's disease, 14 controls)"
+  },
+  "method": {
+    "description": "Case-control comparison by two methods. In 6 cases and 6 controls, brain sections were stained for each mark, and an observer who did not know the diagnosis graded 100 nerve cell nuclei per person as weak, medium or strong. In 9 cases and 8 controls, a laboratory assay (ELISA) measured each mark as a share of all DNA. The cerebellum, which the disease largely spares, was looked at by staining only.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in the entorhinal cortex by either method. For methylation, the p-values were 0.7525 for strong, 0.5271 for medium and 0.5625 for weak staining, and 0.9960 for the assay. For hydroxymethylation they were 0.2575, 0.4649 and 0.6863 for staining, and 0.6090 for the assay. Splitting the assay samples into no brain changes, early changes without symptoms, and Alzheimer's disease gave no significant difference either (p = 0.9045 and 0.8255). Staining patterns in the cerebellum were described as comparable. The levels were not significantly correlated with age, tau stage or amyloid load. The authors conclude that global levels of both marks did not differ significantly in the entorhinal cortex."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "DNA methylation",
+    "hydroxymethylation",
+    "epigenetics",
+    "entorhinal cortex",
+    "post-mortem brain"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Global DNA methylation (5-methylcytosine)"
+    },
+    {
+      "type": "other",
+      "name": "Global DNA hydroxymethylation (5-hydroxymethylcytosine)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25201696/"
+  },
+  "id": "DF000000085943",
+  "url": "https://deepfind.com/r/DF000000085943",
+  "content_hash": "sha256:95870db9a0c39b54d8c9f29f17498ec2c493ec2e954a684932151bffa6e6f13d",
+  "field": "Medicine"
+}

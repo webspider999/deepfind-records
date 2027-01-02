@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The groups were small (13 or 14 people), and the paper gives no confidence intervals or power, so a modest difference could have been missed. The result changed with the analysis method. It covers only the height of the response, not its timing or shape, in a simple visual and motor task. It does not cover memory tasks, other brain regions, or moderate and severe dementia. It does not test how well the signal can diagnose Alzheimer's disease in a single person."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5496466",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5496466/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "Effects of ageing and Alzheimer disease on haemodynamic response function: a challenge for event-related fMRI.",
+      "authors": "Asemani D, Morsheddost H, Shalchy MA",
+      "journal": "Healthcare technology letters",
+      "year": "2017",
+      "doi": "10.1049/htl.2017.0005",
+      "pmid": "28706728",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 3.2.2 and Conclusion",
+    "evidence_quote": "The authors’ experimentations show that the HRF peaks are not significantly different comparing the young adults with the elderly (either demented or non-demented)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017-06"
+  },
+  "summary": "In an fMRI study, peak blood-flow response to a simple visual and motor task did not differ significantly between 14 young adults and older adults with (13) or without (14) very mild or mild Alzheimer's-type dementia after noise removal; one analysis without it found a difference (published paper).",
+  "claim": "The peak amplitude of the fMRI haemodynamic response in the visual and motor cortex differs between young adults and older adults with or without very mild to mild dementia of the Alzheimer's type.",
+  "tested_on": {
+    "description": "14 young adults (mean age 21.1), 14 older adults without dementia (mean age 74.9) and 13 older adults with dementia of the Alzheimer's type (mean age 77.2). Of the last group, 8 had very mild and 5 had mild dementia on the Clinical Dementia Rating. The older people came from the Washington University Alzheimer's Disease Research Center registry in the United States.",
+    "sample_size": 41,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison. People pressed a key when a flickering checkerboard appeared, in 60 trials, during a 1.5 T fMRI scan. The haemodynamic response is the rise in blood-oxygen signal after brief brain activity. It was estimated in the 32 most active voxels of the visual and motor cortex, by simple averaging and by deconvolution. Each was done with and without an extra step that removes noise with wavelets. Peak heights were compared between groups.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in peak height between the young and the older adults, with or without dementia, in either region after noise removal. This held for both averaging and deconvolution. Without noise removal, averaging also showed no significant difference (p > 0.1), but deconvolution showed larger peaks in the visual region in the young than in both older groups (p < 0.05). The paper gives no peak values for the groups, and it reports no separate test of older people with dementia against those without. The authors conclude that peak height exhibits no significant difference between elderly and young adults. They attribute the conflicting findings of earlier studies to noise in the data and to the averaging method."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "ageing",
+    "fMRI",
+    "haemodynamic response",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "fMRI haemodynamic response function peak amplitude"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28706728/"
+  },
+  "id": "DF000000088756",
+  "url": "https://deepfind.com/r/DF000000088756",
+  "content_hash": "sha256:78f1244f82642cf3773593eac05ef3b78939ccbbc603884207f20ae9c5a972fc",
+  "field": "Medicine"
+}

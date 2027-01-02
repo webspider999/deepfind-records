@@ -1,0 +1,83 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors state that their segmentation cannot separate intravascular, perivascular and extravascular fluorescence, that puncta may be misclassified, and that these limits prevent them from resolving significant differences even if the barrier were compromised, so leakage smaller than the method can see is not ruled out. Only male mice were used; the authors note that sex differences in vessel architecture have been reported in older 5xFAD mice, with reduced vessel density and increased leakage hotspots seen in male but not female 5xFAD mice, so the result may not carry to females. Only two tracer sizes, one cortical imaging field through an acute cranial window, and two ages in one mouse line were examined, under anaesthesia. Tracer concentrations in blood, brain and urine were not measured, so clearance and volumes of distribution are unknown. The result does not show what happens in people, in whom barrier change is reported to varying degrees."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10967049",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10967049/",
+    "licence": "CC BY 4.0|PUBLICDOMAINZERO 1.0",
+    "original_labels": {
+      "title": "Cognitive decline, Aβ pathology, and blood-brain barrier function in aged 5xFAD mice.",
+      "doi": "10.1186/s12987-024-00531-x",
+      "pmid": "38532486"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Barrier integrity in aged 5xFAD and WT mice, and Discussion",
+    "evidence_quote": "Image analysis showed that vessel diameters and intra- and extravascular dextran intensities were not significantly different in 9.5- and 15.5-month-old 5xFAD mice compared to age-matched WT mice."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "Controlled experiment in male 5xFAD mice at 9.5 and 15.5 months: two-photon imaging of injected dextrans showed no significant difference in blood-brain barrier leakage or vessel diameter versus age-matched wild-type mice, by a method the authors say cannot resolve subtle change (published paper).",
+  "claim": "Blood-brain barrier leakage driven by amyloid beta increases with age in 5xFAD mice, so intravascular and extravascular brain intensities of injected FITC-70 kDa and Texas Red 3 kDa dextrans, and vessel diameters, differ between 5xFAD mice and age-matched wild-type mice at 9.5 and 15.5 months of age.",
+  "tested_on": {
+    "description": "Male 5xFAD transgenic mice and their corresponding non-carrier wild-type littermate controls, aged 9.5 and 15.5 months, some carrying the rd1 retinal degeneration allele, which was recorded and modelled. The authors state that only male 5xFAD mice were used. For Texas Red 3 kDa dextran the groups were 9 wild-type and 11 5xFAD mice at 9.5 months and 12 wild-type and 11 5xFAD mice at 15.5 months. For FITC-70 kDa dextran they were 8 and 11 at 9.5 months and 11 and 11 at 15.5 months."
+  },
+  "method": {
+    "description": "Controlled animal experiment. Mice were first tested in the Morris water maze for spatial learning and reference memory. Acute cranial windows were then installed and a combination of FITC-70 kDa dextran and Texas Red 3 kDa dextran was injected into the tail vein under anaesthesia. Z-stacks 150 micrometres thick of cortical vessels were taken by two-photon microscopy every 7 min for 70 min. Maximum intensity projections were segmented into intravascular and extravascular regions and summed intensities were used as a measure of barrier integrity, with vessel diameters measured by hand. Brain and plasma amyloid beta 40 and 42 were measured after imaging. Age, genotype, tracer size, compartment and time were fitted as fixed effects in mixed-level models chosen by Akaike Information Criterion, with pairwise post-hoc comparisons.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that intravascular and extravascular intensities for both tracers, and vessel diameters, did not change significantly with time, age or genotype. Intravascular and extravascular Texas Red 3 kDa intensities rose with time but not with age or genotype, and FITC-70 kDa intensities changed with none of the three. Age, compartment, tracer size, genotype and time had significant but minor effects on intensities in the model, with effect size estimates below 0.1. Age and tracer type together affected vessel diameters (p = 0.043), but pairwise comparisons showed no significant difference between groups for a given tracer. In the same mice the disease measures did change with age: 5xFAD mice showed spatial memory deficits that worsened with age, and the Results section reports that in 15.5-month-old 5xFAD mice brain amyloid beta 40 was 2.5-fold higher and brain amyloid beta 42 twofold higher (both p less than 0.001), while plasma amyloid beta 40 was twofold higher (p = 0.007) and plasma amyloid beta 42 was unchanged, compared with 9.5-month-old 5xFAD mice. The paper is internally inconsistent on these figures: its abstract gives the brain and plasma fold-changes the other way round (brain twofold, plasma 2.5-fold), and the legend to Figure 7D states that no significant difference in brain amyloid beta 42 was noted between the two ages. The authors conclude that aging does not enhance microvascular dysfunction in this model, and that smaller tracers and better imaging would be needed to assess subtle barrier changes."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "blood-brain barrier",
+    "5xFAD mice",
+    "amyloid beta",
+    "two-photon microscopy",
+    "dextran tracer"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "in vivo two-photon imaging of fluorescent dextran leakage"
+    },
+    {
+      "type": "model",
+      "name": "5xFAD mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38532486/"
+  },
+  "id": "DF000000061887",
+  "url": "https://deepfind.com/r/DF000000061887",
+  "content_hash": "sha256:19784fd816f956829990963a56b18d9c5f584181cce4d5e8f86d8fff683a6762",
+  "field": "Medicine"
+}

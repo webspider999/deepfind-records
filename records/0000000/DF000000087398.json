@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result holds for one variant in northern Han Chinese people and not for other populations: the association remained in the paper's pooled Caucasian data, and an earlier study in southern Han Chinese did find it. Other variants of FERMT2 were not tested. The interval of the main result (0.868 to 1.146) does not rule out a small rise in risk close to the one seen in Caucasian people. Diagnosis was clinical. The authors say that confirmation in larger samples and different ethnic groups is needed."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5129912",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5129912/",
+    "licence": "CC BY 2.5",
+    "original_labels": {
+      "title": "FERMT2 rs17125944 polymorphism with Alzheimer's disease risk: a replication and meta-analysis.",
+      "authors": "Zhang QY, Wang HF, Zheng ZJ, Kong LL, Tan MS, Tan CC et al.",
+      "journal": "Oncotarget",
+      "year": "2016",
+      "doi": "10.18632/oncotarget.9679",
+      "pmid": "27244899",
+      "article_types": [
+        "Journal Article",
+        "Meta-Analysis"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Replication study, Tables 2 and 3",
+    "evidence_quote": "Our results demonstrated that there was no significant association between the rs17125944 polymorphism and LOAD (genotype: P = 0.953; allele: P = 0.975)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016-06"
+  },
+  "summary": "A case-control study in northern Han Chinese people tested whether the gene variant FERMT2 rs17125944, linked to late-onset Alzheimer's disease in people of European ancestry, is also associated with the disease there, and found no significant association (2338 people, published paper).",
+  "claim": "The C allele of FERMT2 rs17125944 is associated with a higher risk of late-onset Alzheimer's disease in northern Han Chinese people.",
+  "tested_on": {
+    "description": "984 people with sporadic late-onset Alzheimer's disease (probable, by NINCDS-ADRDA criteria, mean age at onset 75.15 years) from hospitals in Shandong Province, China, and 1354 healthy controls (mean age 75.50 years). All were northern Han Chinese.",
+    "sample_size": 2338,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control replication study. The variant was genotyped from blood DNA. Genotype and allele frequencies were compared with the Chi-square test, also split by APOE ε4 status, and by logistic regression adjusted for age, gender and APOE ε4. The authors then pooled their data with 4 earlier studies in a meta-analysis.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports similar C allele frequencies in cases (22.56%) and controls (22.60%), with an odds ratio of 0.998 (95% CI 0.868 to 1.146, P = 0.975; above 1 would mean higher risk with the C allele) and P = 0.953 for genotypes. Results were also not significant in APOE ε4 carriers (odds ratio 1.151, P = 0.377), in non-carriers (0.957, P = 0.586) and after adjustment (additive model 0.994, 95% CI 0.863 to 1.146, P = 0.937). The earlier finding, from a genome-wide meta-analysis of 74,046 people of European ancestry, was thus not repeated. When the authors pooled studies, the C allele was associated with the disease in Caucasian people (odds ratio 1.15, 95% CI 1.10 to 1.20) and in all studies together (1.13, 1.08 to 1.19), but not significantly in the three Chinese studies (1.07, 0.89 to 1.28). The authors conclude that the variant might not play an important role in the disease in northern Han Chinese.",
+    "p_value": 0.975,
+    "effect": {
+      "measure": "odds ratio for late-onset Alzheimer's disease, C allele against T allele (above 1 means higher risk)",
+      "value": 0.998,
+      "interval_low": 0.868,
+      "interval_high": 1.146,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "FERMT2",
+    "genetic association",
+    "replication",
+    "Han Chinese"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "FERMT2 (rs17125944)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27244899/"
+  },
+  "id": "DF000000087398",
+  "url": "https://deepfind.com/r/DF000000087398",
+  "content_hash": "sha256:b3b253e00aa0b966b25a44033cb94a5064459d7c7170b6420f4b60608432533c",
+  "field": "Medicine"
+}

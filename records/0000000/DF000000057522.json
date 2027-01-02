@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One concentration of oxidised EGCG (25 microM) against one peptide concentration (2 microM), one artificial fluid recipe and one dye-based assay. The main text reports no test value for this comparison; the Figure 1 legend gives three separate repeats with error bars of one standard deviation (n = 4). Real cerebrospinal fluid holds proteins and chaperones that the recipe leaves out, and plain EGCG, other doses and other assays were not tested here. A test tube is not a brain, so the result does not show what EGCG does in animals or people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10059578",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10059578/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "The Major Components of Cerebrospinal Fluid Dictate the Characteristics of Inhibitors against Amyloid-Beta Aggregation.",
+      "authors": "Sakalauskas A, Ziaunys M, Snieckute R, Janoniene A, Veiveris D, Zvirblis M et al.",
+      "journal": "International journal of molecular sciences",
+      "year": "2023",
+      "doi": "10.3390/ijms24065991",
+      "pmid": "36983069",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; results in full text, section 2 Results, first comparison of PBS and aCSF, and section 3 Discussion",
+    "evidence_quote": "This led to a discovery of a complete turnaround of their inhibitory characteristics, rendering EGCG ineffective while significantly improving the efficacy of VR16-09."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-03"
+  },
+  "summary": "In a test-tube assay, oxidised EGCG at 25 microM, which doubled the aggregation halftime of 2 microM amyloid-beta 42 in phosphate-buffered saline, showed no inhibition when the same peptide was aggregated in an artificial cerebrospinal fluid (published paper).",
+  "claim": "Oxidised epigallocatechin-3-gallate at 25 microM slows the aggregation of 2 microM recombinant amyloid-beta 42 in an artificial cerebrospinal fluid that holds the main components of human cerebrospinal fluid, as it does in phosphate-buffered saline.",
+  "tested_on": {
+    "description": "Recombinant human amyloid-beta 42 peptide expressed in Escherichia coli, aggregated outside cells at 2 microM in 80 microlitre wells at 37 degrees Celsius. No animals or people. A separate cell test used SH-SY5Y human neuroblastoma cells, about 15,000 cells per well."
+  },
+  "method": {
+    "description": "Cell-free aggregation experiment. EGCG was fully autoxidised (10 mM in phosphate buffer, 72 h at 60 degrees Celsius). Amyloid-beta 42 at 2 microM with 20 microM thioflavin-T was aggregated in phosphate-buffered saline or in artificial cerebrospinal fluid. The artificial fluid held glucose, calcium chloride, magnesium chloride, glutamine, urea, cholesterol, lactate and human serum albumin. Each reaction ran with or without 25 microM oxidised EGCG or 25 microM of the fluorinated benzenesulfonamide VR16-09. Thioflavin-T fluorescence was read at 37 degrees Celsius and halftimes were fitted with a sigmoidal equation. Fibrils were imaged by atomic force microscopy, with heights of 50 fibrils per sample compared by one-way analysis of variance, and cell metabolic activity was measured by MTT assay.",
+    "design": "cell-free aggregation experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that in phosphate-buffered saline oxidised EGCG increased the aggregation halftime of amyloid-beta 42 two-fold and lowered the final thioflavin-T signal. In artificial cerebrospinal fluid the aggregation curves with oxidised EGCG instead reached their plateau earlier than the control, with the final thioflavin-T signal again lowered. The halftime with oxidised EGCG was similar in the two fluids, so the gain seen in buffer was lost once the cerebrospinal fluid components were present. The authors attribute the lower thioflavin-T signal to quenching of the dye by the oxidised polyphenol rather than to less aggregation. Atomic force microscopy showed many small round structures in artificial cerebrospinal fluid and larger, less abundant structures in buffer, with no statistically significant difference in fibril height. The comparator compound VR16-09 did the reverse, with no inhibition in buffer and a marked slowing in artificial cerebrospinal fluid, human serum albumin being the component that mattered most. The authors conclude that oxidised EGCG did not act against amyloid-beta 42 aggregation in artificial cerebrospinal fluid."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid-beta 42",
+    "epigallocatechin-3-gallate",
+    "aggregation inhibitor",
+    "artificial cerebrospinal fluid",
+    "cell-free experiment"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "oxidised epigallocatechin-3-gallate"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid-beta 42"
+    },
+    {
+      "type": "method",
+      "name": "thioflavin-T aggregation kinetics in artificial cerebrospinal fluid"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36983069/"
+  },
+  "id": "DF000000057522",
+  "url": "https://deepfind.com/r/DF000000057522",
+  "content_hash": "sha256:a197273b9d052039334d59d10765907a461fa24df20495fa29f8190415ce64f6",
+  "field": "Medicine"
+}

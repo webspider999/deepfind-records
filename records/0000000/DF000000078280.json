@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "It covers two single variants in one mixed Brazilian sample, not the IL-8 and IL-1α genes as a whole or the levels of these proteins. The intervals are wide, so modest effects in either direction are not ruled out. The young controls were too young to show whether they would develop the disease. The authors say that ethnic mix, age of onset or hidden differences between groups may explain why they did not see the combined effect reported from Spain."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3085352",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3085352/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Interleukin-8-251T > A, Interleukin-1α-889C > T and Apolipoprotein E polymorphisms in Alzheimer's disease.",
+      "authors": "Vendramini AA, de Lábio RW, Rasmussen LT, Dos Reis NM, Minett T, Bertolucci PH et al.",
+      "journal": "Genetics and molecular biology",
+      "year": "2011",
+      "doi": "10.1590/S1415-47572010005000098",
+      "pmid": "21637534",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers in full text, section Results, Tables 1 and 2",
+    "evidence_quote": "No association of AD with either the IL-1α or the IL-8 polymorphism was observed, nor was any interactive effect between both polymorphisms."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2011-01"
+  },
+  "summary": "In a Brazilian case-control study (199 people with Alzheimer's disease, 146 elderly and 95 young controls), neither the IL-8 -251T>A nor the IL-1α -889C>T gene variant was significantly tied to the disease (IL-8 p = 0.056, the suspected TT genotype being less common in patients; published paper).",
+  "claim": "The TT genotype of the IL-8 -251T>A variant (rs4073) and the T allele of the IL-1α -889C>T variant (rs1800587), alone or carried together, raise the risk of Alzheimer's disease in people from Brazil.",
+  "tested_on": {
+    "description": "440 people from São Paulo City, Brazil: 199 with probable Alzheimer's disease by NINCDS-ADRDA criteria (mean age 73.81 years, 68 men and 131 women), 146 healthy elderly controls (71.25 years) and 95 healthy young controls (20.56 years). Controls were relatives or friends of the patients. Most people in each group were of European origin, the rest of Japanese or African origin.",
+    "sample_size": 440,
+    "sample_unit": "people (199 with Alzheimer's disease, 146 elderly controls, 95 young controls)"
+  },
+  "method": {
+    "description": "Case-control genetic association study. DNA from blood was typed for the two variants, which lie in genes for the inflammation signals interleukin-8 and interleukin-1α, and for APOE. Genotype frequencies were compared by chi-square test. Logistic regression with age, sex and APOE genotype tested the variants one by one and in combination, because an earlier Spanish study (Infante et al., 2004) had reported about twice the risk in people who carried both.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in genotypes between patients and elderly controls for IL-8 (p = 0.056 in the table, 0.05 in the text) or IL-1α (p = 0.226), nor between patients and young controls (p = 0.751 and 0.120). The near-significant IL-8 difference ran against the idea of added risk: the TT genotype was found in 25.63% of patients and 37.67% of elderly controls. People carrying both the IL-1α T allele and the IL-8 TT genotype did not have a significantly different risk from people with neither (odds ratio 0.553, 95% interval 0.278 to 1.097, p = 0.09, against elderly controls, adjusted for APOE; 1.174, 0.486 to 2.838, p = 0.72, against young controls). The APOE E4 allele was strongly associated with the disease, as expected (p < 0.001). The authors conclude that the two variants do not appear to play a major role in late-onset Alzheimer's disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "interleukin-8",
+    "interleukin-1 alpha",
+    "genetic association",
+    "inflammation",
+    "Brazil"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "CXCL8 (IL-8) rs4073"
+    },
+    {
+      "type": "gene",
+      "name": "IL1A rs1800587"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/21637534/"
+  },
+  "id": "DF000000078280",
+  "url": "https://deepfind.com/r/DF000000078280",
+  "content_hash": "sha256:fecb14eab188a5a54b0281468f731664f943da62f640368df50317a07fff6ae8",
+  "field": "Medicine"
+}

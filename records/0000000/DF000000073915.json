@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers this six-probe model on one microarray platform in ADNI, not other blood RNA signatures. The external participants had blood taken at other study visits than the training cohort, so a test with matched visits was not done. The authors name the small training sample against 49,410 probes as the main limitation and say that overfitting cannot be entirely excluded. The probes were chosen on the full training cohort before cross-validation."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13360218",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13360218/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "An Exploratory Six-Probe Blood RNA Signature for Predicting 12-Month Cognitive Decline Along the Alzheimer's Disease Continuum: An Interpretable Machine Learning Study.",
+      "authors": "Syed AH, Alhayyani S",
+      "journal": "Diagnostics (Basel, Switzerland)",
+      "year": "2026",
+      "doi": "10.3390/diagnostics16132078",
+      "pmid": "42449859",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.7 External Validation and Boundary Conditions for Applicability",
+    "evidence_quote": "The null model predicting the training mean achieved MAE = 1.627 and predicting zero achieved MAE = 1.571, indicating the Elastic Net performs marginally worse than constant predictors on the external cohort."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-07"
+  },
+  "summary": "A blood test model of six RNA probes, built in 96 participants of the ADNI study to predict change in the MMSE memory and thinking score over 12 months, did worse than simply predicting an average change when tested in 91 other ADNI participants (published paper).",
+  "claim": "An Elastic Net model of six blood RNA probes (AQP7, RPS5, CHD2, SNX5, ASS1 and an uncharacterised chr12q15 transcript), trained in ADNI-GO, predicts 12-month MMSE change in ADNI participants outside the training cohort.",
+  "tested_on": {
+    "description": "Training: 96 ADNI-GO participants (35 cognitively normal, 32 with mild cognitive impairment, 29 with Alzheimer's disease). External test: 91 other ADNI participants with blood gene expression and an MMSE score 12 months later. North American cohorts, the training cohort predominantly White.",
+    "sample_size": 91,
+    "sample_unit": "people in the external test"
+  },
+  "method": {
+    "description": "Prediction model study on already collected ADNI data. Six probes were picked out of 49,410 on a blood microarray in all 96 training participants, then an Elastic Net model was fitted and checked by leave-one-out cross-validation. The fixed model was then applied to the external participants. Prediction was judged by R^2 (below 0 is worse than predicting the mean), by mean absolute error in MMSE points, and against constant predictions.",
+    "design": "prediction model development and external validation study"
+  },
+  "outcome": {
+    "description": "The published paper reports that in the 91 external participants the model reached R^2 = -0.222, with a correlation between predicted and actual change of r = 0.016 (p = 0.88) and a mean absolute error of 1.740 MMSE points. Predicting the training mean for everyone gave a smaller error (1.627), as did predicting zero change (1.571). In the training cohort the model had looked better: cross-validated R^2 = 0.247 (95% CI 0.089 to 0.405) and mean absolute error 1.388. In a separate European cohort with diagnosis as the outcome, one of five probes, SNX5, was associated with diagnosis in the expected direction (r = -0.170, p = 0.002), one, CHD2, in the opposite direction (r = -0.258, p < 0.001), and the combined score was not associated (p = 0.565). The authors attribute the external result to a mismatch in visit timing (training at month 48, external visits mostly at month 6 or month 60, with R^2 below 0 in both groups) and conclude that clinical utility cannot be claimed at this stage.",
+    "p_value": 0.88,
+    "effect": {
+      "measure": "R^2 of predicted against actual 12-month MMSE change in the external participants (below 0 is worse than predicting the mean)",
+      "value": -0.222
+    }
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "blood biomarker",
+    "gene expression",
+    "machine learning",
+    "cognitive decline",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "model",
+      "name": "PyImpetus-SHAP six-probe Elastic Net model"
+    },
+    {
+      "type": "method",
+      "name": "blood RNA signature"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42449859/"
+  },
+  "id": "DF000000073915",
+  "url": "https://deepfind.com/r/DF000000073915",
+  "content_hash": "sha256:3540edec3bc727013d7d6d9086464a5b8898ad9d5c9ca118d364d571076a3034",
+  "field": "Medicine"
+}

@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say they cannot rule out smaller effects. The smallest detectable change was 34% of a standard deviation in ROSMAP prefrontal cortex, 66% in prefrontal cortex in the second dataset and 93% in the hippocampus, where they say the study may be underpowered. T cells are rare in brain tissue, and 30% of ROSMAP donors had no CD8+ T cells and were left out. The result does not cover other brain regions, blood or spinal fluid, or counts by tissue staining. Tissue taken after death shows one time point only."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12745470",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12745470/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Single-nucleus RNA-seq reveals no increase in T cells in Alzheimer's disease prefrontal cortex or hippocampus.",
+      "authors": "Oxendine JD, Sirkis DW, Jonson C, Yokoyama JS",
+      "journal": "Frontiers in cellular neuroscience",
+      "year": "2025",
+      "doi": "10.3389/fncel.2025.1681881",
+      "pmid": "41472708",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers in full text, sections 3.2 to 3.6, Tables 1 and 2",
+    "evidence_quote": "Contrary to prior findings, we observed no significant increase in T cell frequency in individuals with pathologically confirmed AD in either region."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "In post-mortem human brains, single-nucleus RNA sequencing found no significant increase in the share of CD8+ T cells in Alzheimer's disease in prefrontal cortex (300 donors) or hippocampus (only 44), though a smaller dataset did show one in the middle temporal gyrus (published paper).",
+  "claim": "CD8+ T cells make up a larger share of immune cells in the prefrontal cortex and hippocampus of people with Alzheimer's disease than of people without it.",
+  "tested_on": {
+    "description": "Post-mortem human brain tissue from older adults. The main dataset was ROSMAP, with prefrontal cortex and hippocampus from donors with or without Alzheimer's disease confirmed by pathology. The second was SEA-AD, with dorsolateral prefrontal cortex and middle temporal gyrus from donors grouped by clinical diagnosis.",
+    "sample_size": 300,
+    "sample_unit": "brain donors in the main prefrontal cortex analysis"
+  },
+  "method": {
+    "description": "Case-control analysis of already collected single-nucleus RNA sequencing data, which reads gene activity in single cell nuclei. T cells were identified by marker genes, and their share of all immune cells was calculated for each donor. Donors with none of the cell type were left out. Groups were compared with a Wilcoxon test and with regression adjusted for age, sex and time from death to sampling. The smallest detectable effect was calculated for each null result.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant increase in CD8+ T cells in Alzheimer's disease in ROSMAP prefrontal cortex (300 donors, adjusted p = 0.86). The same held for all T cells together (p = 0.27), for ROSMAP hippocampus (44 donors, p = 0.96) and for prefrontal cortex in the second dataset (77 donors, p = 0.32). The authors had set out to repeat earlier findings of more CD8+ T cells (Chen and others 2023, Yamakawa and Rexach 2024). In the middle temporal gyrus the earlier finding, which came from this same second dataset, was reproduced (72 donors, p = 0.02), although donor age also mattered there. The same method did confirm a known increase in a type of microglia in prefrontal cortex. No gene differed significantly in T cells after correction for multiple testing. The authors conclude that T cell enrichment \"may be regionally restricted and not as widespread as previously assumed\".",
+    "p_value": 0.86
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "T cells",
+    "CD8+ T cells",
+    "neuroinflammation",
+    "single-nucleus RNA sequencing",
+    "prefrontal cortex",
+    "hippocampus",
+    "replication",
+    "ROSMAP"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "CD8+ T cells in brain tissue"
+    },
+    {
+      "type": "method",
+      "name": "Single-nucleus RNA sequencing"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41472708/"
+  },
+  "id": "DF000000070714",
+  "url": "https://deepfind.com/r/DF000000070714",
+  "content_hash": "sha256:90f8aec52cc6e553d10bcf977ed13a49b65ae516a49efa1a67f8aded7aebe7c7",
+  "field": "Medicine"
+}

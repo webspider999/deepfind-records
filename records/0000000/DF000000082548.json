@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a mouse study and does not show what happens in people. It covers one diet, males only and one line, in which plaques were rare before 11 to 12 months. Groups were small, and the paper gives no interval or power estimate for the pathology result, so an increase in plaques in the oldest mice cannot be ruled out. A few mice died of unknown causes and were left out: in the 3xTgAD groups, two on the high-fat diet and three on the control diet. The null covers pathology only, not memory."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "original_labels": {
+      "licence_checked_in": "the paper's own licence statement in PubMed Central, and Europe PMC",
+      "title": "High-fat diet-induced memory impairment in triple-transgenic Alzheimer's disease (3xTgAD) mice is independent of changes in amyloid and tau pathology.",
+      "authors": "Knight EM, Martins IV, Gümüsgöz S, Allan SM, Lawrence CB",
+      "journal": "Neurobiology of aging",
+      "year": "2014",
+      "doi": "10.1016/j.neurobiolaging.2014.02.010",
+      "pmid": "24630364",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    },
+    "record_id": "PMC4024197",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4024197/",
+    "licence": "CC BY 3.0"
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Results, section 3.3 and Table 2",
+    "evidence_quote": "A high-fat diet had no effect on the Aβ plaque burden in the hippocampus of 3xTgAD mice at the age of 11–12 or 15–16 months (Table 2 and Fig. 6A)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2014-08"
+  },
+  "summary": "In male 3xTgAD mice, a high-fat diet from 2 months of age did not significantly change amyloid plaques, amyloid oligomers or tau-positive cells in the brain up to 15 to 16 months, although it worsened memory on several tests (published paper).",
+  "claim": "A high-fat diet (60% of energy from fat) started at 8 weeks of age increases amyloid plaques, amyloid oligomers or tau pathology in the brains of male 3xTgAD mice compared with a control diet (12% of energy from fat).",
+  "tested_on": {
+    "description": "Male 3xTgAD mice, a line with human APP, PS1 and tau mutations that develops both amyloid plaques and tau changes. Separate groups of 6 to 12 mice were studied at 3 to 4, 7 to 8, 11 to 12 and 15 to 16 months. Mice without the mutations had the same diets."
+  },
+  "method": {
+    "description": "Controlled animal experiment. Mice ate the high-fat or control diet from 8 weeks of age until testing. Memory was tested with the Y-maze, smell recognition, object recognition and Morris water maze. Plaque area and tau-positive cells were measured on stained brain sections and amyloid oligomers by ELISA in the hippocampus. Staff were blinded to diet for behaviour and staining. Pathology was compared by Student t test.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant effect of the high-fat diet on any of the three pathology measures. Mean hippocampal plaque area was 585 on the high-fat diet and 680 on the control diet at 11 to 12 months, and 6177 against 2713 square micrometres at 15 to 16 months. The paper reports the second, larger gap as not significant without printing a p-value. Oligomers at 15 to 16 months were 4.1 against 3.8 nmol/L. Tau-positive cells in the hippocampus were 3 against 8 per section, and in the amygdala 12 against 9. Other results favoured harm from the diet. 3xTgAD mice failed the smell recognition test from 3 to 4 months on the high-fat diet but only from 11 to 12 months on the control diet. The high-fat diet also impaired the water maze probe test at 7 to 8 months and the Y-maze at 15 to 16 months, and raised activated microglia at 3 to 4 months. Mice without the mutations also had memory impairments. The authors conclude that the diet harmed memory independently of changes in amyloid and tau."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "high-fat diet",
+    "3xTgAD mice",
+    "amyloid",
+    "tau",
+    "obesity"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "High-fat diet"
+    },
+    {
+      "type": "model",
+      "name": "3xTgAD mice"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/24630364/"
+  },
+  "id": "DF000000082548",
+  "url": "https://deepfind.com/r/DF000000082548",
+  "content_hash": "sha256:837f8e05adbb0acf043b03b1e7a6b820c25fb0494931ed09c52b6039c28f2acf",
+  "field": "Medicine"
+}

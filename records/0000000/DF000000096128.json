@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One mouse line with a tau mutation, females only, one dose, and treatment begun when tau pathology was already moderate to severe. It does not show what happens in people. Groups were small, 7 to 11 mice per test. No healthy mice were tested alongside. Tau was measured in whole-brain extract, and the authors say that clearance within certain brain regions could have been missed. They did not measure inflammatory signals or immune cells entering the brain. The mice had no amyloid plaques, so it does not cover effects on amyloid."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6971044",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6971044/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Chronic PD-1 Checkpoint Blockade Does Not Affect Cognition or Promote Tau Clearance in a Tauopathy Mouse Model.",
+      "authors": "Lin Y, Rajamohamedsait HB, Sandusky-Beltran LA, Gamallo-Lana B, Mar A, Sigurdsson EM",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2019",
+      "doi": "10.3389/fnagi.2019.00377",
+      "pmid": "31992982",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers in section Results and Figures 1 and 2",
+    "evidence_quote": "Unfortunately, chronic treatment with a PD-1 blocking antibody, as could be envisioned to be applied clinically, did not clear tau pathology or substantially improve behavior under our experimental conditions."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "In female JNPL3 mice with tau pathology, 12 weekly injections of an antibody that blocks the immune checkpoint PD-1 did not significantly improve five memory tests or lower brain tau compared with a control antibody, though treated mice moved about more (22 mice, published paper).",
+  "claim": "Weekly injection of a PD-1 blocking antibody (10 mg/kg for 12 weeks) improves cognition and reduces brain tau in aged female JNPL3 tauopathy mice compared with a control antibody.",
+  "tested_on": {
+    "description": "22 female homozygous JNPL3 mice, which carry the human P301L tau mutation, aged 10 to 11 months at the start (11 treated, 11 controls). Brains of 18 were analysed at 14 to 15 months (10 treated, 8 controls).",
+    "sample_size": 22,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment. Mice were injected into the abdomen once a week for 12 weeks with 10 mg/kg of the PD-1 antibody RPM1-14 or a control antibody of the same type (2A3). They then had two movement tests and five cognitive tests: object recognition, spontaneous alternation, novel location, Barnes maze and fear conditioning. Tau in brain extracts was measured by Western blot and ELISA. Groups were compared with t-tests or Mann-Whitney tests.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between treated and control mice in any of the five cognitive tests. Examples are object recognition at 3 hours (p = 0.33) and 24 hours (p = 0.17), spontaneous alternation (p = 0.96), errors in the Barnes maze (p = 0.41) and long-term fear memory (p = 0.27). Brain tau did not differ significantly either: soluble phosphorylated tau (p = 0.74), insoluble tau by Western blot (p = 0.16) and by ELISA (p = 0.23). Treated mice travelled 23% further in the open field (p < 0.05), but balance on the rotating rod did not differ significantly (p = 0.35). Six mice died during the study, four controls and two treated. An earlier study by another group (Rosenzweig et al., 2019) had found better cognition and less tau with the same antibody in a different tau mouse model. The authors conclude that further research is needed before clinical trials of this approach are planned for tau diseases."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "tauopathy",
+    "PD-1",
+    "immune checkpoint",
+    "tau",
+    "immunotherapy",
+    "JNPL3 mice"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "anti-PD-1 antibody (clone RPM1-14)"
+    },
+    {
+      "type": "protein",
+      "name": "PD-1"
+    },
+    {
+      "type": "model",
+      "name": "JNPL3 mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Tauopathies"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31992982/"
+  },
+  "id": "DF000000096128",
+  "url": "https://deepfind.com/r/DF000000096128",
+  "content_hash": "sha256:22d20e31e391d3573602dfba3cbc7ad426bf9472b948b4b1c204e135f6eeecf0",
+  "field": "Medicine"
+}

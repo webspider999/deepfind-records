@@ -1,0 +1,106 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This does not cover people with normal cognition, with dementia or with obesity (30 obese people were left out). Leptin was measured once, in blood and not in the brain. The amyloid-negative group had only 31 people, and the authors call the whole sample relatively small. They call for larger studies of leptin and cognition. Most participants were of European descent. The hippocampus was not examined. The study is observational, so it does not show whether leptin itself protects or harms."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9635143",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9635143/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Plasma adiponectin levels predict cognitive decline and cortical thinning in mild cognitive impairment with beta-amyloid pathology.",
+      "authors": "Kim KY, Ha J, Kim M, Cho SY, Kim H, Kim E et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2022",
+      "doi": "10.1186/s13195-022-01107-3",
+      "pmid": "36329496",
+      "article_types": [
+        "Journal Article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, Leptin, Table 5",
+    "evidence_quote": "Plasma leptin levels were not predictive of cognition or cortical thickness regardless of Aβ status."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-11"
+  },
+  "summary": "In mild cognitive impairment, baseline plasma leptin was not significantly associated with faster cognitive decline or cortical thinning, with or without amyloid pathology, while a second hormone, adiponectin, was, but only in people with amyloid pathology (156 people, published paper).",
+  "claim": "In people with mild cognitive impairment who are not obese, the baseline plasma level of the fat-tissue hormone leptin predicts the later rate of cognitive decline (ADAS-Cog score) and of thinning of the parahippocampal and entorhinal cortex.",
+  "tested_on": {
+    "description": "156 people with mild cognitive impairment and a body mass index below 30 kg/m^2 from the first phase of the Alzheimer's Disease Neuroimaging Initiative (ADNI, USA and Canada). Their mean age was 74.5 years and 51 (32.7%) were women. By a spinal fluid test, 125 were amyloid-positive and 31 were amyloid-negative.",
+    "sample_size": 156,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Longitudinal cohort analysis of already collected ADNI data. Leptin and adiponectin were measured once, in fasting plasma at baseline. Cognition (ADAS-Cog, 0 to 70, higher is worse) and cortical thickness on MRI were measured every 6 or 12 months. Mixed models tested whether the baseline hormone level changed the slope over time, separately in amyloid-positive and amyloid-negative people. The models were adjusted for age, sex, education, APOE e4, body mass index, vascular risk factors, insulin and kidney function.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that leptin level did not significantly predict the change in ADAS-Cog score in amyloid-positive people (beta 0.091, standard error 0.059, p = 0.128) or in amyloid-negative people (beta 0.000, p = 0.988). It did not significantly predict thinning of the right or left parahippocampal or entorhinal cortex in either group (p = 0.190 to 0.998). At baseline, leptin was also not significantly associated with amyloid status or ADAS-Cog score. Results did not differ significantly by sex. Adiponectin, tested in the same people, gave a different result. In amyloid-positive people, higher adiponectin was associated with faster worsening on ADAS-Cog (beta 0.224, p = 0.018) and faster thinning of the right and left parahippocampal cortex (p = 0.012 and p = 0.025). The authors conclude that leptin did not predict decline or thinning, whatever the amyloid status, and suggest adiponectin as a potential marker.",
+    "p_value": 0.128,
+    "effect": {
+      "measure": "beta for leptin (log-transformed) x time on ADAS-Cog score in amyloid-positive people (above 0 = faster worsening with higher leptin)",
+      "value": 0.091
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "leptin",
+    "adipokines",
+    "blood biomarker",
+    "cognitive decline",
+    "cortical thickness",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "leptin"
+    },
+    {
+      "type": "dataset",
+      "name": "Alzheimer's Disease Neuroimaging Initiative (ADNI)"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36329496/"
+  },
+  "id": "DF000000109514",
+  "url": "https://deepfind.com/r/DF000000109514",
+  "content_hash": "sha256:71132b8098949e48fda44685af85c29350e04a44569f1a52773fc4929867b73a",
+  "field": "Medicine"
+}

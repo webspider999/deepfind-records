@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result is about genetically predicted liver disease, not about treating it or about severity in patients. Only two variants stood for steatohepatitis, which came from 157 cases, and the variants for steatohepatitis and fibrosis were chosen at a relaxed threshold. Many Alzheimer's cases were proxy cases. The authors note that raised ALT is not a perfect marker of fatty liver disease. The outcome data cover European ancestry only."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10903857",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10903857/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Metabolic-dysfunction associated steatotic liver disease-related diseases, cognition and dementia: A two-sample mendelian randomization study.",
+      "authors": "Li YS, Xia YG, Liu YL, Jiang WR, Qiu HN, Wu F et al.",
+      "journal": "PloS one",
+      "year": "2024",
+      "doi": "10.1371/journal.pone.0297883",
+      "pmid": "38422093",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results",
+    "evidence_quote": "However, there was no evidence of a causal link between MASLD-related diseases and cognitive performance and other types of dementia (any dementia, Alzheimer’s disease, dementia with lewy bodies, and frontotemporal dementia)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "Mendelian randomisation study: genetically predicted fatty liver disease, steatohepatitis and liver fibrosis or cirrhosis were not associated with a higher risk of Alzheimer's disease in people of European ancestry, though some were with vascular dementia (90,338 Alzheimer's cases, published paper).",
+  "claim": "Genetically predicted metabolic-dysfunction associated steatotic liver disease (MASLD), steatohepatitis, or liver fibrosis and cirrhosis raises the risk of late-onset Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Published genome-wide association data. Alzheimer's disease: 90,338 late-onset cases (46,613 of them proxy cases, judged from their parents' history) and 1,036,225 controls of European ethnicity from 13 cohorts. Liver disease: a mixed-ancestry cohort of 218,595 people for fatty liver disease, and the Finnish FinnGen data for steatohepatitis (157 cases) and liver fibrosis and cirrhosis (1,841 cases)."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, which uses inherited variants linked to a disease as stand-ins for it. Fatty liver disease was represented by four sets of variants linked to long-term raised alanine aminotransferase (ALT), three of them confirmed in imaging data, biopsy data or both. The main analysis was the inverse-variance weighted method, with weighted median and MR-Egger as supporting methods. Analyses were repeated without variants linked to type 2 diabetes and other possible confounders.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association with Alzheimer's disease in five of six main analyses. Odds ratios (below 1 means lower risk) were 0.876 (95% CI 0.748 to 1.027, p = 0.103) for the full set of ALT variants, 0.913 (0.833 to 1.001, p = 0.052) for the biopsy set, 0.909 (0.824 to 1.003, p = 0.058) for the imaging and biopsy set, 0.909 (0.814 to 1.016, p = 0.095) for steatohepatitis and 0.898 (0.768 to 1.050, p = 0.179) for liver fibrosis and cirrhosis. The imaging set gave an association with lower risk (0.576, 0.332 to 0.998, p = 0.049), which was no longer significant without the type 2 diabetes variants (0.554, 0.261 to 1.176, p = 0.124). The supporting weighted median method also gave lower risk with p below 0.05 for all five variant sets it was used on. In the same paper, liver fibrosis and cirrhosis (1.849, 1.169 to 2.922) and, after exclusion of confounding variants, biopsy-confirmed fatty liver disease (1.660, 1.082 to 2.546) were associated with a higher risk of vascular dementia, in data with only 98 cases of it. The authors conclude that there was no evidence of a causal link with Alzheimer's disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "fatty liver disease",
+    "liver fibrosis",
+    "vascular dementia"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Metabolic-dysfunction associated steatotic liver disease"
+    },
+    {
+      "type": "other",
+      "name": "Genetically predicted fatty liver disease, steatohepatitis and liver fibrosis or cirrhosis"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38422093/"
+  },
+  "id": "DF000000061014",
+  "url": "https://deepfind.com/r/DF000000061014",
+  "content_hash": "sha256:e926cf3f2c15e5448f06925e78e37ec619ad2be1f7fbc1ed3761099615ac4b9c",
+  "field": "Medicine"
+}

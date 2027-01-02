@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This does not show what happens in people. Groups held only 5 or 6 mice, so smaller T1 differences cannot be ruled out. Only one mouse line, two ages, two brain regions and one field strength (4.7 T) were tested, at a fairly low image resolution. The result does not cover older mice: the same group had earlier found lower T1 in 5xFAD mice at 11 months, when amyloid load is much higher. It does not cover other MRI methods such as T2-weighted imaging, or stronger scanners."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5364252",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5364252/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Can MRI T_1_ be used to detect early changes in 5xFAD Alzheimer's mouse brain?",
+      "authors": "Spencer NG, Lovell DP, Elderfield K, Austen B, Howe FA",
+      "journal": "Magma (New York, N.Y.)",
+      "year": "2017",
+      "doi": "10.1007/s10334-016-0593-9",
+      "pmid": "27785640",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, MRI T1 signals of young 5xFAD mice, and section Discussion",
+    "evidence_quote": "In contrast, MRI T_1_ relaxation times of young, i.e., 2.5- and 5-month-old, 5xFAD mice were not significantly different to those of age-matched wild-type controls."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017-04"
+  },
+  "summary": "In 21 mice, MRI T1 relaxation time in cortex and corpus callosum did not differ significantly between 5xFAD Alzheimer's model and wild-type mice at 2.5 or 5 months of age, although amyloid was already present; groups held 5 or 6 mice (published paper).",
+  "claim": "MRI T1 relaxation time in the lower cortex and corpus callosum differs between 5xFAD mice and age-matched wild-type mice at 2.5 and 5 months of age, and so detects early amyloid build-up and gliosis.",
+  "tested_on": {
+    "description": "5xFAD transgenic mice, which carry five familial Alzheimer's mutations, and wild-type controls from the same colony, males and females mixed. The younger group had six 5xFAD and five wild-type mice (mean age 2.6 months). The older group had five of each (mean age 5.2 months).",
+    "sample_size": 21,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Cross-sectional imaging study with no treatment. Living, anaesthetised mice were scanned once at 4.7 T with a spin-echo multi-slice sequence, and T1 maps were calculated. T1 was averaged over small regions in the lower layers of the parietal and somatosensory cortex and in the corpus callosum. The brains were then stained for amyloid-beta, for astrocytes (GFAP) and for microglia (Iba-1), and the stained area was measured in matching regions. The four groups were compared by one-way analysis of variance.",
+    "design": "controlled animal imaging study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant differences in T1 between the groups, in the lower cortex or in the corpus callosum. This covers 5xFAD against wild-type mice at both ages, and 5-month-old against 2.5-month-old 5xFAD mice. No p-value is given. The T1 difference between 5xFAD and wild-type mice at 5 months was 6 to 7%. Tissue staining did show disease. Amyloid was visible in 5xFAD mice at 2.5 months and had increased by 5 months, threefold in the lower cortex and 111-fold in the corpus callosum (both p < 0.001). Astrocyte and microglia staining did not differ significantly from wild-type mice at 2.5 months. At 5 months it was 16-fold and 12-fold higher in the lower cortex (both p < 0.01). The authors conclude that T1 is not a sensitive measure of disease onset or progression at early stages in this mouse model. They add that they cannot reach a strong conclusion without larger samples, but do not recommend repeating it, given how small the T1 differences were."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "magnetic resonance imaging",
+    "T1 relaxation time",
+    "amyloid",
+    "gliosis",
+    "5xFAD",
+    "mouse model",
+    "early detection"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "MRI T1 relaxation time"
+    },
+    {
+      "type": "model",
+      "name": "5xFAD mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27785640/"
+  },
+  "id": "DF000000087883",
+  "url": "https://deepfind.com/r/DF000000087883",
+  "content_hash": "sha256:3ea393628e56bfd162a9d7b8f582d5f7afe3f25fbe4b88c0cfb55981d4f651a5",
+  "field": "Medicine"
+}

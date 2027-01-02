@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a mouse study and does not show what happens in people. It covers one tracer, one age of about 11 months, one strain pair and a resting state only, with pooled sexes, so it does not rule out differences at other ages, in one sex, or under a task or a drug challenge. Group size was set empirically with no power calculation, so a smaller difference could have been missed. The authors note the limited spatial resolution of SPECT for small brain regions, partial volume effects, and that heart rate and other physiological measures were not recorded. Wild-type mice were the background strain rather than littermates. The result says nothing about glucose metabolism, which other studies report as reduced in this model."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9780330",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9780330/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "No difference in cerebral perfusion between the wild-type and the 5XFAD mouse model of Alzheimer's disease.",
+      "authors": "DeBay DR, Phi TT, Bowen CV, Burrell SC, Darvesh S",
+      "journal": "Scientific reports",
+      "year": "2022",
+      "doi": "10.1038/s41598-022-26713-x",
+      "pmid": "36550188",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, legend of Figure 3; the same result in the Abstract and in the Results section on whole brain perfusion",
+    "evidence_quote": "No significant differences in whole brain perfusion were observed between 5XFAD (0.372 ± 0.762) and WT (0.640 ± 0.955) mice (p = 0.536)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-12"
+  },
+  "summary": "Brain perfusion on 99mTc-HMPAO SPECT showed no statistically significant difference between 5XFAD Alzheimer's mice and wild-type mice, in the whole brain or in six regions, despite heavy amyloid plaques (9 5XFAD and 8 wild-type mice, aged 11.5 months, published paper).",
+  "claim": "5XFAD mice at about 11 months of age show lower regional brain perfusion than wild-type mice on 99mTc-HMPAO SPECT, as seen in human Alzheimer's disease.",
+  "tested_on": {
+    "description": "Nine hemizygous 5XFAD mice (6 male, 3 female) and eight wild-type C57BL/6J mice of the background strain, not littermates (6 male, 2 female), average age 11.5 plus or minus 0.2 months. Male and female data were pooled.",
+    "sample_size": 17,
+    "sample_unit": "mice (9 5XFAD, 8 wild-type)"
+  },
+  "method": {
+    "description": "Controlled animal experiment comparing two genotypes. Each mouse was given on average 44.0 plus or minus 2.0 MBq of 99mTc-HMPAO into the tail vein, took the tracer up while conscious for 20 minutes, then had a 45 minute SPECT scan under anaesthesia, with CT and a separate MRI scan used to map six brain regions from a digital mouse atlas. Standardised uptake values (SUV) and relative values against whole brain (SUVR) were compared between genotypes by unpaired two-tailed t-tests assuming unequal variances. Amyloid staining of the same brains confirmed plaque load.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports whole brain SUV of 0.372 plus or minus 0.762 in 5XFAD mice and 0.640 plus or minus 0.955 in wild-type mice (p = 0.536), a difference that was not statistically significant. Across amygdala, caudate and putamen, globus pallidus, hippocampus, hypothalamus and neocortex, no comparison reached significance on either metric (SUV, p from 0.357 to 0.640; SUVR, p from 0.595 to 0.936). Scan quality was adequate in both groups and uptake patterns looked alike by eye. Removing three outliers gave the same conclusion, and body weight and injected dose differed between the strains (p = 0.003 and p = 0.016) but both metrics are normalised for these. 5XFAD brains carried heavy amyloid plaques in cortex, thalamus, hippocampus and amygdala. The authors conclude that the human hypoperfusion pattern is not reproduced in this model, and that the results should be read with caution.",
+    "p_value": 0.536
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "5XFAD mice",
+    "cerebral blood flow",
+    "SPECT",
+    "99mTc-HMPAO",
+    "animal model validity"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "99mTc-HMPAO perfusion SPECT"
+    },
+    {
+      "type": "model",
+      "name": "5XFAD mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36550188/"
+  },
+  "id": "DF000000110193",
+  "url": "https://deepfind.com/r/DF000000110193",
+  "content_hash": "sha256:e35764bf3dd03149a7aad417475e5715b160b22ecfcae1fdc21895fb8375ee22",
+  "field": "Medicine"
+}

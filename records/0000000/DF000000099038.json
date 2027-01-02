@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 26 participants had positive amyloid scans, so the study says little about high amyloid levels. It looked at one time point. It does not cover connectivity during tasks, older people, people with dementia, or other brain networks. Tau was not measured, and the authors say that both amyloid and tau may be needed for an effect. They also say that the findings may not apply to other ethnic groups."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7573129",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7573129/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Brain Amyloid Burden and Resting-State Functional Connectivity in Late Middle-Aged Hispanics.",
+      "authors": "Tahmi M, Rippon B, Palta P, Soto L, Ceballos F, Pardo M et al.",
+      "journal": "Frontiers in neurology",
+      "year": "2020",
+      "doi": "10.3389/fneur.2020.529930",
+      "pmid": "33123070",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Tables 2 and 3",
+    "evidence_quote": "We found no significant linear or non-linear associations between Aβ, measured either continuously or categorically, with rsFC in the examined networks."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "Cross-sectional study in 333 late middle-aged Hispanic adults without dementia: the amount of amyloid in the brain on PET scans was not significantly associated with functional connectivity at rest in four brain networks (333 people, published paper).",
+  "claim": "In late middle-aged Hispanic adults without dementia, brain amyloid burden has a linear or curved association with resting-state functional connectivity in the default mode, fronto-parietal control, dorsal attention and salience networks.",
+  "tested_on": {
+    "description": "333 Hispanic adults without dementia in New York City, 237 women and 96 men, with a mean age of 64.14 years, recruited from the community between 2016 and 2019. By amyloid level, 154 were low, 153 intermediate and 26 positive.",
+    "sample_size": 333,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional analysis. Amyloid was measured by PET with the tracer florbetaben. Functional connectivity, meaning how closely the activity of brain areas rises and falls together, was measured by functional MRI during 10 minutes of rest. Linear regression tested amyloid as a continuous measure, with a squared term for a curved relation, and in three groups. Models were adjusted for age, sex, education and APOE e4 status.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant linear or curved association between amyloid and connectivity in any of the four networks. After adjustment, the squared term for the default mode network was -0.13 (CI -0.85 to 0.59, p = 0.72). P-values for the squared term in the other three networks were 0.48, 0.84 and 0.36, and for the linear term they ran from 0.32 to 0.80. Comparing the low, intermediate and positive amyloid groups also gave no significant differences after adjustment. Results were similar when only cognitively normal participants were analysed. The authors suggest that the participants may have been too young, with too little amyloid, or that the curved relation seen in earlier studies appears only during tasks."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid",
+    "functional connectivity",
+    "resting-state fMRI",
+    "PET",
+    "default mode network",
+    "Hispanic people",
+    "middle age"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "method",
+      "name": "resting-state functional MRI"
+    },
+    {
+      "type": "method",
+      "name": "florbetaben PET"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33123070/"
+  },
+  "id": "DF000000099038",
+  "url": "https://deepfind.com/r/DF000000099038",
+  "content_hash": "sha256:793f2ae85afe4219d3d78f43d043b25a4e18801682372de9aa005c3ad21bf6a5",
+  "field": "Medicine"
+}

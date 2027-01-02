@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The scan results come from one scan per person, so they do not cover change in brain volume or amyloid over time, other brain regions or tau. Childhood experiences were recalled in old age with only five questions, which the authors would have preferred to replace with a fuller, standardised measure. The participants were healthy volunteers with access to health care, and the authors say that the findings may not apply to the most disadvantaged groups. The groups with scans were small once split by ethnocultural group. The scan models were adjusted for education, so a link that runs through education was not tested for the scans. The study did not test whether positive childhood experiences change the risk of dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12027455",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12027455/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Positive Childhood Experiences, Cognition, and Biomarkers of Alzheimer's Disease.",
+      "authors": "Owens JH, Windon CC, Mungas D, Whitmer RA, Gilsanz P, Manly JJ et al.",
+      "journal": "International journal of environmental research and public health",
+      "year": "2025",
+      "doi": "10.3390/ijerph22040525",
+      "pmid": "40283750",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 3.4, Table 6 and Table 7",
+    "evidence_quote": "PCEs were not associated with hippocampal volume or amyloid burden in the combined sample or across individual ethnocultural groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-03"
+  },
+  "summary": "US cohort of older adults with no recorded dementia diagnosis at entry: recalling more positive childhood experiences had no significant association with a larger hippocampus on MRI (560 people) or less amyloid on PET scans (281 people), though it was linked with better memory (published paper).",
+  "claim": "More self-reported positive childhood experiences are associated with larger hippocampal volume on MRI and less amyloid on PET scans in ethnoculturally diverse older adults in California.",
+  "tested_on": {
+    "description": "Members of one health care system in Northern California from two cohorts, KHANDLE (aged 65 or older) and STAR (Black adults aged 50 or older). People with a recorded diagnosis of dementia or another neurodegenerative condition were left out at entry. The whole sample was 2432 people: 1179 Black, 498 White, 406 Asian and 349 Latinx. Brain MRI was available for 560 and amyloid PET for 281, the latter from KHANDLE only.",
+    "sample_size": 560,
+    "sample_unit": "people with brain MRI"
+  },
+  "method": {
+    "description": "Analysis of existing cohort data. Positive childhood experiences were the average of five questions about support, affection and help in childhood, answered in old age on a scale of 1 to 5. Linear regression tested the link with hippocampal volume and with amyloid burden on florbetapir PET. Models adjusted for age at the scan, gender, childhood finances, adverse childhood experiences, education and ethnocultural group. The analyses were repeated within each of the four groups.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that positive childhood experiences were not significantly associated with hippocampal volume (b = 0.022, 95% CI -0.058 to 0.102, p = 0.586) or with amyloid burden (b = -0.015, 95% CI -0.134 to 0.103, p = 0.801) in the combined sample. Neither association was significant within Black, White, Latinx or Asian participants. More education was associated with larger hippocampal volume in the combined sample (b = 0.102, p = 0.037), but not with amyloid. The memory results of the same study were partly favourable. In the full sample, more positive experiences went with better episodic memory at the start (b = 0.033, p = 0.035), though no longer after adjustment for education (p = 0.460). They also went with a slightly more favourable change in memory over four years (b = 0.020, p = 0.037 after adjustment for education). The authors conclude that positive childhood experiences are related to late-life memory through education, and that they found no association with the two imaging markers."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "positive childhood experiences",
+    "risk and resilience",
+    "hippocampal volume",
+    "amyloid PET",
+    "cohort study",
+    "KHANDLE",
+    "STAR"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Positive childhood experiences"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40283750/"
+  },
+  "id": "DF000000067416",
+  "url": "https://deepfind.com/r/DF000000067416",
+  "content_hash": "sha256:2394956d96305d45354aba69b55cd8387076a04d43320e43ec4df8fd0e61e104",
+  "field": "Medicine"
+}

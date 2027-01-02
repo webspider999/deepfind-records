@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The paper gives no confidence interval for the association, so a modest link is not ruled out. The authors warn that small groups, above all those without Alzheimer's disease, may have hidden real effects. Everything was measured once, so the study does not show whether neurogranin predicts later memory loss. The people came from a memory clinic in one country. Neurogranin was measured in spinal fluid, not in blood. Its use for telling diseases apart is a separate question."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11378641",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11378641/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "CSF neurogranin levels as a biomarker in Alzheimer's disease and frontotemporal lobar degeneration: a cross-sectional analysis.",
+      "doi": "10.1186/s13195-024-01566-w",
+      "pmid": "39242539"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; section Results, CSF Ng levels and cognitive performance, and Table 2",
+    "evidence_quote": "We found no statistically significant associations between Ng levels with memory, language, attention and working memory, executive, or visuospatial domains for all AD, FTLD and SCD groups and for all diagnostic subgroups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "Cross-sectional study in people with mild memory impairment or dementia due to Alzheimer's disease: levels of the synapse protein neurogranin in spinal fluid were not significantly associated with memory scores (176 people, published paper).",
+  "claim": "In people with amnestic mild cognitive impairment or dementia due to Alzheimer's disease, higher neurogranin in spinal fluid is associated with worse memory scores.",
+  "tested_on": {
+    "description": "176 people from the memory-clinic-based Czech Brain Aging Study with positive Alzheimer's markers in spinal fluid: 109 with amnestic mild cognitive impairment (mean age 71.30 years) and 67 with dementia (mean age 70.60 years). The same question was tested in 54 people with mild cognitive impairment or dementia due to frontotemporal lobar degeneration (25 and 29) and in 33 people with subjective cognitive decline.",
+    "sample_size": 176,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study. Neurogranin, a protein from the receiving side of synapses, was measured in spinal fluid with the LUMIPULSE G600II instrument. The memory score averaged Logical Memory (immediate and delayed) and recall of the Rey-Osterrieth figure as z-scores, higher being better. Linear regression was adjusted for age, sex and years of education. Four other areas of thinking were tested in the same way, as was whether APOE e4 changed the link.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports that higher neurogranin was not significantly associated with memory in the whole Alzheimer's group (estimate -0.25, p = .154, a negative sign meaning worse memory with higher levels). The same held for mild cognitive impairment alone (-0.30, p = .147) and for dementia alone (0.20, p = .165). There was also no significant association with language, attention, executive function or visuospatial skills, or with the MMSE score (r = -.14, p = .086). APOE e4 did not significantly change the link with memory (p = .358). Results were also not significant in frontotemporal lobar degeneration (-0.16, p = .563) and in subjective cognitive decline (-0.78, p = .187). Neurogranin did differ between diseases: it was higher in mild cognitive impairment due to Alzheimer's disease than in that due to frontotemporal lobar degeneration (p < .001, AUC 0.66), and higher in Alzheimer's dementia than in frontotemporal dementia (p = .029, AUC 0.64). The authors conclude that neurogranin may mark the biological disease state and not cognitive deficits.",
+    "p_value": 0.154,
+    "effect": {
+      "measure": "regression estimate for memory z-score by log-transformed neurogranin in spinal fluid, in all people with Alzheimer's disease (negative means worse memory with higher neurogranin)",
+      "value": -0.25
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "neurogranin",
+    "cerebrospinal fluid",
+    "biomarker",
+    "memory",
+    "synaptic loss"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "neurogranin"
+    },
+    {
+      "type": "condition",
+      "name": "Frontotemporal Lobar Degeneration"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39242539/"
+  },
+  "id": "DF000000064797",
+  "url": "https://deepfind.com/r/DF000000064797",
+  "content_hash": "sha256:6c6539d4cd4832f850bacc0d1684c4f4a8870d6127449b6c1a4e67e3a186c9cc",
+  "field": "Medicine"
+}

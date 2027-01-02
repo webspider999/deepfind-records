@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors name a relatively small sample from a single specialist centre, possible selection bias, and no full data on education, income, other illnesses or earlier mouth care habits. Both groups were very old and had lost many teeth, so there was little room for a difference and the result does not cover younger people. Some controls came from people seeking dental treatment, who may have had worse teeth than most healthy people. The study compared groups at one time. It cannot show whether tooth loss earlier in life is linked to the risk of Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11900378",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11900378/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Oral Health Status and Factors Associated with Oral Health in Patients with Alzheimer's Disease: A Matched Case-Control Observational Study.",
+      "authors": "Aghasizadeh Sherbaf R, Kaposvári GM, Nagy K, Pakáski M, Gajdács M, Matusovits D et al.",
+      "journal": "Journal of clinical medicine",
+      "year": "2025",
+      "doi": "10.3390/jcm14051412",
+      "pmid": "40094842",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section 3.2 Dental Status Parameters in AD Patients and Controls",
+    "evidence_quote": "There were no significant differences among AD patients and controls regarding the dental status indices studied (p > 0.05 for all indicators)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-02"
+  },
+  "summary": "Matched case-control study in Hungary: people with Alzheimer's disease did not differ significantly from healthy controls in the number of decayed, missing or filled teeth, although their gum health was significantly worse (41 against 41 people, published paper).",
+  "claim": "People with Alzheimer's disease have worse dental status (more decayed, missing and filled teeth and tooth surfaces) than cognitively healthy people matched for age and sex.",
+  "tested_on": {
+    "description": "41 people with probable Alzheimer's disease, mild to severe, treated at a university psychiatry department in Szeged, Hungary. The 41 controls were cognitively healthy people of matching age and sex, recruited among people seeking dental treatment and in retirement homes. The mean age was 83.32 years and 58.5% were women.",
+    "sample_size": 82,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Matched case-control study, carried out from 2016 to 2021. Two dentists examined the full mouth by World Health Organization criteria. They counted decayed, missing and filled teeth and tooth surfaces, where a higher count means worse teeth, and also crowns. Gum health was measured in people who still had teeth. Groups were compared with Mann-Whitney U tests.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in any dental index. The combined count of decayed, missing and filled teeth was 26.24 ± 3.58 in Alzheimer's disease and 26.15 ± 4.29 in controls (p = 0.911). For tooth surfaces it was 119.83 ± 16.78 against 119.00 ± 18.93 (p = 0.563). Missing teeth averaged 20.66 against 21.37 (p = 0.672) and decayed teeth 4.56 against 4.02 (p = 0.599). Severe tooth loss was seen in 43.9% of patients and 56.1% of controls. Gum health was significantly worse in Alzheimer's disease. Plaque index was 59.06% against 41.35% (p < 0.001), bleeding on probing 62.65% against 40.12% (p < 0.001) and pocket depth 2.63 against 2.29 (p = 0.002). The authors note that the dental result went against their initial hypothesis, while the gum result agreed with it."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "oral health",
+    "tooth loss",
+    "dental caries",
+    "periodontal disease"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "dental status (decayed, missing and filled teeth)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40094842/"
+  },
+  "id": "DF000000066931",
+  "url": "https://deepfind.com/r/DF000000066931",
+  "content_hash": "sha256:2e73b77b3581072b393e6fcedd30b4affc444bae3882593a9af2d4adb8f334c6",
+  "field": "Medicine"
+}

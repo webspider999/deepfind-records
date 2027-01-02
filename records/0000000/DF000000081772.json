@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The question is what spinal fluid markers add to these two measures, not whether they predict progression on their own. Only 192 of the 381 people had spinal fluid data, so a small gain could have been missed. One cohort, already at the stage of mild cognitive impairment, and one spinal fluid assay (Luminex). The authors suggest that the predictive value of amyloid might be higher in earlier disease stages."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3871290",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871290/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "Integration and relative value of biomarkers for prediction of MCI to AD progression: spatial patterns of brain atrophy, cognitive scores, APOE genotype and CSF biomarkers.",
+      "doi": "10.1016/j.nicl.2013.11.010",
+      "pmid": "24371799"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.2 MCI survival analysis; Tables 4 and 5",
+    "evidence_quote": "Based on the comparison between the models (Table 5), adding APOE ε4, CSF, or the combination of both markers did not significantly improve any predictions of time to conversion."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2014"
+  },
+  "summary": "Cohort study: adding spinal fluid amyloid and tau markers to an MRI brain atrophy index plus a cognitive test score did not significantly improve prediction of progression from mild cognitive impairment to Alzheimer's disease (192 people, published paper).",
+  "claim": "Adding cerebrospinal fluid markers (amyloid beta 1-42, total tau and phosphorylated tau 181) to an MRI atrophy index (SPARE-AD) and the ADAS-Cog score improves prediction of progression from mild cognitive impairment to Alzheimer's disease.",
+  "tested_on": {
+    "description": "192 people with mild cognitive impairment from the ADNI-1 cohort who had spinal fluid measurements at the start, 100 of whom progressed to Alzheimer's disease. They are a subset of 381 people with mild cognitive impairment (244 men and 137 women, average age 74.8 years).",
+    "sample_size": 192,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Survival analysis of already collected ADNI-1 data with up to 6 years of follow-up. Marker combinations were turned into one score by a support vector machine trained on 200 people with Alzheimer's disease and 232 cognitively normal people. Cox models adjusted for age, gender and education related each score to the time to Alzheimer's disease, and a Wald test compared the hazard ratios of the models with and without spinal fluid markers.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that adding the spinal fluid markers to the MRI index plus ADAS-Cog did not significantly improve prediction (p = 0.205). The hazard ratio per standardised unit was 2.5 (95% CI 1.7 to 3.4) without them and 2.7 (1.9 to 3.8) with them, and a higher value means a stronger link with progression. Adding APOE ε4 and spinal fluid markers together was not significantly better either (p = 0.271). In the full group of 381 people, the MRI index and ADAS-Cog together predicted progression better than either alone (p < 0.001). The authors conclude that the MRI index and ADAS-Cog in combination offer the highest predictive power, and that spinal fluid markers gave a marginal improvement that was not statistically significant.",
+    "p_value": 0.205
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "cerebrospinal fluid biomarkers",
+    "MRI",
+    "prediction",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "cerebrospinal fluid biomarkers (amyloid beta 1-42, total tau, phosphorylated tau 181)"
+    },
+    {
+      "type": "method",
+      "name": "SPARE-AD MRI index"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/24371799/"
+  },
+  "id": "DF000000081772",
+  "url": "https://deepfind.com/r/DF000000081772",
+  "content_hash": "sha256:604b0e81eadb1e4ed9b74b730f2f28aa6da81aa1972cedb519582cb1b819effd",
+  "field": "Medicine"
+}

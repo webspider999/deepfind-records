@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only the negative arm of the clock was removed, through period; the authors say that disabling the positive arm, as with BMAL1 in mice, might be more harmful. Only mated males were tested, at a limited set of ages, and brain vacuoles were counted at a single age of 20 days. Flies are not people and have no tau pathology or plaques of the human kind, and the model expresses human peptides directly rather than processing amyloid precursor protein. Environmental disruption of the clock, shift-like light schedules and sleep loss were not tested. Amyloid aggregation and clearance were not measured, so the authors only assume the clock mutation leaves them untouched."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4149435",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4149435/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Relationships between the circadian system and Alzheimer's disease-like symptoms in Drosophila.",
+      "authors": "Long DM, Blake MR, Dutta S, Holbrook SD, Kotwica-Rolinska J, Kretzschmar D et al.",
+      "journal": "PloS one",
+      "year": "2014",
+      "doi": "10.1371/journal.pone.0106068",
+      "pmid": "25171136",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections Results (longevity, climbing, neurodegeneration) and Discussion, Figures 1 to 3",
+    "evidence_quote": "No significant differences were observed in longevity, climbing ability and brain neurodegeneration levels between control and clock-deficient flies, suggesting that loss of clock function does not exacerbate pathogenicity caused by human-derived Aβ peptides in flies."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2014"
+  },
+  "summary": "In fruit flies expressing human amyloid beta peptides in all neurons, adding a null mutation in the clock gene period did not shorten lifespan further, worsen the decline in climbing or raise brain vacuole number or size at 20 days (published paper).",
+  "claim": "Disrupting the circadian clock with a null mutation in the period gene accelerates the Alzheimer-like symptoms, that is shortened lifespan, loss of climbing ability and brain vacuolisation, caused by pan-neuronal expression of human amyloid beta peptides in Drosophila.",
+  "tested_on": {
+    "description": "Mated male Drosophila melanogaster kept at 25 degrees Celsius on 12 hour light and dark cycles, tested at 5, 15, 20, 25, 35 and 50 days of age. Each line expressed human amyloid beta 40, amyloid beta 42, the arctic form of amyloid beta 42, or GFP as control, in all neurons through the elav-GAL4 driver, either with a working clock or in a period-null background. Only males were used, so there is no information on females."
+  },
+  "method": {
+    "description": "Controlled animal experiment. Flies carrying the amyloid beta constructs were crossed to elav-GAL4 females in a normal or period-null background, with GFP crosses as controls. Lifespan was followed in at least two replicates of four cohorts of 50 mated males per genotype, at least 400 flies in all per genotype, with deaths recorded every 2 to 3 days and curves compared by the log-rank test. Climbing was measured by the rapid iterative negative geotaxis assay in 3 groups of 25 flies per genotype at days 5, 15, 35 and 50, or 5, 15 and 25 for the arctic line, and compared by two-way ANOVA with Bonferroni post-test. Brains of 20-day-old flies were cut in 7 micrometre sections and the number and area of vacuoles counted, compared by one-way ANOVA with Dunnett's post-test. Rest and activity rhythms and clock protein PER staining were also measured.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that flies expressing the arctic form of amyloid beta 42 lived a much shorter time than amyloid beta 40 controls, p below 0.0001, and that the loss of period function did not worsen this. Lifespan with amyloid beta 42 was unaffected in either background. Climbing fell steeply in 15-day-old arctic-expressing flies in both backgrounds, p below 0.0001 against their own controls, with no consistent effect of the clock mutation. One exception went the other way: at day 5 the amyloid beta 42 flies in the period-null background climbed significantly less than those with a normal clock, p below 0.05, and this difference was absent at days 15, 35 and 50. Brain vacuoles were raised in number and size in 20-day-old arctic-expressing flies, p below 0.01 against controls, and were not further raised when the arctic peptide was combined with the period-null mutation. The authors conclude that the behavioural and molecular arrhythmia of period-null flies is not detrimental in this fly model, while noting that they cannot exclude a worse result from disabling the positive arm of the clock."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "circadian rhythm",
+    "period gene",
+    "amyloid beta",
+    "Drosophila",
+    "neurodegeneration"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "period"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta 42 arctic"
+    },
+    {
+      "type": "model",
+      "name": "elav-GAL4 amyloid beta Drosophila"
+    },
+    {
+      "type": "organism",
+      "name": "Drosophila melanogaster"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25171136/"
+  },
+  "id": "DF000000083033",
+  "url": "https://deepfind.com/r/DF000000083033",
+  "content_hash": "sha256:233d01980cba00b85b2f24bfcc4364bf0176e05eadba6255d7daf2c933f7c893",
+  "field": "Medicine"
+}

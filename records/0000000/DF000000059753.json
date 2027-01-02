@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers an independent association only. People with an occlusion did have a higher unadjusted rate of dementia, and more vascular dementia before other illnesses were taken into account. It does not cover people under 65, other countries, or blocked retinal veins. The fully adjusted interval for vascular dementia still allows a hazard ratio of up to 1.33. The authors had no data on genetic predisposition, so they could not test whether the link differs in carriers of apolipoprotein E4, and none on exercise, diet, smoking or alcohol. Chronic obstructive pulmonary disease stood in for smoking. Diagnoses rest on register codes. An observational study does not show cause."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10466746",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10466746/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Retinal artery occlusion does not act as an independent marker of upcoming dementia: results from a Danish 20-year cohort study.",
+      "authors": "Clausen AR, Stokholm L, Blaabjerg M, Frederiksen KH, Pedersen FN, Grauslund J",
+      "journal": "International journal of retina and vitreous",
+      "year": "2023",
+      "doi": "10.1186/s40942-023-00488-3",
+      "pmid": "37644557",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, text after Table 2; also Abstract, results",
+    "evidence_quote": "Individuals with a RAO had no higher risk of developing all-cause dementia (fully adjusted HR 0.98, 95% CI 0.91–1.06), nor AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-08"
+  },
+  "summary": "In a Danish register cohort aged 65 or older, a blocked retinal artery was not statistically significantly associated with later dementia of any cause, or with Alzheimer's disease, after full adjustment, compared with no blockage (2 205 159 people, 8 863 with a blockage, published paper).",
+  "claim": "In people aged 65 or older in Denmark, a diagnosis of retinal artery occlusion (a blocked artery in the retina) is associated with a higher risk of later dementia of any cause, including Alzheimer's disease, independently of age, sex, marital status and other illnesses, compared with no such diagnosis.",
+  "tested_on": {
+    "description": "All Danish citizens aged 65 or older between 1 January 1998 and 31 December 2020 without an earlier registered dementia or unspecified retinal vascular occlusion: 2 205 159 people, of whom 8 863 were registered with a retinal artery occlusion during the study. 53.5% were female. Diagnoses came from hospital register codes.",
+    "sample_size": 2205159,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Nationwide cohort study using already collected data from three Danish national health registers, with follow-up to 31 December 2022 (median 9.72 years). People moved from the unexposed to the exposed group on the date their occlusion was first registered. The primary outcome was a first diagnosis of all-cause dementia. Alzheimer's disease and vascular dementia were secondary outcomes. Cox regression gave hazard ratios in a crude model, a model adjusted for age and sex, and a model also adjusted for marital status and other illnesses.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 678 dementia diagnoses among exposed people, a rate of 12.28 per 1000 person-years against 8.18 in unexposed people. A hazard ratio above 1 means more dementia after an occlusion. For all-cause dementia it was 1.07 (95% CI 1.00 to 1.16) in the crude model, 1.09 (1.01 to 1.18) adjusted for age and sex, and 0.98 (0.91 to 1.06) fully adjusted, which was not statistically significant. For Alzheimer's disease (248 exposed cases) it was not statistically significant in any model: 0.93 (0.82 to 1.06) crude and 0.93 (0.82 to 1.05) fully adjusted. For vascular dementia (140 exposed cases) the risk was higher in the crude model and after adjusting for age and sex, 1.61 (1.36 to 1.90) in both, but the association was not statistically significant after full adjustment, 1.12 (0.95 to 1.33). A sensitivity analysis limited to diagnoses from relevant hospital departments showed no different result. The authors conclude that the occlusion was not an independent marker of dementia, and they ascribe the higher risk of vascular dementia to shared risk factors.",
+    "effect": {
+      "measure": "hazard ratio for all-cause dementia, retinal artery occlusion against no occlusion, fully adjusted (above 1 means more dementia after an occlusion)",
+      "value": 0.98,
+      "interval_low": 0.91,
+      "interval_high": 1.06,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "vascular dementia",
+    "retinal artery occlusion",
+    "risk marker",
+    "register study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Retinal artery occlusion"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37644557/"
+  },
+  "id": "DF000000059753",
+  "url": "https://deepfind.com/r/DF000000059753",
+  "content_hash": "sha256:648e93a03fd458af8d13450e34be781aa7c6e1047c9ac4d21408e8a2289e43b1",
+  "field": "Medicine"
+}

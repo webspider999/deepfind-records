@@ -1,0 +1,111 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The analysis covers common variants (frequency 1% or more) in people of European ancestry and tests the genes as a set, so it does not rule out an effect of a single gene. The authors say that the result depends on the dataset: they cite another study that linked C1S to the disease, although C1S was not significant in the IGAP data used here, and note that larger datasets or long-read sequencing may reveal further complement genes. The signals of CR1 and the neighbouring gene CR1L could not be separated. It is about inherited variation and does not test complement proteins in the brain or complement drugs."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8003605",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8003605/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "The Impact of Complement Genes on the Risk of Late-Onset Alzheimer's Disease.",
+      "authors": "Carpanini SM, Harwood JC, Baker E, Torvell M, The Gerad Consortium, Sims R et al.",
+      "journal": "Genes",
+      "year": "2021",
+      "doi": "10.3390/genes12030443",
+      "pmid": "33804666",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, N.I.H., Intramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.1; Tables 2 to 4",
+    "evidence_quote": "The gene set in which both CLU and CR1 were excluded from the complement gene-set was not significantly associated with LOAD (p = 0.170)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-03"
+  },
+  "summary": "Genetic study of the IGAP and GERAD datasets: 54 complement system genes, tested as a set without the known risk genes CLU and CR1, were not significantly associated with late-onset Alzheimer's disease (21,982 patients and 41,944 controls in the main analysis, published paper).",
+  "claim": "Common variants in complement system genes other than CLU and CR1, taken together as a gene-set, are associated with the risk of late-onset Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary data from stage 1 of the International Genomics of Alzheimer's Project (IGAP): 21,982 people with Alzheimer's disease and 41,944 cognitively normal controls of European ancestry. Risk scores were computed in GERAD genotype data (3332 cases, 9832 controls).",
+    "sample_size": 63926,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "The authors compiled a list of 56 complement genes, regulators and receptors by hand. Gene-set analysis with MAGMA was run on IGAP summary data for common variants, with and without CLU and CR1, with p-values corrected for multiple testing. A complement risk score (POLARIS) was tested by logistic regression in GERAD data, using effect sizes from IGAP without the GERAD subjects. Likelihood ratio tests asked whether the remaining genes added to CLU and CR1.",
+    "design": "genetic association study"
+  },
+  "outcome": {
+    "description": "The published paper reports that the set of 54 genes left after removing CLU and CR1 was not significantly associated with late-onset Alzheimer's disease: odds ratio 1.172 (95% confidence interval 0.891 to 1.542, corrected p = 0.170). The risk score without the two genes gave 1.058 (0.997 to 1.122, p = 0.059), and the likelihood ratio test found no significant added contribution of the remaining genes (p = 0.1457). With CLU and CR1 included, the set of 56 genes was significantly associated in the gene-set analysis (1.402, 1.068 to 1.841, corrected p = 0.011) and as a risk score (1.090, 1.028 to 1.156, p = 0.003). The authors call the finding unexpected and conclude that the complement signal is driven predominantly by CLU and CR1.",
+    "p_value": 0.17,
+    "effect": {
+      "measure": "odds ratio for the complement gene-set without CLU and CR1 in the MAGMA analysis (above 1 means association with higher risk)",
+      "value": 1.172,
+      "interval_low": 0.891,
+      "interval_high": 1.542,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "complement system",
+    "genetic association",
+    "gene-set analysis",
+    "neuroinflammation",
+    "polygenic risk score"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "Complement system genes other than CLU and CR1"
+    },
+    {
+      "type": "gene",
+      "name": "C1S"
+    },
+    {
+      "type": "dataset",
+      "name": "International Genomics of Alzheimer's Project (IGAP)"
+    },
+    {
+      "type": "dataset",
+      "name": "Genetic and Environmental Risk in Alzheimer's Disease (GERAD)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33804666/"
+  },
+  "id": "DF000000100784",
+  "url": "https://deepfind.com/r/DF000000100784",
+  "content_hash": "sha256:240b984396a95eb0102d5ceecc848a071fc6b0838e6b63b8bc54a3d9f348891f",
+  "field": "Medicine"
+}

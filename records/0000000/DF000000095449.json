@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The cohorts show associations, not cause. The skiers were young at the start, so few developed dementia, and no data were available on the activity of non-skiers or on smoking, diet and weight. The authors say that active people among the non-skiers may have weakened a true association. In Malmo, activity was self-reported and participants were healthier than those left out. Diagnoses came from hospital records and mix-ups between dementia types are possible. Exercise as a treatment for people who already have dementia was not tested. The mouse result covers females of one line and does not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6802179",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6802179/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Midlife physical activity is associated with lower incidence of vascular dementia but not Alzheimer's disease.",
+      "authors": "Hansson O, Svensson M, Gustavsson AM, Andersson E, Yang Y, Nägga K et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2019",
+      "doi": "10.1186/s13195-019-0538-4",
+      "pmid": "31630687",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; numbers in full text, section Results, Tables 2 and 4",
+    "evidence_quote": "Using three different study designs, we found no significant association between physical activity and subsequent development of AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019-10"
+  },
+  "summary": "In two Swedish cohorts, long-distance skiing or more physical activity in adulthood was not significantly associated with less Alzheimer's disease, though the skiers' result fell just short (p = 0.052), while vascular dementia was less common (395,369 and 20,639 people, published paper).",
+  "claim": "Higher physical activity in midlife, measured by taking part in a long-distance ski race or by questionnaire, is associated with a lower later incidence of diagnosed Alzheimer's disease.",
+  "tested_on": {
+    "description": "Two cohorts in Sweden without dementia at the start. One had 197,685 skiers of the Vasaloppet race and 197,684 matched people from the general population (median age 36.0, 38% women). The other had 20,639 participants of the Malmo Diet and Cancer Study (median age 57.5, 60% women).",
+    "sample_size": 416008,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Two prospective cohort studies. Skiers were compared with non-skiers over a median of 10 years. In Malmo, activity was reported twice, 5 years apart, and people were followed for a median of 15 years. Diagnoses came from the Swedish patient register, and in Malmo they were checked in medical records. Hazard ratios were adjusted for age, sex and education, and in Malmo also for vascular and lifestyle factors. In a side experiment, 30 female 5xFAD mice, which carry mutations for familial Alzheimer's disease, had a running wheel (16) or none (14) for 24 weeks.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 181 cases of Alzheimer's disease in the ski cohort. The adjusted hazard ratio for skiers against non-skiers was 0.74 (95% CI 0.55 to 1.00, p = 0.052, 177 cases in this model), just short of significance. Leaving out cases in the first 5 years, it was 0.78 (0.57 to 1.07). Faster skiers did not differ significantly from slower ones (1.17, 0.73 to 1.88). In Malmo there were 834 cases, and the fully adjusted hazard ratio for high against low activity was 1.03 (0.87 to 1.22, p = 0.75). Counting death as a competing event gave a borderline higher risk of Alzheimer's disease with more activity (1.05 per standard deviation, 1.00 to 1.10). Results were similar in people with and without APOE e4. For vascular dementia, activity was associated with a lower incidence in both cohorts: 0.49 (0.33 to 0.73) in skiers and 0.65 (0.49 to 0.87) in Malmo. All-cause dementia was lower in skiers (0.63, 0.52 to 0.75) but not significantly so in Malmo. In the mice, running did not significantly change amyloid-beta, synaptic proteins, object memory or working memory, and runners did worse on a spatial memory test (p = 0.03). The authors conclude that they found no significant association between physical activity and later Alzheimer's disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "vascular dementia",
+    "physical activity",
+    "exercise",
+    "cohort study",
+    "5xFAD mice"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "midlife physical activity"
+    },
+    {
+      "type": "dataset",
+      "name": "Malmo Diet and Cancer Study"
+    },
+    {
+      "type": "dataset",
+      "name": "Vasaloppet cohort"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31630687/"
+  },
+  "id": "DF000000095449",
+  "url": "https://deepfind.com/r/DF000000095449",
+  "content_hash": "sha256:5d2063ff43a72ed775b6647a1cbb5df76c53ae18011083a2946979dce728654f",
+  "field": "Medicine"
+}

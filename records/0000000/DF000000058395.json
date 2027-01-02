@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The instruments mainly reflect S100B a few days after birth. The authors cannot rule out an effect in other periods of life, and they say the older adult dataset may be too small. More than half of the shared variants pointed in opposite directions in the two age groups. S100B at birth was measured in dried blood spots, so levels cannot be compared with serum. The result is about blood levels and not about S100B in the brain or spinal fluid, nor about S100B as a marker for diagnosis. It covers people of European ancestry."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10209162",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10209162/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Circulating S100B levels at birth and risk of six major neuropsychiatric or neurological disorders: a two-sample Mendelian Randomization Study.",
+      "authors": "Pan M, Roe JM, Nudel R, Schork AJ, Iakunchykova O, Fjell AM et al.",
+      "journal": "Translational psychiatry",
+      "year": "2023",
+      "doi": "10.1038/s41398-023-02478-3",
+      "pmid": "37225692",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Table 1",
+    "evidence_quote": "We detected no significant causal effects of S100B on the risk to SCZ, BIP, ASD, AD and PD (p > 0.05, Table 1)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-05"
+  },
+  "summary": "Mendelian randomisation study: genetically predicted blood levels of S100B at birth, a marker of star-shaped support cells in the brain, were not significantly associated with Alzheimer's disease risk (21,982 patients and 41,944 controls, published paper).",
+  "claim": "Genetically predicted higher blood levels of S100B, measured 5 to 7 days after birth, causally affect the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Published genome-wide summary data. Alzheimer's disease: 21,982 cases and 41,944 cognitively normal controls of European ancestry from stage 1 of the International Genomics of Alzheimer's Project (IGAP). S100B levels: 8,138 Danish newborns (iPSYCH) and, as a second source, 769 older adults with a mean age of 72.5 years (Lothian Birth Cohort 1936).",
+    "sample_size": 63926,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. 44 genetic variants associated with S100B levels in newborn blood spots at p < 10^-6 served as instruments, after two variants that seemed to act on the disease by other routes were removed. The main analysis was the inverse variance weighted method, corrected for testing six disorders. MR-Egger, weighted median and MR-RAPS methods and a stricter choice of variants were further checks. The reverse direction was tested too.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant causal effect of S100B levels at birth on Alzheimer's disease: odds ratio 0.988 per standard deviation higher level (95% CI 0.961 to 1.015, p = 0.372, corrected p = 1.0). Above 1 would mean higher risk. A stricter choice of variants also gave no significant relation. With S100B measured in older adults no causal relation with Alzheimer's disease was found either, but fewer than five variants could be used. In the reverse direction, Alzheimer's disease did not affect S100B levels significantly. Of the other five disorders, higher S100B at birth was associated with a slightly higher risk of major depression (odds ratio 1.014, 1.007 to 1.022), and S100B in older adults with bipolar disorder (1.075, 1.026 to 1.127). Schizophrenia, autism and Parkinson's disease were not significant. The authors write that earlier reported associations may have been influenced by unmeasured confounding, or that a true effect may be very small.",
+    "p_value": 0.372,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease per standard deviation higher genetically predicted blood S100B level at birth (above 1 means higher risk)",
+      "value": 0.988,
+      "interval_low": 0.961,
+      "interval_high": 1.015,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "S100B",
+    "astrocytes"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "S100B"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37225692/"
+  },
+  "id": "DF000000058395",
+  "url": "https://deepfind.com/r/DF000000058395",
+  "content_hash": "sha256:46aa7846db1915d4af2dc8495ecb4c9259e5ff6a7987cfa9133d9ad2c753324c",
+  "field": "Medicine"
+}

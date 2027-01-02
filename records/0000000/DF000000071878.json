@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The trial was sized for a difference of about 2.5 to 3 points, so a smaller benefit is not ruled out. Only 66 people completed the trial with good adherence. Whether patients and caregivers guessed their group was not checked, and correct placement of the electrodes was not systematically recorded. Amyloid and APOE type were not measured. The result does not cover other electrode positions or doses, stimulation combined with training, or other stages of the disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12967943",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12967943/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Six-month randomized, double-blind trial of transcranial direct current stimulation in mild Alzheimer's dementia: domain-specific cognitive and neuropsychiatric signals.",
+      "authors": "Yang Y, Huh Y, Lee K, Kwak YT",
+      "journal": "Frontiers in neurology",
+      "year": "2026",
+      "doi": "10.3389/fneur.2026.1749559",
+      "pmid": "41809190",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusion; section Results, Global cognition, and Table 2",
+    "evidence_quote": "In this 26-week randomized, double-blind, sham-controlled trial in mild Alzheimer's dementia, prefrontal tDCS did not improve global cognition compared with sham."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "Randomised sham-controlled trial in mild Alzheimer's dementia, added to stable Alzheimer's drugs: 26 weeks of home-based electrical stimulation over the front of the brain (tDCS) did not significantly change global cognition on the K-MMSE (106 people, published paper).",
+  "claim": "In people with mild Alzheimer's dementia on stable Alzheimer's drugs, 26 weeks of home-based prefrontal transcranial direct current stimulation (2 mA, 30 minutes, five sessions a week) slows decline on the Korean Mini-Mental State Examination compared with sham stimulation.",
+  "tested_on": {
+    "description": "People aged 55 to 90 with mild Alzheimer's dementia by clinical criteria, K-MMSE 18 to 26, treated with acetylcholinesterase inhibitors, NMDA receptor antagonists or both for at least 3 months, at seven university-affiliated hospitals in Korea. 120 were randomised. 106 had scores at week 26 and were analysed (mean age about 73.6 years, 69.8% and 67.9% women).",
+    "sample_size": 106,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Randomised, double-blind, sham-controlled trial with parallel groups. Patients or caregivers gave the stimulation at home for 26 weeks (anode over the left and cathode over the right dorsolateral prefrontal cortex). Sham stimulation stopped after about 30 seconds. The primary outcome was the change on the Korean Mini-Mental State Examination (K-MMSE, higher is better). Other tests of thinking, symptoms, function and quality of life were secondary, without correction for multiple testing. The main analysis used people with complete data.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports that K-MMSE fell by 0.53 points with active and 0.15 points with sham stimulation, not a statistically significant difference (53 people each, p = 0.402). Analyses that dealt with missing data agreed. The MoCA-K, daily function, memory and attention also showed no significant difference. Picture naming favoured active stimulation (+0.51 against -2.32 points, p = 0.022, unadjusted). Caregiver-reported family quality of life favoured sham (-2.19 with active against +1.94, p = 0.043, unadjusted). Neuropsychiatric symptoms gave conflicting results in the two analysis sets. Dropout was 9 of 59 with active and 9 of 61 with sham, including one death in the active group listed as unrelated. Side effects occurred in 33 of 53 in each group. Reactions at the electrode site were frequent, but the text gives 31 of 53 with active and 24 with sham, while the table has them the other way round. The same holds for three serious events, all judged unrelated. The authors conclude that the stimulation did not improve global cognition compared with sham.",
+    "p_value": 0.402
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "transcranial direct current stimulation",
+    "tDCS",
+    "brain stimulation",
+    "home-based treatment",
+    "cognition",
+    "caregiver quality of life"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "transcranial direct current stimulation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41809190/"
+  },
+  "id": "DF000000071878",
+  "url": "https://deepfind.com/r/DF000000071878",
+  "content_hash": "sha256:cb76def93795adade1ce4dd4148aea20f130c780167e5ddc893bd7892f7d6fd1",
+  "field": "Medicine"
+}

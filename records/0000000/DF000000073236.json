@@ -1,0 +1,103 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "It covers total omega-3 in blood measured once, not single types such as DHA, diet or supplements. As an observational study it cannot show cause. The authors note that dementia was found only through hospital and death records, that people of European ancestry predominate, and that requiring genetic data may have introduced selection bias. The main outcome was dementia of any type, and the analysis of Alzheimer's disease alone had limited statistical power."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13216053",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216053/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Higher plasma omega-6 fatty acids are associated with lower dementia risk: evidence from NMR metabolomics and Alzheimer's disease polygenic risk in the UK Biobank.",
+      "authors": "Luo L, Gong S, Liu D, Zhou K",
+      "journal": "Frontiers in public health",
+      "year": "2026",
+      "doi": "10.3389/fpubh.2026.1816467",
+      "pmid": "42221673",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, Summary of findings; numbers from section Results and Table 2",
+    "evidence_quote": "In contrast, plasma omega-3 levels and the omega-6/omega-3 ratio were not significantly associated with dementia risk after multivariable adjustment."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "In 81,827 UK Biobank participants, higher blood omega-3 was not significantly associated with dementia risk in the main analysis (P = 0.81), though it was linked to lower risk in a larger sample that did not need genetic data; higher omega-6 was linked to lower risk (published paper).",
+  "claim": "Higher plasma omega-3 fatty acid levels are associated with a lower risk of dementia in UK adults aged 40 to 69 at recruitment, after adjustment for social, lifestyle and health factors.",
+  "tested_on": {
+    "description": "81,827 people from the UK Biobank (54.8% women, average age 55.81 years) without dementia at the start, who had both a plasma fatty acid measurement and a genetic risk score for Alzheimer's disease.",
+    "sample_size": 81827,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study using UK Biobank data. Omega-3 and omega-6 were measured once in non-fasting plasma by nuclear magnetic resonance. New cases of dementia of any type came from hospital and death records over a median of 12.1 years. Cox models were adjusted for age, sex, ethnicity, education, deprivation, income, body mass index, smoking, alcohol, physical activity, high blood pressure, diabetes and stroke. Alzheimer's disease alone was a sensitivity analysis. No correction for multiple comparisons was made.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 1,335 new dementia cases. In the fully adjusted model omega-3 was not significantly associated with dementia: hazard ratio 0.97 per 1 mmol/L (95% interval 0.77 to 1.23, P = 0.81), where values below 1 mean lower risk. The highest third did not differ significantly from the lowest (1.00, 0.87 to 1.15). For Alzheimer's disease alone the ratio was 1.07 (0.76 to 1.51, P = 0.69). Some results pointed the other way. In the full cohort with fatty acid data, not limited to people with a genetic score, higher omega-3 was associated with lower risk (0.80, 0.70 to 0.91, P = 0.001). The authors write that omega-3 was no longer significant after excluding people who developed dementia within three years, but the text does not make clear in which of the two samples this was done. In people with low genetic risk, the highest third had a lower risk than the lowest (0.60, 0.40 to 0.91, P = 0.016), which the authors call exploratory. Higher omega-6 was associated with lower dementia risk (0.85 per 1 mmol/L, 0.79 to 0.93, P < 0.001). For Alzheimer's disease alone the omega-6 result was not significant (P = 0.14). The authors conclude that omega-3 levels were not significantly associated with dementia risk, whereas omega-6 levels were.",
+    "p_value": 0.81,
+    "effect": {
+      "measure": "hazard ratio for dementia of any type per 1 mmol/L higher plasma omega-3, fully adjusted (below 1 means lower risk)",
+      "value": 0.97,
+      "interval_low": 0.77,
+      "interval_high": 1.23,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "omega-3 fatty acids",
+    "UK Biobank",
+    "risk factor",
+    "cohort study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Omega-3 fatty acids (plasma level)"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42221673/"
+  },
+  "id": "DF000000073236",
+  "url": "https://deepfind.com/r/DF000000073236",
+  "content_hash": "sha256:4faf54fe1c84aa973aa266bbfab8d494d9c2c22ec06914912074627c8aa7867e",
+  "field": "Medicine"
+}

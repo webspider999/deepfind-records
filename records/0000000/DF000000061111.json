@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that the analyses did not reach enough statistical power to detect a causal effect and that larger samples are needed. The variants explained only about 0.32% to 0.35% of the differences in heart rate. Parents' disease was self-reported and stands in for a diagnosis. The result concerns lifelong genetic differences, not drugs or exercise that lower heart rate, and most of the heart rate data came from White British people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "original_labels": {
+      "licence_checked_in": "the paper's own licence statement in PubMed Central, and Europe PMC",
+      "title": "Resting heart rate and risk of dementia: a Mendelian randomization study in the international genomics of Alzheimer's Project and UK Biobank.",
+      "authors": "Chen X, Zheng Y, Wang J, Yue B, Zhang X, Nakai K et al.",
+      "journal": "PeerJ",
+      "year": "2024",
+      "doi": "10.7717/peerj.17073",
+      "pmid": "38500529",
+      "article_types": [
+        "Journal Article"
+      ]
+    },
+    "record_id": "PMC10946385",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10946385/",
+    "licence": "CC BY 4.0"
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Table 1; power in Table 2",
+    "evidence_quote": "Results using IGAP dataset showed no significant causal effect of higher genetically predicted RHR on the risk of AD (β_GSMR_ = 0.12, P = 0.30) (Fig. 1A)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "In a genetic study with low statistical power, genetically predicted higher resting heart rate had no statistically significant effect on the risk of Alzheimer's disease, in people with a diagnosis or by parents' history of the disease (published paper).",
+  "claim": "Genetically predicted higher resting heart rate raises the risk of Alzheimer's disease.",
+  "tested_on": {
+    "description": "Summary genetic data for Alzheimer's disease from the International Genomics of Alzheimer's Project (54,162 people, a proportion of 0.31 with diagnosed disease) and for parents' history of the disease from UK Biobank (314,278 people). Gene variants for heart rate came from a study of 265,046 people, 89.1% of them British White.",
+    "sample_size": 54162,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, which uses inherited gene variants as stand-ins for heart rate. Between 35 and 38 variants were used in each analysis (GSMR method). Other methods (IVW, MR-Egger) checked the result. Outcomes were diagnosed Alzheimer's disease, disease in the mother, disease in the father, and all of these combined. Further analyses left out people who took drugs that change heart rate.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant effect of genetically predicted higher heart rate on diagnosed Alzheimer's disease (beta 0.12, standard error 0.12, P = 0.30). A beta above 0 means higher risk. For disease in the mother beta was -0.18 (P = 0.13), for disease in the father -0.14 (P = 0.39), and for all datasets combined -0.03 (P = 0.72). The other methods agreed, and so did the analyses that left out people on heart rate drugs. The calculated power to detect the effects seen was 6.3% to 40.1%, and 10.2% for diagnosed disease. The authors conclude that they found no evidence for a causal effect. They suggest that earlier links between heart rate and dementia may come from heart and blood vessel disease.",
+    "p_value": 0.3,
+    "effect": {
+      "measure": "GSMR beta for diagnosed Alzheimer's disease with genetically predicted higher resting heart rate (above 0 means higher risk)",
+      "value": 0.12
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "resting heart rate",
+    "Mendelian randomisation",
+    "genetics"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "resting heart rate"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38500529/"
+  },
+  "id": "DF000000061111",
+  "url": "https://deepfind.com/r/DF000000061111",
+  "content_hash": "sha256:d2256725a590a215df1b16cbcd037f6e7bd413aa9dcafc22cd5b4414dc10205f",
+  "field": "Medicine"
+}

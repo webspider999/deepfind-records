@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Most participants had Creutzfeldt-Jakob disease and only 71 had Alzheimer's disease, so the result says less about Alzheimer's disease alone. There was no group without dementia. The authors name low power to detect differences between specific genotypes, a single measurement per person, and the albumin ratio as a marker that might not reflect all qualities of the barrier. Barrier changes seen only by imaging, or before dementia, are not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3874026",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3874026/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Investigating the association of ApoE genotypes with blood-brain barrier dysfunction measured by cerebrospinal fluid-serum albumin ratio in a cohort of patients with different types of dementia.",
+      "authors": "Karch A, Manthey H, Ponto C, Hermann P, Heinemann U, Schmidt C et al.",
+      "journal": "PloS one",
+      "year": "2013",
+      "doi": "10.1371/journal.pone.0084405",
+      "pmid": "24386372",
+      "article_types": [
+        "Clinical Trial",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results",
+    "evidence_quote": "We observed no systematic differences in Q_Alb_ between ApoE genotypes within the present study."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "Cross-sectional study: APOE genotype was not significantly associated with blood-brain barrier function (spinal fluid to serum albumin ratio) in 520 people, 350 with Creutzfeldt-Jakob disease, 99 with cerebral small vessel disease and 71 with Alzheimer's disease (published paper).",
+  "claim": "In people with dementia due to Creutzfeldt-Jakob disease, Alzheimer's disease or cerebral small vessel disease, APOE genotype is associated with blood-brain barrier function as measured by the cerebrospinal fluid to serum albumin ratio.",
+  "tested_on": {
+    "description": "520 people with dementia seen at a dementia centre in Göttingen between 2001 and 2012: 350 with Creutzfeldt-Jakob disease, 71 with Alzheimer's disease and 99 with cerebral small vessel disease, diagnosed by established criteria. Mean age 66.34 years, 54.6% women.",
+    "sample_size": 520,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study. APOE genotype was determined by real-time polymerase chain reaction. The albumin ratio (albumin in cerebrospinal fluid divided by albumin in serum, higher means a leakier barrier) came from the diagnostic lumbar puncture at first contact. The log-transformed ratio was compared between the six genotypes by analysis of covariance adjusted for age and sex, with planned subgroup analyses by type of dementia. Exploratory analyses used dominant and additive models for each allele, without adjustment for multiple comparisons.",
+    "design": "cross-sectional genetic association study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant overall difference in the albumin ratio between APOE genotypes (p = 0.104 adjusted for age and sex). By type of dementia the p-values were 0.335 for Alzheimer's disease, 0.638 for cerebral small vessel disease and 0.052 for Creutzfeldt-Jakob disease. In the whole group, carriers of at least one E4 allele had a mean ratio of 6.18 against 6.21 in people without E4 (p = 0.920). In the Alzheimer's group these means were 6.60 and 5.76 (p = 0.254). In one exploratory analysis, people with Creutzfeldt-Jakob disease who had no E3 allele had a higher ratio than those with E3 (7.18 against 5.97, p = 0.035). This was not seen in the Alzheimer's or small vessel disease groups. The authors conclude that APOE genotypes do not play a systematic role in blood-brain barrier dysfunction in people with dementia, and that E3 may be protective in Creutzfeldt-Jakob disease.",
+    "p_value": 0.104
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "Creutzfeldt-Jakob disease",
+    "APOE",
+    "blood-brain barrier",
+    "albumin ratio"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/24386372/"
+  },
+  "id": "DF000000081869",
+  "url": "https://deepfind.com/r/DF000000081869",
+  "content_hash": "sha256:88bfcb49a812ce6012fcdb1088af53b53b170fce91c2da71d4d1f529bb15ff3f",
+  "field": "Medicine"
+}

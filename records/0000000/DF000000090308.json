@@ -1,0 +1,103 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A substudy of 51 people, 16 weeks long, in mild disease. The authors calculated that the groups were large enough to detect a 10% change in three markers, but not in VILIP-1, for which 37 people in each group were needed. They name the short duration and the small number as limits, and say it is unknown whether these markers can be expected to change at this stage. The result concerns laboratory markers, not memory, behaviour or daily function (the authors say the main trial found some effect on processing speed and neuropsychiatric symptoms), and does not cover longer or other exercise."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5651430",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5651430/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Effect of physical exercise on markers of neuronal dysfunction in cerebrospinal fluid in patients with Alzheimer's disease.",
+      "authors": "Jensen CS, Portelius E, Høgh P, Wermuth L, Blennow K, Zetterberg H et al.",
+      "journal": "Alzheimer's & dementia (New York, N. Y.)",
+      "year": "2017",
+      "doi": "10.1016/j.trci.2017.03.007",
+      "pmid": "29067334",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section 3 Results, figures 1 and 2",
+    "evidence_quote": "No significant differences in CSF concentrations of VILIP-1, YKL-40, NFL, and Ng were observed when comparing mean change from baseline between the exercise and control groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017-06"
+  },
+  "summary": "Spinal fluid substudy of a randomised trial in mild Alzheimer's disease: 16 weeks of supervised aerobic exercise, compared with usual treatment, did not significantly change four markers of nerve cell damage, synapse damage and inflammation (51 people, published paper).",
+  "claim": "Moderate- to high-intensity aerobic exercise for 60 minutes three times a week over 16 weeks lowers spinal fluid levels of neurofilament light, neurogranin, VILIP-1 and YKL-40 more than usual treatment in people with mild Alzheimer's disease.",
+  "tested_on": {
+    "description": "51 people with clinically diagnosed mild Alzheimer's disease (Mini-Mental State Examination above 19) living at home, 32 men and 19 women, with a mean age of 68.9 years in the control group and 68.2 in the exercise group. They came from three of the eight centres of the ADEX trial, which randomised two hundred people. Nearly all took Alzheimer's medication.",
+    "sample_size": 51,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Substudy of a randomised controlled trial. The exercise group (25 people) trained in small groups on a treadmill, stationary bike and cross-trainer. The control group (26 people) had treatment as usual. Spinal fluid was taken before and after the 16 weeks. Laboratory staff were blinded. Four proteins were measured: neurofilament light (nerve fibre damage), neurogranin (synapse damage), VILIP-1 (nerve cell damage) and YKL-40 (inflammation). Mean changes from baseline were compared with t-tests.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the exercise and control groups in the mean change from baseline of any of the four markers. The levels also did not change significantly within either group. The result was the same when only the 16 people who attended more than 80% of sessions at more than 70% of maximal heart rate were compared with controls. In three of the four markers the exercise group showed a trend towards higher, not lower, levels, with large variation. The text gives no p-values or group changes. The authors conclude that the results do not support an effect of exercise on these markers, although one sentence in a closing summary box says the opposite."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "physical exercise",
+    "cerebrospinal fluid biomarkers",
+    "neurofilament light",
+    "neurogranin"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Aerobic exercise"
+    },
+    {
+      "type": "protein",
+      "name": "Neurofilament light"
+    },
+    {
+      "type": "protein",
+      "name": "Neurogranin"
+    },
+    {
+      "type": "protein",
+      "name": "VILIP-1"
+    },
+    {
+      "type": "protein",
+      "name": "YKL-40"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29067334/"
+  },
+  "id": "DF000000090308",
+  "url": "https://deepfind.com/r/DF000000090308",
+  "content_hash": "sha256:ab5630c9e4ef9691f39dccb52093f1375e9dc182cccf6c69fce281601e53fe0a",
+  "field": "Medicine"
+}

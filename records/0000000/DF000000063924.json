@@ -1,0 +1,86 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Several intervals are wide, above all for vigorous activity and for dementia, so effects in either direction are not ruled out there. The genetic part covers European participants and the survey covers the United States. Activity was measured by a wrist device in one part and by questionnaire in the other. The survey was taken at one point in time and may be affected by unmeasured factors. The authors note that two earlier studies of this kind did find links, one between walking and lower risk of Alzheimer's disease. This is not a trial of an exercise programme."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11252077",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11252077/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Exploring the association of physical activity on cognitive function in older adults from observational and genetic insights: a combined NHANES and Mendelian randomization study.",
+      "authors": "Liu HY, Zhang YJ, Zhang WY",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2024",
+      "doi": "10.3389/fnagi.2024.1418455",
+      "pmid": "39021706",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.2 Results of MR analysis, Table 4",
+    "evidence_quote": "The MR results indicated no causal link of PA (AVPA, MVPA, and VPA) on CF, Alzheimer’s disease, and dementia."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "Mendelian randomisation study: genetically predicted physical activity was not significantly associated with the risk of Alzheimer's disease or dementia or with cognitive function in people of European ancestry, though a US survey in it linked activity to better cognition (published paper).",
+  "claim": "Genetically predicted higher physical activity (average, moderate to vigorous, or vigorous, measured by a wrist device) causally improves cognitive function and lowers the risk of Alzheimer's disease and dementia in people of European ancestry.",
+  "tested_on": {
+    "description": "Published genome-wide association results from European participants: wrist-device activity from approximately 100,000 UK Biobank participants, Alzheimer's disease (488,285 people), cognitive function (9,997 people), and dementia from the Finnish FinnGen data (7,284 cases and 209,487 controls). A separate survey analysis covered 2,927 older adults in the United States (NHANES 2011-2014, mean age 69.20 years)."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. Between 5 and 18 genetic variants stood in for each of three activity measures: average activity, moderate to vigorous activity, and vigorous activity. The main estimate was inverse variance weighted, with weighted median and mode-based estimates, a test for variants acting through other routes, and leaving out one variant at a time as checks. The survey part related self-reported activity to four cognitive tests, adjusted for age, education, health and other factors.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant causal estimate for any of the three activity measures on any outcome. An odds ratio below 1 means lower risk of disease. For Alzheimer's disease it was 1.00 for average activity (95% CI 1.00 to 1.00, p = 0.33), 1.00 for moderate to vigorous activity (0.99 to 1.01, p = 0.39) and 0.99 for vigorous activity (0.99 to 1.00, p = 0.12). For dementia it was 0.97 (0.91 to 1.04, p = 0.44), 0.99 (0.38 to 2.47, p = 0.98) and 1.80 (0.34 to 9.43, p = 0.49). For cognitive function it was 1.01 (p = 0.62), 0.88 (p = 0.59) and 0.42 (p = 0.14). In the US survey, people with high activity did score better on combined cognition than those with low activity (adjusted beta 0.15, 95% CI 0.10 to 0.19, p < 0.0001), in both men and women. With activity as a continuous measure the link was significant in women only. The authors conclude that the survey association was not confirmed as causal, and that causal effects remain to be definitively established."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "physical activity",
+    "dementia",
+    "cognitive function"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Physical activity"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39021706/"
+  },
+  "id": "DF000000063924",
+  "url": "https://deepfind.com/r/DF000000063924",
+  "content_hash": "sha256:daa12aca2214720605de64ddad197781992228e336175d5fb6066632b9a8a9c4",
+  "field": "Medicine"
+}

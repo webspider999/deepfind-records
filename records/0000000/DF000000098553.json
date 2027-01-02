@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call this a pilot study and say that its small size reduces the power to detect true differences. Only eight carriers and five non-carriers had repeat neurogranin measurements, and about half of the carriers with repeat samples developed mild cognitive impairment during follow-up. Most participants were men. The result covers three rare inherited mutations and a stage about 10 years before expected symptoms. It does not cover other mutations, the common late-onset form of Alzheimer's disease, or people who already have dementia. The authors cite studies that found raised neurogranin in dementia and in some symptom-free older people, and a larger family study that, like this one, found no change before symptoms."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7505010",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7505010/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Cerebrospinal Fluid YKL-40 and Neurogranin in Familial Alzheimer's Disease: A Pilot Study.",
+      "authors": "Thordardottir S, Almkvist O, Johansson C, Zetterberg H, Blennow K, Graff C",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "year": "2020",
+      "doi": "10.3233/JAD-191261",
+      "pmid": "32568193",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, conclusion; Abstract, results; section Results, baseline levels, Table 1 and longitudinal data",
+    "evidence_quote": "There was no such signal for neurogranin, which did not separate the MC from the NC and was stable over time in both groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "Pilot study in which spinal fluid neurogranin, a synapse marker, did not differ significantly between 11 symptom-free carriers of familial Alzheimer's mutations and 14 non-carrier relatives, or change significantly as onset neared (25 people, published paper).",
+  "claim": "The level of neurogranin in cerebrospinal fluid is altered in symptom-free carriers of familial Alzheimer's disease mutations compared with non-carriers from the same families, and changes as the expected age at symptom onset approaches.",
+  "tested_on": {
+    "description": "Members of three Swedish families, each with a different mutation that causes familial Alzheimer's disease (APPswe, APParc or PSEN1 H163Y). All were free of cognitive symptoms at baseline. Neurogranin was available for 11 mutation carriers (mean age 45 years, on average 10 years before expected onset) and 14 non-carriers (mean age 45 years).",
+    "sample_size": 25,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison within a long-running family study at Karolinska Institutet, with repeat sampling in some people. Neurogranin was measured by an in-house immunoassay in spinal fluid taken between 1993 and 2015. Carriers and non-carriers were compared at baseline. Neurogranin was correlated with expected years to symptom onset, meaning the person's age minus the mean onset age in the family. Yearly change was compared in eight carriers and five non-carriers with repeat samples. YKL-40, a marker of glial activation, and the usual Alzheimer's markers were measured too.",
+    "design": "case-control study with longitudinal follow-up of a subgroup"
+  },
+  "outcome": {
+    "description": "The published paper reports a mean neurogranin level of 252 pg/mL (standard deviation 90) in carriers and 215 pg/mL (standard deviation 84) in non-carriers, a difference that was not statistically significant. No p-value is given. Neurogranin did not correlate significantly with expected years to onset or with age in either group, and the analysis of yearly change was not significant. The usual markers did separate the groups: amyloid-beta 42 was lower in carriers (p < 0.0001) and total tau was higher (p = 0.01). Neurogranin correlated with total tau and phosphorylated tau in both groups. The second marker, YKL-40, did not differ significantly at baseline either (98 against 91 ng/mL). It was higher in people closer to expected onset, in both groups, and its yearly change differed between carriers and non-carriers (p = 0.005). The authors conclude that neither marker is a very early presymptomatic marker of Alzheimer's disease, and that YKL-40, but not neurogranin, rises towards symptom onset."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "familial Alzheimer's disease",
+    "neurogranin",
+    "YKL-40",
+    "cerebrospinal fluid",
+    "biomarker",
+    "presymptomatic"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "neurogranin"
+    },
+    {
+      "type": "protein",
+      "name": "YKL-40"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32568193/"
+  },
+  "id": "DF000000098553",
+  "url": "https://deepfind.com/r/DF000000098553",
+  "content_hash": "sha256:281dc704b4bd023a3b9c9bc6e3d2992744a4344c2fa977d68e575b29d7a4e355",
+  "field": "Medicine"
+}

@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers mostly European ancestry. It tests inherited liability to the syndrome, not hormone levels, insulin resistance, obesity or treatment. The authors did not separate the types of the syndrome or take account of obesity, other illnesses or reproductive history. The method cannot speak to acquired or environmental links between the two conditions. Small effects are not ruled out."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12523684",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12523684/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Uncovering the Hidden Connections Between PCOS and Alzheimer's Disease: A Two-Sample Mendelian Randomization Perspective.",
+      "authors": "Motafeghi FS, Akbarzadeh M, Talebi S, Habibi D, Tehrani Fateh S, Alavi Majd H et al.",
+      "journal": "International journal of endocrinology and metabolism",
+      "year": "2025",
+      "doi": "10.5812/ijem-159124",
+      "pmid": "41103292",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 5.1 Conclusions; numbers in section 4 Results",
+    "evidence_quote": "This MR study found no evidence of a causal relationship between genetically predicted PCOS and the risk of AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-04"
+  },
+  "summary": "Mendelian randomisation study in people of European ancestry: genetically predicted polycystic ovary syndrome, a hormonal disorder in women, had no statistically significant association with the risk of Alzheimer's disease (published paper).",
+  "claim": "Genetically predicted polycystic ovary syndrome is causally associated with the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary genetic data from people of European ancestry. Polycystic ovary syndrome: 10,074 cases and 103,164 controls from seven cohorts. Alzheimer's disease: 90,338 cases and 1,036,225 controls from 13 cohorts of the Psychiatric Genomics Consortium."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation with already collected data. 10 genetic variants tied to polycystic ovary syndrome stood in for the syndrome. The inverse variance weighted method was the main analysis, with several other methods beside it. Three variants flagged as possible outliers were then left out and the analysis was repeated with seven. Odds ratios below 1 point to a lower risk of Alzheimer's disease.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association in the main analysis with 10 variants: odds ratio 0.967 (95% CI 0.905 to 1.03, p = 0.311). After three variants were left out, the odds ratio was 0.93 (95% CI 0.866 to 1.002, p = 0.057), which is on the side of lower risk and not statistically significant. Tests showed no evidence of heterogeneity or horizontal pleiotropy. The other methods gave consistent results. The authors conclude that they found no evidence of a causal relationship between genetically predicted polycystic ovary syndrome and Alzheimer's disease.",
+    "p_value": 0.311,
+    "effect": {
+      "measure": "odds ratio of Alzheimer's disease for genetically predicted polycystic ovary syndrome (inverse variance weighted, 10 variants; below 1 means lower risk)",
+      "value": 0.967,
+      "interval_low": 0.905,
+      "interval_high": 1.03,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "polycystic ovary syndrome",
+    "Mendelian randomisation",
+    "genetics",
+    "risk factors"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Polycystic ovary syndrome (genetic liability)"
+    },
+    {
+      "type": "method",
+      "name": "Two-sample Mendelian randomisation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41103292/"
+  },
+  "id": "DF000000069453",
+  "url": "https://deepfind.com/r/DF000000069453",
+  "content_hash": "sha256:1449e6cb766727c449a33b0598c8ba107c15dc0f66f4a43249dc9dc14a835211",
+  "field": "Medicine"
+}

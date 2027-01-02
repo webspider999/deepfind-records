@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The groups were very small, so a real difference could have been missed. All healthy controls were women, while 9 of the 13 people with Alzheimer's disease were men, and hours of sleep differed as well. Cortisol was measured only once before and once immediately after exercise, and the authors say that later samples, 15 to 60 minutes after, are needed to see the response. There was no resting session, so a normal fall in cortisol over the day cannot be told apart from an effect of exercise. Some heart rate and effort readings were missing. It covers one kind of moderate exercise, not psychological stress."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9170255",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9170255/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Cortisol Reactivity to a physical stressor in Patients with Depression and Alzheimer's disease.",
+      "authors": "Beserra A, Oliveira B, Portugal E, Dutra P, Laks J, Deslandes A et al.",
+      "journal": "Dementia & neuropsychologia",
+      "year": "2022",
+      "doi": "10.1590/1980-5764-DN-2021-0066",
+      "pmid": "35719259",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results; hypothesis in the introduction and discussion",
+    "evidence_quote": "The repeated-measure ANOVA revealed no interaction for cortisol on the moment×group [F(2.000, 28.000)=1.285; p=0.293] and no effect for group (F=0.323; p=0.727)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In a very small study, the saliva cortisol response to one 30-minute treadmill session did not differ significantly between people with Alzheimer's disease (13), people with major depression (8) and healthy older people (10), and cortisol fell where the authors expected a rise (published paper).",
+  "claim": "Saliva cortisol rises after a single 30-minute session of moderate treadmill exercise, and rises more in older people with Alzheimer's disease or major depression than in healthy older people.",
+  "tested_on": {
+    "description": "31 people aged 60 or over in Rio de Janeiro, Brazil: 13 with mild to moderate Alzheimer's disease (4 women, mean age 79.77 years), 8 with major depressive disorder (7 women, 73.37 years) and 10 healthy controls (all women, 72.30 years). Diagnoses followed DSM-IV. All patients were taking medication.",
+    "sample_size": 31,
+    "sample_unit": "people (13 with Alzheimer's disease, 8 with major depression, 10 healthy controls)"
+  },
+  "method": {
+    "description": "Comparison of three groups before and after one exercise session, without a session at rest for comparison. Everyone walked on a treadmill for 30 minutes, 20 of them at moderate intensity set from an earlier fitness test. Saliva was collected just before and immediately after, between 11 a.m. and 1 p.m. Cortisol, a stress hormone, was compared across groups and time points with a repeated-measures analysis of variance.",
+    "design": "case-control study with measurements before and after exercise"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the groups in how cortisol changed (group by time p = 0.293) or in cortisol overall (p = 0.727). Across all groups together cortisol was lower after exercise (p = 0.035), which is the opposite of the expected rise. With sex taken into account this fall was no longer statistically significant (p = 0.057). The fall was 8.8% in Alzheimer's disease, 6.5% in healthy controls and 28.76% in depression. By the authors' effect size scale it was trivial in Alzheimer's disease (d = 0.166) and in controls (d = 0.090), and small in depression (d = 0.402). The authors had hypothesised a rise in all groups, larger in the two patient groups. They conclude that older people show a decrease in cortisol after a physical stressor whether or not they have a mental disorder, that this seems more evident in depression, and say that a larger and more balanced sample is needed.",
+    "p_value": 0.293
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "cortisol",
+    "stress response",
+    "exercise",
+    "major depression",
+    "saliva"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Saliva cortisol response to acute exercise"
+    },
+    {
+      "type": "condition",
+      "name": "Major Depressive Disorder"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35719259/"
+  },
+  "id": "DF000000106313",
+  "url": "https://deepfind.com/r/DF000000106313",
+  "content_hash": "sha256:555f82e21afd79b356ba12dad5115bc07c0b4c5a83c3388708b77665029aeaf0",
+  "field": "Medicine"
+}

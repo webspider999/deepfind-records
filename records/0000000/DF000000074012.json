@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "With 92 cases, the Alzheimer's analysis had limited power, and the authors do not read it as the absence of a biological relationship. Follow-up of up to 11 years (mean 2.61 years in the full cohort) is short against a preclinical phase of up to 20 years. Saliva was collected on a single day. Alzheimer's disease was diagnosed by clinical criteria without biomarkers. Other influences cannot be fully excluded in an observational study. Blood and spinal fluid cortisol were not measured."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13373666",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13373666/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Salivary Cortisol and Cognitive Decline and Alzheimer Disease in Older Adults.",
+      "authors": "Ng TKS, Beck T, Sudhini Y, Wilson RS, Evans DA, Rajan KB",
+      "journal": "JAMA network open",
+      "year": "2026",
+      "doi": "10.1001/jamanetworkopen.2026.22955",
+      "pmid": "42455572",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, first paragraph; also Results, Cortisol Quintiles and Incident AD",
+    "evidence_quote": "Exploratory analyses showed that no cortisol index was associated with incident AD, likely reflecting limited case counts and shorter follow-up relative to the long preclinical phase of AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-07"
+  },
+  "summary": "In a Chicago cohort, none of five salivary cortisol measures was significantly associated with new Alzheimer's disease in an exploratory analysis of a subsample of 825 older adults with only 92 cases, although some were associated with cognitive decline in the full cohort of 3895 (published paper).",
+  "claim": "Measures of salivary cortisol across one day (variability, mean level, total output, slope and change from waking) are associated with the risk of developing Alzheimer's disease over up to 11 years in community-dwelling Black and White older adults.",
+  "tested_on": {
+    "description": "Older adults from the Chicago Health and Aging Project, a community-based cohort in Chicago, USA. The full cohort with cortisol data had 3895 people (mean age 76.7 years, 64.4% women, 2503 Black and 1392 White). The Alzheimer's analysis covered 825 of them who had clinical evaluations, 92 of whom developed Alzheimer's disease.",
+    "sample_size": 825,
+    "sample_unit": "people with clinical evaluation for Alzheimer's disease (92 cases)"
+  },
+  "method": {
+    "description": "Prospective cohort study. Participants collected saliva at waking, in the late afternoon and at bedtime. Five cortisol measures were calculated and divided into fifths, with the lowest fifth as reference. New Alzheimer's disease was diagnosed by a neurologist and analysed by pooled logistic regression. Cognitive decline in the full cohort was measured with four tests at 3-year intervals and analysed with mixed-effects models. Models were adjusted for age, sex, education, race, health, medication, APOE e4, smoking and alcohol. The Alzheimer's analysis was declared exploratory. No correction for multiple comparisons was made.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the cortisol measures was significantly associated with new Alzheimer's disease in the fully adjusted models. It describes the odds ratios as close to null with wide 95% intervals. In a plain comparison, people who developed Alzheimer's disease had lower variability during the day and a flatter daily slope than those who did not. In the full cohort, some measures were associated with cognitive decline. The highest fifth of mean cortisol went with faster decline than the lowest (β = -0.02 a year, 95% interval -0.04 to -0.004, p = 0.02), and so did the highest fifth of total daily output (p = 0.046). Medium to high variability during the day went with slower decline (p = 0.04 and p = 0.003 for the third and fourth fifths). The daily slope and the change from waking were not significantly associated with decline, although both were associated with cognition at baseline. The authors conclude that altered cortisol patterns were associated with faster cognitive decline \"but not short-term AD risk\". They write that the null for Alzheimer's disease likely reflects low statistical power and short follow-up."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "cortisol",
+    "saliva",
+    "stress",
+    "cognitive decline",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "salivary cortisol"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42455572/"
+  },
+  "id": "DF000000074012",
+  "url": "https://deepfind.com/r/DF000000074012",
+  "content_hash": "sha256:de55f2a0bf55eab08b69a7ab2653cdf4ab10050ced209ca8be3f6aae78d8ca77",
+  "field": "Medicine"
+}

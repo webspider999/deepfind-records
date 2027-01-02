@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers mild to moderate dementia and 18 months only, not the risk of developing Alzheimer's disease or earlier stages. The study was observational and does not test cause. The authors say it was not designed for this question and may have missed subtle associations. Samples had been stored for eight years. Diagnosis was clinical, although 91.2% had a p-tau217 level that pointed to Alzheimer's disease. There was no second cohort to confirm the result."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "original_labels": {
+      "licence_checked_in": "the paper's own licence statement in PubMed Central, and Europe PMC",
+      "title": "Systemic inflammation, delirium and clinical progression in mild-moderate Alzheimer disease.",
+      "authors": "Dyer AH, Dolphin H, Morrison L, Kenny T, Fallon PG, Cunningham C et al.",
+      "journal": "EBioMedicine",
+      "year": "2026",
+      "doi": "10.1016/j.ebiom.2026.106159",
+      "pmid": "41708398",
+      "article_types": [
+        "Journal Article"
+      ]
+    },
+    "record_id": "PMC12988547",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988547/",
+    "licence": "CC BY 4.0"
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Results, section on baseline plasma inflammatory biomarkers and disease progression, and Table 2",
+    "evidence_quote": "There were no significant associations between baseline concentration of any of the plasma chemokine/cytokine and subsequent decline on any of the three outcome measures assessed (Table 2)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-03"
+  },
+  "summary": "In 333 people with mild to moderate Alzheimer's disease, baseline blood levels of ten inflammation proteins were not significantly associated with decline over 18 months on three clinical scales, while p-tau217 and GFAP were (published paper).",
+  "claim": "In people with mild to moderate Alzheimer's disease, baseline plasma levels of inflammatory cytokines and chemokines (such as IL-6, TNF-α and MCP-1) are associated with faster decline in cognition, dementia severity or daily function over 18 months.",
+  "tested_on": {
+    "description": "333 people with mild to moderate Alzheimer's dementia diagnosed by clinical criteria, mean age about 72 years, 62.2% female. They were the blood sub-study of NILVAD, a European phase 3 trial of nilvadipine. 279 gave blood again at 12 months and 258 at 18 months.",
+    "sample_size": 333,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Secondary analysis of data and stored samples from the NILVAD trial, with both trial arms pooled. Ten proteins were measured in plasma with high-sensitivity assays: IFN-γ, IL-6, IL-10, IL-12p70, IL-17A, TNF-α, Eotaxin, IP-10, MCP-1 and MIP-1β. Mixed-effects regression tested whether each baseline level was related to yearly change on ADAS-Cog (cognition), CDR-Sb (dementia severity) and DAD (daily function).",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between any of the ten proteins at baseline and later decline on any of the three scales (nominal p = 0.27 to 0.99, unadjusted models). For IL-6 the coefficient was 0.01 on ADAS-Cog (95% CI −0.21 to 0.23, p = 0.92) and −0.02 on CDR-Sb (95% CI −0.11 to 0.07, p = 0.66). Levels did not change significantly over 18 months, and their changes did not track clinical change. Higher IL-6 was associated with greater disability on DAD at baseline (adjusted p = 0.01). Other measures in the same people were associated with decline after correction for multiple testing: plasma p-tau217 with ADAS-Cog and DAD (both adjusted p = 0.01), and GFAP with CDR-Sb (adjusted p = 0.03) and DAD (adjusted p = 0.04). In all 510 trial participants, delirium was associated with faster decline on CDR-Sb (adjusted p < 0.001), but systemic inflammatory events were not. The authors conclude that blood inflammation markers may be of limited prognostic use in established Alzheimer's disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "inflammation",
+    "cytokines",
+    "blood biomarkers",
+    "prognosis"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Interleukin-6"
+    },
+    {
+      "type": "protein",
+      "name": "Tumour necrosis factor alpha"
+    },
+    {
+      "type": "other",
+      "name": "Plasma cytokines and chemokines"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41708398/"
+  },
+  "id": "DF000000072072",
+  "url": "https://deepfind.com/r/DF000000072072",
+  "content_hash": "sha256:313959d822ef00e17ab338cdadc6c4abaa3d40da01a94bf49538fac056759c73",
+  "field": "Medicine"
+}

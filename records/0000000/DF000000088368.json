@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is an experiment in mice and does not show what happens in people. It covers one week of training given to fathers at 3 months of age, one mouse line with both amyloid and tau mutations, one offspring age at testing, the first generation only, and training of fathers alone. The molecular, immunostaining and mRNA measures used 3 mice per group and the slice recordings 4 to 5 slices from 3 mice per group, so smaller differences in synaptic plasticity, synaptotagmin 1 or histone acetylation cannot be ruled out; the behavioural comparisons used 9 to 10 mice per group. The paper does not report the sex of the offspring tested. It does not test longer or repeated training, training of mothers, earlier testing, or offspring of wild-type fathers crossed into the model."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5431522",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5431522/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Paternal spatial training enhances offspring's cognitive performance and synaptic plasticity in wild-type but not improve memory deficit in Alzheimer's mice.",
+      "doi": "10.1038/s41598-017-01811-3",
+      "pmid": "28484240"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections Results (Figures 4, 5 and 6 with their legends) and Discussion",
+    "evidence_quote": "Finally, paternal spatial training for one week did not improve memory and synaptic plasticity in 3XTg AD F1 offspring."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017"
+  },
+  "summary": "Controlled experiment: one week of maze training of male 3XTg Alzheimer mice before mating gave no significant gain in offspring memory (7-10 per group), long-term potentiation or synaptic proteins (3 per group) at 7 months; the same training improved wild-type offspring (mice, published paper).",
+  "claim": "One week of Morris water maze spatial training given to male 3XTg Alzheimer's model mice before mating improves spatial memory and hippocampal synaptic plasticity in their 7-month-old F1 offspring.",
+  "tested_on": {
+    "description": "F1 offspring, tested at 7 months of age, of 3-month-old male 3XTg Alzheimer's model mice (knock-in of the Swedish amyloid precursor protein double mutation, presenilin 1 M146V and tau P301L, from Jackson Laboratory, bred on a 129/C57BL/6 background) mated with untreated 3XTg females; the same experiment was run in parallel in 129s wild-type mice."
+  },
+  "method": {
+    "description": "Controlled animal experiment. Male 3XTg mice aged 3 months were either trained in the Morris water maze for one week or swum for 6 days in water without training as controls, 6 to 10 males per group, and those that behaved well were mated with untreated 3XTg females. Their F1 offspring were raised alike and tested at 7 months of age by Morris water maze over 6 days of learning trials with a memory probe without the platform on day 8, by field excitatory postsynaptic potential input-output curves and long-term potentiation after high frequency stimulation in hippocampal CA1 of acute slices, by Western blot of synapse and memory associated proteins including synaptotagmin 1, by immunohistochemistry, by quantitative RT-PCR for synaptotagmin 1 mRNA and by Western blot of acetylated histone H3, H3K14 and H3K9. Trained and control groups were compared with two-tailed t-tests and two-way ANOVA with Bonferroni post hoc tests. The same design was run in 129s wild-type mice, where chromatin immunoprecipitation of the synaptotagmin 1 promoter was also done in offspring hippocampus and in fathers' sperm.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that in the 3XTg offspring the escape latency over 6 days of training did not differ significantly between paternally trained and control offspring (two-way ANOVA row factor, that is training day, F = 4.395, p = 0.0007; Bonferroni post hoc tests not significant, 9 to 10 mice per group), nor did the time spent in the target quadrant in the probe test (two-tailed t-test, not significant, 7 to 10 mice per group). The input-output curve of field excitatory postsynaptic potentials in CA1 (two-way ANOVA row factor F = 9.280, p less than 0.0001; post hoc tests not significant, 4 slices from 3 mice per group) and long-term potentiation after high frequency stimulation (5 slices from 3 mice per group) also showed no statistically significant differences, and neither did synapse associated proteins, CREB, phosphorylated CREB, human tau, phosphorylated tau, protein phosphatase-1, synaptotagmin 1 protein or mRNA, or acetylated histone H3, H3K14 and H3K9 in hippocampus, all 3 mice per group. Against this, the same training in wild-type 129s mice did improve the offspring: shorter escape latency over 6 days of learning trials, longer time in the target quadrant at day 8, greater field excitatory postsynaptic potential amplitude, augmented long-term potentiation and raised hippocampal synaptotagmin 1 protein and mRNA with increased histone acetylation at the synaptotagmin 1 promoter. The 3XTg fathers themselves showed significantly improved memory after the training. The authors conclude that they did not see significant improvement in this one-week training model when they tested the offspring at 7 months old, and that the learning ability in F1 may not be paternally inherited, or the brain impairment overcomes paternal learning inheritance at an old age."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "paternal spatial training",
+    "transgenerational inheritance",
+    "synaptotagmin 1",
+    "histone acetylation",
+    "long-term potentiation",
+    "3xTg-AD",
+    "animal model"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "paternal Morris water maze spatial training"
+    },
+    {
+      "type": "model",
+      "name": "3XTg Alzheimer's disease mouse"
+    },
+    {
+      "type": "protein",
+      "name": "synaptotagmin 1"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28484240/"
+  },
+  "id": "DF000000088368",
+  "url": "https://deepfind.com/r/DF000000088368",
+  "content_hash": "sha256:49df32c9ca0b6c4255011c018f58a345bf15298dbcd39dd04b2b3c924cd93ec7",
+  "field": "Medicine"
+}

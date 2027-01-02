@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In a pilot trial in mild cognitive impairment with metabolic syndrome, 6 months of pioglitazone or endurance exercise showed no statistically significant difference from placebo in four cognitive domains; the authors call it underpowered (78 enrolled, registry entry and published paper).",
+  "claim": "Six months of pioglitazone (30 to 45 mg a day) or of supervised endurance exercise improves memory, language, visuospatial or executive function more than placebo without exercise in people aged 55 or older with mild cognitive impairment and metabolic syndrome.",
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "mild cognitive impairment",
+    "metabolic syndrome",
+    "insulin resistance",
+    "pioglitazone",
+    "exercise"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "pioglitazone"
+    },
+    {
+      "type": "other",
+      "name": "endurance exercise training"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment",
+      "id": "MeSH:D060825"
+    }
+  ],
+  "id": "DF000000111357",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A pilot that was too small to rule out an effect: its authors planned 27 people a group to find a large difference (about 0.9 standard deviations) and ended with fewer. The authors call the trial underpowered but still think that a missed effect is unlikely, because no group changed significantly in any of the four domains. In the exercise group 9 of 26 people left and fitness did not rise significantly, so the authors draw no conclusion about exercise. It says nothing about longer treatment, people with diabetes, or people with dementia."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Pioglitazone Or Exercise to Treat Mild Cognitive Impairment (MCI)",
+      "officialTitle": "Pioglitazone and Exercise Effects on Older Adults With MCI and Metabolic Syndrome",
+      "enrollmentInfo": {
+        "count": 78,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2016-01-15",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT00736996",
+    "record_id": "NCT00736996",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 25852732",
+    "evidence_quote": "Change in Cognitive Performance"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013-12"
+  },
+  "tested_on": {
+    "description": "78 people aged 55 or older in Colorado, United States, living at home, with mild cognitive impairment, abdominal obesity and other features of metabolic syndrome, but no diabetes and no dementia. In the published paper, 90% had the memory type of mild cognitive impairment and the impairment was very mild. They were not tested for Alzheimer's disease.",
+    "sample_size": 78,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, three parallel groups, 6 months: pioglitazone 30 mg, raised to 45 mg a day (blinded), matching placebo (blinded), or supervised treadmill walking three times a week without tablets (not blinded). The control group took placebo and kept its usual activity. Nine tests were combined into four age-adjusted domain scores.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. Posted result, primary outcome: change in domain score from the start to 6 months (scores have a mean of 10 in healthy people of the same age; higher is better), pioglitazone n=24, exercise n=17, control n=25. Memory: pioglitazone 0.8, exercise 0.7, control 1.2. Language: pioglitazone 0.4, exercise 0.6, control 0.4. Visuospatial: pioglitazone 0.3, exercise 1.1, control 0.8. Executive function: pioglitazone 1.0, exercise 0.7, control 0.9. The published paper reports no statistically significant difference from control in any domain: p values for pioglitazone 0.35, 0.95, 0.19 and 0.66, for exercise 0.29, 0.62, 0.51 and 0.64, in the same order. The value below 0.0125 that the registry prints beside these analyses is the level set for significance, not a result. Among the secondary and single tests, ADAS-Cog improved more with exercise than with control (p value 0.05), and one memory test, Visual Reproduction, got worse with pioglitazone (p value 0.009). Pioglitazone did improve insulin resistance (p value 0.002); exercise did not (p value 0.25). Serious adverse events: pioglitazone 3 of 25, exercise 1 of 26, control 3 of 27. The paper reports upper respiratory infections in 6 people on pioglitazone and 0 in control, leg or ankle swelling in 4 and 2, and muscle or joint complaints in 5 on exercise and 0 in control."
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00736996",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25852732/"
+  },
+  "url": "https://deepfind.com/r/DF000000111357",
+  "content_hash": "sha256:fc52ab8b6973ac9225d17e05244239c196862fb05ca664402a7a22e2c2acb17a"
+}

@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 8 people were in the comparison group, and they were memory clinic patients with stable mild cognitive impairment, not healthy volunteers. The paper gives no estimate or interval for the spinal fluid result, so a smaller difference cannot be ruled out. The result covers one measurement per person. It does not cover prediction of later dementia, blood levels in other groups, or GDF15 in the brain itself. The authors name the limited supply of brain samples as their main limitation."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9869280",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9869280/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "The expression pattern of GDF15 in human brain changes during aging and in Alzheimer's disease.",
+      "authors": "Chiariello A, Valente S, Pasquinelli G, Baracca A, Sgarbi G, Solaini G et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2022",
+      "doi": "10.3389/fnagi.2022.1058665",
+      "pmid": "36698863",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; also Abstract, results, and section Results",
+    "evidence_quote": "Finally, and contrary to expectations, CSF levels of GDF15 are not different between AD patients and non-AD subjects, but are strongly associated with plasma GDF15 levels."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In 40 people with Alzheimer's disease and only 8 without it, the level of the stress protein GDF15 in spinal fluid was similar in the groups, although its processing in frontal cortex tissue taken after death from other people differed (48 people for spinal fluid, published paper).",
+  "claim": "The concentration of GDF15 (growth differentiation factor 15) in cerebrospinal fluid differs between people with Alzheimer's disease and people of similar age without it.",
+  "tested_on": {
+    "description": "Spinal fluid from 48 people aged 54 to 81 seen at one memory centre in Milan, Italy, for suspected dementia: 20 with Alzheimer's disease and low total tau, 20 with Alzheimer's disease and high total tau, and 8 without Alzheimer's disease. The 8 had mild cognitive impairment that stayed stable over follow-up, and a normal score on a short memory test (MMSE of 28 or more).",
+    "sample_size": 48,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison. GDF15 was measured in spinal fluid with a commercial antibody test (ELISA) and compared between the three groups. Spinal fluid levels were also correlated with plasma levels from the same people, measured in an earlier study. In separate samples, brain tissue from 32 people who had died was tested for the precursor and mature forms of GDF15.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports similar spinal fluid levels of GDF15 in the three groups (\"No difference was noticed between the three groups\"). The text gives no group averages and no p-value for this test. Spinal fluid and plasma levels of the same people were positively correlated (rho = 0.378, p = 0.02). Brain tissue gave a different picture. In the frontal cortex, the ratio of mature to precursor GDF15 was higher in 11 Alzheimer's patients than in 11 older people without dementia (p < 0.05). It was higher still in three centenarians. The amount of GDF15 messenger RNA in the frontal cortex was not significantly different (10 patients, 5 controls). The authors conclude that GDF15 \"seems not to be a reliable CSF marker for AD\", but that it is expressed in ageing and Alzheimer's brains, likely as part of a stress response."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "GDF15",
+    "cerebrospinal fluid",
+    "biomarker",
+    "mitochondrial stress"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "growth differentiation factor 15 (GDF15)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36698863/"
+  },
+  "id": "DF000000110484",
+  "url": "https://deepfind.com/r/DF000000110484",
+  "content_hash": "sha256:3520b341db22a9590c01e627aac2faec665df6b5defce22c7f40fd76e02b4910",
+  "field": "Medicine"
+}

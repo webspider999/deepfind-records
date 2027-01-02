@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000024057",
+  "url": "https://deepfind.com/r/DF000000024057",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 3 trial, \"Long-term Extension of GTX-102 in Angelman Syndrome\" (66 enrolled), measuring only safety, was terminated; reason given: \"Lack of efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Long-term Extension of GTX-102 in Angelman Syndrome\", GTX-102 (apazunersen) shows a benefit (this trial's primary outcomes measure only safety).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Angelman Syndrome",
+    "sample_size": 66,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 3 interventional study; single group; open label; primary purpose: treatment. Interventions: GTX-102 (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy\". Results posted on ClinicalTrials.gov: no."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Angelman Syndrome",
+    "GTX-102 (apazunersen)"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Angelman Syndrome",
+      "id": "MeSH:D017204"
+    },
+    {
+      "type": "drug",
+      "name": "GTX-102",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT06415344"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT06415344",
+    "url": "https://clinicaltrials.gov/study/NCT06415344",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy",
+      "briefTitle": "Long-term Extension of GTX-102 in Angelman Syndrome",
+      "officialTitle": "A Long-term Extension Trial Investigating the Safety and Efficacy of GTX-102 in Patients With Angelman Syndrome",
+      "briefSummary": "The primary objective of the study is to evaluate the long-term safety profile of GTX-102 in participants with Angelman Syndrome (AS)",
+      "phases": [
+        "PHASE3"
+      ],
+      "enrollmentInfo": {
+        "count": 66,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "lastUpdatePostDate": "2026-11-03"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2026-10-30"
+  },
+  "content_hash": "sha256:2f26ffcaad5a6c6f7be7201e1edf17f97765eba6494958eebc8192689b700497"
+}

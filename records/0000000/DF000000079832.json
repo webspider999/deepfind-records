@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Two rodent species with endogenous rodent amyloid-beta, males in the rat part and sex unstated in the mouse part, single exposures, and only 24 hours and 1 week after injury, so later or repeated-blast changes are not covered. Rats were anaesthetised and restrained, mice received one pressure only, and the fall was not seen at the highest rat pressure. Brain extracts came from one hemisphere in rats and whole brain in mice, with 5 to 18 animals per rat group and 6 per mouse group. The result says nothing about plaque formation over months, about people, or about non-blast head injury."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3527696",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3527696/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "Acute blast injury reduces brain abeta in two rodent species.",
+      "authors": "De Gasperi R, Gama Sosa MA, Kim SH, Steele JW, Shaughness MC, Maudlin-Jeronimo E et al.",
+      "journal": "Frontiers in neurology",
+      "year": "2012",
+      "doi": "10.3389/fneur.2012.00177",
+      "pmid": "23267342",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; values in full text, Table 1 and section Results, Decreased levels of Aβ in rats exposed to blast overpressure injury, with the mouse result in Acute decreases in levels of Aβ in mice exposed to blast overpressure injury",
+    "evidence_quote": "In both rat and mouse models of blast injury, rather than being increased, endogenous rodent brain Aβ levels were decreased acutely following injury."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012"
+  },
+  "summary": "Brain amyloid-beta fell rather than rose in the first day to week after a single blast overpressure exposure in rats and in mice, unlike the rise reported after non-blast head injury (published paper).",
+  "claim": "A single blast overpressure exposure raises brain amyloid-beta 40 and 42 levels within 24 hours to 1 week in rats and mice, as non-blast closed impact head injury does.",
+  "tested_on": {
+    "description": "Adult Long Evans Hooded rats, 10 to 12 weeks old and 250 to 350 g, described as male, and C57BL/6 mice, 8 to 10 weeks old and 22 to 26 g, whose sex the methods do not state. Normal rodents with endogenous rodent amyloid-beta, not a transgenic Alzheimer's model."
+  },
+  "method": {
+    "description": "Controlled animal experiment. Rats were anaesthetised, restrained and given a single blast overpressure exposure in a shock tube at 36.6 kPa (15 rats), 74.5 kPa (26 rats) or 116.7 kPa (19 rats), facing towards or sideways to the wave. Nine sham-exposed rats served as controls, and the rats were killed 24 hours or 1 week later. Mice received a single 147 kPa exposure (6 blast and 6 control) and were killed at 24 hours. Amyloid-beta 40 and 42 in Triton X-100 brain extracts were measured by enzyme-linked immunosorbent assay for rodent amyloid-beta, and amyloid precursor protein, BACE1 and presenilin-1 by western blot, with staining for axonal pathology. Groups were compared by analysis of variance with Dunnett's test and by unpaired t-tests.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that amyloid-beta 42 in rat brain fell rather than rose. After 36.6 kPa it was 26.84 plus or minus 1.273 at 24 hours and 29.29 plus or minus 2.096 at 1 week, against 37.03 plus or minus 1.437 in controls (p = 0.002 and p = 0.005, Dunnett's test). After 74.5 kPa at 24 hours it was 29.46 plus or minus 1.086 (p = 0.002). At 74.5 kPa and 1 week the fall in amyloid-beta 42 reached p = 0.02 by t-test but p = 0.067 after correction for multiple comparisons. The highest exposure, 116.7 kPa, left amyloid-beta 42 unchanged at 24 hours (37.44 plus or minus 1.698), and at 1 week it was lower only if multiple comparisons are ignored (32.81 plus or minus 1.146, Dunnett's test p = 0.24, t-test p = 0.03). For amyloid-beta 40 only the 74.5 kPa group at 1 week was significantly lower (468.1 plus or minus 31.04 against 635.5 plus or minus 28.27, p = 0.006). In mice both amyloid-beta 40 and 42 were significantly lower 24 hours after a 147 kPa blast (p < 0.001 for each). Measures that matched non-blast injury: amyloid precursor protein rose after blast, though without staining evidence of axonal pathology, while BACE1 and presenilin-1 were unchanged. The authors conclude that lowering of amyloid-beta is likely a general rodent response to acute blast, and that strategies aimed at lowering amyloid-beta production may not help in acute blast injury.",
+    "p_value": 0.002
+  },
+  "failure_type": "opposite_result",
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid-beta",
+    "blast traumatic brain injury",
+    "amyloid precursor protein",
+    "rats",
+    "mice",
+    "animal study"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "amyloid-beta"
+    },
+    {
+      "type": "method",
+      "name": "blast overpressure exposure"
+    },
+    {
+      "type": "organism",
+      "name": "rat and mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23267342/"
+  },
+  "id": "DF000000079832",
+  "url": "https://deepfind.com/r/DF000000079832",
+  "content_hash": "sha256:221a861b4995ac8436a2156bbd2f07eb192c9aeecd3f081238f38b485e138f02",
+  "field": "Medicine"
+}

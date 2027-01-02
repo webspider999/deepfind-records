@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers three proteins in spinal fluid at one time point in one centre. The authors say the sample was relatively small, which limited statistical power, that diagnoses were clinical without confirmation by neuropathology, and that a larger independent cohort is needed. It does not cover glial activity measured in the brain, other markers, or change over time."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6534578",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6534578/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Different pattern of CSF glial markers between dementia with Lewy bodies and Alzheimer's disease.",
+      "authors": "Morenas-Rodríguez E, Alcolea D, Suárez-Calvet M, Muñoz-Llahuna L, Vilaplana E, Sala I et al.",
+      "journal": "Scientific reports",
+      "year": "2019",
+      "doi": "10.1038/s41598-019-44173-8",
+      "pmid": "31127154",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; levels from Table 1",
+    "evidence_quote": "The glial markers YKL-40, sTREM2 and PGRN are not increased in CSF in DLB when comparing with CN."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019-05"
+  },
+  "summary": "In a single-centre study, spinal fluid levels of the glial proteins YKL-40, sTREM2 and progranulin were not significantly higher in people with dementia with Lewy bodies than in cognitively normal people, while YKL-40 was higher in Alzheimer's disease (published paper).",
+  "claim": "Spinal fluid levels of the glial proteins YKL-40, sTREM2 and progranulin are higher in people with dementia with Lewy bodies, including its prodromal stage, than in cognitively normal people.",
+  "tested_on": {
+    "description": "People seen at the Memory Unit of Hospital de Sant Pau between 2009 and 2017: 37 with dementia with Lewy bodies, 23 with prodromal dementia with Lewy bodies, and 44 cognitively normal controls. For comparison, 50 people with Alzheimer's dementia and 53 with prodromal Alzheimer's disease. Diagnoses were clinical, and the controls were younger.",
+    "sample_size": 104,
+    "sample_unit": "people (60 with dementia with Lewy bodies or its prodromal stage and 44 controls)"
+  },
+  "method": {
+    "description": "Case-control comparison of spinal fluid. YKL-40, sTREM2 and progranulin were measured with immunoassays in duplicate, with the operator blinded to diagnosis. Groups were compared by analysis of covariance adjusted for age (and sex for sTREM2) with Bonferroni correction. People with dementia with Lewy bodies were also split by whether their amyloid and tau levels suggested additional Alzheimer's pathology.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that levels of all three proteins \"did not differ between DLB groups and CN\" (DLB is dementia with Lewy bodies, CN is cognitively normal). Mean YKL-40 was numerically higher in both Lewy body groups than in controls (278.8 and 270.7 against 238.8 ng/mL), but the difference was not significant after adjustment for age and multiple comparisons. Mean sTREM2 was 5.3 ng/mL (SD 2.3) in dementia with Lewy bodies, 4.4 (SD 1.9) in its prodromal stage and 4.2 (SD 2.3) in controls (measured in 28, 18 and 40 people). Mean progranulin was 4.2 (SD 1.1), 4.5 (SD 1.3) and 4.3 (SD 1.2) ng/mL in the same order. YKL-40 was higher in Alzheimer's dementia and prodromal Alzheimer's disease than in controls (both p < 0.01) and than in both Lewy body groups. Within dementia with Lewy bodies, YKL-40 was higher in people whose spinal fluid suggested Alzheimer's pathology than in those without (p = 0.04), but sTREM2 and progranulin were not. sTREM2 was higher in dementia with Lewy bodies than in Alzheimer's dementia before correction for multiple comparisons (p = 0.02), but not after it. The authors conclude that glial activation differs between the two diseases."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia with Lewy bodies",
+    "cerebrospinal fluid",
+    "YKL-40",
+    "sTREM2",
+    "progranulin"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "YKL-40"
+    },
+    {
+      "type": "protein",
+      "name": "sTREM2"
+    },
+    {
+      "type": "protein",
+      "name": "Progranulin"
+    },
+    {
+      "type": "condition",
+      "name": "Lewy Body Disease"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31127154/"
+  },
+  "id": "DF000000094188",
+  "url": "https://deepfind.com/r/DF000000094188",
+  "content_hash": "sha256:160c6ef6a5354ff5ee79c769f6ea2b70b6fd39ea059998ba589852bb60160546",
+  "field": "Medicine"
+}

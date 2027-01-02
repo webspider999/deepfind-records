@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors state that the study could detect major effects but may miss subtle polygenic influences. For ADNI alone they calculated 74.4% power for a doubling of the decline rate and 28.4% for a 50% increase. Their data were biased towards high test scores and slow decline, so mainly early disease is covered. There was no outside validation cohort. The authors note that an earlier, larger analysis, not restricted to amyloid-positive people, did find an association between risk scores and progression. It does not cover other ancestries, amyloid-negative people, other cognitive measures, or the scores' link with developing Alzheimer's disease in the first place."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13248444",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13248444/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Genetic drivers of progression in Alzheimer's disease are distinct from disease risk.",
+      "authors": "Cohen CE, Fernandez S, Yaman U, Ehyaei AR, Kodosaki E, Askarova A et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2026",
+      "doi": "10.1186/s13195-026-02036-1",
+      "pmid": "42035106",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results",
+    "evidence_quote": "Established AD risk factors, including APOE‑ε4 dosage and polygenic risk scores, were not associated with disease progression in amyloid positive individuals who are actively declining."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-04"
+  },
+  "summary": "Analysis of two cohorts (ADNI and AIBL): polygenic risk scores for Alzheimer's disease were not significantly associated with the rate of decline on the Mini-Mental State Examination in amyloid-positive people whose cognition was declining (387 people, published paper).",
+  "claim": "In amyloid-positive people with declining cognition, a higher polygenic risk score for Alzheimer's disease is associated with faster decline on the Mini-Mental State Examination.",
+  "tested_on": {
+    "description": "387 amyloid-positive people whose cognition was declining, 222 from the Alzheimer's Disease Neuroimaging Initiative (ADNI, mainly North American) and 165 from the Australian Imaging, Biomarker and Lifestyle study (AIBL). At the first visit used they were cognitively unimpaired, had mild cognitive impairment or had Alzheimer's dementia. Only people of Caucasian ancestry were kept.",
+    "sample_size": 387,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Analysis of already collected cohort data. Three polygenic risk scores were built from an earlier genome-wide study of Alzheimer's disease risk, with p-value thresholds of 5 × 10^-8, 5 × 10^-5 and 0.5, and adjusted for APOE effect sizes. Linear mixed-effects models of three to five visits per person tested whether each score was associated with change in the Mini-Mental State Examination over time, adjusted for baseline diagnosis, age, education, sex and ancestry. APOE ε4 dosage was tested in the same way.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between any of the three polygenic risk scores and the rate of change in the Mini-Mental State Examination (score by month interaction, where a negative value means faster decline: β = -0.009, p = 0.294; β = -0.001, p = 0.554; β = -0.002, p = 0.132, from the strictest to the widest threshold). For APOE ε4 the results were mixed. The linear model showed no significant interaction with time (β = -0.016, p = 0.143), while an exponential decay model fitted better with APOE ε4 included (p = 0.014) and estimated a decline about 16% faster per ε4 allele. A separate genome-wide search in the same people found one other significant locus, on chromosome 22. The authors conclude that the genetic drivers of Alzheimer's disease progression are mostly distinct from those of disease risk."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "polygenic risk score",
+    "cognitive decline",
+    "disease progression",
+    "ADNI",
+    "AIBL"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Polygenic risk score for Alzheimer's disease"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42035106/"
+  },
+  "id": "DF000000073624",
+  "url": "https://deepfind.com/r/DF000000073624",
+  "content_hash": "sha256:511b944ece81d1b93a780f3598255b269011010484e43aabbf30ed02b93b7993",
+  "field": "Medicine"
+}

@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study measured the total amount of tPA in blood, not its activity and not tPA in the brain, and the authors say how the two relate is unresolved. Measurements were taken once. There were only 32 patients, with a higher share of men than among the elders (65.6% against 42.4%, p = 0.03), and 20% of the elders had amyloid-positive scans. For the missing link with amyloid, the authors say that low statistical power is one possible reason, as few unimpaired adults had much amyloid. It does not test tPA as a treatment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9211060",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9211060/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Plasma Levels of Tissue-Type Plasminogen Activator (tPA) in Normal Aging and Alzheimer's Disease: Links With Cognition, Brain Structure, Brain Function and Amyloid Burden.",
+      "authors": "Tomadesso C, de Lizarrondo SM, Ali C, Landeau B, Mézenge F, Perrotin A et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2022",
+      "doi": "10.3389/fnagi.2022.871214",
+      "pmid": "35747448",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Group Comparisons and Table 1",
+    "evidence_quote": "No significant difference was found between ALZ patients and cognitively unimpaired elders (CUE)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In a cross-sectional comparison, blood levels of the clot-dissolving enzyme tPA did not differ significantly between 32 people with amyloid-positive Alzheimer's disease or mild cognitive impairment and 59 cognitively unimpaired elders, and did not track brain amyloid (published paper).",
+  "claim": "The plasma concentration of tissue-type plasminogen activator (tPA) differs between people on the Alzheimer's continuum and cognitively unimpaired elders.",
+  "tested_on": {
+    "description": "32 patients on the Alzheimer's continuum with a positive amyloid scan (14 with amnestic mild cognitive impairment, 18 with dementia, mean age 72.0) and 59 cognitively unimpaired elders (mean age 70.7), from the IMAP+ study in Caen, France. The elders were part of a wider group of 154 unimpaired adults.",
+    "sample_size": 91,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study. Total tPA protein (free and bound to its inhibitor PAI-1) was measured in fasting blood plasma by a laboratory antibody test (ELISA). Patients and elders were compared with a t-test. Within the patients and within the 154 unimpaired adults, tPA was correlated with cognitive tests, grey matter volume on MRI, glucose use on FDG-PET and amyloid on florbetapir-PET, with and without correction for age and sex.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in plasma tPA between patients (mean 4,461.9 pg/mL, SD 1,530.6) and unimpaired elders (4,670.3 pg/mL, SD 1,430.3, p = 0.5). In the patients, tPA did not correlate significantly with cognition, grey matter volume (p = 0.13), glucose use (p = 0.31) or amyloid load (p = 0.53, all corrected for age and sex), but it did with blood glucose and body mass index. In the unimpaired adults, tPA rose with age (R = 0.56, p < 0.001). After correction for age and sex, higher tPA went with lower grey matter volume (R = -0.17, p = 0.04), but not significantly with amyloid (p = 0.68), glucose use (p = 0.84) or cognition. The authors conclude that plasma tPA increases with age but not with Alzheimer's pathology, and that it is linked to cardiovascular risk factors.",
+    "p_value": 0.5
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "tissue plasminogen activator",
+    "plasma biomarker",
+    "amyloid PET",
+    "ageing",
+    "mild cognitive impairment"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "tissue-type plasminogen activator (tPA)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35747448/"
+  },
+  "id": "DF000000106507",
+  "url": "https://deepfind.com/r/DF000000106507",
+  "content_hash": "sha256:5277646566218cb1b450f44f7fdd67ee5005fae5b892be01fb4f61371e07415f",
+  "field": "Medicine"
+}

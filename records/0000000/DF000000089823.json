@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The groups were very small, and the authors name this as a limitation, along with the retrospective design and the lack of autopsy confirmation. Two of the four tests had p = 0.09, so real differences may have been missed. The groups differed by almost two decades in mean age. The clinical diagnoses that defined the groups already drew on the patients' history and cognitive testing, and the questionnaire's cut-off was not checked in other patients. The result covers four short tests scored by number, not longer test batteries, error patterns or combinations of tests. It does not cover other forms of frontotemporal lobar degeneration, such as semantic dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5619421",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5619421/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Accuracy of neuropsychological tests and the Neuropsychiatric Inventory in differential diagnosis between Frontotemporal dementia and Alzheimer's disease.",
+      "authors": "Bahia VS, Viana R",
+      "journal": "Dementia & neuropsychologia",
+      "year": "2009",
+      "doi": "10.1590/S1980-57642009DN30400012",
+      "pmid": "29213649",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, second paragraph; scores in Results, Table 2",
+    "evidence_quote": "Neuropsychological tests (MMSE score, reverse digit span, delayed recall for drawings, semantic fluency of animals) were not effective in this differential diagnosis."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2009"
+  },
+  "summary": "In a retrospective study, four office cognitive tests did not differ significantly between 12 people with frontotemporal dementia and 12 with Alzheimer's disease, while a behaviour questionnaire, the Neuropsychiatric Inventory, separated the two groups (24 people, published paper).",
+  "claim": "Scores on the Mini-Mental State Examination, reverse digit span, delayed recall of drawings and animal naming fluency differ between people with frontotemporal dementia and people with probable Alzheimer's disease.",
+  "tested_on": {
+    "description": "12 people with frontotemporal dementia by consensus criteria and 12 with probable Alzheimer's disease by NINCDS-ADRDA clinical criteria, from one behavioural and cognitive neurology unit in São Paulo, Brazil. Mean age was 55.9 years in the frontotemporal dementia group and 74.8 years in the Alzheimer's group (p < 0.001).",
+    "sample_size": 24,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective comparison of clinic data. Four tests were compared between the two patient groups: the Mini-Mental State Examination (general screening), reverse digit span and semantic fluency for animals (executive function), and delayed recall of drawings (memory). The Neuropsychiatric Inventory, a caregiver interview that scores 12 kinds of behavioural disturbance, was compared too. The Mann-Whitney test was used, with significance set at p < 0.05.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference on any of the four cognitive tests. Mean scores, frontotemporal dementia against Alzheimer's disease, were 13.3 against 16.5 on the Mini-Mental State Examination (p = 0.26) and 1.6 against 1.63 on reverse digit span (p = 0.94). They were 3.9 against 1.2 on delayed recall of drawings (p = 0.09) and 5.0 against 7.8 on animal fluency (p = 0.09). The behaviour questionnaire did separate the groups: the Neuropsychiatric Inventory score was 58.0 in frontotemporal dementia and 3.6 in Alzheimer's disease (p < 0.001 in the table), where a higher score means more disturbance. A cut-off of 13 gave 100% sensitivity and specificity in this sample. The authors conclude that the cognitive tests commonly used in the medical office were unable to distinguish the two groups, and that the behaviour questionnaire was useful."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "frontotemporal dementia",
+    "differential diagnosis",
+    "neuropsychological tests"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Mini-Mental State Examination"
+    },
+    {
+      "type": "method",
+      "name": "Reverse digit span"
+    },
+    {
+      "type": "method",
+      "name": "Delayed recall of drawings"
+    },
+    {
+      "type": "method",
+      "name": "Semantic fluency (animals)"
+    },
+    {
+      "type": "condition",
+      "name": "Frontotemporal Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29213649/"
+  },
+  "id": "DF000000089823",
+  "url": "https://deepfind.com/r/DF000000089823",
+  "content_hash": "sha256:14431528543bc9a290e1d9ba624bc66bd45c2d074df34027024c06d8cf097c64",
+  "field": "Medicine"
+}

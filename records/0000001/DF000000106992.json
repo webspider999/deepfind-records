@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result is about whether genetic risk changes the diet association, not about whether the diet itself is associated with dementia. The authors say that MAP and CHAP may have been too small to detect interactions seen in WHIMS, that dementia was identified less precisely in CHAP and WHIMS, that diet was measured late in life, and that confounding and reverse causation remain possible. The genetic score came from studies of European ancestry and may not suit other ancestries."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9268772",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9268772/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Adherence to MIND Diet, Genetic Susceptibility, and Incident Dementia in Three US Cohorts.",
+      "authors": "Vu THT, Beck T, Bennett DA, Schneider JA, Hayden KM, Shadyab AH et al.",
+      "journal": "Nutrients",
+      "year": "2022",
+      "doi": "10.3390/nu14132759",
+      "pmid": "35807939",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers from Tables 2 and 5",
+    "evidence_quote": "Our findings, based on three aging cohorts, do not support our hypothesis and suggest independent roles of MIND and genetic susceptibility on dementia development."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-07"
+  },
+  "summary": "In three US cohorts of older adults, no interaction between adherence to the MIND diet and genetic risk for Alzheimer's disease on new dementia or cognitive decline was replicated across cohorts, although single cohorts showed some (published paper).",
+  "claim": "The association of higher adherence to the MIND diet with a lower risk of dementia is stronger in older US adults with a higher genetic risk for Alzheimer's disease than in those with a lower genetic risk.",
+  "tested_on": {
+    "description": "Older adults in three US cohorts: Chicago Health and Aging Project (CHAP, 2449 Black and White participants), Rush Memory and Aging Project (MAP, 725 non-Hispanic White participants) and Women's Health Initiative Memory Study (WHIMS, 5308 women of European ancestry). During follow-up 222 (MAP), 951 (WHIMS), 67 (CHAP-White) and 109 (CHAP-Black) participants developed dementia.",
+    "sample_size": 8482,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Analysis of cohort data. Food-frequency questionnaires gave a MIND adherence score (maximum 15). Genetic risk was a score from 25 variants linked to Alzheimer's disease, two sub-scores for immune response (10 variants) and cholesterol metabolism (4 variants), and APOE ε4 carrier status. Interaction terms between diet score and genetic risk were tested for new dementia, and in MAP and CHAP for Alzheimer's dementia and cognitive decline. Significance was defined as p < 0.05 and consistency across cohorts.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that \"no interactions replicated across cohorts\". Interactions appeared in single cohorts only: for example, APOE ε4 status by MIND score for all-cause dementia was significant in WHIMS (β -0.13, SE 0.03, p < 0.0001; a negative β is the direction of the claim), but not in MAP (β 0.12, SE 0.09, p = 0.17) or CHAP-Black (β -0.08, SE 0.33, p = 0.81), and it was of borderline significance in the other direction in CHAP-White (β 0.42, SE 0.22, p = 0.05). The authors' post hoc meta-analyses supported interactions but \"were largely driven by WHIMS and difficult to interpret\", with APOE results for all-cause and Alzheimer's dementia in opposite directions. Taken alone, higher MIND adherence was associated with a lower risk of all-cause dementia in MAP (highest against lowest third: hazard ratio 0.63, 95% CI 0.42 to 0.92) and WHIMS (0.80, 95% CI 0.72 to 0.89), but not in CHAP. The authors conclude that diet and genetic risk were independently associated with dementia and that the findings do not support their hypothesis."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "MIND diet",
+    "genetic risk score",
+    "APOE",
+    "gene-diet interaction"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "MIND diet adherence"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35807939/"
+  },
+  "id": "DF000000106992",
+  "url": "https://deepfind.com/r/DF000000106992",
+  "content_hash": "sha256:6374436060be2c134d52bb9e069ef47ef001ebd253065fed6c51391a3cc8decd",
+  "field": "Medicine"
+}

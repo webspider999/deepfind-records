@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result is not the same for every stage, since lactate was higher in mild cognitive impairment due to Alzheimer's disease. The study compared people at one time point, so it says nothing about change over time. People with very high lactate were left out. Healthy controls were younger on average (59.1 years against 66.4 in Alzheimer's dementia). The authors name two limits: phosphorylated tau was not measured, and neither was lactate in blood, which can reach the spinal fluid."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9044672",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9044672/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Cerebrospinal fluid lactate levels along the Alzheimer's disease continuum and associations with blood-brain barrier integrity, age, cognition, and biomarkers.",
+      "authors": "Zebhauser PT, Berthele A, Goldhardt O, Diehl-Schmid J, Priller J, Ortner M et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2022",
+      "doi": "10.1186/s13195-022-01004-9",
+      "pmid": "35473756",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusions (ADD is Alzheimer's dementia, FTLD is frontotemporal lobar degeneration); numbers in Results, Tables 2 and 3",
+    "evidence_quote": "In summary, CSF lactate is not indicative of biological or clinical disease severity in AD, nor does it differentiate between patients with ADD and healthy controls or patients with FTLD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-04"
+  },
+  "summary": "In a German biobank study, spinal fluid lactate was not significantly different between people with Alzheimer's dementia and healthy controls and did not track disease severity, though it was higher in the mild cognitive impairment stage (312 people, published paper).",
+  "claim": "Lactate in spinal fluid is higher in people with Alzheimer's dementia than in healthy controls and follows how severe the disease is, measured by cognitive score and by amyloid and tau in spinal fluid.",
+  "tested_on": {
+    "description": "312 people from the spinal fluid biobank of a psychiatry department in Munich, Germany. They were 119 with Alzheimer's dementia, 101 with mild cognitive impairment due to Alzheimer's disease, 34 with frontotemporal lobar degeneration and 58 healthy controls. All in the two Alzheimer's groups had low amyloid beta 42 in spinal fluid. Controls were volunteers who had spinal anaesthesia before surgery.",
+    "sample_size": 312,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective comparison of groups. Lactate in spinal fluid was measured by standard clinical methods. Groups were compared with a Kruskal-Wallis test and pairwise tests, then with a regression adjusted for age and for the albumin ratio, a sign of how leaky the blood-brain barrier is. Correlations with cognitive score (MMSE), amyloid beta 42 and total tau were corrected for multiple comparisons (Bonferroni). Samples with lactate above 3.5 mmol/l were excluded.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports mean lactate of 1.75 mmol/l in Alzheimer's dementia, 1.83 in mild cognitive impairment due to Alzheimer's disease, 1.79 in frontotemporal lobar degeneration and 1.73 in healthy controls. Alzheimer's dementia and healthy controls did not differ significantly. The mild cognitive impairment group had higher lactate than the dementia group (p = 0.033) and healthy controls (p = 0.038). After adjustment for age and blood-brain barrier, the difference from the dementia group remained (p = 0.013). The one from healthy controls was no longer significant (p = 0.056). In the pooled groups, lactate was not significantly correlated with cognitive score (p = 0.905), amyloid beta 42 (p = 0.067) or total tau (p = 0.220). It was correlated with age (p = 0.006) and with the albumin ratio (p < 0.001). The authors conclude that spinal fluid lactate does not indicate severity of Alzheimer's disease and does not separate patients with Alzheimer's dementia from healthy controls or from people with frontotemporal lobar degeneration."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "cerebrospinal fluid",
+    "lactate",
+    "biomarkers",
+    "blood-brain barrier",
+    "diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Cerebrospinal fluid lactate"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35473756/"
+  },
+  "id": "DF000000105634",
+  "url": "https://deepfind.com/r/DF000000105634",
+  "content_hash": "sha256:95ed2da1c5fccc7b3de27fe1162b3880201ba0b7efb2f028eae9979df5e0f2b5",
+  "field": "Medicine"
+}

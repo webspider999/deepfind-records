@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Mice, not people: in human Alzheimer brain C1q, C4 and C3 are strongly associated with plaques, which is the opposite of what was seen here, so this does not say the classical pathway is irrelevant in people. It covers one model, female mice only, the subiculum, complete deletion of C1q from conception rather than blockade in an adult, and the markers listed; neuronal integrity measures such as synaptophysin and MAP-2, which did change in the earlier Tg2576 C1q knockout work, and behaviour were not reported here. Group sizes of 3 to 15 mice and the large animal-to-animal variability, which the authors note especially for microglial reactivity, leave smaller effects unruled out. The absence of C1q and C4 on plaques rests on the antibodies used."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3033336",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033336/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Contribution of complement activation pathways to neuropathology differs among mouse models of Alzheimer's disease.",
+      "doi": "10.1186/1742-2094-8-4",
+      "pmid": "21235806"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Results; full text, section Results (3xTg and 3xTgQ-/- show similar pathology at all the ages tested; Similar increases in inflammatory gene expression) and Figures 1 to 3 and 8; section Discussion",
+    "evidence_quote": "3xTgQ-/- mice showed similar amounts of fibrillar amyloid, reactive glia and hyperphosphorylated tau as the C1q-sufficient 3xTg at the ages analyzed."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2011"
+  },
+  "summary": "Controlled experiment in female 3xTg Alzheimer mice aged 7 to 18 months, 3 to 15 per group with considerable variability: deleting C1q showed no significant difference in fibrillar plaque load, microglial reactivity, phospho-tau or inflammatory transcripts on either background (published paper).",
+  "claim": "Activation of the classical complement pathway, which begins with C1q, contributes to fibrillar amyloid plaque load, reactive glia and hyperphosphorylated tau in 3xTg Alzheimer mice, so that 3xTg mice lacking C1q show less of each.",
+  "tested_on": {
+    "description": "Female 3xTg mice (APP Swedish KM670/671NL, human four repeat tau P301L and a presenilin 1 M146V knock-in) on a mixed C57BL/6 background and backcrossed 6 generations to the BUB/BnJ strain, which has higher in vitro hemolytic complement activity, each with and without C1q (C1qa knockout). Mice were 7, 12, 14, 16 and 18 months old on the mixed background and 7, 10, 12.5 and 18 months old on the BUB background. Tg2576 and Arc48 mice and non-transgenic littermates were stained for comparison. Only females were used, because pathology in this colony is higher in females."
+  },
+  "method": {
+    "description": "Controlled animal experiment crossing a gene deletion into a transgenic model. C1q-deficient 3xTg mice (3xTgQ-/-) were generated and both lines were backcrossed to BUB. Mice were perfused and 40 micrometre vibratome sections of the subiculum, where pathology starts in this model, were stained and measured as percentage immunopositive field area, averaged over 2 to 3 sections per animal: thioflavine for fibrillar plaques, 6E10 for total amyloid, CD45, MAC-1 and Iba1 for microglia, GFAP for astrocytes, and AT8 and AT100 for phosphorylated tau. Complement deposition was examined with antibodies to C1q, C4, four different anti-C3 reagents including one specific for cleaved C3, and an antibody to properdin. Transcripts of IL-1 alpha, IL-1 beta, CCL2, IL-6 and TNF alpha in hippocampus and cortex at 18 months were measured by quantitative RT-PCR against GAPDH. Groups were compared by single factor ANOVA, and transcripts by two-tailed t-test with Bonferroni correction.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference between 3xTg and 3xTgQ-/- in thioflavine-positive plaque area at any age tested (7, 12, 14, 16 and 18 months; for example 9 against 15 mice at 16 months), nor in total amyloid staining, nor on the BUB background at 7, 10, 12.5 and 18 months. CD45 staining around plaques was likewise unchanged by C1q deletion on either background, as was phosphorylated tau measured by AT8 and AT100. In the hippocampus at 18 months, IL-1 alpha, IL-1 beta and CCL2 transcripts were raised in transgenic mice against non-transgenic controls (3-fold, p=0.014 and p=0.048, and 4-fold, p=0.046, for 3xTgBUB; 2-fold, 5-fold and 12-fold, p=0.042, p=0.0038 and p=0.035, for 3xTgQ-/-BUB), with no statistically significant differences between the C1q knockout and C1q sufficient animals; IL-6 and TNF alpha did not differ anywhere. Consistent with this, C1q and C4 were not detected on 3xTg or 3xTgBUB plaques, unlike in Tg2576 and Arc48 mice, and cleaved C3 was not detected on 3xTg plaques, though native C3 was present in astrocytes around them. Other findings of the paper point the other way for complement as a whole: pathology appeared earlier on the high-complement BUB background, with about 3 times more thioflavine staining at 12.5 months (p<0.05), higher CD45 at 12.5 months (p<0.02) and more AT100 at 18 months (p<0.05), and properdin, an alternative pathway component, was associated with plaques in every model including the C1q-deficient ones. The authors conclude that pathology in the 3xTg model may not be driven by fibrillar amyloid mediated activation of the classical pathway, and that the alternative pathway or a C3-independent cleavage of C5 could account for the earlier benefit seen with a C5a receptor antagonist."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "complement",
+    "C1q",
+    "classical pathway",
+    "properdin",
+    "neuroinflammation",
+    "3xTg mouse model",
+    "knockout mouse"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "C1q gene (C1qa)"
+    },
+    {
+      "type": "protein",
+      "name": "C1q"
+    },
+    {
+      "type": "protein",
+      "name": "C4"
+    },
+    {
+      "type": "protein",
+      "name": "properdin"
+    },
+    {
+      "type": "model",
+      "name": "3xTg mice (and 3xTg on BUB background)"
+    },
+    {
+      "type": "organism",
+      "name": "mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/21235806/"
+  },
+  "id": "DF000000078086",
+  "url": "https://deepfind.com/r/DF000000078086",
+  "content_hash": "sha256:69f134174238fcd3dd22ef9c6e19bcf85fa69eadc7baa53fdba2d743e596903c",
+  "field": "Medicine"
+}

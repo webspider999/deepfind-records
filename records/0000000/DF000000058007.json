@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors name the small sample as a limitation and cannot exclude that a larger study would find differences, although they say these would probably be small. They add that the image processing is not yet standardised, that several scanner head coils were used, that large regions may hide small local differences, and that correction for multiple testing reduced power. Areas of large bleeding were removed from the scans. The result is from one time point and does not cover iron measured in brain tissue."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10149796",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10149796/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Brain iron content in cerebral amyloid angiopathy using quantitative susceptibility mapping.",
+      "authors": "Sharma B, Beaudin AE, Cox E, Saad F, Nelles K, Gee M et al.",
+      "journal": "Frontiers in neuroscience",
+      "year": "2023",
+      "doi": "10.3389/fnins.2023.1139988",
+      "pmid": "37139529",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Discussion; full text, Results, Group differences in magnetic susceptibility, and Table 3",
+    "evidence_quote": "After correcting for multiple comparisons, brain iron content, measured via QSM, was not elevated in CAA compared to NC in this exploratory study."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "In a small exploratory MRI study, 21 people with cerebral amyloid angiopathy (amyloid in brain blood vessels) did not have significantly more brain iron than 83 normal controls in any of 13 regions, though two regions just missed significance after correction (published paper).",
+  "claim": "People with probable cerebral amyloid angiopathy have higher brain iron content than normal controls, as estimated by quantitative susceptibility mapping, an MRI method, in frontal and occipital cortex, deep brain regions and the hippocampus.",
+  "tested_on": {
+    "description": "21 people with probable cerebral amyloid angiopathy (mean age 75.1 years) and 83 normal controls (mean age 71.3 years), recruited at two universities in Alberta, Canada. A further 14 people with mild Alzheimer's disease dementia (mean age 68.8 years) were also compared with the controls.",
+    "sample_size": 104,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study using participants from two ongoing cohorts. A 3T MRI scan gave magnetic susceptibility values, an estimate of iron, in 13 brain regions. Eight people with angiopathy, two with Alzheimer's disease and one control were left out because their scans failed quality checks. Groups were compared by linear regression adjusted for age and sex, with false discovery rate correction (q below 0.05 counted as significant). Where a region was raised, its link with the Montreal Cognitive Assessment score was tested.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between people with cerebral amyloid angiopathy and controls in any region. The nearest to being higher were the calcarine sulcus, in the visual cortex (0.58 standard deviations higher, 95% interval 0.11 to 1.05, q = 0.07), and the pallidum (0.59 higher, 0.12 to 1.06, q = 0.07). The thalamus was lower (-0.67, -1.19 to -0.15, q = 0.07). In the hippocampus the difference was 0.36 (-0.14 to 0.87, q = 0.34). People with Alzheimer's disease had more iron than controls in the calcarine sulcus (0.99, 0.44 to 1.53, q = 0.01) and no significant difference in the other 12 regions. Iron in the calcarine sulcus was not significantly associated with cognition across all participants (p = 0.07) or in any group. The authors conclude that brain iron measured this way was not elevated in cerebral amyloid angiopathy in this exploratory study."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "cerebral amyloid angiopathy",
+    "Alzheimer's disease",
+    "brain iron",
+    "quantitative susceptibility mapping",
+    "MRI"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "quantitative susceptibility mapping"
+    },
+    {
+      "type": "other",
+      "name": "brain iron content"
+    },
+    {
+      "type": "condition",
+      "name": "Cerebral Amyloid Angiopathy"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37139529/"
+  },
+  "id": "DF000000058007",
+  "url": "https://deepfind.com/r/DF000000058007",
+  "content_hash": "sha256:372942fb41f7f5fde5b884c6abda21b44bf1c16e99bf5b535835b465449e9cbe",
+  "field": "Medicine"
+}

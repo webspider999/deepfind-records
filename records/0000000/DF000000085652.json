@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers one new antibody test at one time point in two cohorts of moderate size. Levels varied widely within every group, so a smaller difference is not ruled out. The authors note that an earlier study had found lower levels in Alzheimer's disease and that study populations or the test format could explain the different outcome. It does not show whether the marker follows the disease over time in one person, or whether it changes before symptoms."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4848774",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4848774/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Cerebrospinal fluid soluble TREM2 in aging and Alzheimer's disease.",
+      "authors": "Henjum K, Almdahl IS, Årskog V, Minthon L, Hansson O, Fladby T et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2016",
+      "doi": "10.1186/s13195-016-0182-1",
+      "pmid": "27121148",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, CSF sTREM2 levels did not relate to clinical diagnosis or degree of dementia, and Table 1",
+    "evidence_quote": "We found no significant difference in sTREM2 levels between groups of controls and patients with AD or MCI."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016-04"
+  },
+  "summary": "In two cohorts, levels of soluble TREM2, an immune protein fragment, in spinal fluid showed no statistically significant difference between people with Alzheimer's disease or mild cognitive impairment and people without them (150 people, published paper).",
+  "claim": "The level of soluble TREM2 in cerebrospinal fluid differs between people with Alzheimer's disease or mild cognitive impairment and control people, so that it can serve as a diagnostic marker.",
+  "tested_on": {
+    "description": "150 people from two memory clinics. Norway: 29 with Alzheimer's disease, 21 with mild cognitive impairment due to Alzheimer's disease and 50 cognitively healthy controls, matched for age and gender. Sweden: 25 with Alzheimer's disease and 25 controls who had cognitive complaints but no dementia at follow-up. The Swedish controls were younger than the patients (median age 62 against 79).",
+    "sample_size": 150,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control study with banked spinal fluid. Soluble TREM2 was measured with a new antibody test (ELISA) that the authors developed and validated. Groups were compared with the Mann-Whitney U test. Links with age, MMSE score (a memory and thinking test) and the spinal fluid markers amyloid beta 42, total tau and phosphorylated tau were tested with Spearman correlations.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in soluble TREM2 between the groups. In the Norwegian cohort the medians were 4.4 ng/ml in controls, 4.1 in mild cognitive impairment and 4.8 in Alzheimer's disease (p = 0.42 for controls against mild cognitive impairment, p = 0.17 for controls against Alzheimer's disease, p = 0.11 for mild cognitive impairment against Alzheimer's disease). In the Swedish cohort they were 3.2 in controls and 3.8 in Alzheimer's disease (p = 0.76). With both cohorts merged, 54 patients with Alzheimer's disease and 75 controls also did not differ significantly (p = 0.29). Levels tended to be slightly higher in Alzheimer's disease in both cohorts. Soluble TREM2 did not correlate significantly with the MMSE score in Alzheimer's disease (rho = 0.14, p = 0.33). In controls it rose with age (rho = 0.50, p < 0.001) and, in the Norwegian cohort, with total tau (rho = 0.57), phosphorylated tau (rho = 0.63) and amyloid beta 42 (rho = 0.35). The authors conclude that soluble TREM2 tracks ageing in controls and that age should be considered when it is analysed."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "TREM2",
+    "cerebrospinal fluid",
+    "biomarker",
+    "neuroinflammation"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Soluble TREM2"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27121148/"
+  },
+  "id": "DF000000085652",
+  "url": "https://deepfind.com/r/DF000000085652",
+  "content_hash": "sha256:4b81bfb117d591bd18c8b984e327d92850d7adcff88f8fce0c2d17cd6305a2c0",
+  "field": "Medicine"
+}

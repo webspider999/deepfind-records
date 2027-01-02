@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers two commercial ELISA kits, plasma, one hospital and one time point. The controls had memory complaints without measurable impairment, so there was no group free of complaints. It does not cover the peptides in spinal fluid, where the paper cites earlier reports of lower humanin in Alzheimer's disease. The authors name the limited sample size, differences between individuals and between measuring methods, and the lack of follow-up over time as limitations. The share of women and men differed between the Alzheimer's and control groups (p = 0.02)."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12652385",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12652385/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Insights into the Biomarker Potential of Humanin and Mots-c Expression and Telomere Length in Alzheimer's Disease.",
+      "authors": "Rodríguez-Esparragón F, Cazorla-Rivero SE, Torrealba E, Cánovas-Molina Á, González-Hernández AN, Martín-Alfaro R et al.",
+      "journal": "International journal of molecular sciences",
+      "year": "2025",
+      "doi": "10.3390/ijms262210866",
+      "pmid": "41303353",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; also sections 2.4, 2.6 and 2.14",
+    "evidence_quote": "However, protein levels of HN and MOTS-c in plasma did not show significant differences across groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-11"
+  },
+  "summary": "Case-control study: plasma protein levels of the peptides humanin and MOTS-c did not differ significantly between Alzheimer's disease, mild cognitive impairment and subjective cognitive decline and could not tell them apart, although some transcript levels did differ (169 people, published paper).",
+  "claim": "Plasma protein levels of the mitochondrial-derived peptides humanin and MOTS-c, measured by ELISA, differ between people with Alzheimer's disease, mild cognitive impairment and subjective cognitive decline and can tell Alzheimer's disease apart from the other two.",
+  "tested_on": {
+    "description": "169 people (mean age 73 years) seen at the Hospital Universitario de Gran Canaria Dr. Negrín, Spain: 88 with probable Alzheimer's disease by NINCDS-ADRDA and DSM-IV-TR criteria, 36 with mild cognitive impairment and 45 with subjective cognitive decline, who served as controls.",
+    "sample_size": 169,
+    "sample_unit": "people in the study (88 Alzheimer's disease, 36 mild cognitive impairment, 45 subjective cognitive decline)"
+  },
+  "method": {
+    "description": "Case-control comparison of stored blood and plasma. Humanin and MOTS-c proteins were measured in plasma with commercial ELISA kits. Their transcripts were measured in whole blood and plasma by real-time PCR and normalised to mitochondrial DNA copy number. Groups were compared with ANOVA or Kruskal-Wallis tests. ROC curves tested how well each marker separated Alzheimer's disease from the other groups together and from subjective cognitive decline alone.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that plasma protein levels of humanin and MOTS-c did not differ significantly between the groups, overall or by APOE ε4 status, and did not correlate with the transcript levels. The paper gives no p-values for these protein comparisons. Transcripts gave a different picture: humanin transcripts in whole blood were lower in Alzheimer's disease than in subjective cognitive decline (p = 0.0198, but p = 0.0765 across all three groups), and plasma MOTS-c transcripts were also lower in Alzheimer's disease than in subjective cognitive decline. In a public dataset of blood cells (GSE282742) neither transcript differed significantly between groups. In the ROC analysis neither the transcripts nor the plasma peptides on their own were sufficient to separate Alzheimer's disease from the other groups. A model that combined blood humanin and MOTS-c transcripts, telomere repeats and other variables reached an area under the curve of 0.78. The authors conclude that the transcripts, but not the circulating proteins, may be early markers, and that these peptides alone might not serve as standalone diagnostic biomarkers."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "humanin",
+    "MOTS-c",
+    "plasma biomarker",
+    "mitochondria",
+    "diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Humanin"
+    },
+    {
+      "type": "protein",
+      "name": "MOTS-c"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41303353/"
+  },
+  "id": "DF000000070132",
+  "url": "https://deepfind.com/r/DF000000070132",
+  "content_hash": "sha256:8ef6bf512d1ecab0ec2434ce935cefef7cc7e37fbf9cf3576e452b7c20e5dd8a",
+  "field": "Medicine"
+}

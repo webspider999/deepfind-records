@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "An experiment in mice does not show what happens in people. It covers one dose pair (EPPS 10 mg/kg/day with donepezil 0.1 mg/kg/day) given in drinking water for 11 weeks to male mice of one line at 50 weeks of age, with working memory in the Y maze as the main measure; other dose combinations, other ratios, females, other mouse models, longer treatment and other cognitive measures were not tested. With 8 to 12 mice per group a moderate added benefit of donepezil over EPPS alone is not ruled out, and the comparison with EPPS alone was not powered or reported as a formal test of synergy."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5086916",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5086916/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Rapid and sustained cognitive recovery in APP/PS1 transgenic mice by co-administration of EPPS and donepezil.",
+      "doi": "10.1038/srep34165",
+      "pmid": "27796293"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Result, co-administration of EPPS and donepezil results in rapid and sustained recovery of cognitive function; the absence of synergy is also stated in the abstract and discussion",
+    "evidence_quote": "Noticeably, the level of cognitive recovery in EPPS/donepezil co-administered APP/PS1 mice was numerically higher than those treated only with EPPS throughout 10 weeks of Y-maze tests, yet we did not find statistically significant differences (Fig. 3B)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016"
+  },
+  "summary": "Controlled experiment in 50-week-old male APP/PS1 mice: EPPS with donepezil for 11 weeks raised Y-maze alternation to wild-type level by week 2 and held it to week 10, but was only numerically better than EPPS alone (9 against 8 mice), with no added amyloid clearance (mice, published paper).",
+  "claim": "Co-administration of the amyloid-clearing chemical EPPS at 10 mg/kg/day with the acetylcholinesterase inhibitor donepezil at 0.1 mg/kg/day acts synergistically, producing greater cognitive improvement on Y-maze spontaneous alternation in aged APP/PS1 mice than EPPS given alone.",
+  "tested_on": {
+    "description": "Male APPswe/PS1-dE9 double transgenic mice (B6C3 background) aged 50 weeks, which by that age show amyloid plaques and Alzheimer's-like behavioural deficits, with age-matched wild-type males as controls, in Korea.",
+    "sample_size": 17,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment. EPPS and donepezil were given in drinking water for 11 weeks, with doses calculated from each cage's daily water intake and checked weekly: EPPS 10 mg/kg/day with donepezil 0.1 mg/kg/day (9 mice), EPPS 10 mg/kg/day alone (8 mice), donepezil 0.1 mg/kg/day alone (10 mice), untreated APP/PS1 mice (12) and wild-type mice (17). Spatial working memory was measured weekly as percent spontaneous alternation in the Y maze from week 0 to week 10, and contextual and cued fear conditioning were tested at week 11. Amyloid plaques were measured by thioflavin-S staining of hippocampal sections (6 slides per mouse) and soluble and insoluble amyloid beta 42 by sandwich ELISA of hippocampal and cortical lysates. Behaviour was analysed by two-way repeated measures analysis of variance.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports a significant genotype effect (F(1, 27) = 366.80, P < 0.0001) and drug effect (F(3, 35) = 40.99, P < 0.0001) on Y-maze alternation, with the combination reaching the wild-type level by week 2 (P = 0.0157 against untreated APP/PS1 mice) and staying raised to week 10, while donepezil alone began to decline from week 4. Compared head to head with EPPS alone, the combination was numerically higher throughout the 10 weeks of Y-maze tests but the differences were not statistically significant. In the cued fear-conditioning test the combination significantly raised total freezing against untreated APP/PS1 mice (P = 0.0430), while EPPS alone and donepezil alone showed only non-significant trends; in the contextual test the increases with EPPS, alone or with donepezil, were not statistically significant. Amyloid plaque number and area fell significantly with EPPS alone and with the combination (P < 0.0001 in all these cases) and soluble and insoluble amyloid beta 42 were lower in both groups. The authors conclude that there was no evidence for synergistic effects, and that the two drugs act complementarily without altering each other's individual effects, donepezil not increasing the anti-amyloid effect of EPPS."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "EPPS",
+    "donepezil",
+    "combination treatment",
+    "APP/PS1 mouse",
+    "working memory",
+    "amyloid beta"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "EPPS (4-(2-hydroxyethyl)-1-piperazinepropanesulphonic acid)"
+    },
+    {
+      "type": "drug",
+      "name": "donepezil"
+    },
+    {
+      "type": "model",
+      "name": "APPswe/PS1-dE9 transgenic mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27796293/"
+  },
+  "id": "DF000000086719",
+  "url": "https://deepfind.com/r/DF000000086719",
+  "content_hash": "sha256:a8c96f39279d025f9e890733d1a9775d4d82840ceaabcef817ad7596ab9111c5",
+  "field": "Medicine"
+}

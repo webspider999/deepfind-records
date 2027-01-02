@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is one visit, so it cannot show what comes first or whether the markers predict later depression. It covers people without dementia, with few depressive symptoms and mostly White. The authors say that amyloid markers may still be associated with depressive symptoms at later stages of the disease. Amyloid was not measured by brain scan or spinal fluid, and p-tau217, a stronger marker, was not available, although the authors think it would likely not have changed the results. The fully adjusted model covered only 4,428 of the people, because history of depression was known for a subset."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12756043",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12756043/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "The association of Alzheimer's disease and related dementias blood-based biomarkers with depressive symptoms.",
+      "authors": "Bacci JR, Ryan J, Murray AM, Wu Z, Woods RL, Berk M et al.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "year": "2026",
+      "doi": "10.1002/alz.71007",
+      "pmid": "41476029",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 4.1.1 Aβ42/40 and p-tau181; numbers in Results, Table 2",
+    "evidence_quote": "In the current study, we did not find associations between plasma Aβ42/40 ratio or p‐tau181 with depressive symptoms."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-01"
+  },
+  "summary": "In Australian adults aged 70 or older without dementia, the plasma amyloid beta 42/40 ratio and p-tau181 were not significantly associated with depressive symptoms after adjustment, while another marker, GFAP, was (11,947 people, published paper).",
+  "claim": "In older adults without dementia, blood markers of Alzheimer's amyloid and tau change (plasma amyloid beta 42/40 ratio and p-tau181) are associated with depressive symptoms.",
+  "tested_on": {
+    "description": "11,947 community-dwelling adults without diagnosed dementia in Australia, median age 73.9 years (range 70.0 to 95.9), 53.5% women, 98.6% White, at the first visit of the ASPREE aspirin trial. Depressive symptoms were low overall, with a median score of 2 on a scale of 0 to 30.",
+    "sample_size": 11947,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional analysis of the trial's baseline data. The authors' stated hypothesis was that NfL and GFAP would be associated with depressive symptoms; amyloid beta 42/40 ratio and p-tau181 were tested alongside. Four plasma markers were measured with Simoa assays: amyloid beta 42/40 ratio, p-tau181, neurofilament light (NfL, a marker of nerve damage) and GFAP (a marker of reactive support cells). Depressive symptoms were scored with the 10-item CESD scale, where higher means more symptoms. Linear regression was run unadjusted, then adjusted for demographics, health, APOE e4 status and cognition (11,346 people), then also for antidepressant use and history of depression (4,428 people). Multiple comparisons were corrected with the Benjamini-Hochberg method.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports that the amyloid beta 42/40 ratio was not significantly associated with depressive symptoms in any model. In the fully adjusted model the beta was -0.182 (standard error 0.152, p = 0.231). For p-tau181 it was -0.032 (standard error 0.078, p = 0.682). In the unadjusted model lower p-tau181 went with more symptoms (beta -0.096, p = 0.033). This was not significant after adjustment (p = 0.438). The associations did not differ significantly by sex or APOE e4 status. The two other markers gave a different picture. Higher GFAP was associated with more depressive symptoms in all models, with a fully adjusted beta of 0.270 (standard error 0.088, p = 0.002) that survived correction. Higher NfL was associated with more symptoms (beta 0.142, p = 0.018) until depression history and antidepressant use were added (beta 0.104, p = 0.310). The authors suggest that brain amyloid may not be the primary mechanism behind depressive symptoms in older adults."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "blood biomarkers",
+    "amyloid beta",
+    "p-tau181",
+    "depressive symptoms",
+    "ASPREE"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "amyloid beta 42/40 ratio (plasma)"
+    },
+    {
+      "type": "protein",
+      "name": "phosphorylated tau 181 (plasma)"
+    },
+    {
+      "type": "condition",
+      "name": "Depression"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41476029/"
+  },
+  "id": "DF000000070908",
+  "url": "https://deepfind.com/r/DF000000070908",
+  "content_hash": "sha256:14028ff755c8848d88e54a5c4ee0852a84d6f37fed21b910ec6b4c3cd33bad8e",
+  "field": "Medicine"
+}

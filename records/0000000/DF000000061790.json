@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The confidence interval leaves room for an effect of about 5% in either direction. The study concerns inherited liability to prostate cancer, not the effects of its treatment, such as hormone therapy. The prostate cancer data came from men only, while the Alzheimer's data mixed men and women, which the authors name as a limitation. Results by age or cancer stage were not available. Populations not of European ancestry are not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10965771",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10965771/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Causal relationship between Alzheimer's disease and prostate cancer: a bidirectional Mendelian randomization analysis.",
+      "doi": "10.3389/fendo.2024.1354528",
+      "pmid": "38544686"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.3; Abstract, results",
+    "evidence_quote": "The findings from the IVW analysis indicated that PCa did not causally influence AD (OR = 1.000, 95% CI: 0.954-1.049, P = 0.988), with the MR-Egger, Weighted Median, Weighted mode and Simple Mode approaches yielding congruent outcomes."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "Mendelian randomisation study using genetic data from people of European ancestry: genetically predicted prostate cancer was not significantly associated with the risk of Alzheimer's disease (published paper).",
+  "claim": "Genetically predicted prostate cancer lowers the risk of Alzheimer's disease in people of European ancestry, as observational studies had suggested.",
+  "tested_on": {
+    "description": "Summary results of two genome-wide association studies in people of European ancestry: prostate cancer (79,148 cases and 61,106 controls, the PRACTICAL consortium) and Alzheimer's disease (17,008 cases and 37,154 controls). The Alzheimer's data included men and women."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, which uses inherited gene variants as stand-ins for an exposure. For this direction, 89 variants strongly linked to prostate cancer were used. The main analysis was inverse-variance weighted, with four other methods as checks. The reverse direction, from Alzheimer's disease to prostate cancer, was tested with 13 variants.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports that genetically predicted prostate cancer was not associated with the risk of Alzheimer's disease (odds ratio 1.000, 95% CI 0.954 to 1.049, p = 0.988). The four other methods agreed, with odds ratios from 0.994 to 1.025 and p-values from 0.635 to 0.935. In the other direction, genetically predicted Alzheimer's disease was associated with a slightly lower risk of prostate cancer (odds ratio 0.974, 95% CI 0.958 to 0.991, p = 0.003). The authors conclude that there is no significant genetically predicted causal effect of prostate cancer on Alzheimer's disease.",
+    "p_value": 0.988,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease with genetically predicted prostate cancer (above 1 means higher risk), inverse-variance weighted",
+      "value": 1.0,
+      "interval_low": 0.954,
+      "interval_high": 1.049,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "prostate cancer",
+    "cancer",
+    "Mendelian randomisation",
+    "genetics"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "prostate cancer"
+    },
+    {
+      "type": "method",
+      "name": "Mendelian randomisation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38544686/"
+  },
+  "id": "DF000000061790",
+  "url": "https://deepfind.com/r/DF000000061790",
+  "content_hash": "sha256:525421a483fb3d5bcf604597123900a16dcc2b4793e2bc16cea36a77077e3b7b",
+  "field": "Medicine"
+}

@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One dose, one route (oral gavage, where phloridzin is broken down to phloretin before it reaches the blood), one model, male rats only, and treatment starting one month after streptozotocin. The paper gives no test value, effect size or power for the cognitive comparisons, and subgroup sizes are not stated, so a smaller benefit could have been missed. Higher doses and injection into the abdomen, which other studies used, were not tested here, and the result does not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10135566",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10135566/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "The Effect of the Sodium-Glucose Cotransporter Inhibitor on Cognition and Metabolic Parameters in a Rat Model of Sporadic Alzheimer's Disease.",
+      "authors": "Osmanović Barilar J, Babić Perhoč A, Knezović A, Homolak J, Virag D, Šalković-Petrišić M",
+      "journal": "Biomedicines",
+      "year": "2023",
+      "doi": "10.3390/biomedicines11041025",
+      "pmid": "37189641",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; results in full text, section 3.2 Cognitive Assessment, and conclusion in section 4.1",
+    "evidence_quote": "SGLTI treatment significantly decreased plasma glucose levels only in the CTR group and failed to correct STZ-icv-induced cognitive deficit."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-03"
+  },
+  "summary": "Phloridzin, a dual sodium-glucose cotransporter inhibitor, given 10 mg/kg daily by oral gavage for 2 months, did not correct the water maze and passive avoidance deficit of rats given streptozotocin into the brain ventricles (20 rats, published paper).",
+  "claim": "Phloridzin 10 mg/kg daily by oral gavage for 2 months corrects the learning and memory deficit of adult male Wistar rats given streptozotocin into the brain ventricles, a model of sporadic Alzheimer's disease, compared with untreated model rats.",
+  "tested_on": {
+    "description": "Adult male Wistar Hann rats, 3 months old when streptozotocin or citrate buffer was injected into both lateral ventricles, treated from 4 to 6 months of age. Twenty rats were given streptozotocin and 20 were controls, each set randomly split into a treated and an untreated group, whose sizes the paper does not give.",
+    "sample_size": 20,
+    "sample_unit": "rats"
+  },
+  "method": {
+    "description": "Controlled animal experiment. Streptozotocin 3 mg/kg in total was given into both lateral ventricles in two doses on day 1 and day 3; controls received citrate buffer the same way. One month later, daily oral gavage of phloridzin 10 mg/kg in tap water began and lasted 2 months, in a streptozotocin group and a control group; the other two groups drank tap water. Learning was tested in the Morris water maze before treatment and after 30 and 60 days, and fear-conditioned memory in the passive avoidance test at the end. A glucose tolerance test, plasma and cerebrospinal fluid incretins and glucose, and hippocampal and duodenal amyloid-beta and catalase were also measured.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that one month after streptozotocin the model rats made more erroneous entries to non-target quadrants than controls on trial days 3, 4 and 5 (differences of 46.7 percent, 44.5 percent and 40.1 percent, p < 0.05). So the model had a deficit to improve. After 30 and 60 days of phloridzin the paper states that there was no benefit in learning in either the streptozotocin or the control group. Both the streptozotocin and the streptozotocin plus phloridzin groups took longer to find the platform and made more erroneous entries. The text gives no test value for these comparisons and refers to figures. The passive avoidance test showed no statistically significant benefit in either group. Plasma glucose fell in treated controls (50.7 percent, p = 0.00065) but the fall in treated model rats was not statistically significant (39.3 percent, p = 0.0892). Hippocampal amyloid-beta and catalase showed no statistically significant change, while duodenal amyloid-beta 1-42 fell in treated controls (59.6 percent, p = 0.0043). The authors conclude that at this dose and route phloridzin did not act on cognition, and that higher doses of 20 to 100 mg/kg might."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "phloridzin",
+    "sodium-glucose cotransporter inhibitor",
+    "streptozotocin rat model",
+    "cognition",
+    "animal study"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "phloridzin"
+    },
+    {
+      "type": "protein",
+      "name": "sodium-glucose cotransporter"
+    },
+    {
+      "type": "model",
+      "name": "intracerebroventricular streptozotocin rat"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37189641/"
+  },
+  "id": "DF000000057910",
+  "url": "https://deepfind.com/r/DF000000057910",
+  "content_hash": "sha256:9c0deac8dd3772732386ef8f00084593b866f818c2f0c697ad8d5d8697ab244a",
+  "field": "Medicine"
+}

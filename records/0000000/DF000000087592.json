@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result concerns point mutations and small variants, not large deletions of mitochondrial DNA or the lower copy number, which was associated with Alzheimer's disease. Most samples came from the cerebellum, so regions more affected by Alzheimer's disease were little studied. Variants present in under 10% of copies were not counted, and the authors cannot exclude that these matter or that other brain regions carry more variants. Small effects of rare variants in single genes, or in young-onset disease, are not ruled out. The brains came from one brain bank network in the United Kingdom."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5290662",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5290662/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Mitochondrial DNA point mutations and relative copy number in 1363 disease and control human brains.",
+      "authors": "Wei W, Keogh MJ, Wilson I, Coxhead J, Ryan S, Rollinson S et al.",
+      "journal": "Acta neuropathologica communications",
+      "year": "2017",
+      "doi": "10.1186/s40478-016-0404-6",
+      "pmid": "28153046",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Association with disease - rare homoplasmic variants, and Heteroplasmic variants",
+    "evidence_quote": "However, we found no evidence of an association between rare inherited variants of mtDNA or mtDNA heteroplasmy and disease."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017-02"
+  },
+  "summary": "Case-control study of post-mortem human brains: neither rare inherited variants nor mixed (heteroplasmic) point mutations of mitochondrial DNA were significantly associated with Alzheimer's disease after correction for multiple testing (282 Alzheimer's, 351 control brains, published paper).",
+  "claim": "Rare inherited variants of mitochondrial DNA, or mitochondrial DNA variants present in only part of the copies (heteroplasmy), are more common in the brains of people with Alzheimer's disease than in the brains of controls.",
+  "tested_on": {
+    "description": "Post-mortem brain tissue from the Medical Research Council Brain Tissue Resource in the United Kingdom: 282 people with Alzheimer's disease (mean age at death 78.1 years) and 351 controls (mean 78.1 years). Alzheimer's cases met diagnostic criteria both in life and after death. Across the whole study 87.3% of samples came from the cerebellum.",
+    "sample_size": 633,
+    "sample_unit": "post-mortem brains"
+  },
+  "method": {
+    "description": "Case-control study. Whole mitochondrial genomes were read from the off-target data of exome sequencing. Variants seen in less than 5% of people of the same maternal lineage (haplogroup) were called rare. A variant present in 10 to 90% of a sample's reads was called heteroplasmic. Single variants, and the number of variants per gene and per group of genes, were compared between each disease group and controls. The corrected significance threshold for the gene tests was p = 0.0014. Mitochondrial DNA copy number was estimated from read depth.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that no single rare inherited variant was more frequent in Alzheimer's disease than in controls. Rare variants tended to be more common in two genes, MT-RNR1 (30 of 282 against 16 of 344, p = 0.005) and MT-TR (6 of 282 against 0 of 344, p = 0.008). Neither reached the corrected threshold of p = 0.0014. The MT-RNR1 trend was likely driven by people with young-onset disease (9 of 53 against 2 of 65 controls, p = 0.012). There was no significant association for any single heteroplasmic variant, their total number or their predicted harmfulness. In contrast, the amount of mitochondrial DNA was significantly lower in Alzheimer's brains than in controls (p = 2.85 × 10^-7). The authors conclude that neither kind of variant plays a substantial role in these diseases, and that the lower amount of mitochondrial DNA needs further work."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mitochondrial DNA",
+    "heteroplasmy",
+    "rare variants",
+    "post-mortem brain",
+    "genetics"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "Mitochondrial DNA"
+    },
+    {
+      "type": "gene",
+      "name": "MT-RNR1"
+    },
+    {
+      "type": "gene",
+      "name": "MT-TR"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28153046/"
+  },
+  "id": "DF000000087592",
+  "url": "https://deepfind.com/r/DF000000087592",
+  "content_hash": "sha256:ba0aca62adaf1921bfe8db90a38eeb0ef603d16bd459be89fe477cdd497fdc88",
+  "field": "Medicine"
+}

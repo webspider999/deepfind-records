@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "With 13 and 12 women, real differences could have been missed. Only Japanese women and only the frontal lobe were studied, so men, other populations and other regions such as the hippocampus are not covered. Tissue taken after death cannot show oestrogen levels earlier in life or in early disease. The result does not test oestrogen treatment. Body mass index was lower in the Alzheimer's group, though not significantly (16.1 against 19.3, P = 0.0752), and it was correlated with oestrogen concentrations."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5429714",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5429714/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Estrogen-Related Factors in the Frontal Lobe of Alzheimer's Disease Patients and Importance of Body Mass Index.",
+      "authors": "Honma N, Saji S, Mikami T, Yoshimura N, Mori S, Saito Y et al.",
+      "journal": "Scientific reports",
+      "year": "2017",
+      "doi": "10.1038/s41598-017-00815-3",
+      "pmid": "28389656",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, first paragraph; numbers from Tables 1 and 4 and section Expression of ERs in the frontal lobe",
+    "evidence_quote": "There was no significant difference in any of the sex steroid concentrations or expression levels of EMEs between the two groups in either the cortex or white matter"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017-04"
+  },
+  "summary": "Post-mortem brain study: oestrogen concentrations and gene expression of oestrogen-metabolising enzymes in the frontal lobe did not differ significantly between women with Alzheimer's disease and controls, though oestrogen receptor beta was lower in white matter (13 and 12 women, published paper).",
+  "claim": "Concentrations of oestrogens, or gene expression of the enzymes that make and break them down, differ in frontal lobe cortex or white matter between women who had Alzheimer's disease and women without it.",
+  "tested_on": {
+    "description": "Post-mortem frontal lobe tissue (second frontal gyrus) from Japanese women who had an autopsy at one hospital in Tokyo between 1999 and 2006: 13 with pathologically confirmed Alzheimer's disease and 12 age-adjusted controls.",
+    "sample_size": 25,
+    "sample_unit": "brain donors (13 with Alzheimer's disease, 12 controls)"
+  },
+  "method": {
+    "description": "Case-control comparison of brain tissue, with cortex and white matter examined separately. Oestrone, oestradiol and the androgen androstenedione were measured by liquid chromatography tandem mass spectrometry. Gene expression (mRNA) of five oestrogen-metabolising enzymes, among them aromatase and steroid sulfatase, was measured by quantitative PCR. Oestrogen receptors were scored on stained sections. Groups were compared by t-test, with a Bonferroni correction when necessary.",
+    "design": "case-control study (post-mortem brain tissue)"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference in any sex steroid concentration between the Alzheimer's and control groups. Oestradiol in the cortex averaged 0.139 ng/g in the Alzheimer's group and 0.112 in controls (P = 0.6574). In white matter it averaged 0.164 and 0.150 ng/g (P = 0.8852). Oestrone also did not differ significantly (P = 0.5378 in cortex, 0.6076 in white matter). Enzyme expression did not differ significantly by the authors' account. The nearest was steroid sulfatase in white matter, lower in the Alzheimer's group, with an uncorrected P = 0.0472. The enzyme HSD-2 was undetectable in most samples. In contrast, oestrogen receptor beta in the nuclei of glial cells in white matter was clearly lower in the Alzheimer's group (score 3.2 against 6.5, P < 0.0001). Oestrogen concentrations rose with body mass index, most closely in controls. The authors note that an earlier report (Yue et al.) of lower oestradiol and aromatase in the frontal cortex in Alzheimer's disease was not reproduced. They conclude that the receptor decrease was the only remarkable difference between the groups."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "oestrogen",
+    "estradiol",
+    "aromatase",
+    "frontal lobe",
+    "post-mortem brain",
+    "women"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "oestrogens"
+    },
+    {
+      "type": "other",
+      "name": "Estradiol"
+    },
+    {
+      "type": "other",
+      "name": "Estrone"
+    },
+    {
+      "type": "protein",
+      "name": "Aromatase"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28389656/"
+  },
+  "id": "DF000000088271",
+  "url": "https://deepfind.com/r/DF000000088271",
+  "content_hash": "sha256:cacd199603fd65331608ef73f3b942cd37cc505d12919a8669db5ef4b48a0b02",
+  "field": "Medicine"
+}

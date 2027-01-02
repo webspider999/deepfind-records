@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers one direction, from English to Spanish, one picture description task and this set of features. The authors say the weak result may reflect the features they chose and that other language pairs, or training on several languages, may do better. They had expected timing to carry over better than word features. Sample size was limited, above all in Spanish. Recording conditions differed between the datasets, and the English patients were diagnosed before current criteria. The better timing result was not reproduced with the second type of classifier."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12572752",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12572752/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Automated Speech Markers of Alzheimer Dementia: Test of Cross-Linguistic Generalizability.",
+      "authors": "Pérez-Toro PA, J Ferrante F, Pérez G, Tee BL, de Leon J, Nöth E et al.",
+      "journal": "Journal of medical Internet research",
+      "year": "2025",
+      "doi": "10.2196/74200",
+      "pmid": "41091545",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Between-Language Results",
+    "evidence_quote": "Lexico-semantic features showed lower performance (AUC=0.64) and no significant MMSE prediction (R=–0.31, P=.05)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-10"
+  },
+  "summary": "Speech analysis: word features trained on English speakers identified Alzheimer's disease only poorly in 94 Spanish speakers (AUC 0.64) and did not significantly predict patients' cognitive scores, while speech timing did better, as the authors expected (AUC 0.75) (published paper).",
+  "claim": "A machine learning classifier trained on lexico-semantic speech features (word classes, precision and variability of meaning) of English speakers reliably identifies Alzheimer's disease in Spanish speakers and predicts their Mini-Mental State Examination scores, without retraining.",
+  "tested_on": {
+    "description": "Training and first test: 117 English speakers from the Pitt corpus in the United States (58 with Alzheimer's disease, 59 healthy controls). Cross-language test: 94 Spanish speakers from a memory clinic in Chile (47 with Alzheimer's disease, 47 healthy controls). Groups were matched for sex, age and education.",
+    "sample_size": 94,
+    "sample_unit": "Spanish speakers (47 with Alzheimer's disease, 47 healthy controls)"
+  },
+  "method": {
+    "description": "Cross-sectional diagnostic study on existing recordings of people describing the Cookie Theft picture. A combination of decision trees and a sparse neural network was trained on English speakers only. It was tested on held-out English speakers and then on all Spanish speakers. Three feature sets were compared: speech timing, lexico-semantic, and both together. Separation was measured by the area under the ROC curve (AUC, where higher is better and 1 is perfect), and cognitive score prediction by Spearman correlation.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports that in Spanish speakers the lexico-semantic features gave an AUC of 0.64, which it calls poor, and the combination of both feature sets 0.65. Speech timing features gave 0.75, significantly better than lexico-semantic features (P = .015) and the combination (P = .005). In the Spanish-speaking patients, cognitive scores predicted from lexico-semantic features did not correlate significantly with the real scores (ρ = -0.306, P = .05), nor did those from the combination (ρ = 0.042, P = .79). Those from timing features did (ρ = 0.389, P < .001). Within English the picture was different: AUC was 0.80 for lexico-semantic features, 0.79 for timing and 0.88 for both, with no significant difference between the three, and lexico-semantic features did not significantly predict cognitive scores there either (ρ = 0.271, P = .39). A second type of classifier (support vector machine) gave 0.603 in Spanish with lexico-semantic features and 0.458 or less with the others. The authors conclude that only timing features generalise well from English to Spanish.",
+    "effect": {
+      "measure": "area under the ROC curve for lexico-semantic features in Spanish speakers (higher is better, 1 = perfect)",
+      "value": 0.64
+    }
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "speech analysis",
+    "machine learning",
+    "cross-language",
+    "digital biomarkers"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Automated speech analysis with lexico-semantic features"
+    },
+    {
+      "type": "model",
+      "name": "Decision tree and sparse neural network classifier"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41091545/"
+  },
+  "id": "DF000000069647",
+  "url": "https://deepfind.com/r/DF000000069647",
+  "content_hash": "sha256:93bce7c01b3aa0214397919a190ea1ad51bc5f437e9d361a1ba874dfd3e862f8",
+  "field": "Medicine"
+}

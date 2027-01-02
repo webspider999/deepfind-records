@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that the absence of proof \"is no proof of absence\" and may be due to lack of power in the 24-hour and night-time analyses. They also name the mixed sample, possible selection of healthier patients, and missing data on APOE e4. Only one form of tau, p-tau181, was measured. Variability between visits was not studied. The study was done at one time point and did not measure dementia or brain scans of amyloid or tau."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11191465",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11191465/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Blood Pressure Variability and Plasma Biomarkers of Neuronal Injury and Alzheimer's Disease: A Clinic-Based Study of Patients with Diseases Along the Heart-Brain Axis.",
+      "authors": "Starmans NLP, Kappelle LJ, Muller M, Staals J, Teunissen CE, Biessels GJ et al.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "year": "2024",
+      "doi": "10.3233/JAD-240119",
+      "pmid": "38788076",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; numbers in full text, section Results, Table 2",
+    "evidence_quote": "None of the BPV indices were significantly associated with any of the biomarkers."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "In people with heart or vascular disease and reference participants, blood pressure variability was not significantly associated with blood markers of nerve cell injury or Alzheimer's disease, with 24-hour readings in only 156 people and lying and standing readings in 518 (published paper).",
+  "claim": "Higher blood pressure variability (over 24 hours, less night-time dipping, or a drop on standing) is associated with blood markers of nerve cell injury (NfL) and of Alzheimer's disease (p-tau181 and amyloid beta 42/40) in people with heart or vascular disease and reference participants.",
+  "tested_on": {
+    "description": "Participants aged over 50 years in the Heart-Brain Connection Study: people with vascular cognitive impairment, carotid occlusive disease or heart failure, and reference participants without these conditions. The drop on standing was studied in 518 people (mean age 67.9, 34.9% female). The 24-hour and night-time measures were studied in 156 (mean age 66.1, 32.7% female). They were not selected for Alzheimer's disease.",
+    "sample_size": 518,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional analysis of a cohort study. Blood pressure was recorded for 24 hours with a portable monitor to give reading-to-reading variability and the night-to-day ratio. It was also measured lying and standing. NfL, p-tau181, amyloid beta 40 and 42 were measured in blood plasma. Linear regression adjusted for age, sex, mean blood pressure, blood pressure medication and kidney function, and for diabetes in the standing analysis. P-values were corrected for multiple testing.",
+    "design": "cross-sectional cohort analysis"
+  },
+  "outcome": {
+    "description": "The published paper reports that no blood pressure measure was significantly associated with any marker after adjustment and correction. For p-tau181, the adjusted coefficient in standard deviations was -0.043 (95% interval -0.190 to 0.105) for 24-hour systolic variability, 0.068 (-0.078 to 0.214) for the systolic night-to-day ratio and -0.077 (-0.244 to 0.090) for a drop on standing. For NfL, the drop on standing gave 0.135 (-0.017 to 0.287). For the amyloid beta 42/40 ratio, 24-hour systolic variability gave 0.109 (-0.067 to 0.285) and a drop on standing -0.081 (-0.269 to 0.107). Before adjustment, less night-time dipping and a drop on standing went with higher NfL, and a higher systolic night-to-day ratio with higher p-tau181. These links weakened with adjustment, for NfL mostly due to age. In vascular cognitive impairment only, less night-time dipping went with lower amyloid beta 42, but the difference between patient groups was not significant (p = 0.428). The authors conclude that they found no evidence for an association overall."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "blood pressure variability",
+    "blood biomarkers",
+    "vascular disease"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Blood pressure variability"
+    },
+    {
+      "type": "protein",
+      "name": "Phosphorylated tau 181 (plasma)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38788076/"
+  },
+  "id": "DF000000063536",
+  "url": "https://deepfind.com/r/DF000000063536",
+  "content_hash": "sha256:04e192e2c57b66f45114d5b46b89c316da8e0154791c240ec797db74bf65b11c",
+  "field": "Medicine"
+}

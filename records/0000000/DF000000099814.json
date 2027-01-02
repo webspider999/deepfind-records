@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Plasma only: the result says nothing about the enzyme in spinal fluid or in the brain, where the authors cite reports of lower levels. Patients were older than controls (p = 5.8e-8), had less education and were more often men, and the paper reports no adjusted p-value for the group comparison. About 70% took cholinesterase inhibitors, and the authors say that this could have raised the enzyme and hidden a difference. Diagnosis was clinical, without biomarkers. One blood sample in one Brazilian region cannot show whether levels change over the disease or in its earliest stage."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7783728",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7783728/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Influence of a genetic variant of CHAT gene over the profile of plasma soluble ChAT in Alzheimer disease.",
+      "authors": "Rocha-Dias PF, Simao-Silva DP, Silva SSLD, Piovezan MR, Souza RKM, Darreh-Shori T et al.",
+      "journal": "Genetics and molecular biology",
+      "year": "2020",
+      "doi": "10.1590/1678-4685-GMB-2019-0404",
+      "pmid": "33306773",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, Table 2",
+    "evidence_quote": "We found no significant differences in plasma levels of ChAT activity and protein between AD and EC groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "In a study in Brazil, blood plasma protein level and activity of choline acetyltransferase, the enzyme that makes acetylcholine, did not differ significantly between 112 people with Alzheimer's disease and 118 older controls (published paper).",
+  "claim": "The protein level or activity of the enzyme choline acetyltransferase in blood plasma differs between people with Alzheimer's disease and cognitively healthy older people.",
+  "tested_on": {
+    "description": "230 people in Curitiba, Brazil, mostly of European descent: 112 with a clinical diagnosis of Alzheimer's disease (NINCDS-ADRDA criteria, median age 79, median Mini-Mental State score 15) and 118 cognitively normal older controls (median age 71, median score 27).",
+    "sample_size": 230,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control study. Choline acetyltransferase (ChAT) makes acetylcholine, a messenger that is depleted in the brain in Alzheimer's disease. Its protein level and activity were measured in plasma with a combined activity and antibody test (ELISA). Groups were compared with a t test or a Mann-Whitney test. Variants of the genes CHAT and SLC18A3 were also typed and compared with the plasma levels, as was treatment with cholinesterase inhibitors.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports a median ChAT activity of 33.29 nmol/min/mL in Alzheimer's disease and 28.82 in controls (p = 0.11). The median protein level was 96.74 against 85.73 (p = 0.46). Neither difference was statistically significant. Among patients, activity (p = 0.67) and protein (p = 0.79) also did not differ significantly between those with and without cholinesterase inhibitors, though both varied more in people on rivastigmine (p = 0.0002 for activity, p = 0.005 for protein). One gene variant was linked to activity in patients: the 5 people with two A copies of rs1880676 had higher activity than the 98 carriers of G (39.78 against 33.58, p = 0.002). In controls it was not (p = 0.78). No correction for testing several variants is described. The authors conclude that plasma levels did not differ between the groups and that the variant alters the profile in patients."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "choline acetyltransferase",
+    "CHAT",
+    "plasma",
+    "blood biomarker",
+    "cholinergic system"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "choline acetyltransferase (ChAT)"
+    },
+    {
+      "type": "gene",
+      "name": "CHAT"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33306773/"
+  },
+  "id": "DF000000099814",
+  "url": "https://deepfind.com/r/DF000000099814",
+  "content_hash": "sha256:d3e01e0480ae7de8146e3af5d7df6e5fe5fd553346c1ba2cdedc65f54002984b",
+  "field": "Medicine"
+}

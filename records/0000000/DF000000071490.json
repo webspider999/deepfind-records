@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This does not cover people with dementia, marked hearing loss, or people whose hearing fails earlier in life. Hearing loss was mostly mild, and very few people had severe loss. It did not test whether hearing loss is linked to dementia itself, or whether hearing aids help. Amyloid PET was done only once, so change in amyloid was not measured directly. The authors say that seven years is a short window for this disease, and that the scanned group was healthier than the full cohort, which may have led to an underestimate."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "original_labels": {
+      "licence_checked_in": "the paper's own licence statement in PubMed Central, and Europe PMC",
+      "title": "No longitudinal association between hearing loss and Alzheimer's disease pathology.",
+      "authors": "Boons JHC, Nguyen Ho PT, van Houwelingen A, Ikram MA, Dingemanse G, Kremer B et al.",
+      "journal": "The journal of prevention of Alzheimer's disease",
+      "year": "2026",
+      "doi": "10.1016/j.tjpad.2026.100481",
+      "pmid": "41564813",
+      "article_types": [
+        "Journal Article"
+      ]
+    },
+    "record_id": "PMC12856869",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12856869/",
+    "licence": "CC BY 4.0"
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, sections 3.2 to 3.5 and Table 2; quote from the Discussion",
+    "evidence_quote": "Baseline HL did not predict longitudinal changes in plasma p-tau217 levels nor incident Aβ PET positivity at follow-up."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-03"
+  },
+  "summary": "In a cohort study of people without dementia, mostly with normal hearing, worse hearing at the start was not statistically significantly associated with amyloid on brain scans 7 years later or with the rise in blood p-tau217 over 9 years (474 people, published paper).",
+  "claim": "In people without dementia in mid to late life, worse hearing at the start is associated with more Alzheimer's pathology later, measured as a positive amyloid PET scan or a faster rise in plasma p-tau217.",
+  "tested_on": {
+    "description": "474 people without dementia from the population-based Rotterdam Study in the Netherlands. Mean age was 62.37 years and 51.3% were women. Mean hearing threshold at the start was 17.2 dB (0 to 25 dB is normal), and 15.8% had hearing impairment.",
+    "sample_size": 474,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study. Hearing was measured by pure-tone audiometry in the better ear at the start and about nine years later. Plasma p-tau217, a blood marker of Alzheimer's pathology, was measured at both times. Amyloid PET, a brain scan for amyloid plaques, was done once, about seven years after the start. Logistic and mixed models adjusted for age, education and other factors, then also for APOE4 and for vascular and lifestyle factors. Analyses were repeated in the 429 people whose p-tau217 was not raised at the start.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that hearing at the start was not statistically significantly associated with a positive amyloid scan seven years later. The odds ratio was 0.98 (95% CI 0.75 to 1.28, p=0.88), where above 1 would mean more positive scans with worse hearing. Of the 474 people, 75 had a positive scan. In the 429 people with p-tau217 below the cut-off at the start, the odds ratio was 1.05 (95% CI 0.77 to 1.43, p=0.78). Hearing at the start was also not associated with the change in p-tau217 over time (standardised β=0.02, 95% CI -0.01 to 0.05, p=0.27). Faster hearing decline was not associated with a positive scan (odds ratio 0.98, 95% CI 0.75 to 1.29, p=0.91). Results were similar with further adjustment, and carrying APOE4 did not change them. In the other direction, p-tau217 and the Aβ42/Aβ40 ratio in blood at the start did not predict hearing decline (p=0.72 and p=0.91). The authors conclude that core Alzheimer's pathology is unlikely to explain the link between hearing loss and dementia symptoms.",
+    "p_value": 0.88,
+    "effect": {
+      "measure": "odds ratio of a positive amyloid PET scan for worse baseline hearing (standardised hearing threshold, model 1; above 1 means more positive scans)",
+      "value": 0.98,
+      "interval_low": 0.75,
+      "interval_high": 1.28,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "hearing loss",
+    "amyloid PET",
+    "p-tau217",
+    "risk factor"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "hearing loss"
+    },
+    {
+      "type": "method",
+      "name": "amyloid PET"
+    },
+    {
+      "type": "protein",
+      "name": "plasma p-tau217"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41564813/"
+  },
+  "id": "DF000000071490",
+  "url": "https://deepfind.com/r/DF000000071490",
+  "content_hash": "sha256:bb899f442347fc9c2eafbaea74cbf580e257e557938cabf7295b6e63edca69e7",
+  "field": "Medicine"
+}

@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The groups were small. The authors say a larger study would be needed to conclusively dismiss any impact of the disease on circulating endocannabinoids, but that their study had enough power to detect a clinically useful difference. Blood was sampled once, so changes over the course of disease were not tested. Only blood was compared between the groups, not spinal fluid or brain tissue. The study tested no treatment acting on the cannabinoid system."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC2631501",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2631501/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Endocannabinoids in Alzheimer's disease and their impact on normative cognitive performance: a case-control and cohort study.",
+      "authors": "Koppel J, Bradshaw H, Goldberg TE, Khalili H, Marambaud P, Walker MJ et al.",
+      "journal": "Lipids in health and disease",
+      "year": "2009",
+      "doi": "10.1186/1476-511X-8-2",
+      "pmid": "19144193",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Results; numbers in full text, section Results and discussion",
+    "evidence_quote": "In comparison with healthy controls, there were no significant differences in measured eCB concentrations in plasma samples from patients with AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2009-01"
+  },
+  "summary": "In a small case-control study, blood plasma levels of two endocannabinoids, anandamide and 2-AG, tested as diagnostic markers, showed no statistically significant difference between people with Alzheimer's disease and elderly controls (31 people, published paper).",
+  "claim": "Plasma levels of the endocannabinoids anandamide (AEA) or 2-arachidonoylglycerol (2-AG) differ between people with Alzheimer's disease and elderly controls, so that they could serve as diagnostic markers.",
+  "tested_on": {
+    "description": "19 people with late-onset Alzheimer's disease (over 65 years, mean age 77.3, 53% female, meeting DSM IV and NINCDS-ADRDA criteria) and 12 elderly controls without cognitive complaints (mean age 73.4, 58% female), recruited at one research centre, the Litwin-Zucker Research Center.",
+    "sample_size": 31,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control study. Morning blood was taken once and the plasma frozen. AEA and 2-AG were measured by liquid chromatography with mass spectrometry. Mean levels in the two groups were compared with an unpaired t test. The paper also says that one person with a 2-AG level more than three and a half standard deviations from the mean was excluded from analysis.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in mean plasma AEA or 2-AG between the groups. AEA was 1.58 pmol/ml (+/- 0.82) in Alzheimer's disease and 1.87 (+/- 0.87) in controls. 2-AG was 13.5 pmol/ml (+/- 8.4) in Alzheimer's disease and 11.0 (+/- 8.2) in controls. No p-value is given for these comparisons. In the pooled plasma samples, higher 2-AG went with lower levels of the inflammation protein TNF-alpha (r = -0.41, p < 0.02), while neither compound correlated significantly with C-reactive protein. The authors conclude that circulating endocannabinoids do not have utility as diagnostic markers for Alzheimer's disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "blood biomarker",
+    "endocannabinoids",
+    "diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Anandamide (AEA) in plasma"
+    },
+    {
+      "type": "other",
+      "name": "2-arachidonoylglycerol (2-AG) in plasma"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/19144193/"
+  },
+  "id": "DF000000077504",
+  "url": "https://deepfind.com/r/DF000000077504",
+  "content_hash": "sha256:d8bf4d2b79601ad89a6bfea25bb5b6f0011a0334453ced7a5ce510835e7124fc",
+  "field": "Medicine"
+}

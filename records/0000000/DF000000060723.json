@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers one type of arterial spin labelling (one delay time of 2.0 s, a 19-channel coil) at one hospital, and group comparisons at one time point. It does not show that the scan fails in Alzheimer's disease, where it separated patients from controls. The paper gives no interval for the AUC. The clinical diagnosis was itself based partly on the brain FDG PET/MR scans, which may favour FDG PET in the comparison. The patients with mild cognitive impairment were older than the controls. They were not selected by amyloid or tau tests, so some may not have had Alzheimer's disease. The authors also name the low signal-to-noise ratio of the method. Whether blood flow predicts later dementia was not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10811308",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10811308/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Comparison of ^18^F-FDG PET and arterial spin labeling MRI in evaluating Alzheimer's disease and amnestic mild cognitive impairment using integrated PET/MR.",
+      "authors": "Bi S, Yan S, Chen Z, Cui B, Shan Y, Yang H et al.",
+      "journal": "EJNMMI research",
+      "year": "2024",
+      "doi": "10.1186/s13550-024-01068-8",
+      "pmid": "38270821",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Voxel-wise-based group differences of rCBF and absolute CBF; Tables 2 to 4",
+    "evidence_quote": "However, no significant rCBF and absolute CBF reductions were found in aMCI compared with NC participants (P > 0.05, GRF corrected)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-01"
+  },
+  "summary": "Blood flow MRI (arterial spin labelling) showed no statistically significant reduction in 45 people with amnestic mild cognitive impairment against 47 controls and told them apart poorly (AUC 0.61), though it did separate Alzheimer's disease from controls (AUC 0.87) (published paper).",
+  "claim": "Brain blood flow measured by arterial spin labelling MRI is reduced in people with amnestic mild cognitive impairment compared with cognitively normal people, and can be used to tell the two groups apart.",
+  "tested_on": {
+    "description": "45 patients with amnestic mild cognitive impairment (mean age 68.56) and 47 normal controls (mean age 61.96) at one hospital in China, scanned from 2018 to 2022. Diagnosis was clinical, without amyloid or tau markers. A further 45 patients with probable Alzheimer's disease were scanned in the same study.",
+    "sample_size": 92,
+    "sample_unit": "people (45 with amnestic mild cognitive impairment, 47 controls)"
+  },
+  "method": {
+    "description": "Retrospective diagnostic comparison. Each person had an FDG PET scan (sugar use of the brain) and a 3D pseudo-continuous arterial spin labelling MRI (blood flow, without injected tracer) at the same time in one combined scanner. Blood flow was scaled to the putamen, a deep brain region. Groups were compared voxel by voxel and in 11 brain regions, with age and gender as covariates in the image analysis. How well the scans told groups apart was measured by the area under the ROC curve (AUC, 0.5 = chance, 1 = perfect) in a combined region of parietal, precuneus, posterior cingulate and inferior temporal cortex.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant reduction of relative or absolute blood flow in amnestic mild cognitive impairment compared with controls in the voxel analysis (P > 0.05, corrected). None of the 11 brain regions differed significantly either (lowest P = 0.053, parahippocampus). Scaling blood flow to the pons instead of the putamen gave the same result. Blood flow told amnestic mild cognitive impairment from controls with an AUC of 0.61, against 0.73 for FDG PET and 0.744 for both scans together. FDG PET did show lower values in this group in 5 of the 11 regions. For Alzheimer's disease the blood flow scan did find reductions in all 11 regions (P = 0.001 or lower) and separated patients from controls with an AUC of 0.87, against 0.96 for FDG PET. The authors conclude that FDG PET \"may be preferable for diagnosing AD and aMCI\".",
+    "effect": {
+      "measure": "area under the ROC curve of relative blood flow for amnestic mild cognitive impairment against controls (0.5 = chance, 1 = perfect)",
+      "value": 0.61
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "arterial spin labelling",
+    "MRI",
+    "cerebral blood flow",
+    "FDG PET",
+    "diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "arterial spin labelling MRI"
+    },
+    {
+      "type": "method",
+      "name": "FDG PET"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38270821/"
+  },
+  "id": "DF000000060723",
+  "url": "https://deepfind.com/r/DF000000060723",
+  "content_hash": "sha256:55490ff741870ecd704b0d206a390f9210eee485eec36c143fce36b83831e4dc",
+  "field": "Medicine"
+}

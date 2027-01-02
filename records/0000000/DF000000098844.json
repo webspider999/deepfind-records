@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The analysis is of one time point, so it says nothing about later decline or onset of dementia, and the authors note that cause or direction cannot be inferred. Only 6% had a filtration rate below 45, and severe kidney disease was not covered. ADNI excluded people with significant systemic illness and most participants were Caucasian. Kidney function was estimated from serum creatinine, which the authors note also changes with muscle mass. Alzheimer's disease itself was not the outcome."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7546911",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7546911/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Mild-moderate CKD is not associated with cognitive impairment in older adults in the Alzheimer's Disease Neuroimaging Initiative cohort.",
+      "authors": "Gupta A, Kennedy K, Perales-Puchalt J, Drew D, Beddhu S, Sarnak M et al.",
+      "journal": "PloS one",
+      "year": "2020",
+      "doi": "10.1371/journal.pone.0239871",
+      "pmid": "33036021",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; full text, Results, Table 2",
+    "evidence_quote": "We did not observe an association between eGFR and cognition in the older ADNI participants."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "Cross-sectional analysis of the ADNI cohort: lower kidney function (estimated filtration rate) was not significantly associated with worse memory or executive function in older adults with normal or impaired cognition (1181 people, published paper).",
+  "claim": "In older adults in the ADNI cohort, lower kidney function (estimated glomerular filtration rate from serum creatinine) is associated with worse composite scores for memory and executive function.",
+  "tested_on": {
+    "description": "1181 participants of the Alzheimer's Disease Neuroimaging Initiative (ADNI) in the United States and Canada with a baseline serum creatinine value. Mean age 73.7 years, 56.3% men, 92.9% Caucasian. 68.2% had cognitive impairment (mild cognitive impairment or dementia). 6% had an estimated filtration rate below 45 and 22% had 45 to 60 ml/min/1.73 m2.",
+    "sample_size": 1181,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional secondary analysis of ADNI data. Filtration rate was estimated with the CKD-EPI equation. Outcomes were the validated ADNI composite scores for memory (ADNI-Mem) and executive function (ADNI-EF), where lower means worse. Linear regression was adjusted for age, sex, race, education and body mass index. Further analyses used filtration rate in categories, the MDRD equation, and subgroups by cognitive status, age, sex and race.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports that each 10 ml/min/1.73 m2 higher filtration rate was not significantly associated with the memory score (β -0.02, 95% confidence interval -0.04 to 0.02, p = 0.56 in the abstract; the table gives -0.01) or the executive function score (β 0.01, -0.03 to 0.05, p = 0.69) after adjustment. Compared with a rate of 61 to 90, a rate below 45 was not significantly associated with memory (β -0.09, -0.42 to 0.25, p = 0.61) or executive function (0.03, -0.36 to 0.42, p = 0.88). Without adjustment, higher filtration rate had a weak correlation with lower memory scores (-0.105, p = 0.001), the reverse of the idea tested. Results were similar in people with and without cognitive impairment. The authors conclude that mild to moderate chronic kidney disease in older adults is not associated with cognitive impairment."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "chronic kidney disease",
+    "kidney function",
+    "memory",
+    "executive function",
+    "ADNI",
+    "cognitive impairment"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Estimated glomerular filtration rate"
+    },
+    {
+      "type": "dataset",
+      "name": "Alzheimer's Disease Neuroimaging Initiative (ADNI)"
+    },
+    {
+      "type": "condition",
+      "name": "Renal Insufficiency, Chronic"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33036021/"
+  },
+  "id": "DF000000098844",
+  "url": "https://deepfind.com/r/DF000000098844",
+  "content_hash": "sha256:ace2f18087ecc9970189dd50041013d46806df0ced2796563126e376d9c46866",
+  "field": "Medicine"
+}

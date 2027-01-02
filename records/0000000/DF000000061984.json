@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers genetically predicted body mass index only. It does not test weight loss, or weight at a given age such as mid-life. The authors note that most data came from people of European ancestry. They also say that body mass index does not separate fat from muscle or show where fat sits, and that not all other risk factors could be removed. The interval leaves room for a small effect."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10973473",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10973473/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Genetic causal role of body mass index in multiple neurological diseases.",
+      "authors": "Wang X, Chen H, Chang Z, Zhang J, Xie D",
+      "journal": "Scientific reports",
+      "year": "2024",
+      "doi": "10.1038/s41598-024-57260-2",
+      "pmid": "38538647",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers in section Results, Results of MR analysis, and Tables 1 and 2",
+    "evidence_quote": "No causal relationship was identified between BMI and AD in this study."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-03"
+  },
+  "summary": "In a two-sample Mendelian randomisation study of six neurological diseases, genetically predicted body mass index was not significantly associated with the risk of Alzheimer's disease in people of European ancestry (published paper).",
+  "claim": "Genetically predicted body mass index affects the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary data from earlier genome-wide studies in people of European ancestry. Body mass index data came from 999,998 men and women. Alzheimer's data came from 21,982 cases and 41,944 controls, taken from the IEU database.",
+    "sample_size": 63926,
+    "sample_unit": "people in the Alzheimer's data (21,982 cases, 41,944 controls)"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. For Alzheimer's disease, 42 genetic variants linked to body mass index served as stand-ins for it. Variants tied to known risk factors for Alzheimer's disease were removed. The main analysis was the inverse-variance weighted method. MR-Egger, weighted median, simple mode and weighted mode were further checks. The same approach was used for Parkinson's disease, multiple sclerosis, amyotrophic lateral sclerosis, ischaemic stroke and epilepsy.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between genetically predicted body mass index and Alzheimer's disease: beta -0.037 (95% CI -0.078 to 0.004, p = 0.076) in the main analysis. A beta below 0 means lower risk with higher body mass index. The other methods were not significant either: MR-Egger 0.031 (p = 0.590), weighted median -0.032 (p = 0.196), simple mode -0.074 (p = 0.155) and weighted mode -0.002 (p = 0.950). The text says that no heterogeneity was found, but the paper's table shows that the variants for Alzheimer's disease disagreed with each other more than chance would explain (p = 0.002). In the same study, higher body mass index was associated with a higher risk of multiple sclerosis (p = 0.035) and ischaemic stroke. The authors conclude that there was no causal relationship between body mass index and Alzheimer's disease, and say that further research is needed.",
+    "p_value": 0.076,
+    "effect": {
+      "measure": "beta for Alzheimer's disease by genetically predicted body mass index, inverse-variance weighted (below 0 means lower risk with higher body mass index)",
+      "value": -0.037,
+      "interval_low": -0.078,
+      "interval_high": 0.004,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "body mass index",
+    "obesity",
+    "Mendelian randomisation",
+    "genetics"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "body mass index"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38538647/"
+  },
+  "id": "DF000000061984",
+  "url": "https://deepfind.com/r/DF000000061984",
+  "content_hash": "sha256:a8b1c6674f75bd2ca5d7f68d3ff08073f0ebd9f0594dd7ca8a8acce53d77843b",
+  "field": "Medicine"
+}

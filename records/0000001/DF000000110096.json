@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers genetically predicted lupus in people of European ancestry, not other ancestries. It does not test the effects of lupus treatment, of lupus that affects the nervous system, or of other illnesses that come with lupus. The Alzheimer's data held only 954 cases, and the authors call their sample relatively small compared with population-based studies, so smaller effects could be missed. They had no detailed data on participants and could not analyse subgroups."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9773372",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9773372/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Causal association between systemic lupus erythematosus and the risk of dementia: A Mendelian randomization study.",
+      "authors": "Jin T, Huang W, Cao F, Yu X, Guo S, Ying Z et al.",
+      "journal": "Frontiers in immunology",
+      "year": "2022",
+      "doi": "10.3389/fimmu.2022.1063110",
+      "pmid": "36569847",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Causal effect from systemic lupus erythematosus to dementia",
+    "evidence_quote": "For AD, there was no evidence of a potential causal association between SLE and AD risk (OR=1.0000, 95% CI: 0.9999-1.0001, P=0.7264)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "A Mendelian randomisation study tested whether genetically predicted systemic lupus erythematosus (an autoimmune disease) raises the risk of Alzheimer's disease or other dementias in people of European ancestry, and found no statistically significant causal association (published paper).",
+  "claim": "Genetically predicted systemic lupus erythematosus causally raises the risk of Alzheimer's disease and other dementias in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary data from published genome-wide association studies of people of European ancestry. Lupus: 5,201 cases and 9,066 controls. Alzheimer's disease: 954 cases and 487,331 controls. Any dementia and vascular dementia (881 cases): the Finnish FinnGen project. Frontotemporal dementia: 515 cases. Dementia with Lewy bodies: 2,591 cases."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, a method that uses gene variants linked to an exposure to test whether it causes an outcome. The instruments were 45 independent variants associated with lupus (P below 5 × 10^-8). The inverse variance weighted (IVW) method was the main analysis, with MR-Egger and weighted median as further methods and several sensitivity analyses.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant causal association between genetically predicted lupus and Alzheimer's disease (IVW odds ratio 1.0000, 95% CI 0.9999 to 1.0001, P = 0.7264). An odds ratio above 1 means higher risk. The other main results were also not significant: any dementia (0.9884, 95% CI 0.9627 to 1.0066, P = 0.1667), frontotemporal dementia (1.0467, 95% CI 0.9074 to 1.2075, P = 0.5310) and dementia with Lewy bodies (1.0308, 95% CI 0.9829 to 1.0810, P = 0.2112). For vascular dementia the estimate pointed to lower risk and was borderline (0.9365, 95% CI 0.8769 to 1.0002, P = 0.0506). The weighted median method gave a significant result in that same direction (0.8996, 95% CI 0.8297 to 0.9754, P = 0.0103), but the authors considered the IVW result more credible. The authors conclude that their findings \"do not support a causal association between SLE and dementia risk\", which they note was inconsistent with earlier observational studies.",
+    "p_value": 0.7264,
+    "effect": {
+      "measure": "odds ratio of Alzheimer's disease for genetically predicted systemic lupus erythematosus (inverse variance weighted); above 1 means higher risk",
+      "value": 1.0,
+      "interval_low": 0.9999,
+      "interval_high": 1.0001,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "systemic lupus erythematosus",
+    "Mendelian randomisation"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Systemic lupus erythematosus (genetically predicted)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36569847/"
+  },
+  "id": "DF000000110096",
+  "url": "https://deepfind.com/r/DF000000110096",
+  "content_hash": "sha256:948d34a3afda93e56d51e042e275147d35f2884d390253c778660441f5554b11",
+  "field": "Medicine"
+}

@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One compound at two concentrations, one exposure of 24 hours and one cell model are covered. The authors suggest that effects on mitochondrial biogenesis might appear only after longer exposure, so a longer treatment is not ruled out. Gene expression rose while protein and function did not, and PGC1 alpha protein is short-lived, so the gene results are hard to read. Group sizes of 7 to 15 wells leave small changes undetected. The cells overexpress APP but have no tau pathology, no ageing and no other brain cells, and the result does not show what happens in animals or in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8347929",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8347929/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Effects of Urolithin A on Mitochondrial Parameters in a Cellular Model of Early Alzheimer Disease.",
+      "authors": "Esselun C, Theyssen E, Eckert GP",
+      "journal": "International journal of molecular sciences",
+      "year": "2021",
+      "doi": "10.3390/ijms22158333",
+      "pmid": "34361099",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 2.1 Results, and Abstract, results and conclusion; Table 1",
+    "evidence_quote": "Taken together, there have not been any observable effects of UA to attenuate model-specific deficiencies and a 10-fold increased UA concentration might even worsen mitochondrial function in addition to model-specific changes."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-08"
+  },
+  "summary": "In SH-SY5Y cells carrying APP695, a cell model of Alzheimer's, 1 micromolar urolithin A for 24 hours did not significantly change membrane potential, ATP, reactive oxygen species or mitochondrial mass, lowered part of respiration, and 10 micromolar lowered membrane potential (published paper).",
+  "claim": "Urolithin A at 1 micromolar for 24 hours improves mitochondrial function, measured as respiration, mitochondrial membrane potential, ATP level, reactive oxygen species and mitochondrial mass, in SH-SY5Y neuroblastoma cells transfected with human APP695, a cell model of early Alzheimer's disease.",
+  "tested_on": {
+    "description": "Human SH-SY5Y neuroblastoma cells stably transfected with the human APP695 coding region, used as a model of early Alzheimer's disease, with cells transfected with the empty pCEP4 vector as controls. Cell lines, so no sex or age is given. Group sizes were 7 to 15 wells, given in the figure legends as ranges."
+  },
+  "method": {
+    "description": "Cell experiment. Cells were seeded in reduced medium, left to attach for 48 h, then exposed to 1 or 10 micromolar urolithin A dissolved in DMSO, or to the DMSO control, for 24 h. Oxidative phosphorylation was measured by high-resolution respirometry with added substrates, inhibitors and uncouplers, membrane potential with rhodamine-123, ATP by luminescence, reactive oxygen species by DCFDA fluorescence, mitochondrial mass by citrate synthase activity, amyloid beta 1-40 by time-resolved fluorescence, and gene expression by quantitative real-time PCR against three housekeeping genes. In separate wells, complex I was inhibited with 25 micromolar rotenone 1 h after urolithin A. Treated and control groups of both cell lines were compared by two-way ANOVA with a false discovery rate correction, except the citrate synthase, reactive oxygen species and rotenone experiments, for which the figure legend gives one-way ANOVA with the same correction, and amyloid beta 1-40, compared by Student's t-test.",
+    "design": "cell experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that 1 micromolar urolithin A did not significantly change mitochondrial membrane potential or ATP in either cell line, nor reactive oxygen species, nor citrate synthase activity as a marker of mitochondrial mass, nor amyloid beta 1-40 in the APP695 cells (53.97 plus or minus 3.53 against 53.84 plus or minus 2.15 pg per mg protein, p 0.98). In the APP695 cells, uncoupled complex II and complex IV respiration were significantly lower with urolithin A (p 0.043 and p 0.042), and respiration showed a downward trend at most other stages. At 10 micromolar, membrane potential was significantly reduced (p 0.032) and ATP showed the same trend. Where complex I was blocked with rotenone, urolithin A did not restore membrane potential or ATP; instead 10 micromolar lowered membrane potential further in APP695 cells (p 0.026) and 1 and 10 micromolar lowered ATP further in control cells (p below 0.033 and p 0.0002). Pointing the other way, 1 micromolar urolithin A significantly raised the expression of genes for oxidative phosphorylation and mitochondrial biogenesis in both lines, and raised TFAM, CREB and ESRR gamma in the APP695 cells only, while PGC1 alpha expression was unchanged. The authors conclude that the effect of urolithin A on mitochondrial function is limited and that the gene changes point to a hormetic response."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "urolithin A",
+    "mitochondria",
+    "autophagy",
+    "cell model",
+    "SH-SY5Y",
+    "natural product"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "urolithin A"
+    },
+    {
+      "type": "model",
+      "name": "SH-SY5Y-APP695 cells"
+    },
+    {
+      "type": "method",
+      "name": "high-resolution respirometry"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34361099/"
+  },
+  "id": "DF000000102821",
+  "url": "https://deepfind.com/r/DF000000102821",
+  "content_hash": "sha256:bee73c57dd9d18ed67c50e328dd294ac303975407e086b39e39577483193b366",
+  "field": "Medicine"
+}

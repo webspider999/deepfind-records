@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers European ancestry only. It tests lifelong, genetically predicted differences in blood adiponectin, not a treatment that raises it and not adiponectin in the brain. The authors had no detailed data on the participants and could not study subgroups. In FinnGen the interval still allows a moderately lower or a slightly higher risk. The result does not concern the severity of the disease in people who already have it."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9780387",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9780387/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Causal association between adiponectin and the risk of Alzheimer's disease: A Mendelian randomization study.",
+      "authors": "Jin T, Huang W, Cao F, Yu X, Ying Z, Guo S et al.",
+      "journal": "Frontiers in neurology",
+      "year": "2022",
+      "doi": "10.3389/fneur.2022.1038975",
+      "pmid": "36570466",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; full text, section Results, MR estimates",
+    "evidence_quote": "Our findings reveal no significant causal association between circulating ADPN and AD risk."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "Mendelian randomisation study in people of European ancestry: genetically predicted blood adiponectin, a hormone from fat cells, had no statistically significant association with the risk of Alzheimer's disease in two genetic datasets (published paper).",
+  "claim": "Genetically predicted circulating adiponectin is causally associated with the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary genetic data from people of European ancestry. Adiponectin: 39,883 participants of the ADIPOGen consortium. Alzheimer's disease: FinnGen release R5, 3,899 cases and 111,471 controls, defined by diagnosis codes. A second Alzheimer's dataset came from a large meta-analysis, which the text gives as 21,982 cases and 41,944 controls, while the paper's table lists a dataset of 488,285 people.",
+    "sample_size": 115370,
+    "sample_unit": "people in the FinnGen Alzheimer's disease dataset"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation with already collected data. 14 genetic variants tied to blood adiponectin stood in for the adiponectin level. The inverse variance weighted method was the main analysis. MR-Egger and weighted median methods, and tests for pleiotropy and heterogeneity, were added. Odds ratios below 1 point to a lower risk of Alzheimer's disease with higher adiponectin.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association in FinnGen with the main method: odds ratio 0.874 (95% CI 0.701 to 1.089, p = 0.230). MR-Egger gave 0.944 (0.692 to 1.288, p = 0.721) and the weighted median 0.900 (0.678 to 1.194, p = 0.449). In the second dataset the odds ratio was 1.000 (0.999 to 1.001, p = 0.683). The paper reports no significant heterogeneity or pleiotropy. The authors conclude that their results do not support the hypothesis that circulating adiponectin may reduce the risk of Alzheimer's disease.",
+    "p_value": 0.23,
+    "effect": {
+      "measure": "odds ratio of Alzheimer's disease for higher genetically predicted adiponectin (FinnGen, inverse variance weighted; below 1 means lower risk)",
+      "value": 0.874,
+      "interval_low": 0.701,
+      "interval_high": 1.089,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "adiponectin",
+    "Mendelian randomisation",
+    "genetics",
+    "risk factors"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Adiponectin"
+    },
+    {
+      "type": "method",
+      "name": "Two-sample Mendelian randomisation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36570466/"
+  },
+  "id": "DF000000110290",
+  "url": "https://deepfind.com/r/DF000000110290",
+  "content_hash": "sha256:5ae52b2fe84f1500b5b58af1e311cce26ddcedfcc5de952a05d841237dc1d51e",
+  "field": "Medicine"
+}

@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The outcomes were MRI changes, not Alzheimer's disease or dementia, and the study does not contradict the cohort's earlier finding that linked low vitamin D with both. It did not test vitamin D supplements. Only 70 people were severely deficient, and the authors say the study may have been underpowered for new infarcts in that group. Between 60.0% and 66.8% had complete scan data, depending on the outcome, and people lost to follow-up were older with lower vitamin D. Changes were judged on a coarse visual scale. The findings do not cover people with cardiovascular disease or stroke, who were excluded."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4864237",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4864237/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Vitamin D and Risk of Neuroimaging Abnormalities.",
+      "authors": "Littlejohns TJ, Kos K, Henley WE, Lang IA, Annweiler C, Beauchet O et al.",
+      "journal": "PloS one",
+      "year": "2016",
+      "doi": "10.1371/journal.pone.0154896",
+      "pmid": "27166613",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results and Table 2",
+    "evidence_quote": "Overall, serum vitamin D concentrations could not be shown to be associated with the development of cerebrovascular or neurodegenerative neuroimaging abnormalities in Cardiovascular Health Study participants."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016"
+  },
+  "summary": "In a US cohort of adults aged 65 or over without dementia, low blood vitamin D showed no statistically significant association with worsening white matter grade, enlarging brain ventricles or new infarcts on MRI over a mean of 5.0 years (1,658 people, published paper).",
+  "claim": "In adults aged 65 or over without dementia, stroke or cardiovascular disease, low serum 25-hydroxyvitamin D (below 50 nmol/L) is associated with a higher risk of developing cerebrovascular or neurodegenerative abnormalities on brain MRI over about 5 years than sufficient levels.",
+  "tested_on": {
+    "description": "1,658 people from the US Cardiovascular Health Study, aged 65 or over (mean age 73.6, 69.2% female, 87.6% white), free of cardiovascular disease, stroke and dementia in 1992-93. Of these, 70 were severely vitamin D deficient (below 25 nmol/L), 419 deficient (25 to below 50) and 1,169 sufficient (50 or more).",
+    "sample_size": 1658,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study using already collected data. Vitamin D was measured once at baseline. MRI scans were done in 1991-1994 and 1997-1999. Radiologists graded white matter damage and ventricle size from 0 to 9 (higher is worse) and noted infarcts. Logistic regression adjusted for age, season, follow-up length, education, sex, body mass index, smoking, alcohol and depressive symptoms. Missing scans were filled in by multiple imputation. The aim was to explore why low vitamin D had been linked with dementia and Alzheimer's disease in the same cohort.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association with any of the three MRI outcomes. Odds ratios compare with sufficient vitamin D, and above 1 means higher risk. For worsening white matter grade they were 1.09 (95% CI 0.76 to 1.55) in deficient and 0.76 (0.35 to 1.66) in severely deficient people. For ventricular grade they were 1.12 (0.79 to 1.59) and 0.49 (0.20 to 1.19). For new infarcts, in 1,243 people without infarcts at baseline, they were 0.73 (0.47 to 1.13) and 1.95 (0.84 to 4.54). Linear trends were not significant (p = 0.92, 0.56 and 0.82). For everyone below 50 nmol/L together the odds ratios were 1.03 (0.73 to 1.46), 1.01 (0.72 to 1.42) and 0.86 (0.56 to 1.31). Results were similar with another method for missing data and in people with complete scans. At baseline, severe deficiency was associated with infarcts already present (OR 1.91, 1.12 to 3.27). The authors conclude that vitamin D could not be shown to be associated with developing these abnormalities. They note a non-significant tendency towards more new infarcts in severe deficiency."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "vitamin D",
+    "brain MRI",
+    "white matter"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Serum 25-hydroxyvitamin D concentration"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27166613/"
+  },
+  "id": "DF000000085749",
+  "url": "https://deepfind.com/r/DF000000085749",
+  "content_hash": "sha256:895fb9d2a49dae81f33d5644aeb2ec13e8e0a0165598a2fb2ac9fa90a9b8921a",
+  "field": "Medicine"
+}

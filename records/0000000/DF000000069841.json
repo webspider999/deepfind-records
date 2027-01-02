@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers homes next to indoor transformer stations in Finland, not work in strong magnetic fields, which the authors suggest any further studies should focus on. The interval does not rule out a small increase in risk. Most people were young when they moved in (median about 30 years), so many had not reached old age by the end of follow-up. Fields were not measured in each home, and other sources, such as those at work, were unknown. Genetic and dietary factors were not available. Cases were found through drug registers. The authors cite a sensitivity of 63.5% for one of them, so some cases were missed."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12576762",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12576762/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "A Cohort Study on Alzheimer's Disease in Relation to Residential Magnetic Fields From Indoor Transformer Stations.",
+      "authors": "Liimatainen A, Roivainen P, Juutilainen J, Höytö A, Naarala J",
+      "journal": "Bioelectromagnetics",
+      "year": "2025",
+      "doi": "10.1002/bem.70031",
+      "pmid": "41170624",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Table 2",
+    "evidence_quote": "The hazard ratio (HR) was 1.02 (95% confidence interval: 0.85–1.22), indicating that the risk of AD is not associated with residential ELF MFs present in apartments next to transformer stations."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-12"
+  },
+  "summary": "In a Finnish register cohort, people who had lived at least 6 months in an apartment next to an indoor transformer station did not have a significantly higher risk of Alzheimer's disease than people on higher floors of the same buildings (5652 exposed, 115,772 not exposed, published paper).",
+  "claim": "Living for at least 6 months in an apartment next to an indoor transformer station, where low-frequency magnetic fields are stronger, raises the risk of Alzheimer's disease compared with living on higher floors of the same building.",
+  "tested_on": {
+    "description": "Residents of Finnish buildings with an indoor transformer station, aged 30 or older at the start of follow-up. Median age at the start of residence was about 30 years and median stay about 4 years. The exposed group was 5652 people living directly above the transformer room or sharing a wall with it. The reference group was 115,772 people living on other floors above the first or ground floor of the buildings.",
+    "sample_size": 121424,
+    "sample_unit": "people (5652 exposed, 115,772 reference residents)"
+  },
+  "method": {
+    "description": "Cohort study using national registers. The position of the apartment stood in for exposure to extremely low frequency magnetic fields. In earlier measurements in 30 buildings, the average was 0.56 microtesla above the transformer room and 0.10 microtesla on higher floors. Alzheimer's disease was identified from registers of reimbursed and purchased Alzheimer's drugs from 1999 to the end of 2016. Median follow-up was about 18.8 years. Cox models were adjusted for sex and age at the start of residence.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports a hazard ratio for Alzheimer's disease of 1.02 (95% interval 0.85 to 1.22) for exposed residents against the reference group, with 123 and 2810 cases. A ratio above 1 means a higher risk. The ratio was 1.07 (0.88 to 1.30) after at least 3 years of residence and 1.10 (0.85 to 1.41) after at least 10 years. It was 1.22 (0.94 to 1.57) for people who moved in before the age of 50 and 0.91 (0.70 to 1.17) for those who moved in later, and these two did not differ significantly (p = 0.11). Residents of the lowest floors who did not live next to a transformer had a ratio of 1.05 (0.97 to 1.14). The authors conclude that they found no evidence for an association, and that earlier positive findings near power lines \"may be explained by confounding and/or other methodological shortcomings\".",
+    "effect": {
+      "measure": "hazard ratio of Alzheimer's disease, residents next to a transformer station against residents on higher floors (above 1 = higher risk when exposed), adjusted for sex and age",
+      "value": 1.02,
+      "interval_low": 0.85,
+      "interval_high": 1.22,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "magnetic fields",
+    "environmental exposure",
+    "transformer station",
+    "Finland",
+    "register study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Residential extremely low frequency magnetic fields"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41170624/"
+  },
+  "id": "DF000000069841",
+  "url": "https://deepfind.com/r/DF000000069841",
+  "content_hash": "sha256:c6f539b72d2ab47abac0482b30d1d28df35dc273d77afb2618c6362ac691a56a",
+  "field": "Medicine"
+}

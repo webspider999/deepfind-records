@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This was a single time point, so it does not show whether the layer thins over time. It covers only the layer around the optic nerve, not the macula, other retinal layers or blood vessels. Diagnoses were clinical, and brain scan or spinal fluid markers were available only for some people. The authors note that they did not adjust for eye length or optic disc area, that thickness varied widely within groups, and that subgroups with more visual involvement may exist. Of 3,930 people invited, 955 were excluded for eye-related reasons."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6218495",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6218495/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Usefulness of peripapillary nerve fiber layer thickness assessed by optical coherence tomography as a biomarker for Alzheimer's disease.",
+      "authors": "Sánchez D, Castilla-Marti M, Rodríguez-Gómez O, Valero S, Piferrer A, Martínez G et al.",
+      "journal": "Scientific reports",
+      "year": "2018",
+      "doi": "10.1038/s41598-018-34577-3",
+      "pmid": "30397251",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Tables 3 to 6",
+    "evidence_quote": "These results do not support the usefulness of peripapillary RNFL analysis as a marker of cognitive impairment or in discriminating between cognitive groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-11"
+  },
+  "summary": "Memory clinic study of an eye scan as a marker found no statistically significant difference in the thickness of the nerve fibre layer around the optic nerve between Alzheimer's disease, mild cognitive impairment and healthy controls after adjustment (930 people, published paper).",
+  "claim": "The retinal nerve fibre layer around the optic nerve, measured by optical coherence tomography (OCT), is thinner in people with probable Alzheimer's disease or amnestic mild cognitive impairment than in cognitively healthy people attending a memory clinic, so that it can serve as a marker of cognitive impairment.",
+  "tested_on": {
+    "description": "930 people aged 50 to 95 seen at one memory clinic in Barcelona, Spain (NORFACE cohort): 324 with probable Alzheimer's disease by NINCDS-ADRDA criteria, 192 with amnestic mild cognitive impairment and 414 cognitively healthy controls. Controls were younger (mean 65.93 years) than people with mild cognitive impairment (76.46) or Alzheimer's disease (78.99). People with glaucoma, macular disease and other eye conditions were excluded.",
+    "sample_size": 930,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison of people recruited one after another from January 2015 to July 2016. One optometrist scanned the eyes with a spectral domain OCT device (Topcon Maestro). The right eye was analysed. Optometrist and neurologist were blinded to each other's findings. Mean thickness and thickness in four quadrants were compared between the three groups, adjusted for age, sex, education and image quality (ANCOVA). A smaller comparison used groups matched for age and sex.",
+    "design": "cross-sectional diagnostic marker study"
+  },
+  "outcome": {
+    "description": "The published paper reports an unadjusted mean thickness of 100.20 µm in controls, 98.54 µm in mild cognitive impairment and 96.61 µm in Alzheimer's disease. After adjustment the means were 97.81, 99.86 and 98.88 µm, with no statistically significant difference between groups (p = 0.352). None of the quadrants differed significantly: temporal p = 0.119, nasal p = 0.151, superior p = 0.435, inferior p = 0.825. In 232 people matched for age and sex the result was also not significant (p = 0.185). Image quality, age and education were more strongly associated with thickness than diagnosis was. The authors conclude that their results do not support this measure as a marker of cognitive impairment in a memory clinic.",
+    "p_value": 0.352
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "optical coherence tomography",
+    "retina",
+    "retinal nerve fibre layer",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Optical coherence tomography of peripapillary retinal nerve fibre layer thickness"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30397251/"
+  },
+  "id": "DF000000093121",
+  "url": "https://deepfind.com/r/DF000000093121",
+  "content_hash": "sha256:deb47db4be7da6fdfc1f1ad05b1d4046ba0c4a878a23d2e7a02dfe5c5b4592be",
+  "field": "Medicine"
+}

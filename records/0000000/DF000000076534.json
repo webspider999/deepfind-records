@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers one baseline scan and up to 4 years of follow-up in one research cohort. The authors say it does not exclude predictive value in other populations, over longer follow-up or with repeated scans. They note that earlier studies did report such associations. They call the sample modest, and all results in the 22 people with probable CAA exploratory. Some people were lost to follow-up. Scans came from several sites and scanners, and this was not adjusted for. CAA was judged on MRI, not on tissue."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13796335",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13796335/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Associations of white matter microstructural damage with both cross-sectional and longitudinal cognitive decline in cerebral amyloid angiopathy and non-CAA mild cognitive impairment.",
+      "authors": "Hou X, Hong H, Li K, Zeng Q, Wang S, Luo X et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2026",
+      "doi": "10.3389/fnagi.2026.1926613",
+      "pmid": "43094848",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results 3.3; also sections 3.4 and Conclusion, and Abstract, results",
+    "evidence_quote": "In the overall cohort, baseline PSMD was not significantly associated with longitudinal changes in any cognitive domain after FDR correction (all p-FDR > 0.05)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "In mild cognitive impairment, white matter damage on a diffusion MRI scan (PSMD) was not significantly associated with cognitive decline over 4 years after correction, nor with conversion to dementia, but was with slower Trail Making tests at baseline (124 people, published paper).",
+  "claim": "In people with mild cognitive impairment, more white matter microstructural damage at baseline, measured by the diffusion MRI marker PSMD, is associated with faster cognitive decline and more conversion to dementia over the next 4 years, independent of amyloid burden.",
+  "tested_on": {
+    "description": "124 people with mild cognitive impairment (mean age 73.54, 60.48% women) from the Alzheimer's Disease Neuroimaging Initiative (ADNI). Of these, 22 had MRI signs of probable cerebral amyloid angiopathy (CAA, amyloid in the brain's blood vessels) and 102 did not (44 of these met the criteria for possible CAA). Amyloid PET scans were available for 104.",
+    "sample_size": 124,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study using ADNI data. PSMD (peak width of skeletonized mean diffusivity) was computed automatically from baseline scans. Higher values mean more damage. Five cognitive measures were repeated yearly for up to 4 years: MMSE, Trail Making A and B, a memory score and a naming test. Mixed models tested PSMD and amyloid burden together, adjusted for age, sex, education, APOE e4 and vascular risk, with correction for multiple testing. Cox models tested conversion to dementia in 93 people.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that baseline PSMD was not significantly associated with later change in any cognitive measure in the whole group, in the CAA group or in the non-CAA group after correction. In the non-CAA group, an association with faster language decline (p = 0.033) was lost after correction (0.167). PSMD was not significantly associated with conversion to dementia in the non-CAA group (75 people, 24 conversions, hazard ratio 0.778, 95% interval 0.488 to 1.240, p = 0.292). The same held in the CAA group (18 people, 7 conversions, 1.402, 0.518 to 3.794, p = 0.506). A hazard ratio above 1 means more conversion. At baseline, higher PSMD was associated with slower Trail Making A (corrected p < 0.001) and B (corrected p = 0.007). Higher amyloid burden was associated with faster decline on all five measures in the whole group and with more conversion in both groups. The authors conclude that PSMD reflects current speed and executive function, and that its use for predicting decline or conversion is limited.",
+    "effect": {
+      "measure": "hazard ratio of conversion to dementia per 1-SD higher baseline PSMD, in the 75 people without probable cerebral amyloid angiopathy (above 1 means more conversion)",
+      "value": 0.778,
+      "interval_low": 0.488,
+      "interval_high": 1.24,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "mild cognitive impairment",
+    "Alzheimer's disease",
+    "white matter",
+    "diffusion MRI",
+    "PSMD",
+    "cerebral amyloid angiopathy",
+    "prognosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "PSMD"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/43094848/"
+  },
+  "id": "DF000000076534",
+  "url": "https://deepfind.com/r/DF000000076534",
+  "content_hash": "sha256:ad95d11f2e40bab7beba06e44e064596040141350c2d8fe68e08bbebc1676c35",
+  "field": "Medicine"
+}

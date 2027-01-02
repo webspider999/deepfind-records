@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only five gene variants from a study of 975 people stood in for periodontal disease, so the test says little about other forms or measures of gum disease. It does not cover loose teeth or denture use, which gave statistically significant results in the same paper. It did not test treatment of gum disease. All data came from people of European ancestry, and the authors say that the findings need checking in other groups."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11258003",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11258003/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Occlusion dysfunction and Alzheimer's disease: Mendelian randomization study.",
+      "authors": "Wang Q, Zhen W, Hu R, Wang Z, Sun Y, Sun W et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2024",
+      "doi": "10.3389/fnagi.2024.1423322",
+      "pmid": "39035234",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Periodontal diseases (PD here means periodontal disease); Table 4",
+    "evidence_quote": "Our MR analysis revealed no causal association between PD and AD, as indicated by the MR results (P = 0.3950, IVW, Table 4)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "Mendelian randomisation study in people of European ancestry: genetically predicted periodontal disease (5 gene variants) showed no statistically significant association with Alzheimer's disease risk, though genetically predicted loose teeth did go with higher risk (published paper).",
+  "claim": "Genetically predicted periodontal disease directly raises the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary data from published genome-wide association studies in people of European ancestry. The study of a periodontal disease related phenotype had 975 people. The Alzheimer's disease datasets listed had 54,162 people (late onset) and 171,743 people (early onset, FinnGen)."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, which uses gene variants linked to a condition as stand-ins for that condition. Five variants were used for periodontal disease. The main method was inverse variance weighting. MR-Egger, weighted median and weighted mode were further methods. The authors tried all combinations of datasets first and kept those with the most significant outcomes. Loose teeth (13 variants) and dentures (22 variants) were tested the same way.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports an odds ratio for Alzheimer's disease of 0.977 (95% CI 0.927 to 1.030, P = 0.395) for genetically predicted periodontal disease with the main method, which is not statistically significant. A ratio above 1 would mean higher risk. The further methods agreed: MR-Egger 1.083 (95% CI 0.757 to 1.550), weighted median 0.979 (95% CI 0.913 to 1.049) and weighted mode 0.986 (95% CI 0.900 to 1.081). In the same paper, genetically predicted loose teeth, used as a sign of poor bite function and called a marker of advanced periodontal disease, was associated with higher risk (P = 0.017). Its odds ratio was 187.357, with an extremely wide interval that starts at 2.54. Genetically predicted denture use was associated with lower risk (odds ratio 0.023, P = 0.015). The authors conclude that periodontal disease does not directly cause Alzheimer's disease, but that it may act indirectly through loose or lost teeth.",
+    "p_value": 0.395,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease, genetically predicted periodontal disease, inverse variance weighted (above 1 means higher risk)",
+      "value": 0.977,
+      "interval_low": 0.927,
+      "interval_high": 1.03,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "periodontal disease",
+    "Mendelian randomisation",
+    "risk factors",
+    "genetics",
+    "oral health"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Genetically predicted periodontal disease"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39035234/"
+  },
+  "id": "DF000000064021",
+  "url": "https://deepfind.com/r/DF000000064021",
+  "content_hash": "sha256:8c03a05afce7a4945cc16c4e79c92216bcf8782c301016ca3bd28b413614198c",
+  "field": "Medicine"
+}

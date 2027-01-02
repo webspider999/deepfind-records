@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 6 people had an eGFR below 60, so the result says little about moderate or severe kidney disease. The authors say that this small number could have led to an underestimation of the effects. eGFR came from creatinine without cystatin C, which could be more accurate, and its formula already uses age and sex, which were also in the model. Most participants were White and came from one research cohort, not from the general community. It does not test other ways of using eGFR, such as in a two-step cut-off for p-tau217."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11837363",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11837363/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "The impact of kidney function on Alzheimer's disease blood biomarkers: implications for predicting amyloid-β positivity.",
+      "authors": "Arslan B, Brum WS, Pola I, Therriault J, Rahmouni N, Stevenson J et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2025",
+      "doi": "10.1186/s13195-025-01692-z",
+      "pmid": "39972340",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; full text, section Results, Assessing the incremental value of eGFR, and Table 4",
+    "evidence_quote": "While covariates such as age and sex improved prediction of Aβ-positivity, including eGFR in the models did not lead to improved prediction for any biomarker."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-02"
+  },
+  "summary": "Cohort study: adding kidney function (eGFR) to models with a plasma biomarker, age and sex did not improve prediction of amyloid on brain PET for any of nine Alzheimer's blood measures, in people with mostly normal or mildly reduced kidney function (242 people, published paper).",
+  "claim": "Adding kidney function (estimated glomerular filtration rate, eGFR) to a model with a plasma Alzheimer's biomarker, age and sex improves the prediction of amyloid positivity on PET.",
+  "tested_on": {
+    "description": "242 participants of the TRIAD cohort (Montreal, Canada): 124 cognitively unimpaired, 58 with mild cognitive impairment, 34 with Alzheimer's dementia and 26 with non-Alzheimer's dementia. About 66% were women and most were White. Kidney function was normal (eGFR 90 or above) in 147, 60 to 89 in 88 and below 60 in 6.",
+    "sample_size": 242,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional analysis. Plasma amyloid-beta 42, amyloid-beta 40, their ratio, p-tau181, p-tau217, p-tau231, NTA-tau, NfL and GFAP were measured with Simoa assays. eGFR was calculated from plasma creatinine, age and sex. For each biomarker, logistic regression models for amyloid positivity on [18F]AZD4694 PET were compared: biomarker alone, plus age and sex, plus eGFR. Model fit was judged by the Akaike Information Criterion (AIC, lower is better), where a drop of 2 or more counted as significant. Discrimination was judged by the area under the curve (AUC, higher is better).",
+    "design": "cohort study (cross-sectional analysis)"
+  },
+  "outcome": {
+    "description": "The published paper reports that adding eGFR to the biomarker, age and sex did not improve model fit or discrimination for any biomarker. The change in AIC with eGFR ranged from -1.26 for GFAP to 2.01 for the amyloid-beta 42/40 ratio, so none reached the drop of 2. For p-tau217, the strongest predictor, the AUC was 0.900 without eGFR and 0.899 with it (AIC change -0.66). For amyloid-beta 42 the AUC was 0.747 without and 0.754 with eGFR, and for GFAP 0.796 and 0.801. Kidney function was related to the biomarker levels themselves. Lower eGFR went with higher levels of most of them. After adjustment for age and sex this remained significant for amyloid-beta 40, amyloid-beta 42, NfL and GFAP, but not for the three p-tau markers or the amyloid-beta 42/40 ratio. NTA-tau was not related to eGFR in any model. The authors conclude that kidney function \"within the normal to mild impairment range, does not seem to have a clinically relevant impact\" when highly accurate blood biomarkers such as p-tau217 are used."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "blood biomarkers",
+    "kidney function",
+    "eGFR",
+    "amyloid PET",
+    "p-tau217",
+    "prediction model"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Estimated glomerular filtration rate (eGFR)"
+    },
+    {
+      "type": "protein",
+      "name": "Phosphorylated tau 217"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39972340/"
+  },
+  "id": "DF000000066543",
+  "url": "https://deepfind.com/r/DF000000066543",
+  "content_hash": "sha256:9f149995f6d5c103ba7ed7ea7330d7d5990a5c6dd191823706d187e91990906b",
+  "field": "Medicine"
+}

@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study covers six months only. The authors say that this may be too short, since blood amyloid changes by about 1% per year in unimpaired adults. It does not cover people with Alzheimer's disease or memory problems, other kinds of exercise or longer training. Brain amyloid was not measured. Participants were motivated, educated and mostly Caucasian. Change could be calculated for 27 controls, 31 people with moderate and 30 with high intensity exercise. The result is about blood markers and does not show whether exercise affects the risk of dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11493998",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11493998/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "The impact of exercise on blood-based biomarkers of Alzheimer's disease in cognitively unimpaired older adults.",
+      "authors": "Sewell KR, Rainey-Smith SR, Pedrini S, Peiffer JJ, Sohrabi HR, Taddei K et al.",
+      "journal": "GeroScience",
+      "year": "2024",
+      "doi": "10.1007/s11357-024-01130-2",
+      "pmid": "38488949",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Influence of exercise on plasma biomarkers",
+    "evidence_quote": "There were no significant time*group interactions for change in biomarkers from pre- to post-intervention, and this did not differ between APOE ε4 carriers and non-carriers (Table 2)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-12"
+  },
+  "summary": "In a randomised trial in cognitively unimpaired older adults, six months of supervised cycling twice a week did not significantly change blood levels of amyloid, phosphorylated tau, GFAP or neurofilament light compared with an inactive control group (98 people, published paper).",
+  "claim": "Supervised cycling for 50 minutes twice a week for six months, at moderate or high intensity, changes blood levels of Alzheimer's markers (amyloid beta 42 and 40, p-tau181, GFAP, neurofilament light) in cognitively unimpaired older adults, compared with an inactive control group.",
+  "tested_on": {
+    "description": "Ninety-nine cognitively unimpaired people aged 60 to 80 living in the community in Australia, mean age 69.1 years, 55% female. The biomarker analysis used 98, because one person had no body mass index data. People with diabetes or uncontrolled hypertension were left out. About a quarter carried APOE e4, a risk gene for Alzheimer's disease.",
+    "sample_size": 98,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Secondary analysis of a randomised controlled trial (Intense Physical Activity and Cognition study). The groups were high intensity interval cycling (33 people), steady moderate intensity cycling (34) and an inactive control group that got one information session (32). Fasting blood was taken at the start and at six months and measured with an ultrasensitive assay (SIMOA). Mixed models compared change over time between groups by intention to treat, with correction for multiple comparisons.",
+    "design": "randomised controlled trial (secondary analysis)"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference between groups in change over six months for any blood marker. The time by group estimates were 0.62 for amyloid beta 40 (standard error 2.16) and -0.02 for amyloid beta 42 (0.16). They were -0.001 for the 42/40 ratio (0.002), -5.40 for GFAP (4.98), 0.25 for neurofilament light (0.59) and 0.01 for p-tau181 (0.11). Levels are in pg/mL, except the ratio. The result did not differ between carriers and non-carriers of APOE e4. The exercise did raise fitness: peak oxygen uptake rose by 5.60 ml/kg/min with high intensity and 3.09 with moderate intensity, and fell by 0.76 in controls. Change in fitness did not predict change in any marker. At the start of the study, higher neurofilament light went with poorer global cognition, also after correction. The authors conclude that the exercise programme did not influence these markers, and that longer follow-up may be needed to see a change."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "exercise",
+    "blood biomarkers",
+    "prevention",
+    "APOE",
+    "neurofilament light"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Supervised cycling exercise, moderate or high intensity, twice weekly for six months"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38488949/"
+  },
+  "id": "DF000000064991",
+  "url": "https://deepfind.com/r/DF000000064991",
+  "content_hash": "sha256:9df40d8059e641da7ebf910eb4dee76c660670d35dda160aa303a389a9eb0cd3",
+  "field": "Medicine"
+}

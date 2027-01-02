@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000114461",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 test of [123I] MNI-330 brain scans (SPECT) as a marker of amyloid in Alzheimer's disease was stopped with 3 people enrolled: the data did not show it to be \"a useful tool in the detection of AD\" (registry entry).",
+  "claim": "SPECT scans with the tracer [123I] MNI-330 are useful for detecting Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 or over: the trial was open to people with Alzheimer's disease and to healthy people. The registry gives 3 enrolled and does not say how many of each.",
+    "sample_size": 3,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1, open label. The plan was to give the tracer by injection, scan the brain with SPECT over up to 8 hours and compare people with Alzheimer's disease with similarly aged healthy people (about 10 with Alzheimer's disease and 6 healthy were planned). This tests an imaging agent, not a treatment.",
+    "design": "single-group trial"
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Data did not evidence [123I]MNI-330 as a useful tool in the detection of AD.\" No results are posted. A PubMed search for the tracer's name on 27 December 2026 found no paper; it may have been published under another name."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is about one imaging tracer on SPECT, in 3 people. It says nothing about other amyloid tracers or about any treatment. The registry gives no scan results, only this reason."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer Disease",
+    "[123I] MNI-330",
+    "SPECT",
+    "beta-amyloid imaging"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "[123I] MNI-330",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00657813"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00657813",
+    "url": "https://clinicaltrials.gov/study/NCT00657813",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-27",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry by an AI model (Claude Opus 5.6) for DeepFind on 27 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and numbers are the registry's. The stop-reason category is the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Data did not evidence [123I]MNI-330 as a useful tool in the detection of AD.",
+      "briefTitle": "Evaluation of [123I] MNI-330 and SPECT as a Marker of Beta-amyloid Protein Deposition",
+      "officialTitle": "Evaluation of [123I] MNI-330 and Single Photon Emission Computed Tomography (SPECT) as a Marker of Beta-amyloid Protein Deposition in Subjects With Alzheimer Disease in Comparison to Healthy Subjects",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "statusVerifiedDate": "2019-04"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2008-09-30"
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-imaging-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT00657813: protocol section (no results posted)",
+    "evidence_quote": "Data did not evidence [123I]MNI-330 as a useful tool in the detection of AD."
+  },
+  "url": "https://deepfind.com/r/DF000000114461",
+  "content_hash": "sha256:a7eddbe1427bec03d56745b241f44b554d57dee1117f51b2bd9c2242a10caf6e",
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes"
+}

@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only two scans showed the pattern, so the study cannot rule out a real difference. All differences in low glucose use ran towards the diabetes group. Patients came from one hospital and mostly had other illnesses such as cancer or infection. The groups were matched for sex and not for age. Long-term blood sugar control and diabetes drugs were not recorded. Nobody was followed to see who developed Alzheimer's disease, and amyloid and tau were not measured."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12335885",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12335885/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Prospective Assessment of Alzheimer's Disease-Like Hypometabolism Pattern in the Brain of Diabetics in Contrast to Non-diabetics on Positron Emission Tomography-Computed Tomography Images Using Fluorodeoxyglucose in India.",
+      "authors": "Kumar P, Lele VR, Akhtar MJ",
+      "journal": "Cureus",
+      "year": "2025",
+      "doi": "10.7759/cureus.89682",
+      "pmid": "40787193",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, Tables 5 to 9",
+    "evidence_quote": "No statistically significant association was found between the AD-like pattern in the brain on FDG PET-CT and diabetes (P = 0.494)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-08"
+  },
+  "summary": "In a small Indian hospital study of FDG PET brain scans, a low-glucose-use pattern like that of Alzheimer's disease was seen in 2 of 39 patients with diabetes and 0 of 39 without, not a statistically significant difference, and the authors ask for larger studies (78 people, published paper).",
+  "claim": "Indian patients with diabetes show an Alzheimer's-like pattern of reduced brain glucose use on FDG PET-CT scans more often than sex-matched patients without diabetes.",
+  "tested_on": {
+    "description": "78 patients aged 43 to 87 at one hospital in Mumbai, India: 39 with known diabetes (mean age 66.36) and 39 without (mean age 61.15), with 19 men and 20 women in each group. They had been referred for whole-body PET-CT scans because of cancer, infection or inflammation. People with a recent stroke or structural brain abnormalities were excluded.",
+    "sample_size": 78,
+    "sample_unit": "people (39 with diabetes, 39 without)"
+  },
+  "method": {
+    "description": "Prospective observational study with a control group. Each patient had a dedicated brain scan with FDG, a radioactive sugar that shows glucose use. Software compared each scan with an age-matched normal reference, and one experienced physician read it. An Alzheimer's-like pattern meant low glucose use in the posterior cingulate gyrus and precuneus with the sensorimotor cortex spared. Groups were compared with Fisher's exact test or the chi-squared test.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports an Alzheimer's-like pattern in 2 of 39 patients with diabetes (5.1%) and in none of the 39 without, not a statistically significant difference (p = 0.494). Low glucose use in the posterior cingulate gyrus was seen in 4 against 0 patients (p = 0.115) and in the precuneus in 3 against 0 (p = 0.240); two of these 4 and one of these 3 had low use across the whole brain, which did not count as the Alzheimer's-like pattern. Abnormal scans of any kind were found in 41% of patients with diabetes and 25.6% of those without (p = 0.150). Patients with diabetes scored lower on a short test of thinking, the Mini-Mental State Examination (25.28 against 26.82, p = 0.002), but they were also older (p = 0.030). The authors conclude that the Alzheimer's-like pattern is uncommon in Indian patients with diabetes and not significantly associated with diabetes. They ask for larger studies in several centres.",
+    "p_value": 0.494
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "diabetes",
+    "FDG PET",
+    "brain glucose metabolism",
+    "India"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus"
+    },
+    {
+      "type": "method",
+      "name": "Fluorodeoxyglucose PET-CT"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40787193/"
+  },
+  "id": "DF000000068774",
+  "url": "https://deepfind.com/r/DF000000068774",
+  "content_hash": "sha256:bb717d3e3a0356f5bc7d3411f0674ffcd366c138e16274288de738e67e657ffa",
+  "field": "Medicine"
+}

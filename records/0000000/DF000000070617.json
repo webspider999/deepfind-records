@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The patient groups were small, so an association of modest size could have been missed. The authors say this of the mild cognitive impairment, vascular and mixed dementia groups and add that larger groups could lead to different conclusions. The comparison was not adjusted for age, sex or APOE genotype in the reported tables. It covers one BIN1 variant in one fairly homogeneous population, and the authors cite studies in other populations that did find an association."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12732511",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12732511/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "The Diagnostic Reliability of BIN1 and TOMM40 Genotyping in Assessing Dementia Risk.",
+      "authors": "Machowska M, Leszek J, Mikołajczyk-Tarnawa A, Głowacka K, Trypka E, Rąpała M et al.",
+      "journal": "Genes",
+      "year": "2025",
+      "doi": "10.3390/genes16121469",
+      "pmid": "41465142",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Results; full text, section 3 Results, Table 2",
+    "evidence_quote": "Furthermore, the distribution of BIN1 rs744373 alleles did not differ significantly across the analyzed groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-12"
+  },
+  "summary": "A small case-control study in Poland tested whether genotypes of the BIN1 variant rs744373 differ between healthy controls and patients with Alzheimer's disease, mild cognitive impairment or other dementia, and found no statistically significant differences (269 people, published paper).",
+  "claim": "The genotype distribution of BIN1 rs744373 differs between healthy controls and people with Alzheimer's disease, mild cognitive impairment or vascular or mixed dementia, so that genotyping it can serve as an early marker.",
+  "tested_on": {
+    "description": "105 patients of a psychiatry department in Wroclaw, Poland (59 with Alzheimer's disease, 20 with mild cognitive impairment, 26 with vascular or mixed dementia) and 164 cognitively healthy volunteers.",
+    "sample_size": 269,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control study. BIN1 rs744373 and TOMM40 rs2075650 were genotyped from blood DNA by qPCR. Genotype frequencies in each patient group were compared with those of the controls by the chi-square test.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports BIN1 rs744373 genotype frequencies (CT, CC, TT) of 39%, 8.5% and 52.5% in Alzheimer's disease against 37.2%, 10.4% and 52.4% in controls (p = 0.913). The differences from controls were also not significant for mild cognitive impairment (p = 0.526) or vascular and mixed dementia (p = 0.297). BIN1 genotypes were not associated with age at diagnosis, disease duration or cognitive scores either. For the other gene tested, the paper reports a difference: TOMM40 rs2075650 genotypes differed between Alzheimer's disease and controls (GG in 11.8% against 4.9%, p = 0.045), but not for the other patient groups. The authors conclude that only TOMM40 genotyping may serve as an additional marker of Alzheimer's risk.",
+    "p_value": 0.913
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "BIN1",
+    "genetic association",
+    "mild cognitive impairment",
+    "dementia",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "BIN1 (rs744373)"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41465142/"
+  },
+  "id": "DF000000070617",
+  "url": "https://deepfind.com/r/DF000000070617",
+  "content_hash": "sha256:861d526c77f5cd8f758e82e628830c91ba9b653807479e1ad37becd6d96f084c",
+  "field": "Medicine"
+}

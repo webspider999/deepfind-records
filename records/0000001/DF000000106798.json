@@ -1,0 +1,79 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers women of European ancestry only. The outcome joins Alzheimer's disease with dementia in general and rests on clinical and not on brain tissue diagnosis, which the authors name as a limit. The paper gives no confidence interval or power estimate for body mass index, so a small effect could have been missed. The result is about inherited tendency to a high body mass index. It does not test weight in midlife against late life, or losing weight. The authors name low power for gestational diabetes."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9255379",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9255379/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Evaluating the Causal Effects of Gestational Diabetes Mellitus, Heart Disease, and High Body Mass Index on Maternal Alzheimer's Disease and Dementia: Multivariable Mendelian Randomization.",
+      "doi": "10.3389/fgene.2022.833734",
+      "pmid": "35801085"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results of Two-Sample MR Analysis of Exposure Factors and Maternal Dementia, Table 1; Abstract, results",
+    "evidence_quote": "As shown in Table 1, no significant causal relationship between high BMI and maternal dementia was identified using the IVW method (β = 0.0024 ± 0.0043, p = 0.57)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "Mendelian randomisation study: genetically predicted high body mass index was not significantly associated with Alzheimer's disease and dementia in women of European ancestry (26,757 cases, published paper).",
+  "claim": "Genetically predicted high body mass index causes Alzheimer's disease and dementia in women of European ancestry.",
+  "tested_on": {
+    "description": "Published genome-wide summary data from European populations: 26,757 cases described as maternal Alzheimer's disease and dementia from a UK Biobank dataset, and body mass index data on 171,997 women from the GIANT consortium. The text does not give the number of controls."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. 52 genetic variants linked to high body mass index at genome-wide significance served as instruments. The main analysis was the inverse-variance weighted method, with MR-Egger, median and mode methods as further checks. A multivariable analysis with 31 of the variants looked at body mass index together with gestational diabetes and heart disease.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant causal relationship between genetically predicted high body mass index and maternal Alzheimer's disease and dementia: beta 0.0024 ± 0.0043, p = 0.57. A beta above 0 means higher risk. MR-Egger gave beta 0.0027 ± 0.0096, p = 0.78, and the other methods were not significant either. The variants for body mass index gave uneven results (heterogeneity p = 0.034), which the authors handled with a random-effects model. In the multivariable analysis the p-value for body mass index was 0.82 in the text and 0.83 in the table. The two other exposures were not significant in the main analysis: gestational diabetes p = 0.82, with only two variants, and heart disease beta -0.05, p = 0.117. The authors conclude that they found no significant causal relationship between any of the three and maternal Alzheimer's disease and dementia.",
+    "p_value": 0.57
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "Mendelian randomisation",
+    "body mass index",
+    "women"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "body mass index"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35801085/"
+  },
+  "id": "DF000000106798",
+  "url": "https://deepfind.com/r/DF000000106798",
+  "content_hash": "sha256:3173b7fb10b0a306714e7db38d8cc756f8d9a06717a3a3746b9e08af9751348d",
+  "field": "Medicine"
+}

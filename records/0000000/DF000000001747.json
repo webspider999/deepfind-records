@@ -1,11 +1,10 @@
 {
   "format_version": "0.1",
   "id": "DF000000001747",
-  "url": "https://deepfind.com/r/DF000000001747",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 2 trial, \"Study of XL999 in Patients With Metastatic Renal Cell Carcinoma\", measuring Response rate, was terminated; reason given: \"Development of XL999 was stopped due to cardiac toxicities in the subjects\", which an automatic classifier reads as safety or side effects (registry entry).",
+  "summary": "A phase 2 trial of XL999 in metastatic kidney cancer (11 enrolled) was stopped when the drug's whole development was stopped for \"cardiac toxicities in the subjects\"; the registry does not say whether they were seen in this trial's own patients (registry entry).",
   "claim": "In the trial \"Study of XL999 in Patients With Metastatic Renal Cell Carcinoma\", XL999 can be used safely as tested.",
   "tested_on": {
     "description": "Conditions listed in the registry: Renal Cell Carcinoma",
@@ -18,17 +17,15 @@
     "preregistered": false
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Development of XL999 was stopped due to cardiac toxicities in the subjects\". Results posted on ClinicalTrials.gov: no."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Development of XL999 was stopped due to cardiac toxicities in the subjects\". Results posted on ClinicalTrials.gov: no. The entry says the drug's development was stopped. Its words could mean this trial's patients or those of the whole programme."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
-    "Safety and Side Effects"
+    "Another Study"
   ],
-  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
-  "counts_against_claim": "yes",
   "transferability": {
     "scope": "unknown",
-    "does_not_apply_when": null
+    "does_not_apply_when": "Does not say that heart problems occurred in this trial. It is not evidence that XL999 is safe."
   },
   "confidence_tier": "registry",
   "field": "Medicine",
@@ -66,8 +63,8 @@
     "record_id": "NCT00277316",
     "url": "https://clinicaltrials.gov/study/NCT00277316",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the intervention names, controls dropped); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-26",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 26 December 2026, starting from the record's earlier version. The summary, claim, descriptions and limits are the model's wording or the earlier version's; quoted words and all numbers are the registry's. The stop-reason categories are the model's reading of the entry; the registry's stop reason is kept word for word in original_labels.whyStopped.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Development of XL999 was stopped due to cardiac toxicities in the subjects",
@@ -93,7 +90,16 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2007-06"
+    "result": "2007-06",
+    "updated": "2027-01-02"
   },
-  "content_hash": "sha256:e1613080d1e8e8dcba7003ba2353742ef63dc46f5d7be9a51455665fc7b94db5"
+  "url": "https://deepfind.com/r/DF000000001747",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "live-corrections, 2026-12-26",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT00277316: protocol section (no results posted)"
+  },
+  "content_hash": "sha256:6fccfa660b06fbffb8bdc6f79ca76b372509d2af87215ce355e3590b7fe1611a",
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear"
 }

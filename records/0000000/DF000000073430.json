@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One time point in one community cohort without dementia, so it does not cover people with Alzheimer's disease or change over time. Only this haplotype was tested, and carriers of one and two minor alleles were pooled because few people had two. The result for people under 60 comes from an interaction analysis, and the paper mentions no correction for multiple testing. The study did not measure AQP4 levels, channel position or brain fluid clearance."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "original_labels": {
+      "licence_checked_in": "the paper's own licence statement in PubMed Central, and Europe PMC",
+      "title": "Influence of an AQP4 haplotype and sleep duration on early Alzheimer's disease.",
+      "authors": "Palatsides EL, Yiallourou S, Himali D, Cavuoto MG, Baril AA, Yang Q et al.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "year": "2026",
+      "doi": "10.1002/alz.71540",
+      "pmid": "42222915",
+      "article_types": [
+        "Journal Article"
+      ]
+    },
+    "record_id": "PMC13239115",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13239115/",
+    "licence": "CC BY 4.0"
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Results; full text, section 3.2 and Table 2",
+    "evidence_quote": "AQP4 was not associated with Aβ or tau burden in the overall sample."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-06"
+  },
+  "summary": "In 450 dementia-free adults, carriers of the minor form of an AQP4 gene haplotype did not have significantly lower amyloid or tau on brain PET scans than non-carriers overall, though tau was lower in carriers under 60 (published paper).",
+  "claim": "Dementia-free adults who carry the minor allele of an AQP4 haplotype (tagged by rs335931, rs335929 and rs16942851) have lower amyloid and tau burden on PET scans than people with two major alleles.",
+  "tested_on": {
+    "description": "450 dementia-free participants of the Framingham Heart Study (Offspring and Generation 3 cohorts, United States), mean age 58 years, 54% women. 308 had two major alleles and 142 carried at least one minor allele. Tau scans covered up to 354 of them.",
+    "sample_size": 450,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Analysis of genotype and PET data collected in the Framingham Heart Study. Amyloid was measured with Pittsburgh Compound B and tau with flortaucipir. Linear regression compared carriers with non-carriers, adjusted for age, age squared, sex, APOE e4 status and scanner. Interactions with age (under 60 against 60 or older) and sex were also tested.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association in the whole sample. For carriers against non-carriers, the amyloid coefficient was 0.005 (95% CI −0.012 to 0.021, p = 0.585, 450 people). For tau, where a negative value means less tau in carriers, it was −0.007 in the medial temporal lobe (95% CI −0.023 to 0.009, p = 0.391, 354 people). The entorhinal, rhinal, inferior temporal and fusiform regions were not significant either (p = 0.247 to 0.672). Age changed the tau result (interaction p = 0.008 to 0.040): carriers under 60 had significantly lower tau, while at 60 or older the estimates pointed the other way with wide intervals. There was no significant age interaction for amyloid (p = 0.546) and no significant sex interaction. AQP4 also modified the relation between short sleep (6 hours or less) and medial temporal lobe tau, with minor allele carriers who slept short tending to have higher tau (β = 0.032, 95% CI −0.002 to 0.065, p = 0.061) and homozygote majors lower tau (β = −0.018, 95% CI −0.038 to 0.002, p = 0.084), so the minor allele is not favourable in every context. The authors conclude that the link between AQP4 and tau depends on age and sleep, and that the minor allele may be protective at younger ages."
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "AQP4",
+    "amyloid PET",
+    "tau PET",
+    "genetics"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "AQP4"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42222915/"
+  },
+  "id": "DF000000073430",
+  "url": "https://deepfind.com/r/DF000000073430",
+  "content_hash": "sha256:d991dcc07941a8f1189660d78f9bec0386906d6a3ef9bdeaf9a1012f6225c92c",
+  "field": "Medicine"
+}

@@ -1,0 +1,105 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This does not show what happens in people. Only arterioles that already carried vascular amyloid at baseline were followed, so the study does not test whether HAE-4 prevents new vascular deposits. The imaged field was small and near the pial surface, unlike the whole cortex measured after death. The mice were 10 months old with a moderate amyloid burden and had no baseline deficit in vessel function, so recovery from an established deficit was not testable. Dosing ran 12 weeks at one dose and route. The post-mortem part of this cohort was underpowered by the authors' own account, and sex was tested only at the final session."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13488262",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488262/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Longitudinal multiphoton imaging of cerebral amyloid angiopathy in response to anti-ApoE4 immunotherapy in mice.",
+      "authors": "Bonnar O, Saadi F, Sanchez-Mico MV, Hanlin LH, Vom Eigen KA, Mumbi N et al.",
+      "journal": "Molecular neurodegeneration",
+      "year": "2026",
+      "doi": "10.1186/s13024-026-00957-x",
+      "pmid": "42277961",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, subsections on CAA removal and vascular function, and Fig. 1C",
+    "evidence_quote": "Vascular fibrillar Aβ under the cranial window conversely increased over time either with or without HAE-4 treatment and there was no treatment-associated improvement in vascular function in cortical arterioles in the areas measured in vivo."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-06"
+  },
+  "summary": "In 5xFAD x APOE4 mice given weekly 50 mg/kg anti-ApoE4 antibody HAE-4 from 10 months, amyloid coverage of the same imaged pial arterioles rose in both groups over 12 weeks and no vascular measure differed, though total cortical amyloid fell (7 to 10 mice per group, published paper).",
+  "claim": "Weekly intraperitoneal anti-ApoE4 antibody HAE-4 at 50 mg/kg for 12 weeks from 10 months of age removes existing fibrillar amyloid from pial arterioles and improves the function of those vessels in 5xFAD x APOE4 mice, compared with a control antibody.",
+  "tested_on": {
+    "description": "Male and female 5XFAD+/+ / APOE4+/+ mice, called 5xE4, from a cross of 5xFAD mice with human APOE4 knock-in mice. Cranial windows were implanted at 9 to 10 months of age and dosing began at 10 months, when the mice carry a moderate amount of fibrillar vascular amyloid. Littermates without the 5xFAD mutations served as an extra control group."
+  },
+  "method": {
+    "description": "Controlled animal experiment with a blinded experimenter. Mice had a chronic cranial window over the visual cortex and received weekly intraperitoneal HAE-4 or control IgG at 50 mg/kg for 12 weeks, with 7 to 10 mice per group for the amyloid measures and 6 to 10 per group for the vascular function measures. Littermate APOE4 mice without 5xFAD got PBS. The same pial arterioles and the same plaques were imaged by multiphoton microscopy before the first dose and monthly, with amyloid labelled by methoxy-X04 and the blood plasma by FITC-dextran. Measures were vessel amyloid coverage, plaque area, vessel diameter, beat-to-beat pulsatility, low frequency vasomotion and dilation to a flashing checkerboard, compared by two-way repeated measures analysis of variance or mixed effects models. Brains were then stained for amyloid and for iron, with 4 to 8 mice per group. A separate cohort of 17 to 21 mice per group, without windows, received the same doses from 8 to 10 months of age.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that amyloid coverage of the imaged pial arterioles did not fall with HAE-4 and instead rose with age in both groups (1 month against 3 months, p = 0.01), with no statistically significant effect of treatment. Total fibrillar plaque area in the imaged field showed no statistically significant effect of treatment. When plaques were split into four equal size groups, the smallest shrank with HAE-4 (p = 0.001), while the three larger groups did not. Vessel diameter, cardiac pulsatility, low frequency vasomotion and the dilation to visual stimulation showed no statistically significant difference between groups at baseline or across treatment. Post-mortem, cortical amyloid area and plaque area were lower with HAE-4, vascular amyloid was numerically lower without reaching significance, and iron positive tissue, a marker of bleeding, did not differ. In the separate cohort without windows, plaques and vascular amyloid were both lower with HAE-4, with more reactive microglia around vessel amyloid. The authors conclude that HAE-4 appeared to remove some plaque amyloid but did not measurably clear vascular amyloid or change vessel function in the areas measured in the living animal."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "cerebral amyloid angiopathy",
+    "immunotherapy",
+    "apolipoprotein E",
+    "amyloid beta",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "HAE-4 anti-ApoE4 antibody"
+    },
+    {
+      "type": "protein",
+      "name": "apolipoprotein E4"
+    },
+    {
+      "type": "model",
+      "name": "5xFAD x APOE4 knock-in mouse"
+    },
+    {
+      "type": "method",
+      "name": "in vivo multiphoton microscopy"
+    },
+    {
+      "type": "condition",
+      "name": "Cerebral Amyloid Angiopathy"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42277961/"
+  },
+  "id": "DF000000074497",
+  "url": "https://deepfind.com/r/DF000000074497",
+  "content_hash": "sha256:246adda62a062127c1335b1f7e9c0400a427553cf225c7346e3eee473a901069",
+  "field": "Medicine"
+}

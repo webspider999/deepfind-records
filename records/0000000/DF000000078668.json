@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 25 people with Alzheimer's disease had late-onset depression, and the wide intervals leave room for a sizeable link. The authors say that CT is less sensitive than MRI and may have missed subtle white matter changes. They call it equally likely that white matter damage from dementia itself hides that of depression. People were scanned once, on average about five years after dementia began, so nothing is shown about cause or change over time. Early episodes of depression may have gone unreported, and severity was not known. The study does not cover older people without dementia, in whom other studies did find a link."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3178151",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3178151/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "Striatal Hypodensities, Not White Matter Hypodensities on CT, Are Associated with Late-Onset Depression in Alzheimer's Disease.",
+      "authors": "Brommelhoff JA, Spann BM, Go JL, Mack WJ, Gatz M",
+      "journal": "Journal of aging research",
+      "year": "2011",
+      "doi": "10.4061/2011/187219",
+      "pmid": "21949906",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; numbers in full text, sections 3.5 and 3.6, Tables 3 to 6",
+    "evidence_quote": "There were no significant differences in frontal lobe deep white matter or subcortical white matter."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2011"
+  },
+  "summary": "In a Swedish twin study of people with Alzheimer's disease, the 25 with late-onset depression did not have significantly more low-density white matter areas on CT brain scans than the 95 without depression, although they had more such spots in the striatum (published paper).",
+  "claim": "Among people with Alzheimer's disease, those whose first depression came at age 60 or later have more low-density areas in the frontal deep white matter and the subcortical white matter on CT brain scans than those who never had depression.",
+  "tested_on": {
+    "description": "Twins aged 65 and older with dementia from the Study of Dementia in Swedish Twins (HARMONY). Of 182 people with usable CT scans, 127 had Alzheimer's disease. Of these, 25 with late-onset depression were compared with 95 without a history of depression. The same tests were done in people with any type of dementia, 36 against 132. Major strokes on the scan were excluded.",
+    "sample_size": 120,
+    "sample_unit": "people with Alzheimer's disease (25 with late-onset depression, 95 without depression)"
+  },
+  "method": {
+    "description": "Cross-sectional study. Two raters who did not know the diagnosis scored low-density areas (hypodensities, a sign of tissue damage) on CT scans in the frontal deep white matter, the subcortical white matter and the striatum, a deep grey matter region. History of depression came from hospital registers, medical records and informants. White matter was compared by logistic regression adjusted for sex, or for age and twin type. Striatal counts were compared by analysis of variance.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between late-onset depression and white matter hypodensities. In Alzheimer's disease, large merged frontal areas were present in 36.0% of those with late-onset depression and 23.2% of those without (odds ratio 1.83, 95% interval 0.70 to 4.79). For any frontal area the odds ratio was 0.88 (0.35 to 2.25), and for more severe subcortical change 1.16 (0.48 to 2.58). Results were also not significant for all dementias together and for depression at any time after 60. The other hypothesis held in Alzheimer's disease. Those with late-onset depression had more striatal hypodensities (mean 0.96 against 0.42, p = 0.03), but across all dementias this was not significant (p = 0.07). The authors call the lack of white matter findings \"surprising\".",
+    "effect": {
+      "measure": "odds ratio of merged (confluent) frontal deep white matter hypodensities, late-onset depression against no depression, in Alzheimer's disease, adjusted for sex (above 1 = more common with depression)",
+      "value": 1.83,
+      "interval_low": 0.7,
+      "interval_high": 4.79,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "late-onset depression",
+    "white matter",
+    "CT scan",
+    "striatum",
+    "dementia"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "White matter hypodensities on CT"
+    },
+    {
+      "type": "condition",
+      "name": "Depression"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/21949906/"
+  },
+  "id": "DF000000078668",
+  "url": "https://deepfind.com/r/DF000000078668",
+  "content_hash": "sha256:09a600789e8594010f6ac8f937990ff18f500821448b9644979d0f8dfd7a7e94",
+  "field": "Medicine"
+}

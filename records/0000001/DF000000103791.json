@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that explaining about 18% of the variance in cholesterol may not be enough to find an association, and that a bigger sample may be needed. The intervals are wide, above all in PREVENT-AD, so moderate associations are not ruled out. All models were adjusted for APOE-ε4, so the score's link to Alzheimer's disease through that variant is not tested. The result covers people of European ancestry. It concerns inherited cholesterol variants, not measured cholesterol in midlife or cholesterol-lowering treatment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8623969",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8623969/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Association of a Total Cholesterol Polygenic Score with Cholesterol Levels and Pathological Biomarkers across the Alzheimer's Disease Spectrum.",
+      "authors": "Nilsson NIV, Picard C, Labonté A, Köbe T, Meyer PF, Villeneuve S et al.",
+      "journal": "Genes",
+      "year": "2021",
+      "doi": "10.3390/genes12111805",
+      "pmid": "34828411",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, 3.7; numbers in Table 2",
+    "evidence_quote": "We did not find any significant effect of TC-PGS on the risk of becoming Aβ(+) in neither PREVENT-AD, ADNI, nor ROSMAP."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-11"
+  },
+  "summary": "Genetic study in three cohorts of older people: a score adding up many gene variants linked to blood cholesterol was not significantly associated with having Alzheimer's amyloid pathology, or with measures of amyloid and tau in spinal fluid and on brain scans (published paper).",
+  "claim": "A higher polygenic score for blood total cholesterol is associated with more Alzheimer's disease pathology, measured as amyloid positivity and as amyloid and tau markers in spinal fluid and on PET scans, in older people of European ancestry.",
+  "tested_on": {
+    "description": "Older people of European ancestry in three cohorts: PREVENT-AD (306 healthy people with a family history of Alzheimer's disease, Canada), ADNI (401 people with a family history) and ROSMAP (547 people with brain examination after death, United States). Amyloid status was known for 98, 271 and 535 of them."
+  },
+  "method": {
+    "description": "Genetic association study with already collected cohort data. The score was built from a published meta-analysis of genome-wide studies of total cholesterol. A cut-off of p = 1 × 10^-6 for including variants was chosen because it explained cholesterol best in PREVENT-AD. The score was tested against amyloid status (by PET, by spinal fluid ratio or at autopsy) and against spinal fluid and PET markers. Regressions were adjusted for age, ancestry and APOE-ε4 status, with sex and, where recorded, statin use.",
+    "design": "genetic association study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant association between the score and amyloid positivity. The odds ratios (above 1 means a higher risk) were 0.50 in PREVENT-AD (95% CI 0.07 to 3.24, p = 0.25), 0.82 in ADNI (0.40 to 1.66, p = 0.58) and 0.95 in ROSMAP (0.66 to 1.37, p = 0.77). Interactions with sex and statin use were not significant either. The score was not significantly associated with amyloid or tau markers in spinal fluid in PREVENT-AD or ADNI, or with amyloid or tau PET in PREVENT-AD. In people with amyloid pathology it was not significantly associated with cognitive impairment (odds ratio 1.08, p = 0.86 in ADNI, and 0.76, p = 0.34 in ROSMAP). The score did work for cholesterol itself. It explained 6.9% of the variance in cholesterol levels in PREVENT-AD, and 18.2% in women there who took no statin. In ADNI the best score explained 4.1%, at another cut-off (0.01). In men who took no statin no score was significantly associated with cholesterol levels in either cohort. The authors conclude that they found no provable significant association with Alzheimer's disease, in pathology or in cognition."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "cholesterol",
+    "polygenic score",
+    "amyloid",
+    "tau",
+    "genetics"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "total cholesterol polygenic score"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34828411/"
+  },
+  "id": "DF000000103791",
+  "url": "https://deepfind.com/r/DF000000103791",
+  "content_hash": "sha256:89eddaa824e8e676385fc33658f874512ce1bb92162f0c4869079af4be36b0bf",
+  "field": "Medicine"
+}

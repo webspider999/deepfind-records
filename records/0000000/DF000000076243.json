@@ -1,0 +1,106 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call this a pilot study. Only 54 people had psychosis, so a modest overall association could have been missed. Few participants had Alzheimer's dementia, and the authors say the link may differ by diagnosis. Blood was drawn from 13.92 years before to 4.25 years after psychosis began, so timing and cause cannot be settled. Psychosis was taken from a questionnaire, not formal criteria. Other clocks, brain tissue and more diverse populations were not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13776557",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13776557/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Peripheral Blood Epigenetic Age Acceleration is Associated With Psychosis in Female APOE4 Carriers With Mild Cognitive Impairment and Alzheimer's Disease: A Pilot Study.",
+      "authors": "Kwan D, Rashidi-Ranjbar N, Marinas JE, Namasivayam A, Churchill N, Fornazzari LR et al.",
+      "journal": "Journal of geriatric psychiatry and neurology",
+      "year": "2027",
+      "doi": "10.1177/08919887261424535",
+      "pmid": "41653475",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, and Table 2",
+    "evidence_quote": "In multivariable logistic regression models adjusted for sex, APOE4 carrier status, smoking status, and MMSE score (main effects model), EAA was not associated with psychosis for any of the 3 clocks (Table 2)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2027-01"
+  },
+  "summary": "In 418 people with mild cognitive impairment (91.6%) or Alzheimer's (ADNI), faster biological ageing by three blood DNA methylation clocks was not significantly associated with psychosis overall; one clock, PhenoAge, was in female APOE4 carriers (11 with psychosis, published paper).",
+  "claim": "Epigenetic age acceleration in blood (PhenoAge, Horvath or Hannum clock) is associated with higher odds of psychosis in people with mild cognitive impairment or Alzheimer's disease as a whole.",
+  "tested_on": {
+    "description": "418 participants of the Alzheimer's Disease Neuroimaging Initiative (ADNI) with a clinical diagnosis of mild cognitive impairment (91.6%) or Alzheimer's disease. 54 of them (12.9%) had psychosis. Mean age was 75.46 years with psychosis and 73.74 without, and 98.6% of the sample described themselves as White.",
+    "sample_size": 418,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Analysis of already collected ADNI data. Epigenetic age was worked out from DNA methylation in the earliest blood sample with three clocks. PhenoAge was chosen in advance as the main one. Age acceleration is the part of epigenetic age that actual age does not explain. Psychosis meant hallucinations or delusions at any visit on the Neuropsychiatric Inventory Questionnaire. Logistic regression adjusted for sex, APOE4 status, Mini-Mental State score and smoking. A second model tested whether the link differed by sex and APOE4 status, because the authors expected it above all in female APOE4 carriers.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association in the whole group for any clock. Odds ratios for psychosis per 5 years of acceleration were 1.11 for PhenoAge (95% CI 0.90 to 1.37, P = 0.316), 1.13 for Horvath (95% CI 0.90 to 1.43, P = 0.294) and 0.98 for Hannum (95% CI 0.80 to 1.21, P = 0.865). Above 1 means higher odds. For PhenoAge only, the link differed by sex and APOE4 status (P = 0.013). In the 84 female APOE4 carriers, 11 of them with psychosis, the odds ratio was 1.76 (95% CI 1.07 to 2.89, P = 0.025). It was not significant in the other three subgroups. With mild cognitive impairment alone, the result in female carriers just missed significance (1.64, P = 0.052). No correction for testing three clocks was applied. The authors conclude that PhenoAge may serve as a marker of psychosis among female APOE4 carriers, and call the finding preliminary.",
+    "p_value": 0.316,
+    "effect": {
+      "measure": "odds ratio for psychosis per 5 years of PhenoAge age acceleration, whole group, adjusted (above 1 means higher odds)",
+      "value": 1.11,
+      "interval_low": 0.9,
+      "interval_high": 1.37,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "psychosis",
+    "epigenetic clock",
+    "DNA methylation",
+    "APOE4"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "epigenetic age acceleration (PhenoAge, Horvath and Hannum clocks)"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Psychotic Disorders"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41653475/"
+  },
+  "id": "DF000000076243",
+  "url": "https://deepfind.com/r/DF000000076243",
+  "content_hash": "sha256:088043b387ff97487dbd2ec5547936b7d27246285e5fa569faf1d618c0d5e7ac",
+  "field": "Medicine"
+}

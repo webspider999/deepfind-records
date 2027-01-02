@@ -1,14 +1,13 @@
 {
   "format_version": "0.1",
   "id": "DF000000009507",
-  "url": "https://deepfind.com/r/DF000000009507",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 2 trial, \"Basiliximab Maintenance in Ulcerative Colitis\" (88 enrolled), measuring only safety, was terminated; reason given: \"lack of efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "summary": "A phase 2 maintenance trial of basiliximab in ulcerative colitis (88 enrolled, no comparison group) was stopped for \"lack of efficacy\"; its registered main outcome was only safety, and the registry does not say whose results that rests on (registry entry).",
   "claim": "In the trial \"Basiliximab Maintenance in Ulcerative Colitis\", Basiliximab shows a benefit (this trial's primary outcomes measure only safety).",
   "tested_on": {
-    "description": "Conditions listed in the registry: Ulcerative Colitis",
+    "description": "Conditions listed in the registry: Ulcerative Colitis. People who had completed an earlier basiliximab study and whose colitis was in response or remission.",
     "sample_size": 88,
     "sample_unit": "participants enrolled"
   },
@@ -18,17 +17,15 @@
     "preregistered": false
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"lack of efficacy\". Results posted on ClinicalTrials.gov: no."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"lack of efficacy\". Results posted on ClinicalTrials.gov: no. The trial had one group and its one main outcome was safety. Efficacy was a secondary aim. The entry does not say whether the judgment came from this trial or from an earlier one."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
-    "Negative"
+    "No Context"
   ],
-  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
-  "counts_against_claim": "yes",
   "transferability": {
     "scope": "unknown",
-    "does_not_apply_when": null
+    "does_not_apply_when": "Does not settle whether basiliximab works in ulcerative colitis: this trial had no comparison group and its main outcome was safety."
   },
   "confidence_tier": "registry",
   "field": "Medicine",
@@ -56,8 +53,8 @@
     "record_id": "NCT01061996",
     "url": "https://clinicaltrials.gov/study/NCT01061996",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-26",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 26 December 2026, starting from the record's earlier version. The summary, claim, descriptions and limits are the model's wording or the earlier version's; quoted words and all numbers are the registry's. The stop-reason categories are the model's reading of the entry; the registry's stop reason is kept word for word in original_labels.whyStopped.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "lack of efficacy",
@@ -83,7 +80,16 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2008-12"
+    "result": "2008-12",
+    "updated": "2027-01-02"
   },
-  "content_hash": "sha256:518109cc2e34636954b7af75f75f47135655a1839d339cf5c6f9f54b57f855fb"
+  "url": "https://deepfind.com/r/DF000000009507",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "live-corrections, 2026-12-26",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT01061996: protocol section (no results posted)"
+  },
+  "content_hash": "sha256:3e2895a6ef8edd692d9b955b451fb023139b55a2b30322b63fba9e992dc96b8d",
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear"
 }

@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Groups were small, and the authors say that the number of animals in the tracer and messenger RNA experiments was low. Less than 50% of the binding could be blocked, and the authors point to the low number of receptors in the brain. The whole hemisphere was measured, so a local rise near plaques is not ruled out. The tracers were not tested in living mice, and no mice lacking the receptor were used to confirm that antibody and tracers are specific. One mouse line. The result does not show what these tracers do in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9561934",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9561934/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Evaluation of cannabinoid type 2 receptor expression and pyridine-based radiotracers in brains from a mouse model of Alzheimer's disease.",
+      "authors": "Kecheliev V, Spinelli F, Herde A, Haider A, Mu L, Klohs J et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2022",
+      "doi": "10.3389/fnagi.2022.1018610",
+      "pmid": "36248003",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, first paragraph; numbers in section Results, on whole-brain levels of specific binding",
+    "evidence_quote": "However, no significant difference in CB_2_R levels was observed at the whole-brain level measured either by using autoradiography or by mRNA analysis in arcAβ compared to NTL mice at 6, 17, and 24 months of age."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In slices of arcAβ Alzheimer's model mouse brains, two tracers for the cannabinoid type 2 receptor did not bind significantly more than in littermates' brains at 6, 17 or 24 months, in small groups of 3 to 6 mice, although antibody staining for the receptor was much higher (published paper).",
+  "claim": "Whole-hemisphere specific binding of the cannabinoid type 2 receptor tracers [18F]RoSMA-18-d6 and [11C]RSR-056 is higher in brain slices of arcAβ mice than of non-transgenic littermates at 6, 17 or 24 months of age.",
+  "tested_on": {
+    "description": "Brain tissue of arcAβ mice, which carry human APP with the Swedish and Arctic mutations and develop amyloid plaques and amyloid in brain vessels, and of non-transgenic littermates. The study used 20 mice of each kind, both sexes, aged 6, 17 or 24 months."
+  },
+  "method": {
+    "description": "Controlled comparison of mouse brain tissue. Brain slices were incubated with 0.5 nM [18F]RoSMA-18-d6 or 2 nM [11C]RSR-056 (autoradiography, no scan of living mice). Specific binding was total binding minus binding with the blocking drug GW405833. It was measured over the whole hemisphere. Messenger RNA of the receptor gene Cnr2 was measured in the other hemisphere. Antibody staining of the receptor was done at 17 months only, in 3 mice per group. Groups were compared by two-way ANOVA.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in tracer binding between littermates and arcAβ mice, without giving p-values. For [18F]RoSMA-18-d6, binding in littermates against arcAβ mice was 0.19 against 0.18 pmol/g tissue at 6 months, 0.22 against 0.19 at 17 months and 0.20 against 0.22 at 24 months. For [11C]RSR-056 it was 0.11 against 0.12, 0.18 against 0.13 and 0.14 against 0.15. Cnr2 messenger RNA also did not differ significantly at any age. In contrast, antibody staining for the receptor at 17 months was about 4 to 10 times higher in arcAβ mice in the cortex, hippocampus and thalamus (all p < 0.0001, 3 mice per group), on microglia and astrocytes and most of all inside plaques. The authors conclude that better binding properties will be needed for tracers of this receptor to detect subtle changes in an Alzheimer's animal model."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "cannabinoid type 2 receptor",
+    "PET tracer",
+    "autoradiography",
+    "neuroinflammation",
+    "arcAβ mice"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "[18F]RoSMA-18-d6"
+    },
+    {
+      "type": "other",
+      "name": "[11C]RSR-056"
+    },
+    {
+      "type": "protein",
+      "name": "cannabinoid type 2 receptor (CB2R)"
+    },
+    {
+      "type": "gene",
+      "name": "Cnr2"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36248003/"
+  },
+  "id": "DF000000108835",
+  "url": "https://deepfind.com/r/DF000000108835",
+  "content_hash": "sha256:1dd39d55b74f32a808ae371dc18260f407e47d6130d4bed183a2d7953ced90d5",
+  "field": "Medicine"
+}

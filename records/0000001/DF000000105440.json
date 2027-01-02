@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers people without cognitive impairment over about 2 years, so it does not show what evolocumab does in Alzheimer's disease or over longer periods. The authors say that few people had two ε4 copies and that the tested subset was small, which limited the power to find a difference by genotype. Self-reported change was asked once, at the end, and may be affected by recall. Everyone was on statins, so lipid lowering against none was not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9000128",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9000128/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "No association between APOE genotype and lipid lowering with cognitive function in a randomized controlled trial of evolocumab.",
+      "authors": "Korthauer LE, Giugliano RP, Guo J, Sabatine MS, Sever P, Keech A et al.",
+      "journal": "PloS one",
+      "year": "2022",
+      "doi": "10.1371/journal.pone.0266615",
+      "pmid": "35404972",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Discussion, last paragraph; Results, Tables 2 and 3",
+    "evidence_quote": "In summary, we report that APOE genotype did not significantly moderate the relationship between combination evolocumab and statin therapy and patient-reported or objective cognition in this large, randomized controlled trial."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "Genetic analysis of a randomised trial of evolocumab added to statins: no statistically significant difference by APOE ε4 genotype in the drug's effect on cognition in people with cardiovascular disease and no dementia (13,481 people, 835 of them given cognitive tests, published paper).",
+  "claim": "APOE ε4 carriers with stable cardiovascular disease and no cognitive impairment have a greater cognitive benefit from evolocumab added to statin therapy, compared with placebo added to statin therapy, than people who do not carry APOE ε4.",
+  "tested_on": {
+    "description": "13,481 genotyped people from the FOURIER trial, 28% of them ε4 carriers, aged 40 to 85 years with atherosclerotic cardiovascular disease and on statins. People with mild cognitive impairment or dementia were excluded. A subset of 835 took computerised cognitive tests in the EBBINGHAUS study.",
+    "sample_size": 13481,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Double-blind randomised trial of evolocumab injections (140 mg every 2 weeks or 420 mg every month) or placebo, added to statin therapy, with a median follow-up of 2.2 years. At the end, participants rated their change in memory and executive functioning since the start on the Everyday Cognition Scale. The subset did CANTAB tests repeatedly. Adjusted models tested whether the effect of treatment differed by APOE ε4 genotype (interaction).",
+    "design": "genetic subgroup analysis of a randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant interaction between APOE genotype and treatment for self-reported memory (p = 0.30), executive functioning (p = 0.74) or total score (p = 0.92), nor for any CANTAB test (p = 0.08 to 0.69) or the CANTAB composite (p = 0.74). When the arms were looked at separately, self-reported memory decline rose with the number of ε4 alleles on placebo (p = 0.003 for trend, odds ratio 1.46, 95% CI 1.03 to 2.08, for two ε4 copies against none) but not significantly on evolocumab (p = 0.50, odds ratio 1.18, 95% CI 0.83 to 1.66). The authors conclude that APOE genotype did not significantly moderate the relationship between treatment and cognition. They regard the pattern in the separate arms as preliminary evidence for their hypothesis and a guide for future research."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "APOE",
+    "evolocumab",
+    "PCSK9 inhibitor",
+    "cognition",
+    "pharmacogenetics"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Evolocumab"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35404972/",
+    "registration": "https://clinicaltrials.gov/study/NCT01764633"
+  },
+  "id": "DF000000105440",
+  "url": "https://deepfind.com/r/DF000000105440",
+  "content_hash": "sha256:0cc0228fbd2ec2be516c42551a7875417c109adb79ac0db05db813f7878779b3",
+  "field": "Medicine"
+}

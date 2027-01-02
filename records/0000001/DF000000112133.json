@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In a feasibility trial with one day centre per arm, 8 weekly play sessions brought no statistically significant gain over usual care in overall cognition (Montreal Cognitive Assessment) at 2 months in dementia, but memory was significantly better (30 enrolled, registry entry and published paper).",
+  "claim": "Eight weekly group sessions of cognitive stimulating play improve overall cognition (Montreal Cognitive Assessment after 2 months) more, compared with usual day-centre care, in people aged 65 or over with early to moderate dementia.",
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "play intervention",
+    "cognitive stimulation",
+    "non-drug",
+    "feasibility trial"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "cognitive stimulating play intervention"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    }
+  ],
+  "id": "DF000000112133",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This was a feasibility trial, too small to rule out an effect on overall cognition, and only two centres were randomised, so differences between the centres cannot be told apart from the effect of play. 15 of 18 and 11 of 12 people completed the study. It says nothing about more or longer sessions, or about people with Alzheimer's disease alone. Because memory storage and retrieval improved significantly, the flat overall score does not show that play has no effect on cognition."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Play Intervention for Dementia for Promoting Cognitive Function: A Feasibility Study",
+      "officialTitle": "Play Intervention for Dementia for Promoting Cognitive Function",
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-10-23",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02846415",
+    "record_id": "NCT02846415",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 30370782",
+    "evidence_quote": "Adjusted Post-test Score of Montreal Cognitive Assessment Scale After 2 Months of Intervention"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017-12-31"
+  },
+  "tested_on": {
+    "description": "30 people aged 65 or over with early to moderate dementia of any type (Global Deterioration Scale stage 4 to 6), living in the community and attending one of two day-care centres; the sponsor is a Hong Kong university. Alzheimer's disease was not reported separately.",
+    "sample_size": 30,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Randomised by centre: one day-care centre was allotted to play sessions (18 people) and one to a waiting list with the centre's usual care (12 people). The play group had 8 weekly sessions of 45 to 75 minutes with toys, led by a play specialist with trained play assistants and centre staff. Care providers and outcome assessors were blinded, the participants were not.",
+    "design": "cluster randomised trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, Montreal Cognitive Assessment after 2 months (mean adjusted for the starting score; 0 to 30, higher is better): play 8.84 (n=18), usual care 7.40 (n=12). The entry posts no test of the difference; the published paper reports that it was not statistically significant, and neither was verbal fluency (adjusted means 14.34 and 13.16, higher is better). Memory favoured play in the paper: storage was 5.92 points higher than with usual care (95% confidence interval 1.83 to 9.91; p=.006) and retrieval 4.12 points higher (0.75 to 7.50; p=.018). Serious adverse events: 0 of 18 with play and 0 of 12 with usual care. The authors call it a feasibility trial with a first look at efficacy, and found the programme feasible."
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02846415",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30370782/"
+  },
+  "url": "https://deepfind.com/r/DF000000112133",
+  "content_hash": "sha256:65b68787f53420789c1dcf4f78b093f73972e73bcfe1047096b1298209c95a9d"
+}

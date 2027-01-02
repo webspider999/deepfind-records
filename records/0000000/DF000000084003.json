@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 16 patients had no or mild left-side atrophy and 17 on the right, and the authors say the higher weight with more atrophy must be read carefully for that reason. All patients took a cholinesterase inhibitor, which the authors say may have protected against weight loss. Weight before the diagnosis was not known, atrophy was scored only once, and 79 patients were left at 42 months. The result does not cover untreated people, severe Alzheimer's disease, other brain regions, or change in atrophy over time."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4386098",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4386098/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "The relationship of weight change trajectory with medial temporal lobe atrophy in patients with mild Alzheimer's disease: results from a cohort study.",
+      "authors": "Droogsma E, van Asselt D, Bieze H, Veeger N, De Deyn PP",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2015",
+      "doi": "10.1186/s13195-015-0098-1",
+      "pmid": "25848400",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; full text, section Results, Relationship of left MTA with the trajectory of weight change, Tables 3 and 4",
+    "evidence_quote": "We found no evidence that MTA is associated with weight loss in AD patients."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015"
+  },
+  "summary": "Cohort study in the Netherlands: in people with mostly mild Alzheimer's disease on cholinesterase inhibitors, more severe shrinkage of the medial temporal lobe on MRI at diagnosis was not associated with lower body weight or faster weight loss over 3.5 years (214 people, published paper).",
+  "claim": "People with mild to moderate Alzheimer's disease who have more severe medial temporal lobe atrophy on MRI at diagnosis have a lower body weight then, and lose weight faster over the following years, than those with no or mild atrophy.",
+  "tested_on": {
+    "description": "214 community-dwelling people with probable or possible Alzheimer's disease (NINCDS-ADRDA criteria) from the Frisian Alzheimer's disease cohort, seen at one memory clinic in the Netherlands between 2002 and 2012. Median age 79 years, 61.7% women, median Mini-Mental State score 23. All started a cholinesterase inhibitor, 97.7% of them galantamine.",
+    "sample_size": 214,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective cohort study. Medial temporal lobe atrophy was scored by two raters on a brain MRI at diagnosis, on a visual scale from 0 (none) to 4 (very severe), separately for left and right. Body weight was recorded at clinic visits. Mixed models compared the course of weight between atrophy groups, over 3.5 years for the left side and 2.5 years for the right, with adjustment for potential confounders such as gender and self-reported weight loss.",
+    "design": "retrospective cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that weight followed the same course whatever the left-side atrophy score: no interaction between atrophy and time was found, and patients gained on average 1.7 kg over 3.5 years. Patients with no or mild left-side atrophy weighed 6.8 kg less, not more, than those with moderate to very severe atrophy at every visit (p = 0.001). Weight did not differ between people with moderate, severe and very severe atrophy. For the right side there was an interaction with time (p = 0.001): patients with no or mild atrophy weighed between 3.2 and 6.4 kg less, depending on the visit. The unadjusted comparison of baseline weight, 68 against 74 kg by left-side score, was not significant. The authors reject the hypothesis that weight loss is associated with medial temporal lobe atrophy. They note that an earlier study by Grundman and colleagues had linked such atrophy to low body weight."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "medial temporal lobe atrophy",
+    "weight loss",
+    "body weight",
+    "MRI"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "medial temporal lobe atrophy"
+    },
+    {
+      "type": "other",
+      "name": "weight loss"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25848400/"
+  },
+  "id": "DF000000084003",
+  "url": "https://deepfind.com/r/DF000000084003",
+  "content_hash": "sha256:59f33e45d09b95d3bca07eeac0cbc65a8fed7c16352ee377ff73bc806827d206",
+  "field": "Medicine"
+}

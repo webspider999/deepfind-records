@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers a small number of cases, late-stage tissue and two brain regions. It does not rule out a role of ubiquilin 2 in Alzheimer's disease by another route: the authors say that a possible effect on the amyloid precursor protein needs further study. The antibody also reacted weakly with the related protein ubiquilin 1. The paper did not test ubiquilin 1 separately. Neuron counts were semi-quantitative, and the pooled test counted neurons from only seven people as if they were independent, and post-mortem tissue cannot show the order of events."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3784422",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3784422/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Ubiquilin 2 is not associated with tau pathology.",
+      "authors": "Nölle A, van Haastert ES, Zwart R, Hoozemans JJ, Scheper W",
+      "journal": "PloS one",
+      "year": "2013",
+      "doi": "10.1371/journal.pone.0076598",
+      "pmid": "24086754",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Ubiquilin 2 is not associated with inclusions in tauopathies",
+    "evidence_quote": "Spectral unmixing demonstrated that ubiquilin 2 does not co-localize with tau-positive inclusions (Figure 2, D-O) in any of the cases."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "In post-mortem brain tissue from 14 people with Alzheimer's disease or frontotemporal dementia with tau, double staining did not find the protein ubiquilin 2 in tau inclusions, unlike the inclusions reported in amyotrophic lateral sclerosis (published paper).",
+  "claim": "Ubiquilin 2 builds up in tau inclusions, and low ubiquilin 2 goes with tau pathology in single neurons, in the brains of people with Alzheimer's disease and other tauopathies.",
+  "tested_on": {
+    "description": "Post-mortem human brain from the Netherlands Brain Bank, mainly hippocampus and temporal cortex. Double staining used eight people with Alzheimer's disease (Braak stage 5 to 6) and six with frontotemporal dementia: five with Pick's disease and one carrier of a MAPT mutation. Single staining also included two people with progressive supranuclear palsy, five MAPT mutation carriers and controls without neurological disease.",
+    "sample_size": 14,
+    "sample_unit": "people with a tauopathy (double staining)"
+  },
+  "method": {
+    "description": "Laboratory comparison of brain sections. Tissue was stained with an antibody for ubiquilin 2 and with AT8, which marks abnormally phosphorylated tau, and the two signals were separated by spectral imaging. In seven Alzheimer's cases, neurons in the CA1 area of the hippocampus were counted as high or low in ubiquilin 2 and with or without AT8 staining, and compared by chi-square test. Ubiquilin 2 protein was compared between Alzheimer's and control brain by Western blot, and its messenger RNA by quantitative PCR in 11 cases and 11 controls.",
+    "design": "post-mortem tissue study"
+  },
+  "outcome": {
+    "description": "The published paper reports no ubiquilin 2 positive inclusions inside hippocampal neurons in any tauopathy case, and no overlap with tau inclusions in any double-stained case. Ubiquilin 2 was spread diffusely through the cells, as in controls. It was also seen in plaque-like structures and granules outside cells, mostly in Alzheimer's cases. In seven Alzheimer's cases taken together, low ubiquilin 2 was not more common in neurons with abnormal tau: 109 were low and 87 high, against 227 low and 110 high in neurons without it. This difference was significant in the other direction (p = 0.00045784). The cases varied widely: taken one by one, low ubiquilin 2 was less common in neurons with abnormal tau in three cases, more common in one, and not significantly different in three. Total ubiquilin 2 protein was significantly lower in Alzheimer's brain than in controls (p < 0.05), while its messenger RNA did not differ significantly. The authors conclude that there is no evidence for a connection between ubiquilin 2 and tau pathology, and that the lower protein level in Alzheimer's disease is not tied to neurons with abnormal tau."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "tauopathy",
+    "tau",
+    "ubiquilin 2",
+    "post-mortem brain",
+    "protein degradation",
+    "frontotemporal dementia"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Ubiquilin 2"
+    },
+    {
+      "type": "gene",
+      "name": "UBQLN2"
+    },
+    {
+      "type": "condition",
+      "name": "Tauopathies"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/24086754/"
+  },
+  "id": "DF000000081384",
+  "url": "https://deepfind.com/r/DF000000081384",
+  "content_hash": "sha256:8586a1bff7e4c5821ee973d8df8c955d9f2a85500ebef1fdc9d06e8520f50d78",
+  "field": "Medicine"
+}

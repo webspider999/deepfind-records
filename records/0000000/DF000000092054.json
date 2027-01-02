@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One visit only, with no follow-up. The authors call the sample relatively small. They planned for at least 11 people per group to detect a difference of 10 μm, so smaller differences are not ruled out. They also note tilted scans in 22% of eyes (36% of control eyes), which can make the retina look thicker, no measurement of eye length, and that some patients may not have been affected severely enough. The record concerns the outer retina. The inner retina and the nerve fibre layer, where changes had been reported before, were not the subject."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5983910",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5983910/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Outer Retinal Assessment Using Spectral-Domain Optical Coherence Tomography in Patients With Alzheimer's and Parkinson's Disease.",
+      "authors": "Uchida A, Pillai JA, Bermel R, Bonner-Jackson A, Rae-Grant A, Fernandez H et al.",
+      "journal": "Investigative ophthalmology & visual science",
+      "year": "2018",
+      "doi": "10.1167/iovs.17-23240",
+      "pmid": "29860463",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; numbers in full text, section Results, Spectral Domain OCT Findings",
+    "evidence_quote": "There were no identifiable differences in the outer retinal metrics across neurodegenerative disease groups and controls."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-06"
+  },
+  "summary": "In a cross-sectional study, eye scans (OCT) showed no statistically significant difference in outer retinal thickness between Alzheimer's dementia (24 eyes), mild cognitive impairment (22), other neurodegenerative diseases and controls (36) (124 people, published paper).",
+  "claim": "The thickness or volume of the outer retina, measured at the macula by spectral-domain optical coherence tomography (OCT), differs between people with Alzheimer's dementia, amnestic mild cognitive impairment, non-Alzheimer's dementia or Parkinson's disease and age- and sex-matched controls.",
+  "tested_on": {
+    "description": "People aged 50 or older seen at two Cleveland Clinic centres between October 2012 and August 2014, mean age 65.9 years. One eye each was analysed: Alzheimer's dementia (24), amnestic mild cognitive impairment (22), non-Alzheimer's dementia (20), Parkinson's disease (22) and age- and sex-matched controls (36). Alzheimer's diagnoses used the 2011 National Institute on Aging/Alzheimer's Association criteria with MRI support.",
+    "sample_size": 124,
+    "sample_unit": "people (one eye each)"
+  },
+  "method": {
+    "description": "Prospective cross-sectional study. Each person had a macular scan of both eyes on a Cirrus 4000 HD-OCT device, and the better image was used. Of 132 people enrolled, 8 were left out for eye disease or poor images. Software marked the retinal layers, and a masked expert corrected them by hand. Two outer layers were measured: outer nuclear layer to ellipsoid zone, and ellipsoid zone to retinal pigment epithelium. The five groups were compared by one-way analysis of variance with Bonferroni correction. Correlation with cognitive scores was also tested.",
+    "design": "cross-sectional case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the retinal thickness or volume measures differed significantly across the five groups. Mean thickness at the fovea from outer nuclear layer to ellipsoid zone was 131.7 in Alzheimer's dementia, 124.2 in mild cognitive impairment, 127.7 in non-Alzheimer's dementia, 123.4 in Parkinson's disease and 131.0 in controls (p = 0.210). From ellipsoid zone to pigment epithelium it was 48.1, 50.1, 48.7, 47.7 and 49.2 μm (p = 0.755). The share of the area with thinning of this layer was below 1% in all groups (p = 0.624). In favour of a link with cognition, a larger volume of this second layer went with a better score on the Montreal Cognitive Assessment across all participants. The correlation was weak (0.278, p = 0.002) and remained after adjustment for age (p = 0.009). The authors conclude that outer retinal measures did not differ between disease groups and controls, and that the link with cognitive score needs further study."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "Parkinson's disease",
+    "retina",
+    "optical coherence tomography",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "spectral-domain optical coherence tomography of the outer retina"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Parkinson Disease"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29860463/"
+  },
+  "id": "DF000000092054",
+  "url": "https://deepfind.com/r/DF000000092054",
+  "content_hash": "sha256:f5b53da007d6d8247a4e72d02ed4a7d160664a768df39a7666696b71fbdb05aa",
+  "field": "Medicine"
+}

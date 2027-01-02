@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors cannot rule out that a weak association was overlooked, and the interval reaches from slightly lower to moderately higher risk. The result concerns lifelong genetically predicted levels within the general range, not parathyroid disease or treatment, and only people of European ancestry. It does not cover vascular dementia or the speed of decline in people who already have Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6165184",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6165184/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Serum Parathyroid Hormone, 25-Hydroxyvitamin D, and Risk of Alzheimer's Disease: A Mendelian Randomization Study.",
+      "authors": "Larsson SC, Traylor M, Markus HS, Michaëlsson K",
+      "journal": "Nutrients",
+      "year": "2018",
+      "doi": "10.3390/nu10091243",
+      "pmid": "30200567",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 3, Results",
+    "evidence_quote": "Genetically higher S-PTH concentrations were not associated with AD (odds ratio per standard deviation increase in S-PTH = 1.11; 95% CI 0.97–1.26; p = 0.12)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-09"
+  },
+  "summary": "Mendelian randomisation study found no statistically significant association between genetically predicted serum parathyroid hormone and risk of Alzheimer's disease (17,008 cases and 37,154 controls of European ancestry, published paper).",
+  "claim": "Genetically predicted higher serum parathyroid hormone concentration changes the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary genetic data from the International Genomics of Alzheimer's Project: 17,008 people with Alzheimer's disease and 37,154 controls, all of European ancestry.",
+    "sample_size": 54162,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. Five genetic variants associated with serum parathyroid hormone in a genome-wide study of 29,155 people, explaining 4.2% of its variance, stood in for the hormone level. The main analysis used the inverse-variance weighted method, with weighted median and MR-Egger methods as sensitivity analyses. Serum 25-hydroxyvitamin D was tested in the same way with seven variants.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports an odds ratio for Alzheimer's disease of 1.11 per standard deviation increase in genetically predicted parathyroid hormone (95% CI 0.97 to 1.26, p = 0.12), where above 1 means higher risk. The weighted median method gave a similar result (odds ratio 1.14, 95% CI 0.97 to 1.34, p = 0.10), and MR-Egger showed no evidence of pleiotropy (p = 0.55). In the same paper, genetically predicted higher 25-hydroxyvitamin D was associated with a lower risk (odds ratio 0.86, 95% CI 0.78 to 0.94, p = 0.002). The authors conclude that genetically higher vitamin D, but not parathyroid hormone, is associated with Alzheimer's disease.",
+    "p_value": 0.12,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease per standard deviation increase in genetically predicted serum parathyroid hormone",
+      "value": 1.11,
+      "interval_low": 0.97,
+      "interval_high": 1.26,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "parathyroid hormone",
+    "Mendelian randomisation",
+    "genetics",
+    "risk factor"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Parathyroid hormone"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30200567/"
+  },
+  "id": "DF000000092830",
+  "url": "https://deepfind.com/r/DF000000092830",
+  "content_hash": "sha256:b4a9238ca7a491bebd0809d7060581ba1448acf87b298bf28f05d85c6a8fde0f",
+  "field": "Medicine"
+}

@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers recently diagnosed, mild disease in Danish people with a caregiver who took part in a trial, over 3 years. It does not cover later stages, longer follow-up or health as rated by a caregiver. With 52 deaths the interval for death (0.67 to 2.45) leaves room for a clearly higher risk. The authors had no data on medication, and sexes were not analysed separately."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4837635",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4837635/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Poor self-rated health did not increase risk of permanent nursing placement or mortality in people with mild Alzheimer's disease.",
+      "authors": "Nielsen AB, Siersma V, Waldemar G, Waldorff FB",
+      "journal": "BMC geriatrics",
+      "year": "2016",
+      "doi": "10.1186/s12877-016-0262-x",
+      "pmid": "27094158",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Discussion; Abstract, results; Tables 1 to 3",
+    "evidence_quote": "We found that poor SRH was not associated with an increased risk of NH placement or mortality during 3- years’ follow-up among home-living participants suffering from mild AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016-04"
+  },
+  "summary": "Cohort analysis in Denmark: poor self-rated health was not significantly associated with a higher risk of permanent nursing home placement or death over 3 years in people living at home with mild Alzheimer's disease (321 people, published paper).",
+  "claim": "In people living at home with mild Alzheimer's disease, rating their own health as fair, poor or very poor, compared with good or excellent, is associated with a higher risk of permanent nursing home placement and of death within 3 years.",
+  "tested_on": {
+    "description": "321 people living at home in five Danish regions, diagnosed within the last 12 months with mild Alzheimer's disease, about a quarter of them with mixed Alzheimer's and vascular dementia. Mean age 76.2 years, mean score 24.0 on the Mini Mental State Examination (range 20 to 30). 212 rated their health good and 109 poor.",
+    "sample_size": 321,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Post hoc cohort analysis of data from the Danish Alzheimer Intervention Study (DAISY), a randomised trial of education, counselling and support against usual care. Health was rated at baseline with one question from the SF-36 questionnaire. Nursing home placement and deaths were followed for 3 years through registers, caregivers and coordinators. Cox regression compared poor with good self-rated health, in the fullest model adjusted for diagnosis, other illnesses, social factors, trial group, depression, quality of life, daily function, cognition and insight.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significantly higher risk with poor self-rated health. In the fully adjusted models the hazard ratio (above 1 means higher risk with poor ratings) was 0.63 (95% confidence interval 0.38 to 1.05, P = 0.07) for nursing home placement and 1.28 (0.67 to 2.45, P = 0.45) for death. Unadjusted, 23.6% with poor and 30.3% with good ratings moved to a nursing home (P = 0.21), and 19.3% and 15.1% died (P = 0.34). In one of the three adjusted models poor ratings went with a lower risk of nursing home placement (0.60, 0.36 to 0.99, P = 0.04), the reverse of the authors' hypothesis. The authors conclude that self-rated health may not be a valid indicator of health in Alzheimer's disease, and suggest loss of insight as the reason."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "self-rated health",
+    "nursing home placement",
+    "mortality",
+    "prognosis",
+    "anosognosia"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Self-rated health (single SF-36 item)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27094158/"
+  },
+  "id": "DF000000085555",
+  "url": "https://deepfind.com/r/DF000000085555",
+  "content_hash": "sha256:529541b53f16db157bf536a02203ae5b94d04c230dac3a242e406a4c9ecd8362",
+  "field": "Medicine"
+}

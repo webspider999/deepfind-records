@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Being done in mice, it does not show what happens in people; it covers one stress procedure (6 h restraint a day for 2 months) in female TgCRND8 mice only, starting at 1 or 4 months, with 5 mice a group and no group means given, so smaller differences cannot be ruled out; it measured plaque load and hippocampal amyloid beta levels, not tau, synapses, behaviour or cognition, so it says nothing about whether stress worsens the disease by another route, which the authors themselves raise; other stress procedures, other mouse lines, male mice, longer stress and later ages were not examined. The authors note that the restrained mice kept struggling in the tube, and that this physical activity might have counteracted an effect of stress on amyloid pathology."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3543430",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3543430/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Behavioral stress fails to accelerate the onset and progression of plaque pathology in the brain of a mouse model of Alzheimer's disease.",
+      "doi": "10.1371/journal.pone.0053480",
+      "pmid": "23326437"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Restraint stress did not influence cortical and hippocampal amyloid plaque loads; also Abstract",
+    "evidence_quote": "Quantitative analysis also showed no significant difference in plaque load in either cortex or hippocampus in TgCRND8 mice at the ages of 3 (Fig. 5E) and 6 (Fig. 5F) months between the stressed and non-stressed animals."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "Controlled experiment in which 6 h daily restraint for 2 months, begun at 1 or 4 months of age, showed no significant difference in cortical or hippocampal amyloid plaque load against unstressed female TgCRND8 mice, despite a confirmed stress response (5 mice per group, published paper).",
+  "claim": "Daily restraint stress for 2 months, begun either before or after amyloid plaques appear, accelerates the onset and the progression of amyloid beta plaque pathology in the cortex and hippocampus of female TgCRND8 mice compared with standard housing.",
+  "tested_on": {
+    "description": "Female TgCRND8 transgenic mice on a C57BL6/J background, carrying the Indiana (V717F) and Swedish (K670N/M671L) mutations in human APP, starting at 1 month of age (before plaque formation) or 4 months of age (after plaque formation), 5 mice in each group; only female mice were used because male rodents are reported to habituate to stress.",
+    "sample_size": 5,
+    "sample_unit": "mice in each group"
+  },
+  "method": {
+    "description": "TgCRND8 mice aged 1 or 4 months were randomly assigned to standard housing or to restraint stress, placed individually in a ventilated plastic tube that prevented forward and backward movement for 6 h a day for 2 consecutive months, then examined at 3 or 6 months of age; amyloid plaque load in cortex and hippocampus was measured by Bam-10 immunohistochemistry and thioflavin S staining and quantified by image analysis, and soluble (lysis buffer) and formic acid extractable hippocampal amyloid beta 1-40 and amyloid beta 1-42 by ELISA; that the restraint produced a stress response was checked by c-fos staining in the paraventricular and supraoptic nuclei and by plasma corticosterone.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in plaque load in either cortex or hippocampus between stressed and non-stressed mice at 3 months or at 6 months of age, and that neither amyloid beta 1-40 nor amyloid beta 1-42 was increased by the stress in the lysis buffer or the formic acid extractable hippocampal fraction, with no group means or p-values given in the text for these comparisons; the stress itself worked, since restraint significantly raised the number of c-fos immunoreactive nuclei in the supraoptic nucleus (p<0.01) and raised plasma corticosterone from 69.2±12.5 to 341.1±57.3 ng/ml at 3 months and from 146.5±32.1 to 409±76.3 ng/ml at 6 months (p<0.01), and the untreated age series showed the expected plaque increase, from 0 plaques per section at 1 month to 19±4.5 at 3 months and 212±29 at 6 months; the authors conclude that restraint stress alone failed to aggravate amyloid pathology in this model and set their result against Lee and colleagues, who reported that restraint accelerated amyloid beta pathology in Tg2576 mice."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "restraint stress",
+    "amyloid plaques",
+    "TgCRND8 mice",
+    "corticosterone",
+    "environmental factors"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "restraint stress"
+    },
+    {
+      "type": "model",
+      "name": "TgCRND8 mouse"
+    },
+    {
+      "type": "organism",
+      "name": "Mus musculus"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23326437/"
+  },
+  "id": "DF000000079929",
+  "url": "https://deepfind.com/r/DF000000079929",
+  "content_hash": "sha256:67e8028e958eb0a5973b859569fe3a5b59de67df9e08e5b6ac5e3ef8900f64b5",
+  "field": "Medicine"
+}

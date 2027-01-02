@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This was not a randomised trial, and claims data hold no measure of cognition, function or disease stage, so the groups may have differed in ways that were not adjusted for. There was no untreated group, so the result says nothing about these drugs against no treatment. Mean follow-up was short, and people were no longer followed once they stopped or switched. Cognition, behaviour and daily function were not measured."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6484658",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6484658/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Association of Antidementia Therapies With Time to Skilled Nursing Facility Admission and Cardiovascular Events Among Elderly Adults With Alzheimer Disease.",
+      "authors": "San-Juan-Rodriguez A, Zhang Y, He M, Hernandez I",
+      "journal": "JAMA network open",
+      "year": "2019",
+      "doi": "10.1001/jamanetworkopen.2019.0213",
+      "pmid": "30821828",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, Adjusted Hazard Ratios of SNF Admissions and Cardiovascular Events",
+    "evidence_quote": "No difference in time to SNF admission was found across the 3 treatment groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019-03"
+  },
+  "summary": "In a cohort study of Medicare claims from people newly diagnosed with Alzheimer's disease, starting a cholinesterase inhibitor plus memantine was not associated with a different time to skilled nursing facility admission than starting either alone (73,475 people, published paper).",
+  "claim": "In older people with newly diagnosed Alzheimer's disease, starting combination therapy with a cholinesterase inhibitor and memantine is associated with a longer time to skilled nursing facility admission than starting a cholinesterase inhibitor or memantine alone.",
+  "tested_on": {
+    "description": "73,475 US Medicare beneficiaries (53,068 women and 20,407 men, mean age 81.8 years) with a new diagnosis of Alzheimer's disease in claims data between 2007 and 2013 who then filled a prescription for an antidementia drug.",
+    "sample_size": 73475,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective cohort study in a 5% random sample of Medicare claims from 2006 to 2014. Groups: cholinesterase inhibitor alone (donepezil, rivastigmine or galantamine, 44,424 people), memantine alone (11,809) and both together (17,242). People were followed until they stopped or switched treatment, died or the study ended. Time to admission to a skilled nursing facility was compared in pairs with Cox models adjusted for demographics, cardiovascular history and other conditions, with Bonferroni correction. Time to any adverse cardiovascular event was the other primary outcome.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that time to skilled nursing facility admission did not differ between the three treatment groups in the adjusted models, nor between five groups split by drug. During follow-up 25.5% of people on a cholinesterase inhibitor alone, 25.6% on memantine alone and 29.7% on both were admitted, and mean follow-up was longest in the combination group (1.54 years against 1.26 and 1.21). At year 1 the unadjusted incidence of admission was 0.204 for the combination, 0.220 for memantine and 0.209 for donepezil. For any cardiovascular event the combination did not differ from a cholinesterase inhibitor alone (adjusted hazard ratio 0.99, 95% CI 0.96-1.03), while the risk was higher than with memantine alone both with the combination (1.07, 95% CI 1.01-1.12) and with a cholinesterase inhibitor alone (1.07, 95% CI 1.02-1.12). The authors conclude that time to admission did not differ across treatments and that memantine alone was associated with a lower risk of cardiovascular events."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "combination therapy",
+    "cholinesterase inhibitors",
+    "memantine",
+    "nursing home admission",
+    "Medicare"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Memantine"
+    },
+    {
+      "type": "drug",
+      "name": "Donepezil"
+    },
+    {
+      "type": "drug",
+      "name": "Rivastigmine"
+    },
+    {
+      "type": "drug",
+      "name": "Galantamine"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30821828/"
+  },
+  "id": "DF000000093994",
+  "url": "https://deepfind.com/r/DF000000093994",
+  "content_hash": "sha256:6510a0e148767d79bbdd6c13980e13d548e012fa03e8da7ab4ed63e82797675c",
+  "field": "Medicine"
+}

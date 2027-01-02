@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "An experiment in mice does not show what happens in people, and a single acute whole-body exposure is not the protracted mixed radiation of a real spaceflight. It covers two doses of one ion at one energy, one age at exposure, and a follow-up of about two months in a line that is still early in its pathology, so later or cumulative effects, other ions, fractionated exposure and older animals were not tested. Group sizes were 13 to 16 mice per group for the study, 9 to 15 for the amyloid measurements, 6 to 9 for staining and behaviour and only 3 to 4 for the PET imaging, so small changes, including a small increase in amyloid or inflammation, are not ruled out, and the authors note the known variability of individual susceptibility to heavy ion radiation and that some dose comparisons may lack power."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6702228",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6702228/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Space-like ^56^Fe irradiation manifests mild, early sex-specific behavioral and neuropathological changes in wildtype and Alzheimer's-like transgenic mice.",
+      "doi": "10.1038/s41598-019-48615-1",
+      "pmid": "31431669"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, irradiation with 56Fe reduced amyloid beta pathologies and gliosis in female Tg mice but not in male mice; also stated in the abstract",
+    "evidence_quote": "In female, but not male, Tg mice, a single exposure to ^56^Fe radiation lowered insoluble levels of Aβx-40 at both 10 and 50 cGy (Fig. 6a, p = 0.02 and 0.01 respectively), while no radiation-induced change was observed in insoluble levels of Aβx-42 in either sex (Fig. 6b)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "Controlled experiment in APPswe/PS1dE9 mice: a single whole-body dose of 10 or 50 cGy of 56Fe ions at 4 months did not raise amyloid or brain inflammation two months later, and in female transgenic mice amyloid and microglial activation were significantly lower (mice, published paper).",
+  "claim": "A single whole-body dose of 10 or 50 cGy of 1 GeV/u 56Fe heavy ion radiation given at 4 months of age raises cerebral amyloid beta levels and plaque load in APPswe/PS1dE9 transgenic mice two months later.",
+  "tested_on": {
+    "description": "Male and female APPswe/PS1dE9 double transgenic mice, carrying the Swedish amyloid precursor protein and presenilin 1 exon 9 deletion transgenes under a mouse prion protein promoter, and age- and sex-matched C57BL/6J wild-type littermates, 180 mice in all, irradiated at 4 months of age and examined at 6 months."
+  },
+  "method": {
+    "description": "Controlled animal experiment. Mice received a single whole-body dose of 0, 10 or 50 cGy of 1 GeV/u 56Fe ions at Brookhaven National Laboratory (13 to 16 mice per sex, genotype and dose), sham-handled controls being placed in the same tubes and holders but not taken into the exposure chamber. Insoluble amyloid beta x-40 and x-42 were measured by MSD ELISA (9 to 15 mice per group) and amyloid deposition by R1282 immunostaining and Thioflavin S staining in hippocampus and frontal cortex (6 to 9 mice per group) at 6 months of age. Microglia and astrocytes were stained for TSPO, CD68, Iba-1 and GFAP, synaptic markers were measured by Western blot, microhaemorrhages were counted on hemosiderin-stained sections, and brain inflammation and cerebral blood flow were imaged by microPET with 18F-GE180 and 15O-water before and 1.5 to 2 months after irradiation (3 to 4 mice per group).",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that irradiation did not significantly raise amyloid beta anywhere. In female transgenic mice a single exposure lowered insoluble amyloid beta x-40 at both 10 and 50 cGy (p = 0.02 and 0.01), lowered amyloid immunoreactivity in the frontal cortex (p = 0.001 and 0.007) though not in the hippocampus, and lowered Thioflavin S positive fibrillar amyloid in the hippocampus (both p = 0.02) and frontal cortex (p = 0.01 and 0.097, a trend); in male transgenic mice none of these measures changed significantly, and insoluble amyloid beta x-42 did not change in either sex. Hippocampal CD68 staining was lower in irradiated female transgenic mice (p = 0.07, a trend, at 10 cGy and p = 0.02 at 50 cGy), while TSPO, Iba-1 and GFAP staining showed no radiation effect. Stable binding of the translocator protein tracer 18F-GE180 on microPET showed no radiation effect, although tracer uptake was reduced in irradiated female mice without a change in cerebral blood flow. Synaptic markers were unchanged, and microhaemorrhages were modestly increased in 50 cGy irradiated male wild-type mice (p = 0.03 against sham). Behaviour showed sex, genotype and dose dependent changes in locomotor activity, grip strength, motor learning and contextual fear memory, mainly in transgenic mice. The authors conclude that low dose 56Fe irradiation affected behaviour in these Alzheimer's-like mice more than in wild-type mice and reduced early central nervous system pathology in female, but not male, transgenic mice."
+  },
+  "failure_type": "opposite_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "space radiation",
+    "iron ion irradiation",
+    "amyloid beta",
+    "neuroinflammation",
+    "sex differences",
+    "transgenic mouse model"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "1 GeV/u 56Fe heavy ion whole-body irradiation"
+    },
+    {
+      "type": "model",
+      "name": "APPswe/PS1dE9 transgenic mouse"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31431669/"
+  },
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus",
+  "id": "DF000000094867",
+  "url": "https://deepfind.com/r/DF000000094867",
+  "content_hash": "sha256:385f4893d7686928645703b22869b32d594831c300c352be74e4af20a55456a3",
+  "field": "Medicine"
+}

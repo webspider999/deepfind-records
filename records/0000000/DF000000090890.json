@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Eight Alzheimer model mice per exposure, with standard errors of 78 to 97 Pa around means of 316 to 402 Pa, so only a large change in stiffness is ruled out. One hypoxia pattern of 60 events an hour for 6 h a day during the light period for 8 weeks, one age band of 6 to 8 months and one mouse strain were studied. Sleep fragmentation and the swings in chest pressure that also mark sleep apnoea were not modelled. Slices were kept in ice-cold buffer and measured within 45 min of death, in a 37 degree Celsius controlled environment, not in a living brain, and in the somatosensory cortex alone. No behaviour, cognition or amyloid load was measured after the hypoxia, and the myelin and matrix stains were done only in normoxic mice. The paper gives no result by sex. The result does not show what sleep apnoea does to brain stiffness in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5780342",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5780342/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Alzheimer's Disease Mutant Mice Exhibit Reduced Brain Tissue Stiffness Compared to Wild-type Mice in both Normoxia and following Intermittent Hypoxia Mimicking Sleep Apnea.",
+      "authors": "Menal MJ, Jorba I, Torres M, Montserrat JM, Gozal D, Colell A et al.",
+      "journal": "Frontiers in neurology",
+      "year": "2018",
+      "doi": "10.3389/fneur.2018.00001",
+      "pmid": "29403429",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results and Figures 2 and 3, and Discussion; Abstract, results and conclusion",
+    "evidence_quote": "Our findings showed that the brain cortex of ADm mice is considerably softer than their WT littermates, and that application of IH mimicking severe OSA did not modify cortical stiffness."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018"
+  },
+  "summary": "In 6 to 8 month old APPswe/PSEN1dE9 mice and wild-type littermates, 8 weeks of intermittent hypoxia mimicking severe sleep apnoea left cortex stiffness measured by atomic force microscopy without a statistically significant change, while the Alzheimer mice had softer cortex (published paper).",
+  "claim": "Chronic intermittent hypoxia mimicking severe obstructive sleep apnoea, 6 hours a day for 8 weeks, changes the stiffness of the brain cortex, measured as Young's modulus where lower values mean softer tissue, in 6 to 8 month old APPswe/PSEN1dE9 mice, a model of early-onset Alzheimer's disease.",
+  "tested_on": {
+    "description": "B6C3-Tg(APPswe,PSEN1dE9)85Dbo/J mice, also called APP/PS1, 16 in all, and 27 wild-type littermates, aged 6 to 8 months, housed at 25 degrees Celsius on a 12 hour light cycle. The paper does not state the sex of the mice. Groups were 8 Alzheimer model and 17 wild-type mice in hypoxia and 8 Alzheimer model and 10 wild-type mice in room air. Amyloid plaques were present in the cortex of all Alzheimer model mice and none of the wild-type mice.",
+    "sample_size": 16,
+    "sample_unit": "Alzheimer model mice, 8 in hypoxia and 8 in room air"
+  },
+  "method": {
+    "description": "Controlled animal experiment. Mice were randomly assigned to intermittent hypoxia, cycles of 40 s of room air at 21 % oxygen then 20 s of hypoxic air, 60 events an hour, for 6 h a day during the light period for 8 weeks, or to room air in identical boxes. After killing, whole brain and cortex were weighed, and 200 micrometre coronal slices between 1 and 2.5 mm behind bregma were kept cold and measured within 45 min by atomic force microscopy, with a 12.5 micrometre bead at 9 points of somatosensory grey matter per mouse, the Young's modulus fitted with the Hertz model. Myelin was stained with Luxol Fast Blue, glycosaminoglycans with Alcian Blue and laminin by immunofluorescence. Samples were code-labelled and the operators were blind to group. Genotype and treatment were compared by two-way ANOVA, and the stains by Student's t-test.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant effect of intermittent hypoxia on cortical stiffness, with 1 degree of freedom, F 0.246 and p 0.623, and no significant interaction between genotype and treatment, p 0.656. In room air the Young's modulus was 402 plus or minus 97 Pa in Alzheimer model mice and 651 plus or minus 138 Pa in wild-type mice; after hypoxia it was 316 plus or minus 78 Pa and 637 plus or minus 115 Pa. Genotype did matter, the Alzheimer cortex being softer, F 6.198 and p 0.017. Whole brain weight was unaffected by hypoxia, p 0.111, and by genotype, p 0.754. Cortex weight was higher in Alzheimer model mice, 98.3 plus or minus 2.5 mg in room air and 93.1 plus or minus 2.5 mg after hypoxia against 91.6 plus or minus 1.9 and 89.6 plus or minus 1.6 mg in wild-type mice, F 6.042 and p 0.019, and was not significantly changed by hypoxia, p 0.094. Myelin was lower in the Alzheimer model mice, p below 0.01, while glycosaminoglycans and laminin showed no statistically significant difference; these stains were done in normoxic mice only, five per genotype, because hypoxia had not changed stiffness. The authors conclude that chronic intermittent hypoxia does not modify cortical stiffness in this model and that the softening seen in the Alzheimer mice is likely due to oedema and demyelination.",
+    "p_value": 0.623
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "obstructive sleep apnoea",
+    "intermittent hypoxia",
+    "brain stiffness",
+    "atomic force microscopy",
+    "APP/PS1 mice"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "chronic intermittent hypoxia"
+    },
+    {
+      "type": "method",
+      "name": "atomic force microscopy"
+    },
+    {
+      "type": "model",
+      "name": "APPswe/PSEN1dE9 mice"
+    },
+    {
+      "type": "organism",
+      "name": "mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29403429/"
+  },
+  "id": "DF000000090890",
+  "url": "https://deepfind.com/r/DF000000090890",
+  "content_hash": "sha256:eef3e95df8c2151ba9c8cd015a2c91cf54d1964cbc4996b490a44e3fc6355e14",
+  "field": "Medicine"
+}

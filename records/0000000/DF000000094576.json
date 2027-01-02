@@ -1,0 +1,85 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The comparison rests on 13 patients in a single retrospective series, 4 with a typical pattern and 9 without, so the proportions carry wide uncertainty and no accuracy measure is given. The SPECT and the amyloid PET were not done at the same time: SPECT came first by an average of 13.7 months and by as much as 47 months, so the blood flow pattern and the amyloid status describe different points in the illness. The patients were a subset of a larger study, selected as those who had undergone SPECT, and those with moderate or severe MRI abnormalities were excluded. It covers this four-grade reading of the scan against amyloid PET in patients already diagnosed clinically, and does not cover other readings or tracers, people without a clinical diagnosis, or how specific the typical pattern itself is."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6610554",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6610554/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Efficacy and Limitations of rCBF-SPECT in the Diagnosis of Alzheimer's Disease With Amyloid-PET.",
+      "doi": "10.1177/1533317519841192",
+      "pmid": "30966759"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results and conclusions; full text, Methods (patients and imaging) and Results, with Table 1 giving each patient's age, sex, diagnosis, MMSE, CDR, SPECT grade and amyloid PET result.",
+    "evidence_quote": "The other 9 patients did not exhibit a typical AD pattern; however, 4 were Aβ+."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "Retrospective study of 13 patients with Alzheimer's disease (9) or mild cognitive impairment (4), mean ages 76 and 78: all 4 with a typical blood flow SPECT pattern were amyloid positive on PET, but so were 4 of the 9 without it; SPECT preceded PET by 13.7 months on average (published paper).",
+  "claim": "A regional cerebral blood flow SPECT scan that does not show the typical Alzheimer's disease pattern of hypoperfusion rules out amyloid positivity on amyloid PET in patients clinically diagnosed with Alzheimer's disease or mild cognitive impairment.",
+  "tested_on": {
+    "description": "Thirteen patients, retrospectively identified from the 48 who originally took part in the AVBB study, who underwent both regional cerebral blood flow SPECT and amyloid PET after a clinical diagnosis of Alzheimer's disease or mild cognitive impairment made on consensus clinical diagnostic criteria. Nine had Alzheimer's disease (1 man and 8 women, mean age 76 plus or minus 4 years) and 4 had mild cognitive impairment (2 men and 2 women, mean age 78 plus or minus 5 years). Patients with moderate or severe abnormalities on MRI, such as multiple infarction or diffuse atrophy, were excluded, although none was in fact excluded on MRI grounds. The study was run at a single hospital and funded in part by Eli Lilly Japan K.K.",
+    "sample_size": 13,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective study in which regional cerebral blood flow imaging by single-photon emission computed tomography, using I-123-labelled iodoamphetamine on a triple-head system, was classified into 4 grades, from typical Alzheimer's disease pattern to no Alzheimer's disease pattern of hypoperfusion, and compared with amyloid beta positivity assessed by amyloid positron emission tomography as the reference. The SPECT scan was done before the amyloid PET, by an average of 13.7 months and a range of 4 to 47 months. Mini-Mental State Examination score and Clinical Dementia Rating scale were compared between amyloid positive and amyloid negative patients, and ages were compared by t test. The paper reports no sensitivity or specificity for the SPECT reading.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports that 4 patients were categorized into a typical Alzheimer's disease pattern on blood flow SPECT and all of them were amyloid positive, while of the other 9 patients, who did not exhibit a typical pattern, 4 were amyloid positive. Across the four grades the readings were \"very likely\" in 4 patients, \"likely\" in 5 and \"unlikely\" in 4, with no patient in the remaining grade. The Mini-Mental State Examination score and Clinical Dementia Rating scale were not significantly different between amyloid positive and amyloid negative patients, but the amyloid positive patients were younger than the amyloid negative ones (mean age 74.1 against 79.6 years, P = .01, t test). The authors conclude that a typical Alzheimer's disease pattern on blood flow SPECT can reflect amyloid positivity but that, if it is not typical, the scan has a limitation to predict amyloid pathology; the paper gives no sensitivity, specificity or test statistic for the SPECT reading itself."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "SPECT",
+    "amyloid PET",
+    "diagnosis",
+    "imaging",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "regional cerebral blood flow SPECT"
+    },
+    {
+      "type": "method",
+      "name": "amyloid PET"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30966759/"
+  },
+  "id": "DF000000094576",
+  "url": "https://deepfind.com/r/DF000000094576",
+  "content_hash": "sha256:eb6e20354f2ed28f98afb624f6572981905bbf40236238e0c0d746714d750bfd",
+  "field": "Medicine"
+}

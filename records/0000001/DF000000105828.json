@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The hypothesis of lowering CHOP was not tested as planned, because the shRNA raised CHOP in the brain, so a benefit of genuine CHOP reduction is not ruled out; the authors themselves say future work should cross these mice with CHOP knockout mice. The study used male mice of one tau line, one age at injection, one virus dose and about two and a half months of expression, and it does not show what happens in people. Soluble, oligomeric and phosphorylated tau species were not measured, only silver-stained tangles, and other unfolded protein response proteins such as BiP were not measured. There was no virus-free control group, so the authors cannot rule out that the AAV itself activated the stress response. Groups of 5 and 7 mice give low power, so smaller effects on neurons, tangles or behaviour could have been missed. Sex differences, ageing and non-neuronal cells were not studied."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9072347",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9072347/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Evidence against a contribution of the CCAAT-enhancer binding protein homologous protein (CHOP) in mediating neurotoxicity in rTg4510 mice.",
+      "doi": "10.1038/s41598-022-11025-x",
+      "pmid": "35513476"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections Results, CHOP levels in the hippocampus of rTg4510 mice through ATF4 levels are not significantly affected by CHOP induction in shCHOP-injected rTg4510 mice",
+    "evidence_quote": "Unexpectedly, mice expressing shCHOP had higher levels of CHOP, which did not affect neuronal count, UPR effector (ATF4), or tau tangles."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "Controlled experiment in male rTg4510 tau transgenic mice: an shRNA virus meant to lower the cell death factor CHOP in the hippocampus raised it instead, and memory, neuronal density and tau tangles did not differ significantly from a scrambled control virus (12 mice, published paper).",
+  "claim": "Lowering the unfolded protein response factor CHOP in the hippocampus with an AAV9 short hairpin RNA, given at 8.5 months of age, reduces neuronal loss, tau tangles and memory deficits in male rTg4510 tau transgenic mice, compared with a scrambled control virus.",
+  "tested_on": {
+    "description": "Male rTg4510 mice, a tau transgenic line carrying human tau with the P301L mutation in forebrain excitatory neurons, bred at the University of South Florida. Mice were injected at 8.5 months of age, when neuronal loss and endoplasmic reticulum stress markers are already present in this model, and tissue was taken after two and a half months of viral expression. Behaviour and histology groups held 5 mice given the scrambled virus and 7 given the CHOP shRNA; the staining of CHOP itself used 7 and 9 mice.",
+    "sample_size": 12,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment. An shRNA against Ddit3, the gene for CHOP, that lowered CHOP in HT22 mouse hippocampal cells, was packaged into AAV9 with an EGFP tag and injected into both sides of the hippocampus and cortex, with a scrambled shRNA virus as the control. Two microlitres of virus were given per site. Spatial learning and memory were measured in the radial arm water maze, working memory in the Y-maze, and locomotion and anxiety-like behaviour in the open field. Neuronal density and tissue volume in the CA1 and dentate gyrus were counted by unbiased stereology on sections stained for NeuN and cresyl violet. Tau tangles were measured by Gallyas silver staining, and CHOP and ATF4 by staining of hippocampal sections. Groups were compared by Student's t-test, Welch's t-test or repeated measures analysis of variance.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that CHOP staining was significantly higher, not lower, in the hippocampus of mice given the CHOP shRNA (p = 0.0384), while EGFP levels showed the virus had reached the tissue equally in both groups and CHOP in the neighbouring entorhinal cortex did not differ. With CHOP raised in this way, the radial arm water maze, the Y-maze, locomotion and anxiety-like behaviour in the open field showed no statistically significant difference between the groups. Neuronal density and tissue volume in CA1 and the dentate gyrus were similar in both groups, as was Gallyas silver-positive tau. ATF4, the factor that drives CHOP transcription, was statistically comparable between the groups. The authors conclude that CHOP is not a main contributor to neuronal death in rTg4510 mice, and that endoplasmic reticulum stress including CHOP upregulation does not worsen outcomes in the tauopathic brain."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "tauopathy",
+    "CHOP",
+    "endoplasmic reticulum stress",
+    "unfolded protein response",
+    "rTg4510 mice",
+    "gene knockdown",
+    "animal study"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "Ddit3"
+    },
+    {
+      "type": "protein",
+      "name": "CHOP"
+    },
+    {
+      "type": "method",
+      "name": "AAV9-delivered short hairpin RNA knockdown"
+    },
+    {
+      "type": "model",
+      "name": "rTg4510 mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35513476/"
+  },
+  "id": "DF000000105828",
+  "url": "https://deepfind.com/r/DF000000105828",
+  "content_hash": "sha256:59703bd4e015f2fc047eae66166c6e65565fcf5edb9757bc69722e78b3138097",
+  "field": "Medicine"
+}

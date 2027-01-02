@@ -1,0 +1,103 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is an association seen in an observational study, so it does not show what taking a supplement causes. Dose, length of use and the age at which people started were not known. Use was reported by the people themselves, once, at the start. Antioxidants from food and others such as vitamin A or beta-carotene were not tested. Some dementia cases may be missing from hospital and death records. Most people were white Europeans in the UK. There were far fewer cases among users than non-users (254 for vitamin E, 205 for selenium), so small differences are not ruled out."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10794302",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10794302/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Association of antioxidants use with the risk of dementia among community-dwelling adults in the United Kingdom biobank.",
+      "authors": "Shang X, Liu J, Zhang X, Huang Y, Zhu Z, Tang S et al.",
+      "journal": "Frontiers in nutrition",
+      "year": "2023",
+      "doi": "10.3389/fnut.2023.1270179",
+      "pmid": "38239836",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Antioxidants supplementation and incident dementia; numbers from Table 2",
+    "evidence_quote": "There was no significant association between vitamin C, vitamin E, or selenium supplementation and the risk of dementia."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "Cohort study: regular use of vitamin C, vitamin E or selenium supplements had no statistically significant association with new dementia over a median 11.9 years, while zinc supplements were associated with a lower risk (494,632 UK adults, published paper).",
+  "claim": "Among UK Biobank adults aged 40 to 71 without dementia, regular use of vitamin C, vitamin E or selenium supplements is associated with a lower risk of later dementia than not using that supplement.",
+  "tested_on": {
+    "description": "494,632 adults in the UK Biobank, aged 40 to 71 at the start (mean 56.6), 54.5% women, mostly white, without dementia at the start.",
+    "sample_size": 494632,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study with already collected UK Biobank data. At the start people ticked on a touchscreen which supplements they took regularly. Users of vitamin C, vitamin E, selenium or zinc were each compared with people who did not use that supplement. New dementia came from hospital inpatient and death records over a median of 11.9 years. Cox models adjusted for age, sex, APOE4, education, income, lifestyle, health conditions and, in the full model, calcium, glucosamine and fish oil supplements.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 7,128 new cases of dementia. In the full model the hazard ratio for dementia in users against non-users (above 1 means more dementia) was 1.08 for vitamin C (95% interval 1.00 to 1.17, p = 0.0528). It was 1.09 for vitamin E (0.96 to 1.24, p = 0.17) and 1.09 for selenium (0.95 to 1.26, p = 0.23). For Alzheimer's disease alone (2,772 cases) the ratios were 1.04 for vitamin C (p = 0.60), 0.93 for vitamin E (p = 0.51) and 1.01 for selenium (p = 0.91). For vascular dementia (1,397 cases) none of the three was statistically significant either. Zinc, the fourth antioxidant tested, went the other way. Its users had a lower risk of dementia (0.84, 0.74 to 0.96, p = 0.0087) and of Alzheimer's disease (0.71, 0.57 to 0.88, p = 0.0023), but not a significantly lower risk of vascular dementia (0.82, 0.60 to 1.12, p = 0.21). The authors conclude that zinc, but not the other antioxidants, was associated with the incidence of dementia."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "antioxidants",
+    "dietary supplements",
+    "vitamin C",
+    "vitamin E",
+    "selenium",
+    "UK Biobank"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "vitamin C"
+    },
+    {
+      "type": "drug",
+      "name": "vitamin E"
+    },
+    {
+      "type": "drug",
+      "name": "selenium"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38239836/"
+  },
+  "id": "DF000000060529",
+  "url": "https://deepfind.com/r/DF000000060529",
+  "content_hash": "sha256:95d9dd1c61d0268c1819e4034096a852afad27bcf289e94c2ce3769faf649d21",
+  "field": "Medicine"
+}

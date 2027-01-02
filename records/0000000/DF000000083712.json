@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only a halving of CD2AP was tested in the older mice. Complete loss could not be tested at plaque age because CD2AP knockout mice die of renal failure at about 6 weeks, before plaques appear at about 4 months. One age, 7 months, one mouse model and the cortex alone were examined. The gene was reduced in every cell type, and the authors note that opposing effects in neurons and in glia could cancel out, so a cell-type-specific loss is untested. Tau was not measured, although work in flies suggests CD2AP affects tau toxicity. The human risk variant rs9349407 itself was not modelled, and the result does not show what CD2AP does in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4374406",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4374406/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Effects of CD2-associated protein deficiency on amyloid-β in neuroblastoma cells and in an APP transgenic mouse model.",
+      "authors": "Liao F, Jiang H, Srivatsan S, Xiao Q, Lefton KB, Yamada K et al.",
+      "journal": "Molecular neurodegeneration",
+      "year": "2015",
+      "doi": "10.1186/s13024-015-0006-y",
+      "pmid": "25887956",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Effects of CD2AP haploinsufficiency on amyloid deposition in 7-month old PS1APP mice, Figures 5 and 6, and Abstract, results and conclusion",
+    "evidence_quote": "The results demonstrated that neither Aβ immunostained plaques (Figure 6B) nor fibrillar plaques (Figure 6D) were different in mice with CD2AP haploinsufficiency."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015-03"
+  },
+  "summary": "In 7-month-old PS1APP mice, halving CD2AP, a gene linked to Alzheimer's disease risk, left cortical amyloid beta 40 and 42 levels and plaque load without a statistically significant difference, while the soluble 42 to 40 ratio was lower in females only (published paper).",
+  "claim": "Halving the level of CD2AP, through loss of one gene copy, changes amyloid beta accumulation and amyloid plaque deposition in the cortex of 7-month-old PS1APP mice, which carry a Swedish amyloid precursor protein mutation and a presenilin 1 exon 9 deletion.",
+  "tested_on": {
+    "description": "PS1APP mice, which overexpress a chimeric mouse and human APP695 with the Swedish mutation and human presenilin 1 with an exon 9 deletion, on a B6C3 background, crossed with CD2AP heterozygous mice on a B6 background. Killed at 7 months of age: 19 PS1APP with two CD2AP copies (10 female, 9 male) and 18 PS1APP with one copy (9 female, 9 male). Brain CD2AP protein in heterozygous mice was about 50 % of normal.",
+    "sample_size": 18,
+    "sample_unit": "mice in the CD2AP heterozygous group"
+  },
+  "method": {
+    "description": "Controlled animal experiment. Cortices of 7-month-old mice were homogenised in turn with cold PBS, 1 % Triton and 5 M guanidine, and amyloid beta 40 and amyloid beta 42 in each fraction were measured by sandwich ELISA. Plaques were immunostained with the HJ3.4B antibody and fibrillar plaques stained with 0.025 % Thioflavin S; the percentage of cortical area covered was measured on 3 sections per mouse at set positions behind bregma and averaged. Groups were compared by Student's t-test; the amyloid beta measurements in cells used one-way ANOVA with a Tukey test. In separate work, CD2AP was knocked down with two shRNAs in N2a-APP695 cells, and amyloid beta measured in 1-month-old PS1APP mice lacking CD2AP altogether.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in the absolute levels of amyloid beta 40 or amyloid beta 42 in the PBS, Triton or guanidine fractions between PS1APP mice with one and two copies of CD2AP. Plaque distribution, individual plaque size and plaque morphology were also unchanged. So were the cortical area covered by immunostained plaques and the area covered by fibrillar plaques. One measure went the other way. In the PBS soluble fraction the amyloid beta 42 to 40 ratio was significantly lower in heterozygous females, p below 0.05, while the males tended in the opposite direction. The ratio was unchanged in the Triton and guanidine fractions. In the cell part of the paper, CD2AP shRNA lowered amyloid beta 40 and amyloid beta 42 released into the medium by about 20 to 30 % and lowered the ratio in the medium. In 1-month-old PS1APP mice with no CD2AP at all, the cortical soluble ratio was lower, 0.37 against 0.29 in females and 0.35 against 0.30 in males, p below 0.05, with absolute amyloid beta levels unchanged. The authors conclude that the effect of CD2AP on amyloid beta metabolism is subtle in living mice, and suggest that 50 % of normal CD2AP may be enough for its function in the brain."
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "CD2AP",
+    "amyloid beta",
+    "amyloid plaques",
+    "PS1APP mice",
+    "genetic risk factor"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "CD2AP"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "model",
+      "name": "PS1APP (APPswe/PS1dE9) mice"
+    },
+    {
+      "type": "organism",
+      "name": "mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25887956/"
+  },
+  "id": "DF000000083712",
+  "url": "https://deepfind.com/r/DF000000083712",
+  "content_hash": "sha256:dbf73aaa2ee50de197d48fab4b899069e863c607efa45ab44942e436746c686a",
+  "field": "Medicine"
+}

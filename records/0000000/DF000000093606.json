@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Very small groups at one centre and one time point, and the paper gives no confidence interval or power estimate, so a modest difference could have been missed. Most patients were at an early stage, and the authors say availability may change as the disease progresses. The study does not cover other glutamate receptors such as mGluR5, or whether the receptor works normally."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "original_labels": {
+      "licence_checked_in": "the paper's own licence statement in PubMed Central, and Europe PMC",
+      "title": "Unchanged type 1 metabotropic glutamate receptor availability in patients with Alzheimer's disease: A study using ^11^C-ITMM positron emission tomography.",
+      "authors": "Ishibashi K, Miura Y, Toyohara J, Ishiwata K, Ishii K",
+      "journal": "NeuroImage. Clinical",
+      "year": "2019",
+      "doi": "10.1016/j.nicl.2019.101783",
+      "pmid": "30909027",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    },
+    "record_id": "PMC6434168",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6434168/",
+    "licence": "CC BY 4.0"
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Results, legend of Fig. 2; the same result with p-values in the Abstract and Results",
+    "evidence_quote": "No significant difference was observed between the two groups across the brain."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "In a PET brain scan study, availability of the glutamate receptor mGluR1 did not differ significantly between 10 people with mostly early Alzheimer's disease and 12 volunteers of similar age, in any region measured (published paper).",
+  "claim": "Availability of the type 1 metabotropic glutamate receptor (mGluR1), measured by 11C-ITMM PET, is altered in the cerebellum or cerebral cortex of people with Alzheimer's disease compared with healthy people of similar age.",
+  "tested_on": {
+    "description": "10 people with Alzheimer's disease in Japan (3 men, 7 women, mean age 78.9 years, mean MMSE score 22.0) and 12 healthy volunteers (5 men, 7 women, mean age 74.6 years). All patients had a positive amyloid scan, a typical FDG scan and had taken no anti-dementia drug.",
+    "sample_size": 22,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison. Each person had a 70-minute PET scan with 11C-ITMM, a tracer that binds mGluR1, and an MRI scan. Binding potential, an estimate of receptor availability, was calculated in the cerebellum and in the frontal, parietal and temporal cortex and corrected for brain shrinkage. Groups were compared by two-tailed t-test. Correlation with MMSE, a cognitive test where lower is worse, was tested in the patients.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in any region. Mean binding potential in patients and volunteers was 5.13 and 5.15 in the whole cerebellum (p = 0.91), 2.24 and 2.31 in the frontal cortex (p = 0.61), 2.07 and 2.16 in the parietal cortex (p = 0.59), and 2.36 and 2.19 in the temporal cortex (p = 0.27). The parts of the cerebellum did not differ significantly either (p = 0.30 to 0.96). In patients, binding was not significantly correlated with MMSE score in any region (p = 0.35 to 0.92). The authors say the results held with and without correction for brain shrinkage. They conclude that mGluR1 availability is unchanged in the relatively early stage of Alzheimer's disease, and that this does not support earlier reports of an increase in a mouse model of Alzheimer's disease or a decrease in post-mortem brains of people with dementia with Lewy bodies accompanied by Alzheimer's-related pathology."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mGluR1",
+    "PET imaging",
+    "glutamate receptor"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Metabotropic glutamate receptor 1"
+    },
+    {
+      "type": "method",
+      "name": "11C-ITMM PET"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30909027/"
+  },
+  "id": "DF000000093606",
+  "url": "https://deepfind.com/r/DF000000093606",
+  "content_hash": "sha256:5539e35cc9a1fdf5a5c3d1b455d4e1f2eca6ec04835aaa59acec66517cc0946b",
+  "field": "Medicine"
+}

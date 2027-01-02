@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that the short follow-up, limited power for small effects and a relatively young and healthy sample may have hidden an association. Only 351 people had an unfavourable lifestyle. Habits were self-reported at one time. People who came back for a second scan were probably healthier than others. Nobody was followed for dementia, so the result does not show whether lifestyle is linked with Alzheimer's disease. Participants were mostly White British."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13529823",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13529823/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Associations between lifestyle, genetic risk for Alzheimer's disease, and longitudinal brain atrophy in the UK Biobank (N = 3265).",
+      "authors": "You Y, Lyall LM, Ho FK, Hastie CE, Lyall DM",
+      "journal": "Alzheimer's & dementia (Amsterdam, Netherlands)",
+      "year": "2026",
+      "doi": "10.1002/dad2.70470",
+      "pmid": "42682636",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.2.1, Lifestyle categories (on the left hippocampus); sections 3.2.3 and 3.2.4 for single habits and APOE e4",
+    "evidence_quote": "However, it did not survive after correction for multiple testing (q = 0.405)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "In 3,265 UK Biobank members without known neurological disease, no link between an unhealthy lifestyle and faster brain shrinkage on MRI over 2.6 years held after correction for multiple testing, though a link with left hippocampus loss was seen before correction (published paper).",
+  "claim": "In middle-aged and older adults without known neurological disease, an unfavourable lifestyle (smoking, alcohol, diet, sitting time and physical activity combined) is associated with faster loss of brain volume or faster growth of white matter damage on MRI than a favourable lifestyle.",
+  "tested_on": {
+    "description": "3,265 UK Biobank participants with two brain MRI scans, mostly White British, with a mean age of 61.5 years at the first scan and 51.4% women. People who reported chronic neurological disease were excluded. 351 (10.8%) had an unfavourable lifestyle, and 809 (24.8%) carried APOE e4, the common risk variant for Alzheimer's disease.",
+    "sample_size": 3265,
+    "sample_unit": "people (351 with an unfavourable lifestyle)"
+  },
+  "method": {
+    "description": "Cohort analysis of already collected UK Biobank data. Five self-reported habits were scored from 0 to 10 (higher is healthier) and grouped as unfavourable, moderate or favourable. Change between two scans, 2.6 years apart on average, was measured for 15 brain markers, among them the hippocampus, frontal areas and white matter hyperintensities (signs of small vessel damage). Linear regression was adjusted for APOE e4, age, sex, deprivation, scan interval and other factors, with Benjamini-Hochberg correction (q-values).",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no lifestyle association that remained significant after correction. People with an unfavourable lifestyle lost 28.6 mm3 more volume in the left hippocampus than those with a favourable one (-0.132 standard deviations, 95% interval -0.248 to -0.015, p = 0.027), but this did not survive correction (q = 0.405). The lifestyle score as a continuous measure was not associated with any brain marker. Taken singly, alcohol, sitting time and physical activity showed no significant association. Current smoking went with more white matter damage (p = 0.046, q = 0.690) and unhealthy diet, in the model with all five habits together, with loss in one frontal area (p = 0.048, q = 0.450), also only before correction. APOE e4 itself was associated with faster loss in the left hippocampus and frontal pole (q = 0.022 for both), and did not significantly change the lifestyle results. The authors say that the hippocampus finding should be read as \"effectively null pending further replication in larger cohorts\", but that lifestyle may help preserve brain health.",
+    "effect": {
+      "measure": "adjusted difference in left hippocampus volume change in standard deviations, unfavourable minus favourable lifestyle (below 0 = faster loss with unfavourable lifestyle), not significant after correction for multiple testing (q = 0.405)",
+      "value": -0.132,
+      "interval_low": -0.248,
+      "interval_high": -0.015,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "lifestyle",
+    "brain atrophy",
+    "APOE e4",
+    "hippocampus",
+    "UK Biobank"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Lifestyle score (smoking, alcohol, diet, sedentary behaviour, physical activity)"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42682636/"
+  },
+  "id": "DF000000074885",
+  "url": "https://deepfind.com/r/DF000000074885",
+  "content_hash": "sha256:49df0e4e24bee85dd23b2e1477468def0cc0481e930ad8e2ed22681d9b49bcdb",
+  "field": "Medicine"
+}

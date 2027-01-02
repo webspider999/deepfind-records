@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call the study exploratory and say that the small sample limited its power to detect associations, so real differences may have been missed. Each onset analysis covered fewer than 112 people, because those who already had the symptom were left out. Follow-up was short, only 26 people had a fourth visit, and participants were highly educated with few symptoms at the start. Medicines for psychiatric symptoms were not taken into account. 13% had no amyloid on the scan. It does not cover mild cognitive impairment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12769538",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12769538/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Association between anosognosia and neuropsychiatric symptoms in Alzheimer's disease dementia patients.",
+      "authors": "Elnemais Fawzy M, Wang S, Palmer P, Gatchel J, Marshall GA, Gagliardi G et al.",
+      "journal": "Scientific reports",
+      "year": "2025",
+      "doi": "10.1038/s41598-025-29569-z",
+      "pmid": "41345521",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Survival analyses; numbers from Tables 1 to 3",
+    "evidence_quote": "When we controlled for the false discovery rate using the BH method, no association was found between anosognosia and any of the outcomes of interest."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-12"
+  },
+  "summary": "In 112 people with Alzheimer's dementia, those unaware of their memory decline did not have significantly more neuropsychiatric symptoms at baseline, and faster onset of apathy, the only link among 12 symptoms, did not survive correction for multiple testing (published paper).",
+  "claim": "People with Alzheimer's dementia who are unaware of their memory decline (anosognosia) have neuropsychiatric symptoms more often at baseline, and develop them sooner, than people with Alzheimer's dementia who are aware of it.",
+  "tested_on": {
+    "description": "112 people with a clinical diagnosis of Alzheimer's dementia in the Alzheimer's Disease Neuroimaging Initiative (ADNI), a North American study. 53 had anosognosia and 59 did not. Median age was 76 years, 41% were women and 87% had a positive amyloid scan.",
+    "sample_size": 112,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study using ADNI data. Anosognosia was defined by comparing patients' and study partners' ratings of memory on the Everyday Cognition scale. Study partners reported 12 symptoms on the Neuropsychiatric Inventory. Baseline frequency was compared between groups. Time to onset was compared with Cox models for each symptom, leaving out patients who already had that symptom and adjusting for age, sex, education and Mini-Mental State Examination score. Median follow-up was 1.03 years.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the groups in any of the symptoms at baseline. The median total symptom score was 6 with anosognosia and 3 without (p = 0.061, higher means more symptoms). Agitation (45% vs. 29%) and motor symptoms (21% vs. 8.5%) were more frequent with anosognosia, which the authors call trends. Over time, apathy was the only symptom that began significantly sooner with anosognosia before correction (adjusted hazard ratio 2.82, 95% interval 1.32 to 6.05, p = 0.01). After correction for multiple testing this was no longer significant (p = 0.09), and none of the 12 symptoms remained significantly associated with anosognosia. The authors conclude that there were no significant baseline differences. They also conclude that patients with anosognosia had a faster onset of apathy, and note that this is exploratory and did not survive correction."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "anosognosia",
+    "neuropsychiatric symptoms",
+    "apathy",
+    "ADNI",
+    "cohort study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Anosognosia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41345521/"
+  },
+  "id": "DF000000071005",
+  "url": "https://deepfind.com/r/DF000000071005",
+  "content_hash": "sha256:0384a6379595ca0e75aaee3475b1958b5faf4d2105246cb6ffd3d61c94ca858e",
+  "field": "Medicine"
+}

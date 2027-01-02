@@ -9,7 +9,9 @@ of failed approaches; the fourth (21 December 2026) adds 16 more from the Null R
 a second version and withdraws 1, with its reason; the fifth (24 December 2026) adds 23 stopped trials in Alzheimer's
 disease, the first records an AI model wrote (below) and the first that can say `unclear`; the sixth and seventh (24
 December 2026) add 98 Alzheimer's trials that an AI model wrote from the registry's posted results and, for most, the
-published paper, 86 of them trials that ran to a result: the first records here of trials that were not stopped early. `ledger/issued.jsonl` lists every record issued since.
+published paper, 86 of them trials that ran to a result: the first records here of trials that were not stopped early; the eighth to twelfth (January 2027) add 541 studies published in open-access papers on Alzheimer's
+disease, in people, animals and cells, the first records written from papers (source `PubMed Central`), and 37 more trials with posted results,
+and give 14 earlier records a next version. `ledger/issued.jsonl` lists every record issued since.
 
 Only issued records are here. Drafts (IDs starting `DF9`) are never published as records: the ledger names the draft each
 record came from, to trace it, and a draft ID is never a citation. These are the records issued so far, each after passing
@@ -38,20 +40,17 @@ lists the issued records with a known problem, by class: what a reader may get w
 scan, a scan whose hits are read before the fix, a person's or blind reader's reading, or DeepFind's model check), and, where the class may make
 the record's answer wrong, the answer the format gives if a reading confirms it (`answer_if_confirmed`): the format says
 evidence from outside a trial never counts against its claim. Every class is a check on ClinicalTrials.gov records:
-217 of the 544 have at least one. For 8 of them the answer is or may be
-`unclear`, not the `yes` they carry: 3 in `stop_may_rest_on_another_trial` (a stop whose own reason names evidence or a
-decision beyond the trial, or an extension of earlier trials stopped for lack of efficacy), 1 in
-`stop_names_the_drugs_development_stopped` (listed by name after a blind read had withdrawn it, under DeepFind's rule of
-6 Dec 2026), 2 in `stop_points_to_the_drugs_development_ended` (a stop reason that sends the reader to the registry's
+209 of the 581 have at least one. For 4 of them the answer is or may be
+`unclear`, not the `yes` they carry: 2 in `stop_points_to_the_drugs_development_ended` (a stop reason that sends the reader to the registry's
 Detailed Description, which says the drug's development was ended; listed by name after a specialist's reading, 11 Dec
-2026), 2 in `efficacy_claim_on_a_safety_only_trial` (an efficacy stop of a trial that registered no outcome
+2026), 1 in `efficacy_claim_on_a_safety_only_trial` (an efficacy stop of a trial that registered no outcome
 about whether the drug works) and 1 in `pilot_with_no_bar_read_as_failing_its_outcome` (listed by name after DeepFind's
-model check); one record is in two. The record itself still says `yes`, which the format's validator works out from the classifier's stop reasons;
+model check). The record itself still says `yes`, which the format's validator works out from the classifier's stop reasons;
 each listed record's page and text on deepfind.com say what is known, and its JSON does not. A listed record whose problem
 a new version of DeepFind's mapper fixes gets its next version once that version passes every check DeepFind has; a listed
 record whose answer a reading confirms is `unclear` gets a new version that says `unclear`, with the reason (Web, 6 Dec 2026). Until then read a listed record
 with its problem in mind. A record not listed has no known problem,
-which is not proof that it has none; the 24 Null Registry records that stand are checked by none of the classes, so their not being
+which is not proof that it has none; the 24 Null Registry records that stand and the 541 records of published studies are checked by none of the classes, so their not being
 listed says nothing about them. A record that leaves a class with a new version the class no longer finds is kept in
 `left_with_a_new_version`. A listing found wrong is taken out with its reason and who found it, kept in `withdrawn_listings` (6 Dec 2026: 12
 safety-only listings, whose trials registered an efficacy outcome; 3 programme listings matched only through trials
@@ -122,7 +121,8 @@ never issued: DeepFind's records of those two studies take ordinary numbers.
   ok. For the sixth (run alz-finished-2026-12-24, Claude Opus 5.6): 78 records written of finished phase 2 and 3
   trials with posted results, 2 held because their paper has a correction DeepFind has not read yet, 76 issued. For the
   seventh (run alz-rest-2026-12-24, the same model): 139 written from the rest of the registry's Alzheimer's trials, 116
-  held because their results are only in a published paper, 1 for an unread correction, 22 issued. The file is an approved document: a run's lines, or a change to a
+  held because their results are only in a published paper, 1 for an unread correction, 22 issued. For the eighth (Claude Opus 5.6 and Opus 5): 615 records written from the full text of open-licence papers,
+  561 passed the model's check of each against its paper, and 541 were left after a blind second read of a random 60 and 20 held back. The ninth to twelfth are 37 trials with posted results, written by Claude Opus 5.6. The file is an approved document: a run's lines, or a change to a
   step's words, are approved in the commit that makes them (`--approve-docs`).
 - `registry/clinicaltrials-gov.json`: for each ClinicalTrials.gov record, what DeepFind's search and connector read
   beside it from its registry entry: the other names the registry gives the interventions the record names (Nexavar for
@@ -145,7 +145,7 @@ and last ID, and the store's commit; the release's text is `notes.md`. This repo
 always leads to the newest. The archive holds the record files, from which `python -I tools/snapshot.py --as-of <date>`, run
 at the release's tag, rebuilds the JSON Lines file byte for byte, to be checked against the SHA-256. The workflow runs only
 while the repository variable `ZENODO_LINKED` is `yes`, so no release is made that Zenodo would not archive. The snapshots are
-this repository's Releases named `snapshot-<date>`; the first is due on 1 January 2027 (`snapshot-2026-12-31`). GitHub stops a public repository's schedule after 60 days with no commit; a month with no snapshot can then be
+this repository's Releases named `snapshot-<date>`; the first, `snapshot-2026-12-31`, was made on 1 January 2027. GitHub stops a public repository's schedule after 60 days with no commit; a month with no snapshot can then be
 made by hand (Actions, snapshot, Run workflow), and it is named by the last day of the month before, as a scheduled one is.
 
 ## Licence

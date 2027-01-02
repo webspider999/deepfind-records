@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a mouse study of brain slices and does not show what happens in people. It covers one peptide preparation at 10 micromolar given once into the ventricles, one interval of 4 to 5 weeks, one age range of 8 to 15 months, and one pattern of stimulation; the authors have reported before that the stimulation pattern decides which subunit carries potentiation, so another pattern could give another answer. The mice carry one working copy of the gene from conception, so lifelong partial loss may be compensated and differs from blocking the receptor in an adult. Potentiation was already reduced in both transgenic lines, which limits how much further impairment could have been seen. The authors note greater variability in the later phase of potentiation in GluN2B heterozygous mice, which may have masked differences. Sex is not reported, memory and behaviour were not tested, and other receptors, among them group 1 metabotropic glutamate receptors, were not examined here."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11144909",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11144909/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "GluN2A or GluN2B subunits of the NMDA receptor contribute to changes in neuronal excitability and impairments in LTP in the hippocampus of aging mice but do not mediate detrimental effects of oligomeric Aβ (1-42).",
+      "authors": "Südkamp N, Shchyglo O, Manahan-Vaughan D",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2024",
+      "doi": "10.3389/fnagi.2024.1377085",
+      "pmid": "38832073",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 5 Conclusion; the potentiation results and group sizes in section 3.6 and the legend of Figure 7",
+    "evidence_quote": "In sum, a loss of GluN2 subunit content in the hippocampus did not increase the vulnerability of this structure to the debilitating effects of oligomeric Aβ (1–42)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "In aging mice with half the normal GluN2A or GluN2B NMDA receptor subunit, amyloid-beta (1-42) injected into the brain caused no statistically significant further loss of hippocampal long-term potentiation, which it did impair in wild-type littermates (6 to 7 mice a group, published paper).",
+  "claim": "GluN2A-containing or GluN2B-containing NMDA receptors mediate the impairment of hippocampal long-term potentiation caused by oligomeric amyloid-beta (1-42) in 8 to 15 month old mice.",
+  "tested_on": {
+    "description": "Heterozygous GluN2A and heterozygous GluN2B transgenic mice, which carry about half the normal amount of that NMDA receptor subunit, and their wild-type littermates, 8 to 15 months old, on a C57BL/6 background. The paper does not state the sex of the mice. Homozygous GluN2B knockout mice do not survive after birth, which is why heterozygotes were used. Recordings were made in CA1 of hippocampal slices."
+  },
+  "method": {
+    "description": "Controlled animal experiment. Oligomeric amyloid-beta (1-42), prepared at 50 micromolar and oligomerised for 3 hours, was injected at 10 micromolar in 1 microlitre into both lateral brain ventricles of anaesthetised mice; control mice received 10 micromolar scrambled peptide in the same volume by the same procedure. Four to five weeks later, hippocampal slices were cut and long-term potentiation was induced by theta-burst stimulation and followed for more than 2 hours, with whole-cell patch-clamp recordings of membrane and action potential properties in CA1 pyramidal cells. Groups were compared by repeated-measures analysis of variance or t-tests with a Fischer post-hoc test. Potentiation groups were 6 to 7 mice contributing 6 to 9 slices in total per group.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that in wild-type littermates, amyloid-beta treatment significantly impaired potentiation for the whole recording period compared with scrambled peptide. The p-values were 0.013 at 30 minutes after stimulation (F(1, 13) = 8.199), 0.0098 at 60 minutes (F(1, 13) = 9.11) and 0.011 at 120 minutes (F(1, 13) = 8.65). In GluN2A heterozygous mice, potentiation after amyloid-beta was not statistically different from that after scrambled peptide (30 minutes F(1, 14) = 0.80, p = 0.39), and the same held in GluN2B heterozygous mice (F(1, 12) = 0.24, p = 0.63). Knockdown itself did impair potentiation: GluN2A heterozygous mice were below their wild-type littermates at 30, 60 and 120 minutes (p = 0.02, p = 0.03 and p = 0.04) and GluN2B heterozygous mice for the first 15 minutes (p = 0.04). The authors note that potentiation in amyloid-treated transgenic mice was equivalent to that in scrambled-peptide transgenic mice and to that in amyloid-treated wild types. Among cell properties, amyloid-beta made the resting membrane potential more positive and lengthened total spike time in GluN2A heterozygous but not GluN2B heterozygous mice, raised the sag ratio in GluN2B heterozygous mice, and left firing frequency unchanged in all genotypes, but none of these differed significantly from the responses of wild-type littermates under the same conditions. The authors conclude that the vulnerability of the aging hippocampus to amyloid-beta is not mediated by GluN2A or GluN2B-containing NMDA receptors."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid-beta oligomers",
+    "NMDA receptor",
+    "GluN2A",
+    "GluN2B",
+    "long-term potentiation",
+    "hippocampus"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "GluN2A NMDA receptor subunit"
+    },
+    {
+      "type": "protein",
+      "name": "GluN2B NMDA receptor subunit"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid-beta (1-42) oligomers"
+    },
+    {
+      "type": "organism",
+      "name": "mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38832073/"
+  },
+  "id": "DF000000063439",
+  "url": "https://deepfind.com/r/DF000000063439",
+  "content_hash": "sha256:4a016932f44cebb10e2fab3fc078d03f888e5e4f5c09f9b5b1e9c200ea5f6734",
+  "field": "Medicine"
+}

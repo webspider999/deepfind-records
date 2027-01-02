@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers brain structure on one MRI, not dementia diagnoses. The authors say the modest sample gave imprecise estimates. Only 24 people had severe apnea, so an association seen only in severe cases may have been masked. One third of the original sleep study group did not attend the later exam because of death or drop-out, and selection bias may remain despite weighting. Sleep was assessed once, and information on apnea treatment was incomplete."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4944966",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4944966/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Sleep Apnea, Sleep Duration and Brain MRI Markers of Cerebral Vascular Disease and Alzheimer's Disease: The Atherosclerosis Risk in Communities Study (ARIC).",
+      "authors": "Lutsey PL, Norby FL, Gottesman RF, Mosley T, MacLehose RF, Punjabi NM et al.",
+      "journal": "PloS one",
+      "year": "2016",
+      "doi": "10.1371/journal.pone.0158758",
+      "pmid": "27415826",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Discussion; numbers in Tables 3 to 6",
+    "evidence_quote": "In conclusion, in this community-based sample we found no evidence that midlife OSA and short sleep duration increase risk of late-life brain morphologic indices of vascular dementia and Alzheimer’s disease."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016"
+  },
+  "summary": "In a US community cohort, sleep apnea or habitual short sleep in midlife was not significantly associated with brain infarcts, white matter lesions or the volume of Alzheimer-related brain regions on MRI about 15 years later (312 people, published paper).",
+  "claim": "Obstructive sleep apnea or habitual short sleep (under 7 hours) at ages 54 to 73 is associated with more brain infarcts, more white matter hyperintensity and smaller volumes of Alzheimer's disease signature regions on MRI about 15 years later.",
+  "tested_on": {
+    "description": "312 people from the ARIC cohort in Minnesota and Maryland, United States, 54% female, mean age 61.7 at the sleep study and 76.5 at the MRI. None had a prior stroke. 60 had moderate or severe sleep apnea, 88 mild and 164 none. 71 slept under 7 hours, 127 slept 7 to under 8 hours and 114 slept 8 hours or more.",
+    "sample_size": 312,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study using data from the Atherosclerosis Risk in Communities (ARIC) study. Sleep apnea was measured once by overnight recording at home in 1996 to 1998. Usual sleep time came from a questionnaire. MRI was done in 2011 to 2013. Regression models adjusted for age, sex, education, lifestyle, APOE e4 and body mass index, and were weighted for people lost to follow-up or not chosen for MRI.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association in the model that included body mass index. For moderate or severe apnea against none, the volume of Alzheimer's disease signature regions differed by 0.13 standard units (95% CI -0.11 to 0.37), where a positive value means a larger volume. White matter lesion volume differed by -0.18 (-0.46 to 0.10). The odds ratio was 0.41 (0.13 to 1.25) for any infarct and 2.15 (0.57 to 8.06) for cortical infarcts. For sleep under 7 hours against 7 to under 8 hours, signature region volume differed by -0.191 (-0.403 to 0.021), white matter lesion volume by 0.002 (-0.264 to 0.268), and the odds ratio for any infarct was 0.64 (0.26 to 1.56). Without body mass index in the model, moderate or severe apnea was associated with fewer subcortical infarcts (odds ratio 0.28, 0.08 to 0.95) and less white matter damage, against the hypothesis. The authors conclude that they found no evidence that midlife apnea and short sleep raise the risk of these late-life brain markers."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "obstructive sleep apnea",
+    "sleep duration",
+    "MRI",
+    "white matter hyperintensity",
+    "brain infarcts",
+    "ARIC"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "obstructive sleep apnea"
+    },
+    {
+      "type": "other",
+      "name": "short sleep duration"
+    },
+    {
+      "type": "dataset",
+      "name": "Atherosclerosis Risk in Communities (ARIC) study"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27415826/"
+  },
+  "id": "DF000000086234",
+  "url": "https://deepfind.com/r/DF000000086234",
+  "content_hash": "sha256:f07dc9a869bb3c2b0c0284578fae4673055682a9c059f52121c6f0f643418e2f",
+  "field": "Medicine"
+}

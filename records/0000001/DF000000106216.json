@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Sleep apnoea was reported, not measured by a sleep study. The authors say that undiagnosed cases were likely and would weaken any association. The interval for microbleeds is wide, and only 75 people had usable scans for them. The dementia groups were small (6 possible, 9 definite). The study was made at one point in time, so it cannot show what came first. It does not cover adults under 40, people without Down syndrome, or effects of treating sleep apnoea. Most people with sleep apnoea were being treated."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9154738",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9154738/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Obstructive sleep apnea, cerebrovascular disease, and amyloid in older adults with Down syndrome across the Alzheimer's continuum.",
+      "authors": "Lao P, Zimmerman ME, Hartley SL, Gutierrez J, Keator D, Igwe KC et al.",
+      "journal": "Sleep advances : a journal of the Sleep Research Society",
+      "year": "2022",
+      "doi": "10.1093/sleepadvances/zpac013",
+      "pmid": "35669316",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; numbers in full text, section Results, text on Figures 1 to 4",
+    "evidence_quote": "OSA was not associated with cerebrovascular biomarkers but was associated with greater cortical amyloid burden."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In adults with Down syndrome aged 40 or older, reported sleep apnoea was not significantly associated overall with brain vessel damage on MRI, but white matter damage differed more between Alzheimer's diagnostic groups in those with apnoea (116 people, published paper).",
+  "claim": "Adults with Down syndrome who have obstructive sleep apnoea show more cerebrovascular disease on MRI (white matter hyperintensities, enlarged perivascular spaces, microbleeds and infarcts) than those without sleep apnoea.",
+  "tested_on": {
+    "description": "116 adults with Down syndrome from the ADDS study at three US centres, mean age 50 years, 42% women. Of these, 45 had reported sleep apnoea and 71 did not. Most (64%) were cognitively stable, 23% had mild cognitive impairment, 5% possible and 8% definite Alzheimer's dementia.",
+    "sample_size": 116,
+    "sample_unit": "adults with Down syndrome (45 with sleep apnoea, 71 without)"
+  },
+  "method": {
+    "description": "Cross-sectional comparison in an observational cohort. Sleep apnoea was taken from interviews and medical records. MRI measured white matter hyperintensity volume (102 people), enlarged perivascular spaces (111), infarcts (111) and microbleeds (75). Amyloid was measured by PET scan in 71. People with and without sleep apnoea were compared with adjustment for imaging site. A second analysis tested whether differences across Alzheimer's diagnostic groups were larger with sleep apnoea, adjusted for age and site.",
+    "design": "cross-sectional observational study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association of sleep apnoea with total white matter hyperintensity volume (0.33, 95% interval -1.18 to 1.85, p = 0.66), enlarged perivascular spaces (0.10, -2.1 to 2.3, p = 0.93), microbleeds (odds ratio 3.0, 0.80 to 11.1, p = 0.10) or infarcts (odds ratio 0.80, 0.27 to 2.4, p = 0.69). After adjustment for body mass index, microbleeds were more likely with sleep apnoea (odds ratio 4.5, 1.03 to 19.6, p = 0.046). The authors had also expected larger differences across Alzheimer's diagnostic groups with sleep apnoea. This held for white matter hyperintensity volume (p = 0.003), but not significantly for perivascular spaces, infarcts or microbleeds. Cortical amyloid was higher with sleep apnoea (p = 0.03), but not significantly so after correction for partial volume effects (p = 0.12). The authors conclude that sleep apnoea may be a modifiable risk factor in this population.",
+    "p_value": 0.66,
+    "effect": {
+      "measure": "difference in total white matter hyperintensity volume, with minus without sleep apnoea (above 0 = more with sleep apnoea, unit not stated in the text)",
+      "value": 0.33,
+      "interval_low": -1.18,
+      "interval_high": 1.85,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "Down syndrome",
+    "sleep apnoea",
+    "cerebrovascular disease",
+    "white matter hyperintensities",
+    "MRI",
+    "amyloid"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Obstructive sleep apnoea"
+    },
+    {
+      "type": "condition",
+      "name": "Down Syndrome"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35669316/"
+  },
+  "id": "DF000000106216",
+  "url": "https://deepfind.com/r/DF000000106216",
+  "content_hash": "sha256:a29668635acc7a66a2af7f2807020b77cb5b795d8d03ed698163d41d5f545e5a",
+  "field": "Medicine"
+}

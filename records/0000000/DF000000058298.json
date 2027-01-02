@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Statin use was not randomised, and users had more other illnesses and medicines, and slightly milder dementia at the start on the CDR-Sb (4.9 against 5.5), than non-users, so the result cannot show cause. Type and dose of statin were not analysed, and the authors had no cholesterol values. The result covers 18 months in established mild to moderate disease. The authors say it does not address prevention of dementia, statin use in midlife or mild cognitive impairment. The interval on the CDR-Sb does not rule out a small benefit."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10174559",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10174559/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "What is the impact of ongoing statin use on cognitive decline and dementia progression in older adults with mild-moderate Alzheimer disease?",
+      "authors": "Murphy C, Dyer AH, Lawlor B, Kennelly SP, NILVAD study group",
+      "journal": "PloS one",
+      "year": "2023",
+      "doi": "10.1371/journal.pone.0285529",
+      "pmid": "37167234",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; full text, section Results, Is ongoing statin use associated with cognitive decline and dementia severity?, and Table 2",
+    "evidence_quote": "Ongoing statin use was not associated with cognitive decline or dementia progression in mild-moderate AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "In an observational analysis of data from a trial of another drug, ongoing statin use was not significantly associated with slower cognitive decline or slower dementia progression over 18 months in people with mild to moderate Alzheimer's disease (510 people, published paper).",
+  "claim": "In people with established mild to moderate Alzheimer's disease, taking a statin continuously for 18 months is associated with slower cognitive decline or slower dementia progression than taking no statin.",
+  "tested_on": {
+    "description": "510 people aged 50 or over with mild to moderate Alzheimer's disease by NINCDS-ADRDA criteria, recruited at 23 academic centres in nine European countries. Mean age was 72.9 years and 61.9% were female. Of them, 178 took a statin for all 18 months and 332 took none.",
+    "sample_size": 510,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective observational analysis of the NILVAD trial, a randomised trial of nilvadipine. Statin users were compared with non-users. Statin use was not randomised and had begun before the trial. Cognition was measured by the ADAS-Cog, where a higher score is worse. Dementia severity was measured by the CDR-Sb, where higher is worse, and the DAD, where higher is better. Change over 18 months was compared by mixed effects regression, first unadjusted, then adjusted for age, gender, baseline score, trial group, education, body mass index, blood pressure, diabetes, number of other illnesses and taking five or more medicines.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between statin use and change on the ADAS-Cog (coefficient -0.67, 95% CI -1.71 to 0.36, p = 0.20, unadjusted). The adjusted results were similar (p = 0.16 and 0.17). On the CDR-Sb there was a trend towards slower progression with statins that did not reach significance (-0.34, 95% CI -0.71 to 0.02, p = 0.07 unadjusted, p = 0.05 and 0.06 adjusted). On the DAD, where a value below 0 is against statins, the coefficient was -2.00 (95% CI -5.70 to 1.70, p = 0.29). Serious adverse events occurred in 16.9% of statin users and 18.3% of non-users. Unscheduled GP visits were more frequent in statin users before full adjustment (rate ratio 1.33, p = 0.008) but not after it (1.01, p = 0.93). Falls and abnormal liver tests were not significantly associated with statin use. The authors conclude that ongoing statin use does not delay decline in established Alzheimer's disease, and that the drugs were safe in this group.",
+    "p_value": 0.2,
+    "effect": {
+      "measure": "regression coefficient for change on the ADAS-Cog with statin use against no statin use (unadjusted; higher score is worse, so a value below 0 favours statins)",
+      "value": -0.67,
+      "interval_low": -1.71,
+      "interval_high": 0.36,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "statins",
+    "cognitive decline",
+    "observational study",
+    "NILVAD"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "statin"
+    },
+    {
+      "type": "dataset",
+      "name": "NILVAD trial data"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37167234/"
+  },
+  "id": "DF000000058298",
+  "url": "https://deepfind.com/r/DF000000058298",
+  "content_hash": "sha256:b68e7e3e230e3befb4b7b337fc8e5fc77e4985cc3ef4c8bbb13ec793c5be5559",
+  "field": "Medicine"
+}

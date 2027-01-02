@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Few people had two copies of APOE e4, which the authors name as a limitation. The basal forebrain showed no significant shrinkage in the whole sample, which left little change for sex or APOE e4 to speed up. They also say that the basal forebrain is small and hard to measure on standard MRI, though a second way of outlining it gave similar results. The sample size was not set by a power calculation. Follow-up was short, with a median of 2.8 years, and 1.70 to 2.67 years in the Alzheimer's groups. Differences by sex at the start depend on how head size is corrected. The study measured volume, not the function of the nerve cells. It does not test whether sex or APOE e4 matters at earlier stages or over longer periods."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12913565",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12913565/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Predicting longitudinal basal forebrain volume in the Alzheimer's disease spectrum: the role of sex and ApoE epsilon 4 genotype.",
+      "authors": "Grazia A, Levin F, Jessen F, Wagner M, Peters O, Priller J et al.",
+      "journal": "Frontiers in neuroscience",
+      "year": "2026",
+      "doi": "10.3389/fnins.2026.1730947",
+      "pmid": "41716658",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, discussion; full text, section Longitudinal results, Tables 2 and 3",
+    "evidence_quote": "Our findings did not show the anticipated longitudinal effects of sex and ApoE ε4 on longitudinal basal forebrain volume."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "In 712 people from normal cognition to Alzheimer's dementia in Germany, neither female sex nor the APOE e4 gene variant was significantly associated with faster basal forebrain shrinkage on MRI over a median of 2.8 years, though two e4 copies went with faster hippocampal loss (published paper).",
+  "claim": "Across the Alzheimer's disease spectrum, the basal forebrain loses volume faster over time in women than in men, and in carriers of the APOE e4 gene variant than in non-carriers.",
+  "tested_on": {
+    "description": "712 people from the German DELCODE study (349 men, 363 women, median age 71.25): 184 with normal cognition, 331 with subjective cognitive decline, 128 with mild cognitive impairment and 69 with Alzheimer's disease. 236 carried APOE e4, 5% of the sample with two copies.",
+    "sample_size": 712,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Longitudinal cohort analysis. MRI was done at the start and at one or more follow-ups (median 2.8 years). Basal forebrain volume, and the hippocampus for comparison, was measured by software and divided by head size. Mixed-effects models tested whether sex and the number of APOE e4 copies changed the rate of volume change, adjusted for age and diagnosis.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that sex was not significantly associated with the rate of basal forebrain change (p = 0.171 in the model; 0.101 in a second test, 0.304 after correction for multiple testing). Neither was one copy of APOE e4 (p = 0.925) or two copies (p = 0.841), each against none. The basal forebrain showed no significant overall shrinkage, with an estimated change of +0.06% per year (95% interval -0.51 to +0.63%). It did shrink faster in people with Alzheimer's disease than in those with normal cognition (p = 0.007). At the start, women had larger volumes than men after correction for head size, and carriers of one e4 copy had slightly smaller volumes than non-carriers (corrected p = 0.034). In the hippocampus, people with two e4 copies lost volume faster than non-carriers (p < 0.001), while sex was not associated with the rate (p = 0.821). The authors conclude that diagnosis, but not sex or APOE e4, predicted the rate of basal forebrain atrophy."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "basal forebrain",
+    "APOE e4",
+    "sex differences",
+    "MRI volumetry",
+    "DELCODE"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "APOE e4"
+    },
+    {
+      "type": "other",
+      "name": "sex"
+    },
+    {
+      "type": "other",
+      "name": "basal forebrain volume"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41716658/"
+  },
+  "id": "DF000000071781",
+  "url": "https://deepfind.com/r/DF000000071781",
+  "content_hash": "sha256:eaea0dc1dd5df35ecba3da3b894c7d96ed6ef6c7a97101e5fc87a65625992712",
+  "field": "Medicine"
+}

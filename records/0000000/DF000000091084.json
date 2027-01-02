@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result is about brain structure in a mostly middle-aged general population. It does not test whether the marker differs in people who have Alzheimer's disease or predicts who develops it, and it does not cover levels in spinal fluid. Only total grey matter volume was tested, not single regions such as the hippocampus. The data come from one time point, so they cannot show change over time. The authors say that other confounding factors cannot be ruled out."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5802579",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5802579/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Association between serum neuron-specific enolase, age, overweight, and structural MRI patterns in 901 subjects.",
+      "authors": "Hoffmann J, Janowitz D, Van der Auwera S, Wittfeld K, Nauck M, Friedrich N et al.",
+      "journal": "Translational psychiatry",
+      "year": "2017",
+      "doi": "10.1038/s41398-017-0035-0",
+      "pmid": "29217819",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, Table 5 and section Results, Association between sNSE and GMV, SPARE-BA and SPARE-AD",
+    "evidence_quote": "In contrast to our hypotheses, sNSE levels were not associated with total GMV, aging, or AD-like patterns."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017-12"
+  },
+  "summary": "In 832 adults from the general population in Germany, blood levels of neuron-specific enolase, a proposed marker of nerve cell damage, were not significantly associated with grey matter volume or with MRI patterns of brain ageing or Alzheimer's-like atrophy (published paper).",
+  "claim": "Higher serum levels of neuron-specific enolase are associated with lower total grey matter volume and with brain ageing and Alzheimer's-like atrophy patterns on MRI in adults from the general population.",
+  "tested_on": {
+    "description": "Adults from the population-based Study of Health in Pomerania (SHIP-TREND), Germany, without clinical diabetes. Neuron-specific enolase was available in 901 people (499 women) aged 22 to 81 years. Brain scans of 832 of them could be used. People with stroke, Parkinson's disease, epilepsy or other brain conditions were left out of the scan analysis.",
+    "sample_size": 832,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional analysis of an existing population study. Neuron-specific enolase was measured in fasting blood serum by immunoassay. Total grey matter volume came from 1.5 Tesla MRI. Two pattern scores computed from the scans described atrophy typical of brain ageing (SPARE-BA) and of early Alzheimer's disease (SPARE-AD). Linear regression adjusted for age, sex and their interaction, and for skull volume in the grey matter analysis.",
+    "design": "cross-sectional population study"
+  },
+  "outcome": {
+    "description": "The published paper reports that serum neuron-specific enolase was not significantly associated with total grey matter volume (beta -0.0116, p = 0.963), the brain ageing score (beta -0.0001, p = 0.928) or the Alzheimer's-like score (beta 0.0045, p = 0.643). The two pattern scores were also not significantly associated with it in people older than 65 years. In overweight people older than 60 years there was a negative but not significant association with grey matter volume (p = 0.068). Other hypotheses of the same study held in part. In women, enolase levels rose with age in a non-linear model (p = 0.0363), while in men the association was not significant (p = 0.1052). Levels were associated with body mass index in a non-linear way (p = 0.0056), rising up to about 25 kg/m2 and falling above it. The authors state that they could not substantiate the hypothesis of an inverse association with grey matter volume."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "brain ageing",
+    "neuron-specific enolase",
+    "blood biomarker",
+    "MRI",
+    "grey matter volume",
+    "SHIP-TREND"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Neuron-specific enolase"
+    },
+    {
+      "type": "method",
+      "name": "SPARE-AD MRI pattern score"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29217819/"
+  },
+  "id": "DF000000091084",
+  "url": "https://deepfind.com/r/DF000000091084",
+  "content_hash": "sha256:0736e30e39ba864f2f240f566c92619b83d100ed95374e67c7e7ff365f081945",
+  "field": "Medicine"
+}

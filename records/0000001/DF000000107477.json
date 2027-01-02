@@ -1,0 +1,103 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "UK Biobank participants are healthier than the general population and those with non-Caucasian ancestry were left out. The authors warn that selection and survival may have distorted the findings, above all for body mass and physical activity. Plasma glucose was not available and was not tested. Genetic instruments reflect a lifelong tendency. They do not show what changing a trait at a certain age, or treating it, would do. The null results are not a finding about each single trait, since the text does not give their estimates."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9372151",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9372151/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "The causes and consequences of Alzheimer's disease: phenome-wide evidence from Mendelian randomization.",
+      "authors": "Korologou-Linden R, Bhatta L, Brumpton BM, Howe LD, Millard LAC, Kolaric K et al.",
+      "journal": "Nature communications",
+      "year": "2022",
+      "doi": "10.1038/s41467-022-32183-6",
+      "pmid": "35953482",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, N.I.H., Intramural"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; Abstract",
+    "evidence_quote": "We found little evidence that the remaining phenotypes examined are likely to modify the disease process, but the association with the Alzheimer’s disease PRS is likely due to reverse causation or selection bias."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-08"
+  },
+  "summary": "Mendelian randomisation study: most traits linked to genetic risk of Alzheimer's disease, such as body mass index, blood pressure and blood cell measures, showed little evidence of causing the disease, with seven exceptions (published paper).",
+  "claim": "Traits that go with a higher genetic liability for Alzheimer's disease in UK Biobank, and risk factors named in earlier research, causally affect the risk of Alzheimer's disease.",
+  "tested_on": {
+    "description": "Traits were found in 334,968 UK Biobank participants aged 39 to 72 years, in three age groups of 111,656, after people of non-Caucasian ancestry were excluded. The top associations with the genetic risk score, not the causal tests, were checked in the Norwegian HUNT study. The effect on Alzheimer's disease was tested in genome-wide summary data from 24,087 cases and 55,058 controls (IGAP, ADSP and PGC)."
+  },
+  "method": {
+    "description": "First, a genetic risk score for Alzheimer's disease made of 18 variants was tested against thousands of UK Biobank variables in each age group. Then two-sample Mendelian randomisation, inverse-variance weighted, tested whether the 165 linked variables and risk factors from earlier reviews affect Alzheimer's disease risk. Variants near the APOE gene were left out of the instruments. P-values were adjusted with the false discovery rate method. MR-Egger and Steiger filtering served as further checks.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports that the Mendelian randomisation analyses were primarily null. The authors found evidence for only seven factors and little evidence that the remaining ones change the disease process. They name body mass index, blood pressure and red blood cell measures among those with little evidence of a causal effect. The text gives no numbers for these. Where there was evidence, lower risk went with higher fat-free mass (odds ratio 0.78, 95% CI 0.69 to 0.88), body water mass (0.81, 0.71 to 0.91), forced vital capacity (0.78, 0.67 to 0.91) and basal metabolic rate (0.75, 0.66 to 0.85). College degree and A level qualifications also went with lower risk. More moderate physical activity went with higher risk (2.69, 1.39 to 5.17), but vigorous activity did not (1.02, 0.33 to 3.18). An odds ratio above 1 means higher risk. The genetic variants for the body measures, forced vital capacity and basal metabolic rate gave uneven results. The authors conclude that most of these associations are likely a consequence of early disease or of selection bias, and that the nulls were not due to low statistical power."
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "risk factors",
+    "UK Biobank",
+    "polygenic risk score"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "body mass index"
+    },
+    {
+      "type": "other",
+      "name": "blood pressure"
+    },
+    {
+      "type": "other",
+      "name": "red blood cell indices"
+    },
+    {
+      "type": "dataset",
+      "name": "UK Biobank"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35953482/"
+  },
+  "id": "DF000000107477",
+  "url": "https://deepfind.com/r/DF000000107477",
+  "content_hash": "sha256:f4e2fdbe975e3adc89cbe42d70cc3430f757f5831a4f460f49411c040226e44b",
+  "field": "Medicine"
+}

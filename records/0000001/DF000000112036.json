@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In 585 older adults with cognitive complaints, mindfulness training, exercise or both did not improve memory or cognitive control significantly at 6 months against groups without them; serious adverse events were more frequent than with health education (registry entry and published paper).",
+  "claim": "Mindfulness-based stress reduction, aerobic and strength exercise, or both improve episodic memory or cognitive control at 6 months, compared with not getting them (health education as the control), in adults aged 65 to 84 with self-reported cognitive complaints.",
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "cognitive decline",
+    "mindfulness-based stress reduction",
+    "exercise",
+    "older adults",
+    "prevention",
+    "non-drug"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "mindfulness-based stress reduction"
+    },
+    {
+      "type": "other",
+      "name": "exercise"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Decline"
+    }
+  ],
+  "id": "DF000000112036",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "It says nothing about people with mild cognitive impairment or dementia, who were left out, or about preventing dementia, which was not measured. The control group had classes too, so this is not a comparison with doing nothing. Fewer people finished 18 months (585 started, 475 finished, by the paper) than 6 months (568). Nobody was tested for Alzheimer's disease as a condition of entry."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Mindfulness-Based Stress Reduction, Health Education and Exercise",
+      "officialTitle": "Remediating Age Related Cognitive Decline: Mindfulness-Based Stress Reduction and Exercise",
+      "enrollmentInfo": {
+        "count": 585,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-09-28",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02665481",
+    "record_id": "NCT02665481",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 36511926",
+    "evidence_quote": "Memory Composite Score"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-05"
+  },
+  "tested_on": {
+    "description": "585 inactive adults aged 65 to 84 living at home (mean age 71.5, by the paper) who said that their thinking or memory had declined in the way normal for age. People with dementia or mild cognitive impairment were excluded, and nobody was chosen for signs of Alzheimer's disease.",
+    "sample_size": 585,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Randomised, single-blind (assessors), 2 by 2 factorial: mindfulness-based stress reduction (150 people), exercise (138), both (144) or health education classes (153), for 18 months. Mindfulness: eight weekly classes of 2.5 hours and a retreat, then monthly sessions, with daily practice at home. Exercise: supervised classes twice a week for 6 months, then weekly, with exercise at home. Health education: ten weekly classes, then monthly. The analysis compares everyone who got mindfulness training with everyone who did not, and everyone who got exercise with everyone who did not. Main time point 6 months.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary results are two composite scores in standard deviation units (0 is the average; higher is better), as least-squares means; each difference is the difference in change since month 0. Memory at month 6: mindfulness 0.33 (n=294), no mindfulness 0.34 (n=291), difference -0.04 (95% confidence interval -0.15 to 0.07; p=0.50); exercise 0.36 (n=282), no exercise 0.30 (n=303), difference 0.07 (-0.04 to 0.17; p=0.23). Cognitive control at month 6: mindfulness 0.48, no mindfulness 0.30, difference 0.08 (-0.02 to 0.19; p=0.12); exercise 0.44, no exercise 0.35, difference 0.07 (-0.03 to 0.18; p=0.17). At month 18 there was no statistically significant difference either: memory p=0.18 for mindfulness and p=0.47 for exercise, cognitive control p=0.44 and p=0.93. The scores at months 0 and 3 are left out; the entry posts no test for month 3. The paper reports no significant interaction between the two programmes. Everyday problem-solving, self-rated cognition and the area and thickness of a frontal brain region showed no significant difference. The hippocampus shrank more with mindfulness training by month 18 (difference -20.16 cubic millimetres; p=0.004), but not by month 6 (p=0.53). Serious adverse events over 18 months: 18 of 150 with mindfulness, 16 of 138 with exercise, 14 of 144 with both and 5 of 153 with health education; they were of many kinds, and the entry does not say whether the programmes caused them. One person in the mindfulness group died."
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02665481",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36511926/"
+  },
+  "url": "https://deepfind.com/r/DF000000112036",
+  "content_hash": "sha256:50c4f4e5565fa4150b65fac2ce7f4f9e0dfc72215d358364305c984b0b3d5a24"
+}

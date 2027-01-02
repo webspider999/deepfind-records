@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors name the small sample and limited power, so a benefit or a harm of the aids is not ruled out. Scores were already close to the maximum without aids. Only these three aids were tested, in one session, with a hypothetical treatment. Simpler pictures, written text, longer discussion or repeated explanation are not covered, nor is moderate or severe disease. Patients came from one specialised private practice and were highly educated. Each interview was scored once by one of two raters, so agreement between raters could not be checked."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13662617",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13662617/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Medical Decision-Making Capacity in Early-Stage Alzheimer Patients: Comparison With Healthy Controls and Benefit of Assistive Information.",
+      "authors": "Vossberg DAF, Rolfes V, Fangerau H, Haupt M",
+      "journal": "Psychogeriatrics : the official journal of the Japanese Psychogeriatric Society",
+      "year": "2026",
+      "doi": "10.1111/psyg.70227",
+      "pmid": "42870749",
+      "article_types": [
+        "Journal Article",
+        "Comparative Study"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, last paragraph",
+    "evidence_quote": "The use of the three visual aids included in this study did not lead to significant improvements in the early‐stage AD group that received the modified version of the MacCAT‐T."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-11"
+  },
+  "summary": "In a small randomised comparison, adding three visual aids to a treatment consent interview did not statistically significantly improve decision-making scores in people with early-stage Alzheimer's disease (14 people with aids and 16 without, published paper).",
+  "claim": "Showing people with early-stage Alzheimer's disease three visual aids (a brain MRI image, a diagram of the medicine's effect and the medicine box) during a treatment consent interview raises their scores for decision-making capacity on the MacCAT-T, compared with the same interview without the aids.",
+  "tested_on": {
+    "description": "30 people aged 50 or older with early-stage Alzheimer's disease (mild cognitive impairment or mild dementia, ICD-10 criteria, average Clinical Dementia Rating 0.73) from one private psychiatric practice in Düsseldorf, Germany. Mean age was 76 years, 26.7% were women and 53.3% were university graduates.",
+    "sample_size": 30,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Patients were randomly assigned to a standard interview (16 people) or one with the three visual aids (14 people). Both used an adapted German version of the MacArthur Competence Assessment Tool for Treatment (MacCAT-T) with a hypothetical treatment. It scores Understanding (0 to 6), Appreciation (0 to 4), Reasoning (0 to 8) and Expression of Choice (0 to 2), where higher is better. Groups were compared once with general linear models adjusted for age, sex and education.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the interview with visual aids and the standard interview in any domain. Mean scores with aids against without were 4.85 against 5.27 for Understanding (p = 0.137), 3.93 against 4.00 for Appreciation (p = 0.446), 7.00 against 7.50 for Reasoning (p = 0.495) and 1.79 against 1.94 for Expression of Choice (p = 0.689). All four averages were slightly lower with the aids. Statistical power was low, from 0.073 to 0.366. The authors write that the modified interview \"showed no advantage over the conventional interview\". They suggest that the aids may have been too distracting or hard to understand, and say the result \"should not be interpreted as evidence of the absence of an effect\". In the same paper, the 30 patients scored lower than 30 healthy controls on Understanding (5.08 against 5.50, p = 0.031) but not statistically significantly lower on the other three domains."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "decision-making capacity",
+    "informed consent",
+    "visual aids",
+    "MacCAT-T"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "visual aids during informed consent"
+    },
+    {
+      "type": "method",
+      "name": "MacArthur Competence Assessment Tool for Treatment (MacCAT-T)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42870749/"
+  },
+  "id": "DF000000075564",
+  "url": "https://deepfind.com/r/DF000000075564",
+  "content_hash": "sha256:d82f1ceaf650f41d68c1b1395229178d4c3a0d8a6f920c2808597fa616caa32f",
+  "field": "Medicine"
+}

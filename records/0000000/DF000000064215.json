@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result concerns one spinal fluid marker and does not show that the blood-brain barrier is intact in Alzheimer's disease, since the MRI measure was raised in dementia. Only 15 people with dementia and 18 with mild cognitive impairment had the marker measured. The authors say the statistical testing was potentially underpowered and the groups uneven. The study looked at one point in time, so it cannot show change or cause, and there was no replication sample."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11290219",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11290219/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Assessing blood-brain barrier dysfunction and its association with Alzheimer's pathology, cognitive impairment and neuroinflammation.",
+      "authors": "Preis L, Villringer K, Brosseron F, Düzel E, Jessen F, Petzold GC et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2024",
+      "doi": "10.1186/s13195-024-01529-1",
+      "pmid": "39085945",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Cognitive dysfunction and sPDGFRβ/DCE-MRI; means from Table 1",
+    "evidence_quote": "Regarding sPDGFRβ, analysis of variance with and without covariates revealed no significant differences between the cognitive groups (Fig. 3b; p = .20)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-07"
+  },
+  "summary": "In a cross-sectional study, spinal fluid sPDGFR-beta, a proposed marker of blood-brain barrier damage, did not differ significantly between normal cognition, mild cognitive impairment and Alzheimer's dementia, though MRI showed more leakage in dementia (77 people, 15 with dementia, published paper).",
+  "claim": "Spinal fluid levels of soluble platelet-derived growth factor receptor beta (sPDGFR-beta), a proposed marker of blood-brain barrier damage, differ between people with normal cognition, mild cognitive impairment and Alzheimer's dementia.",
+  "tested_on": {
+    "description": "77 people with a spinal fluid sPDGFR-beta measurement: 44 with normal cognition, 18 with mild cognitive impairment and 15 with Alzheimer's dementia. They were part of 91 people (average age 74.4 years, 42% female) from the German DELCODE and DESCRIBE cohorts. People with extensive small vessel disease of the brain were excluded.",
+    "sample_size": 77,
+    "sample_unit": "people with a spinal fluid measurement (44 normal cognition, 18 mild cognitive impairment, 15 Alzheimer's dementia)"
+  },
+  "method": {
+    "description": "Cross-sectional study. sPDGFR-beta, a protein shed by pericytes, the cells that wrap small brain vessels, was measured in spinal fluid by ELISA. Leakage of the blood-brain barrier in the hippocampus was measured by contrast MRI (K-trans, higher means more leakage). Groups were compared by analysis of covariance, controlling for age, sex, APOE4 status and vascular risk factors where applicable.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference in sPDGFR-beta between the groups, with or without covariates (p = .20). Means were 176.55 pg/ml in normal cognition, 149.25 in mild cognitive impairment and 162.80 in Alzheimer's dementia. The marker was also not associated with amyloid status (p = .43), overall Alzheimer's biomarker positivity (p = .82) or carrying APOE4 (p = .22). It rose with age (r = .34, p < .01) and was positively associated with Aβ40, Aβ42, total tau, p(181)tau and the inflammation marker YKL-40. It also rose with the albumin ratio, the standard barrier marker (r = .51, p < .01), but did not go with the MRI measure (r = -.21, p = .07). MRI gave a different picture. Leakage in the hippocampus was higher in Alzheimer's dementia than in normal cognition (0.55 against 0.19 × 10^-3 per minute, p < .01), but not in mild cognitive impairment (p = .77). The authors conclude that sPDGFR-beta was primarily associated with age rather than cognitive impairment.",
+    "p_value": 0.2
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "blood-brain barrier",
+    "sPDGFR-beta",
+    "spinal fluid biomarker",
+    "mild cognitive impairment"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Soluble platelet-derived growth factor receptor beta"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39085945/"
+  },
+  "id": "DF000000064215",
+  "url": "https://deepfind.com/r/DF000000064215",
+  "content_hash": "sha256:b5240da1f9a86033b89d84c9532a501cab286371aa6ba38c23db9173097c4a86",
+  "field": "Medicine"
+}

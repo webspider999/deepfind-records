@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Alcohol intake was measured at recruitment and recalled for ages 20, 30 and 40, and the authors say under-reporting is common and that later changes in drinking and lifestyle could not be taken into account. The cohort was Mediterranean, where drinking was mostly moderate and with meals, and few drank heavily, especially among women, which the authors say reduced the power to see an effect at high intake. APOE genotype was not available, and e4 carriers may be more vulnerable to alcohol's effects on cognition. The study is observational, so residual confounding remains, and participants were volunteers, which the authors say limits external validity. Dementia was ascertained from medical records, so some cases may be missed, and no cognitive test was done at recruitment. The intervals leave a reduction in Alzheimer's risk of up to about 20% possible for ever against never drinking."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12560181",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12560181/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Addressing common biases in the evaluation of lifetime alcohol consumption patterns and dementia risk: the EPIC-Spain dementia cohort.",
+      "authors": "Huerta JM, Colorado-Yohar SM, Andreu-Reinón ME, Mokoroa O, Tainta M, Guevara M et al.",
+      "journal": "Frontiers in nutrition",
+      "year": "2025",
+      "doi": "10.3389/fnut.2025.1671047",
+      "pmid": "41164366",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, first paragraph; results in Table 4; also Abstract, results",
+    "evidence_quote": "Separate analyses also showed no evidence that alcohol intake was associated with dementia subtypes (Alzheimer or non-Alzheimer), sex, or type of alcoholic beverage consumed."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "Prospective cohort of 30,211 Spanish adults followed a mean of 22.8 years: neither baseline nor lifetime alcohol intake, at any level, was significantly associated with the risk of Alzheimer's disease compared with lifetime abstainers (published paper).",
+  "claim": "Light to moderate alcohol consumption, measured at recruitment or averaged over a lifetime, lowers the risk of Alzheimer's disease compared with lifetime abstention, in middle-aged adults.",
+  "tested_on": {
+    "description": "30,211 men and women of the EPIC-Spain dementia cohort, recruited in Gipuzkoa, Navarra, Murcia and Granada between 1992 and 1996 at ages 29 to 69 years, mainly blood donors, civil servants and general population. People with dementia already at recruitment, with missing alcohol data, or with diabetes, cardiovascular disease or cancer at recruitment were excluded. Mean lifetime alcohol intake was 41.9 g a day in men and 4.4 g a day in women.",
+    "sample_size": 30211,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study. Alcohol intake was measured with a validated dietary history at recruitment and with retrospective questionnaires covering ages 20, 30 and 40, giving an average lifetime intake and a lifetime pattern, with lifetime abstainers as the reference group and former drinkers kept separate from them. Dementia cases were found by linkage to healthcare and mortality databases and confirmed by review of individual medical records, over a mean follow-up of 22.8 years. Fine and Gray competing risk models, with non-dementia deaths as competing events, gave sub-hazard ratios adjusted for centre, sex, education, energy intake excluding alcohol, smoking, body mass index, raised waist circumference, household and recreational physical activity, hypertension, hyperlipidaemia and a Mediterranean diet score. Results were broken down by dementia subtype, sex, body mass index, smoking and type of drink, with sensitivity analyses excluding mis-reporters of energy intake and low-quality diagnoses.",
+    "design": "prospective cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 1,114 dementia cases, 774 of them Alzheimer's disease. For Alzheimer's disease, drinking at recruitment compared with never drinking gave a sub-hazard ratio of 0.94 (95% CI 0.78 to 1.14) and lifetime ever against never drinking 0.95 (95% CI 0.79 to 1.13), neither statistically significant. No intake category was significant: for lifetime intake the sub-hazard ratios ran 0.93 (0.74 to 1.17) at up to 6 g a day in men or 3 g in women, 0.92 (0.71 to 1.18), 1.13 (0.86 to 1.48), 0.72 (0.51 to 1.00) at 24 to 60 g a day, 0.77 (0.51 to 1.16) and 0.82 (0.48 to 1.39) above 96 g a day in men. Former drinkers were also not significantly different (0.94, 0.75 to 1.20). For overall dementia the figures were 0.96 (0.82 to 1.13) for current against never and 0.96 (0.82 to 1.11) for ever against never, and the non-Alzheimer subtypes were null as well. The null findings held across sex, body mass index and smoking categories and by type of drink, and in sensitivity analyses. Continuous analyses suggested a lower risk of overall dementia with lifetime intake in ever smokers and with intake at recruitment in people of normal weight, but the analyses by intake category did not bear this out. The authors conclude that their results do not support a protective effect of moderate alcohol intake on dementia incidence, nor an increase in risk from higher consumption in this cohort.",
+    "effect": {
+      "measure": "sub-hazard ratio for Alzheimer's disease, lifetime ever drinkers against lifetime abstainers, competing risk model (below 1 means lower risk in drinkers)",
+      "value": 0.95,
+      "interval_low": 0.79,
+      "interval_high": 1.13,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "alcohol consumption",
+    "moderate drinking",
+    "competing risks",
+    "EPIC-Spain",
+    "cohort study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "alcohol consumption"
+    },
+    {
+      "type": "dataset",
+      "name": "EPIC-Spain dementia cohort"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41164366/"
+  },
+  "id": "DF000000069550",
+  "url": "https://deepfind.com/r/DF000000069550",
+  "content_hash": "sha256:cf34f6c0035b9c57c97622a08b7c750c5f4e4eec4585e419235a112cc7a385fc",
+  "field": "Medicine"
+}

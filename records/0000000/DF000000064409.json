@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers genetically predicted trait levels in people of European ancestry, not the effect of lipid-lowering or heart treatment. HDL had only 3 instruments. The authors acknowledge that a causal relationship remains possible, because some datasets had few instruments. Many Alzheimer's cases were proxy cases based on parents. Other lipid types in the paper were not put through the causal test."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11354907",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11354907/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Investigating Genetic Overlap between Alzheimer's Disease, Lipids, and Coronary Artery Disease: A Large-Scale Genome-Wide Cross Trait Analysis.",
+      "authors": "Kirby A, Porter T, Adewuyi EO, Laws SM",
+      "journal": "International journal of molecular sciences",
+      "year": "2024",
+      "doi": "10.3390/ijms25168814",
+      "pmid": "39201500",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers from Table 6",
+    "evidence_quote": "Our findings did not support a causal link between AD, lipids, and CAD traits, regardless of the direction of analysis—whether AD was used as the exposure or outcome variable."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-08"
+  },
+  "summary": "A Mendelian randomisation study in people of European ancestry found no statistically significant causal association of genetically predicted blood lipids or coronary artery disease traits with Alzheimer's disease risk, although some were genetically correlated with it (published paper).",
+  "claim": "Genetically predicted HDL, LDL, triglycerides, total cholesterol or coronary artery disease traits (such as angina pectoris, ischemic heart disease and myocardial infarction) have a causal effect on the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary data from genome-wide association studies in people of European ancestry. Alzheimer's disease: 71,880 cases and 383,378 controls, where cases were clinically diagnosed or proxy cases identified through parents with the disease. Lipids: 188,577 people from the Global Lipids Genetics Consortium. Coronary traits: a British dataset from the Lee Lab and the CARDIoGRAMplusC4D consortium (22,233 cases and 64,762 controls).",
+    "sample_size": 455258,
+    "sample_unit": "people in the main Alzheimer's disease dataset"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, run in both directions, with four lipids and seven coronary artery disease traits. Genetic variants that reached genome-wide significance (p < 5 × 10^-8) served as instruments. The main model was inverse variance weighted, with weighted median, MR-Egger and MR-PRESSO as sensitivity analyses. The same paper also measured genetic correlation and gene overlap between the traits.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports \"no evidence of a significant causal association between lipids\" and Alzheimer's disease, and the same for the coronary traits. In the main model the odds ratios for Alzheimer's disease (above 1 means higher risk) were 1.02 (95% CI 0.94 to 1.12) for HDL, 1.00 (0.99 to 1.02) for LDL, 1.01 (0.99 to 1.02) for triglycerides, 1.00 (0.99 to 1.02) for total cholesterol, 1.01 (1.00 to 1.02, p = 7.62 × 10^-2) for ischemic heart disease and 1.00 (0.99 to 1.01) for coronary artery disease. Non-specific chest pain could not be tested as a cause because it had only one instrument. One sensitivity model (MR-Egger) for coronary arteriosclerosis gave 1.02 (1.00 to 1.04, p = 3.06 × 10^-2), with a sign of pleiotropy in the same test (p = 4.16 × 10^-2). The reverse direction, from Alzheimer's disease to these traits, was not statistically significant either. Alzheimer's disease did show significant positive genetic correlations with triglycerides and all seven coronary traits in the main dataset. The authors conclude that the genetic susceptibility is shared but non-causal."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "cholesterol",
+    "lipids",
+    "coronary artery disease"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Blood lipids (HDL, LDL, triglycerides, total cholesterol)"
+    },
+    {
+      "type": "other",
+      "name": "Coronary artery disease traits"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39201500/"
+  },
+  "id": "DF000000064409",
+  "url": "https://deepfind.com/r/DF000000064409",
+  "content_hash": "sha256:d8305d85e6e8c981583a5b2e382ed1ced7946b43f7af238d65d5b9c211435748",
+  "field": "Medicine"
+}

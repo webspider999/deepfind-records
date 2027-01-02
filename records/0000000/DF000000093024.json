@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A cross-sectional comparison of 17 against 20 people, powered only for differences of more than one standard deviation, so a smaller clinical difference is not ruled out, and the authors note that the subtle atrophy of this dementia may need longitudinal measurement to show such an effect. It covers clinically diagnosed probable dementia with Lewy bodies in one region of England, without post-mortem confirmation, so people who have both Lewy body and Alzheimer's pathology but lack the diagnostic symptoms would not have entered the group. Amyloid was read visually and as cortical uptake with Florbetapir, which binds diffuse as well as neuritic plaques, and tau was not imaged, so the result does not cover combined amyloid and tangle pathology, which post-mortem work has linked to the clinical picture. It says nothing about rate of decline, since everyone was assessed once, and nothing about Alzheimer's disease itself. Three of the 20 Alzheimer's cases and 4 of the 20 controls had scans that did not match their clinical group."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6175485",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6175485/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Clinical and imaging correlates of amyloid deposition in dementia with Lewy bodies.",
+      "authors": "Donaghy PC, Firbank MJ, Thomas AJ, Lloyd J, Petrides G, Barnett N et al.",
+      "journal": "Movement disorders : official journal of the Movement Disorder Society",
+      "year": "2018",
+      "doi": "10.1002/mds.27403",
+      "pmid": "29672930",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, Amyloid Deposition and Clinical Profile in DLB; also Abstract, results, and Table 2",
+    "evidence_quote": "However, we found no difference between amyloid‐positive and amyloid‐negative DLB cases on any cognitive test or measure of neuropsychiatric features, fluctuations, or parkinsonism."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-07"
+  },
+  "summary": "In 37 people with probable dementia with Lewy bodies, those with a positive Florbetapir amyloid PET scan showed no statistically significant difference from amyloid-negative cases on any clinical or cognitive measure, although their medial temporal lobe perfusion was lower (published paper).",
+  "claim": "In people with probable dementia with Lewy bodies, a positive amyloid PET scan goes with a more Alzheimer's-like clinical and neuropsychological profile, in particular poorer memory, than in amyloid-negative cases.",
+  "tested_on": {
+    "description": "37 people with probable dementia with Lewy bodies recruited from secondary care in the North of England between June 2013 and February 2016, all aged 60 or over with a Mini-Mental State score of 12 or more, diagnosed by two clinicians who did not know the scan result. 20 were rated amyloid positive and 17 amyloid negative; mean age was 76.3 and 75.7 years. Nearly all were taking a cholinesterase inhibitor or memantine. 20 people with probable Alzheimer's disease and 20 controls were studied for comparison.",
+    "sample_size": 37,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective observational study with visual reading of amyloid scans. Each participant had a clinical and neuropsychological assessment covering cognition, daily function, neuropsychiatric symptoms, cognitive fluctuations and parkinsonism, a 3T MRI and 18F-Florbetapir PET-CT, with an early scan for brain perfusion and a late scan for amyloid. Five trained raters, blinded to clinical data, classified each amyloid scan as positive or negative, with a consensus meeting for disagreements. Amyloid-positive and amyloid-negative cases of dementia with Lewy bodies were compared by general linear model and logistic regression with age and years in education as covariates, and imaging measures with age, sex and education as covariates. Images were also analysed voxel by voxel in SPM 8. The sample was designed to detect differences of more than one standard deviation with 80 per cent power.",
+    "design": "cross-sectional observational imaging study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between amyloid-positive and amyloid-negative cases of dementia with Lewy bodies on any clinical or cognitive scale. The Addenbrooke's Cognitive Examination Revised total was 64.9 in amyloid-positive and 61.9 in amyloid-negative cases (p = 0.83), its memory subscore 13.2 against 13.1 (p = 0.36), and there was no significant difference in daily function, hallucinations, total Neuropsychiatric Inventory score, cognitive fluctuations (clinician rating 7.3 against 5.1, p = 0.07), depression or the Parkinson's motor scale, nor in duration of dementia or APOE epsilon 4 carriage. Grey matter volume was 0.37 in both groups (p = 0.60) and hippocampal volume 1.46 against 1.52 (p = 0.55), with no voxel-wise differences in atrophy or perfusion. Results pointing the other way: medial temporal lobe perfusion was lower in amyloid-positive cases, 0.75 against 0.80 (p = 0.03), and higher cortical amyloid uptake was associated with lower medial temporal lobe perfusion (p = 0.005) and a trend toward lower hippocampal volume (p = 0.07). Higher cortical uptake was also associated with faster simple reaction time (p below 0.01). Post hoc models to pick out amyloid-positive cases without an amyloid scan reached at best 73 per cent sensitivity and 64 per cent specificity. The authors conclude that amyloid pathology in this dementia cannot be identified from the clinical profile and needs direct measurement by PET or spinal fluid.",
+    "p_value": 0.83
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia with Lewy bodies",
+    "amyloid PET",
+    "Florbetapir",
+    "co-pathology",
+    "clinical profile"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "method",
+      "name": "18F-Florbetapir amyloid PET"
+    },
+    {
+      "type": "condition",
+      "name": "Lewy Body Disease"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29672930/"
+  },
+  "id": "DF000000093024",
+  "url": "https://deepfind.com/r/DF000000093024",
+  "content_hash": "sha256:7fdbd075824410584ac796f3114a19beb95f3ee86043d218a523a764e6b5d892",
+  "field": "Medicine"
+}

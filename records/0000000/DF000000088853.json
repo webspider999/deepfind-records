@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers one commercial kit in one biobank. Many samples were below the kit's detection limit: 13 of 20 controls, 4 of 45 with Alzheimer's, 21 of 43 with frontotemporal lobar degeneration and 13 of 45 with dementia with Lewy bodies. The authors call the groups quite small. The Alzheimer's diagnosis was clinical and itself used the established spinal fluid panel. The groups were not matched for age and gender. The result does not cover a more sensitive assay, early or prodromal disease, or tracking of the disease over time."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5513364",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5513364/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "No added diagnostic value of non-phosphorylated tau fraction (p-tau_rel_) in CSF as a biomarker for differential dementia diagnosis.",
+      "authors": "Goossens J, Bjerke M, Struyfs H, Niemantsverdriet E, Somers C, Van den Bossche T et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2017",
+      "doi": "10.1186/s13195-017-0275-5",
+      "pmid": "28709448",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusions",
+    "evidence_quote": "In conclusion, this study shows that the addition of p-tau_rel_ to the AD CSF biomarker panel did not improve the differential diagnosis between AD and non-AD dementias."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017-07"
+  },
+  "summary": "In a diagnostic accuracy study, non-phosphorylated tau in spinal fluid, measured with a commercial ELISA kit, told Alzheimer's from other dementias significantly less well than the best established spinal fluid marker, p-tau181 (published paper).",
+  "claim": "Measuring non-phosphorylated tau (p-tau rel) in spinal fluid with a commercial ELISA kit improves on the established panel of amyloid-beta 1-42, total tau and p-tau181 for telling Alzheimer's disease from non-Alzheimer's dementias.",
+  "tested_on": {
+    "description": "Spinal fluid samples from the Institute Born-Bunge Biobank in Antwerp, Belgium: 45 people with clinically diagnosed Alzheimer's disease, 45 with frontotemporal lobar degeneration, 45 with dementia with Lewy bodies, 21 with Creutzfeldt-Jakob disease and 20 cognitively healthy controls. Two people with frontotemporal lobar degeneration and two with Creutzfeldt-Jakob disease were left out of the analysis.",
+    "sample_size": 152,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Stored samples were measured in duplicate, blinded for diagnosis, with single-analyte ELISA kits. For each pair of groups, the area under the ROC curve (AUC, where 1 is perfect and 0.5 is chance) of the best established marker was compared with that of non-phosphorylated tau, using DeLong tests. The best established ratio was compared in the same way with the equivalent ratio using non-phosphorylated tau.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports that for Alzheimer's against all other dementias, non-phosphorylated tau alone had an AUC of 0.619 against 0.883 for p-tau181. The ratio of amyloid-beta 1-42 to non-phosphorylated tau had an AUC of 0.657 against 0.860 for the ratio to p-tau181. Both were significantly lower (DeLong test, p < 0.05). The new marker alone was also significantly lower for Alzheimer's against frontotemporal lobar degeneration (0.799 against 0.933 for p-tau181) and against dementia with Lewy bodies (0.706 against 0.863 for total tau). For Alzheimer's against Creutzfeldt-Jakob disease it was significantly higher than total tau (0.978 against 0.896). The authors put this down to the upper detection limit of the total tau kit, which was exceeded in 17 of 19 of those samples. For Alzheimer's against healthy controls the difference was not statistically significant (0.865 against 0.926 for total tau). The authors conclude that adding the marker did not improve the differential diagnosis between Alzheimer's and other dementias, and that limited sensitivity of the assay might mask its value.",
+    "effect": {
+      "measure": "AUC of non-phosphorylated tau alone for Alzheimer's against non-Alzheimer's dementias (p-tau181 had 0.883; higher is better)",
+      "value": 0.619
+    }
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "cerebrospinal fluid",
+    "biomarker",
+    "tau",
+    "differential diagnosis",
+    "ELISA"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "non-phosphorylated tau (p-tau rel)"
+    },
+    {
+      "type": "method",
+      "name": "pTAU rel ELISA Kit"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28709448/"
+  },
+  "id": "DF000000088853",
+  "url": "https://deepfind.com/r/DF000000088853",
+  "content_hash": "sha256:a86033bdc26f81c1821300eabd0d473d73189cfa71141f0ca77b9abf2a923678",
+  "field": "Medicine"
+}

@@ -1,0 +1,83 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors name the short follow-up, the small sample for the progression analysis and the lack of an advance power calculation. The second cohort had 40 people, so it could not rule out a real association. It does not cover people without cognitive impairment or longer follow-up. It is an association and does not show whether these lipids play a part in causing dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7532619",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7532619/",
+    "licence": "CC BY 4.0|PUBLICDOMAINZERO 1.0",
+    "original_labels": {
+      "title": "Association of lysophosphatidic acids with cerebrospinal fluid biomarkers and progression to Alzheimer's disease.",
+      "doi": "10.1186/s13195-020-00680-9",
+      "pmid": "33008436"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results",
+    "evidence_quote": "Furthermore, LPA C16:0 and C16:1 also showed association with MCI to AD dementia progression, but results did not replicate in an independent cohort."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "Two-cohort study in mild cognitive impairment: lower cerebrospinal fluid levels of the lipids LPA C16:0 and C16:1 were associated with progression to Alzheimer's dementia in one cohort (138 people), but this was not replicated in a second, smaller cohort (40 people, published paper).",
+  "claim": "In people with mild cognitive impairment, cerebrospinal fluid levels of lysophosphatidic acids C16:0 and C16:1 are associated with progression to Alzheimer's dementia in independent memory clinic cohorts.",
+  "tested_on": {
+    "description": "People with mild cognitive impairment by Petersen criteria from two memory clinics: Fundació ACE in Barcelona, Spain (138 with follow-up, of whom 43 progressed to Alzheimer's dementia), and Mannheim, Germany (40, of whom 23 progressed). Mean age was 71.94 and 68.85 years.",
+    "sample_size": 40,
+    "sample_unit": "people in the replication cohort"
+  },
+  "method": {
+    "description": "Cohort study with a second cohort for replication. Lysophosphatidic acids, a group of signalling lipids, were measured in cerebrospinal fluid by liquid chromatography and mass spectrometry. Their association with progression to Alzheimer's dementia was tested with Cox proportional hazards models adjusted for age, sex, body mass index and lipid-lowering medication, with correction for multiple testing. Mean follow-up was about 1.4 years in Barcelona and 1.80 years in Mannheim.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that in the Barcelona cohort lower levels of LPA C16:1 (β = -0.472, P = 3.25 × 10^-3) and LPA C16:0 (β = -0.412, P = 4.64 × 10^-3) were associated with progression to Alzheimer's dementia, also after correction for multiple testing. In the Mannheim cohort neither association was statistically significant, and the estimates pointed the other way (C16:1 β = 0.457, P = 8.91 × 10^-2; C16:0 β = 0.431, P = 1.96 × 10^-1). In the Barcelona cohort the association was lost after adjustment for amyloid-beta 42 in cerebrospinal fluid. A separate analysis of both cohorts together did find that these two lipids were positively associated with amyloid-beta 42, p-tau and total tau in cerebrospinal fluid. The authors state that the progression finding did not replicate, and call the results in the small second cohort difficult to interpret."
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "lysophosphatidic acid",
+    "cerebrospinal fluid",
+    "disease progression",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Lysophosphatidic acids C16:0 and C16:1 in cerebrospinal fluid"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33008436/"
+  },
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus",
+  "id": "DF000000098650",
+  "url": "https://deepfind.com/r/DF000000098650",
+  "content_hash": "sha256:1a3efd5adea4875387838493cb29b6dbe9ba2b8ff48af7d227d07db150609cbd",
+  "field": "Medicine"
+}

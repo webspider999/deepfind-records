@@ -1,0 +1,122 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The trial reached 165 of the 220 people planned, about 22% never started the allocated treatment, and the authors name limited statistical power and many deaths and withdrawals as limitations. A benefit at 6 months of up to about 8 NPI points is not ruled out by the interval. The result concerns staying on a neuroleptic already in use, not starting one, and mostly risperidone and haloperidol. The reason for the first prescription was often unknown. The 12-month results rest on few people, and the authors say that deaths and withdrawals precluded meaningful analysis beyond 6 months. People living outside care homes are not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC2276521",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2276521/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "A randomised, blinded, placebo-controlled trial in dementia patients continuing or stopping neuroleptics (the DART-AD trial).",
+      "authors": "Ballard C, Lana MM, Theodoulou M, Douglas S, McShane R, Jacoby R et al.",
+      "journal": "PLoS medicine",
+      "year": "2008",
+      "doi": "10.1371/journal.pmed.0050076",
+      "pmid": "18384230",
+      "article_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; section Results, Neuropsychiatric symptoms",
+    "evidence_quote": "There was a marginal nonsignificant 2.4 point advantage on the total NPI score for continuing neuroleptic treatment over the first 6 mo of treatment."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2008-04"
+  },
+  "summary": "Randomised trial in care home residents with Alzheimer's disease on neuroleptics: continuing them did not significantly limit neuropsychiatric symptoms at 6 months compared with switching to placebo, but did at 12 months, when few people were left (128 started treatment, published paper).",
+  "claim": "In people with Alzheimer's disease who have taken a neuroleptic for at least 3 months, continuing it keeps neuropsychiatric symptoms, measured by the Neuropsychiatric Inventory, lower after 6 months than switching to placebo.",
+  "tested_on": {
+    "description": "People with possible or probable Alzheimer's disease (NINCDS/ADRDA criteria) living in nursing or residential homes in the United Kingdom, who had been prescribed thioridazine, chlorpromazine, haloperidol, trifluoperazine or risperidone for behavioural or psychiatric disturbance for at least 3 months. 165 were randomised and 128 started treatment. Symptoms at 6 months were analysed in 56 who continued and 53 on placebo.",
+    "sample_size": 109,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Randomised, blinded, placebo-controlled trial of stopping treatment. Participants continued their neuroleptic at a fixed dose close to their earlier one, or switched to identical placebo capsules, for 12 months. The primary outcome was cognition on the Severe Impairment Battery (SIB, 0 to 100, higher is better) at 6 months. Symptoms were a secondary outcome, scored on the Neuropsychiatric Inventory (NPI, higher is worse). Changes from baseline were compared by analysis of covariance adjusted for the baseline value.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports that at 6 months the NPI score had worsened by 1.3 points with continued treatment and 4.5 points with placebo, a difference that was not statistically significant (-2.4 points, favouring continued treatment, 95% CI -8.2 to 3.5, p = 0.4). At 12 months, with 28 and 31 people left, there was a significant difference favouring continued treatment (-10.9 points, 95% CI -20.1 to -1.7, p = 0.02), larger in people with NPI scores above 14 at the start, although the test for a difference between the subgroups was not significant (p = 0.2). Cognition did not differ significantly at 6 months (SIB difference -0.4 points, favouring placebo, 95% CI -6.4 to 5.5, p = 0.9). Verbal fluency worsened more with continued treatment (difference -4.5 points, 95% CI -7.3 to -1.7, p = 0.002). Over the 12 months 21 participants died. The authors conclude that stopping had no overall detrimental effect on functional and cognitive status for most patients, and that neuroleptics may have some value for more severe symptoms, to be weighed against side effects.",
+    "p_value": 0.4,
+    "effect": {
+      "measure": "difference in change on the Neuropsychiatric Inventory at 6 months, continued neuroleptic compared with placebo, in points (negative favours continued treatment)",
+      "value": -2.4,
+      "interval_low": -8.2,
+      "interval_high": 3.5,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "neuroleptics",
+    "antipsychotics",
+    "neuropsychiatric symptoms",
+    "treatment discontinuation",
+    "care homes"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "neuroleptic"
+    },
+    {
+      "type": "drug",
+      "name": "risperidone"
+    },
+    {
+      "type": "drug",
+      "name": "haloperidol"
+    },
+    {
+      "type": "drug",
+      "name": "chlorpromazine"
+    },
+    {
+      "type": "drug",
+      "name": "thioridazine"
+    },
+    {
+      "type": "drug",
+      "name": "trifluoperazine"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/18384230/",
+    "registration": "https://www.isrctn.com/ISRCTN33368770"
+  },
+  "id": "DF000000077407",
+  "url": "https://deepfind.com/r/DF000000077407",
+  "content_hash": "sha256:6b1a0fa9205aa206a90609024eba4cdea5a4245b330d16f29afbd92166a7bc30",
+  "field": "Medicine"
+}

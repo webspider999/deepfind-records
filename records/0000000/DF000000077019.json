@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One variant of the gene was tested, in European-Americans only. No odds ratio or interval is given for STH, so the size of effect that can be ruled out is not stated. Many controls were much younger than the patients and could still develop the disease later. The authors note that sex was not well matched between cases and controls. The result does not cover other variants in the neighbouring tau gene or other dementias."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC1526745",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1526745/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Variation at APOE and STH loci and Alzheimer's disease.",
+      "authors": "Zuo L, van Dyck CH, Luo X, Kranzler HR, Yang BZ, Gelernter J",
+      "journal": "Behavioral and brain functions : BBF",
+      "year": "2006",
+      "doi": "10.1186/1744-9081-2-13",
+      "pmid": "16603077",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Results; frequencies and p-value in full text, Table 1; group sizes in Discussion",
+    "evidence_quote": "There was no significant difference in the STH allele and genotype frequency distributions between AD cases and controls."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2006-04"
+  },
+  "summary": "In a case-control study of European-Americans, the Q7R variant of the saitohin (STH) gene, linked to Alzheimer's disease in an earlier small study, showed no statistically significant association with the disease, while APOE did (286 cases and 197 controls, published paper).",
+  "claim": "The Q7R variant (A224G) of the saitohin (STH) gene is associated with Alzheimer's disease in European-Americans.",
+  "tested_on": {
+    "description": "European-Americans recruited in Connecticut, United States. For the STH comparison: 286 people with Alzheimer's disease (NINCDS-ADRDA criteria) and 197 healthy controls. The whole sample was 369 cases (mean age 73.6) and 289 controls. Of the controls, 185 were community volunteers with a mean age of 28.1 and 104 were mainly spouses of patients, with a mean age of 63.3.",
+    "sample_size": 483,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control genetic study. The STH Q7R variant and the APOE alleles were read from blood DNA. Allele and genotype frequencies were compared with Fisher's exact test, with Bonferroni correction. Stepwise logistic regression then adjusted for APOE, age, sex and family history. Subgroups by age of onset, family history and sex were also compared with controls.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in STH allele frequency between people with Alzheimer's disease and controls. The R allele had a frequency of 0.233 in cases and 0.206 in controls (exact p = 0.345). Genotype frequencies also did not differ significantly, and adjusting for APOE, age, sex and family history did not change this. No subgroup differed significantly. The lowest p-value was 0.094, in cases with a family history. In the same study the APOE e4 allele was strongly associated with the disease (frequency 0.359 in cases against 0.138 in controls). The authors contrast their result with the first positive report by Conrad et al. (51 cases and 30 controls), which they say may be attributable to sampling bias in a small sample. They say that their result agrees with many other studies, and that one other study found a nominal association (p = 0.04) that does not survive correction. They conclude that the variant \"does not play an important role in the pathology of AD\".",
+    "p_value": 0.345
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "genetic association",
+    "saitohin",
+    "tau gene region"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "STH (saitohin), Q7R variant"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/16603077/"
+  },
+  "id": "DF000000077019",
+  "url": "https://deepfind.com/r/DF000000077019",
+  "content_hash": "sha256:1d0e6f6f55f78f658f5555dcf5d0c7ec86a33223caab051667b5a96eb7edc60f",
+  "field": "Medicine"
+}

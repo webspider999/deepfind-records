@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result holds for smell after adjustment for cognition and the other factors. The paper gives no result for smell alone. With 58 deaths, modest associations cannot be ruled out. The model left out patients with incomplete data, among them 16 of the 74 who died. Few patients had Alzheimer's disease, and no separate smell result is given for them. Smell was tested once and only for identification, not for sensitivity or discrimination. Nose diseases, smoking and dementia medication were not taken into account. The authors note that most population studies did find higher mortality with poor smell."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10959832",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10959832/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Olfactory identification, cognition, depressive symptoms, and 5-year mortality in patients with subjective cognitive decline, mild cognitive impairment, and Alzheimer's disease.",
+      "authors": "Pusswald G, Dapić B, Bum C, Schernhammer E, Stögmann E, Lehrner J",
+      "journal": "Wiener medizinische Wochenschrift (1946)",
+      "year": "2024",
+      "doi": "10.1007/s10354-023-01008-6",
+      "pmid": "36917318",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Prediction of mortality; Table 9",
+    "evidence_quote": "The results indicate that olfactory performance, including Sniffin’ Sticks identification score and the ASOF subtests in the first block, had no significant explanatory value for the probability of death (p-value ≥ 0.073), considering the follow-up time component."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-04"
+  },
+  "summary": "In a retrospective study of memory clinic patients in Vienna (424 analysed, 58 deaths; few had Alzheimer's disease, most had mild cognitive impairment), smell test scores did not significantly predict death after adjusting for age, sex, education, depression score and cognition (published paper).",
+  "claim": "Poorer smell, measured by an odour identification test and a self-report questionnaire, predicts death in patients with subjective cognitive decline, mild cognitive impairment or Alzheimer's disease, independently of age, sex, education, depressive symptoms and cognitive performance.",
+  "tested_on": {
+    "description": "490 patients over 50 from the memory outpatient clinic of the Medical University of Vienna, Austria, tested between 1998 and 2017. 70 had subjective cognitive decline, 372 mild cognitive impairment and 48 Alzheimer's disease. The main model used the 424 patients with complete data, of whom 58 (13.7%) died.",
+    "sample_size": 424,
+    "sample_unit": "patients with complete data in the main model (58 deaths)"
+  },
+  "method": {
+    "description": "Retrospective single-centre cohort study. Smell was tested once with the 16-item Sniffin' Sticks identification test (0 to 16, higher is better) and a questionnaire on self-rated smell and its effect on quality of life (three scores, ASOF). A Cox model, which relates predictors to the time to death, included the four smell scores, age, sex, education, a depression scale and four cognitive factor scores. Deaths were counted up to December 31, 2017.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that the smell identification score was not significantly associated with death (hazard ratio 0.958 per point, 95% interval 0.872 to 1.052, p = 0.368; below 1 means fewer deaths with better smell). The three self-report scores were not significant either: overall smell ability 0.887 (0.779 to 1.011, p = 0.073), smelling specific odours 1.112 (p = 0.486) and smell-related quality of life 1.319 (p = 0.204). In the same model, higher age (p = 0.001), male sex (p = 0.020), more depressive symptoms (p = 0.019) and poorer attention (p = 0.001) were associated with a higher risk of death. Patients with Alzheimer's disease had lower smell identification scores than the other two groups (p < 0.001), and their estimated 5-year survival was 61.3%, against 95.0% in subjective decline and 94.2% in mild cognitive impairment. The authors conclude that lower olfactory performance \"showed no impact on mortality\".",
+    "p_value": 0.368,
+    "effect": {
+      "measure": "hazard ratio of death per point on the smell identification score (0 to 16, higher is better; below 1 = fewer deaths with better smell), adjusted",
+      "value": 0.958,
+      "interval_low": 0.872,
+      "interval_high": 1.052,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "subjective cognitive decline",
+    "olfaction",
+    "smell test",
+    "mortality",
+    "prognosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Sniffin' Sticks identification test"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36917318/"
+  },
+  "id": "DF000000061693",
+  "url": "https://deepfind.com/r/DF000000061693",
+  "content_hash": "sha256:0a389a5d5498a36c35011a57c421a21d33421fe9dfaeb2f87cd6086d3ba76017",
+  "field": "Medicine"
+}

@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers one mouse model, male mice only, one early-life stress paradigm limited to postnatal days 2 to 9, and the age windows 2 to 4 and 8 to 10 months. It does not show what happens in people. Hyperactivity in stressed and in APP/PS1 mice at 8 months prevented any conclusion from the object tasks at that age. The brain measures at 10 months rest on about 6 or 7 mice per group, and no group was above chance in either water maze probe trial, which limits what the probe trials can show. Female mice, older ages, other stress paradigms and other measures of memory were not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5845884",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5845884/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Early-Life Stress Does Not Aggravate Spatial Memory or the Process of Hippocampal Neurogenesis in Adult and Middle-Aged APP/PS1 Mice.",
+      "authors": "Hoeijmakers L, Amelianchik A, Verhaag F, Kotah J, Lucassen PJ, Korosi A",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2018",
+      "doi": "10.3389/fnagi.2018.00061",
+      "pmid": "29563870",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections Cognition and Markers of the AHN Process Are Impaired in 9-Month-Old APP/PS1 Mice and Not Further Modulated by Previous ES Exposure, and Discussion",
+    "evidence_quote": "Together, these results show that ES does not accelerate or aggravate the AD-related cognitive decline or the alterations in AHN in APP/PS1 mice."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018"
+  },
+  "summary": "Controlled mouse experiment: chronic early-life stress from postnatal day 2 to 9 did not accelerate or worsen the decline of spatial memory or the loss of hippocampal neurogenesis in male APP/PS1 mice tested at 2 to 4 and 8 to 10 months (published paper).",
+  "claim": "Chronic early-life stress, produced by limiting nesting and bedding material from postnatal day 2 to day 9, accelerates or worsens the decline of spatial memory and the loss of adult hippocampal neurogenesis in male APPswe/PS1dE9 mice.",
+  "tested_on": {
+    "description": "Male bigenic APPswe/PS1dE9 hemizygous mice on a C57BL/6J background and their male wild type littermates, bred in house. Cohort 1 was tested at 2 months and again at 9 months, cohort 2 at 3 months and sacrificed at 4 months, and cohort 3 at 8 months and then at 9 months alongside cohort 1. Cohort 1 held 9 control wild type, 12 stressed wild type, 13 control APP/PS1 and 16 stressed APP/PS1 mice. Cohort 2 held 10, 11, 9 and 8 mice in those four groups, and cohort 3 held 6, 8, 4 and 4."
+  },
+  "method": {
+    "description": "Controlled animal experiment with four groups, set by early-life condition and genotype. Chronic early-life stress was produced by limiting nesting and bedding material from postnatal day 2 to day 9, controls being housed normally. Memory was tested with the object recognition and object location tasks at 2, 3 and 8 months, and with a 14 day Morris water maze at 9 months that included a reversal phase. Adult hippocampal neurogenesis was measured 4 weeks after testing, at 4 and at 10 months, by counting BrdU-positive cells in the subgranular zone and doublecortin-positive cells by maturation stage, after three pulses of 100 mg per kg BrdU on two or three consecutive days. Counting was done blind to the condition. Results were analysed by two-way ANOVA with condition and genotype as factors, with repeated measures across days where that applied, and with mixed models carrying litter and cohort as random factors.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant effect of early-life stress and no interaction with genotype on the main measures. In the Morris water maze at 9 months the APP/PS1 mice were slower to find the platform during acquisition, genotype F = 23.198, p less than 0.001. Condition gave F = 2.297, p = 0.136, and the interaction F = 0.154, p = 0.696, with 51 degrees of freedom. During reversal training APP/PS1 mice were again slower, genotype F = 29.985, p less than 0.001, condition p = 0.513 and interaction p = 0.598. No group spent more than 25 percent of either probe trial in the target quadrant. At 4 months BrdU-positive cells in the subgranular zone were already fewer in APP/PS1 mice, genotype F = 19.450, p less than 0.001, condition p = 0.071 and interaction p = 0.525, while type III doublecortin-positive cells were raised in APP/PS1 mice, p = 0.021, again with no effect of condition. At 10 months BrdU-positive cells in the subgranular zone were fewer in APP/PS1 mice, genotype F = 11.41, p = 0.003, condition p = 0.756 and interaction p = 0.292, and doublecortin-positive cells in that zone were also fewer, genotype p less than 0.001 and condition p = 0.095. At 2 months every group discriminated the novel object and the novel location. At 3 months early-life stress impaired the object location task in wild type mice, p = 0.762 against chance, but not in APP/PS1 mice, which still explored the novel location more, p = 0.018 for controls and p = 0.040 for stressed mice. At 8 months both stressed and APP/PS1 mice were hyperactive, which prevented any conclusion from the object tasks. The authors conclude that early-life stress failed to accelerate or aggravate the decline in cognition or the process of neurogenesis in these mice.",
+    "p_value": 0.136
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "early-life stress",
+    "adult hippocampal neurogenesis",
+    "spatial memory",
+    "APPswe/PS1dE9",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "chronic early-life stress by limited nesting and bedding"
+    },
+    {
+      "type": "model",
+      "name": "APPswe/PS1dE9 mouse"
+    },
+    {
+      "type": "other",
+      "name": "adult hippocampal neurogenesis"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29563870/"
+  },
+  "id": "DF000000091375",
+  "url": "https://deepfind.com/r/DF000000091375",
+  "content_hash": "sha256:079746ac4da1593b5d26deefb23abcabe7405b7b6a94fce34e436e76e6b8126d",
+  "field": "Medicine"
+}

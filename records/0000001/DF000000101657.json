@@ -1,0 +1,80 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers these brain volumes, this type of classifier and one Thai hospital, not other MRI measures, other algorithms or other populations. The authors note that patients had low to moderate severity, that the groups were small and not matched for age, and that patients came from a clinic while controls came from the community, which could bias selection. The memory and thinking tests are themselves part of how dementia is diagnosed, which may favour them. Other studies cited in the paper, mostly with data from the Alzheimer's Disease Neuroimaging Initiative, had reported good accuracy."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8141708",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8141708/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Accuracy of Support-Vector Machines for Diagnosis of Alzheimer's Disease, Using Volume of Brain Obtained by Structural MRI at Siriraj Hospital.",
+      "doi": "10.3389/fneur.2021.640696",
+      "pmid": "34040575"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusions; numbers in Table 3",
+    "evidence_quote": "Our study failed to demonstrate a good degree of accuracy when using brain volumetry alone."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "A diagnostic accuracy study tested whether a machine learning classifier (support-vector machine) can tell Alzheimer's disease from normal ageing using brain volumes from MRI in 183 people in Thailand, and found low accuracy, 62.64% at best with volumes alone (183 people, published paper).",
+  "claim": "A support-vector machine using brain volumes from structural MRI accurately separates people with Alzheimer's disease from cognitively normal people at a memory clinic in Thailand.",
+  "tested_on": {
+    "description": "183 people in Thailand aged 60 or older: patients with Alzheimer's disease of low to moderate severity from the Memory Clinic at Siriraj Hospital, and normal controls from a community project and from caregivers at the clinic. The training group had 46 patients and 46 controls, and the testing group had 45 patients and 46 controls.",
+    "sample_size": 183,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective chart review. Brain volumes were measured from 3-Tesla MRI scans with the FreeSurfer software and divided by the volume inside the skull. Support-vector machine models were trained on one random group and tested on the other. They used single volumes (such as the hippocampus, amygdala or ventricles), combinations of volumes, scores from memory and thinking tests, or both. Models with test scores used smaller groups (55 people for training) because of missing data. Accuracy and the area under the curve (AUC; one half is chance, 1 is perfect) were reported.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports low accuracy in the testing group for models that used brain volumes alone. The best was the hippocampus, with 62.64% accuracy and an AUC of 0.575. All volumes combined gave 57.143% (AUC 0.560). By contrast, a model with scores from six memory and thinking tests reached 90.741% (AUC 0.955). Adding all brain volumes to those scores gave the same accuracy, 90.741% (AUC 0.925), so the volumes did not improve the result. Compared as group averages, patients had larger ventricles (P = 0.004) and a smaller hippocampus (P = 0.038) than controls. The authors conclude that their study \"failed to demonstrate a good degree of accuracy when using brain volumetry alone\", while the test scores gave good accuracy."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "MRI",
+    "machine learning",
+    "support-vector machine",
+    "diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Support-vector machine classification of structural MRI brain volumes"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34040575/"
+  },
+  "id": "DF000000101657",
+  "url": "https://deepfind.com/r/DF000000101657",
+  "content_hash": "sha256:474111822bd91fbfbe61ed07a4f2062873830c1aa9c36f58c348ef448d16af0f",
+  "field": "Medicine"
+}

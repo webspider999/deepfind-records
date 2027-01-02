@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result does not cover other fat compositions: this diet was high in monounsaturated fatty acids, and the authors say that may be why their result differs from studies of other high-fat diets. It does not cover other mouse lines, other ages, or feeding for longer than the 2 to 12 month period studied, and being a study in mice it does not show what happens in people. The authors name as limitations that Tg2576 mice develop little atherosclerosis, that repeated MRI may have caused stress affecting behaviour, and that they could not detect differences in tight junction levels between the groups in whole brain lysates. Group sizes were small, as few as 4 to 9 mice per group at 12 months, so smaller harmful effects of the diet are not ruled out."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6156545",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6156545/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "High-fat diet protects the blood-brain barrier in an Alzheimer's disease mouse model.",
+      "authors": "Elhaik Goldman S, Goez D, Last D, Naor S, Liraz Zaltsman S, Sharvit-Ginon I et al.",
+      "journal": "Aging cell",
+      "year": "2018",
+      "doi": "10.1111/acel.12818",
+      "pmid": "30079520",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; results in section 2.8, HFD improved BBB function and restored enlargement of the lateral ventricles volumes in Tg2576 mice",
+    "evidence_quote": "Contrary to our primary hypothesis, our data suggest that in AD‐like mice, HFD protected the brain by decreasing BBB permeability to the contrast agent together with a substantial decrease in the volume of the lateral ventricles suggesting less brain atrophy"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-10"
+  },
+  "summary": "Controlled experiment in Tg2576 mice, a transgenic model of Alzheimer's disease: a high-fat diet from 2 to 12 months of age did not worsen blood-brain barrier leakage on MRI, ventricle size or water maze learning, but improved all three compared with a regular diet (published paper).",
+  "claim": "A high-fat diet fed from 2 to 12 months of age worsens blood-brain barrier leakage, lateral ventricle enlargement and spatial learning in Tg2576 mice, a transgenic mouse model of Alzheimer's disease, compared with a regular diet.",
+  "tested_on": {
+    "description": "Tg2576 mice, a transgenic line carrying a mutant human amyloid precursor protein gene and used as a model of Alzheimer's disease, and wild-type mice, followed from 2 to 12 months of age. Four groups were compared: wild-type on regular diet, wild-type on high-fat diet, Tg2576 on regular diet and Tg2576 on high-fat diet. The sex of the mice is not stated in the available text."
+  },
+  "method": {
+    "description": "Controlled animal experiment. Mice were fed either a high-fat diet, low in carbohydrate and rich in monounsaturated fatty acids (48% monounsaturated and 16% polyunsaturated fat), or a regular diet, from 2 to 12 months of age. Insulin tolerance tests were done at 6 and 11 months and serum cholesterol at 12.5 months. Locomotion and anxiety-like behaviour were measured in the open field and spatial learning in the Morris Water Maze at 11 months. Blood-brain barrier leakage and lateral ventricle volume were measured in living mice by delayed-contrast MRI at 4, 8 and 12 months. Cortical amyloid beta 1-42 was measured by ELISA and hippocampal insulin receptor transcripts by gene expression. Diet and genotype were compared with tests for a main effect of each and for their interaction, followed by post hoc comparisons. Behaviour groups held 7 to 16 mice; MRI group sizes are reported as ranges from 4 to 19.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that at 8 months contrast leakage into the brain was lower in Tg2576 mice on the high-fat diet (mean 0.36 arbitrary units) than in Tg2576 mice on the regular diet (0.9), a significant post hoc difference (p = 0.011), with a significant diet by genotype interaction. Lateral ventricle volume at 8 months was also smaller on the high-fat diet (6.99 against 10.6, p < 0.01). At 12 months the pattern was the same (leakage 0.91 against 1.87) but the interaction was not statistically significant (p = 0.13), which the authors ascribe to deaths and smaller numbers. In the water maze, Tg2576 mice on the high-fat diet improved by 21.0 seconds from the first to the last day against 6.0 seconds on the regular diet (p = 0.037), while the wild-type groups did not differ. Pointing the other way, the high-fat diet raised weight and insulin resistance, most in Tg2576 mice, and in both genotypes mice on it moved less and spent less time in the centre of the open field, which the authors read as more anxiety-like behaviour. Cortical amyloid beta 1-42 showed no statistically significant difference by diet (302.9 pg/ml in Tg2576 mice on the regular diet against 381.7 pg/ml on the high-fat diet). The authors conclude that, contrary to their primary hypothesis, the diet protected the brain of these mice.",
+    "p_value": 0.011
+  },
+  "failure_type": "opposite_result",
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "high-fat diet",
+    "blood-brain barrier",
+    "Tg2576 mice",
+    "insulin resistance",
+    "animal study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "high-fat diet"
+    },
+    {
+      "type": "model",
+      "name": "Tg2576 mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30079520/"
+  },
+  "id": "DF000000092733",
+  "url": "https://deepfind.com/r/DF000000092733",
+  "content_hash": "sha256:020e6955c5238783c6bb7943697d2afffa9e3bbe9b5f29380dae09af97682aa0",
+  "field": "Medicine"
+}

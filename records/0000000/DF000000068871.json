@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The connectivity comparison was made at one point in time in people who already had tau visible on PET. The authors say that spread along connections may still occur earlier, before PET can detect it, and that tau itself may reduce connectivity and hide an effect. They cannot rule out that a larger sample would show more subtle differences. Connections were measured at the scale of whole brain regions, not finer. The three other cohorts tested only the amyloid link, not connectivity. Few people had atypical forms of Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12413461",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12413461/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Hemispheric asymmetry of tau pathology is related to asymmetric amyloid deposition in Alzheimer's Disease.",
+      "authors": "Anijärv TE, Ossenkoppele R, Smith R, Pichet Binette A, Collij LE, Behjat HH et al.",
+      "journal": "Nature communications",
+      "year": "2025",
+      "doi": "10.1038/s41467-025-63564-2",
+      "pmid": "40913038",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers in section Inter-hemispheric connectivity does not differ between participants with asymmetric and symmetric pattern of tau deposition",
+    "evidence_quote": "These null findings suggest that inter-hemispheric connectivity differences do not account for the asymmetric distribution of tau in individuals along the AD continuum."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-09"
+  },
+  "summary": "In people with amyloid and tau pathology, those with more tau in one half of the brain did not have significantly weaker connections between the halves on MRI than those with even tau (352 people with structural and 318 with functional scans, published paper).",
+  "claim": "In people with amyloid and tau pathology, an uneven spread of tau between the two brain hemispheres is associated with reduced functional or structural connectivity between the hemispheres.",
+  "tested_on": {
+    "description": "452 people over 50 with evidence of both amyloid and tau pathology, from the Swedish BioFINDER-2 cohort, from cognitively unimpaired to Alzheimer's dementia. Tau was higher on the left in 102, higher on the right in 44 and symmetric in 306. Connectivity was measured in those with scans: 318 functional, 352 structural.",
+    "sample_size": 352,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison. Tau PET of the temporal lobes gave a laterality index that sorted people into left, right and symmetric groups. Resting-state functional MRI and diffusion MRI measured connections between the hemispheres, keeping the strongest 10% found in healthy controls. The condition of the main connecting nerve tracts, such as the corpus callosum, was also measured. Regression models adjusted for age, sex and overall tau load, with correction for multiple comparisons. Amyloid asymmetry was tested separately in people with amyloid PET.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in average functional connectivity between the hemispheres for the left group (beta -0.151, 95% interval -0.417 to 0.116) or the right group (0.076, -0.312 to 0.463) against the symmetric group. Structural connectivity did not differ significantly either (left 0.135, -0.107 to 0.376, right 0.170, -0.162 to 0.502). The degree of tau asymmetry was not significantly associated with functional (p = 0.130) or structural connectivity (p = 0.502), nor with the condition of the connecting tracts. Tests of single connections and of the whole network agreed. The paper's other hypothesis held: tau asymmetry was strongly associated with amyloid asymmetry (beta 0.632, p < 0.001, 233 people), also in three other cohorts (0.535, p < 0.001, 234 people). The authors conclude that connectivity differences between the hemispheres do not account for uneven tau, and that local vulnerability to amyloid may."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "tau PET",
+    "hemispheric asymmetry",
+    "brain connectivity",
+    "tau spread",
+    "diffusion MRI",
+    "functional MRI",
+    "amyloid"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "inter-hemispheric brain connectivity"
+    },
+    {
+      "type": "protein",
+      "name": "tau"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40913038/"
+  },
+  "id": "DF000000068871",
+  "url": "https://deepfind.com/r/DF000000068871",
+  "content_hash": "sha256:1dd9ff94d7c5196b7af211284cd8bb8098b3553907310e0917d5114f52711f34",
+  "field": "Medicine"
+}

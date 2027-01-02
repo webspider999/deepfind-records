@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "Strategy Training added to enhanced usual care did not significantly lower disability in daily tasks (PASS cues) over 12 months, compared with that care alone, in mild cognitive impairment; the trial fell short of its planned 150 people and the intervals are wide (105 enrolled, registry entry).",
+  "claim": "Strategy Training (10 sessions over 5 weeks) added to enhanced usual care lowers disability in cognitively demanding daily tasks (cues needed on the Performance Assessment of Self-Care Skills) over 12 months, compared with enhanced usual care alone, in people aged 60 or older with mild cognitive impairment.",
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "registry",
+  "tags": [
+    "mild cognitive impairment",
+    "Strategy Training",
+    "disability",
+    "daily activities",
+    "behavioural intervention"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Strategy Training"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment",
+      "id": "MeSH:D060825"
+    }
+  ],
+  "id": "DF000000113588",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The entry planned 150 people and enrolled 105, and the intervals are wide enough that a sizeable effect either way is not ruled out. The entry calls the test a descriptive comparison. One centre; participants knew their group; sessions and assessments were partly moved online because of COVID-19. The scores were low from the start, far from the worst end of the scale. It does not cover people with dementia, longer or repeated training, or a comparison with no care at all."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Facilitating Optimal Routines in Aging",
+      "officialTitle": "Influence of Strategy Training on Disability for Older Adults With Mild Cognitive Impairment",
+      "enrollmentInfo": {
+        "count": 105,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-11-25",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03913637",
+    "record_id": "NCT03913637",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Change in Disability"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-11-30"
+  },
+  "tested_on": {
+    "description": "105 people aged 60 or older living at home in the United States, with a diagnosis of mild cognitive impairment and difficulty with a daily activity. They did not have dementia. An amyloid scan was optional, so they were not chosen for signs of Alzheimer's disease.",
+    "sample_size": 105,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Randomised, parallel groups, one centre; the entry lists assessor and investigator as blinded, participants were not. Strategy Training: 10 sessions over 5 weeks with a trained therapist, in which people set their own activity goals, planned, monitored and solved problems, on top of enhanced usual care (53 people). Control: enhanced usual care alone, meaning help to find services, close monitoring and the same assessments (52 people). Follow-up at 8 weeks, 6 months and 12 months.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. Posted result, primary outcome: mean number of cues needed to complete 8 daily tasks (range 0 to 300; higher is worse): at 8 weeks 6.30 with Strategy Training (43 people) and 5.81 with enhanced usual care (45 people); at 6 months 7.39 (44 people) and 6.23 (40 people); at 12 months 6.30 (46 people) and 5.81 (48 people); at baseline 8.25 and 7.85. Rate ratios, where a value above 1 means more cues with Strategy Training: 1.09 at 8 weeks (95% CI 0.63 to 1.92), 1.19 at 6 months (0.69 to 2.01) and 1.08 at 12 months (0.59 to 1.99); the adjusted p-value of each is posted as close to 1. No statistically significant difference at any visit. No deaths and no serious adverse events in either group (0 of 53 and 0 of 52)."
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03913637"
+  },
+  "url": "https://deepfind.com/r/DF000000113588",
+  "content_hash": "sha256:28d24c285f66cb49b33e93b0340b9e5fd7d94724737b2e1df7730df99b8f3ee6"
+}

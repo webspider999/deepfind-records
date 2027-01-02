@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The carriers had no symptoms and a broad age range, and the authors think that they were on average too far from the start of symptoms for changes in functional connectivity to appear. Many APOE4 carriers will never develop Alzheimer's disease, which the authors say reduced their power. The result does not cover people with symptoms, carriers of mutations that cause inherited Alzheimer's disease, C9orf72 carriers, other markers or changes over time. The groups were small, and the two pairs of groups were scanned on different scanners."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6933911",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6933911/",
+    "licence": "CC BY 4.0|PUBLICDOMAINZERO 1.0",
+    "original_labels": {
+      "title": "Multimodal MRI of grey matter, white matter, and functional connectivity in cognitively healthy mutation carriers at risk for frontotemporal dementia and Alzheimer's disease.",
+      "doi": "10.1186/s12883-019-1567-0",
+      "pmid": "31881858"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, Grey matter volume, White matter diffusion and Functional connectivity",
+    "evidence_quote": "We found no divergent differences between both carrier-control contrasts in any modality, even in region-of-interest analyses."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "Cross-sectional MRI in cognitively healthy people: frontotemporal dementia and APOE4 carrier-control differences did not diverge on any measure, though APOE4 carriers alone had lower fractional anisotropy in four clusters; the authors call power reduced (39 and 37 carriers, published paper).",
+  "claim": "In cognitively healthy people, MAPT or GRN mutation carriers and APOE4 carriers already show divergent differences from their controls in grey matter volume, white matter diffusion or functional connectivity on MRI, similar to those between patients with frontotemporal dementia and Alzheimer's disease.",
+  "tested_on": {
+    "description": "Cognitively healthy adults aged between 21 and 70 years: 39 carriers of a MAPT or GRN mutation (11 MAPT, 28 GRN) and 36 controls from the Netherlands, and 37 APOE4 carriers (30 with one copy, 7 with two) and 38 controls from Oxfordshire, UK. Mean age was about 50 years in each group.",
+    "sample_size": 150,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison of 3 T MRI scans from earlier studies at two centres. Grey matter volume was measured by voxel-based morphometry, white matter by diffusion imaging along the main tracts, and functional connectivity in the default mode and salience networks by resting-state scans. The carrier-control difference at one centre was compared with that at the other, adjusted for age and education and corrected for multiple comparisons across the brain. White matter tracts known to differ between patients with the two dementias were also tested on their own.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant differences between the two carrier-control contrasts in grey matter volume, white matter diffusion or functional connectivity, also when the analysis was restricted to the preselected white matter tracts. MAPT or GRN carriers did not differ from their controls on any measure. APOE4 carriers had lower fractional anisotropy than their controls in four clusters, in the callosal splenium and the right inferior fronto-occipital fasciculus, but did not differ in grey matter volume or functional connectivity. The authors conclude that they could not find differences suggestive of divergent pathways of the two diseases in carriers without symptoms, and suggest studying carriers closer to the start of symptoms."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "frontotemporal dementia",
+    "APOE4",
+    "MRI",
+    "early diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Multimodal MRI"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "gene",
+      "name": "MAPT"
+    },
+    {
+      "type": "gene",
+      "name": "GRN"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    },
+    {
+      "type": "condition",
+      "name": "Frontotemporal Dementia"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31881858/"
+  },
+  "id": "DF000000095934",
+  "url": "https://deepfind.com/r/DF000000095934",
+  "content_hash": "sha256:1fd6eb50f6ec1adcab4a056dc6790c265652d356aa56503996d0add9ccd0bef9",
+  "field": "Medicine"
+}

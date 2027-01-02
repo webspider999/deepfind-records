@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is an observational study, so it cannot show cause or its absence. Glucosamine use was recorded once, and dose, form, frequency and duration are not known. Dementia was identified from disease codes, so cases may have been missed or misclassified. Participants were 97% white and had a particular social and health profile. Users were healthier in several respects, and remaining confounding cannot be excluded. The interval still allows a risk about 11% lower or higher. The result does not cover vascular dementia, where the association was favourable. The authors cite an earlier study of about 490,000 middle-aged to older people that did report a lower Alzheimer's risk, and another of about 290,000 that found no link with dementia of any cause."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10492372",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10492372/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Habitual glucosamine use, APOE genotypes, and risk of incident cause-specific dementia in the older population.",
+      "authors": "Zhou C, Zhang Y, Yang S, Ye Z, Wu Q, Liu M et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2023",
+      "doi": "10.1186/s13195-023-01295-6",
+      "pmid": "37689747",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, third paragraph; numbers in section Results, Table 2",
+    "evidence_quote": "However, glucosamine use was not significantly associated with incident Alzheimer’s disease and frontotemporal dementia."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-09"
+  },
+  "summary": "Among UK Biobank participants aged 60 or over, regular use of the joint supplement glucosamine was not significantly associated with new Alzheimer's disease over a median of 12 years, though it was associated with a lower risk of vascular dementia (214,945 people, published paper).",
+  "claim": "Habitual use of glucosamine supplements is associated with a lower risk of developing Alzheimer's disease than no use in people aged 60 or over.",
+  "tested_on": {
+    "description": "214,945 UK Biobank participants aged 60 or over without dementia at the start, mean age 64.1 years, 52.8% female, 97.1% white. Of these, 52,893 (24.6%) were habitual glucosamine users.",
+    "sample_size": 214945,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study with already collected UK Biobank data. Regular glucosamine use was asked once, by questionnaire at the start, as yes or no. New diagnoses were taken from ICD-9 and ICD-10 disease codes over a median of 12 years. Vascular dementia, Alzheimer's disease and frontotemporal dementia were the three primary outcomes. Cox models compared users with non-users, adjusted for age, sex, income, lifestyle, family history, APOE e4, other diseases and medicines, and in the full model also for diet and other supplements.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association with Alzheimer's disease. The hazard ratio for users against non-users was 1.00 (95% CI 0.89 to 1.11, p = 0.929) in the full model, and 1.02 (0.92 to 1.14) in the model without diet and supplements. Below 1 would mean a lower risk in users. The table lists 581 Alzheimer's cases in users and 1,774 in 162,052 non-users, though the text gives 1,774 as the total. APOE e4 dosage did not significantly change the result (p for interaction 0.375), nor did baseline cognitive function. For vascular dementia, users had a significantly lower risk (0.83, 0.70 to 0.97, p = 0.023). For frontotemporal dementia, with few cases, the association was not significant (1.20, 0.78 to 1.85). The authors conclude that glucosamine use was inversely associated with vascular dementia only.",
+    "p_value": 0.929,
+    "effect": {
+      "measure": "hazard ratio for incident Alzheimer's disease, glucosamine users against non-users, fully adjusted (below 1 means lower risk in users)",
+      "value": 1.0,
+      "interval_low": 0.89,
+      "interval_high": 1.11,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "glucosamine",
+    "dietary supplement",
+    "UK Biobank",
+    "dementia risk",
+    "APOE"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "glucosamine"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37689747/"
+  },
+  "id": "DF000000059947",
+  "url": "https://deepfind.com/r/DF000000059947",
+  "content_hash": "sha256:2660d723f0ca99969cfdc16cd949e2c6e16025fc738c12cae98ebb6aff02c19d",
+  "field": "Medicine"
+}

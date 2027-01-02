@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a model of embryonic-like hippocampal neurogenesis in culture, not adult neurogenesis in a human brain, and the authors state that it cannot reproduce the adult process. The lines come from a single male donor and each carries only one functional APOE allele, which the authors name as a limitation. Replicates were different cell passages, 3 for the gene expression and 5 for the cell counts, so moderate differences could have been missed, and the 24% shortfall in the share of PROX1 positive cells among MAP2 positive cells with epsilon 4 was close to the significance threshold. The yield was read from two markers at fixed days, not from the function or survival of the neurons, and the work does not show what happens in people carrying epsilon 4."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10947111",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10947111/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "In vitro characterization on the role of APOE polymorphism in human hippocampal neurogenesis.",
+      "doi": "10.1002/hipo.23502",
+      "pmid": "36709412"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, characterization of DGC-like neuronal differentiation capacity; also Abstract",
+    "evidence_quote": "However, these differences between E4 and E3 were statistically significant only for MAP2+ cells (adjusted p = 1.7 e‐06) and not for PROX1+/MAP2+ cells (adjusted p = .06403) (Figure 3c,e)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "Cell experiment in isogenic human iPSC lines, 5 passages as replicates: by day 42 the APOE epsilon 4 line had 33% more MAP2 positive neurons than epsilon 3 (adjusted p = 1.7e-06) and a 24% smaller share of PROX1 positive cells among them, not significant and close to the threshold (published paper).",
+  "claim": "The APOE epsilon 4 genotype lowers the yield of dentate gyrus granule cell-like neurons, measured as the share of PROX1 positive cells among MAP2 positive cells after 42 days of directed differentiation, compared with the epsilon 3 genotype in isogenic human induced pluripotent stem cells.",
+  "tested_on": {
+    "description": "Isogenic human induced pluripotent stem cell lines from one male donor, the BIONi010-C series, carrying APOE epsilon 3, epsilon 4 or epsilon 2, or no functional APOE, each line expressing only one functional APOE allele. Cells were taken through directed differentiation towards dentate gyrus granule cell-like neurons for up to 43 days.",
+    "sample_size": 5,
+    "sample_unit": "cell passages used as replicates per line"
+  },
+  "method": {
+    "description": "Cell experiment comparing the isogenic lines at matched time points. Expression of DCX, a neuroblast marker, MAP2, a neuron marker, and PROX1, a granule cell marker, was measured by real-time qPCR from Day 21 to Day 42 and normalised to GAPDH, with 3 passages as replicates. The yield of neurons was measured by immunocytochemistry and high-content imaging as the share of MAP2 positive cells among all nuclei and the share of PROX1 positive cells among MAP2 positive cells, with 5 passages as replicates. Proliferation was measured as Ki67 positive cells and apoptosis as cleaved caspase 3 positive cells. Lines were compared with the epsilon 3 line on each day by two-way ANOVA with Bonferroni correction. Whole transcriptomes were sequenced at Days 3, 18 and 43.",
+    "design": "cell experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that at Day 42 the epsilon 4 line had 33% more MAP2 positive cells than the epsilon 3 line (adjusted p = 1.7 e-06) and 24% fewer PROX1 positive cells among MAP2 positive cells, a difference that was not statistically significant (adjusted p = .06403). PROX1 gene expression was lower and DCX and MAP2 expression higher in the epsilon 4 line at Day 42, while in the sequencing data DCX levels were comparable between the two lines. The line with no functional APOE had 38% more MAP2 positive cells (adjusted p = 6.9 e-14) and 44% fewer PROX1 positive cells among MAP2 positive cells (adjusted p = 8.5 e-07) than the epsilon 3 line. Proliferation was similar across genotypes by Day 42 and apoptosis was similar throughout, apart from more in the epsilon 2 and knockout lines at single time points. The authors conclude that the epsilon 4 allele exerts a transcriptome-wide effect at the later stages of hippocampal neurogenesis without altering the overall level of neurogenesis, and that the capacity to make granule cell-like neurons was affected more by the absence of APOE than by which isoform was present.",
+    "p_value": 0.06403,
+    "effect": {
+      "measure": "relative difference in the share of PROX1 positive cells among MAP2 positive cells at Day 42, epsilon 4 line compared with epsilon 3 line, in percent (negative means fewer granule cell-like neurons with epsilon 4)",
+      "value": -24
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "APOE",
+    "hippocampal neurogenesis",
+    "induced pluripotent stem cells",
+    "dentate gyrus granule cells",
+    "PROX1"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "method",
+      "name": "directed differentiation of induced pluripotent stem cells"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36709412/"
+  },
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "id": "DF000000061208",
+  "url": "https://deepfind.com/r/DF000000061208",
+  "content_hash": "sha256:309ad44d62fdca3485a445dd8f26abc7431e7d8fca23ae395e2334643c8aeee9",
+  "field": "Medicine"
+}

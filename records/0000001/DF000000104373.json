@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 9 variants stood in for heart failure, and the interval is wide (0.702 to 1.025). The authors say that the variants explain only a small part of the variation in both diseases, and that the result needs careful interpretation. The analysis shows an average lifetime risk, not the effect of having heart failure at a given time. Only European ancestry was covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8787319",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8787319/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Causal Association Between Heart Failure and Alzheimer's Disease: A Two-Sample Bidirectional Mendelian Randomization Study.",
+      "authors": "Duan C, Shi J, Yuan G, Shou X, Chen T, Zhu X et al.",
+      "journal": "Frontiers in genetics",
+      "year": "2021",
+      "doi": "10.3389/fgene.2021.772343",
+      "pmid": "35087565",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; full text, section Effect of HF Traits on AD, Table 2",
+    "evidence_quote": "Our results did not provide significant evidence indicating any causal relationships between HF and AD in the European population."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "Mendelian randomisation study using published genetic data: in the main analysis, genetically predicted heart failure was not significantly associated with Alzheimer's risk in people of European ancestry, though one of four supporting methods pointed to lower risk (63,926 people, published paper).",
+  "claim": "Genetically predicted heart failure has a causal effect on the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Published genetic summary data from people of European ancestry. Heart failure: 977,323 people. Alzheimer's disease: 21,982 patients and 41,944 controls from four pooled consortia.",
+    "sample_size": 63926,
+    "sample_unit": "people in the Alzheimer's disease data"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation in both directions. 9 variants linked to heart failure and 12 variants linked to Alzheimer's disease at genome-wide significance were used. The inverse variance weighted method was primary. MR-Egger, weighted median, simple mode and weighted mode were added, with tests for heterogeneity and for variants acting by other routes.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports that in the main analysis genetically predicted heart failure was not significantly associated with Alzheimer's disease: odds ratio 0.848 (95% CI 0.702 to 1.025, p = 0.088), where below 1 means lower risk. MR-Egger gave 0.665 (0.380 to 1.161, p = 0.195). The simple and weighted mode methods were not significant either. The weighted median was significant, towards lower risk: 0.759 (0.596 to 0.967, p = 0.025). All five estimates were below 1, whereas earlier observational work had treated heart failure as a risk factor for Alzheimer's disease. In the other direction, genetically predicted Alzheimer's disease was not associated with heart failure by any of the five methods (main analysis odds ratio 0.985, 95% CI 0.945 to 1.026, p = 0.471). No heterogeneity was found. The authors give more weight to the main method and MR-Egger than to the weighted median. They conclude that heart failure has no causal effect on Alzheimer's disease in their data.",
+    "p_value": 0.088,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease, genetically predicted heart failure, inverse variance weighted (below 1 = lower risk)",
+      "value": 0.848,
+      "interval_low": 0.702,
+      "interval_high": 1.025,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "heart failure"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Heart failure (genetically predicted)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35087565/"
+  },
+  "id": "DF000000104373",
+  "url": "https://deepfind.com/r/DF000000104373",
+  "content_hash": "sha256:017c80302a02f87147eb0159cb851ed4c34442c51c737078ef1576867c3999a6",
+  "field": "Medicine"
+}

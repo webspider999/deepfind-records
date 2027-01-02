@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study looked at one point in time, so it cannot show cause, as the authors say. Patients were not randomly sampled. Getting lost was a yes or no answer, and only 26 patients had it. The authors note that they used broad brain regions, not specific parts of them, and that frontal volume in these patients was similar to that of healthy controls. The result does not cover moderate or severe Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5696332",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5696332/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Getting Lost Behavior in Patients with Mild Alzheimer's Disease: A Cognitive and Anatomical Model.",
+      "authors": "Yatawara C, Lee DR, Lim L, Zhou J, Kandiah N",
+      "journal": "Frontiers in medicine",
+      "year": "2017",
+      "doi": "10.3389/fmed.2017.00201",
+      "pmid": "29201866",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, Anatomical Model; numbers in Table 3",
+    "evidence_quote": "Contrarily to this hypothesis, we observed that the association between medial temporal atrophy and GLB was strengthened in the presence of healthy frontal GM volume."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017"
+  },
+  "summary": "In a cross-sectional MRI study in Singapore, low frontal grey matter volume did not strengthen the link between medial temporal shrinkage and getting lost in people with mild Alzheimer's as predicted; the link was instead stronger in those with high frontal volume (92 patients, published paper).",
+  "claim": "In people with mild Alzheimer's disease, low frontal grey matter volume strengthens the association between grey matter loss in the medial temporal, parietal or occipital regions and getting lost.",
+  "tested_on": {
+    "description": "92 people with mild probable Alzheimer's disease (NIA-AA criteria, Clinical Dementia Rating of 1, mean age 68.30) seen at a neurology centre in Singapore. Of these, 26 got lost and 66 did not. A comparison group of 46 healthy people of similar age was analysed separately.",
+    "sample_size": 92,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study. A psychologist recorded getting lost as yes or no from an interview with the person and a carer or relative. Grey matter volumes of the frontal, parietal, medial temporal and occipital regions came from 3T MRI. Path analysis tested whether frontal volume changed the link between each other region and getting lost, controlling for education, sex and Mini-Mental State score. Confidence intervals came from 1,000 bootstrap resamples.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports that smaller medial temporal volume was associated with getting lost in patients (standardised coefficient -0.45, 95% CI -0.79 to -0.12). Frontal volume changed that link, but not as predicted (interaction -0.22, 95% CI -0.41 to -0.05, p < 0.05). The link was stronger in patients with high frontal volume, and no such change was seen in those with low frontal volume. Frontal volume did not interact significantly with occipital (95% CI -0.46 to 0.00) or parietal volume (95% CI -0.41 to 0.23). In healthy controls no region was significantly associated with getting lost, but only 4 of them got lost. In a separate model of test scores, visuospatial deficits were linked to getting lost only with poor working memory, as the authors expected. Executive function did not change that link, contrary to what they expected. They conclude that the brain regions behind getting lost in mild Alzheimer's may not follow the pattern often reported in healthy ageing.",
+    "effect": {
+      "measure": "standardised path coefficient of the interaction frontal volume x medial temporal volume on getting lost (negative means that the link between smaller medial temporal volume and getting lost is stronger when frontal volume is high)",
+      "value": -0.22,
+      "interval_low": -0.41,
+      "interval_high": -0.05,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "opposite_result",
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "getting lost",
+    "spatial navigation",
+    "MRI",
+    "grey matter"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "frontal grey matter volume"
+    },
+    {
+      "type": "other",
+      "name": "getting lost behaviour"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29201866/"
+  },
+  "id": "DF000000090405",
+  "url": "https://deepfind.com/r/DF000000090405",
+  "content_hash": "sha256:be0d3fea49772d1c76e2e72ca943801502fb3cc2d6a95b4aad0fa58a1cbdc6f5",
+  "field": "Medicine"
+}

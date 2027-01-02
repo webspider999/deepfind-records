@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only one brain region was studied, and the hippocampus was not. Messenger RNA may not reflect the amount of protein, and the test was not sensitive enough to detect the active form of caspase-1. NLRP3 and ASC proteins were not measured. The authors add that changes within cells may be hidden in whole tissue and that conditions around death can damage RNA. Tissue taken at death does not show whether the inflammasome was active earlier in the disease, and the result does not test drugs that block NLRP3."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8622528",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8622528/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Investigating Markers of the NLRP3 Inflammasome Pathway in Alzheimer's Disease: A Human Post-Mortem Study.",
+      "authors": "Tang H, Harte M",
+      "journal": "Genes",
+      "year": "2021",
+      "doi": "10.3390/genes12111753",
+      "pmid": "34828359",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 2.3",
+    "evidence_quote": "No significant change was observed in any of these mRNAs in AD or either AD subgroup."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-10"
+  },
+  "summary": "In post-mortem temporal cortex, gene activity of the NLRP3 inflammasome, an inflammation-triggering protein complex, and of the cytokines it releases did not differ significantly between people with Alzheimer's disease and controls (published paper).",
+  "claim": "Messenger RNA for the NLRP3 inflammasome components (NLRP3, ASC, caspase-1) and its downstream cytokines (IL-1 beta, IL-18) is raised in the temporal cortex of people with moderate or advanced Alzheimer's disease compared with controls.",
+  "tested_on": {
+    "description": "Post-mortem temporal cortex from the Manchester Brain Bank in the United Kingdom: 37 controls (Braak stage 0 to II), 39 people with moderate Alzheimer's (Braak stage III to IV) and 39 with advanced Alzheimer's (Braak stage V to VI). Both sexes were included and mean age at death was 78.1 to 85.5 years across the groups.",
+    "sample_size": 115,
+    "sample_unit": "donated brains"
+  },
+  "method": {
+    "description": "A case-control comparison of brain tissue. Messenger RNA was measured by real-time PCR against two reference genes, with age as a covariate. Glial cell markers were measured alongside. Protein levels of GFAP, a marker of astrocytes, and of caspase-1 were measured by automated capillary immunoblotting, caspase-1 in 53 brains.",
+    "design": "post-mortem case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant change in messenger RNA for NLRP3, ASC, caspase-1, IL-1 beta or IL-18 in Alzheimer's disease or in either severity group. The text gives no figures for these comparisons. Adjusting for RNA quality did not change this. For caspase-1 protein, only the inactive form could be detected, and its level was reported as unchanged (the p-value printed, 1.58, is not possible and looks like a misprint). GFAP messenger RNA was significantly raised in advanced Alzheimer's (p < 0.001) but not in moderate disease (p = 0.557). The microglial marker HLA-DRA showed a small increase in advanced disease that was significant only after adjusting for RNA quality (p = 0.028). The authors conclude that astrocytes are activated in late-stage Alzheimer's but that there is no apparent activation of the NLRP3 inflammasome, contrary to findings in cell and animal models. Their table of earlier small post-mortem studies includes some that found raised ASC or caspase-1."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "NLRP3 inflammasome",
+    "neuroinflammation",
+    "post-mortem",
+    "gene expression",
+    "temporal cortex"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "NLRP3 inflammasome"
+    },
+    {
+      "type": "gene",
+      "name": "NLRP3"
+    },
+    {
+      "type": "gene",
+      "name": "PYCARD"
+    },
+    {
+      "type": "gene",
+      "name": "CASP1"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34828359/"
+  },
+  "id": "DF000000103694",
+  "url": "https://deepfind.com/r/DF000000103694",
+  "content_hash": "sha256:694478fb4b850a361c3df84899c447d37d30f3f09299be89bae7c5077cfc28a7",
+  "field": "Medicine"
+}

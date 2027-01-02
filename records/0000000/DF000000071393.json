@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A single measurement at one time point cannot show whether homocysteine affects the later risk of Alzheimer's disease, and the study did not test lowering it with B vitamins. There was no group of healthy people. The authors note a possible selection bias, because only patients who had a lumbar puncture were included, and that diet was not recorded and brain lesions were not confirmed after death. The regressions shown adjust for age and sex only. The spinal fluid test kit was changed in May 2018, and the comparison between homocysteine groups pooled values from both kits."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12834409",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12834409/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Unraveling Homocysteine's Role in Dementia: No Specific Association with Alzheimer's Disease, but a Connection to White Matter Hyperintensities.",
+      "authors": "Decaix T, Lilamand M, Götze K, Mouton-Liger F, Cognat E, Hugon J et al.",
+      "journal": "Aging and disease",
+      "year": "2026",
+      "doi": "10.14336/AD.225.0020",
+      "pmid": "40249931",
+      "article_types": [
+        "Journal Article",
+        "Observational Study"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers in full text, section Results, Tables 1 to 3",
+    "evidence_quote": "There was no significant association between Hcy tertiles and CSF AD biomarkers. Plasma Hcy levels showed no correlation with any CSF AD biomarkers."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-03"
+  },
+  "summary": "In 507 patients of a Paris memory clinic, blood homocysteine was not significantly associated with spinal fluid markers of Alzheimer's disease (amyloid and tau), but higher levels went with more white matter damage on brain scans (p < 0.0001) (cross-sectional, published paper).",
+  "claim": "Higher blood plasma homocysteine is associated with spinal fluid biomarkers of Alzheimer's disease (amyloid beta, total tau and phosphorylated tau) in cognitively impaired patients of a memory clinic.",
+  "tested_on": {
+    "description": "507 patients (52.5% women, mean age 68.9 years, mean plasma homocysteine 13.3 µmol/L) with minor to major neurocognitive disorders, seen at one memory clinic in Paris, France, between October 2009 and February 2021. All had a lumbar puncture, a homocysteine measurement and a brain MRI.",
+    "sample_size": 507,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional, retrospective study at a single centre. Patients were split into three equal-sized groups by homocysteine level and compared on spinal fluid amyloid beta, total tau and phosphorylated tau. Linear regression adjusted for age and sex compared homocysteine between amyloid and tau profiles (positive or negative for each). Correlations were calculated in the 355 people measured with one test kit. MRI scans were rated for hippocampal shrinkage (Scheltens scale) and white matter lesions (Fazekas scale).",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant association between homocysteine group and mean spinal fluid markers (Aβ42 p = 0.1, total tau p = 0.7, phosphorylated tau p = 0.2), and no significant correlation with any of them. Mean homocysteine was 13.3 µmol/L in people positive for both amyloid and tau and 13.5 in people negative for both (adjusted difference -0.64, standard error 0.48, p = 0.2). Hippocampal shrinkage was not significantly associated with homocysteine either. White matter lesions were: homocysteine averaged 11.5 µmol/L at the lowest stage and 16.5 at the highest (p < 0.0001). This also held within patients positive for both amyloid and tau (14.6 with moderate to severe lesions against 12.5 with none to mild, p < 0.0001). The authors conclude that the findings challenge a direct link between homocysteine and Alzheimer's disease, and point to vascular cognitive impairment instead."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "homocysteine",
+    "cerebrospinal fluid",
+    "amyloid beta",
+    "tau",
+    "white matter hyperintensities"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Plasma homocysteine"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40249931/"
+  },
+  "id": "DF000000071393",
+  "url": "https://deepfind.com/r/DF000000071393",
+  "content_hash": "sha256:16711edb40e24d4e48289c48bdcaa8fde870820017aa179bd54b2ffcef5d4fcd",
+  "field": "Medicine"
+}

@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In an underpowered trial, online exercise plus cognitive training did not improve cognition (RBANS) significantly more than stretching and puzzles at 3 or 6 months in intensive care survivors after delirium; each part alone did worse than control at some point (registry entry and published paper).",
+  "claim": "Twelve weeks of web-based physical exercise plus cognitive training at home improves cognition (RBANS z-score at 3 and 6 months) more, compared with stretching plus puzzles and games, in people aged 50 or over who had delirium or signs of it in intensive care.",
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "delirium",
+    "exercise",
+    "cognitive training",
+    "intensive care survivors",
+    "non-drug",
+    "underpowered trial"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "web-based physical exercise plus cognitive training"
+    },
+    {
+      "type": "condition",
+      "name": "Delirium"
+    }
+  ],
+  "id": "DF000000112521",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Too small to rule out an effect: the authors say that a clinically important one cannot be excluded. Only 107 of 153 people had a 3-month score, and the combined group attended a median of 11 of 36 exercise sessions. More people dropped out of the combined training groups, and the authors think that this probably tilted the results towards the control group. The main score was changed to a version that could be given by telephone. The controls also had activities and contact, so this is not a comparison with usual care. It did not measure who developed dementia."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Improving the Recovery and Outcome Every Day After the ICU",
+      "officialTitle": "Decreasing Alzheimer's Disease and Related Dementias After Delirium- Exercise and Cognitive Training",
+      "enrollmentInfo": {
+        "count": 249,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-03-27",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03095417",
+    "record_id": "NCT03095417",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 40402024",
+    "evidence_quote": "Cognitive Status Outcome at 6 Months"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-12-15"
+  },
+  "tested_on": {
+    "description": "People aged 50 or over who had left intensive care after at least one episode of delirium or of some signs of delirium, in Indianapolis, United States. None had a diagnosis of dementia; the trial aimed at lowering the risk of cognitive impairment, Alzheimer's disease and related dementias after delirium."
+  },
+  "method": {
+    "description": "Randomised, double-blind (investigators and outcome assessors), four parallel groups for 12 weeks, at home by computer: exercise plus cognitive training (41 people), exercise plus puzzles and games (41), stretching plus cognitive training (36), or stretching plus puzzles and games, the control (35). Exercise was 45 minutes three times a week, cognitive training 45 minutes twice a week.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed, but enrolment ended early because of slow recruitment in the pandemic and the end of funding, with 153 people randomised of 344 planned; the authors call the trial underpowered. Posted primary result, cognition on the RBANS, mean z-score of seven subtests (higher is better). At 3 months: exercise plus cognitive training -0.21 (n=27), exercise 0.28 (n=28), cognitive training -0.13 (n=27), control -0.07 (n=25); p=0.032 across the four groups. At 6 months: 0.24 (n=27), 0.36 (n=30), 0.21 (n=27) and 0.35 (n=24); p=0.747. The published paper compares changes from baseline: the combined programme did not differ significantly from control at 3 or 6 months. Cognitive training alone did worse than control at 3 months (-0.28, 95% confidence interval -0.53 to -0.02) and 6 months (-0.29, -0.53 to -0.04), and exercise alone did worse at 6 months (-0.26, -0.49 to -0.02). Physical performance, mood and quality of life did not differ significantly. Deaths were 1 of 41 with both, 2 of 41 with exercise, 1 of 36 with cognitive training and 3 of 35 with control."
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03095417",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40402024/"
+  },
+  "url": "https://deepfind.com/r/DF000000112521",
+  "content_hash": "sha256:1d126a5f307910ad1d125b3eb845f51567528955c0aabf8cdfe419c871de8843"
+}

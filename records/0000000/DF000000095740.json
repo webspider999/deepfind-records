@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors note the limited sample size and that other pathologies such as alpha-synuclein, TDP-43 and vascular disease were not included in the models. The outcome was dementia present or absent at death, judged in retrospect, so the result does not cover mild cognitive impairment, specific cognitive abilities or the prediction of later decline in living people. Soluble amyloid, APOE genotype and amyloid scans were not studied. It does not show that amyloid is unrelated to dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6896261",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6896261/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Epidemiological pathology of Aβ deposition in the ageing brain in CFAS: addition of multiple Aβ-derived measures does not improve dementia assessment using logistic regression and machine learning approaches.",
+      "authors": "Wharton SB, Wang D, Parikh C, Matthews FE, Brayne C, Ince PG et al.",
+      "journal": "Acta neuropathologica communications",
+      "year": "2019",
+      "doi": "10.1186/s40478-019-0858-4",
+      "pmid": "31806014",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Relationships of Aβ deposition to dementia and Thal phase compared to plaque score in multivariable prediction models, Tables 2 to 4",
+    "evidence_quote": "Thal phase did not provide a better explanation of dementia than CERAD, and there was no additional benefit to including more than one assessment of Aβ in the model."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019-12"
+  },
+  "summary": "A study of post-mortem brains from a UK population cohort tested whether staging amyloid spread by Thal phase predicts dementia better than the CERAD neuritic plaque score, and found that it did not and that adding it did not improve prediction models (published paper).",
+  "claim": "In post-mortem brains from an older population, Thal amyloid phase predicts dementia better than the CERAD neuritic plaque score and improves the prediction of dementia when added to models with other pathological measures.",
+  "tested_on": {
+    "description": "Post-mortem brains from the Cambridge and Newcastle centres of the UK Cognitive Function and Ageing Study, a population-representative cohort: 186 people, of whom 107 had dementia at death, 70 did not and 9 were uncertain. Most died aged 80 or older.",
+    "sample_size": 177,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Amyloid was staged by Thal phase (1 to 5, by brain areas involved), CERAD neuritic plaque score and the number of areas with cerebral amyloid angiopathy, and tau tangles by Braak stage. Logistic regression, decision tree and linear discriminant analysis were trained to tell people with dementia from people without, alone and in combination with age and brain weight. Accuracy was measured by resampling the data 1000 times into training and validation sets.",
+    "design": "post-mortem cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that Thal phase alone classified dementia with a mean accuracy of 0.5957, slightly below plaque score (0.6166), Braak stage (0.6179) and number of areas with amyloid angiopathy (0.6222). A logistic regression model with all measures, age and brain weight reached 0.6773, and leaving out Thal phase gave 0.6774 (0.7010 and 0.6997 in the decision tree, 0.6834 and 0.6763 in linear discriminant analysis). With only one amyloid measure beside age, brain weight and Braak stage, Thal phase gave 0.6885 and plaque score 0.6741 in logistic regression, and 0.6940 and 0.6980 in the decision tree, which the authors describe as similar performance. The likelihood of dementia did rise with increasing Thal phase, and the scheme was easy to apply. The authors conclude that adding more than one amyloid measure does not improve dementia prediction, probably because the measures are highly correlated."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "amyloid",
+    "Thal phase",
+    "neuropathology",
+    "machine learning"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Thal amyloid phase"
+    },
+    {
+      "type": "method",
+      "name": "CERAD neuritic plaque score"
+    },
+    {
+      "type": "protein",
+      "name": "Amyloid beta"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31806014/"
+  },
+  "id": "DF000000095740",
+  "url": "https://deepfind.com/r/DF000000095740",
+  "content_hash": "sha256:d28cfff5ab79688b8e576554bd576cf01d25fd4df70ced2ae90c8ba70d22acae",
+  "field": "Medicine"
+}

@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call this a pilot study with a small sample and say its subgroup analyses cannot be relied on too much. Smaller differences between Alzheimer's and vascular disease are not ruled out, and mixed disease could not be excluded. It was done at one hospital in northern India, and no diagnosis was confirmed by autopsy. It does not cover clusterin in spinal fluid, clusterin combined with other markers, prediction of later disease or variants of the CLU gene."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5115728",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5115728/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Role of Plasma Clusterin in Alzheimer's Disease-A Pilot Study in a Tertiary Hospital in Northern India.",
+      "doi": "10.1371/journal.pone.0166369",
+      "pmid": "27861589"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Conclusion; full text, section Results, Tables 2 to 4",
+    "evidence_quote": "The sensitivity and specificity of plasma clusterin is low for any use in clinical practice."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016"
+  },
+  "summary": "Pilot diagnostic study found plasma clusterin lower in Alzheimer's disease than in controls, but with no statistically significant difference from vascular disease, and sensitivity and specificity that the authors judged too low for clinical use (46 patients and 19 controls, published paper).",
+  "claim": "Plasma clusterin level distinguishes people with Alzheimer's disease (mild cognitive impairment or dementia) from healthy controls and from people with vascular cognitive impairment or dementia well enough for clinical use.",
+  "tested_on": {
+    "description": "46 patients at a tertiary hospital in Chandigarh, India: 34 with Alzheimer's disease (7 with mild cognitive impairment and 27 with dementia) and 12 with vascular disease (4 with mild cognitive impairment and 8 with dementia). The 19 controls were healthy spouses of patients, with more women than in the patient groups. Diagnosis used clinical assessment, FDG-PET and, where consent was given, spinal fluid markers.",
+    "sample_size": 65,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Fasting blood samples were tested for clusterin with a commercial ELISA kit by operators blinded to clinical information. Groups were compared with analysis of variance with Bonferroni adjustment and rank tests, with a further model adjusted for sex. A ROC curve gave the sensitivity and specificity for telling Alzheimer's disease from controls.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports median plasma clusterin of 57.98 μg/ml in the Alzheimer's group, 49.93 μg/ml in the vascular group and 84.38 μg/ml in controls. The Alzheimer's and vascular groups did not differ significantly (p = 0.154). The Alzheimer's group had lower clusterin than controls (p = 0.002), also after adjusting for sex (p = 0.026). A cut-off of 80.8 μg/mL had a sensitivity of 76.5% and a specificity of 63.2% for Alzheimer's disease against controls. Clusterin did not differ significantly between mild, moderate and severe Alzheimer's dementia (p = 0.167 to 0.359). The authors conclude that sensitivity and specificity are too low for any use in clinical practice and that more studies are required."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "clusterin",
+    "blood biomarker",
+    "vascular dementia",
+    "diagnosis",
+    "pilot study"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Clusterin"
+    },
+    {
+      "type": "method",
+      "name": "Plasma clusterin ELISA"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27861589/"
+  },
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus",
+  "id": "DF000000087107",
+  "url": "https://deepfind.com/r/DF000000087107",
+  "content_hash": "sha256:5ed307cab9d48c9974fa270b7b4b8885ed8e7b1251a12b6d5f910033783e2f41",
+  "field": "Medicine"
+}

@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers inherited, early-onset Alzheimer's disease. The authors say it may not be directly transferable to the common sporadic form. It does not cover questionnaires with several items, reports by relatives, or complaints about functions other than memory. Few symptom-free people had complaints (13 carriers and 10 non-carriers). The data are from one time point, so the study does not show whether complaints predict later decline. The authors estimate that up to 40% of participants now know their mutation status, which the data could not account for."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4398930",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398930/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "Diagnostic Value of Subjective Memory Complaints Assessed with a Single Item in Dominantly Inherited Alzheimer's Disease: Results of the DIAN Study.",
+      "authors": "Laske C, Sohrabi HR, Jasielec MS, Müller S, Koehler NK, Gräber S et al.",
+      "journal": "BioMed research international",
+      "year": "2015",
+      "doi": "10.1155/2015/828120",
+      "pmid": "25922840",
+      "article_types": [
+        "Clinical Trial",
+        "Journal Article",
+        "Multicenter Study",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section 3.2, Table 2",
+    "evidence_quote": "At CDR 0, SMCs were present in 12.1% of MCs and 9.2% of NCs (P = 0.6)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015"
+  },
+  "summary": "Diagnostic study in the DIAN cohort: a single question on memory complaints did not tell symptom-free carriers of inherited Alzheimer's disease mutations from non-carriers in the same families (107 carriers and 109 non-carriers, published paper).",
+  "claim": "Subjective memory complaints assessed with a single yes or no question identify preclinical autosomal dominant Alzheimer's disease, telling mutation carriers without symptoms (Clinical Dementia Rating 0) from non-carriers in the same families.",
+  "tested_on": {
+    "description": "Members of families with autosomal dominant Alzheimer's disease (mutations in PSEN1, PSEN2 or APP) in the Dominantly Inherited Alzheimer Network (DIAN). The main comparison was in people without symptoms (Clinical Dementia Rating, CDR, 0): 107 mutation carriers (mean age 35.1 years) and 109 non-carriers (mean age 39.4 years). The whole sample was 183 carriers and 117 non-carriers.",
+    "sample_size": 216,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional analysis of DIAN baseline data. A clinician recorded one yes or no item, whether the person reports a decline in memory. The share with complaints was compared between carriers and non-carriers at each clinical stage, and sensitivity, specificity and predictive values for being a carrier were calculated. Links with memory tests, depression scores, education and estimated years to onset were also examined.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports that among people without symptoms, 12.1% of carriers and 9.2% of non-carriers had memory complaints (P = 0.478 in the text, 0.6 in the abstract). As a test for being a carrier at this stage the question had an accuracy of 51.9%, sensitivity 12.2% and specificity 90.8%. At the early symptomatic stage (CDR 0.5) 66.7% of 48 carriers and 62.5% of 8 non-carriers had complaints (P = 1.0). Among carriers, complaints did rise with clinical stage, to 96.4% at the dementia stage (trend P < 0.0001), and were associated with lower memory test scores and higher depression scores. The authors conclude that complaints assessed by a single item have no diagnostic value to identify preclinical disease in symptom-free members of these families.",
+    "p_value": 0.478
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "autosomal dominant Alzheimer's disease",
+    "subjective memory complaints",
+    "preclinical Alzheimer's disease",
+    "diagnosis",
+    "DIAN"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Single-item question on subjective memory complaints"
+    },
+    {
+      "type": "dataset",
+      "name": "Dominantly Inherited Alzheimer Network (DIAN)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25922840/"
+  },
+  "id": "DF000000084294",
+  "url": "https://deepfind.com/r/DF000000084294",
+  "content_hash": "sha256:d21e4dbc7a2ca25c92dd9325d9a4bd1e9c848617305241c0b0a9f90765bfe584",
+  "field": "Medicine"
+}

@@ -1,0 +1,103 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers one mixture of three short chain fatty acids in drinking water, at one concentration, in one mouse line with a conventional microbiome, from 5 to 10 months of age. Levels of these acids in blood or brain were not measured here, so it is not shown that they reached the brain. The control water held 132.5 mM sodium chloride, and the authors say salt itself has been reported to reduce plaques in this line, so a treatment effect could have been hidden. Only one memory test was used, and amyloid by immunoassay rested on few mice. The authors note that butyrate alone reduced amyloid in 5xFAD mice in two earlier studies, while the same mixture raised amyloid in specific-pathogen-free APPPS1 mice, so the result may depend on the model and the microbiome. Results in mice do not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9289923",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289923/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Exogenous Short Chain Fatty Acid Effects in APP/PS1 Mice.",
+      "authors": "Zajac DJ, Shaw BC, Braun DJ, Green SJ, Morganti JM, Estus S",
+      "journal": "Frontiers in neuroscience",
+      "year": "2022",
+      "doi": "10.3389/fnins.2022.873549",
+      "pmid": "35860296",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusion; numbers in Results, paragraphs on RAWM, Gfap staining and amyloid quantification, and in the Abstract",
+    "evidence_quote": "However, inconsistent with prior reports, we did not detect an effect of SCFA supplementation on behavioral impairment or amyloid burden."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "Controlled experiment in male and female APPswe/PSEN1dE9 mice treated from 5 to 10 months of age: short chain fatty acids in drinking water changed the gut bacteria but gave no statistically significant difference from salt water in water maze errors, astrocyte staining or amyloid (published paper).",
+  "claim": "Short chain fatty acids in drinking water (67.5 mM sodium acetate, 25 mM sodium propionate, 40 mM sodium butyrate), given from 5 to 10 months of age, improve spatial memory and lower astrocyte activation and amyloid burden in APPswe/PSEN1dE9 mice with a conventional microbiome, against sodium chloride in drinking water.",
+  "tested_on": {
+    "description": "APPswe/PSEN1dE9 double transgenic mice, which carry a mouse and human amyloid precursor protein and a human PSEN1 gene missing exon 9 and start depositing amyloid at four to six months, with non-transgenic littermates as controls, all bred on a C57Bl/6J background and raised with a conventional microbiome. Male and female mice were analysed separately. The microbiome analysis covered 34 males (16 transgenic, 8 on treatment and 8 on saline, and 18 wild-type, 11 and 7) and 32 females (14 transgenic, 5 on treatment and 9 on saline, and 18 wild-type, 10 and 8). Treatment ran from 5 to 10 months of age.",
+    "sample_size": 30,
+    "sample_unit": "APP/PS1 mice in the microbiome analysis (16 male, 14 female), with wild-type littermates studied alongside"
+  },
+  "method": {
+    "description": "Controlled animal experiment. From 5 months of age the drinking water held either short chain fatty acids (67.5 mM sodium acetate, 25 mM sodium propionate, 40 mM sodium butyrate, pH 6.8) or sodium chloride at 132.5 mM, so that both groups took in the same sodium. The water was made fresh weekly for five months and both groups drank the same amount. At 10 months the mice were tested on the two-day radial arm water maze, counting errors before finding the hidden platform, and then killed. Faecal bacteria were sequenced for the V4 region of the small subunit ribosomal RNA gene. Brain sections were stained for GFAP and by Campbell-Switzer silver stain for amyloid in cortex and hippocampus, measured as percent area in HALO, and soluble amyloid beta 40 and 42 were measured by MSD immunoassay. General linear models with treatment as a factor were used for all measures. The amyloid immunoassay covered transgenic mice only.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant effect of treatment on water maze errors. In males the treatment term gave p = 0.789 on day one and p = 0.816 on day two, and in females p = 0.454 and p = 0.445. No treatment by transgene interaction was significant in any model. Astrocyte staining showed no statistically significant treatment effect in the cortex (males p = 0.333, females p = 0.273) or hippocampus. For amyloid by silver stain, the treatment term was not significant in the cortex (F(1,33) = 0.174, p = 0.679) or hippocampus (F(1,33) = 0.071, p = 0.791). By immunoassay there was no statistically significant treatment effect on cortical amyloid beta 40 (p = 0.549), hippocampal amyloid beta 40 (p = 0.318), cortical amyloid beta 42 (p = 0.079) or hippocampal amyloid beta 42 (p = 0.290). The treatment did act on the gut: alpha-diversity rose and bacteria that make short chain fatty acids, among them the order Bifidobacteriales in males and the genus Lactobacillus in females, became more abundant. The transgene itself raised cortical astrocyte staining in both sexes and raised errors on day one in both sexes (males p = 0.005, females p = 0.005) and in females on day two (p = 0.003). In the silver stain, females carried more amyloid than males (cortex F(1,33) = 14.126, p less than 0.001). The authors conclude that the treatment changed the microbiome but not behaviour, astrocyte activation or amyloid in these mice."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid beta",
+    "short chain fatty acids",
+    "sodium butyrate",
+    "gut microbiome",
+    "spatial memory",
+    "astrocytes",
+    "APP/PS1 mouse"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Short chain fatty acids (sodium acetate, sodium propionate, sodium butyrate)"
+    },
+    {
+      "type": "model",
+      "name": "APPswe/PSEN1dE9 mouse"
+    },
+    {
+      "type": "other",
+      "name": "gut microbiome"
+    },
+    {
+      "type": "protein",
+      "name": "Amyloid beta"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35860296/"
+  },
+  "id": "DF000000107089",
+  "url": "https://deepfind.com/r/DF000000107089",
+  "content_hash": "sha256:980488c40c3423e135154cd64b66210786fba6e3ef55237a82c6dfaa21c1c52c",
+  "field": "Medicine"
+}

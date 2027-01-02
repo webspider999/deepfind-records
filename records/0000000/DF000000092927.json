@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This was not an experiment, so it cannot show what statins cause. The authors say that they could not include the dose, the duration or the type of statin, and that some nonusers may have taken statins in the past. Other illnesses, including high cholesterol, were not taken into account. Statin users were more often men (60.47% against 53.98%, p = 0.030). Plaque counts show insoluble amyloid only, so soluble amyloid is not covered, nor are effects through inflammation or blood supply. Everyone already had Alzheimer's dementia, so the study does not test whether statins lower the risk of getting it, or slow memory loss."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6169006",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6169006/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Does taking statins affect the pathological burden in autopsy-confirmed Alzheimer's dementia?",
+      "authors": "Crum J, Wilson J, Sabbagh M",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2018",
+      "doi": "10.1186/s13195-018-0430-7",
+      "pmid": "30285877",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers in Table 2",
+    "evidence_quote": "Statin users demonstrated no statistically significant differences in any pathological load than nonstatin users. No differences for Braak stages, overall tau, and overall amyloid load were found."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-10"
+  },
+  "summary": "Observational autopsy study in people with confirmed Alzheimer's dementia: those recorded as taking statins, drugs that lower cholesterol, did not have significantly less amyloid plaque, tau or a lower Braak stage in the brain than those not taking them (1,816 people, published paper).",
+  "claim": "Among people with Alzheimer's dementia confirmed at autopsy, statin use is associated with less Alzheimer's pathology in the brain (amyloid plaque load, tau load and Braak stage) than no statin use.",
+  "tested_on": {
+    "description": "1,816 people in the United States with Alzheimer's dementia confirmed both clinically and at autopsy, from the National Alzheimer's Coordinating Center (NACC) database. 258 were recorded as statin users and 1,558 as nonusers. Median age at autopsy was 83 years.",
+    "sample_size": 1816,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison in already collected data from September 2005 to December 2016. People were grouped by recorded statin use, with all statin types together. Linear models compared the groups on Braak stage (how far tangles have spread, higher is worse), total amyloid load, total tau load, age at onset, age at death and length of disease. The results were also examined by whether people carried the APOE4 gene variant.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in brain pathology between statin users and nonusers. The mean Braak stage was 4.7829 in users and 4.8853 in nonusers (p = 0.292). The mean amyloid load score was 2.3682 and 2.3378 (p = 0.635). The mean tau load score was 1.9845 and 1.9957 (p = 0.683), known for 193 users and 1,155 nonusers. Age at onset (p = 0.846) and age at death (p = 0.324) did not differ significantly either. The recorded length of disease was shorter in statin users (8.0938 against 8.8053, p = 0.015). The authors report that carrying APOE4 did not alter the result. They conclude that their hypothesis was not confirmed, and that statins might still have beneficial effects earlier in the disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "statins",
+    "cholesterol",
+    "amyloid plaques",
+    "tau",
+    "autopsy",
+    "NACC"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "statins"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30285877/"
+  },
+  "id": "DF000000092927",
+  "url": "https://deepfind.com/r/DF000000092927",
+  "content_hash": "sha256:585ad0aaa6ce434d00ba881c4345b1024d5b4ea752ce314f61813fb3940ffafa",
+  "field": "Medicine"
+}

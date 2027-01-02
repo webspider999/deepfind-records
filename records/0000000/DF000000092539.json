@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that each cohort was relatively small. The paper gives no intervals for the differences, so smaller gains cannot be ruled out. The people in the new normal database had no cognitive testing. In cohort 2 the patients were about 6 years older than the controls, which may have raised the scores. The study covers early Alzheimer's disease against healthy controls and one program. It does not cover telling Alzheimer's disease from other dementias."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6065286",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6065286/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Voxel-based Specific Regional Analysis System for Alzheimer's Disease (VSRAD) on 3-tesla Normal Database: Diagnostic Accuracy in Two Independent Cohorts with Early Alzheimer's Disease.",
+      "authors": "Sone D, Imabayashi E, Maikusa N, Ogawa M, Sato N, Matsuda H et al.",
+      "journal": "Aging and disease",
+      "year": "2018",
+      "doi": "10.14336/AD.2017.0818",
+      "pmid": "30090663",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; full text, section Results, and Table 2",
+    "evidence_quote": "In conclusion, for patients with 3-tesla MRI, the detectability of early AD by the existing VSRAD was not different from that by the new VSRAD based on 3-tesla database."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-08"
+  },
+  "summary": "For 3-tesla MRI scans, brain-atrophy software (VSRAD) rebuilt on 3-tesla normal scans did not detect early Alzheimer's disease statistically significantly better than the 1.5-tesla version on five of six scores; the whole white matter score was better (two cohorts, published paper).",
+  "claim": "For people scanned with 3-tesla MRI, VSRAD software built on a 3-tesla normal database separates early Alzheimer's disease from healthy controls better than the existing VSRAD built on a 1.5-tesla normal database.",
+  "tested_on": {
+    "description": "Two cohorts in Japan, all with 3-tesla MRI scans. Cohort 1 had 19 patients with early Alzheimer's disease, confirmed by an amyloid scan, and 28 healthy controls from one institute. Cohort 2 had 30 patients with early Alzheimer's disease and 13 healthy controls from the Japanese Alzheimer's Disease Neuroimaging Initiative.",
+    "sample_size": 90,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Diagnostic accuracy study. VSRAD is a program that compares a brain scan with a set of normal scans and scores the shrinkage. The authors built a new version from the 3-tesla scans of 65 healthy people. Every scan was scored by the new version and by the existing one, which rests on 1.5-tesla scans of 80 normal people. For six scores, the area under the curve (AUC, where 1 is perfect separation of patients from controls and 0.5 is chance) was compared between versions in each cohort.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant differences in detecting Alzheimer's disease between the two versions, except for the whole white matter score. For the main score of grey matter loss (\"Severity\"), the AUC was 0.818 with the 3-tesla version and 0.813 with the 1.5-tesla version in cohort 1 (p = 0.76), and 0.933 and 0.931 in cohort 2 (p = 0.76). The other four grey matter scores gave p-values from 0.12 to 0.63. The whole white matter score was better with the 3-tesla version in both cohorts: 0.723 against 0.564 (p = 0.04) and 0.865 against 0.662 (p < 0.01). The authors say that this score is not usually used to diagnose Alzheimer's disease. They conclude that there would be no need for the new version in typical clinical practice, but advise caution with the existing one for white matter analyses and for cutoff values on 3-tesla scans."
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "MRI",
+    "voxel-based morphometry",
+    "diagnosis",
+    "VSRAD"
+  ],
+  "entities": [
+    {
+      "type": "software",
+      "name": "VSRAD on a 3-tesla normal database"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30090663/"
+  },
+  "id": "DF000000092539",
+  "url": "https://deepfind.com/r/DF000000092539",
+  "content_hash": "sha256:8779713120cd81a0c3d864600779fddb962abb1a57a6b94affde2b2c1756a9fa",
+  "field": "Medicine"
+}

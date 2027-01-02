@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Sleep was self-reported, and the authors note that this can differ from objectively measured sleep. The replication came from the same cohort as the first study, so it is not an independent population, and the paper does not say how many of the first 98 people are among the 220. Very few poor sleepers had a scan. The study is cross-sectional, so it does not show whether poor sleep leads to amyloid build-up later. Tau was not measured. The people were aged about 50 to 74, and most had a family history of Alzheimer's disease, so older or other groups may differ."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9999364",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9999364/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Associations between self-reported sleep patterns and health, cognition and amyloid measures: results from the Wisconsin Registry for Alzheimer's Prevention.",
+      "authors": "Du L, Langhough R, Hermann BP, Jonaitis E, Betthauser TJ, Cody KA et al.",
+      "journal": "Brain communications",
+      "year": "2023",
+      "doi": "10.1093/braincomms/fcad039",
+      "pmid": "36910417",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, Finding 4; numbers in section Results, Replication study, and Figures 4 and 5",
+    "evidence_quote": "In Aim 3, using the larger sample size now available, none of the individual sleep variables were significantly associated with amyloid burden."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "Cohort study repeating an earlier report from the same cohort: poorer self-reported sleep was not significantly associated with more amyloid on brain PET in 220 people without dementia, although sleep adequacy came close (p = 0.06) (published paper).",
+  "claim": "In late middle-aged adults without dementia, poorer self-reported sleep (less adequate sleep, more sleepiness, more sleep problems) is associated with a higher amyloid burden on PET.",
+  "tested_on": {
+    "description": "Participants without dementia in the Wisconsin Registry for Alzheimer's Prevention (WRAP), a US cohort at risk for Alzheimer's disease. The replication covered 220 people, mean age 63.7 years at the scan, 66.0% women, 74.1% with a family history of Alzheimer's disease. A second analysis compared sleep groups in 619 people, of whom about 17.4% had an amyloid scan.",
+    "sample_size": 220,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional analysis of already collected cohort data. Sleep was reported on the Medical Outcomes Study Sleep Scale. Amyloid was measured with Pittsburgh Compound B PET as a mean distribution volume ratio (higher means more amyloid). The authors ran the same linear regressions as Sprecher and colleagues, who had studied 98 people from this cohort. They adjusted for age, sex, APOE ε4 status, family history and body mass index. They also sorted people into healthy, intermediate and poor sleepers by cluster analysis of three sleep questionnaires and compared amyloid between these groups.",
+    "design": "cohort study (cross-sectional analysis)"
+  },
+  "outcome": {
+    "description": "The published paper reports that poorer sleep was not significantly associated with more amyloid on any sleep measure in the 220 people. The earlier study had found more amyloid with less adequate sleep (beta -0.002, p = 0.014) and with more somnolence (beta 0.003, p = 0.033). Here they were weaker: sleep adequacy beta -0.001 (standard error 0.0006, p = 0.06) and somnolence beta 0.0006 (standard error 0.0007, p = 0.38). In the sleep group analysis, amyloid-positive scans were seen in 9 healthy sleepers (17.3%), 7 intermediate sleepers (17.5%) and 1 poor sleeper (6.2%), p = 0.53. Results were consistent with other ways of forming the groups and in a larger set of 287 people with scans. Poor sleepers did have worse self-rated health, more depressive symptoms, higher insulin resistance and lower scores on all cognitive composites except working memory. The authors conclude that sleep patterns were associated with mental, physical and cognitive health at the same time point, but not with amyloid."
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "sleep",
+    "amyloid PET",
+    "Pittsburgh Compound B",
+    "replication",
+    "WRAP cohort",
+    "midlife"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Self-reported sleep problems"
+    },
+    {
+      "type": "protein",
+      "name": "Amyloid-beta"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36910417/"
+  },
+  "id": "DF000000111260",
+  "url": "https://deepfind.com/r/DF000000111260",
+  "content_hash": "sha256:216b5d7649e58f9d76af89b09fc02dee54ef6a7c42235b72b2247378a64e87ca",
+  "field": "Medicine"
+}

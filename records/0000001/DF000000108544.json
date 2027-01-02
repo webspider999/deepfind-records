@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One memory clinic, mild to moderate disease only, and a sample the authors call relatively small, which could have missed some associations. Not all of the 98 people were in the MMSE comparison at 12 months. The interval at 12 months allows a faster decline of up to about 3 MMSE points with microbleeds. Tests of single cognitive domains were not repeated after 12 months. The authors say that the small decline seen in the first year may also have limited the finding of differences. The study does not cover more advanced disease, and it did not measure the amyloid form Aβ40, which is linked to amyloid in blood vessels."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9520821",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9520821/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Clinical impact of microbleeds in patients with Alzheimer's disease.",
+      "authors": "Vázquez-Justes D, Aguirregoicoa I, Fernandez L, Carnes-Vendrell A, Dakterzada F, Sanjuan L et al.",
+      "journal": "BMC geriatrics",
+      "year": "2022",
+      "doi": "10.1186/s12877-022-03456-y",
+      "pmid": "36175849",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Cognition; Table 2",
+    "evidence_quote": "So, after 24 months of follow-up, the patients with CMBs did not worsened more than non CMBs group (p = 0.564)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-09"
+  },
+  "summary": "Cohort study in Spain: in people with mild to moderate Alzheimer's disease, those with cerebral microbleeds on MRI did not decline significantly more on the MMSE cognitive test than those without, at 12 months after adjustment or at 24 months (98 people, published paper).",
+  "claim": "In people with mild to moderate Alzheimer's disease, having cerebral microbleeds on MRI is associated with faster cognitive decline over 1 to 2 years, measured by the MMSE, than having none.",
+  "tested_on": {
+    "description": "98 people over 60 with mild to moderate Alzheimer's disease by NIA-AA criteria and an MMSE score of 20 or more, not on dementia drugs when they joined, from one hospital memory clinic in Lleida, Spain (2014 to 2017). Mean age 75.4 years, 58.2% women. 48 had at least one microbleed and 50 had none.",
+    "sample_size": 98,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study. Microbleeds were counted by two reviewers on baseline 1.5 T MRI scans. The MMSE was the primary endpoint, at baseline, 12 and 24 months. A wider set of tests of memory, executive function, speed and behaviour was given at baseline and 12 months. Changes at 12 months were compared with linear models adjusted for baseline score, age, sex, BMI, hypertension, heart disease, education and drug treatment. The change over 2 years was compared with a linear mixed-effects model.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that at 12 months the MMSE (higher is better) had changed by 0.07 points on average in people without microbleeds and by -1.50 points in people with them. The difference was 1.57 points (95% CI -0.04 to 3.17), p = 0.057 before and p = 0.399 after adjustment. At 24 months people with microbleeds had not worsened more than those without (p = 0.564). Tests of memory, executive function, speed and behaviour showed no significant differences at 12 months after adjustment. Caregiver burden on the Zarit scale rose more in the microbleed group (12.49 against 3.02 points, adjusted p = 0.031). Stroke was more frequent with microbleeds (6 of the 7 cases, log rank p < 0.05). Deaths did not differ significantly (5 with and 6 without microbleeds). The authors conclude that patients with microbleeds did not seem to have a different evolution of cognitive decline. The abstract states that people with microbleeds declined faster on the MMSE at 12 months; the authors write that microbleeds may speed up decline at first, and ask for caution about that.",
+    "p_value": 0.564
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "cerebral microbleeds",
+    "cognitive decline",
+    "MRI"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Cerebral microbleeds"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36175849/"
+  },
+  "id": "DF000000108544",
+  "url": "https://deepfind.com/r/DF000000108544",
+  "content_hash": "sha256:28d83ec3ac24827d30a45a51a9501706434e5acb9ec29f3b7c7187113bc44170",
+  "field": "Medicine"
+}

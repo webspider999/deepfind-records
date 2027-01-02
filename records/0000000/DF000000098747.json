@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Six animals per group, males only, one treadmill protocol, one probiotic preparation and dose, and one time point after 20 weeks, so smaller or later changes are not ruled out. Protein amounts were measured in whole liver, not mitochondrial function, enzyme activity or liver histology, and brain or cognitive outcomes were not measured in this paper. Other liver proteins in the same panel did change, so the result is specific to the mitochondrial content markers named. Results in these mice do not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7541368",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7541368/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Exercise combined with a probiotics treatment alters the microbiome, but moderately affects signalling pathways in the liver of male APP/PS1 transgenic mice.",
+      "doi": "10.1007/s10522-020-09895-7",
+      "pmid": "32812166"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results (microbiome and liver proteins); Abstract",
+    "evidence_quote": "Exercise training of probiotic supplementation did not change the mitochondrial content in the liver, judged from the levels of COX4 and PGC-1a proteins (Fig. 2)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "In male APP/PS1 transgenic mice, six per group, 20 weeks of treadmill interval running, probiotic supplementation or both showed no statistically significant change in the liver mitochondrial content markers COX4 and PGC-1a, while SOD2 and NRF-2 did change (published paper).",
+  "claim": "Twenty weeks of treadmill interval running, probiotic supplementation, or the two combined, raises liver mitochondrial content, judged from COX4 and PGC-1a protein levels, in male APP/PS1 transgenic mice.",
+  "tested_on": {
+    "description": "Male APP/PS1 transgenic mice (B6C3-Tg (APPswe, PSEN1dE9) 85Dbo/Mmjax), 24 animals aged 3 months at the start, in four groups of six, with six male wild-type mice from the same colony as controls.",
+    "sample_size": 6,
+    "sample_unit": "mice per group (24 transgenic in four groups of six, plus six wild-type controls)"
+  },
+  "method": {
+    "description": "Controlled mouse experiment with random allocation. Transgenic mice were assigned to control, exercise, probiotic or combined groups of six. Exercise was interval running on a treadmill four times a week for 60 min over 20 weeks, in ten cycles of four minutes at 20 m/min and two minutes at 10 m/min; non-exercised mice were placed on the treadmill for the same time. The probiotic Framelin, containing Bifidobacterium longum and Lactobacillus acidophilus lysates with vitamins and omega 3 fatty acids, was given with chow five times a week at 120 mg/day for 20 weeks. Liver proteins were measured by immunoblot (COX4, PGC-1a, SOD2, SIRT3, NRF-2, GLUT4, pAMPK/AMPK, pmTOR/mTOR, pS6/S6) and faecal microbiome composition was analysed. Groups were compared by three-way analysis of variance with Tukey's post hoc test, significance at P less than 0.05.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that exercise training or probiotic supplementation did not change liver mitochondrial content judged from COX4 and PGC-1a levels, and that SIRT3, GLUT4 and the pS6/S6 ratio showed no significant change either, with the group results shown in a figure rather than as numbers in the text. In the same livers, SOD2 was significantly lower in APP/PS1 mice than in wild-type mice and exercise training prevented that decrease, NRF-2 rose markedly in the combined exercise and probiotic group, the pAMPK/AMPK ratio was lowest in the exercised group, and the pmTOR/mTOR ratio was significantly higher with probiotic alone than in the exercise groups. No significant relationship was found between bacterial species levels in the microbiome and the liver protein levels, while the interventions did significantly alter the microbiome. The authors conclude that the microbiome changes produced by exercise and probiotics do not strongly affect mitochondrial density or the protein synthesis related AMPK, mTOR and S6 pathways in the liver of these animals."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "exercise",
+    "probiotics",
+    "liver",
+    "mitochondrial content",
+    "APP/PS1 mice",
+    "gut microbiome"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Treadmill interval running"
+    },
+    {
+      "type": "other",
+      "name": "Framelin probiotic supplement (Bifidobacterium longum and Lactobacillus acidophilus lysates)"
+    },
+    {
+      "type": "protein",
+      "name": "COX4"
+    },
+    {
+      "type": "protein",
+      "name": "PGC-1 alpha"
+    },
+    {
+      "type": "organism",
+      "name": "Mus musculus"
+    },
+    {
+      "type": "model",
+      "name": "APP/PS1 mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32812166/"
+  },
+  "id": "DF000000098747",
+  "url": "https://deepfind.com/r/DF000000098747",
+  "content_hash": "sha256:922fc45571736256d776a2d478cc647f2e8a0481cf75c1ae3eb93436742d5d07",
+  "field": "Medicine"
+}

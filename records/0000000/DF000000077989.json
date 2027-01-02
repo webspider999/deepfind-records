@@ -1,0 +1,80 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers common variants only (minor allele frequency 5% or more) in one Spanish population of sporadic cases with onset at 60 years or later. The three variants captured 85% of the variation in the gene. The authors state 86% power to detect an odds ratio of 1.5 at an allele frequency of 0.08, so smaller effects could have been missed. Rare variants, familial disease and other populations are not covered. The result is about inherited variation and does not show whether caspase-1 activity in the brain matters in the disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC2837022",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2837022/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Caspase-1 genetic variation is not associated with Alzheimer's disease risk.",
+      "doi": "10.1186/1471-2350-11-32",
+      "pmid": "20184726"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, Tables 1 and 2",
+    "evidence_quote": "There were no differences in the genotypic, allelic or haplotypic distributions between cases and controls in the overall analysis or after stratification by age, gender or APOE ε4 allele."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2010"
+  },
+  "summary": "Case-control study in Spain: three common variants of the caspase-1 gene CASP1 (rs501192, rs556205 and rs530537) and their haplotypes were not significantly associated with Alzheimer's disease (628 patients and 722 controls, published paper).",
+  "claim": "Common variants in the caspase-1 gene CASP1 (rs501192, rs556205 and rs530537) are associated with the risk of sporadic Alzheimer's disease in Spanish people.",
+  "tested_on": {
+    "description": "628 people with probable sporadic Alzheimer's disease by NINCDS/ADRDA criteria (65% women, mean age 75.8 years, onset at 60 years or later) and 722 unrelated nursing home residents free of significant illness with Mini Mental State Examination scores of 28 or more (65% women, mean age 78.7 years), all Caucasians from Santander and Madrid, Spain.",
+    "sample_size": 1350,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control genetic association study. Three tagging variants, chosen from HapMap to capture 85% of the common variation in CASP1 in Caucasians, were genotyped with TaqMan assays. Allele, genotype and haplotype frequencies were compared between patients and controls with chi-squared tests, overall and by age, gender and APOE ε4 status.",
+    "design": "case-control genetic association study"
+  },
+  "outcome": {
+    "description": "The published paper reports that allele and genotype frequencies of the three variants did not differ significantly between patients and controls (all p > 0.05). The minor allele frequencies were 0.16 in patients and 0.15 in controls for rs501192, 0.10 and 0.08 for rs556205, and 0.48 and 0.46 for rs530537. The four haplotypes did not differ significantly either (p from 0.29 to 0.83, not corrected for multiple comparisons). Stratifying by age, gender or APOE ε4 showed no major differences. The known link with APOE ε4 was seen in the same people (odds ratio 5.92, 95% CI 4.60 to 7.62, p < 0.001). The authors conclude that their findings argue against the hypothesis that CASP1 variants are causally related to Alzheimer's disease risk."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "genetic association",
+    "caspase-1",
+    "CASP1",
+    "neuroinflammation"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "CASP1"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/20184726/"
+  },
+  "id": "DF000000077989",
+  "url": "https://deepfind.com/r/DF000000077989",
+  "content_hash": "sha256:bc35a883c154a2e7d3ae4dc34e19dd03c06a52d81790556bd074ac6ed351717f",
+  "field": "Medicine"
+}

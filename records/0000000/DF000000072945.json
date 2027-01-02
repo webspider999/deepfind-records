@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The outcome was dementia of any cause, with no separate result for Alzheimer's disease. Participants were memory clinic patients who were relatively healthy and well educated, so the result may not carry over to other older people. Living alone was recorded once, at the start, and does not measure how much social contact people had. Perceived isolation rested on a single question. MMSE scores were available for 65% of participants at 5 years. The study does not cover risk over longer periods."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13160897",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13160897/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Living alone and risk of dementia, cognitive decline, and institutionalization in the MEMENTO cohort.",
+      "authors": "Huvent-Grelle D, Beuscart JB, Hubert A, Bouteloup V, Amouyel P, Puisieux F et al.",
+      "journal": "Frontiers in aging",
+      "year": "2026",
+      "doi": "10.3389/fragi.2026.1782176",
+      "pmid": "42130814",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 4.5, Conclusion; numbers in sections 3.2 to 3.4 and Abstract, results",
+    "evidence_quote": "In conclusion, in this memory clinic-based cohort, neither living alone nor perceived isolation was associated with incident dementia over 5 years."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "In 2,269 French memory clinic patients with cognitive complaints or mild impairment, those living alone did not have a significantly higher risk of dementia of any cause or faster decline over a median of 5 years, but more of them moved into long-term care (published paper).",
+  "claim": "Among memory clinic patients with cognitive complaints or mild cognitive impairment, living alone is associated with a higher risk of dementia of any cause and with faster cognitive decline than living with others.",
+  "tested_on": {
+    "description": "2,269 people without dementia who lived at home, from 26 French memory clinics in the MEMENTO cohort, enrolled from 2011 to 2014. Median age was about 71.5 years, 61.7% were women, and the median Mini-Mental State Examination (MMSE) score was 28 of 30. At the start 696 (30.7%) lived alone and 1,573 did not.",
+    "sample_size": 2269,
+    "sample_unit": "people (696 living alone, 1,573 not living alone)"
+  },
+  "method": {
+    "description": "Prospective cohort study with visits every 6 months for up to 5 years. The exposure was living alone at the start. An expert panel confirmed the dementia diagnoses. Risk was compared with Cox models that treated moving to long-term care and death as competing events. They were adjusted for age, sex, occupation, lifestyle, depression, heart disease, diabetes, daily functioning, dementia rating and perceived isolation, among others. Change in the MMSE score (higher = better) was compared with a mixed model.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 318 new dementia diagnoses. Living alone was not significantly associated with dementia (adjusted hazard ratio 0.88, 95% interval 0.67 to 1.16, p = 0.38, where below 1 means lower risk in those living alone). After 60 months the unadjusted share with dementia was 13.4% among those living alone and 15.8% among the others. MMSE scores fell by 0.28 points a year in those living alone and 0.34 in the others, not a significant difference (p = 0.55). Perceived isolation was not significantly associated with dementia either (1.06, 0.67 to 1.69, p = 0.80). Living alone was associated with a higher risk of moving into long-term care before dementia (3.21, 1.09 to 9.48, p = 0.03), although this was rare (at 60 months 2.0% of those living alone and 0.6% of the others). The authors conclude that living alone may reflect a lack of day-to-day support and not cognitive decline itself.",
+    "p_value": 0.38,
+    "effect": {
+      "measure": "adjusted hazard ratio of dementia of any cause, living alone against not living alone (above 1 = higher risk when living alone)",
+      "value": 0.88,
+      "interval_low": 0.67,
+      "interval_high": 1.16,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "living alone",
+    "social isolation",
+    "memory clinic",
+    "cohort"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Living alone"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42130814/"
+  },
+  "id": "DF000000072945",
+  "url": "https://deepfind.com/r/DF000000072945",
+  "content_hash": "sha256:3b5bcd8d3f96bbf9868d53cdddc3375aaa65634e6fe6abaad67251443a28160e",
+  "field": "Medicine"
+}

@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study was cross-sectional, so it cannot show cause or change over time. Hormones were measured once. The authors say that most participants had normal thyroid function, and that this narrow range could reduce the chance of finding an association. They add that the small tau group (74 people) might have contributed to the null result for tau. There was no replication cohort. People with cognitive impairment, dementia or overt thyroid disease are not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11264392",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11264392/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Moderation of thyroid hormones for the relationship between amyloid and tau pathology.",
+      "authors": "Byeon JH, Byun MS, Yi D, Jung JH, Sohn BK, Chang YY et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2024",
+      "doi": "10.1186/s13195-024-01534-4",
+      "pmid": "39044293",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Association between serum thyroid hormones and Aβ and tau, and Table 2",
+    "evidence_quote": "There were no significant associations of global Aβ and IT tau deposition with the serum levels of thyroid hormones and TSH (Table 2, Figure S1)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-07"
+  },
+  "summary": "In 291 cognitively normal Korean adults, blood thyroid hormone levels were not significantly correlated with brain amyloid on PET, or with tau in the 74 scanned for it, but higher free T3 and T4 went with a stronger link between amyloid and tau (published paper).",
+  "claim": "In cognitively normal older adults, blood levels of thyroid hormones (total T3, free T3, free T4) or of thyroid-stimulating hormone are directly associated with the amount of amyloid or tau in the brain on PET scans.",
+  "tested_on": {
+    "description": "291 cognitively normal adults aged 55 to 90 (mean age 69.11, 51.9% women) from the Korean Brain Aging Study for Early Diagnosis and Prediction of Alzheimer's Disease. 18.2% were amyloid positive. Most had normal thyroid function. 74 of them had a tau scan.",
+    "sample_size": 291,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional cohort analysis. Total T3, free T3, free T4 and thyroid-stimulating hormone (TSH) were measured once in fasting blood. Amyloid was measured by PiB PET across the cortex. Tau was measured by AV-1451 PET in the inferior temporal cortex, on average 2.45 years later. Partial correlations were adjusted for age, sex and APOE-e4 status. A second analysis tested whether hormone levels changed the link between amyloid and tau.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant correlation with amyloid for total T3 (0.077, p = 0.192), TSH (-0.009, p = 0.881), free T4 (-0.058, p = 0.325) or free T3 (-0.005, p = 0.939). In the 74 people with a tau scan there was also none with tau: total T3 (0.090, p = 0.455), TSH (-0.213, p = 0.075), free T4 (-0.013, p = 0.917) and free T3 (-0.067, p = 0.577). Results were similar in people with normal thyroid function only. The second analysis did find something. The link between amyloid and tau was stronger with higher free T4 (interaction p = 0.002) and higher free T3 (p = 0.001). After one outlier was removed, the interaction stayed significant for free T3 but not for free T4, though the link still looked stronger in the half with higher free T4. Total T3 and TSH showed no significant interaction. The authors conclude that thyroid hormones were not directly associated with amyloid or tau but may moderate the relationship between them, and that this needs replication."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "thyroid hormones",
+    "amyloid PET",
+    "tau PET",
+    "cognitively normal adults",
+    "Korea"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "serum thyroid hormones (total T3, free T3, free T4)"
+    },
+    {
+      "type": "protein",
+      "name": "thyroid-stimulating hormone"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39044293/"
+  },
+  "id": "DF000000064118",
+  "url": "https://deepfind.com/r/DF000000064118",
+  "content_hash": "sha256:2f5b5e4bf3b8d494b2dc982994b979e448a8990f2bbcdd51870517a4fa933fca",
+  "field": "Medicine"
+}

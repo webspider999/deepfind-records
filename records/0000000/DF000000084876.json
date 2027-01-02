@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Being done in mice, it does not show what happens in people; each group held only 3 mice at each age and the text gives no group means, so the size of the increase is not shown here; whole-body deletion of the gene from conception was tested, not loss of C/EBP delta in astrocytes alone or in adult animals, and no learning or memory test was done, which the authors say would be needed; plaque load was quantified in premotor cortex and hippocampus on three sections per animal, and the gliosis finding is about overall cell numbers and morphology, so the authors say it does not rule out reduced glial activation close to plaques."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4521790",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4521790/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Ablation of CCAAT/Enhancer-Binding Protein Delta (C/EBPD): Increased Plaque Burden in a Murine Alzheimer's Disease Model.",
+      "doi": "10.1371/journal.pone.0134228",
+      "pmid": "26230261"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, paragraph on amyloid plaque load; gliosis in Results, paragraph on astro- and microgliosis",
+    "evidence_quote": "Amyloid plaque numbers increased over time in cortices of mice from both groups but were significantly higher at all ages in C/EBPD-deficient animals (*p<0.05; **p<0.01; at 6**, 9*, 12** and 18** months) (Fig 3)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015"
+  },
+  "summary": "Controlled experiment in APP/PS1 mice: deleting C/EBP delta left GFAP and Iba-1 unchanged but significantly raised cortical plaque load above APP/PS1 controls at 6, 9, 12 and 18 months (3 mice per group at each age); brain C3 mRNA fell, which the authors link to the higher load (published paper).",
+  "claim": "The transcription factor C/EBP delta drives Alzheimer-like pathology in APP/PS1 mice, so deleting it lowers cortical amyloid beta plaque load and disease-related astro- and microgliosis compared with APP/PS1 mice that carry the gene.",
+  "tested_on": {
+    "description": "APP/PS1 double transgenic mice (APPswe with the Swedish double mutation K595N/M596L and PS1 with the exon 9 deletion, C57BL/6 background) crossed with C/EBP delta knockout mice, compared with APP/PS1 mice carrying C/EBP delta, 3 mice per group examined at 6, 9, 12 and 18 months of age; a scrapie model in C57BL/6 mice was studied in parallel.",
+    "sample_size": 3,
+    "sample_unit": "mice in each group at each age"
+  },
+  "method": {
+    "description": "Brains of APP/PS1 x C/EBP delta knockout mice and APP/PS1 controls were taken at 6, 9, 12 and 18 months; cortical amyloid plaque load in premotor cortex was quantified on 6 micrometre sections stained with the 4G8 antibody and with Congo red using a fixed intensity threshold in ImageJ, amyloid beta in PBS-soluble and formic acid-soluble brain extracts by Western blot with the 6E10 antibody, and astro- and microgliosis by GFAP and Iba-1 immunohistochemistry, Western blot and quantitative RT-PCR, with CD11b mRNA as a further microglial marker; groups were compared by two-tailed unpaired t-test, p<0.05 counting as significant; clinical state was followed by body weight and nest building.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that cortical amyloid plaque numbers were significantly higher in the C/EBP delta deficient mice than in the controls at every age examined (p<0.01 at 6, 12 and 18 months and p<0.05 at 9 months), in both the 4G8 antibody staining and the Congo red staining, and that PBS-soluble and formic acid-soluble amyloid beta in brain extracts was also significantly higher (p<0.05; p<0.01), so the result went against the claim rather than failing to confirm it; GFAP-positive astrocyte and Iba-1-positive microglia numbers, GFAP and Iba-1 protein and mRNA and CD11b mRNA were described as essentially identical between the two genotypes, and body weight and nest building were indistinguishable; no group means for the plaque counts are given in the text. Gene expression analysis did find a significant glial change: C3 was the gene most strongly affected by the absence of C/EBP delta in mixed glia cultures (20-fold lower, p<0.01), C3 and C3b protein was detectable only in C/EBP delta positive mixed glia, and C3 mRNA was significantly lower in the brains of APP/PS1 x C/EBP delta knockout mice (p<0.01), as was Saa3. The authors note that C3 deficiency increases plaque formation in other mouse models and suggest the reduced C3 may explain the higher plaque load in these animals; they conclude that a C/EBP delta deficiency leads to an increased amyloid beta plaque burden in these mice, that their data argue against a general attenuation of glial responses in its absence, and that C/EBP delta is an important driver of acute phase response genes like C3 in the amyloid-affected CNS."
+  },
+  "failure_type": "opposite_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "C/EBP delta",
+    "CEBPD",
+    "amyloid plaques",
+    "gliosis",
+    "APP/PS1 mice",
+    "knockout mouse",
+    "neuroinflammation"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "C/EBP delta (CEBPD)"
+    },
+    {
+      "type": "model",
+      "name": "APP/PS1 (APPswe/PS1dE9) mouse"
+    },
+    {
+      "type": "organism",
+      "name": "Mus musculus"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/26230261/"
+  },
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "id": "DF000000084876",
+  "url": "https://deepfind.com/r/DF000000084876",
+  "content_hash": "sha256:e3e4d74a5d99192bdd1d2dc7d4bc0f03aa9106311e0f5bcd3d05855df6e4f109",
+  "field": "Medicine"
+}

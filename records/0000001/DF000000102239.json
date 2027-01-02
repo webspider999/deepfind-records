@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Most cases (257 of 307) were unspecified dementia, so the result says little about confirmed Alzheimer's disease alone. The authors say the study could detect a 53% higher risk but had limited ability to show a small one or to look at subgroups. Only 11 people had glaucoma with normal eye pressure, so the result does not settle that type. Some dementia was probably never diagnosed, and some glaucoma may have been misclassified. The cohort was rural, Swedish and aged 65 to 74 at the start."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8276346",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8276346/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Association between open-angle glaucoma and Alzheimer's disease in Sweden: a long-term population-based follow-up study.",
+      "authors": "Ekström C, Puhto I, Kilander L",
+      "journal": "Upsala journal of medical sciences",
+      "year": "2021",
+      "doi": "10.48101/ujms.v126.7819",
+      "pmid": "34349887",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Results; full text, Results and Table 3",
+    "evidence_quote": "In multivariate analysis, adjusting for age, participation in the population survey and competing events, no association was found between OAG and AD (hazard ratio 1.08; 95% confidence interval: 0.80–1.47)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "In a Swedish cohort followed for 14.1 years on average, open-angle glaucoma at age 65 to 74 was not statistically significantly associated with a later diagnosis of Alzheimer's disease, mixed or unspecified dementia (1,533 people, published paper).",
+  "claim": "People aged 65 to 74 with open-angle glaucoma have a higher risk of later Alzheimer's disease (counted together with mixed and unspecified dementia) than people of the same age without it.",
+  "tested_on": {
+    "description": "1,533 residents aged 65 to 74 (871 women, 662 men) of two rural districts in Uppsala county, Sweden. Of these, 712 came from a population survey in Tierp in 1984 to 1986 and 821 from glaucoma case records of 1978 to 2007. At the start, 264 had definite open-angle glaucoma.",
+    "sample_size": 1533,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study with follow-up to August 2020, over 21,676 person-years. Glaucoma needed a repeatable visual field defect or end-stage disease. Dementia was found in medical records and the diagnosis approved by a geriatrician who did not know the eye findings. Pure Alzheimer's disease, mixed dementia and unspecified dementia were counted as one outcome. Cox models compared people with and without glaucoma. They were adjusted for age, for taking part in the survey and for deaths.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 55 cases among 264 people with open-angle glaucoma and 252 among 1,269 without it. The adjusted hazard ratio was 1.08 (95% CI 0.80 to 1.47), which is not statistically significant. A ratio above 1 would mean higher risk. Adjusted for age and deaths only, it was 1.14 (95% CI 0.85 to 1.53). For the 50 cases of pure Alzheimer's disease or mixed dementia alone, the age-adjusted morbidity ratio was 0.61 (95% CI 0.24 to 1.54). For any type of dementia it was 1.12 (95% CI 0.85 to 1.48). Higher age was associated with the outcome, as was ischaemic heart disease in a separate model (hazard ratio 1.43, 95% CI 1.05 to 1.94). The authors conclude that definite open-angle glaucoma was not related to Alzheimer's disease in this cohort, and that they could not confirm the association found in some earlier studies.",
+    "effect": {
+      "measure": "hazard ratio for Alzheimer's disease including mixed and unspecified dementia, open-angle glaucoma versus none, adjusted (above 1 means higher risk)",
+      "value": 1.08,
+      "interval_low": 0.8,
+      "interval_high": 1.47,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "open-angle glaucoma",
+    "risk factors",
+    "cohort study",
+    "dementia"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Open-angle glaucoma"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34349887/"
+  },
+  "id": "DF000000102239",
+  "url": "https://deepfind.com/r/DF000000102239",
+  "content_hash": "sha256:16808e070f39f475d0247e35589e1e12b562d75ce296a5b56c11d41c6f33bcf6",
+  "field": "Medicine"
+}

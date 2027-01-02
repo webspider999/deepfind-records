@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The control group declined by about a quarter of what had been expected, so the trial could not rule out a smaller benefit on the primary composite. 66 (21%) people dropped out. Covers one daily dose for 24 months in mostly white people from northern and central Europe with the typical memory-led form. It does not cover Alzheimer's dementia, atypical forms, people without symptoms or longer use. The trial was not designed with progression to dementia as a main outcome."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5697936",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5697936/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "24-month intervention with a specific multinutrient in people with prodromal Alzheimer's disease (LipiDiDiet): a randomised, double-blind, controlled trial.",
+      "authors": "Soininen H, Solomon A, Visser PJ, Hendrix SB, Blennow K, Kivipelto M et al.",
+      "journal": "The Lancet. Neurology",
+      "year": "2017",
+      "doi": "10.1016/S1474-4422(17)30332-0",
+      "pmid": "29097166",
+      "article_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Summary, Interpretation; numbers in Results and Table 2",
+    "evidence_quote": "The intervention had no significant effect on the NTB primary endpoint over 2 years in prodromal Alzheimer's disease."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017-12"
+  },
+  "summary": "Randomised trial in prodromal Alzheimer's disease: a daily drink with the multinutrient Fortasyn Connect did not significantly slow decline on a cognitive composite (primary outcome) over 24 months versus a control drink, though some secondary measures favoured it (311 people, published paper).",
+  "claim": "A 125 mL once-a-day drink containing the multinutrient combination Fortasyn Connect (Souvenaid) slows decline on a neuropsychological test battery composite score over 24 months, compared with a control drink of equal calories, in people with prodromal Alzheimer's disease.",
+  "tested_on": {
+    "description": "311 people aged 55 to 85 years with prodromal Alzheimer's disease by International Working Group (IWG)-1 criteria: an episodic memory disorder plus evidence of Alzheimer's pathology from cerebrospinal fluid, MRI or FDG PET, and a Mini-Mental State Examination score of 24 or higher (20 or higher with little schooling). People who had used cholinesterase inhibitors or memantine, or who used omega-3 preparations, were excluded. Recruited at 11 sites in Finland, Germany, the Netherlands and Sweden. Mean age was 71.0 years.",
+    "sample_size": 311,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Randomised, double-blind, controlled, parallel-group trial (LipiDiDiet). 153 people were assigned to 125 mL a day of a drink with Fortasyn Connect (omega-3 fatty acids DHA and EPA, uridine monophosphate, choline, vitamins B12, B6, C, E and folic acid, phospholipids and selenium) and 158 to a control drink of equal calories and similar look and taste, for 24 months. The primary outcome was the change in a composite Z score of five cognitive tests (NTB, higher is better), compared with a linear mixed model in the modified intention-to-treat population, which left out data after the start of rescue medication.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports a mean change in the primary composite score of -0.028 (SD 0.453) with the multinutrient and -0.108 (SD 0.528) with the control drink. The estimated difference, multinutrient minus control, was 0.098 (95% CI -0.041 to 0.237, p=0.166), not statistically significant. The composites for memory (p=0.101), executive function (p=0.541) and the total battery (p=0.612) did not differ significantly either, and dementia was diagnosed in 62 (41%) people on the multinutrient and 59 (37%) on control (p=0.642). Some secondary measures favoured the multinutrient: less worsening on the Clinical Dementia Rating sum of boxes, where higher is worse (difference -0.60, 95% CI -1.01 to -0.19, p=0.005), less shrinkage of the hippocampus (p=0.005) and less growth of the ventricles (p=0.046), while whole brain volume did not differ significantly (p=0.265). Serious adverse events occurred in 34 (22%) people on the multinutrient and 30 (19%) on control (p=0.487), none regarded as related to the product. Four people on the multinutrient and one on control died, all assessed as not related. The authors conclude that there was no significant effect on the primary endpoint, that decline was much lower than expected so that this endpoint was inadequately powered, and that further study is warranted.",
+    "p_value": 0.166,
+    "effect": {
+      "measure": "estimated mean difference in 24-month change of the NTB primary composite Z score, multinutrient minus control (higher favours the multinutrient)",
+      "value": 0.098,
+      "interval_low": -0.041,
+      "interval_high": 0.237,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "prodromal Alzheimer's disease",
+    "Fortasyn Connect",
+    "Souvenaid",
+    "multinutrient",
+    "nutrition",
+    "LipiDiDiet",
+    "randomised controlled trial"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Fortasyn Connect (Souvenaid)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29097166/"
+  },
+  "id": "DF000000090502",
+  "url": "https://deepfind.com/r/DF000000090502",
+  "content_hash": "sha256:0ad49db3bd83b8cc30fba54c0a4e7e76cee2245364c443374d95f7fdd0ec3966",
+  "field": "Medicine"
+}

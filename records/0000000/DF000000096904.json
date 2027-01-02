@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Severity was judged from treatment, because insurance records do not show the exact severity of glaucoma. The authors say that follow-up might be too short, and that family history of dementia was not known. Only the first dementia diagnosis was counted. Few people had surgery (582 drainage, 87 destructive), so the intervals for severe glaucoma are wide. For Alzheimer's disease after destructive surgery the interval runs from 0.232 to 12.125. The study covers Taiwan only, and not people who were already legally blind."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7177931",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7177931/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Impact of the Severities of Glaucoma on the Incidence of Subsequent Dementia: A Population-Based Cohort Study.",
+      "authors": "Kuo FH, Chung JF, Hsu MY, Lee CY, Huang JY, Hsieh MJ et al.",
+      "journal": "International journal of environmental research and public health",
+      "year": "2020",
+      "doi": "10.3390/ijerph17072426",
+      "pmid": "32252450",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results and Tables 2 to 5",
+    "evidence_quote": "In conclusion, the different severities of glaucoma do not alter the incidence of subsequent dementia."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-04"
+  },
+  "summary": "Taiwanese cohort study from insurance records: people with glaucoma, whether mild or severe as judged by treatment, did not have a significantly higher rate of later dementia or Alzheimer's disease than matched people without glaucoma (21,024 people in each group, published paper).",
+  "claim": "People with glaucoma, in particular more severe glaucoma as judged by the treatment received, have a higher rate of later dementia, including Alzheimer's disease, than matched people without glaucoma.",
+  "tested_on": {
+    "description": "Adults in Taiwan's national health insurance records: 21,024 with glaucoma diagnosed by an ophthalmologist and 21,024 matched people without glaucoma. They were aged 20 to 100 years. People with legal blindness before follow-up began were excluded.",
+    "sample_size": 42048,
+    "sample_unit": "people (21,024 with glaucoma, 21,024 matched without)"
+  },
+  "method": {
+    "description": "Cohort study using already collected records from the Longitudinal Health Insurance Database 2005, covering 1997 to 2016. Each person with glaucoma was propensity score-matched to one without. Follow-up began two years after the glaucoma diagnosis. Severity was judged by treatment in those two years: up to two types of medicine, more than two types, drainage surgery or destructive surgery. Cox regression compared rates of dementia diagnoses (vascular dementia, Alzheimer's disease, Parkinson's disease with dementia), adjusted for age, sex, education and other illnesses.",
+    "design": "cohort study (matched, insurance records)"
+  },
+  "outcome": {
+    "description": "The published paper reports that 1185 people (5.63 percent) with glaucoma and 1119 (5.32 percent) without developed dementia during up to 16 years of follow-up. The adjusted hazard ratio was 0.961 (95% CI 0.886 to 1.043, p = 0.3443), where above 1 means a higher rate with glaucoma. For Alzheimer's disease, with 97 and 86 cases, it was 1.018 (95% CI 0.761 to 1.362, p = 0.9025). By severity, the ratio for any dementia was 0.930 with up to two medicines, 1.043 with more than two, 1.186 after drainage surgery and 0.820 after destructive surgery. All four intervals included 1. For Alzheimer's disease the intervals also included 1 at every severity level. Vascular dementia was less frequent with up to two medicines (0.886, 95% CI 0.800 to 0.981). Two results in glaucoma subtypes differed from 1. Vascular dementia was less frequent in open angle glaucoma (0.833, 95% CI 0.709 to 0.977). The Parkinson's disease outcome was more frequent in normal tension glaucoma (1.440, 95% CI 1.086 to 1.909). The authors conclude that the different severities of glaucoma do not alter the incidence of subsequent dementia.",
+    "p_value": 0.3443,
+    "effect": {
+      "measure": "adjusted hazard ratio for any dementia, glaucoma against matched controls (above 1 means a higher rate with glaucoma)",
+      "value": 0.961,
+      "interval_low": 0.886,
+      "interval_high": 1.043,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "glaucoma",
+    "Taiwan",
+    "insurance records",
+    "risk factor"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Glaucoma"
+    },
+    {
+      "type": "other",
+      "name": "Glaucoma severity as a risk factor for dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32252450/"
+  },
+  "id": "DF000000096904",
+  "url": "https://deepfind.com/r/DF000000096904",
+  "content_hash": "sha256:03b486af5fc0da1cdaf38966caf3421e54bc54e3915a7c154de9e021b8aef0c4",
+  "field": "Medicine"
+}

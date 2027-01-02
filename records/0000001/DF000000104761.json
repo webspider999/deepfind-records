@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "It covers one session at one low set of ultrasound settings, one microbubble dose and one target, in eight people with mostly moderate to severe disease. Stronger settings were not tried, and the authors note that small studies by others reported opening in people with Alzheimer's disease. A brief or slight opening could have been missed, since the first scan came about 30 minutes after treatment. Without a sham group, the gains in memory and glucose use cannot be credited to the ultrasound, and practice on repeated tests is possible. The authors did not measure amyloid."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8878180",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8878180/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Short-Term Efficacy of Transcranial Focused Ultrasound to the Hippocampus in Alzheimer's Disease: A Preliminary Study.",
+      "authors": "Jeong H, Song IU, Chung YA, Park JS, Na SH, Im JJ et al.",
+      "journal": "Journal of personalized medicine",
+      "year": "2022",
+      "doi": "10.3390/jpm12020250",
+      "pmid": "35207738",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results; settings in Materials and Methods 2.5; scores in Table 2",
+    "evidence_quote": "Radiological evidence of contrast enhancement associated with BBB opening was found in neither the visual inspection nor the ICA of the DCE–MRI data."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-02"
+  },
+  "summary": "In a small study without a sham group, low-intensity focused ultrasound with injected microbubbles did not visibly open the blood-brain barrier at the right hippocampus in people with Alzheimer's disease, though two memory scores and local glucose use rose afterwards (8 people, published paper).",
+  "claim": "One 3-minute session of low-intensity focused ultrasound through the skull (250 kHz, mechanical index 0.30 to 0.88), given right after injected microbubbles, temporarily opens the blood-brain barrier at the right hippocampus in people with Alzheimer's disease.",
+  "tested_on": {
+    "description": "8 people with probable Alzheimer's disease (DSM-IV and NINCDS/ADRDA criteria) from a hospital neurology clinic in Incheon, South Korea: 7 women and 1 man, mean age 78.1 years, most with moderate to severe disease (mean MMSE 5.63, a lower score means worse cognition). Ten were screened, one did not meet the criteria and one withdrew consent. Four of the ten had already been described in an earlier case report by the same authors.",
+    "sample_size": 8,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Single-group study with measurements before and after, without a sham or ultrasound-only group. Image guidance aimed the ultrasound at the right hippocampus for 180 seconds, immediately after an intravenous injection of Definity microbubbles (10 μL/kg). MRI with a contrast agent was done about 30 minutes later and again after one day. Opening of the barrier was judged by eye and by a computer method that separates signal patterns. FDG-PET brain scans and cognitive tests were done before and within one month after.",
+    "design": "single-group before-and-after study"
+  },
+  "outcome": {
+    "description": "The published paper reports no sign of blood-brain barrier opening on the contrast MRI, by eye or by the computer analysis, in the 8 people treated. Other measures rose after the session. Glucose use in the right hippocampus increased (p = 0.001). On a verbal learning test, immediate recall (p = 0.03) and recognition (p = 0.02) improved. None of these p-values, the glucose one included, was corrected for multiple testing. The other cognitive tests did not change significantly, among them the MMSE (mean change 1.00 point, p = 0.13). No adverse events were observed over 5 to 24 months. The authors say that the acoustic pressure they chose, out of caution, may have been too low to open the barrier. They conclude that the treatment may improve glucose use and memory in the short term even without opening the barrier, and that larger sham-controlled trials are needed."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "focused ultrasound",
+    "blood-brain barrier",
+    "microbubbles",
+    "hippocampus",
+    "FDG-PET"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Low-intensity transcranial focused ultrasound with microbubbles"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35207738/"
+  },
+  "id": "DF000000104761",
+  "url": "https://deepfind.com/r/DF000000104761",
+  "content_hash": "sha256:0491fa6b70959f746d1f1f70be49b384994c3786207e3c7675a1591ec58cb39b",
+  "field": "Medicine"
+}

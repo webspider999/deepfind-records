@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In an underpowered phase 2 trial, intranasal insulin glulisine 20 IU twice daily showed no significant advantage over placebo on cognition or function at 6 months in amnestic MCI or mild Alzheimer's; stopped early, 28 analysed of 35 randomised (registry entry and published paper).",
+  "claim": "Intranasal insulin glulisine 20 IU twice daily for 6 months improves cognition (ADAS-Cog13) and function (Clinical Dementia Rating, Functional Activities Questionnaire) more than placebo in people with amnestic mild cognitive impairment or probable mild Alzheimer's disease.",
+  "failure_type": "stopped_early",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "insulin glulisine",
+    "intranasal insulin",
+    "underpowered trial"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "insulin glulisine"
+    }
+  ],
+  "id": "DF000000111939",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The trial's own result showed no significant advantage, with all three scores leaning against glulisine, but the trial was too small to rule out an effect: 35 of 90 planned people were randomised and 28 analysed (16 and 12). The authors say that the number of people and the length of the trial limited what could be detected. The placebo group was significantly older. Tested only at 20 IU twice daily for 6 months with this rapid-acting insulin; it does not cover other insulins, other doses or moderate to severe dementia."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "briefTitle": "Intranasal Glulisine in Amnestic Mild Cognitive Impairment and Probable Mild Alzheimer's Disease",
+      "officialTitle": "A Phase II, Single Center, Randomized, Double-Blind, Placebo-Controlled Study of the Safety and the Therapeutic Effectiveness of Intranasal Glulisine in Amnestic Mild Cognitive Impairment and Probable Mild Alzheimer's Disease",
+      "enrollmentInfo": {
+        "count": 49,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2020-04-09",
+      "phases": [
+        "PHASE2"
+      ],
+      "whyStopped": "Study will not have power to show a difference between groups."
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02503501",
+    "record_id": "NCT02503501",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 33719017",
+    "evidence_quote": "Change in Cognition as Measured by the Alzheimer's Disease Assessment Scale - Cognitive 13 (ADAS-Cog 13)"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019-02-15"
+  },
+  "tested_on": {
+    "description": "35 people were randomised, aged 50 to 90: 21 with probable mild Alzheimer's disease and 14 with amnestic mild cognitive impairment, with a Montreal Cognitive Assessment score of 18 to 27. Five had diabetes that did not need insulin."
+  },
+  "method": {
+    "description": "Phase 2, single centre, randomised, quadruple-blind, parallel groups: insulin glulisine 20 IU per dose (0.1 ml in each nostril) or the same volume of saline, twice daily for 6 months, through a nasal delivery device. A cholinesterase inhibitor or memantine was allowed if it had not been changed in the last month. The plan was 90 people.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. The entry's reason is \"Study will not have power to show a difference between groups.\" Posted primary results, mean change from baseline to 6 months, higher is worse on all three scales. ADAS-Cog13 (0 to 85): glulisine 1.56 (n=16), placebo 0.81 (n=12). Clinical Dementia Rating: glulisine 0.53, placebo -0.08 (the entry does not say whether this is the 0 to 3 rating or the 0 to 18 sum of boxes). Functional Activities Questionnaire (0 to 30): glulisine 2.5, placebo 0.92. So all three moved numerically further in the worse direction on glulisine. The entry posts no test; the published paper reports no statistically significant difference between the groups on these scales at 3 or 6 months, and the authors conclude that glulisine did not enhance cognition, function or mood. Harm in the entry, glulisine against placebo: nasal irritation in 11 of 19 and 5 of 16 people, respiratory or sinus symptoms in 6 of 19 and 3 of 16, and a serious event (a hospital stay) in 1 of 16 and 0 of 12. The paper reports no difference in blood sugar or in the rate of low blood sugar."
+  },
+  "stop_reasons": [
+    "Insufficient Enrolment",
+    "Insufficient Data"
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02503501",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33719017/"
+  },
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "url": "https://deepfind.com/r/DF000000111939",
+  "content_hash": "sha256:ee0a833ed46892d4ff6e54f3e8339abdb1467fcd158fa218b13cab242be06053"
+}

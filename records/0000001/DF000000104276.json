@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Sleep was self-reported by single questions at the start only. Sleep duration, objective sleep measures and sleep apnoea were not available. The result does not cover daytime sleepiness or sleeping pills, which were associated with dementia. People left out for missing data were older, had more illness and more sleep complaints, which the authors say may have weakened the associations. The authors also say they may have adjusted for factors on the pathway from sleep to dementia. There was no correction for multiple comparisons. This is an observational study and cannot show cause."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8780361",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8780361/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Complaints of daytime sleepiness, insomnia, hypnotic use, and risk of dementia: a prospective cohort study in the elderly.",
+      "authors": "Cavaillès C, Berr C, Helmer C, Gabelle A, Jaussent I, Dauvilliers Y",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2022",
+      "doi": "10.1186/s13195-021-00952-y",
+      "pmid": "35057850",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; hazard ratios from full text, Tables 2 and 3, model 3",
+    "evidence_quote": "No association was found for insomnia complaints and sleep quality taken as individual factors or combined with EDS on the risk of dementia."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-01"
+  },
+  "summary": "In a French cohort of older adults followed for up to 12 years, insomnia complaints and poor sleep quality were not significantly associated with a higher risk of dementia or Alzheimer's disease, unlike hypnotic use, which was (6851 people, 470 Alzheimer's cases, published paper).",
+  "claim": "Self-reported insomnia complaints or poor sleep quality in people aged 65 and over without dementia are associated with a higher risk of developing dementia, including Alzheimer's disease, over 12 years.",
+  "tested_on": {
+    "description": "6851 people aged 65 and over without dementia (60% women, mean age 73.7) from Bordeaux, Dijon and Montpellier, in the French Three-City Study. During a median follow-up of 8.9 years, 695 developed dementia: 470 Alzheimer's disease, 139 dementia with a vascular component and 86 other dementias.",
+    "sample_size": 6851,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study. At the start, people reported trouble falling asleep, waking at night, early waking, sleep quality and daytime sleepiness in a questionnaire. Sleep quality rated average or poor counted as poor. A combined severity score added all five. Dementia was diagnosed at repeated visits and validated by a panel of neurologists. Cox models compared people with and without each complaint, adjusted for study centre, age, sex, education, mobility, APOE-ε4, metabolic and cardiovascular disease, and depressive status.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association of insomnia complaints or sleep quality with dementia. Hazard ratios for Alzheimer's disease (above 1 means higher risk) in the fully adjusted model were 0.88 (95% CI 0.72 to 1.08) for trouble falling asleep and 0.84 (0.69 to 1.02) for waking at night. They were 0.94 (0.77 to 1.14) for early waking and 0.92 (0.75 to 1.12) for poor sleep quality. For all-cause dementia they were 0.92, 0.87, 0.94 and 0.85, none statistically significant. The combined score was not associated either. Results were unchanged after leaving out hypnotic users or cases in the first 2 years. Two other sleep factors did show associations. Daytime sleepiness went with all-cause dementia (1.21, 1.01 to 1.46) and dementia with a vascular component (1.58, 1.07 to 2.32) but not Alzheimer's disease (1.07, 0.85 to 1.35). Hypnotic use went with all-cause dementia (1.32, 1.11 to 1.57) and Alzheimer's disease (1.28, 1.04 to 1.58)."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "insomnia",
+    "sleep quality",
+    "risk factor"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Insomnia complaints"
+    },
+    {
+      "type": "other",
+      "name": "Sleep quality"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35057850/"
+  },
+  "id": "DF000000104276",
+  "url": "https://deepfind.com/r/DF000000104276",
+  "content_hash": "sha256:34b317673f8756324067ff67d87ac7a8af6da75617e58b3ab1c578ac2981b030",
+  "field": "Medicine"
+}

@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The intervals are wide, several patterns had 9 to 23 brains, and the authors say power was limited for specific symptoms. They add that the pathology may have been underestimated, because the olfactory bulb was not screened and only two consecutive sections per area were counted. Most donors died after 80, so the result does not cover younger people. It is not about people already diagnosed with dementia with Lewy bodies or Parkinson's disease, and it does not test newer staining methods."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4394405",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4394405/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Alpha-synucleinopathy and neuropsychological symptoms in a population-based cohort of the elderly.",
+      "authors": "Zaccai J, Brayne C, Matthews FE, Ince PG, MRC Cognitive Function and Ageing Neuropathology Study",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2015",
+      "doi": "10.1186/s13195-015-0101-x",
+      "pmid": "25870655",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions",
+    "evidence_quote": "Among the whole population of older people, AS does not increase the risks for dementia, irrespective of Braak stage of NFT pathology."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015"
+  },
+  "summary": "In donated brains from a population study of older people in England, alpha-synuclein (Lewy-type) pathology was not significantly associated with dementia in life, though the pattern typical of dementia with Lewy bodies leaned towards more dementia (176 brains, published paper).",
+  "claim": "In the general older population, alpha-synuclein pathology in the brain is associated with a higher risk of dementia, both when Alzheimer-type tangles are few and when it comes on top of many tangles.",
+  "tested_on": {
+    "description": "Post-mortem brains donated in the Cambridgeshire and Nottingham centres of the MRC Cognitive Function and Ageing Study, a population-based cohort in the United Kingdom. Of 208 brains, 176 were in the final analysis. Over 80% of donors were older than 80 at death.",
+    "sample_size": 176,
+    "sample_unit": "donated brains"
+  },
+  "method": {
+    "description": "Donors had been interviewed and tested in life. Dementia status came from interviews, death certificates and informants. Brain sections were stained for alpha-synuclein (antibody LB509) and graded for tangles by Braak stage, low (I to III) or high (IV to VI). Odds ratios compared each pathology group with the 49 brains that had low tangle stage and no alpha-synuclein pathology.",
+    "design": "population-based cohort study with post-mortem examination"
+  },
+  "outcome": {
+    "description": "The published paper reports alpha-synuclein pathology in 34% of people without dementia and 45% of those with dementia (odds ratio 1.6, 95% interval 0.8 to 3.0, P = 0.1). An odds ratio above 1 means more dementia. With few tangles, 17 of 52 people with alpha-synuclein pathology had dementia (odds ratio 0.88, 95% interval 0.35 to 2.22). With many tangles, the odds ratio was 4.63 (95% interval 1.52 to 15.07) with alpha-synuclein pathology and 3.68 (95% interval 1.37 to 10.08) without it. The authors read this as no additional risk. Adjusting for age, education and vascular disease did not change the results. Results differed by pattern in people with few tangles. The pattern typical of dementia with Lewy bodies had an odds ratio of 3.24 (95% interval 0.87 to 13.47, 12 of 20 people), and none of 9 people with mainly amygdala pathology had dementia. Five of six people with pathology mainly in the neocortex had dementia, whatever their tangle stage. The authors conclude that alpha-synuclein pathology does not increase the risk of dementia among the whole population of older people, irrespective of tangle stage.",
+    "effect": {
+      "measure": "odds ratio of dementia, any alpha-synuclein pathology with low tangle stage against neither pathology (above 1 means more dementia)",
+      "value": 0.88,
+      "interval_low": 0.35,
+      "interval_high": 2.22,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "alpha-synuclein",
+    "Lewy bodies",
+    "neurofibrillary tangles",
+    "post-mortem",
+    "MRC CFAS"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "alpha-synuclein"
+    },
+    {
+      "type": "dataset",
+      "name": "MRC Cognitive Function and Ageing Study"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25870655/"
+  },
+  "id": "DF000000084197",
+  "url": "https://deepfind.com/r/DF000000084197",
+  "content_hash": "sha256:ccc834c73a584f276ae6319ca87e8444423b5b5b830bad8f87321c063fc12568",
+  "field": "Medicine"
+}

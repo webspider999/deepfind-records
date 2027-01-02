@@ -1,0 +1,112 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is about inherited differences in plasma fatty acid levels in people of European ancestry. It did not test fish oil or other supplements, changes in diet, or people who already have Alzheimer's disease. The authors note that only 1 to 3 variants were used per fatty acid, so the check for pleiotropy might not be robust, and that variants were shared between fatty acids, so effects of single fatty acids are hard to separate. The interval for DHA (0.81 to 1.25) is wide and leaves room for a modest effect either way."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7230050",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7230050/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Polyunsaturated fatty acids and risk of Alzheimer's disease: a Mendelian randomization study.",
+      "authors": "Tomata Y, Larsson SC, Hägg S",
+      "journal": "European journal of nutrition",
+      "year": "2020",
+      "doi": "10.1007/s00394-019-02126-x",
+      "pmid": "31676950",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results",
+    "evidence_quote": "None of the genetically predicted PUFAs was significantly associated with AD risk"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-06"
+  },
+  "summary": "Mendelian randomisation study: genetically predicted higher plasma levels of six omega-6 and omega-3 polyunsaturated fatty acids, including DHA and EPA, were not significantly associated with late-onset Alzheimer's disease risk (21,982 patients and 41,944 controls, published paper).",
+  "claim": "Genetically predicted higher plasma levels of polyunsaturated fatty acids (linoleic, arachidonic, alpha-linolenic, eicosapentaenoic, docosapentaenoic or docosahexaenoic acid) lower the risk of late-onset Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary data on 63,926 people of European ancestry (21,982 with clinically diagnosed late-onset Alzheimer's disease and 41,944 cognitively normal controls) from four consortia. Mean age at disease onset ranged from 71.1 to 82.6 years.",
+    "sample_size": 63926,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation with published genome-wide summary data. Eight genetic variants linked to plasma fatty acid levels in the CHARGE consortium (8631 people for omega-6 and 8866 for omega-3 fatty acids) served as instruments, 1 to 3 per fatty acid. The main analysis was inverse variance weighted. Weighted median and MR-Egger analyses were sensitivity checks where at least 3 variants were available. A secondary analysis used 455,258 people (71,880 cases, 383,378 controls), with cases that included people counted through a parent's diagnosis.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the six genetically predicted fatty acid levels was significantly associated with Alzheimer's disease risk. Odds ratios per 1 standard deviation higher level (95% confidence interval; below 1 means lower risk) were 0.98 (0.93 to 1.03) for linoleic acid, 1.01 (0.98 to 1.05) for arachidonic acid, 0.96 (0.88 to 1.06) for alpha-linolenic acid, 1.03 (0.93 to 1.13) for eicosapentaenoic acid (EPA), 1.03 (0.97 to 1.09) for docosapentaenoic acid and 1.01 (0.81 to 1.25) for docosahexaenoic acid (DHA). The authors describe the sensitivity analyses and the larger secondary analysis as consistent with this. They conclude that the study did not support the hypothesis that polyunsaturated fatty acids decrease Alzheimer's disease risk."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "polyunsaturated fatty acids",
+    "omega-3",
+    "omega-6",
+    "risk factors"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Polyunsaturated fatty acids"
+    },
+    {
+      "type": "other",
+      "name": "Docosahexaenoic acid"
+    },
+    {
+      "type": "other",
+      "name": "Eicosapentaenoic acid"
+    },
+    {
+      "type": "other",
+      "name": "Docosapentaenoic acid"
+    },
+    {
+      "type": "other",
+      "name": "Alpha-linolenic acid"
+    },
+    {
+      "type": "other",
+      "name": "Linoleic acid"
+    },
+    {
+      "type": "other",
+      "name": "Arachidonic acid"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31676950/"
+  },
+  "id": "DF000000097389",
+  "url": "https://deepfind.com/r/DF000000097389",
+  "content_hash": "sha256:7e2554f91574a726b1f9e28ff99e1c06a92e4057b45e413c34ca827e9c4c6830",
+  "field": "Medicine"
+}

@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a rat study and does not show what happens in people. The acrolein model copies only part of Alzheimer's disease, mainly neuronal and synapse loss, and here it produced no maze deficit, so the test could not show recovery of one. Stimulation ran for only 4 weeks, at one amplitude of 0.8 mA and one frequency, and came after learning rather than paired with it, which the authors give as limitations. Each group held 6 rats, so a modest benefit could have been missed, and the comparison with sham stimulation was close to the usual threshold. Longer stimulation, other amplitudes, other maze measures such as path length, and other cognitive domains were not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11872113",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11872113/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Impact of Transcutaneous Auricular Vagus Nerve Stimulation on Spatial Learning and Memory in Acrolein-Induced Alzheimer's Disease-Like Hippocampal Neuronal Damage in Wistar Rats.",
+      "authors": "Kamoga R, Rukundo GZ, Kalungi S, Obungoloch J, Obua C, Ihunwo A",
+      "journal": "Cureus",
+      "year": "2025",
+      "doi": "10.7759/cureus.78285",
+      "pmid": "40026922",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, Table 2 caption, and Conclusions",
+    "evidence_quote": "There was no statistically significant difference in swimming time to find the hidden escape platform between the sham and experimental groups"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-01"
+  },
+  "summary": "In Wistar rats given acrolein, 4 weeks of ear vagus nerve stimulation did not significantly shorten the time to find a hidden platform against sham (p = 0.060, 6 rats per group); acrolein rats were faster than unexposed rats, so the model showed no deficit to reverse (published paper).",
+  "claim": "Four weeks of daily transcutaneous auricular vagus nerve stimulation at 0.8 mA shortens the time taken to find a hidden platform in the Morris water maze in Wistar rats with acrolein-induced hippocampal neuronal damage, compared with sham stimulation of the greater auricular nerve.",
+  "tested_on": {
+    "description": "Outbred Han Wistar rats aged between three and six months, randomly assigned at 12 weeks of age, with hippocampal neuronal damage induced by acrolein given by mouth. The paper does not report the sex of the rats. The work was done at Mbarara University of Science and Technology in Uganda between October 2023 and March 2024.",
+    "sample_size": 12,
+    "sample_unit": "rats"
+  },
+  "method": {
+    "description": "Controlled four-group animal experiment with 24 rats, 6 per group: no acrolein and no stimulation, acrolein with no stimulation, acrolein with sham stimulation of the greater auricular nerve, and acrolein with auricular vagus nerve stimulation. The three exposed groups received acrolein 2.5 mg/kg/day by gastric gavage for 56 days. The two stimulated groups then received 1 hour of daily transcutaneous stimulation for 4 weeks under 2% isoflurane, at 25 Hz with 50 microsecond pulses, an amplitude of 0.8 mA and a 10% duty cycle. Spatial learning and memory were then measured as the time to find a hidden platform in a Morris water maze, 12 tests per rat of up to 60 seconds each, with the assessor blinded to group. Hippocampal damage was read from haematoxylin and eosin staining. Group means were compared by one-way analysis of variance with Tukey post hoc tests.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that staining showed neuronal damage in the hippocampus of acrolein-exposed rats and none in the rats never exposed. Average swimming time differed between the four groups, F = 14.64, p < 0.001. In the post hoc tests the vagus nerve stimulation group did not differ significantly from the sham stimulation group, mean difference -5.46 seconds, standard error 2.03, p = 0.060. The direction favoured stimulation: the overall average was 9.92 seconds in the stimulated group against 15.38 seconds in the sham group, with medians of 9.00 and 15.38 seconds. Against expectation, the rats never given acrolein were the slowest, with an overall average of 18.38 seconds and a median of 18.00 seconds, while the acrolein-only group averaged 6.12 seconds, and the difference between those two groups was significant, mean difference -12.26 seconds, p < 0.001. The authors conclude that the stimulation had no statistically significant effect on spatial learning or memory in this model, and that hippocampal neuronal loss was not directly related to the maze deficits.",
+    "p_value": 0.06
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "vagus nerve stimulation",
+    "spatial memory",
+    "animal model",
+    "acrolein",
+    "Morris water maze"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "transcutaneous auricular vagus nerve stimulation"
+    },
+    {
+      "type": "model",
+      "name": "acrolein-exposed Wistar rat"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40026922/"
+  },
+  "id": "DF000000066737",
+  "url": "https://deepfind.com/r/DF000000066737",
+  "content_hash": "sha256:0d3cabdb816373fdc91339b4e092d06a3b856f06b7647fab328eae7a0d3c7b4b",
+  "field": "Medicine"
+}

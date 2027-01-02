@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call the groups small and mixed, with mostly young-onset patients, and say the findings need larger samples. Only one cue was tested, a yellow mat under a blue cup among cups of other colours. The result does not cover contrast on signs, toilets or handrails, where it is commonly recommended, or on tableware, for which an earlier study reported a benefit. Only speed in a laboratory room was measured, not independence at home. The seated experiment had only 7 and 6 patients, so small effects cannot be ruled out there."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10011642",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10011642/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Effects of the visual environment on object localization in posterior cortical atrophy and typical Alzheimer's disease.",
+      "authors": "Ocal D, McCarthy ID, Poole T, Primativo S, Suzuki T, Tyler N et al.",
+      "journal": "Frontiers in medicine",
+      "year": "2023",
+      "doi": "10.3389/fmed.2023.1102510",
+      "pmid": "36926317",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, 3.2.1 Environmental conditions; Tables 3 and 4",
+    "evidence_quote": "As in Experiment 1, there was no evidence of an effect of the color contrast cue on completion time within any of the three groups (Table 4A)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "In two small pilot experiments, a yellow mat added as a colour contrast cue did not significantly change how fast 15 people with posterior cortical atrophy (a visual form of dementia, mostly due to Alzheimer's disease) and 11 with typical Alzheimer's disease picked up a cup (published paper).",
+  "claim": "Placing a target object on a mat of contrasting colour shortens the time that people with posterior cortical atrophy or typical Alzheimer's disease need to locate it and pick it up.",
+  "tested_on": {
+    "description": "15 patients with posterior cortical atrophy (mean age 68.7) and 11 with typical Alzheimer's disease (mean age 68.9), recruited in London, UK, with 16 healthy controls. The mean score on the 30-point MMSE was about 20 to 21 in both patient groups. Amyloid or spinal fluid tests were available for 13 patients, and all fitted Alzheimer's disease. The second experiment had 7, 6 and 14 of these people.",
+    "sample_size": 26,
+    "sample_unit": "patients (15 with posterior cortical atrophy, 11 with typical Alzheimer's disease)"
+  },
+  "method": {
+    "description": "Two repeated-measures experiments in a controlled room. Participants picked up a blue cup from a table, with or without a yellow placemat (21 cm × 30 cm) as contrast cue. The number of other cups around it and its position also varied. In experiment 1 they stood or walked up to the table (32 trials each). In experiment 2 they sat within reach (36 trials each). Time from the start signal to touching the cup was recorded by a motion sensor and compared with mixed-effects models.",
+    "design": "controlled repeated-measures experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no evidence of an effect of the colour cue on completion time in any group. Results are ratios of the time with the cue to the time without it, so below 1 means faster with the cue. Standing, the ratio was 0.99 (95% interval 0.94 to 1.05) in posterior cortical atrophy, 1.00 (0.94 to 1.07) in typical Alzheimer's disease and 0.99 (0.97 to 1.02) in controls. Seated, it was 1.03 (0.95 to 1.11), 1.06 (0.97 to 1.17) and 1.01 (0.99 to 1.04). Both patient groups were slower than controls overall. Clutter did matter in the seated experiment. With five other cups instead of none, times were 29% longer in posterior cortical atrophy and 9% longer in the other two groups. The authors suggest that the mat may not have made the cup stand out more, since the cups already differed in colour, or may have added visual crowding."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "posterior cortical atrophy",
+    "colour contrast",
+    "visual cue",
+    "environmental adaptation",
+    "object localisation"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "colour contrast cue"
+    },
+    {
+      "type": "condition",
+      "name": "Posterior Cortical Atrophy"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36926317/"
+  },
+  "id": "DF000000057328",
+  "url": "https://deepfind.com/r/DF000000057328",
+  "content_hash": "sha256:812109cf35fb73e364719c77772395d025aa4f2e069ef6d2a7cc019d42742155",
+  "field": "Medicine"
+}

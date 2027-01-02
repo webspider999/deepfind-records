@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call the study exploratory and name the small sample as a limitation, so modest differences in single compounds could have been missed. The combined model was not tested in an outside group. The result covers plasma at one time point. It does not cover spinal fluid, people who already have symptoms, or change over time. People with other neurodegenerative diseases were not included."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8300760",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8300760/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Lipid Peroxidation Assessment in Preclinical Alzheimer Disease Diagnosis.",
+      "authors": "Peña-Bautista C, Álvarez-Sánchez L, Ferrer I, López-Nogueroles M, Cañada-Martínez AJ, Oger C et al.",
+      "journal": "Antioxidants (Basel, Switzerland)",
+      "year": "2021",
+      "doi": "10.3390/antiox10071043",
+      "pmid": "34209667",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.2, Plasma Levels of Lipid Peroxidation Lipid Compounds",
+    "evidence_quote": "As can be seen, these potential biomarkers did not show statistically significant differences between preclinical AD patients and healthy participants (Table 3)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-06"
+  },
+  "summary": "In 12 people with preclinical Alzheimer's disease and 31 controls, no single blood marker of lipid oxidation (isoprostanoids) differed significantly in level, although a model combining ten of them separated the groups in the same small sample (published paper).",
+  "claim": "Plasma levels of individual isoprostanoids, which are products of lipid oxidation, differ between cognitively healthy people with preclinical Alzheimer's disease and healthy older controls.",
+  "tested_on": {
+    "description": "Older people with normal results on cognitive tests. Of them, 12 had preclinical Alzheimer's disease, defined by abnormal amyloid and tau markers in spinal fluid, and 31 were controls with normal spinal fluid markers. Median age was 70 years in the preclinical group and 62 in the control group. The study was approved by an ethics committee in Valencia, Spain.",
+    "sample_size": 43,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison of one blood sample per person. A panel of isoprostanoids and related compounds was measured in plasma by liquid chromatography and mass spectrometry. Each level was compared between groups with the Mann-Whitney test. The authors also tested correlations with spinal fluid markers and test scores, and built a combined statistical model (elastic net logistic regression) that included age and sex.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the groups for any of the compounds or compound families, with p-values from 0.165 to 1.000. For example, median 15-F2t-isoprostane was 0.05 nmol/L in both groups (p = 0.430), and total isoprostanes were 1.32 in the preclinical group against 1.5 in controls (p = 0.328). The authors say that levels were in general lower, not higher, in the preclinical group. Other results went in favour of the markers. Some compounds correlated weakly to moderately with spinal fluid tau, for example 15-F2t-isoprostane with total tau (r = 0.397, p = 0.008), and some correlated with memory and dementia rating scores. A model that combined ten compounds with age and sex gave an area under the curve of 0.96 (95% CI 0.903 to 1), and 0.90 in validation, where 1 is perfect separation. The authors conclude that the compounds showed no differences individually, but that the combined model could be useful and needs validation in an external group."
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "preclinical Alzheimer's disease",
+    "blood biomarkers",
+    "lipid peroxidation",
+    "oxidative stress"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Plasma isoprostanoid measurement"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34209667/"
+  },
+  "id": "DF000000102433",
+  "url": "https://deepfind.com/r/DF000000102433",
+  "content_hash": "sha256:767b9c5472738acdb2e240913de0673090e1d7dca498612f9688124eb0216a3b",
+  "field": "Medicine"
+}

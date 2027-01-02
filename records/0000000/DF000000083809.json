@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a laboratory comparison of one lot of each product, not a test of either treatment in people or animals, so it says nothing about whether either product helps. Replicates were few (two or three) and several comparisons, the main one included, have p values above 0.05, so a real difference in anti-oligomer IgG or sialylation between the products is not ruled out. The clinical side of the comparison is taken from trials reported elsewhere, whose subgroup benefit for Gammagard the authors themselves call small and of marginal statistical significance. Absolute sialylation fractions differ about 2.7-fold between the two methods and no sialylation standard was available. Other possible differences between the products, such as other antibody specificities, dose or infusion schedule, were not examined, and Fab versus Fc glycan structures were resolved only as accessible to lectin or not."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4380445",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4380445/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Anti-aβ oligomer IgG and surface sialic acid in intravenous immunoglobulin: measurement and correlation with clinical outcomes in Alzheimer's disease treatment.",
+      "doi": "10.1371/journal.pone.0120420",
+      "pmid": "25826319"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, subsections on anti-oligomer IgG and SNA-binding IgG, and Fig 3 legend",
+    "evidence_quote": "These findings indicate that anti-oligomeric Aβ IgG and total surface sialic acid alone cannot account for reported clinical differences in the two IVIG products."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015"
+  },
+  "summary": "Laboratory comparison of one lot each of two IVIG products used in Alzheimer's trials: anti-oligomeric amyloid-beta IgG was about half as high in Gammagard as in Octagam (p = 0.10) and surface sialic acid similar, so these alone cannot explain Gammagard's small subgroup benefit (published paper).",
+  "claim": "Gammagard intravenous immunoglobulin contains a higher fraction of anti-oligomeric amyloid-beta IgG, or more surface-accessible sialic acid, than Octagam intravenous immunoglobulin, and that difference accounts for the small clinical benefits reported for Gammagard but not for Octagam in Alzheimer's disease trials.",
+  "tested_on": {
+    "description": "Two commercial intravenous immunoglobulin products that have been tested in Alzheimer's disease trials, Octagam 5% (Octapharma) and Gammagard Liquid 10% (Baxter), one lot of each, with the murine anti-amyloid-beta monoclonal antibodies 6E10 and two lots of 4G8 for comparison. No patients or animals were studied."
+  },
+  "method": {
+    "description": "Laboratory measurement study using two Biacore surface plasmon resonance methods. Calibration-free concentration analysis on sensor chips carrying immobilised amyloid-beta 1-42 oligomers, Sambucus nigra agglutinin lectin or Protein A gave the fraction of IgG binding amyloid-beta oligomers and the fraction with surface-accessible sialic acid; a two-step On-Chip method, capturing IgG and then adding excess Sambucus nigra agglutinin or Erythrina crystalgalli lectin, gave the same fractions a second way. IgG was also treated with alpha-2,6-sialyltransferase to add sialic acid, with neuraminidase to remove it, with EndoS to cut the Fc glycan, and with PNGase F, and lectin blots were run. Fractions were compared between products by their means with standard deviations from two or three replicates.",
+    "design": "in vitro comparative measurement study (surface plasmon resonance)"
+  },
+  "outcome": {
+    "description": "The published paper reports that the fraction of anti-oligomeric amyloid-beta IgG was about 0.00025 in Octagam and about 0.00012 in Gammagard, roughly twice as high in Octagam, with three replicates and p = 0.10 for the difference. Untreated surface sialylation was similar in the two products (about 0.08 to 0.10 by the On-Chip method and about 0.30 by calibration-free concentration analysis), and in both the sialic acid lay mainly outside the Fc glycan, with the EndoS-resistant fraction near 0.9, so its amount and position were alike. Alpha-2,6-sialyltransferase treatment did not raise the sialylated fraction of either product, while neuraminidase cut it to near zero in every antibody tested. The authors also report that the anti-oligomer IgG subgroup carried a high degree of surface sialic acid lacking the usual alpha-2,6 linkage. They conclude that anti-oligomeric amyloid-beta IgG and total surface sialic acid alone cannot account for the reported clinical differences between the two products, and that anti-oligomeric amyloid-beta IgG with alpha-2,6 linkages remains untested as an Alzheimer's disease treatment.",
+    "p_value": 0.1
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "intravenous immunoglobulin",
+    "amyloid-beta oligomers",
+    "sialic acid",
+    "antibody glycosylation",
+    "surface plasmon resonance"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Gammagard (intravenous immunoglobulin)"
+    },
+    {
+      "type": "drug",
+      "name": "Octagam (intravenous immunoglobulin)"
+    },
+    {
+      "type": "material",
+      "name": "sialic acid"
+    },
+    {
+      "type": "protein",
+      "name": "anti-amyloid-beta oligomer IgG"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25826319/"
+  },
+  "id": "DF000000083809",
+  "url": "https://deepfind.com/r/DF000000083809",
+  "content_hash": "sha256:26b9040b2f2c358dcaf6e0beec3dee40a27d5739c94cf99aa2ad8bc808846015",
+  "field": "Medicine"
+}

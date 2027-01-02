@@ -326,7 +326,9 @@ def main():
         # every "… listed under <class> instead" it says is true (A-92: DF000000009507 was said to be relisted and was not)
         for ids, other in re.findall(r"((?:DF\d{12}(?:, | and )?)+) (?:is|are) listed under `?(\w+)`? instead", w.get("reason", "")):
             for i in re.findall(r"DF\d{12}", ids):
-                if i not in kp["classes"].get(other, {}).get("ids", []):
+                # 1 Jan 2027: or it left that class since with a new version, which the file keeps
+                if i not in kp["classes"].get(other, {}).get("ids", []) and not any(
+                        x["class"] == other and x["id"] == i for x in kp.get("left_with_a_new_version", [])):
                     errors.append(f"known-problems.json: a withdrawal says {i} is listed under {other} instead; it is not")
     # the README says how many, and how many may have the wrong answer and in which class: each must be the file's own
     # (fix round, 5 Dec 2026: 142 to 145 went stale; A-91: "For 38" changed to "For 15" passed)

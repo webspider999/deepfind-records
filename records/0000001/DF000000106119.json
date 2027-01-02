@@ -1,0 +1,86 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call the study exploratory and name the small sample as a major limitation: genetic effects are usually small, so the negative result could come from low statistical power. It covers one starting region, one way of building the score and one time point, in healthy adults only. People with mild cognitive impairment or Alzheimer's disease were not compared, and brain amyloid was not measured. It does not cover the effect of APOE itself. The paper mentions no correction for multiple testing for the cognitive results."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9131016",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9131016/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Investigating the Association Between Polygenic Risk Scores for Alzheimer's Disease With Cognitive Performance and Intrinsic Functional Connectivity in Healthy Adults.",
+      "doi": "10.3389/fnagi.2022.837284",
+      "pmid": "35645768"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Relationship Between Polygenic Risk Scores and Intrinsic Connectivity",
+    "evidence_quote": "PRS did not show significant modulations of the intrinsic functional connectivity of the posterior cingulate cortex (PCC) with other regions of interest in the brain that are affected in AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In an exploratory brain scan study of healthy adults, a higher polygenic risk score for Alzheimer's disease showed no significant association with resting connectivity of the posterior cingulate cortex, though it went with lower working memory scores in those over 60 (136 people, published paper).",
+  "claim": "In cognitively healthy adults, a higher polygenic risk score for Alzheimer's disease (without the APOE region) is associated with altered resting functional connectivity between the posterior cingulate cortex and medial temporal regions.",
+  "tested_on": {
+    "description": "136 cognitively healthy adults from a research cohort in Frankfurt, Germany, of predominantly European ancestry: 80 aged 60 or younger (mean 31.34) and 56 older than 60 (mean 69.32).",
+    "sample_size": 136,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study. A polygenic risk score, which adds up many small genetic risks, was calculated from the summary statistics of a large Alzheimer's genetics project (IGAP), leaving out the APOE region. Resting-state functional MRI measured how strongly activity in the posterior cingulate cortex moved together with activity in the hippocampus, parahippocampus and amygdala on both sides. Regression related the score to connectivity and to cognitive tests, adjusted for APOE status, age, gender and education, with false discovery rate correction for the connectivity results.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between the risk score and connectivity of the posterior cingulate cortex with any region examined in the 136 adults. For the hippocampus the corrected values were 0.930829 (right) and 0.927068 (left), for the posterior parahippocampus 0.920784 on both sides, and for the amygdala 0.985057 on both sides. A repeat analysis in the young and old groups separately was also not significant (p > 0.05). On cognition, a higher score was significantly associated with lower working memory scores in the 56 adults over 60: Letter Number Span (p = 0.03, an extra 7.7% of variation explained) and Spatial Span (p = 0.04, an extra 7.2%). No significant association with cognition was found in the whole group or in the younger group. The authors conclude that the score did not significantly predict this connectivity. They add that a larger sample might have detected an effect."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "polygenic risk score",
+    "functional connectivity",
+    "posterior cingulate cortex",
+    "resting-state fMRI",
+    "healthy adults",
+    "genetics"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "polygenic risk score for Alzheimer's disease"
+    },
+    {
+      "type": "method",
+      "name": "resting-state functional MRI"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35645768/"
+  },
+  "id": "DF000000106119",
+  "url": "https://deepfind.com/r/DF000000106119",
+  "content_hash": "sha256:42747d1d4166d7ce4475b23a2c39b1fb7ce1b57c4cd77319e711bfd40d74a172",
+  "field": "Medicine"
+}

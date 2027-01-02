@@ -1,0 +1,103 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers graph measures built from regional volumes, simple linear and tree-based models, and samples of this size. Graph measures from other scans, such as functional MRI, were not tested. The authors note that each model was trained on one kind of feature only, so a benefit of combining both kinds inside one model may have been missed. They say larger samples and more complex models might show a benefit. Only ADNI had people with mild cognitive impairment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9347083",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9347083/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Early diagnosis of Alzheimer's disease using machine learning: a multi-diagnostic, generalizable approach.",
+      "authors": "Diogo VS, Ferreira HA, Prata D, Alzheimer’s Disease Neuroimaging Initiative",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2022",
+      "doi": "10.1186/s13195-022-01047-y",
+      "pmid": "35922851",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, MRI morphometric-based graph theory complexity may be unnecessary; also section Results",
+    "evidence_quote": "In fact, we did not observe a statistically significant improvement when GT features were used as input along with morphometric features (p = 0.060–0.998)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-08"
+  },
+  "summary": "Diagnostic machine learning study on MRI scans from two databases: adding graph theory measures to ordinary brain volume, thickness and shape measures did not significantly improve classification of mild cognitive impairment or Alzheimer's disease (published paper).",
+  "claim": "Adding graph theory measures derived from structural MRI to ordinary morphometric measures improves machine learning classification of healthy controls, mild cognitive impairment and Alzheimer's disease.",
+  "tested_on": {
+    "description": "Structural 3.0 T MRI scans from two public databases. ADNI: 570 people (211 healthy controls, 188 with mild cognitive impairment, 171 with Alzheimer's disease). OASIS: 531 people, healthy controls or Alzheimer's disease only. The label was the latest clinical diagnosis, 1 to 3 years after the scan."
+  },
+  "method": {
+    "description": "694 structural features were taken from each scan. Graph theory features (degree, clustering coefficient, betweenness and eigenvector centrality) were computed from the regional volumes at four thresholds. Seven simple linear and tree-based classifiers were trained and combined by voting. Each experiment was run with and without graph theory features, on held-out test sets. Performance was compared with the Matthews correlation coefficient (MCC), where higher is better, by bootstrap.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports that graph theory features had no statistically significant impact on performance in any experiment, neither within ADNI (p = 0.060 to 0.974) nor across ADNI and OASIS (p = 0.265 to 0.998). The classifiers did select graph theory features when offered them. In two cross-database tests with these features the MCC was 0.739 and 0.674, against 0.722 and 0.641 without them. Without graph theory features the tool reached a balanced accuracy of 90.6% for healthy controls against Alzheimer's disease, and 62.1% for the three-way diagnosis. The authors conclude that graph theory measures may be unnecessary when samples are small and models are simple."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "machine learning",
+    "graph theory",
+    "MRI",
+    "diagnosis",
+    "ADNI",
+    "OASIS"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Graph theory features from structural MRI"
+    },
+    {
+      "type": "dataset",
+      "name": "ADNI"
+    },
+    {
+      "type": "dataset",
+      "name": "OASIS"
+    },
+    {
+      "type": "condition",
+      "name": "Mild cognitive impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35922851/"
+  },
+  "id": "DF000000107380",
+  "url": "https://deepfind.com/r/DF000000107380",
+  "content_hash": "sha256:b9a6d5c71331aab1ac2f98c01eca0cb854ce0102265c83d1998b5ed5d667cacf",
+  "field": "Medicine"
+}

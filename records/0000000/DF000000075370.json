@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is an observational study, so it shows association and not cause, and it cannot say that changing daily rhythms would change these markers. It covers people already free of mild cognitive impairment and dementia, who in BIOCARD are mostly well educated volunteers, so it does not cover people with established impairment or more varied populations. Seven days of actigraphy and a blood sample taken at the same visit describe different time windows, which the authors say may weaken any concurrent link. The authors call the sample relatively small and name the modest biomarker sample as a possible reason for the null results. The confidence intervals are not given for the main models, so a weak association remains possible, and only three plasma markers were examined, with no measure of amyloid or tau in spinal fluid and no imaging outcome in these models. The amyloid PET interactions are exploratory, with 54 positive participants."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13617029",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13617029/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Longitudinal associations of rest-activity rhythms with executive function, plasma biomarkers, and clinical outcomes in older adults.",
+      "authors": "Callow DD, Rani N, Spira AP, Moghekar A, Wanigatunga S, Pettigrew C et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2026",
+      "doi": "10.3389/fnagi.2026.1939060",
+      "pmid": "42807379",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, first paragraph on plasma biomarkers; also Abstract, results, and Table 4",
+    "evidence_quote": "In contrast to the executive function findings, the plasma biomarker models did not show significant associations between RAR components and GFAP, NfL, or pTau181/(Aβ42/Aβ40)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "Longitudinal cohort study of 169 older adults without mild cognitive impairment or dementia: rest-activity rhythm measures from repeated 7-day wrist actigraphy showed no statistically significant association with plasma GFAP, neurofilament light or the pTau181 to amyloid ratio (published paper).",
+  "claim": "Rest-activity rhythm organisation measured by repeated 7-day wrist actigraphy, as day-night contrast (relative amplitude), day-to-day regularity (interdaily stability) and within-day fragmentation (intradaily variability), is associated with plasma markers of Alzheimer's disease-related pathophysiology (pTau181 divided by the amyloid-beta 42 to 40 ratio), neuroaxonal injury (neurofilament light chain) and astroglial activation (GFAP) in older adults without mild cognitive impairment or dementia.",
+  "tested_on": {
+    "description": "169 older adults in the BIOCARD study in the United States, all without mild cognitive impairment or dementia at their first valid actigraphy visit by consensus clinical and neuropsychological review. 37 of them were classed as \"impaired not MCI\". 122 had repeated actigraphy, giving 362 observations in all, and 141 had amyloid PET, of whom 54 were classified positive.",
+    "sample_size": 169,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Observational cohort study with repeated measures. Seven-day wrist actigraphy had to yield at least three 24-hour intervals with under 5 per cent missing data each. Each of the three rhythm measures was split into a person-level average across visits and a visit-specific deviation from that person's own average. Linear mixed-effects models related both components to plasma GFAP, neurofilament light chain and the pTau181 to amyloid-beta 42 over 40 ratio measured at the same visits, adjusted for education, APOE epsilon 4 status, sex, vascular risk score, baseline age, time since baseline, number of valid actigraphy days and body mass index. Executive function was modelled the same way, incident mild cognitive impairment by exploratory Cox models, and amyloid PET status was tested as a modifier.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the nine plasma biomarker models reached statistical significance, with standardised coefficients between -0.074 and 0.079 for the person-level averages and between -0.016 and 0.026 for the visit-specific deviations, and p-values from 0.194 to 0.941. The analyses rested on 334 observations for the pTau181 ratio, 343 for neurofilament light and 341 for GFAP. By contrast, higher average relative amplitude and interdaily stability and lower average intradaily variability were associated with better executive function, and higher average relative amplitude with lower risk of incident mild cognitive impairment. Among the 18 exploratory amyloid PET interaction tests on biomarkers, only the person-level interdaily stability interaction for the pTau181 ratio held up after correction. In amyloid PET-positive people, more regular rhythms went with a higher, that is worse, ratio (0.423, 95% CI 0.179 to 0.667), with no significant association in amyloid-negative people. The matching GFAP interaction was nominally significant at p = 0.008 but not after correction (Bonferroni-adjusted p = 0.149). The authors conclude that the results do not support broad associations between rhythm organisation and these circulating markers in the full sample once body mass index is taken into account."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "rest-activity rhythms",
+    "actigraphy",
+    "plasma biomarkers",
+    "neurofilament light chain",
+    "GFAP",
+    "BIOCARD"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "non-parametric rest-activity rhythm measures from wrist actigraphy"
+    },
+    {
+      "type": "protein",
+      "name": "glial fibrillary acidic protein (GFAP)"
+    },
+    {
+      "type": "protein",
+      "name": "neurofilament light chain (NfL)"
+    },
+    {
+      "type": "dataset",
+      "name": "BIOCARD study"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42807379/"
+  },
+  "id": "DF000000075370",
+  "url": "https://deepfind.com/r/DF000000075370",
+  "content_hash": "sha256:c6ded8bd8e78484842c01c640581198b11fcd3bc266e29bdd81f1aa16b5c8c06",
+  "field": "Medicine"
+}

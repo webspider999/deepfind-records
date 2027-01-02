@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In a randomised phase 2 trial, six weekly sessions of laser light to the forehead gave no statistically significant gain in reaction time over a very low-dose control in people aged 45 or older, some with mild cognitive impairment; groups were too small to settle it (91 enrolled, registry entry).",
+  "claim": "Six weekly sessions of transcranial laser stimulation (1064 nm, 8 minutes each) to the right forehead shorten reaction time on the Psychomotor Vigilance Task more than a control with about one twelfth of the energy, in people aged 45 or older without cognitive impairment or with mild cognitive impairment.",
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "registry",
+  "tags": [
+    "mild cognitive impairment",
+    "older adults",
+    "transcranial laser stimulation",
+    "low-level light therapy",
+    "photobiomodulation",
+    "attention"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "transcranial laser stimulation"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment",
+      "id": "MeSH:D060825"
+    }
+  ],
+  "id": "DF000000112230",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The part with mild cognitive impairment was very small, 11 to 13 people a group, so it cannot rule out an effect there, and the entry gives no conclusion by the investigators. The control also received some laser light. The primary outcome measures sustained attention, not memory or daily function. It covers one wavelength and schedule, once a week for six weeks, and says nothing about people with dementia."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Cognitive Enhancement Through Transcranial Laser Therapy",
+      "officialTitle": "Cognitive Enhancement Through Transcranial Laser Therapy",
+      "enrollmentInfo": {
+        "count": 91,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-10-04",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02851173",
+    "record_id": "NCT02851173",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Psychomotor Vigilance Task (PVT)"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-04-30"
+  },
+  "tested_on": {
+    "description": "People aged 45 or older (women after menopause): 91 randomised. At the start the primary analysis covers 28 and 30 without cognitive impairment (laser and control) and 12 and 13 with mild cognitive impairment. People with Alzheimer's disease were excluded, and the entry names no test for its early signs.",
+    "sample_size": 91,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, single-blind (participants), parallel groups: laser light of 1064 nm to two places on the right forehead, eight cycles of one minute per session, once a week for six weeks; or the same procedure with the laser on for only 5 seconds of each minute, about one twelfth of the energy, which the entry calls an active placebo.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean reaction time in milliseconds on the Psychomotor Vigilance Task at the start and six weeks later (lower is faster). People without impairment: laser 341.89, then 331.11 (n=28); control 344.09, then 330.75 (n=30); p=0.79 for the difference in change between the groups, and p=0.16 after three outliers were removed. People with mild cognitive impairment: laser 329.76 (n=12), then 333.94 (n=11); control 339.81, then 321.19 (n=13); p=0.87. The secondary outcomes were measured only in people without impairment, and none differed significantly: correct answers in a working memory task (p=0.53), reaction time in that task (p=0.72) and brain activity during it in eight regions on MRI. No deaths or serious adverse events were recorded in either group."
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02851173"
+  },
+  "url": "https://deepfind.com/r/DF000000112230",
+  "content_hash": "sha256:1d5ea4dfb743c78a11ed81619ca6c7789cb8820b4fdd4b1393db2e65f9725723"
+}

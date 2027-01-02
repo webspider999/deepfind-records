@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study covers common variants only (minor allele frequency 5% or more) in one Spanish population. The variants captured 75% of the variation in PPP2R2A and PPME1 and 80% in PIN1. The authors state 94% power to detect an odds ratio of 1.5 at an allele frequency of 0.10, so smaller effects could have been missed. Rare variants, early-onset or familial disease and other populations are not covered. The result is about inherited variation and does not show whether PP2A activity itself matters in the disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3224542",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3224542/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Genetic variation in the tau protein phosphatase-2A pathway is not associated with Alzheimer's disease risk.",
+      "authors": "Vázquez-Higuera JL, Mateo I, Sánchez-Juan P, Rodríguez-Rodríguez E, Pozueta A, Calero M et al.",
+      "journal": "BMC research notes",
+      "year": "2011",
+      "doi": "10.1186/1756-0500-4-327",
+      "pmid": "21899770",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results",
+    "evidence_quote": "There were no differences in the genotypic, allelic or haplotypic distributions between cases and controls in the overall analysis or after stratification by age, gender or APOE ε4 allele."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2011-09"
+  },
+  "summary": "Case-control study in Spain: common variants in six genes of the tau phosphatase PP2A pathway (PPP2CA, PPP2R2A, ANP32A, LCMT1, PPME1 and PIN1) were not significantly associated with late-onset Alzheimer's disease (729 patients and 670 controls, published paper).",
+  "claim": "Common variants in the tau protein phosphatase-2A pathway genes PPP2CA, PPP2R2A, ANP32A, LCMT1, PPME1 and PIN1 are associated with the risk of late-onset sporadic Alzheimer's disease in Spanish people.",
+  "tested_on": {
+    "description": "729 people with probable late-onset Alzheimer's disease by NINCDS/ADRDA criteria (67% women, mean age 77.2 years) and 670 unrelated controls without cognitive impairment from nursing homes (64% women, mean age 78.3 years), all Caucasians from Santander and Madrid, Spain.",
+    "sample_size": 1399,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control genetic association study. Tagging variants chosen from HapMap to capture 75% to 100% of the common variation in each of the six genes were genotyped with a MassArray assay. Three variants were removed for quality reasons. Allele, genotype and haplotype frequencies were compared between patients and controls, overall and by age, gender and APOE ε4 status, and interactions between the genes were tested.",
+    "design": "case-control genetic association study"
+  },
+  "outcome": {
+    "description": "The published paper reports that no variant differed significantly in frequency between patients and controls. The uncorrected p-values in its table run from 0.07 (ANP32A rs2958405, minor allele frequency 0.31 in patients and 0.34 in controls) to 0.99 (PPP2CA rs7705319, 0.20 in both). For PIN1 rs2233678, which an earlier Italian study had linked to higher risk and later studies had not confirmed, the frequencies were 0.11 and 0.12 (p = 0.47). Haplotypes, subgroups by age, gender or APOE ε4, and interactions between the genes gave no significant result either. The authors conclude that their findings argue against the hypothesis that genetic variation in this pathway is causally related to Alzheimer's disease risk."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "genetic association",
+    "tau",
+    "protein phosphatase 2A",
+    "PIN1"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "PPP2CA"
+    },
+    {
+      "type": "gene",
+      "name": "PPP2R2A"
+    },
+    {
+      "type": "gene",
+      "name": "ANP32A"
+    },
+    {
+      "type": "gene",
+      "name": "LCMT1"
+    },
+    {
+      "type": "gene",
+      "name": "PPME1"
+    },
+    {
+      "type": "gene",
+      "name": "PIN1"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/21899770/"
+  },
+  "id": "DF000000078765",
+  "url": "https://deepfind.com/r/DF000000078765",
+  "content_hash": "sha256:6794665d22e4e1e0b2cfc13f33befa834563afcf198fc1fb6c2e3f19ad4abee9",
+  "field": "Medicine"
+}

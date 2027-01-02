@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This does not show what happens in people, and genetic deletion is not the same as a drug given to block C1q. Only one aggressive amyloid model was used, with one age of deletion counted as late, one age at testing and one memory test, so other stages, outcomes and models are not covered. Amyloid groups held 5 to 8 mice and the synapse and engulfment measures only 3 to 4 mice, so small effects could be missed, and the memory test group sizes are not given in the main text. Deletion was throughout the body, so brain and peripheral C1q cannot be told apart. Tau pathology and neuron counts were not measured, and the late deletion still changed several disease measures, so the result speaks for memory and plaque load rather than for every effect of C1q."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13777673",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13777673/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Timing of global C1q deletion differentially regulates cognition and pathology in a mouse model of Alzheimer's disease.",
+      "authors": "Petrisko TJ, Chu SH, Gomez-Arboledas A, Tenner AJ",
+      "journal": "Frontiers in immunology",
+      "year": "2026",
+      "doi": "10.3389/fimmu.2026.1993961",
+      "pmid": "43053935",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, subsections 3.1 on spatial memory and 3.2 on amyloid pathology, and section Discussion; Abstract",
+    "evidence_quote": "Interestingly, when C1q was deleted later in disease progression (20 wk of age), no such rescue of spatial memory was detected (Figure 1G)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "In Arctic amyloid mice, deleting the C1q gene throughout the body at 20 weeks of age, after substantial plaque build-up, left object location memory and hippocampal amyloid load no different from C1q-sufficient Arctic mice at 10 months, though astrocyte C3 fell (published paper).",
+  "claim": "Deleting the C1qa gene throughout the body at 20 weeks of age, after substantial fibrillar amyloid plaque accumulation, prevents the loss of spatial memory and lowers hippocampal amyloid load at 10 months of age in Arctic amyloidosis mice, compared with C1q-sufficient Arctic mice.",
+  "tested_on": {
+    "description": "Male and female Arctic48 amyloidosis mice on a C57BL6/J background, which build fibrillar plaques quickly and lose spatial memory by 10 months, carrying a floxed C1qa gene with or without a ubiquitous tamoxifen-activated Cre transgene, plus wild-type littermates of the same genotypes."
+  },
+  "method": {
+    "description": "Controlled animal experiment. All mice, whether or not they carried the Cre transgene, received tamoxifen at 0.2 mg per gram of body weight by mouth once a day for 5 consecutive days. Dosing was at 20 weeks of age for the late deletion cohort and at 11 weeks for the early cohort, so that only Cre-carrying mice lost C1q. Loss of C1q in brain and plasma was confirmed by staining and western blot. At 10 months of age mice were tested for locomotion and anxiety in an open field and for long-term spatial memory with the object location memory test, scored blind as a discrimination index. Hippocampal fibrillar plaques were measured by Thioflavin S staining and soluble and insoluble amyloid beta 40 and 42 by a multiplex immunoassay, in 5 to 8 mice per genotype per time point. Excitatory synapse density in CA3 and CA1 was measured by super-resolution microscopy and glial engulfment of synapses and amyloid by confocal microscopy, in 3 to 4 mice per genotype. Groups were compared by one-way analysis of variance with Holm-Sidak correction, or by Welch's t-test for the amyloid measures. The paper's main text does not state the group sizes for the memory test.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that Arctic mice in the 20 week cohort were impaired on object location memory compared with wild-type mice, and that deleting C1q at 20 weeks did not rescue this memory deficit, with no exact p-value given for that comparison. Fibrillar plaque load and total amyloid peptide levels in these mice were similar to C1q-sufficient Arctic mice, and plasma neurofilament light was unchanged. CA3 synapse density showed only a trend towards preservation (p = 0.08), and CA1 synapses were not preserved. Measures that did change with late deletion were a 33 per cent fall in hippocampal C3 immunoreactivity (p = 0.08, which the authors read as about as large as the 48 per cent, p less than 0.05, with early deletion) and a 30 per cent fall in hippocampal Iba1 (p less than 0.001), a return of synaptic material inside microglial lysosomes in CA3 to wild-type levels, and less amyloid inside astrocyte lysosomes. By contrast, deleting C1q at 11 weeks in the same study prevented the memory deficit, cut Thioflavin S plaque area by 33 per cent, lowered insoluble amyloid beta by more than 50 per cent and restored CA3 synapse density to 88 per cent of wild-type. The authors conclude that treatment timing is critical for anti-C1q therapy and that at the later stage, acting on C1q alone is not enough to prevent the processes driving cognitive impairment."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "complement system",
+    "C1q",
+    "amyloid beta",
+    "synapse loss",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "C1qa"
+    },
+    {
+      "type": "protein",
+      "name": "complement C1q"
+    },
+    {
+      "type": "model",
+      "name": "Arctic48 amyloidosis mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/43053935/"
+  },
+  "id": "DF000000076340",
+  "url": "https://deepfind.com/r/DF000000076340",
+  "content_hash": "sha256:17d4d9bae5d688c73e549b614a5b5ef44e7780ea21113419c57644664154cd03",
+  "field": "Medicine"
+}

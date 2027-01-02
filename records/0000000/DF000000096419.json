@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One scan per person, so the study does not show how the macula changes over time. The authors say that eye factors such as axial length and optic disc area were not accounted for. Diagnosis was clinical, and the authors suggest brain amyloid scans and spinal fluid markers to make it more certain. The result does not cover people with glaucoma or macular degeneration, who were excluded, or retinal blood vessel measures. It does not cover markers that combine several retinal measures."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6994670",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6994670/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Evaluation of macular thickness and volume tested by optical coherence tomography as biomarkers for Alzheimer's disease in a memory clinic.",
+      "authors": "Sánchez D, Castilla-Marti M, Marquié M, Valero S, Moreno-Grau S, Rodríguez-Gómez O et al.",
+      "journal": "Scientific reports",
+      "year": "2020",
+      "doi": "10.1038/s41598-020-58399-4",
+      "pmid": "32005868",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results and Tables 1 to 5",
+    "evidence_quote": "These results are not supporting existing claims for the usefulness of macular thickness as a biomarker of cognitive impairment in a memory unit."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-01"
+  },
+  "summary": "Cross-sectional memory clinic study: macular thickness and volume on an eye scan (optical coherence tomography) did not differ significantly between Alzheimer's disease, mild cognitive impairment and healthy controls, after adjustment for age and other factors (930 people, published paper).",
+  "claim": "Macular thickness or volume, measured by optical coherence tomography in a memory clinic, differs between people with probable Alzheimer's disease, people with amnestic mild cognitive impairment and cognitively healthy people, so that it can serve as a biomarker.",
+  "tested_on": {
+    "description": "930 people aged 50 to 95 seen consecutively at one memory clinic in Barcelona, Spain (NORFACE cohort): 414 cognitively healthy controls, 192 with amnestic mild cognitive impairment (MCI) and 324 with probable Alzheimer's disease (AD). Diagnosis was clinical. The groups differed in mean age: 65.93 years in controls, 76.46 in MCI and 78.99 in AD.",
+    "sample_size": 930,
+    "sample_unit": "people (414 controls, 192 with mild cognitive impairment, 324 with Alzheimer's disease)"
+  },
+  "method": {
+    "description": "Cross-sectional comparison. The right eye was scanned with a Topcon Maestro device, which measured total macular thickness and volume, two retinal layers and nine sectors automatically. The optometrist and the neurologist did not know each other's findings. People with eye diseases that affect the retina were excluded (955 people). Groups were compared by analysis of covariance, adjusted for age, sex, education and image quality.",
+    "design": "cross-sectional diagnostic study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant adjusted differences among the three groups in total macular thickness (p = 0.564 in the text, 0.482 in a table) or macular volume (p = 0.380). Adjusted mean thickness was 271.52 μm in controls, 272.51 in MCI and 270.83 in AD. The ganglion cell layer (p = 0.267) and the retinal nerve fibre layer (p = 0.574) also did not differ significantly. Two of nine sectors, the superior and nasal parts of the inner ring, differed before correction (both p = 0.040), with controls only about 4 μm thicker than AD. This did not hold after correction for multiple comparisons. Before adjustment, mean thickness was lower in AD (267.09 μm) than in controls (275.28 μm), and age explained more of the variation than diagnosis. The authors conclude that the results do not support claims that macular thickness is a useful biomarker of cognitive impairment in a memory unit.",
+    "p_value": 0.564
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "optical coherence tomography",
+    "retina",
+    "macula",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Optical coherence tomography of the macula"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32005868/"
+  },
+  "id": "DF000000096419",
+  "url": "https://deepfind.com/r/DF000000096419",
+  "content_hash": "sha256:7b0e2d27ad1c3b494a7c72512c400ee929c1848b0aa3a5ae4da575ed2c926884",
+  "field": "Medicine"
+}

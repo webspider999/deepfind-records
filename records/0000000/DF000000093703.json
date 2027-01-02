@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study had no comparison group of brains without prion disease. The authors' statement that Alzheimer's pathology is as common as in normal ageing rests on published figures. It shows associations in brains after death at one time point and is not a direct test of whether one misfolded protein seeds the other. Only 30 people had the V210I and 22 the E200K mutation, and the authors leave open a genetic effect on tau. All cases were Italian, and forms acquired through infection were not studied."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6454607",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6454607/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "The characterization of AD/PART co-pathology in CJD suggests independent pathogenic mechanisms and no cross-seeding between misfolded Aβ and prion proteins.",
+      "authors": "Rossi M, Kai H, Baiardi S, Bartoletti-Stella A, Carlà B, Zenesini C et al.",
+      "journal": "Acta neuropathologica communications",
+      "year": "2019",
+      "doi": "10.1186/s40478-019-0706-6",
+      "pmid": "30961668",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Analysis of the effect of CJD type, prion strain, PrPSc type and codon 129 genotype on AD/PART co-pathology; Tables 2 and 3",
+    "evidence_quote": "The level of AD neuropathological changes, the Aβ phase and the presence of CAA did not show any statistically significant difference between CJD subtypes or strains (Table 2 and Additional file 3: Table S3)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019-04"
+  },
+  "summary": "In post-mortem brains of people with Creutzfeldt-Jakob disease, a prion disease, the level of Alzheimer's pathology and amyloid did not differ significantly by prion disease subtype, prion strain or presence of a prion gene mutation (450 people, published paper).",
+  "claim": "In people with Creutzfeldt-Jakob disease, the level of Alzheimer's disease pathology and amyloid-beta deposits in the brain depends on features of the prion disease: its subtype, the prion strain, the prion protein gene (PRNP) codon 129 genotype, or having a PRNP mutation.",
+  "tested_on": {
+    "description": "Post-mortem brains of 450 Italian people with definite Creutzfeldt-Jakob disease: 386 with the sporadic form and 64 with a genetic form caused by PRNP mutations. Mean age at death was 68.1 years and 234 were female.",
+    "sample_size": 450,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Neuropathological study of consecutive cases sent to one laboratory in Bologna between January 2000 and December 2017. Two evaluators rated amyloid-beta spread (Thal phase), vessel amyloid, tau tangles (Braak stage) and neuritic plaques. These gave an overall level of Alzheimer's change (ABC score: not, low, intermediate to high). Ratings were compared between prion subtypes, strains, codon 129 genotypes, and genetic against sporadic cases, by chi-square tests and by multinomial logistic regression adjusted for age at death.",
+    "design": "post-mortem neuropathological study"
+  },
+  "outcome": {
+    "description": "The published paper reports Alzheimer's or age-related tau pathology in 74.0% of the brains, rising with age. The overall Alzheimer's level did not differ significantly between subtypes (p = 0.326) or strains (p = 0.178), and neither did amyloid phase (p = 0.251 and 0.087) or vessel amyloid (p = 0.519 and 0.330). Codon 129 genotype was not associated with Alzheimer's pathology. Genetic and sporadic cases did not differ significantly in Alzheimer's level (p = 0.481), amyloid phase (p = 0.577) or tangle stage (p = 0.562). Two signals pointed to a possible link. Early tau tangles were less frequent with the V2 than the M1 prion strain (relative risk ratio 0.56, 95% CI 0.33 to 0.96, p = 0.036). Carriers of the V210I mutation showed a trend towards more tau or amyloid pathology than sporadic cases of the MM(V)1 subtype. APOE e4 was associated with amyloid pathology, as expected (p < 0.0005). The authors conclude that the two diseases are independent processes even in the same brain."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Creutzfeldt-Jakob disease",
+    "prion protein",
+    "amyloid beta",
+    "cross-seeding",
+    "neuropathology",
+    "PRNP"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "prion protein"
+    },
+    {
+      "type": "gene",
+      "name": "PRNP"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "condition",
+      "name": "Creutzfeldt-Jakob Syndrome"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30961668/"
+  },
+  "id": "DF000000093703",
+  "url": "https://deepfind.com/r/DF000000093703",
+  "content_hash": "sha256:d3cdeebf9426f2273103e0368f4b8b64f9e87f0f99cb96be80ca6194fd04631c",
+  "field": "Medicine"
+}

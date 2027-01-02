@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The interval for elevated C-reactive protein is wide and does not rule out a sizeable association. The authors calculated that the sample could detect a medium-sized difference (d = 0.50) with 90% power, so smaller ones could be missed. All patients were White and came from one clinic. There was no healthy comparison group, so the study does not test whether the variant affects the risk of Alzheimer's disease. Results are for the two diagnoses combined and for one blood measurement."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3884607",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3884607/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "KIF6 719Arg Carrier Status Association with Homocysteine and C-Reactive Protein in Amnestic Mild Cognitive Impairment and Alzheimer's Disease Patients.",
+      "authors": "Malek-Ahmadi M, Patel A, Sabbagh MN",
+      "journal": "International journal of Alzheimer's disease",
+      "year": "2013",
+      "doi": "10.1155/2013/242303",
+      "pmid": "24455405",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 3 and Tables 1 and 3",
+    "evidence_quote": "No significant difference in CRP levels between 719Arg carriers and noncarriers was present (P = 0.37)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "In 175 people with mild cognitive impairment or Alzheimer's disease, carriers of the KIF6 719Arg gene variant did not differ significantly from noncarriers in blood C-reactive protein, a sign of inflammation, though they had lower homocysteine, the other marker tested (published paper).",
+  "claim": "Among people with amnestic mild cognitive impairment or Alzheimer's disease, carrying the KIF6 719Arg gene variant is associated with a different blood level of C-reactive protein than not carrying it.",
+  "tested_on": {
+    "description": "175 White patients (93 men and 82 women, aged 53 to 97, mean 77.92) of a neurology clinic in Sun City, Arizona, USA: 74 with amnestic mild cognitive impairment and 101 with probable or possible Alzheimer's disease. 106 carried 719Arg and 69 did not.",
+    "sample_size": 175,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional genetic association study with existing clinic data. KIF6 719Arg has been linked in some studies to heart disease risk. C-reactive protein and homocysteine, two blood markers linked to heart disease, were compared between carriers and noncarriers with t tests on log values. Logistic regression then tested the odds of an elevated level (C-reactive protein above 3.0 mg/L, homocysteine 14 μmol/L or more), adjusted for age, sex, ApoE ε4 and statin use.",
+    "design": "cross-sectional genetic association study"
+  },
+  "outcome": {
+    "description": "The published paper reports a geometric mean C-reactive protein of 1.47 mg/L (95% interval 1.11 to 1.96) in carriers and 1.21 mg/L (0.90 to 1.63) in noncarriers, not a statistically significant difference (p = 0.37). The adjusted odds ratio for an elevated level was 1.79 (0.85 to 3.83, p = 0.13), where above 1 means more often elevated in carriers. The other marker did show an association. Homocysteine was lower in carriers (12.94 against 14.49 μmol/L, p = 0.02), and carriers less often had an elevated level (adjusted odds ratio 0.44, 0.23 to 0.83, p = 0.01). The authors conclude that KIF6 might influence cardiovascular pathways associated with Alzheimer's disease. They note that the direction for C-reactive protein, though not significant, was towards higher levels in carriers.",
+    "p_value": 0.13,
+    "effect": {
+      "measure": "odds ratio for elevated C-reactive protein (above 3.0 mg/L), 719Arg carriers against noncarriers, adjusted for ApoE e4, age, sex and statin use",
+      "value": 1.79,
+      "interval_low": 0.85,
+      "interval_high": 3.83,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "KIF6",
+    "C-reactive protein",
+    "homocysteine",
+    "genetic association"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "KIF6 719Arg variant"
+    },
+    {
+      "type": "protein",
+      "name": "C-reactive protein"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/24455405/"
+  },
+  "id": "DF000000082063",
+  "url": "https://deepfind.com/r/DF000000082063",
+  "content_hash": "sha256:134b11fea8406e890aa986893c8b5adaaee32b59c3df3a4ce95afeaa08308965",
+  "field": "Medicine"
+}

@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This does not count against a protective effect of education, which the study supported. The authors say they cannot rule out mediation by brain structure in general: most measures were global, so effects in particular regions may have been hidden, and scans were taken at one time in middle to old age. Function and cognitive reserve were not tested. The analyses may have been underpowered for subtle effects of brain structure. The data cover European ancestry only, and UK Biobank participants are healthier than the general population."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10151197",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10151197/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Educational attainment, structural brain reserve and Alzheimer's disease: a Mendelian randomization analysis.",
+      "authors": "Seyedsalehi A, Warrier V, Bethlehem RAI, Perry BI, Burgess S, Murray GK",
+      "journal": "Brain : a journal of neurology",
+      "year": "2023",
+      "doi": "10.1093/brain/awac392",
+      "pmid": "36310536",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Mediation analysis, Table 2",
+    "evidence_quote": "The inverse association of genetically predicted educational attainment with Alzheimer’s disease did not attenuate after adjusting for imaging-derived phenotypes in multivariable analyses."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-05"
+  },
+  "summary": "Mendelian randomisation study: the lower Alzheimer's disease risk linked to genetically predicted education was almost unchanged after adjusting for brain structure on MRI, so no evidence was found that these brain measures explain it in people of European ancestry (published paper).",
+  "claim": "Structural brain reserve, measured by global MRI markers of grey and white matter, hippocampal volume and white matter hyperintensities, mediates the protective effect of genetically predicted education on Alzheimer's disease risk in people of European ancestry.",
+  "tested_on": {
+    "description": "Published and in-house genome-wide association results from people of European ancestry: educational attainment (1,131,881 people), late-onset Alzheimer's disease (up to 35,274 cases and 59,163 controls), and 15 MRI measures of brain structure from up to 33,211 UK Biobank participants."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. Genetic variants stood in for years of schooling and for each brain measure. Single-exposure analyses tested education, brain structure and Alzheimer's disease against each other in both directions. Multivariable analyses then adjusted the education estimate for each brain measure in turn. A drop in the estimate would have pointed to mediation. The main method was inverse-variance weighted, with a corrected threshold of P < 0.006 for the brain measures.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports that genetically predicted education was associated with lower odds of Alzheimer's disease (OR = 0.70 per about 4.2 years of schooling, 95% CI 0.60 to 0.80). After adjusting for each brain measure in turn, the odds ratio stayed between 0.69 and 0.72, so there was little change. None of the genetically predicted brain measures was significantly associated with Alzheimer's disease. Education itself was associated with brain structure, for example larger cortical surface area (0.30 SD, 95% CI 0.20 to 0.40) and cortical volume (0.29 SD, 95% CI 0.20 to 0.37). The authors conclude that education protects against Alzheimer's disease, but that they found no evidence that these structural markers affect risk or lie on the path from education to the disease. They say the effect may run through other brain measures or other mechanisms."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "education",
+    "brain reserve",
+    "MRI"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Structural brain reserve (MRI measures)"
+    },
+    {
+      "type": "other",
+      "name": "Educational attainment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36310536/"
+  },
+  "id": "DF000000058104",
+  "url": "https://deepfind.com/r/DF000000058104",
+  "content_hash": "sha256:dd8d1fcf1ed87c87b4deac73d82a290ff6358cc6a19b0b0e729b33937a1bc290",
+  "field": "Medicine"
+}

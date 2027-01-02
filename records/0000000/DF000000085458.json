@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result is about single cutoffs used on their own to tell MCI from normal cognition. It does not show that the tests cannot detect dementia, where most cutoffs did pass the paper's mark. It does not cover combinations of tests, change over time or biomarker diagnosis. The database is a convenience research sample of mostly white, well educated people tested in English, and the predictive values depend on how common MCI was in it. The clinical teams saw the test scores when they made the diagnoses. The authors name the single time point as a limitation."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4762168",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4762168/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Mini Mental State Examination and Logical Memory scores for entry into Alzheimer's disease trials.",
+      "authors": "Chapman KR, Bing-Canar H, Alosco ML, Steinberg EG, Martin B, Chaisson C et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2016",
+      "doi": "10.1186/s13195-016-0176-z",
+      "pmid": "26899835",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, AUC, PPV, and NPV for LM-II cutoff scores",
+    "evidence_quote": "The accuracy of all LM-II cutoff scores was clinically inadequate for distinguishing between normal cognition and MCI (AUC <0.75 for nearly all) and was worst for the BAN2401 trial cutoff of ≤15 in 50–64-year-olds (AUC 0.61)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016-02"
+  },
+  "summary": "Diagnostic accuracy study in a US research database: the MMSE and Logical Memory cutoff scores used for entry into Alzheimer's trials separated mild cognitive impairment from normal cognition poorly, with areas under the curve of 0.61 to 0.72 (published paper).",
+  "claim": "The cutoff scores on the Mini Mental State Examination (26 or lower) and the Logical Memory delayed recall test that Alzheimer's disease trials use for entry accurately separate people with mild cognitive impairment from people with normal cognition.",
+  "tested_on": {
+    "description": "10,741 people with normal cognition (mean age 71.92 years) and 5883 with mild cognitive impairment (MCI, mean age 73.87 years) at their first visit, from the National Alzheimer's Coordinating Center database in the United States. Another 6814 people with Alzheimer's dementia were used for the other comparisons.",
+    "sample_size": 16624,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Diagnostic accuracy study on already collected data. The cutoffs came from ClinicalTrials.gov entries of phase II and III Alzheimer's trials and from the ADNI 2 study. They were an MMSE score of 26 or lower for MCI and 24 or lower for dementia, and Logical Memory delayed recall cutoffs that in some studies depended on age or years of education. Each cutoff was compared with the clinical diagnosis, made mostly by consensus conferences, by area under the receiver operating characteristic curve (AUC), sensitivity, specificity and predictive values. An AUC of 0.75 was taken as clinically meaningful.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports that for MCI against normal cognition the MMSE cutoff of 26 had an AUC of 0.63, with 21.7% sensitivity and 93.4% specificity. In this sample 64.6% of those at the cutoff or below had MCI. For the Logical Memory cutoffs the AUC ran from 0.61 (15 or lower, ages 50 to 64) to 0.72, all below the 0.75 mark. For normal cognition against Alzheimer's dementia the results were better: AUC 0.85 for the MMSE cutoff of 24, and above 0.75 for all Logical Memory cutoffs but one (0.64). For MCI against dementia the MMSE cutoff of 24 reached 0.80, while most Logical Memory cutoffs were below 0.75. The authors conclude that using these scores to decide entry may lead to inappropriate inclusion or exclusion of subjects."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "MMSE",
+    "Logical Memory",
+    "diagnostic accuracy",
+    "trial eligibility"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Mini Mental State Examination"
+    },
+    {
+      "type": "method",
+      "name": "Wechsler Memory Scale Logical Memory"
+    },
+    {
+      "type": "condition",
+      "name": "mild cognitive impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/26899835/"
+  },
+  "id": "DF000000085458",
+  "url": "https://deepfind.com/r/DF000000085458",
+  "content_hash": "sha256:ccaf95861a955fd28c1835307df1d55a975409e1027ed1155c9c78848faf314d",
+  "field": "Medicine"
+}

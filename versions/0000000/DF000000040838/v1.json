@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000040838",
+  "url": "https://deepfind.com/r/DF000000040838",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"A Study of KN046 in Patients With Thymic Carcinoma Who Failed Immune Checkpoint Inhibitors\", measuring Anti-tumor Activity of KN046…, was terminated; reason given: \"Data collected did not support the study endpoints\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"A Study of KN046 in Patients With Thymic Carcinoma Who Failed Immune Checkpoint Inhibitors\", KN046 meets this trial's primary outcome: Anti-tumor Activity of KN046 in Subjects With Thymic Carcinoma, Determined by Subject Disease Response Rate Defined by the RECIST 1.1 Criteria.",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Thymic Carcinoma",
+    "sample_size": 4,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: KN046 (drug)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Data collected did not support the study endpoints\". Results posted on ClinicalTrials.gov: yes. Posted result for the primary outcome the claim names (\"Anti-tumor Activity of KN046 in Subjects With Thymic Carcinoma, Determined by Subject Disease Response Rate Defined by…\"; number; count of participants): KN046 (n=4): 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Thymic Carcinoma",
+    "KN046"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "KN046",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04925947"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT04925947",
+    "url": "https://clinicaltrials.gov/study/NCT04925947",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-11",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Data collected did not support the study endpoints",
+      "briefTitle": "A Study of KN046 in Patients With Thymic Carcinoma Who Failed Immune Checkpoint Inhibitors",
+      "officialTitle": "Phase II Study of KN046 in Patients With Thymic Carcinoma Who Failed Immune Checkpoint Inhibitors",
+      "briefSummary": "This study will assess the safety and efficacy of the study drug KN046 in patients with advanced thymic carcinoma who progressed after prior treatment with immune checkpoint inhibitor therapy.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-04-16"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-19",
+    "result": "2023-05-05"
+  },
+  "content_hash": "sha256:252d035b166248e3c062d42bc1afff6b3abdad6b13045369c7ffc9bea56a0b2b"
+}

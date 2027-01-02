@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The groups were small, and the paper gives no power calculation or interval for the null results, so moderate differences cannot be ruled out. It covers mild disease only. The authors note that earlier studies in patients with lower cognitive scores did find changes in both measures. Density of the retinal vessels was not measured, and people were seen once, which the authors name as weaknesses. The paper describes no correction for the number of comparisons. It does not show that the retinal vessels stay normal later in the disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7712569",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7712569/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Ocular Vascular Changes in Mild Alzheimer's Disease Patients: Foveal Avascular Zone, Choroidal Thickness, and ONH Hemoglobin Analysis.",
+      "authors": "Salobrar-Garcia E, Méndez-Hernández C, Hoz R, Ramírez AI, López-Cuenca I, Fernández-Albarral JA et al.",
+      "journal": "Journal of personalized medicine",
+      "year": "2020",
+      "doi": "10.3390/jpm10040231",
+      "pmid": "33203157",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; numbers in full text, sections 3.1 to 3.3 and Tables 2 to 4",
+    "evidence_quote": "On the other hand, the FAZ and ONH hemoglobin did not show significant differences."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-11"
+  },
+  "summary": "In 14 to 17 people with mild Alzheimer's disease, the vessel-free zone of the central retina (18 controls) and optic nerve head haemoglobin (49 controls) did not differ significantly from controls, although the choroid, the layer behind the retina, was thinner (published paper).",
+  "claim": "In mild Alzheimer's disease the retinal blood supply is already altered: the vessel-free zone at the centre of the retina has a different area, and the haemoglobin level of the optic nerve head is different, from those of older people without memory impairment.",
+  "tested_on": {
+    "description": "People from a memory unit in Madrid, Spain, described as mild Alzheimer's patients, with a Mini Mental State Examination score above 21 and, by the paper's methods, a diagnosis of mild cognitive impairment on the Clinical Dementia Rating scale, and controls without memory impairment, some of them the patients' spouses. The retinal zone was measured in 14 patients and 18 controls. Optic nerve haemoglobin was measured in 66 eyes, from 17 patients and 49 controls. People with known eye disease were left out.",
+    "sample_size": 32,
+    "sample_unit": "people in the retinal zone comparison (14 patients, 18 controls); the optic nerve comparison had 17 patients and 49 controls"
+  },
+  "method": {
+    "description": "Cross-sectional comparison. The foveal avascular zone, the area without vessels at the centre of the retina, was outlined by hand on optical coherence tomography angiography scans, in a superficial and a deep layer. Optic nerve head haemoglobin was estimated from the colour of eye photographs by the Laguna ONhE program, overall and in 24 sectors. Choroid thickness was measured by optical coherence tomography in 17 patients and 15 controls. Groups were compared with the Mann-Whitney test.",
+    "design": "cross-sectional comparison study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in the area of the foveal avascular zone. The median in the superficial layer was 0.71 square mm in patients and 0.54 in controls (p = 0.288). In the deep layer it was 0.29 against 0.28 (p = 0.357). Total optic nerve head haemoglobin did not differ significantly (median 64 against 66.1 per cent, p = 0.608), nor did any of the 24 sectors. The choroid did differ. It was significantly thinner in patients at the centre (201.5 against 257.0 micrometres, p = 0.005) and at all other points measured except two on the temple side. The authors conclude that \"the retinal vessels were not yet affected\" at this mild stage and that choroid thickness could be an early marker."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "retina",
+    "foveal avascular zone",
+    "optic nerve head",
+    "OCT angiography",
+    "eye biomarker"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Foveal avascular zone area on OCT angiography"
+    },
+    {
+      "type": "method",
+      "name": "Optic nerve head haemoglobin (Laguna ONhE)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33203157/"
+  },
+  "id": "DF000000099620",
+  "url": "https://deepfind.com/r/DF000000099620",
+  "content_hash": "sha256:df9f10e116a85be4c4d6adbc3b7f406c3aac02e34b654d60e98fcf60a47831a0",
+  "field": "Medicine"
+}

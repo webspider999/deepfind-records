@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This result is about type 1 diabetes only. It does not cover type 2 diabetes, which was associated with higher risk in the same paper. All data came from people of European ancestry, and the authors say this may limit how far the findings apply to others. They also say that further confounding factors may have been missed. The study tested inherited liability to type 1 diabetes, not blood sugar control, insulin treatment, how long someone had diabetes, or other kinds of dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10488716",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10488716/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Unraveling the link: exploring the causal relationship between diabetes, multiple sclerosis, migraine, and Alzheimer's disease through Mendelian randomization.",
+      "authors": "Xue H, Zeng L, Liu S",
+      "journal": "Frontiers in neuroscience",
+      "year": "2023",
+      "doi": "10.3389/fnins.2023.1233601",
+      "pmid": "37694124",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results; also Table 2",
+    "evidence_quote": "In the IVW analyses, no evidence was found for the causal associations between TIDM and the risk of AD (OR: 1.005, 95% CI: 0.983–1.026, P: 0.641)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "In a Mendelian randomisation study of people of European ancestry, genetically predicted type 1 diabetes showed no statistically significant association with the risk of Alzheimer's disease (21,982 cases and 41,944 controls, published paper).",
+  "claim": "Genetically predicted type 1 diabetes raises the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary data from published genome-wide association studies in people of European ancestry. Type 1 diabetes: 9,266 cases and 15,575 controls. Alzheimer's disease: 21,982 cases and 41,944 controls from a 2019 meta-analysis.",
+    "sample_size": 63926,
+    "sample_unit": "people in the Alzheimer's disease dataset (21,982 cases and 41,944 controls)"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, which uses gene variants linked to a condition as stand-ins for that condition. For type 1 diabetes, 69 variants were used. The main method was inverse variance weighting. Weighted median and MR-Egger were further methods. Tests for heterogeneity, for variants acting by other routes (MR-Egger intercept, MR-PRESSO) and leave-one-out tests were run. Significance was set at p < 0.05.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports an odds ratio for Alzheimer's disease of 1.005 (95% CI 0.983 to 1.026, P = 0.641) for genetically predicted type 1 diabetes with the main method, which is not statistically significant. A ratio above 1 would mean higher risk. The two further methods agreed: weighted median 0.989 (95% CI 0.960 to 1.019, P = 0.506) and MR-Egger 0.989 (95% CI 0.958 to 1.021, P = 0.536). Tests found no sign of heterogeneity (P = 0.973) or of variants acting by other routes (intercept P = 0.214). In the same study, genetically predicted type 2 diabetes was associated with a higher risk (odds ratio 1.237, 95% CI 1.099 to 1.391, P = 0.0003). The authors conclude that there was no causal link between type 1 diabetes and Alzheimer's disease in their results, and that there was one for type 2 diabetes.",
+    "p_value": 0.641,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease, genetically predicted type 1 diabetes, inverse variance weighted (above 1 means higher risk)",
+      "value": 1.005,
+      "interval_low": 0.983,
+      "interval_high": 1.026,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "type 1 diabetes",
+    "Mendelian randomisation",
+    "risk factors",
+    "genetics"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Genetically predicted type 1 diabetes"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37694124/"
+  },
+  "id": "DF000000059850",
+  "url": "https://deepfind.com/r/DF000000059850",
+  "content_hash": "sha256:674253e31d19a454d1a706d11b02294925bd08b340357882c444d105dbb6ca94",
+  "field": "Medicine"
+}

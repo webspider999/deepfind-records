@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result reflects lifelong genetic differences, and the authors say that it may not carry over to shorter treatment with blood pressure medicines. It covers European ancestry only and assumes a straight-line relationship. Age, sex and APOE e4 groups could not be studied separately. The authors add that people who have an autopsy may differ from others, and that differences in how brains were scored may have pulled results towards the null. Clinical diagnosis of Alzheimer's disease was not the outcome."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "original_labels": {
+      "licence_checked_in": "the paper's own licence statement in PubMed Central, and Europe PMC",
+      "title": "Genetically proxied blood pressure, vascular brain injury, and Alzheimer's disease pathology.",
+      "authors": "Daghlas I, Caunca MR, Shade LMP, Nassan M, Yaffe K, Fardo DW et al.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "year": "2025",
+      "doi": "10.1002/alz.70515",
+      "pmid": "40874669",
+      "article_types": [
+        "Journal Article"
+      ]
+    },
+    "record_id": "PMC12276072",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12276072/",
+    "licence": "CC BY 4.0"
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3 Results; Abstract, results",
+    "evidence_quote": "There were no significant associations between genetically proxied SBP and any neuropathological correlates of AD (all P > 0.05; Figure 2)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-07"
+  },
+  "summary": "In a genetic study using post-mortem brain data, genetically predicted lower blood pressure had no statistically significant association with Alzheimer's plaques or tangles, though it went with less blood vessel damage in the brain (up to 7786 people, published paper).",
+  "claim": "Genetically predicted lower systolic or diastolic blood pressure over a lifetime reduces Alzheimer's disease pathology (tau tangle stage, neuritic plaques and diffuse plaques) found at autopsy in people of European ancestry.",
+  "tested_on": {
+    "description": "Autopsy brain measures with genetic data from 6363 to 7786 people, depending on the measure, in three data sources (NACC, ACT and ROSMAP). The mean age at autopsy was 80 to 89. The genetic data for blood pressure came from 1,028,980 people of European ancestry."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation with summary data that had already been collected. This method uses inherited gene variants as stand-ins for blood pressure. The study used 831 variants for systolic and 826 for diastolic pressure and left out the APOE region. Outcomes were three Alzheimer's measures (Braak tangle stage, CERAD neuritic plaque score, diffuse plaques) and four measures of blood vessel damage. Significance was set at P < 0.007 to allow for seven outcomes.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant associations between genetically predicted systolic or diastolic pressure and any of the three Alzheimer's measures (all P > 0.05). The text gives no estimates for these, only a figure. By contrast, each 10 mm Hg lower systolic pressure was associated with less severe hardening of the arteries at the base of the brain, odds ratio 0.77 (95% CI 0.69 to 0.86). It was also associated with fewer large infarcts, 0.79 (0.68 to 0.90), and fewer microinfarcts, 0.75 (0.66 to 0.86). Odds ratios below 1 mean less damage. The link with small vessel thickening, 0.87 (0.77 to 0.98), did not pass the correction for several outcomes. Diastolic results, scaled to each 5 mm Hg lower pressure rather than 10, were similar (hardening of the arteries 0.81, 95% CI 0.73 to 0.89; large infarcts 0.84, 0.75 to 0.94; microinfarcts 0.84, 0.75 to 0.94), but without a significant link to small vessel thickening. The authors conclude that lower blood pressure protects against dementia by limiting blood vessel damage rather than by directly affecting Alzheimer's pathology."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "blood pressure",
+    "Mendelian randomisation",
+    "neuropathology",
+    "amyloid",
+    "tau"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "blood pressure"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40874669/"
+  },
+  "id": "DF000000068483",
+  "url": "https://deepfind.com/r/DF000000068483",
+  "content_hash": "sha256:c97a72932da6344c283f7db873e63880ff43a77f952a676a35d1d87dabe999a0",
+  "field": "Medicine"
+}

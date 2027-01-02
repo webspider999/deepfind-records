@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a single measurement of vitamin D in later life. The authors say that vitamin D in mid-life may matter more and could not be tested. Change in amyloid over time was not measured. The scans were made at different times during the 3-year trial. Only 16 people had vitamin D below 10 ng/ml, so severe deficiency was little tested. The wide interval for amyloid-positive scans does not rule out a moderate association. The study did not test vitamin D supplements, cognition or the risk of dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5922310",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5922310/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Cross-sectional associations of plasma vitamin D with cerebral β-amyloid in older adults at risk of dementia.",
+      "authors": "Nourhashemi F, Hooper C, Cantet C, Féart C, Gennero I, Payoux P et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2018",
+      "doi": "10.1186/s13195-018-0371-1",
+      "pmid": "29695305",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, Tables 2 and 3",
+    "evidence_quote": "We did not find any cross-sectional associations (p > 0.05) between baseline 25(OH)D levels and Aβ in any of the brain regions studied."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-04"
+  },
+  "summary": "Observational study in dementia-free people aged 70 or older considered at risk of dementia: blood vitamin D level was not significantly associated with the amount of amyloid on brain PET scans in any brain region studied (178 people, published paper).",
+  "claim": "In dementia-free adults aged 70 or older who are at risk of dementia, a lower blood level of vitamin D (25-hydroxyvitamin D) is associated with more amyloid beta in the brain on PET scans.",
+  "tested_on": {
+    "description": "178 people without dementia living in the community, aged 70 or older (mean 76.2 years, 59.6% women). They had at least one of these: memory complaints, a limitation in a daily activity, or slow walking speed. All took part in an amyloid PET study within the Multidomain Alzheimer Preventive Trial (MAPT). 45.5% had vitamin D below 20 ng/ml, defined as deficiency, and 42.1% had an amyloid-positive scan.",
+    "sample_size": 178,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Secondary, post hoc analysis of trial data. Vitamin D was measured in blood taken at the start of the trial. Amyloid was measured by florbetapir PET, on average 18.1 months later, as uptake relative to the cerebellum in the cortex as a whole and in separate brain regions. Linear regression was adjusted for age, sex, body mass index, season, education, cognitive score, time to the scan, trial group and APOE e4 status. No correction for multiple comparisons was made.",
+    "design": "cross-sectional study within a trial cohort"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between vitamin D and amyloid in the cortex (adjusted coefficient -0.001, standard error 0.001, p = 0.376, 176 people) or in any other region (adjusted p-values from 0.240 to 0.880). Sensitivity analyses agreed. Compared with levels above 30 ng/ml, vitamin D below 20 ng/ml was not significantly associated with an amyloid-positive scan (adjusted odds ratio 1.038, 95% CI 0.421 to 2.557, p = 0.936). Season-corrected vitamin D gave a similar result (p = 0.421). The result did not depend significantly on APOE e4 status (p = 0.434). The authors conclude that circulating vitamin D was not associated with brain amyloid in these older adults, and call the results preliminary.",
+    "p_value": 0.376,
+    "effect": {
+      "measure": "adjusted regression coefficient: difference in cortical amyloid PET uptake ratio per 1 ng/ml higher blood vitamin D (negative means less amyloid with more vitamin D)",
+      "value": -0.001
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "vitamin D",
+    "amyloid PET",
+    "older adults",
+    "memory complaints",
+    "risk factors"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "25-hydroxyvitamin D"
+    },
+    {
+      "type": "protein",
+      "name": "Amyloid beta"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29695305/"
+  },
+  "id": "DF000000091569",
+  "url": "https://deepfind.com/r/DF000000091569",
+  "content_hash": "sha256:59dc3e9a267b4d640db33a36046c55cb0dc3c70a29b5fb7d510843039dfc1740",
+  "field": "Medicine"
+}

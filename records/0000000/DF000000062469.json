@@ -1,0 +1,86 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study used only genetic stand-ins for periodontal disease. It did not test gum treatment, specific mouth bacteria or how severe the gum disease was. The authors note that only European populations were included, that men and women were not studied separately, and that non-genetic links cannot be ruled out. The variants were chosen with a loose threshold because of limits in the gum disease data. The first Alzheimer's dataset had only 954 cases."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11034860",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11034860/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Periodontal disease and risk of Alzheimer's disease: A two-sample Mendelian randomization.",
+      "doi": "10.1002/brb3.3486",
+      "pmid": "38648391"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; full text, sections Results 3.1 and 3.2 and Conclusions",
+    "evidence_quote": "Our findings indicate that there is no causal relationship between periodontal disease and AD at the genetic level."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "In a two-sample Mendelian randomisation study, genetically predicted periodontal (gum) disease was not significantly associated with the risk of Alzheimer's disease in two separate Alzheimer's datasets from genome-wide studies (published paper).",
+  "claim": "Genetically predicted periodontal disease raises the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary data from earlier genome-wide studies of European populations. Periodontal disease data came from FinnGen (199,515 people). Alzheimer's data came from two sources: the IEU dataset (954 cases, 487,331 controls) and the PGC dataset (1,126,563 samples in all)."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. Genetic variants linked to periodontal disease at p < 1 x 10^-5 served as stand-ins for the disease: 17 variants with the first Alzheimer's dataset and 12 with the second. The main analysis was the inverse-variance weighted method. MR-Egger and the weighted median were used as checks, with tests for outlying variants and for variants that act through other routes.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between genetically predicted periodontal disease and Alzheimer's disease in the first dataset: odds ratio 1.00 (95% CI 0.99 to 1.00, p = .31). A ratio above 1 would mean higher risk. The paper says that the main analysis also showed no evidence of a causal link in the second dataset, but its text gives no estimate for it. MR-Egger and the weighted median agreed in both datasets. No sign of differences between variants, of variants acting through other routes, or of outliers was found. The authors conclude that there is no causal relationship between periodontal disease and Alzheimer's disease at the genetic level. They add that this \"does not completely exclude the possibility of their association at nongenetic levels\".",
+    "p_value": 0.31,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease by genetically predicted periodontal disease, IEU dataset, inverse-variance weighted (above 1 means higher risk)",
+      "value": 1.0,
+      "interval_low": 0.99,
+      "interval_high": 1.0,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "periodontal disease",
+    "gum disease",
+    "Mendelian randomisation",
+    "genetics"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "periodontal disease"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38648391/"
+  },
+  "id": "DF000000062469",
+  "url": "https://deepfind.com/r/DF000000062469",
+  "content_hash": "sha256:1275f5541518780ae9a744adc2cd1e954e2a2eb2d62591cfaeb7b3a3f635ade4",
+  "field": "Medicine"
+}

@@ -1,11 +1,10 @@
 {
   "format_version": "0.1",
   "id": "DF000000004657",
-  "url": "https://deepfind.com/r/DF000000004657",
-  "version": 2,
+  "version": 3,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 2 trial, \"Pemetrexed and Cisplatin as Treatment in Small Cell Lung Cancer\" (5 enrolled), measuring Overall Response Rate, was terminated; reason given: \"Terminated due to lack of efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "summary": "A phase 2 trial of pemetrexed plus cisplatin in extensive small cell lung cancer (5 enrolled) was stopped for \"lack of efficacy\", but the registry's own note says the combination that failed was pemetrexed plus carboplatin, and no outcome was analysed (registry entry).",
   "claim": "In the trial \"Pemetrexed and Cisplatin as Treatment in Small Cell Lung Cancer\", the combination of pemetrexed and cisplatin meets this trial's primary outcome: Overall Response Rate.",
   "tested_on": {
     "description": "Conditions listed in the registry: Small Cell Lung Cancer",
@@ -18,17 +17,15 @@
     "preregistered": true
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Terminated due to lack of efficacy\". Results posted on ClinicalTrials.gov: yes, with no participants analysed for the first primary outcome."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Terminated due to lack of efficacy\". Results posted on ClinicalTrials.gov: yes, with no participants analysed for the first primary outcome. The entry's limitations note says the trial was stopped on an independent monitoring board's advice \"due to lack of efficacy of the combination pemetrexed/carboplatin for small cell lung cancer\". This trial gave cisplatin, not carboplatin, and the entry says its results were not analysed. The entry does not explain this. A separate phase 3 trial of pemetrexed plus carboplatin in the same cancer was stopped at an interim analysis (https://doi.org/10.1200/JCO.2009.23.1548), and the note is read as meaning that trial. Serious adverse events: 2 of the 5 people; 1 died during the trial."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
-    "Negative"
+    "Another Study"
   ],
-  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
-  "counts_against_claim": "yes",
   "transferability": {
     "scope": "unknown",
-    "does_not_apply_when": null
+    "does_not_apply_when": "Does not show that pemetrexed plus cisplatin failed: the reason names a different combination, and this trial's own results were not analysed."
   },
   "confidence_tier": "registry",
   "field": "Medicine",
@@ -62,8 +59,8 @@
     "record_id": "NCT00475657",
     "url": "https://clinicaltrials.gov/study/NCT00475657",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-06",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.1: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-26",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 26 December 2026, starting from the record's earlier version. The summary, claim, descriptions and limits are the model's wording or the earlier version's; quoted words and all numbers are the registry's. The stop-reason categories are the model's reading of the entry; the registry's stop reason is kept word for word in original_labels.whyStopped.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Terminated due to lack of efficacy",
@@ -78,7 +75,8 @@
         "type": "ACTUAL"
       },
       "hasResults": true,
-      "lastUpdatePostDate": "2009-05-29"
+      "lastUpdatePostDate": "2009-05-29",
+      "limitationsAndCaveats": "On the advice of an independent monitoring board, this trial was stopped early due to lack of efficacy of the combination pemetrexed/carboplatin for small cell lung cancer."
     }
   },
   "origin": "import",
@@ -90,7 +88,15 @@
   "dates": {
     "added": "2026-12-04",
     "result": "2008-04",
-    "updated": "2026-12-06"
+    "updated": "2027-01-02"
   },
-  "content_hash": "sha256:42704eb025e33b005fa7434b90105894cddf582968664321d117991cc2a516f3"
+  "url": "https://deepfind.com/r/DF000000004657",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "live-corrections, 2026-12-26",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT00475657: protocol section and posted results"
+  },
+  "content_hash": "sha256:4d05d8e831cd836e3724948d69c031ba12e98cbdf1fe30379e263aad491676ec",
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear"
 }

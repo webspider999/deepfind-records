@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers self-report only and does not count against informant-reported questionnaires, which separated the groups. It covers three questionnaires in one Czech memory clinic, at one time point. Normal participants had no amyloid test, so some could have had early Alzheimer's changes. Only 9 people with subjective decline were amyloid positive, so the authors could not judge the earliest stage. The groups were not matched for age and sex, although the group comparisons were adjusted. Informant forms were missing for about 29% of participants."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11108981",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11108981/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Spatial navigation questionnaires as a supportive diagnostic tool in early Alzheimer's disease.",
+      "authors": "Laczó M, Svatkova R, Lerch O, Martinkovic L, Zuntychova T, Nedelska Z et al.",
+      "journal": "iScience",
+      "year": "2024",
+      "doi": "10.1016/j.isci.2024.109832",
+      "pmid": "38779476",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Reported spatial navigation abilities, Tables 4 to 7; section Discussion",
+    "evidence_quote": "No significant differences were observed between the groups on self-reported questionnaires of spatial navigation abilities."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-06"
+  },
+  "summary": "In a Czech memory clinic study (262 people), three navigation questionnaires filled in by the participants did not significantly separate memory complaints, mild impairment or mild dementia from normal ageing; the informants' versions did for impairment and dementia (published paper).",
+  "claim": "Questionnaire scores in which older people rate their own spatial navigation ability discriminate people with subjective cognitive decline, amnestic mild cognitive impairment or mild Alzheimer's dementia from cognitively normal older adults.",
+  "tested_on": {
+    "description": "262 white Czech participants aged 55 or older from the Czech Brain Aging Study: 41 cognitively normal older adults, 76 people with subjective cognitive decline, 117 with amnestic mild cognitive impairment and 28 with mild dementia who met clinical criteria for Alzheimer's dementia. Amyloid status, from spinal fluid or an amyloid scan, was known for 137 of the 221 memory clinic participants.",
+    "sample_size": 262,
+    "sample_unit": "people (41 cognitively normal, 76 subjective cognitive decline, 117 amnestic mild cognitive impairment, 28 mild dementia)"
+  },
+  "method": {
+    "description": "Cross-sectional comparison. Participants, and an informant who knew them well, each filled in three questionnaires: the Subjective Spatial Navigation Complaints Questionnaire (SSNCQ), the Santa Barbara Sense of Direction Scale (SBSOD) and the Questionnaire on Everyday Navigational Ability (QuENA). Higher SSNCQ and QuENA scores mean worse navigation, higher SBSOD scores better navigation. Group scores were compared with adjustment for age, gender, education and how far people usually travel, and post-hoc tests were corrected for multiple comparisons. The area under the curve (AUC, 0.5 = chance, 1 = perfect) was also calculated.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant pairwise differences between the four clinical groups on any self-reported questionnaire. The overall group tests gave p = 0.042 for the SSNCQ, p = 0.055 for the SBSOD and p = 0.082 for the QuENA. AUCs for self-report against normal people ranged from 0.461 to 0.646. A few were nominally significant, such as 0.646 for subjective cognitive decline on the SSNCQ (p = 0.010). When groups were split by amyloid status, only the self-reported SBSOD separated amyloid-positive mild cognitive impairment from normal people in the adjusted comparison (AUC 0.692, p = 0.002). By AUC alone the self-reported SSNCQ did so too (0.656, p = 0.014). The informant versions did better: all three separated mild cognitive impairment (AUC 0.649 to 0.756) and mild dementia (AUC 0.766 to 0.914) from normal people. Only the informant SBSOD also separated subjective cognitive decline (AUC 0.659, p = 0.011). The authors conclude that self-reported navigation ability has \"very limited screening potential\" and that informant-reported questionnaires may be a useful screening tool."
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "spatial navigation",
+    "questionnaire",
+    "self-report",
+    "mild cognitive impairment",
+    "screening"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Self-reported spatial navigation questionnaires (SSNCQ, SBSOD, QuENA)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38779476/"
+  },
+  "id": "DF000000063148",
+  "url": "https://deepfind.com/r/DF000000063148",
+  "content_hash": "sha256:756bd3ce92cccd0e8b0a083aea411eb8e7c9537285e51de045e3b4887c50c66c",
+  "field": "Medicine"
+}

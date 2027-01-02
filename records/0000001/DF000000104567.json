@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The deletion was in astrocytes only and removed about 70% of astrocyte BMAL1, so it does not speak for whole-body loss of the gene, which the same group earlier reported to worsen hippocampal plaque burden. Each model was examined at a single age, 4 months and 9.5 months, with 6 to 10 mice per group, so smaller changes in plaque load could have been missed. Only plaque burden, dystrophic neurites, microglial staining and gene expression were measured, not memory, behaviour or neuronal loss, and tau pathology was minimal in these mice. Results in mice do not show what happens in people with Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8810760",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8810760/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Astrocytes deficient in circadian clock gene Bmal1 show enhanced activation responses to amyloid-beta pathology without changing plaque burden.",
+      "authors": "McKee CA, Lee J, Cai Y, Saito T, Saido T, Musiek ES",
+      "journal": "Scientific reports",
+      "year": "2022",
+      "doi": "10.1038/s41598-022-05862-z",
+      "pmid": "35110643",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, paragraph on plaque burden in BMAL1 aKO APP/PS1 mice; also Abstract",
+    "evidence_quote": "Surprisingly, while GFAP staining was increased in both the cortex and hippocampus for BMAL1 aKO mice (Fig. 3A), we found no significant difference in fibrillar plaque burden (X34+) or total Aβ plaques (HJ3.4b+) between Cre-;APP/PS1 and BMAL1 aKO APP/PS1 mice in either region (Fig. 3B,C)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-02"
+  },
+  "summary": "Controlled experiment in two amyloid mouse models: deleting the clock gene Bmal1 in astrocytes raised astrocyte activation around plaques but left amyloid plaque burden with no statistically significant difference from Cre-negative littermates (published paper).",
+  "claim": "Deleting the circadian clock gene Bmal1 in astrocytes from 2 months of age, which activates those astrocytes, changes the amyloid plaque burden in the cortex and hippocampus of APP/PS1-21 mice at 4 months and of hemizygous APP NL-G-F knock-in mice at 9.5 months.",
+  "tested_on": {
+    "description": "Mixed-sex mice on a C57BL/6 background carrying Aldh1l1-Cre ERT2 and floxed Bmal1, crossed either to APP/PS1-21 mice, which carry mutant human amyloid precursor protein and presenilin 1 and were examined at 4 months of age, or to hemizygous APP NL-G-F knock-in mice, examined at 9.5 months. Cre-negative littermates from the same cages were the controls."
+  },
+  "method": {
+    "description": "Controlled animal experiment. Bmal1 was deleted in astrocytes by giving tamoxifen, 2 mg per mouse per day for 5 days, at 2 months of age to both Cre-positive and Cre-negative mice. Fibrillar plaques were stained with X34, total amyloid-beta with the HJ3.4b antibody, dystrophic neurites with LAMP2 and microglia with IBA1, and the percent area was measured in cortex and hippocampus. Amyloid-beta was also measured by sandwich ELISA in PBS-soluble and guanidine-soluble fractions of cortex. Astrocyte activation was measured as GFAP volume per image and within shells 30 and 50 micrometres from the plaque surface. Groups were compared by t test, and gene expression by RNA sequencing and Fluidigm qPCR with two-way ANOVA. Loss of BMAL1 protein in astrocytes was confirmed by staining.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that the knockout cut BMAL1 in astrocytes by about 70% and raised GFAP staining in cortex and hippocampus in both models, with more astrocyte volume in the outer 50 micrometre shell around plaques, while the astrocyte to plaque contact volume was not significantly different. In the APP/PS1-21 model at 4 months there was no significant difference between Cre-negative and knockout mice in fibrillar plaque burden or total amyloid-beta plaque in either region, and dystrophic neurites and microglial staining were also unchanged, as were PBS-soluble and guanidine-soluble amyloid-beta by ELISA. In the slower APP NL-G-F model at 9.5 months, GFAP was again raised but fibrillar plaque, total amyloid-beta plaque and dystrophic neurite staining showed no statistically significant difference from Cre-negative littermates. The authors conclude that Bmal1 knockout in astrocytes increases peri-plaque astrocyte activation but does not influence amyloid-beta plaque deposition or the associated neuronal dystrophy."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "circadian clock",
+    "Bmal1",
+    "astrocytes",
+    "amyloid plaques",
+    "gliosis"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "Bmal1"
+    },
+    {
+      "type": "other",
+      "name": "astrocytes"
+    },
+    {
+      "type": "model",
+      "name": "APP/PS1-21 mouse"
+    },
+    {
+      "type": "model",
+      "name": "APP NL-G-F knock-in mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35110643/"
+  },
+  "id": "DF000000104567",
+  "url": "https://deepfind.com/r/DF000000104567",
+  "content_hash": "sha256:d517d2a2eba3510cb2240ffcc39c5ea5a3cd69b4725e7e366ad38d25d7d920ac",
+  "field": "Medicine"
+}

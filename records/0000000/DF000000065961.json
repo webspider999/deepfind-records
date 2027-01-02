@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Most people (85.2%) were infected, so the uninfected comparison group was small, and the authors name limited statistical power. People with dementia were excluded, which the authors say may have selected infected people with less amyloid. Blood antibodies do not show whether the virus is active in the brain. The PET scan was done once, up to 3 years after the blood test, and many of the 182 people were in active arms of the prevention trial (omega-3 fatty acids, lifestyle programme or both). The result does not show whether the infection affects the risk of dementia, and it does not test antiviral treatment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11748617",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11748617/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Association between herpes simplex virus infection and Alzheimer's disease biomarkers: analysis within the MAPT trial.",
+      "authors": "Linard M, Garrigue I, Vellas B, Coley N, Zetterberg H, Blennow K et al.",
+      "journal": "Scientific reports",
+      "year": "2025",
+      "doi": "10.1038/s41598-024-84583-x",
+      "pmid": "39825066",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results and Fig. 2",
+    "evidence_quote": "Infected participants tended to have a lower cortical amyloid load than uninfected participants (β = -0.08, p = 0.06)"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-01"
+  },
+  "summary": "Cohort analysis within the MAPT trial: people aged 70 or over infected with herpes simplex virus 1 did not have more brain amyloid on PET than uninfected people (it tended to be lower, p = 0.06), and plasma Alzheimer's markers did not differ significantly (182 people, published paper).",
+  "claim": "In older adults without dementia, infection with herpes simplex virus 1 (HSV-1) is associated with a higher cortical amyloid load on PET and with worse plasma Alzheimer's markers (amyloid-beta 42/40 ratio, neurofilament light, p-tau181).",
+  "tested_on": {
+    "description": "182 participants of the Multidomain Alzheimer Preventive Trial (MAPT) in France and Monaco, aged 70 or over, living at home, at risk of cognitive decline but without dementia. Median age was 74.0 years, 59.3% were women, and 155 (85.2%) had antibodies against HSV-1. Plasma markers were available for 164 people (amyloid-beta 42/40 and neurofilament light) and 138 people (p-tau181).",
+    "sample_size": 182,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Secondary analysis of data collected in a prevention trial. Infection was defined by IgG antibodies against HSV-1 in blood at baseline. A higher antibody level was read as more frequent reactivation of the virus. Cortical amyloid was measured once during the 3-year follow-up by florbetapir PET (higher value means more amyloid). Infected and uninfected people were compared by linear regression adjusted for age, sex, APOE ε4 and education. The analysis was repeated by APOE ε4 status.",
+    "design": "cohort study (cross-sectional analysis of trial data)"
+  },
+  "outcome": {
+    "description": "The published paper reports that infected people tended to have a lower cortical amyloid load than uninfected people, but this was not statistically significant (β = -0.08, p = 0.06). The difference was significant for people in the middle and highest thirds of antibody level (β = -0.10, p = 0.03 and β = -0.09, p = 0.04). It was also significant in the 43 APOE ε4 carriers (β = -0.21, p = 0.01), but not in the 122 people without ε4 (β = -0.03, p = 0.45). All of these point to less amyloid with infection. Neither infection nor antibody level was significantly associated with the plasma amyloid-beta 42/40 ratio, neurofilament light or p-tau181. No correction for multiple testing is mentioned. The authors call the amyloid result unexpected. They suggest either a changed immune response that helps to clear amyloid, or a selection bias because the trial excluded people with dementia.",
+    "p_value": 0.06,
+    "effect": {
+      "measure": "adjusted difference in cortical amyloid PET ratio (SUVR), infected minus uninfected (below 0 means less amyloid with infection)",
+      "value": -0.08
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "herpes simplex virus 1",
+    "infection",
+    "amyloid PET",
+    "plasma biomarkers",
+    "APOE",
+    "MAPT trial"
+  ],
+  "entities": [
+    {
+      "type": "organism",
+      "name": "Herpes simplex virus 1"
+    },
+    {
+      "type": "protein",
+      "name": "Amyloid-beta"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39825066/",
+    "registration": "https://clinicaltrials.gov/study/NCT00672685"
+  },
+  "id": "DF000000065961",
+  "url": "https://deepfind.com/r/DF000000065961",
+  "content_hash": "sha256:d93a3e0446d6187265f89609b9c4fe2fbad68ab9592b3c51dd2d1b3e5f82fd9b",
+  "field": "Medicine"
+}

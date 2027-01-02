@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors calculated that about 300 people per group were needed and had 89 and 73, so modest effects are not ruled out. The printed p-values match a comparison of raw counts (for women, 74 against 50 C alleles) and not of shares, although the groups differ in size, so the result in women is weak evidence. The study covers one variant of the gene in three provinces of Iran, and the controls came from medical centres in one city, Ahvaz. Results were not analysed by APOE gene type, which earlier studies had linked to this variant. The activity of the enzyme and amyloid levels were not measured."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6252032",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6252032/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "Association of G/C (rs638405) Polymorphism in β-secretase Gene with Alzheimer's Disease.",
+      "authors": "Chashmpoosh M, Babaahmadi H, Mousavidehmordi R, Shalbafan B, Mohammadi A, Kheirollah A",
+      "journal": "Avicenna journal of medical biotechnology",
+      "year": "2018",
+      "doi": null,
+      "pmid": "30555657",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Genotypes and alleles frequencies; numbers in Tables 1 to 3",
+    "evidence_quote": "The findings of the study revealed that there was no significant difference in alleles and genotypes frequencies between AD patients and controls."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018"
+  },
+  "summary": "In a small case-control study in Iran, the BACE1 gene variant rs638405 (G/C) did not differ significantly in frequency between 89 people with sporadic Alzheimer's disease and 73 controls, though the C allele was reported as more frequent in women with the disease (162 people, published paper).",
+  "claim": "The G/C variant rs638405 in exon 5 of the BACE1 gene is associated with sporadic Alzheimer's disease in people from the provinces of Khuzestan, Isfahan and Fars in Iran.",
+  "tested_on": {
+    "description": "162 people from Khuzestan, Isfahan and Fars provinces in Iran. 89 had sporadic Alzheimer's disease (34 men, 55 women, mean age 72.40 years), diagnosed by a neurologist with DSM-IV criteria, brain scans and cognitive tests. 73 were healthy controls (32 men, 41 women, mean age 70.78 years) with a Mini-Mental State score of at least 26.",
+    "sample_size": 162,
+    "sample_unit": "people (89 with Alzheimer's disease, 73 controls)"
+  },
+  "method": {
+    "description": "Case-control genetic association study. DNA from blood was typed for the variant by a laboratory method that cuts copied DNA at a known site (PCR-RFLP). BACE1 makes the enzyme that takes the first step in producing amyloid beta. Allele and genotype frequencies in patients and controls were compared with the chi-squared test, first in everyone and then in men and women separately.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in allele or genotype frequencies between patients and controls. The C allele made up 62.4% of alleles in patients and 63.0% in controls (p = 0.182). The CC genotype was found in 26 patients and 21 controls (p = 0.466), GC in 59 and 50 (p = 0.389) and GG in 4 and 2 (p = 0.414). Men showed no significant difference either. In women, the C allele made up 67.3% of alleles in patients and 61.0% in controls, which the paper reports as significant (p = 0.031). The CC genotype in women did not reach significance (20 against 10, p = 0.068). No correction for multiple testing is described. The authors conclude that the variant \"might not be related with sporadic AD\" in these provinces. They also write that the CC genotype or C allele might be a risk factor, and that a larger sample is needed."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "BACE1",
+    "beta-secretase",
+    "rs638405",
+    "genetic association",
+    "Iran"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "BACE1"
+    },
+    {
+      "type": "other",
+      "name": "rs638405"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30555657/"
+  },
+  "id": "DF000000093218",
+  "url": "https://deepfind.com/r/DF000000093218",
+  "content_hash": "sha256:cf113b2ffa808ab9526488010ee40ebfbfbdc65762264f36af927d4d8fc922f2",
+  "field": "Medicine"
+}

@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Groups were small (amyloid scans in only 27 people with subjective cognitive decline) and no confidence intervals are given, so weaker associations are not ruled out. Controls were all amyloid-negative and patients all amyloid-positive, which narrows the range in which a link with amyloid could show. People with an anxiety disorder were excluded, so only mild symptoms were covered. The study was cross-sectional and measured anxiety at the time of the visit, by self-report. The authors say that earlier studies which did find associations measured anxiety as a lasting trait, or asked caregivers, and that this may explain the different results. The brain measures were global averages, so an association in one region is not excluded."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9251580",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9251580/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Depressive Symptoms Have Distinct Relationships With Neuroimaging Biomarkers Across the Alzheimer's Clinical Continuum.",
+      "authors": "Moulinet I, Touron E, Mézenge F, Dautricourt S, De La Sayette V, Vivien D et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2022",
+      "doi": "10.3389/fnagi.2022.899158",
+      "pmid": "35795235",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers in full text, section Results, Table 2",
+    "evidence_quote": "In contrast, anxiety symptoms were not associated with brain integrity in any group."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In a French study, more anxiety symptoms on a self-rated scale were not significantly associated with amyloid load, grey matter volume or glucose metabolism in healthy elders, subjective cognitive decline or amyloid-positive patients (56, 35 and 56 people, published paper).",
+  "claim": "More state anxiety symptoms are associated with higher amyloid load, lower grey matter volume and lower brain glucose metabolism in healthy older people, people with subjective cognitive decline and amyloid-positive patients with mild cognitive impairment or Alzheimer's dementia.",
+  "tested_on": {
+    "description": "People over 50 in the IMAP+ study in Caen, France: 56 healthy amyloid-negative controls, 35 people with subjective cognitive decline, and 56 amyloid-positive patients on the Alzheimer's continuum (28 with mild cognitive impairment, 28 with dementia). Nobody met criteria for major depression or an anxiety disorder. Anxiety scores were available for 48, 29 and 53 people in the three groups.",
+    "sample_size": 147,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study. State anxiety was rated by the participants on the Spielberger inventory (STAI-A, 20 to 80, higher means more anxiety). Depressive symptoms were rated by a clinician on the MADRS scale. Grey matter volume was measured by MRI, glucose metabolism by FDG-PET and amyloid load by florbetapir-PET, all as whole-brain or neocortical averages. Multiple regressions were run in each group separately, adjusted for education, age and sex.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between anxiety symptoms and any brain measure in any group. For amyloid load, p was 0.778 in controls, 0.440 in subjective cognitive decline and 0.902 in patients (r = -0.051, -0.184 and -0.019). For grey matter volume, p was 0.961, 0.318 and 0.818. For glucose metabolism, p was 0.272, 0.928 and 0.619. Anxiety scores did not differ significantly between groups (p = 0.080). Associations with cognition were not significant either. In subjective cognitive decline, more anxiety tended to go with better global cognition (p = 0.081), which reached significance in a non-parametric test (p = 0.03). Depressive symptoms gave a different picture. More of them went with higher amyloid load in subjective cognitive decline (p = 0.015), but with higher glucose metabolism (p = 0.024) and better episodic memory (p = 0.015) in patients. The authors conclude that anxiety symptoms were not associated with brain integrity in any group."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "anxiety",
+    "amyloid PET",
+    "FDG-PET",
+    "grey matter volume",
+    "subjective cognitive decline"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "state anxiety symptoms (STAI-A)"
+    },
+    {
+      "type": "condition",
+      "name": "subjective cognitive decline"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35795235/",
+    "registration": "https://clinicaltrials.gov/study/NCT01638949"
+  },
+  "id": "DF000000106604",
+  "url": "https://deepfind.com/r/DF000000106604",
+  "content_hash": "sha256:39d04c1c9a6850e41067f80754507658ec73e68e2891f455e18c2e85a88be60a",
+  "field": "Medicine"
+}

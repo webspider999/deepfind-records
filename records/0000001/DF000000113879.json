@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In Hong Kong care homes, 12 weeks of acupuncture added to usual care did not significantly improve cognition (MoCA) over usual care alone in 118 people with dementia of any type or milder impairment; daily functioning, a secondary outcome, favoured acupuncture (registry entry and published paper).",
+  "claim": "Acupuncture (electroacupuncture on the head plus body acupuncture), two sessions a week for 12 weeks added to usual care, improves cognition (change in MoCA at week 12) more than usual care alone in older care-home residents with mild to moderate dementia of any type or milder cognitive impairment.",
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "dementia",
+    "acupuncture",
+    "electroacupuncture",
+    "non-drug therapy",
+    "care homes"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "acupuncture"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia",
+      "id": "MeSH:D003704"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "id": "DF000000113879",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "It covers acupuncture only, not the acupressure tested in the same trial, whose posted gain was larger and is not tested in the entry. Without a sham group, the staff and patients knew who was treated. Dementia types were mixed, so it gives no separate answer for Alzheimer's disease. More people left the acupuncture group (13 of 59 against 4 of 59). Twelve weeks may be too short to show a change in a slow illness, as the authors say."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Combining Acupuncture and Acupressure for Dementia Elderly",
+      "officialTitle": "Combining Acupuncture and Acupressure for Dementia Elderly: an Assessor-blinded, Randomized Controlled Trial",
+      "enrollmentInfo": {
+        "count": 236,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-02-10",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT04305951",
+    "record_id": "NCT04305951",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 42870555",
+    "evidence_quote": "Changes in the Montreal Cognitive Assessment Score"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-02-28"
+  },
+  "tested_on": {
+    "description": "118 residents of 19 care homes in Hong Kong, aged 65 or older, with dementia or neurocognitive disorder of any type at stage 3 to 5 of the Global Deterioration Scale; mean age 83.9 and mean MoCA 9.6. By the paper, 61 of 118 (51.7%) had Alzheimer's disease and 21 (17.8%) vascular dementia; the other 36 (30.5%) had other types, among them mild cognitive impairment (number not given). 35 of 118 were at stage 3, mild cognitive decline. The entry's other two groups (118 more people) got acupressure, alone or with acupuncture."
+  },
+  "method": {
+    "description": "Randomised, single-blind (assessors), parallel groups: acupuncture, 24 sessions over 12 weeks, with electrical stimulation at points on the front of the head and needles in the body, on top of usual care and medicines; or usual care alone. There was no sham acupuncture. The same registered trial also had an acupressure group and a group with both; the paper says that acupuncture and acupressure were planned as separate comparisons with the same control group. Primary outcome: change in the Montreal Cognitive Assessment.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean change from the start in MoCA (0 to 30, higher is better). Week 6: acupuncture 0.70 (n=59), usual care 0.14 (n=59). Week 12: acupuncture 0.60, usual care -0.25. The entry posts no test. The published paper gives a difference of 0.51 (95% confidence interval -0.74 to 1.75; P value 0.421) at week 6 and 0.81 (-0.42 to 2.04; P value 0.196) at week 12: not statistically significant. A secondary outcome favoured acupuncture: daily functioning (Modified Barthel Index, higher is better) at week 12, difference 4.12 (0.81 to 7.44; P value 0.015). Digit span, pain, depressive symptoms and sleep did not differ significantly. In a planned subgroup analysis that the authors call exploratory, MoCA favoured acupuncture at stage 4 (difference 3.21) but not at stages 3 or 5. Adverse events of any kind: 20 of 59 people with acupuncture and 9 of 59 with usual care (P value 0.024). In 12 people with acupuncture and none with usual care the paper relates them to the treatment; all of these were mild, most often bleeding or bruising. Serious adverse events: 5 of 59 with acupuncture and 3 of 59 with usual care; two deaths with acupuncture and none with usual care, which the paper calls unrelated to treatment. The entry also posts week 12 MoCA changes for acupressure (1.33, n=59) and for both together (0.40, n=59), without a test; this record does not judge them.",
+    "p_value": 0.196
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT04305951",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42870555/"
+  },
+  "url": "https://deepfind.com/r/DF000000113879",
+  "content_hash": "sha256:e171d7eef32596e0d95501e8af1d426a64007fb78134fc498e36dee45a749636"
+}

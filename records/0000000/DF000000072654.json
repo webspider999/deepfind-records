@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a correlation in tissue taken once after death, so it cannot follow the order of events in one person or test cause directly. It covers one brain region, one astrocyte marker and two microglia markers. Groups were small, with 5 people at tangle stage 0, and differed in age (mean 62 at stage 0, 76 to 89 in the other tangle stages) and sex. The authors note that other studies found increased neuronal COX-2 and ppRb in Alzheimer's cases. They put such discrepancies down mostly to disease state, brain area and methods."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC1308853",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1308853/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Maximal COX-2 and ppRb expression in neurons occurs during early Braak stages prior to the maximal activation of astrocytes and microglia in Alzheimer's disease.",
+      "authors": "Hoozemans JJ, van Haastert ES, Veerhuis R, Arendt T, Scheper W, Eikelenboom P et al.",
+      "journal": "Journal of neuroinflammation",
+      "year": "2005",
+      "doi": "10.1186/1742-2094-2-27",
+      "pmid": "16300681",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Findings",
+    "evidence_quote": "In contrast to in vitro studies, post mortem data do not support a causal relation between the activation of microglia and astrocytes and the expression of neuronal COX-2 and ppRb in the pathological cascade of AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2005-11"
+  },
+  "summary": "In post-mortem human brains from no to severe Alzheimer's pathology, more microglia and astrocyte staining went with fewer, not more, neurons positive for COX-2 and the cell cycle protein ppRb, the opposite of the authors' hypothesis (40 people, published paper).",
+  "claim": "In the temporal cortex of people across the stages of Alzheimer's pathology, neuronal expression of COX-2 and phosphorylated retinoblastoma protein (ppRb) is higher where microglia and astrocytes are more present and activated.",
+  "tested_on": {
+    "description": "Post-mortem brain tissue from the mid-temporal cortex of 40 people (12 men, 28 women, mean age 80), non-demented controls and Alzheimer's cases. By tangle stage (Braak), 5 were at stage 0, 16 at I to II, 10 at III to IV and 9 at V to VI.",
+    "sample_size": 40,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Correlation study in post-mortem tissue. Antibody staining measured the area covered by two microglia markers (KP1 and CR3/43) and one astrocyte marker (GFAP). Neurons positive for COX-2, an inflammation enzyme, and for ppRb, a cell cycle protein, were counted in 2 mm^2 of cortex. Groups were compared by Braak stage for tangles and for amyloid deposits, and the glial and neuronal markers were correlated with each other.",
+    "design": "post-mortem correlation study"
+  },
+  "outcome": {
+    "description": "The published paper reports a significant negative correlation between KP1 staining and neurons positive for ppRb (-0.414, p = 0.007) or COX-2 (-0.366, p = 0.020). The abstract reports the same direction for the other two glial markers. The glial markers rose with pathology and were significantly higher at tangle stage V to VI than at stage 0 (KP1 p = 0.001, CR3/43 p = 0.008, GFAP p < 0.001). Neuronal COX-2 and ppRb were highest in the earliest stages. They did not differ significantly between tangle stages and were significantly lower at amyloid stage C than at stage A. The authors conclude that it is \"very unlikely that activation of microglia or astrocytes cause neuronal expression of COX-2 and ppRb in AD\". They add that they cannot exclude a role of glia in regulating these proteins at later stages."
+  },
+  "failure_type": "opposite_result",
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "COX-2",
+    "retinoblastoma protein",
+    "microglia",
+    "astrocytes",
+    "post-mortem brain",
+    "neuroinflammation"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "cyclooxygenase-2 (COX-2)"
+    },
+    {
+      "type": "protein",
+      "name": "phosphorylated retinoblastoma protein (ppRb)"
+    },
+    {
+      "type": "other",
+      "name": "activated microglia and astrocytes"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/16300681/"
+  },
+  "id": "DF000000072654",
+  "url": "https://deepfind.com/r/DF000000072654",
+  "content_hash": "sha256:3c68bfa5c97f21dc0a684109edd9de949c7d7983b4c75e57df9ffb4af7824384",
+  "field": "Medicine"
+}

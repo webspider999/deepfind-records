@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors calculated a power of 80.3% for a relative risk of 1.37, so a smaller effect could have been missed. Controls were on average about nine years younger than patients, so some may still develop the disease. The analysis was adjusted for sex only, not for age or for carrying the APOE e4 gene variant, which the authors name as a limitation. They cite an earlier study in which rs4880 mattered together with APOE e4, and this was not tested here. Age at onset, disease progression and SOD2 enzyme activity were not examined. It covers one variant of the gene in one Greek hospital population."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9600469",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9600469/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Analysis of SOD2 rs4880 Genetic Variant in Patients with Alzheimer's Disease.",
+      "authors": "Siokas V, Stamati P, Pateraki G, Liampas I, Aloizou AM, Tsirelis D et al.",
+      "journal": "Current issues in molecular biology",
+      "year": "2022",
+      "doi": "10.3390/cimb44100302",
+      "pmid": "36286017",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; numbers in full text, section Results, and Table 3",
+    "evidence_quote": "Based on our findings, SOD2 rs4880 does not appear to play a determining role in the risk of developing AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-09"
+  },
+  "summary": "In a Greek case-control study, the gene variant SOD2 rs4880 was not significantly associated with Alzheimer's disease in any of five genetic models (odds ratio per C allele 0.95, 95% interval 0.76 to 1.19), without adjustment for age or APOE (641 people, published paper).",
+  "claim": "The SOD2 rs4880 (C47T) gene variant is associated with the risk of Alzheimer's disease in people in Greece.",
+  "tested_on": {
+    "description": "320 people with probable Alzheimer's disease (NINCDS/ADRDA criteria, 33.8% male, mean age 78.88 years) from the neurology department of a university hospital in Larissa, Central Greece, and 321 healthy volunteers with normal cognitive screening (55.8% male, mean age 69.72 years).",
+    "sample_size": 641,
+    "sample_unit": "people (320 with Alzheimer's disease, 321 healthy controls)"
+  },
+  "method": {
+    "description": "Case-control genetic association study. DNA from blood was typed for rs4880, a variant that changes one amino acid in the antioxidant enzyme SOD2, by staff who did not know who had the disease. Odds ratios were calculated under five models of inheritance, with T as the reference allele, first unadjusted and then adjusted for sex. Men and women were also analysed separately.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association in any model: per C allele (log-additive) odds ratio 0.95 (95% interval 0.76 to 1.19, p = 0.65), dominant 1.03 (0.72 to 1.47), recessive 0.85 (0.59 to 1.22) over-dominant 1.15 (0.85 to 1.57), and co-dominant 1.10 (0.75 to 1.60) for T/C and 0.90 (0.58 to 1.40) for C/C, each against T/T. The C allele made up 49% of alleles in patients and 50% in controls. Genotypes T/T, T/C and C/C were found in 25%, 53% and 22% of patients and in 25%, 49% and 26% of controls. Adjustment for sex and separate analyses of men and women gave no statistically significant result either. The authors conclude that the variant does not appear to play a determining role in the risk of Alzheimer's disease, and call for larger studies. They note that earlier studies of this variant disagreed.",
+    "p_value": 0.65,
+    "effect": {
+      "measure": "odds ratio of Alzheimer's disease per C allele of rs4880, log-additive model, unadjusted (above 1 = higher odds)",
+      "value": 0.95,
+      "interval_low": 0.76,
+      "interval_high": 1.19,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "SOD2",
+    "rs4880",
+    "superoxide dismutase",
+    "oxidative stress",
+    "genetic association"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "SOD2 (rs4880)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36286017/"
+  },
+  "id": "DF000000109223",
+  "url": "https://deepfind.com/r/DF000000109223",
+  "content_hash": "sha256:e49d35ccd319331796147715f6333b4c8f5fb5821f739d68d9eacb8e2639887f",
+  "field": "Medicine"
+}

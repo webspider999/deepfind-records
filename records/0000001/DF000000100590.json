@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Activity was self-reported and measured only once, which the authors say can hide a true association. The intervals are wide enough that a moderately lower or higher risk is not ruled out. The study covers middle-aged Finnish men and not women, other ages or other populations. There were too few cases in the first 10 years to study short-term risk. It did not test an exercise programme, other forms of dementia separately, or other health effects of activity."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7988584",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7988584/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Physical activity may not be associated with long-term risk of dementia and Alzheimer's disease.",
+      "authors": "Kunutsor SK, Laukkanen JA, Kauhanen J, Willeit P",
+      "journal": "European journal of clinical investigation",
+      "year": "2021",
+      "doi": "10.1111/eci.13415",
+      "pmid": "32991743",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; numbers in full text, section 3.2 and Tables 2 and 3",
+    "evidence_quote": "In middle-aged Caucasian men, various physical activity exposures were not associated with all-cause dementia or AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-03"
+  },
+  "summary": "In a Finnish cohort of 2394 middle-aged men followed for a median of 24.9 years, more physical activity, as the men reported it once at the start, was not significantly associated with a lower risk of Alzheimer's disease (128 cases) or of any dementia (208 cases) (published paper).",
+  "claim": "Middle-aged men who report more physical activity have a lower risk of developing Alzheimer's disease or dementia of any cause over the following decades than men who report less.",
+  "tested_on": {
+    "description": "2394 men from eastern Finland in the population-based Kuopio Ischaemic Heart Disease study, aged 42 to 61 when selected (mean age 53) and with good cognitive function at the start. Baseline examinations took place from 1984 to 1989.",
+    "sample_size": 2394,
+    "sample_unit": "men"
+  },
+  "method": {
+    "description": "Prospective cohort study. Activity in leisure time and at work over the previous 12 months was reported once, at the start. Men were split into thirds by total activity, by conditioning leisure activity such as walking, skiing or cycling, and by all leisure activity. Dementia and Alzheimer's disease up to the end of 2013 came from yearly cognitive screening and national health records, reviewed by a panel of physicians. Risks were compared by Cox regression, adjusted for age, body mass index, blood pressure, smoking, diabetes, cholesterol, alcohol, heart disease and an inflammation marker.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association. For Alzheimer's disease, comparing the most with the least active third, the adjusted hazard ratio (above 1 = higher risk in the more active) was 1.19 (95% interval 0.76 to 1.85) for total activity. It was 0.98 (0.64 to 1.49) for conditioning leisure activity and 1.22 (0.77 to 1.93) for all leisure activity. For dementia of any cause the ratios were 0.97 (0.69 to 1.38), 0.96 (0.69 to 1.34) and 1.13 (0.80 to 1.61). The middle thirds did not differ significantly from the lowest either. Results were consistent among men followed for at least 10 years and after leaving out men with earlier heart disease. The authors conclude that activity was not associated with dementia or Alzheimer's disease in these men, and that protective associations in earlier studies \"could be attributed to reverse causation\", meaning that early disease lowers activity.",
+    "p_value": 0.45,
+    "effect": {
+      "measure": "adjusted hazard ratio of Alzheimer's disease, most active third against least active third by total physical activity (above 1 = higher risk in the more active)",
+      "value": 1.19,
+      "interval_low": 0.76,
+      "interval_high": 1.85,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "physical activity",
+    "exercise",
+    "midlife risk factors",
+    "cohort"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Physical activity"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32991743/"
+  },
+  "id": "DF000000100590",
+  "url": "https://deepfind.com/r/DF000000100590",
+  "content_hash": "sha256:00aaa405bf9bd0cb5c42ec46feaff8daf47a2cef403fa4f551b0a5bc53eb9684",
+  "field": "Medicine"
+}

@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers tau suppression started at 12 months, after the vascular changes are established, for 3 months, in one mouse line, and it does not show what happens in people. It does not cover earlier suppression: the authors cite an earlier report that doxycycline from a younger age can prevent vascular compromise in this model, so prevention is not ruled out, only reversal. Tangles and tau associated with blood vessels were not cleared by the treatment, so a benefit from removing tau from the vascular space itself remains possible. Groups held 6 mice and no power calculation is given, so smaller improvements could have been missed, and treatment effects on Vcam1 and on IgG labelling came close to significance at p = 0.06. Blood flow itself, cognition and survival were not reported here."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7436970",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7436970/",
+    "licence": "CC BY 4.0|PUBLICDOMAINZERO 1.0",
+    "original_labels": {
+      "title": "Tau reduction in aged mice does not impact Microangiopathy.",
+      "doi": "10.1186/s40478-020-01014-4",
+      "pmid": "32811565"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections Results, Suppressing tau expression is not sufficient to impact vascular remodeling and Blood brain barrier (BBB) compromise is not reversible in aged mice; p-values in the Figure 4, 5 and 6 legends",
+    "evidence_quote": "These data suggest that reduction of tau is insufficient to alter established microvascular complications including morphological alterations, enhanced expression of inflammatory genes involved in leukocyte adherence, and blood brain barrier compromise."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "Controlled experiment in 12-month-old male and female rTg4510 tau mice, 6 a group: 3 months of doxycycline chow cut total tau by nearly half and soluble tau to about a sixth, yet left vessel volume, blocked capillaries, adhesion molecules and barrier leakage unchanged (published paper).",
+  "claim": "Suppressing tau expression with doxycycline chow from 12 to 15 months of age, which lowers brain soluble tau, reverses established microvascular pathology in rTg4510 mice, namely increased blood vessel volume and length, capillaries without blood flow, raised cell adhesion molecule expression and blood-brain barrier leakage.",
+  "tested_on": {
+    "description": "rTg4510 mice, which express human tau with the P301L mutation from a tetracycline-repressible promoter, and wild-type littermates carrying one of the two transgenes. Equal numbers of male and female mice were randomised at 12 months of age to doxycycline chow (200 mg/kg) or standard chow, with 6 wild-type and 6 transgenic mice in each. A separate group of male transgenic mice was used for blood vessel isolation. Human temporal and frontal cortex from Alzheimer's disease, frontotemporal lobar degeneration and control cases was used for the vessel isolation work.",
+    "sample_size": 24,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment using a tetracycline-repressible tau transgene. Mice ate doxycycline chow or standard chow for 12 weeks, from 12 to 15 months of age. Brain vasculature was then imaged through a cranial window by two-photon microscopy after injection of fluorescein-labelled dextran, and blood vessel volume and length were measured and scaled to cortical thickness to allow for atrophy, while capillaries without red blood cell flow were counted. Tau was measured by western blotting of Triton X, sarkosyl soluble and sarkosyl insoluble fractions and in isolated brain vessels, with a cell biosensor assay for tau seeding activity. Expression of Vcam1, Icam1, Icam2, Serpine1 and Mmp-9 was measured by quantitative PCR, blood-brain barrier leakage by IgG staining of cortex, and the tight junction proteins ZO-1 and occludin by western blot. Groups were compared by two-way analysis of variance for genotype and treatment with Sidak correction, or by t-tests.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that doxycycline reduced total tau burden by nearly half (45% plus or minus 11% of untreated levels) and significantly reduced soluble tau, to 16.4% plus or minus 4.7% of untreated levels in the Triton X fraction (p = 0.001) and 15.3% plus or minus 10% in the sarkosyl soluble fraction (p = 0.0002), but did not significantly reduce sarkosyl insoluble tau (79.7% plus or minus 33%, p = 0.31), while neuronal NeuN levels were unchanged. Despite this, blood vessel volume and length stayed raised in transgenic mice and were not altered by treatment (treatment p = 0.4 and p = 0.74, genotype p = 0.04 and p = 0.007). The proportion of vessels without red blood cell flow stayed raised (genotype p < 0.0001, treatment p = 0.19). Vcam1, Icam1 and Serpine1 expression stayed raised in treated transgenic mice (treatment p = 0.06, 0.90 and 0.16), cortical IgG labelling stayed raised (genotype p < 0.0001, treatment p = 0.06) and occludin stayed reduced (genotype p = 0.003, treatment p = 0.71). Tau associated with isolated blood vessels was not reduced by treatment and kept its seeding activity. Doxycycline itself did not change Mmp-9 expression (treatment p = 0.36). The authors conclude that reducing tau is insufficient to alter established microvascular complications, and that strategies targeting tau in the vascular space may be needed.",
+    "p_value": 0.19
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "tauopathy",
+    "tau reduction",
+    "microangiopathy",
+    "blood-brain barrier",
+    "rTg4510 mice",
+    "animal study"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "tau"
+    },
+    {
+      "type": "method",
+      "name": "doxycycline suppression of a tetracycline-repressible tau transgene"
+    },
+    {
+      "type": "model",
+      "name": "rTg4510 mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32811565/"
+  },
+  "id": "DF000000098262",
+  "url": "https://deepfind.com/r/DF000000098262",
+  "content_hash": "sha256:d50b26c81b48b791764eb8bd080995fb1e561460484fa3c8ec8dcafb85890278",
+  "field": "Medicine"
+}

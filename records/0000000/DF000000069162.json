@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors name the small sample and low statistical power as a limitation, and no power calculation was made beforehand. Several CAA signs were more frequent in the impaired group without reaching significance, so an association is not ruled out. There were no people without Alzheimer's disease or CAA, and the authors say that a narrow range of markers within the groups may have hidden an association. Only two patients met the criteria for both Alzheimer's disease and probable CAA. The visual tests are screening tools. White matter integrity was not measured, and the authors say that such measures may be more sensitive. The study looked at one point in time and mostly at mild stages."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12450703",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12450703/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Visuospatial processing in patients with Alzheimer's disease and cerebral amyloid angiopathy.",
+      "authors": "Costa AS, Albrecht M, Ridwan H, Schulz JB, Reetz K, Pinho J",
+      "journal": "Frontiers in neurology",
+      "year": "2025",
+      "doi": "10.3389/fneur.2025.1647079",
+      "pmid": "40990034",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers in full text, section Results, Tables 1 and 3",
+    "evidence_quote": "We found no association between impairment in low- to mid-level visual cortical functions or visuoconstruction tasks and specific measures of CAA or AD pathology."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "In a small study of people with Alzheimer's disease, amyloid in brain blood vessels (CAA) or both, impaired visual processing was not significantly associated with spinal fluid markers of Alzheimer's or MRI markers of CAA (20 impaired against 10 unimpaired people, published paper).",
+  "claim": "In people with Alzheimer's disease or cerebral amyloid angiopathy, impairment on tests of low- to mid-level visual processing is associated with cerebrospinal fluid markers of Alzheimer's disease or with MRI markers of cerebral amyloid angiopathy.",
+  "tested_on": {
+    "description": "30 patients in Germany aged 50 or over (mean 69.6 years, 19 men) in the CAADMI study. Of these, 20 met criteria for Alzheimer's disease, 9 had probable and 16 possible cerebral amyloid angiopathy (CAA), which is amyloid in the walls of brain blood vessels. Most (23) had mild cognitive impairment. Atypical Alzheimer's disease, such as posterior cortical atrophy, was excluded.",
+    "sample_size": 30,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison at the start of a prospective observational study. Two screening tests of basic visual processing (CORVIST and L-POST) sorted patients into impaired (20) and unimpaired (10). The groups were compared on diagnosis, spinal fluid amyloid and tau, MRI signs of CAA such as microbleeds and iron deposits on the brain surface, and brain volumes and cortical thickness. Correlations were corrected for multiple comparisons. Copying of figures (visuoconstruction) was also tested.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between impaired and unimpaired patients in any marker. For spinal fluid, p was 0.843 for amyloid beta 1-42, 0.367 for total tau and 0.566 for phosphorylated tau. An abnormal total tau was found in 13 of 20 against 3 of 10 (p = 0.121). Alzheimer's diagnosis was about as frequent in both groups (13 of 20 against 7 of 10, p = 1.000). Probable CAA was found in 8 of 20 against 1 of 10 (p = 0.204), strictly lobar microbleeds in 13 against 4 (p = 0.255) and iron deposits on the brain surface in 7 against 1 (p = 0.210). Impairment went with worse performance on figure copying (correlation -0.55, p < 0.05). Better figure copying went with larger volume and thicker cortex in the occipital lobe, also after correction for multiple comparisons, but not with markers of CAA or Alzheimer's disease. The authors conclude that such impairment is \"not independently associated with markers of CAA or AD\" and should not be used as the sole clinical sign of either."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "cerebral amyloid angiopathy",
+    "visuospatial processing",
+    "cerebrospinal fluid biomarkers",
+    "MRI"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "tests of low- to mid-level visual processing (CORVIST, L-POST)"
+    },
+    {
+      "type": "condition",
+      "name": "Cerebral Amyloid Angiopathy"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40990034/"
+  },
+  "id": "DF000000069162",
+  "url": "https://deepfind.com/r/DF000000069162",
+  "content_hash": "sha256:1d34df15346019de3305be220269fe7d9b9727722f6ef18d2378f185e4a7c8e2",
+  "field": "Medicine"
+}

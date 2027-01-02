@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The two groups were small. The authors calculated power after the study and judged the samples large enough, but they give one power figure per regression model, not one for the reserve score alone. They note that the earlier study's sample was considerably larger. ADNI participants are highly educated, which the authors say limits how far the findings apply to the general population. The study looked at one point in time, one brain region and one MRI measure, which the authors say may not be sensitive enough. The reserve score explained 55% of the shared variance of its three parts and may be affected by current impairment. Middle-aged people, dementia, and protection of memory or daily function by cognitive reserve were not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7081775",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7081775/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Cognitive Reserve Is Not Associated With Hippocampal Microstructure in Older Adults Without Dementia.",
+      "authors": "Kalzendorf J, Brueggen K, Teipel S",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2019",
+      "doi": "10.3389/fnagi.2019.00380",
+      "pmid": "32226374",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusion; numbers in section Results, Tables 2 to 4",
+    "evidence_quote": "We did not find an association of CR and hippocampal GM MD in healthy participants and in LMCI patients."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "Older people without dementia who had more cognitive reserve, a score from education, occupation and a reading test, did not have significantly better preserved hippocampal tissue on diffusion MRI, whether cognitively normal or with late mild cognitive impairment (52 and 38 people, published paper).",
+  "claim": "Higher cognitive reserve is associated with lower mean diffusivity of hippocampal grey matter, a sign of better preserved tissue, in older people with normal cognition or late mild cognitive impairment.",
+  "tested_on": {
+    "description": "Older people without dementia from the ADNI study: 52 with normal cognition (27 women, mean age 73.6, 15 amyloid positive) and 38 with late mild cognitive impairment (13 women, mean age 75.1, 26 amyloid positive). Mean education was 16.4 and 16.5 years.",
+    "sample_size": 90,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional analysis of already collected ADNI data. Cognitive reserve was one score combining years of education, recent occupation and a word reading test (ANART). Mean diffusivity, how freely water moves in tissue, was measured in hippocampal grey matter with diffusion MRI, where higher values suggest more damage. Amyloid status came from florbetapir-PET. Linear regressions were run in each group separately, adjusted for age, gender and memory score, and for study phase in the impaired group. Hippocampal volume was analysed for comparison.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between cognitive reserve and hippocampal mean diffusivity in people with late mild cognitive impairment (standardised coefficient 0.03, p = 0.86) or normal cognition (0.04, p = 0.77). Amyloid status did not significantly change the association (interaction p = 0.68 and 0.96). Cognitive reserve was not significantly associated with hippocampal volume either (p = 0.95 and 0.92). Using years of education alone did not change the results substantially. Amyloid positivity itself went with higher diffusivity in the impaired group (p = 0.04). The authors say they could not replicate, in older people, the link between education and hippocampal diffusivity that Piras and colleagues found in middle-aged adults in 2011. They conclude that cognitive reserve does not seem to prevent or compensate early hippocampal damage in older healthy people."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "cognitive reserve",
+    "hippocampus",
+    "diffusion MRI",
+    "mild cognitive impairment",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "cognitive reserve"
+    },
+    {
+      "type": "method",
+      "name": "hippocampal mean diffusivity (diffusion tensor imaging)"
+    },
+    {
+      "type": "condition",
+      "name": "mild cognitive impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32226374/"
+  },
+  "id": "DF000000096710",
+  "url": "https://deepfind.com/r/DF000000096710",
+  "content_hash": "sha256:347fe90b89a1c4c277a3fb717142d3ccd3016db367ae6bcc4e652685ae196398",
+  "field": "Medicine"
+}

@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One dose for four months. Only 19 participants had Alzheimer's disease, and the paper gives no separate result for them. The authors call the sample small, particularly for Alzheimer's disease, and say that the mood and daily living scales may have lacked sensitivity. Smaller effects, longer treatment, other doses, prevention in people without cognitive problems and effects by APOE4 status (not recorded) are not covered. On average both groups took 75.6% of their capsules."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4632767",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4632767/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "No Effect of Omega-3 Fatty Acid Supplementation on Cognition and Mood in Individuals with Cognitive Impairment and Probable Alzheimer's Disease: A Randomised Controlled Trial.",
+      "authors": "Phillips MA, Childs CE, Calder PC, Rogers PJ",
+      "journal": "International journal of molecular sciences",
+      "year": "2015",
+      "doi": "10.3390/ijms161024600",
+      "pmid": "26501267",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, first paragraph; Tables 2 and 3",
+    "evidence_quote": "Although supplementation with omega-3 PUFAs raised plasma DHA and EPA concentrations, no significant treatment effects or treatment by month effects were found for any of the measures of cognitive function and mood."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015-10"
+  },
+  "summary": "Randomised double-blind trial: 4 months of omega-3 capsules (625 mg DHA and 600 mg EPA a day) did not significantly change cognition or mood scores against olive oil in people with cognitive impairment without dementia (57) or Alzheimer's disease (19) (76 people, published paper).",
+  "claim": "Taking 625 mg DHA and 600 mg EPA a day for four months improves cognition or mood, compared with olive oil capsules, in people with cognitive impairment no dementia or probable Alzheimer's disease.",
+  "tested_on": {
+    "description": "76 people in the UK (55.3% women, mean age 71.1 years): 57 with cognitive impairment no dementia, recruited from the community, and 19 with Alzheimer's disease by NINCDS-ADRDA criteria from memory clinics in Bristol, with a Mini Mental State Examination score between 16 and 30 and on a stable dose of a cholinesterase inhibitor.",
+    "sample_size": 76,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Randomised, double-blind, placebo-controlled trial. 37 people received two capsules a day with a total of 625 mg DHA and 600 mg EPA, and 39 received olive oil capsules, for four months. Participants with Alzheimer's disease stayed on their cholinesterase inhibitor. The six primary measures were two versions of the Mini Mental State Examination, immediate, delayed and recognition verbal memory, and mood on the depression cards (BASDEC). Tests were given at baseline, month 1 and month 4 and compared by repeated measures analysis of variance with the baseline score as covariate and the last observation carried forward. Results for the two diagnoses were combined.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant effect of treatment on any of the six primary measures: the two Mini Mental State versions (p = 0.711 and p = 0.576), immediate verbal memory (p = 0.499), delayed verbal memory (p = 0.463), recognition verbal memory (p = 0.463) and mood (p = 0.548). The treatment by month interactions were not significant either (p from 0.200 to 0.998). None of the five secondary measures differed significantly. The closest was visual memory (p = 0.095), in favour of omega-3, which the authors regard as a chance finding. Blood levels did rise in the omega-3 group, by a mean of 137.5% for EPA and 38.1% for DHA. The authors conclude that the supplements raised blood levels but did not benefit cognition or mood, and also that it remains unclear whether the treatment is worthwhile."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "cognitive impairment no dementia",
+    "omega-3 fatty acids",
+    "dietary supplement",
+    "cognition",
+    "mood"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "omega-3 docosahexaenoic acid (DHA)"
+    },
+    {
+      "type": "drug",
+      "name": "eicosapentaenoic acid"
+    },
+    {
+      "type": "condition",
+      "name": "cognitive impairment no dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/26501267/"
+  },
+  "id": "DF000000085167",
+  "url": "https://deepfind.com/r/DF000000085167",
+  "content_hash": "sha256:845abd1c71d8234210fcba27218cde69c4843c8412cda85448b59cecd94e2963",
+  "field": "Medicine"
+}

@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result compares the two peptides. It does not mean that amyloid beta 1-43 is unrelated to amyloid in the brain: the correlation was strong. Only nine amyloid scans were clearly positive. The paper gives no confidence intervals for the differences between correlations, so small differences are not ruled out. It followed nobody over time, so it does not show which peptide better predicts later dementia. Cognitively normal people without complaints and people with dementia were not studied. The authors name the different scanners and the smaller groups per cohort as limitations."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5293760",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5293760/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Cerebrospinal Fluid Levels of Amyloid Beta 1-43 Mirror 1-42 in Relation to Imaging Biomarkers of Alzheimer's Disease.",
+      "authors": "Almdahl IS, Lauridsen C, Selnes P, Kalheim LF, Coello C, Gajdzik B et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2017",
+      "doi": "10.3389/fnagi.2017.00009",
+      "pmid": "28223932",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, Tables 3 to 6",
+    "evidence_quote": "None of the studied correlations between CSF Aβ43/42 and imaging biomarkers were significantly different for the two Aβ peptides when controlling for multiple testing."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017"
+  },
+  "summary": "In people with memory complaints or mild cognitive impairment, the spinal fluid marker amyloid beta 1-43 did not relate significantly better than amyloid beta 1-42 to amyloid scans, brain MRI or glucose scans, although both tracked amyloid scans strongly (89 people, published paper).",
+  "claim": "In people without dementia who have subjective cognitive decline or mild cognitive impairment, the level of amyloid beta 1-43 in cerebrospinal fluid is more closely related to imaging markers of Alzheimer's disease (amyloid PET, MRI and glucose PET) than the level of amyloid beta 1-42.",
+  "tested_on": {
+    "description": "89 people aged 40 to 79 from two cohorts at one hospital memory clinic in Norway: 34 with subjective cognitive decline (complaints but normal test scores), 51 with mild cognitive impairment and four whose earlier complaints had resolved. Some were recruited through advertisements. None had dementia.",
+    "sample_size": 89,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study. Amyloid beta 1-43 and 1-42 were measured in cerebrospinal fluid with separate laboratory tests (ELISA). Forty people had an amyloid PET scan with 18F-flutemetamol. All had structural MRI, 49 had diffusion MRI of white matter, and most had a glucose PET scan. For each imaging measure, the correlation with one peptide was compared with the correlation with the other by a z test, with and without adjustment for age. The two cohorts used different scanners, so most imaging was analysed per cohort.",
+    "design": "cross-sectional diagnostic marker study"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the correlations with imaging differed significantly between the two peptides after correction for multiple testing. Age-adjusted correlations with average amyloid PET uptake were -0.73 for amyloid beta 1-43 and -0.74 for 1-42 (39 people). Both predicted a positive amyloid scan with an area under the curve of 0.97. Both correlated with hippocampal volume in one cohort (age-adjusted 0.33 and 0.30). One white matter measure (fractional anisotropy in the cingulum) was more closely related to amyloid beta 1-42 (0.40 against 0.18, p = 0.01), but this did not survive correction. In favour of amyloid beta 1-43, it added significantly to phosphorylated tau in separating mild cognitive impairment from subjective decline (p = 0.03), while 1-42 did not (p = 0.09). The authors conclude that, for imaging, amyloid beta 1-43 does not appear to add value over amyloid beta 1-42."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "cerebrospinal fluid",
+    "biomarkers",
+    "amyloid beta 1-43",
+    "amyloid PET",
+    "mild cognitive impairment",
+    "subjective cognitive decline"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Amyloid beta 1-43"
+    },
+    {
+      "type": "protein",
+      "name": "Amyloid beta 1-42"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28223932/"
+  },
+  "id": "DF000000087689",
+  "url": "https://deepfind.com/r/DF000000087689",
+  "content_hash": "sha256:e63cb46a00a14cc5593c1b52a508aaf4a1d30954aadd6735fb5367432558e307",
+  "field": "Medicine"
+}

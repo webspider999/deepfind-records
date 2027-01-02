@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One centre, a small group and missing data, which the authors say limit statistical power. The patients with epilepsy had started antiseizure medication, on average, more than 6 months before the spinal fluid was taken, and the authors say this may have altered the markers. Only patients with overt seizures that responded to medication were included, so silent epileptic activity was not covered. It does not cover later dementia, inherited Alzheimer's disease, or markers that were not measured, such as cytokines and amyloid oligomers."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8369500",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8369500/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "CSF in Epileptic Prodromal Alzheimer's Disease: No Diagnostic Contribution but a Pathophysiological One.",
+      "authors": "Cretin B, Bousiges O, Hautecloque G, Philippi N, Blanc F, Dibitonto L et al.",
+      "journal": "Frontiers in neurology",
+      "year": "2021",
+      "doi": "10.3389/fneur.2021.623777",
+      "pmid": "34413819",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section CSF Features and Table 2",
+    "evidence_quote": "Our study did not show any significant differences in CSF biomarkers regarding neurodegeneration, albumin levels, and inflammation between epADs and nepADs."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "In a retrospective comparison of people with prodromal Alzheimer's disease, no spinal fluid marker differed significantly between those with and without epilepsy, and the best cut-off told the two groups apart poorly (67 people, 29 with epilepsy, published paper).",
+  "claim": "In people with sporadic prodromal Alzheimer's disease, routine cerebrospinal fluid analysis (amyloid, tau, proteins and inflammation markers) can tell patients who have epilepsy from those who do not.",
+  "tested_on": {
+    "description": "67 people with sporadic Alzheimer's disease at the mild cognitive impairment stage, confirmed by cerebrospinal fluid markers, from one hospital memory centre in Strasbourg, France, seen between 2009 and 2017. 29 had epilepsy (mean age at diagnosis 72.8) and 38 did not (67.5).",
+    "sample_size": 67,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective comparison. Epilepsy was diagnosed from recurrent typical spells, no other explanation, and response to antiseizure medication. Cerebrospinal fluid was tested for amyloid beta 42 and 40, phosphorylated and total tau and their ratios, and for proteins, albumin, antibodies and white cells. The two groups were compared, a ROC curve was used to look for a cut-off, and markers were also related to findings on EEG (brain wave recording). Amyloid beta 40 was available for 22 patients with epilepsy and 27 without.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between patients with and without epilepsy in any spinal fluid marker. Amyloid beta 42 averaged 600 against 523.5 ng/l (p = 0.1), phosphorylated tau 90 against 96 ng/l (p = 0.9) and total tau 650 against 695 ng/l (p = 0.9). Protein, albumin, antibody and white cell results also did not differ significantly. The best single marker was amyloid beta 40, with a sensitivity of 63.6% (interval 40.9 to 81.8) and a specificity of 66.7% (48.15 to 81.5), which the authors call poor. Two links with EEG findings were significant: higher amyloid beta 42 with epilepsy-type discharges and higher amyloid beta 40 with delta slowing (both p = 0.03). The patients with epilepsy were older, more often had high blood pressure (p = 0.01) and had more white matter changes on MRI (p = 0.05). The authors conclude that these markers cannot be used to identify epilepsy in Alzheimer's disease, though high amyloid beta 40 may be a warning sign."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "epilepsy",
+    "cerebrospinal fluid",
+    "biomarkers",
+    "mild cognitive impairment",
+    "diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "cerebrospinal fluid biomarker analysis"
+    },
+    {
+      "type": "condition",
+      "name": "Epilepsy"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34413819/"
+  },
+  "id": "DF000000102918",
+  "url": "https://deepfind.com/r/DF000000102918",
+  "content_hash": "sha256:edc8fcf7dc06fbaef9b2ad603ef7fc0ab3df0ad6fff9aa25f79bc61d1babbcf1",
+  "field": "Medicine"
+}

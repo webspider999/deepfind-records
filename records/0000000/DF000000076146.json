@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a small subset picked after the trial by memory test score and statin use, and the authors call it exploratory. The planned primary endpoint, change in ADAS-Cog 11 score, is not reported in the paper, neither for all the people randomised nor for the subset, and only selected subscores are shown. The authors say that K-MMSE scores alone cannot confirm subjective memory decline or rule out objective impairment in this subset. It does not cover people with Alzheimer's disease or mild cognitive impairment as diagnosed groups, treatment longer than 12 weeks, or smaller effects that so few people could not show."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13764964",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13764964/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Efficacy and Safety of Cuban Policosanol on Cognitive Function and Antioxidant Status in Adults with Subjective Memory Decline: A 12-Week Randomized, Double-Blinded, Placebo-Controlled Multicenter Trial.",
+      "authors": "Cho KH, Lee YB, Kang MJ, Yadav D",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18213496",
+      "pmid": "43030126",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Results; full text, section 3.2.4 and Table 5",
+    "evidence_quote": "However, between-group comparisons and baseline-adjusted ANCOVA did not demonstrate statistically significant differences in the selected cognitive outcomes."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-10"
+  },
+  "summary": "Randomised trial of Cuban policosanol 20 or 40 mg a day in adults with subjective memory decline found no statistically significant difference from placebo in selected cognitive scores after 12 weeks, in a subset chosen afterwards (56 people, published paper).",
+  "claim": "Cuban policosanol 20 or 40 mg a day for 12 weeks improves ADAS-Cog 11 language, K-MMSE place orientation and visual continuous performance test false-alarm scores more than placebo in adults with subjective memory decline and a K-MMSE score of 18 to 26.",
+  "tested_on": {
+    "description": "Adults aged 55 to 85 years with memory complaints at two hospitals in the Republic of Korea. The reported analysis covers 56 people with a K-MMSE score of 18 to 26 who did not take statins. They were not diagnosed with Alzheimer's disease.",
+    "sample_size": 56,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "RAYDELP1, a 12-week randomised, double-blinded, placebo-controlled trial. 151 people were randomised to placebo (50), policosanol 20 mg a day (50) or 40 mg a day (51). The paper reports a post hoc exploratory subset of placebo (19), 20 mg (18) and 40 mg (19). Changes from baseline to week 12 were compared between the three groups by analysis of variance or Kruskal-Wallis test, and by analysis of covariance adjusted for baseline. There was no correction for multiple testing.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant between-group difference in the selected cognitive outcomes. ADAS-Cog 11 language (lower is better) changed by -0.79 points on placebo, -1.17 on 20 mg and -0.95 on 40 mg (between-group p = 0.8547, baseline-adjusted p = 0.3221). K-MMSE place orientation (higher is better) changed by +0.32, +0.94 and +0.47 (p = 0.0958, adjusted p = 0.3067). Visual test false-alarm errors changed by -5.58, -3.83 and -6.21 (p = 0.7604, adjusted p = 0.6594). Within the policosanol groups the changes from baseline were significant for language and place orientation at both doses, and for false alarms at 20 mg. Change in HDL cholesterol differed between the groups in favour of policosanol (p = 0.0124). Activity of the antioxidant enzyme SOD rose within the 40 mg group (p = 0.0109) but did not differ between groups (p = 0.5802). The authors say policosanol was well tolerated, and that it may have beneficial effects on selected aspects of cognition that need confirmation in a larger study."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "subjective memory decline",
+    "policosanol",
+    "dietary supplement",
+    "cognition",
+    "randomised trial"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Policosanol"
+    },
+    {
+      "type": "condition",
+      "name": "Subjective memory decline"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/43030126/"
+  },
+  "id": "DF000000076146",
+  "url": "https://deepfind.com/r/DF000000076146",
+  "content_hash": "sha256:f0f4b8200f5e5312ba9fee4c359d4793d551d08cf22de4764dad6af20168bbf8",
+  "field": "Medicine"
+}

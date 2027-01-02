@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers one blood marker in two Swedish cohorts. Education was compared as two groups, not as years. Betula had two time points only, and the reported models do not include an interaction of education with time. The authors say differences may be harder to detect in younger people and may appear only at older ages. They had no data on kidney function or anaemia, which can influence the marker. The result does not concern dementia risk or cognitive performance."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13736553",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13736553/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Stable episodic memory and higher education do not influence the rate of Alzheimer's disease pathology as measured by plasma p-tau217.",
+      "authors": "Avelar-Pereira B, Spotorno N, Dolado AO, Bali D, Adolfsson AN, Mattsson-Carlgren N et al.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "year": "2026",
+      "doi": "10.1002/alz.71920",
+      "pmid": "42982738",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.2 and Table 4; replication in section 3.3",
+    "evidence_quote": "Together, these findings provide no evidence for an association between educational attainment and plasma p‐tau217."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-11"
+  },
+  "summary": "Swedish population study of adults over 50: higher education had no statistically significant association with plasma p-tau217, a blood marker of Alzheimer's changes, or with its rise with age (1005 people, published paper).",
+  "claim": "Higher educational attainment is associated with lower plasma p-tau217 or with a smaller rise in plasma p-tau217 with age in adults over 50 from the general population.",
+  "tested_on": {
+    "description": "1005 adults over 50 without dementia at the start (mean age 68.30, 55.4% female) from the population-based Betula study in Umeå, Sweden. 526 of them gave a second blood sample about 10 years later. A second cohort was 388 cognitively unimpaired people over 50 from the Swedish BioFINDER-2 study.",
+    "sample_size": 1005,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study with stored plasma samples, 1531 in Betula. Education was split into higher and lower at the median of each age group. Mixed-effects models related log-transformed p-tau217 to time, age, sex, education group and the interaction of age with education. Higher p-tau217 points to more Alzheimer's changes. The age by education test was repeated in BioFINDER-2 with one sample per person.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between education group and p-tau217 in Betula (β = 0.0302, SE = 0.0198, p = 0.1277, where a positive value means higher p-tau217 with higher education). The interaction of age with education was not significant either (β = 0.00176, SE = 0.00203, p = 0.3859). In BioFINDER-2 the same interaction was not significant (β = -0.006, SE = 0.004, p = 0.14). In both cohorts p-tau217 was higher at older ages. The authors conclude that their findings do not support the notion that higher education protects against Alzheimer's changes in the brain as measured by this marker. They note that an earlier, larger study had found less p-tau217-defined Alzheimer's disease in people with higher education.",
+    "p_value": 0.1277
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "education",
+    "cognitive reserve",
+    "plasma p-tau217",
+    "blood biomarkers",
+    "Betula",
+    "BioFINDER-2"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Educational attainment"
+    },
+    {
+      "type": "protein",
+      "name": "Plasma phosphorylated tau 217 (p-tau217)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42982738/"
+  },
+  "id": "DF000000075758",
+  "url": "https://deepfind.com/r/DF000000075758",
+  "content_hash": "sha256:7bc3e00687ab0f24a481c76bfcf8fae469e51a1f52509557205e1a60a645f8a1",
+  "field": "Medicine"
+}

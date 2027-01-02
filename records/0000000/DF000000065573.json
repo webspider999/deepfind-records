@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Other doses, earlier or shorter supplementation, and supplementation begun after deficits appear are not covered. One supplemented dose was started at about 4.7 months and given for some 10 months in one mouse strain. The cognitive flexibility result is in female mice only. The authors name the low number of animals per group for the cholinergic cell counts, 3 to 4 per sex, genotype and diet. They also name the high variability of these counts in this strain. Their own counts found no genotype difference in cell number or density, so the study could not show a rescue of something it did not detect as impaired. The model carries trisomy and not Alzheimer's pathology itself. A study in mice does not show what happens in people with Down syndrome or Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11644426",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11644426/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Assessing the Benefit of Dietary Choline Supplementation Throughout Adulthood in the Ts65Dn Mouse Model of Down Syndrome.",
+      "doi": "10.3390/nu16234167",
+      "pmid": "39683562"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section 3 Results, radial arm water maze; section 4 Discussion",
+    "evidence_quote": "We found that Ch+ in adulthood failed to improve genotype-specific deficits in spatial learning."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "Controlled experiment in Ts65Dn mice (Down syndrome model of Alzheimer's): choline supplementation from 4.5 to 14 months did not improve the water maze spatial learning deficit (56 mice), but improved cognitive flexibility, weight and inflammation in females and glucose in males (published paper).",
+  "claim": "A choline supplemented diet of 5 g/kg, fed from about 4.5 to 14 months of age, lessens the spatial learning deficit of Ts65Dn mice, compared with a choline normal diet of 1.1 g/kg. This trisomy-related deficit involves the septum and hippocampus and was measured in the radial arm water maze.",
+  "tested_on": {
+    "description": "Trisomic Ts65Dn mice, the most commonly used rodent model of Down syndrome, and their disomic littermate controls, male and female, at a facility in the United States. Sixty-seven animals, 7 to 10 per sex, diet and genotype, started the diets at an average age of 4.7 months. They were killed at an average age of 14.3 months.",
+    "sample_size": 56,
+    "sample_unit": "mice in the maze analysis"
+  },
+  "method": {
+    "description": "Controlled animal experiment with 2 diets and 2 genotypes in both sexes. Mice were fed either a choline normal diet of 1.1 g/kg or a choline supplemented diet of 5 g/kg from 4.5 to 14 months of age. Spatial learning was tested in an 8 armed radial arm water maze with a hidden platform in a goal arm, 4 trials a day for 6 days, each up to 60 s. Scores were latency to the platform, arm entry errors, repeat entry errors, trials in which the platform was found, chaining events, and the ratio of correct to total arm entries. 4 animals that could not swim were excluded, leaving 56 for this analysis, 5 to 9 per sex, diet and genotype. Female mice also ran place preference and reverse place preference tasks in the automated IntelliCage system. Males were taken out of that testing because of aggression and wounds. Cholinergic neurons of the medial septum and vertical diagonal band were counted by unbiased stereology after choline acetyltransferase staining, in 3 to 4 animals per sex, genotype and diet. Body weight, food intake, fasting glucose, glucose tolerance and circulating cytokines were also measured. Main effects of genotype, diet, sex and time were tested by multivariate analysis of variance, with Bonferroni corrected follow-up tests.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that trisomic (3n) mice \"performed worse in every RAWM metric assessed, with no effects of diet on performance\", RAWM being the radial arm water maze. No test statistics for a diet effect on the maze are given. Across the 6 days trisomic mice took significantly longer to reach the platform than disomic littermates, F(1, 48) = 62.35, p < 0.0005. They found it in fewer trials, F(1, 48) = 49.15, p < 0.0005, and had a lower ratio of correct to total arm entries, F(1, 48) = 34.62, p < 0.0005. Cholinergic cell number and density in the medial septum and vertical diagonal band showed no significant difference by diet in either sex. The rotarod showed none between any groups. Other measures did change with choline. On day 1 of the reverse place preference task, supplemented females licked significantly more in the new corner (p < 0.0005) and visited it more (p = 0.001). They also made significantly fewer visits to the old corner, which the authors read as better cognitive flexibility. Supplemented females gained significantly less weight (p = 0.001). Fasting glucose was significantly lower in supplemented males (p = 0.021) but not in females (p = 0.187). In a subset of 3 to 5 animals per sex, diet and genotype, supplementation significantly lowered 10 of the 23 circulating cytokines measured in females, many of them pro-inflammatory, while no significant differences in cytokine levels were found in males. The authors conclude that adulthood supplementation benefits factors important for general well-being and related to Alzheimer's risk. They also conclude that the benefits of choline for this form of spatial learning and its circuitry are largely developmental."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Down syndrome",
+    "choline",
+    "dietary supplementation",
+    "Ts65Dn",
+    "spatial learning",
+    "basal forebrain cholinergic neurons"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "choline"
+    },
+    {
+      "type": "model",
+      "name": "Ts65Dn mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    },
+    {
+      "type": "condition",
+      "name": "Down Syndrome"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39683562/"
+  },
+  "id": "DF000000065573",
+  "url": "https://deepfind.com/r/DF000000065573",
+  "content_hash": "sha256:e16c02bf1cdb4b5a81e2477e206217b741d4fc4c387bfc08955984dc2eb79c39",
+  "field": "Medicine"
+}

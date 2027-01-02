@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "With five brains per group, sizeable differences in density could have been missed. The authors say that the data cannot be extrapolated to all patients with Alzheimer's disease and should be verified in more cases and brain areas. The controls were decades younger than the patients, and the authors say that gender or age may explain part of the variation between people. Only the neuropil of layer II was studied. Synapses on cell bodies, other layers and regions, synaptic proteins and receptors, and the time at which synapses are lost are not covered. The result does not mean that synapses are preserved overall in this region."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5834884",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5834884/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Three-dimensional analysis of synapses in the transentorhinal cortex of Alzheimer's disease patients.",
+      "authors": "Domínguez-Álvaro M, Montero-Crespo M, Blazquez-Llorca L, Insausti R, DeFelipe J, Alonso-Nanclares L",
+      "journal": "Acta neuropathologica communications",
+      "year": "2018",
+      "doi": "10.1186/s40478-018-0520-6",
+      "pmid": "29499755",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Synaptic density, and Table 3",
+    "evidence_quote": "Surprisingly, the analysis of the density, morphological features and spatial distribution of synapses in the neuropil showed no significant differences between AD and control samples."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-03"
+  },
+  "summary": "Electron microscopy of post-mortem brains: synapse density, size, shape and spacing in layer II of the transentorhinal cortex did not differ significantly between Alzheimer's disease and controls, with 5 brains per group, too few to rule out a difference (published paper).",
+  "claim": "In layer II of the transentorhinal cortex, synapses in Alzheimer's disease differ from those in people without neurological disease in number per volume, type, size, shape or spatial distribution.",
+  "tested_on": {
+    "description": "Post-mortem brain tissue from five people with Alzheimer's disease by neuropathology (80 to 94 years, Braak stages III to V, not all of them with dementia) and five people with no apparent neurological alterations (36 to 66 years). Samples came from three Spanish centres and were processed within 4 hours of death.",
+    "sample_size": 10,
+    "sample_unit": "people (post-mortem brains)"
+  },
+  "method": {
+    "description": "Post-mortem case-control comparison. Tissue between cell bodies (neuropil) in layer II was imaged in three dimensions with focused ion beam/scanning electron microscopy, three image stacks per brain. Software counted and reconstructed 4,646 synapses. Density, share of excitatory and inhibitory types, contact area, perimeter, curvature and distance to the nearest synapse were compared with Mann-Whitney tests. Cortical thickness was measured by light microscopy.",
+    "design": "case-control study of post-mortem tissue"
+  },
+  "outcome": {
+    "description": "The published paper reports a mean density of 0.37 synapses per cubic micrometre in Alzheimer's disease and 0.51 in controls, which was not a statistically significant difference (p = 0.22). The ranges were 0.16 to 0.49 and 0.41 to 0.75. The share of excitatory-type synapses was 94.47% in Alzheimer's disease and 95.64% in controls (p = 0.15). The distance to the nearest synapse was 881.50 nm and 791.54 nm (p = 0.42). Contact area, perimeter and curvature did not differ significantly (p > 0.05), and synapses were randomly distributed in both groups. In contrast, the transentorhinal cortex was significantly thinner in Alzheimer's disease, 1.74 mm against 2.66 mm, or 35% lower (p = 0.02). The authors conclude that the total number of synapses is dramatically reduced because the cortex is thinner, while the density, shape and spatial distribution of the remaining synapses are maintained.",
+    "p_value": 0.22
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "synapses",
+    "transentorhinal cortex",
+    "electron microscopy",
+    "post-mortem brain"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "synapse density"
+    },
+    {
+      "type": "method",
+      "name": "focused ion beam/scanning electron microscopy"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29499755/"
+  },
+  "id": "DF000000091278",
+  "url": "https://deepfind.com/r/DF000000091278",
+  "content_hash": "sha256:40a04758ce5daa0e07b12495aaae55e65d0cb68dec3709ac89336bec4d0870fc",
+  "field": "Medicine"
+}

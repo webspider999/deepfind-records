@@ -2,7 +2,7 @@
  "about": "What DeepFind's search and connector read beside each issued ClinicalTrials.gov record, each the registry's own words: the other names of the interventions the record names, the registry's MeSH headings for its interventions, and the trial's arms as the registry lists them. It is not part of any record. Written by deepfind-pipeline ctgov/names.py; read by the site's search.",
  "source": {
   "name": "ClinicalTrials.gov",
-  "entries_read": "pipeline run 48827860566, retrieved 2026-12-11; for the 98 records of 24 December 2026 from DF000000047434 on, pipeline run 51588058943, retrieved 2026-12-24",
+  "entries_read": "pipeline run 53173942282, retrieved 2027-01-01",
   "licence": "ClinicalTrials.gov terms and conditions; MeSH headings are the U.S. National Library of Medicine's, as the registry gives them"
  },
  "records": {
@@ -17473,6 +17473,1039 @@
      "type": "active comparator",
      "interventions": [
       "Conventional exercise program"
+     ]
+    }
+   ]
+  },
+  "DF000000111357": {
+   "nct": "NCT00736996",
+   "interventions": [
+    {
+     "intervention": "Pioglitazone",
+     "other_names": [
+      "Actos"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000077205",
+     "term": "Pioglitazone"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Pioglitazone",
+     "type": "experimental",
+     "interventions": [
+      "Pioglitazone"
+     ]
+    },
+    {
+     "label": "Endurance Exercise Training",
+     "type": "active comparator",
+     "interventions": [
+      "Endurance Exercise Training"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000111454": {
+   "nct": "NCT01363258",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Care-resistant mouth care (MOUTh)",
+     "type": "experimental",
+     "interventions": [
+      "Care-resistant mouth care (MOUTh)"
+     ]
+    },
+    {
+     "label": "Evidence Base Mouth Care",
+     "type": "active comparator",
+     "interventions": [
+      "Evidence-based mouth care"
+     ]
+    }
+   ]
+  },
+  "DF000000111551": {
+   "nct": "NCT01658228",
+   "interventions": [
+    {
+     "intervention": "Donepezil",
+     "other_names": [
+      "Aricept"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000077265",
+     "term": "Donepezil"
+    },
+    {
+     "id": "MeSH:D015283",
+     "term": "Citalopram"
+    },
+    {
+     "id": "MeSH:D000069470",
+     "term": "Venlafaxine Hydrochloride"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Donepezil Treatment Group",
+     "type": "other",
+     "interventions": [
+      "Donepezil"
+     ]
+    },
+    {
+     "label": "Placebo Treatment Group",
+     "type": "other",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Citalopram",
+     "type": "other",
+     "interventions": [
+      "Citalopram"
+     ]
+    },
+    {
+     "label": "Venlafaxine",
+     "type": "other",
+     "interventions": [
+      "Venlafaxine"
+     ]
+    }
+   ]
+  },
+  "DF000000111648": {
+   "nct": "NCT01669915",
+   "interventions": [
+    {
+     "intervention": "vitamin D3",
+     "other_names": [
+      "cholecalciferol"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D002762",
+     "term": "Cholecalciferol"
+    },
+    {
+     "id": "MeSH:D015525",
+     "term": "Fatty Acids, Omega-3"
+    },
+    {
+     "id": "MeSH:D005395",
+     "term": "Fish Oils"
+    }
+   ],
+   "arms": [
+    {
+     "label": "ACTIVE Vitamin D + ACTIVE Omega-3 Fatty Acids",
+     "type": "active comparator",
+     "interventions": [
+      "vitamin D3",
+      "omega-3 fatty acids (fish oil)"
+     ]
+    },
+    {
+     "label": "ACTIVE Vitamin D + PLACEBO Omega-3 Fatty Acids",
+     "type": "active comparator",
+     "interventions": [
+      "vitamin D3",
+      "Fish oil placebo"
+     ]
+    },
+    {
+     "label": "PLACEBO Vitamin D + ACTIVE Omega-3 Fatty Acids",
+     "type": "active comparator",
+     "interventions": [
+      "omega-3 fatty acids (fish oil)",
+      "Vitamin D3 placebo"
+     ]
+    },
+    {
+     "label": "PLACEBO Vitamin D + PLACEBO Omega-3 Fatty Acids",
+     "type": "placebo comparator",
+     "interventions": [
+      "Vitamin D3 placebo",
+      "Fish oil placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000111745": {
+   "nct": "NCT02384993",
+   "interventions": [
+    {
+     "intervention": "Enhanced Physical Activity",
+     "other_names": [
+      "Aerobic Exercise (EXER)"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D015444",
+     "term": "Exercise"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Enhanced Physical Activity",
+     "type": "experimental",
+     "interventions": [
+      "Enhanced Physical Activity"
+     ]
+    },
+    {
+     "label": "Usual Physical Activity",
+     "type": "no intervention",
+     "interventions": []
+    }
+   ]
+  },
+  "DF000000111842": {
+   "nct": "NCT02460783",
+   "interventions": [
+    {
+     "intervention": "Boost (R) 5-2 diet",
+     "other_names": [
+      "5-2 Intermittent Fasting (IF)"
+     ]
+    }
+   ],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "5-2 CR",
+     "type": "experimental",
+     "interventions": [
+      "Boost (R) 5-2 diet"
+     ]
+    },
+    {
+     "label": "Healthy Living Diet",
+     "type": "active comparator",
+     "interventions": [
+      "Healthy Living Diet"
+     ]
+    }
+   ]
+  },
+  "DF000000111939": {
+   "nct": "NCT02503501",
+   "interventions": [
+    {
+     "intervention": "Insulin glulisine",
+     "other_names": [
+      "Apidra"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C479079",
+     "term": "insulin glulisine"
+    },
+    {
+     "id": "MeSH:D012965",
+     "term": "Sodium Chloride"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Insulin Glulisine",
+     "type": "experimental",
+     "interventions": [
+      "Insulin glulisine"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000112036": {
+   "nct": "NCT02665481",
+   "interventions": [
+    {
+     "intervention": "MBSR",
+     "other_names": [
+      "Mindfulness-Based Stress Reduction"
+     ]
+    },
+    {
+     "intervention": "Exercise",
+     "other_names": [
+      "Multi-component intensity-based exercise"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000099024",
+     "term": "Mindfulness-Based Stress Reduction"
+    },
+    {
+     "id": "MeSH:D015444",
+     "term": "Exercise"
+    }
+   ],
+   "arms": [
+    {
+     "label": "MBSR",
+     "type": "experimental",
+     "interventions": [
+      "MBSR"
+     ]
+    },
+    {
+     "label": "Exercise",
+     "type": "experimental",
+     "interventions": [
+      "Exercise"
+     ]
+    },
+    {
+     "label": "MBSR + Exercise",
+     "type": "experimental",
+     "interventions": [
+      "MBSR",
+      "Exercise"
+     ]
+    },
+    {
+     "label": "Health Education",
+     "type": "active comparator",
+     "interventions": [
+      "Health Education"
+     ]
+    }
+   ]
+  },
+  "DF000000112133": {
+   "nct": "NCT02846415",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "PID group",
+     "type": "experimental",
+     "interventions": [
+      "Play Intervention for Dementia"
+     ]
+    },
+    {
+     "label": "Wait-list control group",
+     "type": "no intervention",
+     "interventions": []
+    }
+   ]
+  },
+  "DF000000112230": {
+   "nct": "NCT02851173",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D028022",
+     "term": "Low-Level Light Therapy"
+    }
+   ],
+   "arms": [
+    {
+     "label": "LLLT",
+     "type": "experimental",
+     "interventions": [
+      "LLLT"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "active comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000112327": {
+   "nct": "NCT02992132",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C510793",
+     "term": "pimavanserin"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Pimavanserin 34 mg",
+     "type": "experimental",
+     "interventions": [
+      "Pimavanserin 34 mg"
+     ]
+    },
+    {
+     "label": "Pimavanserin 20 mg",
+     "type": "experimental",
+     "interventions": [
+      "Pimavanserin 20 mg"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000112424": {
+   "nct": "NCT03035201",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Cocoa extract + multivitamin (MTV)",
+     "type": "",
+     "interventions": []
+    },
+    {
+     "label": "Cocoa extract + multivitamin placebo",
+     "type": "",
+     "interventions": []
+    },
+    {
+     "label": "Cocoa extract placebo + multivitamin",
+     "type": "",
+     "interventions": []
+    },
+    {
+     "label": "Cocoa extract placebo + multivitamin placebo",
+     "type": "",
+     "interventions": []
+    }
+   ]
+  },
+  "DF000000112521": {
+   "nct": "NCT03095417",
+   "interventions": [
+    {
+     "intervention": "Cognitive Training Intervention",
+     "other_names": [
+      "Brain HQ"
+     ]
+    }
+   ],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Physical Exercise and Cognitive Training",
+     "type": "experimental",
+     "interventions": [
+      "Physical Exercise Intervention",
+      "Cognitive Training Intervention"
+     ]
+    },
+    {
+     "label": "Physical Exercise and Cognitive Control",
+     "type": "active comparator",
+     "interventions": [
+      "Physical Exercise Intervention",
+      "Cognitive Control"
+     ]
+    },
+    {
+     "label": "Cognitive Training and Stretching Control",
+     "type": "active comparator",
+     "interventions": [
+      "Cognitive Training Intervention",
+      "Stretching Control"
+     ]
+    },
+    {
+     "label": "Cognitive Control and Stretching Control",
+     "type": "sham comparator",
+     "interventions": [
+      "Stretching Control",
+      "Cognitive Control"
+     ]
+    }
+   ]
+  },
+  "DF000000112618": {
+   "nct": "NCT03185208",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D016651",
+     "term": "Lithium Carbonate"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Lithium carbonate",
+     "type": "experimental",
+     "interventions": [
+      "Lithium Carbonate"
+     ]
+    },
+    {
+     "label": "placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo oral capsule"
+     ]
+    }
+   ]
+  },
+  "DF000000112715": {
+   "nct": "NCT03205709",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Training Group 1",
+     "type": "active comparator",
+     "interventions": [
+      "Computerized Cognitive Training"
+     ]
+    },
+    {
+     "label": "Training Group 2",
+     "type": "placebo comparator",
+     "interventions": [
+      "Crossword Puzzles"
+     ]
+    }
+   ]
+  },
+  "DF000000112812": {
+   "nct": "NCT03240406",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D012648",
+     "term": "Self Care"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Anti-inflammatory dietary intervention",
+     "type": "active comparator",
+     "interventions": [
+      "Multicultural Healthy Diet"
+     ]
+    },
+    {
+     "label": "Usual Diet plus Self-Care",
+     "type": "placebo comparator",
+     "interventions": [
+      "Usual Diet plus Self-Care"
+     ]
+    }
+   ]
+  },
+  "DF000000112909": {
+   "nct": "NCT03243422",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Successful aging health education intervention",
+     "type": "active comparator",
+     "interventions": [
+      "Successful aging health education intervention"
+     ]
+    },
+    {
+     "label": "Hearing intervention",
+     "type": "active comparator",
+     "interventions": [
+      "Hearing intervention"
+     ]
+    }
+   ]
+  },
+  "DF000000113006": {
+   "nct": "NCT03292705",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "PEP+CCI",
+     "type": "experimental",
+     "interventions": [
+      "PEP",
+      "CCI"
+     ]
+    },
+    {
+     "label": "control+CCI",
+     "type": "active comparator",
+     "interventions": [
+      "CCI"
+     ]
+    }
+   ]
+  },
+  "DF000000113103": {
+   "nct": "NCT03419052",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "MINDSpeed Intervention",
+     "type": "experimental",
+     "interventions": [
+      "Speed of processing training",
+      "MIND foods"
+     ]
+    },
+    {
+     "label": "MIND food and training control",
+     "type": "active comparator",
+     "interventions": [
+      "MIND foods",
+      "Cognitive training control"
+     ]
+    },
+    {
+     "label": "Control foods and speed of processing training",
+     "type": "active comparator",
+     "interventions": [
+      "Speed of processing training",
+      "Control foods"
+     ]
+    },
+    {
+     "label": "Double Control",
+     "type": "sham comparator",
+     "interventions": [
+      "Cognitive training control",
+      "Control foods"
+     ]
+    }
+   ]
+  },
+  "DF000000113297": {
+   "nct": "NCT03482167",
+   "interventions": [
+    {
+     "intervention": "Niagen®",
+     "other_names": [
+      "nicotinamide riboside chloride"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C018613",
+     "term": "nicotinamide-beta-riboside"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    },
+    {
+     "label": "Nicotinamide Riboside",
+     "type": "experimental",
+     "interventions": [
+      "Niagen®"
+     ]
+    }
+   ]
+  },
+  "DF000000113394": {
+   "nct": "NCT03773757",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "IN-PEACE Dementia Care Coordination",
+     "type": "experimental",
+     "interventions": [
+      "IN-PEACE Dementia Care Coordination"
+     ]
+    },
+    {
+     "label": "Usual Care",
+     "type": "no intervention",
+     "interventions": []
+    }
+   ]
+  },
+  "DF000000113491": {
+   "nct": "NCT03821844",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Music and Memory",
+     "type": "experimental",
+     "interventions": [
+      "Music and Memory"
+     ]
+    },
+    {
+     "label": "Usual Care",
+     "type": "no intervention",
+     "interventions": []
+    }
+   ]
+  },
+  "DF000000113588": {
+   "nct": "NCT03913637",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Strategy Training",
+     "type": "experimental",
+     "interventions": [
+      "Strategy Training"
+     ]
+    },
+    {
+     "label": "Enhanced Usual Care",
+     "type": "active comparator",
+     "interventions": [
+      "Enhanced Usual Care"
+     ]
+    }
+   ]
+  },
+  "DF000000113685": {
+   "nct": "NCT03954210",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D015928",
+     "term": "Cognitive Behavioral Therapy"
+    },
+    {
+     "id": "MeSH:D012890",
+     "term": "Sleep"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Six-Week CBT-I Program",
+     "type": "experimental",
+     "interventions": [
+      "Cognitive Behavioral Therapy for Insomnia (CBT-I)"
+     ]
+    },
+    {
+     "label": "Six-Week Sleep and Lifestyle Education Program",
+     "type": "active comparator",
+     "interventions": [
+      "Sleep and Lifestyle Education"
+     ]
+    }
+   ]
+  },
+  "DF000000113782": {
+   "nct": "NCT03980730",
+   "interventions": [
+    {
+     "intervention": "Azeliragon",
+     "other_names": [
+      "TTP488"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000655744",
+     "term": "azeliragon"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Azeliragon",
+     "type": "experimental",
+     "interventions": [
+      "Azeliragon"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000113879": {
+   "nct": "NCT04305951",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Routine care group",
+     "type": "no intervention",
+     "interventions": []
+    },
+    {
+     "label": "CAT group",
+     "type": "experimental",
+     "interventions": [
+      "Comprehensive acupuncture therapy (CAT)"
+     ]
+    },
+    {
+     "label": "CAE group",
+     "type": "experimental",
+     "interventions": [
+      "Comfy Acupressure for the Elderly (CAE)"
+     ]
+    },
+    {
+     "label": "CAT + CAE group",
+     "type": "experimental",
+     "interventions": [
+      "Comprehensive acupuncture therapy (CAT)",
+      "Comfy Acupressure for the Elderly (CAE)"
+     ]
+    }
+   ]
+  },
+  "DF000000113976": {
+   "nct": "NCT04481568",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "The PES-4-BPSD Model",
+     "type": "experimental",
+     "interventions": [
+      "PES-4-BPSD Model"
+     ]
+    },
+    {
+     "label": "The attention control condition",
+     "type": "active comparator",
+     "interventions": [
+      "The attention control condition"
+     ]
+    }
+   ]
+  },
+  "DF000000114073": {
+   "nct": "NCT04710030",
+   "interventions": [
+    {
+     "intervention": "Valacyclovir hydrochloride 500mg caplet",
+     "other_names": [
+      "Valtrex"
+     ]
+    }
+   ],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:D000077483",
+     "term": "Valacyclovir"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Valacyclovir",
+     "type": "active comparator",
+     "interventions": [
+      "Valacyclovir hydrochloride 500mg caplet"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo sugar pill caplet"
+     ]
+    }
+   ]
+  },
+  "DF000000114170": {
+   "nct": "NCT04920123",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Game Intervention",
+     "type": "experimental",
+     "interventions": [
+      "Neuro-World"
+     ]
+    },
+    {
+     "label": "No Intervention",
+     "type": "no intervention",
+     "interventions": []
+    }
+   ]
+  },
+  "DF000000114267": {
+   "nct": "NCT05602727",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "MK-1942 5 mg",
+     "type": "experimental",
+     "interventions": [
+      "MK-1942"
+     ]
+    },
+    {
+     "label": "MK-1942 15 mg",
+     "type": "experimental",
+     "interventions": [
+      "MK-1942"
+     ]
+    },
+    {
+     "label": "Placebo",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo"
+     ]
+    }
+   ]
+  },
+  "DF000000114364": {
+   "nct": "NCT00544453",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000614958",
+     "term": "Iodine-123"
+    }
+   ],
+   "arms": []
+  },
+  "DF000000114461": {
+   "nct": "NCT00657813",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Access [123I]MNI-330 and SPECT Imaging",
+     "type": "experimental",
+     "interventions": [
+      "MNI-330 as a brain SPECT tracer of Beta-Amyloid"
+     ]
+    }
+   ]
+  },
+  "DF000000114558": {
+   "nct": "NCT00870519",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "I 123-MNI-168",
+     "type": "experimental",
+     "interventions": [
+      "I-123-MNI-168",
+      "123-I MNI-168"
+     ]
+    },
+    {
+     "label": "I123 MNI168",
+     "type": "experimental",
+     "interventions": [
+      "I-123-MNI-168",
+      "123-I MNI-168"
+     ]
+    }
+   ]
+  },
+  "DF000000114655": {
+   "nct": "NCT00886951",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "Access I123MNI388/I123MNI390 and brain imaging",
+     "type": "experimental",
+     "interventions": [
+      "I123MNI388/I123MNI390"
+     ]
+    }
+   ]
+  },
+  "DF000000114752": {
+   "nct": "NCT00968097",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": []
+  },
+  "DF000000114849": {
+   "nct": "NCT02149017",
+   "interventions": [],
+   "intervention_mesh": [],
+   "arms": [
+    {
+     "label": "SNUBH-NM-333(18F), Safety, Efficacy",
+     "type": "experimental",
+     "interventions": [
+      "SNUBH-NM-333(18F)"
+     ]
+    }
+   ]
+  },
+  "DF000000114946": {
+   "nct": "NCT04777396",
+   "interventions": [],
+   "intervention_mesh": [
+    {
+     "id": "MeSH:C000591245",
+     "term": "semaglutide"
+    }
+   ],
+   "arms": [
+    {
+     "label": "Oral Semaglutide",
+     "type": "experimental",
+     "interventions": [
+      "Semagludtide"
+     ]
+    },
+    {
+     "label": "Placebo (semagludtide)",
+     "type": "placebo comparator",
+     "interventions": [
+      "Placebo (semaglutide)"
      ]
     }
    ]

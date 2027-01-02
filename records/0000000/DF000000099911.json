@@ -1,0 +1,105 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "People were not randomised, and the doctors' reasons for prescribing may still differ between groups after matching. More users than non-users carried the APOE e4 variant (60.0% against 31.2% of those tested). The amyloid PET result was only added to the model as a covariate; the paper reports no interaction test and no separate results for people with and without amyloid, so whether the drugs work differently in them was not directly tested. The authors name the small sample and short follow-up as limitations and call the study preliminary. The wide interval for progression does not rule out a large benefit or harm. About half of the people had amyloid PET outside the planned 6-month window. Doses, side effects, treatment beyond 1 year and people who already have Alzheimer's dementia are not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7786503",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7786503/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Change in cognitive function according to cholinesterase inhibitor use and amyloid PET positivity in patients with mild cognitive impairment.",
+      "authors": "Pyun JM, Ryoo N, Park YH, Kim S",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2021",
+      "doi": "10.1186/s13195-020-00749-5",
+      "pmid": "33402198",
+      "article_types": [
+        "Journal Article",
+        "Observational Study"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, Table 3 and Table 4",
+    "evidence_quote": "ChEI use or non-use was not associated with cognitive change for 1 year. Amyloid PET positivity or negativity did not change this non-association."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-01"
+  },
+  "summary": "Retrospective matched study in mild cognitive impairment: use of cholinesterase inhibitors, nearly all donepezil, was not significantly associated with cognitive change over 1 year compared with non-use, with or without adjustment for amyloid PET (25 users, 25 non-users, published paper).",
+  "claim": "In people with amnestic mild cognitive impairment, use of a cholinesterase inhibitor is associated with better cognitive change over 1 year than non-use, and amyloid PET status alters this association.",
+  "tested_on": {
+    "description": "50 people with amnestic mild cognitive impairment (Clinical Dementia Rating 0.5) seen at Seoul National University Bundang Hospital, South Korea, between January 2013 and August 2020. They were matched from 73 users and 38 non-users. In each matched group of 25, 14 people had a positive amyloid PET scan.",
+    "sample_size": 50,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective observational study. Users (24 on donepezil, 1 on rivastigmine) and non-users were paired by propensity scores based on baseline MMSE score, age, education, dementia rating and amyloid PET result. Change over 1 year on the Mini-Mental State Examination (MMSE, higher is better), the Clinical Dementia Rating Sum of Boxes (higher is worse), a depression scale and 12 detailed cognitive measures was compared by linear regression, with and without the amyloid result. Progression to mild dementia (Clinical Dementia Rating 1) was analysed by logistic regression.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that cholinesterase inhibitor use was not significantly associated with change in the MMSE over 1 year (coefficient 0.486 points for users against non-users, standard error 0.720, p = 0.503). The same held for the Clinical Dementia Rating Sum of Boxes (coefficient -0.460, p = 0.217), where the direction also favoured users. None of the 12 detailed cognitive measures or the depression scale showed a significant association. Adding the amyloid PET result did not change this (MMSE p = 0.499). Use was not significantly related to progression to mild dementia (adjusted odds ratio 1.120, 95% CI 0.204 to 6.238, p = 0.892), and neither was amyloid status (p = 0.157). A lower MMSE score at the start did predict progression (odds ratio 0.606, 95% CI 0.381 to 0.873). The authors conclude that use or non-use was not related to cognitive change at 1 year in patients with or without amyloid burden.",
+    "p_value": 0.503,
+    "effect": {
+      "measure": "regression coefficient for 1-year change in MMSE score, cholinesterase inhibitor users compared with non-users, in points (positive favours users)",
+      "value": 0.486
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "cholinesterase inhibitors",
+    "donepezil",
+    "amyloid PET"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "cholinesterase inhibitors"
+    },
+    {
+      "type": "drug",
+      "name": "donepezil"
+    },
+    {
+      "type": "drug",
+      "name": "rivastigmine"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33402198/"
+  },
+  "id": "DF000000099911",
+  "url": "https://deepfind.com/r/DF000000099911",
+  "content_hash": "sha256:614e9bdc6e363bfd017e9a5212eb58358f1a4c1b4e302d721abb72ccd3ddc181",
+  "field": "Medicine"
+}

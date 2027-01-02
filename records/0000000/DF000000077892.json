@@ -1,0 +1,80 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study covers common variants (frequency 5% or more) in one Spanish population, and the variants did not capture the whole gene. The authors state 98% power to detect an odds ratio of 1.5 at an allele frequency of about 0.15, so smaller effects could have been missed. They name genetic differences between the Japanese and Spanish groups as a possible reason, so the result does not rule out an association in Japanese people. Rare variants and familial disease are not covered. The result does not show whether the DYRK1A enzyme itself matters in the disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC2797783",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2797783/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "DYRK1A genetic variants are not linked to Alzheimer's disease in a Spanish case-control cohort.",
+      "doi": "10.1186/1471-2350-10-129",
+      "pmid": "19995442"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results",
+    "evidence_quote": "There were no differences in the genotypic, allelic or haplotypic distributions between cases and controls in the overall analysis or after stratification by APOE ε4 allele."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2009"
+  },
+  "summary": "Case-control study in Spain: an association of DYRK1A gene variants, including rs2835740, with Alzheimer's disease that had been reported in Japan was not replicated (634 patients and 733 controls, published paper).",
+  "claim": "Common variants in the DYRK1A gene, above all rs2835740, are associated with the risk of sporadic Alzheimer's disease in Spanish people, as had been reported in Japanese people.",
+  "tested_on": {
+    "description": "634 people with probable sporadic Alzheimer's disease by NINCDS/ADRDA criteria (65% women, mean age 75.9 years) and 733 unrelated controls from nursing homes with Mini Mental State Examination scores of 28 or more (65% women, mean age 78.7 years). All were Caucasians from Santander and Madrid, Spain.",
+    "sample_size": 1367,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control genetic association study. Seven variants chosen from HapMap to capture 86% of the common variation in DYRK1A (rs11701483, rs2835740, rs1137600, rs2835761, rs2835762, rs2154545 and rs8132976) were genotyped with TaqMan assays. Allele, genotype and haplotype frequencies were compared between patients and controls with chi-squared tests, overall and by APOE ε4 status, age and gender.",
+    "design": "case-control genetic association study"
+  },
+  "outcome": {
+    "description": "The published paper reports that no allele or genotype frequency differed significantly between patients and controls (all p > 0.05, not corrected for multiple comparisons), overall or when split by APOE ε4 status. For rs2835740 the CC genotype was found in 5% of patients and 4% of controls. No haplotype was associated either (p from 0.07 to 0.82). The earlier Japanese study by Kimura et al. had found about three times the risk in carriers of the CC genotype (odds ratio 2.99, 95% CI 1.72 to 5.19). The authors conclude that their findings argue against the hypothesis that DYRK1A variants are causally related to Alzheimer's disease risk, and that further studies in other groups are warranted because of the Japanese evidence."
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "genetic association",
+    "DYRK1A",
+    "tau",
+    "replication"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "DYRK1A"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/19995442/"
+  },
+  "id": "DF000000077892",
+  "url": "https://deepfind.com/r/DF000000077892",
+  "content_hash": "sha256:fa4163ec7df9b83b19ef0384665500949a1736717e077aa4506edec6579b8115",
+  "field": "Medicine"
+}

@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 18 people had abnormal spinal fluid tau, so the interval is wide and a real association could have been missed. The published intervals are mostly evenly spaced around the odds ratios and do not always fit the p-values given, so they should be read with care. The result is for one point in time and does not show whether tau predicts later decline. There is no standard test for subjective cognitive decline, and the authors say their questions need further validation. They also name possible selection bias in ALBION, where some people referred themselves, and note that the genetic scores capture only common variants. Tau scans of the brain were not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11118196",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11118196/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Cerebral Amyloidosis in Individuals with Subjective Cognitive Decline: From Genetic Predisposition to Actual Cerebrospinal Fluid Measurements.",
+      "authors": "Sampatakakis SN, Mourtzi N, Charisis S, Kalligerou F, Mamalaki E, Ntanasi E et al.",
+      "journal": "Biomedicines",
+      "year": "2024",
+      "doi": "10.3390/biomedicines12051053",
+      "pmid": "38791015",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results 3.2 and Tables 2 to 4",
+    "evidence_quote": "CSF Tau, as well as polygenic loading for total Tau, were not associated with SCD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-05"
+  },
+  "summary": "Cross-sectional study of cognitively normal Greek adults: abnormal spinal fluid tau (107 people) and a genetic score for blood tau (742 people) were not significantly associated with subjective cognitive decline, while matching amyloid measures were (published paper).",
+  "claim": "Among cognitively normal adults, abnormal tau in cerebrospinal fluid or a high polygenic score for plasma total tau is associated with higher odds of subjective cognitive decline, meaning self-reported memory complaints.",
+  "tested_on": {
+    "description": "Cognitively normal adults from two ongoing studies in Greece. HELIAD, a population-based study, gave 742 people older than 64 with genetic data, 186 of them with subjective cognitive decline. ALBION, a memory clinic study, gave 107 people older than 40 with spinal fluid results, 78 of them with subjective cognitive decline.",
+    "sample_size": 849,
+    "sample_unit": "people (742 with genetic scores, 107 with spinal fluid measurements)"
+  },
+  "method": {
+    "description": "Cross-sectional analysis of baseline data. Subjective cognitive decline meant a yes to at least one of two questions on memory, and the questions differed between the two studies. In ALBION, spinal fluid tau above 300 pg/mL counted as abnormal. In HELIAD, a polygenic score for plasma total tau, built from 21 common variants, was split at the median. Logistic regression gave odds ratios adjusted for age, sex, education, depression and a cognitive test score. Amyloid-beta 42 was tested in the same way.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports that tau was not associated with subjective cognitive decline in either study. Above 1, an odds ratio means higher odds of subjective cognitive decline. It was 1.521 (95% CI 0.805 to 2.236) for abnormal spinal fluid tau and 1.144 (95% CI 0.954 to 1.334) for a high genetic score for tau. For phosphorylated tau in spinal fluid it was 1.149 (95% CI 0.407 to 1.891). Without adjustment, 12 of 78 people with subjective cognitive decline (15.4%) and 6 of 29 without it (20.7%) had abnormal tau (p = 0.671), so the unadjusted difference points the other way. In contrast, the amyloid measures were associated with subjective cognitive decline. The odds ratio was 2.583 (95% CI 1.020 to 4.047, p = 0.045) for abnormal spinal fluid amyloid-beta 42. It was 1.689 (95% CI 1.487 to 1.891, p = 0.035) for a high genetic score for amyloid-beta 42. The authors conclude that tau does not appear to be related to the odds of subjective cognitive decline. They suggest that amyloid may build up before tau at this stage.",
+    "effect": {
+      "measure": "adjusted odds ratio for subjective cognitive decline, abnormal against normal spinal fluid tau, 107 people (above 1 means higher odds with abnormal tau)",
+      "value": 1.521,
+      "interval_low": 0.805,
+      "interval_high": 2.236,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "subjective cognitive decline",
+    "tau",
+    "cerebrospinal fluid",
+    "polygenic risk score"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Tau"
+    },
+    {
+      "type": "condition",
+      "name": "Subjective Cognitive Decline"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38791015/"
+  },
+  "id": "DF000000063342",
+  "url": "https://deepfind.com/r/DF000000063342",
+  "content_hash": "sha256:31b70284de2558a1cd16b981a84a16332cdcb03fe9afe445f3c68150296f5293",
+  "field": "Medicine"
+}

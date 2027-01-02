@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Neuronal loss, neurofibrillary tangles, behaviour and cognition were not measured. The result does not speak to three copies of CSTB inside full chromosome 21 trisomy. It covers one duplication in one amyloid model at 3 and 6 months of age. Groups held 7 to 18 mice depending on the measure, so smaller effects are not ruled out. The authors note that ageing may modulate the effect and was not tested beyond 6 months. They add that the high transgenic APP expression may not be modifiable by one extra Cstb copy. Whether the extra CSTB reaches lysosomes was not determined. The authors also note that losing Cstb and gaining a copy need not have mirror-image effects, since an earlier Cstb knockout cross showed reduced plaque load. A study in mice does not show what three copies of CSTB do in people with Down syndrome or Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8297773",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8297773/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "The effects of Cstb duplication on APP/amyloid-β pathology and cathepsin B activity in a mouse model.",
+      "authors": "Wu Y, Whittaker HT, Noy S, Cleverley K, Brault V, Herault Y et al.",
+      "journal": "PloS one",
+      "year": "2021",
+      "doi": "10.1371/journal.pone.0242236",
+      "pmid": "34292972",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections Results (Cstb duplication does not alter plaque deposition at 6 months of age in the cortex or hippocampus; Cstb duplication does not alter cathepsin B activity in the cortex at 3 or 6 months of age) and Figures 2 to 4",
+    "evidence_quote": "These results indicate that the single-gene duplication of Cstb is insufficient to elicit a disease-modifying phenotype in the dupCstb x tgAPP mice, underscoring the complexity of the genetic basis of AD-DS and the importance of multiple gene interactions in disease."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "Controlled experiment in J20 amyloid precursor protein transgenic mice: a heterozygous duplication of Cstb roughly doubled cortical CSTB protein but showed no statistically significant difference in amyloid-beta plaque area, amyloid-beta levels or cathepsin B activity (published paper).",
+  "claim": "A third copy of the mouse gene Cstb lowers cathepsin B activity in the cortex and raises amyloid-beta plaque deposition and amyloid-beta levels in J20 amyloid precursor protein transgenic mice.",
+  "tested_on": {
+    "description": "Mice of both sexes on a C57BL/6J background from a dupCstb by J20 cross, of four genotypes. These were wildtype, dupCstb, tgAPP and dupCstb by tgAPP. The dupCstb mice carry a heterozygous duplication of the Cstb locus on mouse chromosome 10 (Cstb tm2Yah). The tgAPP (J20) mice carry human amyloid precursor protein with the Swedish and Indiana mutations under a PDGFB promoter. Mice were 3 months old for the expression and cathepsin B measurements. They were 6 months old for plaques, amyloid-beta levels and a further cathepsin B measurement.",
+    "sample_size": 45,
+    "sample_unit": "mice (6-month plaque analysis)"
+  },
+  "method": {
+    "description": "Controlled animal experiment crossing a single-gene duplication into a transgenic amyloid model. Cstb mRNA in cortex was measured by quantitative PCR against Actb and Gapdh. CSTB, APP, APP C-terminal fragment and cathepsin B protein were measured by western blot normalised to beta-actin. Amyloid-beta plaque area in cortex and hippocampus was measured on paraffin sections stained with the 4G8 antibody, as percentage of region area, with 10 to 12 mice per genotype. Cortical amyloid-beta 38, 40 and 42 were measured by Meso Scale Discovery assay in Tris, Triton and guanidine hydrochloride fractions, with 12 mice in each transgenic group. The ratios of amyloid-beta 42 to 38 and 42 to 40 were calculated. Cathepsin B activity was measured in cortical lysates as the gain in fluorescence from a substrate, relative to the wildtype mean. This used 18 mice per genotype at 3 months, and 7 duplication and 9 wildtype mice at 6 months. Recombinant human cathepsin B was the positive control. Effects of duplication, transgene and sex, and their interactions, were tested by ANOVA with Bonferroni post hoc comparisons.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that Cstb duplication did not change amyloid-beta deposition in cortex or hippocampus, with or without the APP transgene. Sex had no significant effect. Guanidine-extracted cortical amyloid-beta 42 at 6 months averaged 12,154 (plus or minus 3,111) pg/mg protein in tgAPP mice and 9,567 (plus or minus 3,133) in dupCstb by tgAPP mice. Triton-extracted amyloid-beta 42 was 14.6 (plus or minus 3.19) against 10.1 (plus or minus 1.45) pg/mg. Univariate ANOVA found no significant differences between these two groups for any isoform, fraction or ratio. Cathepsin B activity showed no statistically significant effect of duplication, transgene or sex at 3 or at 6 months. The ratio of active to pro-cathepsin B was unchanged, and APP and its C-terminal fragment did not differ between the two transgenic groups. The duplication itself worked as intended. Cstb mRNA was significantly raised (F(1,7)=7.240, p=0.031) and CSTB protein was about 2 times higher in duplication carriers. As expected, tgAPP mice had more amyloid-beta staining than mice without the transgene, in cortex (F(1,37)=19.503, p<0.001) and hippocampus (F(1,37)=14.466, p=0.001). The authors conclude that duplication of Cstb alone is unlikely to modify APP and amyloid-beta pathogenesis in this model. They add that raised CSTB copy number has little impact on cathepsin B activity in the brain."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Down syndrome",
+    "CSTB",
+    "cystatin B",
+    "cathepsin B",
+    "amyloid-beta",
+    "gene dosage",
+    "J20 mouse model"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "Cstb"
+    },
+    {
+      "type": "protein",
+      "name": "cystatin B (CSTB)"
+    },
+    {
+      "type": "protein",
+      "name": "cathepsin B"
+    },
+    {
+      "type": "model",
+      "name": "dupCstb x J20 (tgAPP) mice"
+    },
+    {
+      "type": "organism",
+      "name": "mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34292972/"
+  },
+  "id": "DF000000102336",
+  "url": "https://deepfind.com/r/DF000000102336",
+  "content_hash": "sha256:8a2642677731b6e03bf569f1010b79fa4036fa5b3b1f71164952ca8c1324fec7",
+  "field": "Medicine"
+}

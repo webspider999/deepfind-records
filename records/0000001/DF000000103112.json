@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say the analysis might be underpowered to detect small causal effects, because the variants explain little of the variation in low back pain. Low back pain was taken from health record codes, without separating acute from chronic pain. Subtypes of Alzheimer's disease and men and women were not studied separately. The data come from people of European ancestry only. The study tests genetic links, so it does not show whether back pain is more or less common in people who have Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8493037",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8493037/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Joint Analysis of Genome-Wide Association Data Reveals No Genetic Correlations Between Low Back Pain and Neurodegenerative Diseases.",
+      "authors": "Wu P, Du B, Wang B, Yin R, Lv X, Dai Y et al.",
+      "journal": "Frontiers in genetics",
+      "year": "2021",
+      "doi": "10.3389/fgene.2021.744299",
+      "pmid": "34630533",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Bidirectional MR Analyses; genetic correlation in Table 2",
+    "evidence_quote": "By the IVW approach, genetically predicted predisposition to LBP was not associated with the risk of AD (OR = 1.031; 95% CI, 0.924–1.150; p = 0.590)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "In genome-wide data from people of European ancestry, low back pain showed no statistically significant genetic correlation with Alzheimer's disease, and genetically predicted low back pain was not significantly associated with Alzheimer's risk (published paper).",
+  "claim": "In people of European ancestry, low back pain is genetically correlated with Alzheimer's disease, and genetic predisposition to low back pain changes the risk of Alzheimer's disease.",
+  "tested_on": {
+    "description": "Summary data from genome-wide association studies in people of European ancestry. Low back pain came from the Finnish FinnGen study (13,178 cases, 164,682 controls). Alzheimer's disease came from a meta-analysis by Kunkle and colleagues (21,982 clinically diagnosed cases, 41,944 controls)."
+  },
+  "method": {
+    "description": "Two analyses of published summary data. Linkage disequilibrium score regression estimated the genetic correlation across common variants (significance threshold p < 0.017). Two-sample Mendelian randomisation, which uses genetic variants as stand-ins for a trait to test cause, was run in both directions (threshold p < 0.008). The instrument for low back pain was 17 variants chosen at a relaxed threshold (p < 5 × 10^-6), because outside one excluded gene region none reached the usual genome-wide level. The instrument for Alzheimer's disease was 20 variants.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports a genetic correlation of -0.033 between low back pain and Alzheimer's disease (95% CI -0.252 to 0.186, p = 0.766). Genetically predicted low back pain was not significantly associated with Alzheimer's risk (odds ratio 1.031, 95% CI 0.924 to 1.150, p = 0.590), and the complementary methods agreed. In the reverse direction, genetic liability to Alzheimer's disease was not significantly associated with low back pain by the main method (odds ratio 0.963, 95% CI 0.923 to 1.006, p = 0.090). One complementary method, the weighted median, gave p = 0.009, which did not pass the corrected threshold. The authors note that genetic predisposition to Alzheimer's disease seemed to go with less low back pain. Tests found no sign of heterogeneity or of unbalanced side effects of the variants. The authors conclude that the study did not support genetic correlations or causation between low back pain and Alzheimer's disease in the European population.",
+    "p_value": 0.59,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease with genetically predicted low back pain (above 1 means higher risk), inverse variance weighted",
+      "value": 1.031,
+      "interval_low": 0.924,
+      "interval_high": 1.15,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "low back pain",
+    "genetic correlation",
+    "Mendelian randomisation",
+    "genome-wide association study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "low back pain (genetic predisposition)"
+    },
+    {
+      "type": "method",
+      "name": "linkage disequilibrium score regression"
+    },
+    {
+      "type": "condition",
+      "name": "Low Back Pain"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34630533/"
+  },
+  "id": "DF000000103112",
+  "url": "https://deepfind.com/r/DF000000103112",
+  "content_hash": "sha256:8d15ccda477c293c1b228cd7562e44224b51dad747938379264449bcd1b53b64",
+  "field": "Medicine"
+}

@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A pilot trial with about 11 people per group, below the 15 planned, so real effects could have been missed. No correction was made for the many markers tested, so single significant results may be chance. The result covers these four strains at this dose for 12 weeks. Diet was not monitored, and whether the bacteria settled in the gut was not measured. The primary outcomes were blood and DNA markers, so the trial does not show whether the probiotic affects memory or the course of the disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13830481",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830481/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Effect of Probiotic Supplementation in Older Individuals with Mild Cognitive Impairment and Alzheimer's Disease: A Randomized, Placebo-Controlled, Triple-Blind Clinical Trial.",
+      "authors": "Medeiros EB, de Oliveira Monteiro I, Kluwe-Schiavon B, Possamai OL, Fenilli GP, Keller GS et al.",
+      "journal": "Probiotics and antimicrobial proteins",
+      "year": "2026",
+      "doi": "10.1007/s12602-026-11104-9",
+      "pmid": "42390710",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers in Tables 3 and 4",
+    "evidence_quote": "Therefore, the findings do not support a generalized biological effect of probiotic supplementation across the evaluated biomarkers, although some subgroup-specific signals were observed."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-11"
+  },
+  "summary": "Small placebo-controlled trial in Brazil: 12 weeks of a four-strain probiotic blend gave no consistent change in blood markers of inflammation, nerve growth factors or DNA damage in care home residents with normal cognition, mild cognitive impairment or Alzheimer's (65 people, published paper).",
+  "claim": "Taking a blend of Lactobacillus casei, Lactobacillus acidophilus, Bifidobacterium bifidum and Bifidobacterium breve for 12 weeks improves blood markers of inflammation, nerve growth factors and DNA damage more than placebo in older adults with normal cognition, mild cognitive impairment or Alzheimer's disease.",
+  "tested_on": {
+    "description": "65 residents of long-term care facilities in southern Brazil, aged 60 or older (mean age 78.38 years, 44.6% women). 29 had normal cognition, 17 had mild cognitive impairment and 19 had Alzheimer's disease, by medical records and clinical criteria.",
+    "sample_size": 65,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Randomised, triple-blind, placebo-controlled pilot trial. 69 people were randomised and 65 analysed: 31 on probiotic capsules (1 × 10^9 CFU/mL) and 34 on maltodextrin capsules, for 12 weeks. Blood was taken before and after. The measured outcomes were DNA damage (comet assay), six inflammation-related proteins (IL-1β, TNF-α, IL-6, IL-4, IL-10, TGF-β) and three nerve growth factors (BDNF, NGF, GDNF). Mixed models were run in each diagnosis group. The test of interest is whether change over time differed between probiotic and placebo.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports that most changes went with time, not with treatment. In Alzheimer's disease, change differed between arms for only one marker: BDNF fell with the probiotic and not significantly with placebo (p = 0.046). NGF (p = 0.579), TNF-α (p = 0.304) and IL-6 (p = 0.715) showed no significant difference. In mild cognitive impairment, NGF favoured the probiotic, with a rise in that arm (p = 0.003). Two results went the other way: TNF-α (p = 0.003) and oxidative DNA damage (p = 0.006) fell significantly only with placebo. Change in the other DNA damage measure also differed between arms (p = 0.029), but it fell numerically in both. In people with normal cognition no marker differed significantly between arms over time. Stool consistency did not change significantly. DNA damage did not rise with the probiotic. The authors conclude that the findings do not support a generalised biological effect of the probiotic across the markers."
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "probiotics",
+    "gut-brain axis",
+    "inflammation"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Probiotic blend (Lactobacillus casei, Lactobacillus acidophilus, Bifidobacterium bifidum, Bifidobacterium breve)"
+    },
+    {
+      "type": "condition",
+      "name": "Mild cognitive impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42390710/"
+  },
+  "id": "DF000000076922",
+  "url": "https://deepfind.com/r/DF000000076922",
+  "content_hash": "sha256:3f18c6574cdb8d66360ce171bec0cd064057c2af7d7815f73eac9a5e3b03fda0",
+  "field": "Medicine"
+}

@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call the cohort relatively small and had no formal power calculation, though they estimate over 90% power for a 2% difference in amyloid area. All people with depression had died by suicide and were severely ill, so milder depression is not covered. Leaving out anyone with a dementing illness may have removed the people in whom depression was an early sign. The study looked at three brain areas at one time point, so it cannot show who would later have developed dementia. It does not show directly that depression causes dementia. Groups were set by age at death, and earlier psychiatric history was not available, so some may have had their first depression before 50."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10496415",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10496415/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Is later-life depression a risk factor for Alzheimer's disease or a prodromal symptom: a study using post-mortem human brain tissue?",
+      "authors": "Sinclair LI, Mohr A, Morisaki M, Edmondson M, Chan S, Bone-Connaughton A et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2023",
+      "doi": "10.1186/s13195-023-01299-2",
+      "pmid": "37700368",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; full text, section Results",
+    "evidence_quote": "Contrary to some previous findings, we have not found evidence of impaired vascular function or increased Aβ in LLD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-09"
+  },
+  "summary": "In post-mortem brain tissue, 30 people with severe depression after age 50, all of whom died by suicide, showed no evidence of more Alzheimer-type amyloid or tau, or of poor blood supply, than controls, against the authors' idea that such depression is early dementia (published paper).",
+  "claim": "Depression in later life is an early sign of dementia, so the frontal and medial temporal cortex of people who had it holds more amyloid and tau, or more signs of poor blood supply, than that of matched controls without depression.",
+  "tested_on": {
+    "description": "Post-mortem brain tissue from 145 people in the Douglas Bell Brain Bank (Quebec) and the South West Dementia Brain Bank. The groups were 30 people with depression after age 50 (mean age 64.5), 23 controls of similar age (mean 65.1), 28 with depression before 50, 17 younger controls, 28 with early Alzheimer's disease and 19 older controls. People with depression were left out if they had a dementing illness in life or at examination of the brain.",
+    "sample_size": 53,
+    "sample_unit": "people (30 with later-life depression, 23 later-life controls)"
+  },
+  "method": {
+    "description": "Case-control study in post-mortem tissue. Amyloid and phosphorylated tau were measured by antibody staining in the orbitofrontal, dorsolateral prefrontal and medial temporal cortex. The primary measure was the area stained for amyloid. In the two frontal areas, immunoassays measured amyloid, alpha-synuclein and markers of long-term low blood supply (such as the MAG to PLP1 ratio), pericyte damage and leakiness of the blood-brain barrier.",
+    "design": "post-mortem case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no evidence of increased amyloid, tau or alpha-synuclein in later-life depression. In the medial temporal lobe, tau load was higher in the later-life controls than in the later-life depression group (p = 0.046). Amyloid and tau were raised in early Alzheimer's disease, as expected, which shows that the method could detect them. Markers of low blood supply, new vessel growth and pericyte damage showed no evidence of a difference between groups. Barrier proteins were not reduced in later-life depression. A marker of vessel activation (ICAM-1 to collagen IV) differed in one frontal area (p = 0.0254), which the authors put down to a single outlier and missing staining in most sections. The MAG to PLP1 ratio was not reduced in early Alzheimer's disease either. The authors conclude that their findings suggest later-life depression \"might rather be a risk factor for the later development of AD\" than a consequence of early brain change."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "late-life depression",
+    "post-mortem brain",
+    "amyloid",
+    "tau",
+    "cerebral hypoperfusion",
+    "blood-brain barrier"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Late-life depression"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "protein",
+      "name": "phosphorylated tau"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37700368/"
+  },
+  "id": "DF000000060044",
+  "url": "https://deepfind.com/r/DF000000060044",
+  "content_hash": "sha256:8c54819f18b8aa97a98d6fcab99450d4fb2976820428cfd34c2d696c0421027d",
+  "field": "Medicine"
+}

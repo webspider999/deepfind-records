@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a test in mice and does not show what happens in people. Groups were small and only males were used. Only one memory test, one age and a one hour delay were tried, and no spatial memory test such as a water maze, where other groups have reported deficits in atherosclerosis mice. Two sessions were left out and one was not recorded, making some groups smaller. The mice have amyloid plaques but no neurofibrillary tangles, which track cognition more closely. A smaller difference between groups is not ruled out."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12094910",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12094910/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Characterizing vascular function in mouse models of Alzheimer's disease, atherosclerosis, and mixed Alzheimer's and atherosclerosis.",
+      "authors": "Eyre B, Shaw K, Drew D, Rayson A, Shabir O, Lee L et al.",
+      "journal": "Neurophotonics",
+      "year": "2025",
+      "doi": "10.1117/1.NPh.12.S1.S14610",
+      "pmid": "40405889",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section 3.4 and Fig. 5 legend",
+    "evidence_quote": "Consistent with the subtle vascular deficits and no pathology differences, we also observed no difference in performance on the object recognition task across groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-01"
+  },
+  "summary": "Controlled animal experiment: APP/PS1 Alzheimer's mice, atherosclerosis mice and mice with both diseases showed no statistically significant difference from wild-type mice in preference for a new object at 9 months, though the Alzheimer's mice were not above chance (28 male mice, published paper).",
+  "claim": "At 9 months of age, male APP/PS1 Alzheimer's mice, mice with induced atherosclerosis, and mice with both show a lower preference for a new object in the novel object recognition test, with a one hour delay, than wild-type littermates.",
+  "tested_on": {
+    "description": "Male mice aged 9 months at testing: APP/PS1 Alzheimer's mice, wild-type littermates, wild-type littermates given rAAV8-mPCSK9-D377Y, a virus carrying a gain-of-function PCSK9 mutation, intravenously or intraperitoneally at 11 weeks plus a Western diet from 12 weeks to induce atherosclerosis, and APP/PS1 mice given the same treatment. Six wild-type, six Alzheimer's, ten atherosclerosis and six mixed-disease mice were in the behaviour analysis. Only males were used.",
+    "sample_size": 28,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment. In the novel object recognition test mice explored two identical objects for 10 min, then after one hour returned to the arena with one object replaced by a new one. Time with each object was measured by video tracking software. The preference index is the time with the new object as a share of time with both, where 50 per cent means no preference. Mice had to explore each familiar object for at least 20 s to be included. Groups were compared by one-way analysis of variance, with Tukey tests for pairs.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports mean preference index scores of 58.2 per cent in wild-type mice (standard deviation 17.1), 48.9 (13.5) in Alzheimer's mice, 61.5 (13.1) in atherosclerosis mice and 56.9 (17.4) in mixed-disease mice. The difference between groups was not statistically significant (F(3,24) = 0.88, p = 0.47). Pairwise tests put the Alzheimer's mice no different from wild-type (p = 0.71), atherosclerosis (p = 0.39) or mixed-disease mice (p = 0.79). Distance run and speed during training and testing did not differ between groups. The authors note that the Alzheimer's mice, at 48.9 per cent, did not perform above chance overall, which they say could indicate a subtle effect of disease on recognition memory. They conclude that recognition memory was unchanged across the disease groups at this age and delay.",
+    "p_value": 0.47
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "atherosclerosis",
+    "APP/PS1 mice",
+    "recognition memory",
+    "novel object recognition",
+    "comorbidity"
+  ],
+  "entities": [
+    {
+      "type": "model",
+      "name": "APP/PS1 mouse model of Alzheimer's disease"
+    },
+    {
+      "type": "model",
+      "name": "AAV8-PCSK9 mouse model of atherosclerosis"
+    },
+    {
+      "type": "method",
+      "name": "novel object recognition test"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40405889/"
+  },
+  "id": "DF000000067998",
+  "url": "https://deepfind.com/r/DF000000067998",
+  "content_hash": "sha256:1294423b75d704d7261b602243060778362ecff776cecbf61a31c147f085b60e",
+  "field": "Medicine"
+}

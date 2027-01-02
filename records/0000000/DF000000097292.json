@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The networks were templates from healthy people, not built from this sample, and the authors say that this choice may have affected the result. Patients were compared with healthy controls only, so the study does not show whether the networks help to tell different dementias apart. There were no follow-up scans, so change in the networks over time was not tested. The diagnosis was clinical. The two centres used slightly different scan settings."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7214682",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7214682/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Gray Matter Covariance Networks as Classifiers and Predictors of Cognitive Function in Alzheimer's Disease.",
+      "authors": "Wagner F, Duering M, Gesierich BG, Enzinger C, Ropele S, Dal-Bianco P et al.",
+      "journal": "Frontiers in psychiatry",
+      "year": "2020",
+      "doi": "10.3389/fpsyt.2020.00360",
+      "pmid": "32431629",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Diagnostic Accuracy, and Table 3; abstract",
+    "evidence_quote": "The increase in accuracy when adding SCNs to conventional MRI volumetric measures was near zero and non-significant."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "Case-control MRI study: adding grey matter covariance network scores to three conventional MRI markers did not raise accuracy in telling Alzheimer's disease from healthy ageing (82% with and without them in the main sample) (104 patients and 104 controls, published paper).",
+  "claim": "Adding integrity scores of the temporal and secondary somatosensory grey matter covariance networks to conventional MRI markers (medial temporal lobe atrophy score, whole brain volume, hippocampal volume) improves the accuracy of telling people with Alzheimer's disease from healthy controls.",
+  "tested_on": {
+    "description": "Main sample from Graz, Austria: 104 people with possible or probable Alzheimer's disease (mean age 71.45 years, 59 women) and 104 healthy controls matched for age and sex. Independent sample: 28 patients from Vienna (mean age 73.79 years, 14 women) and 28 matched controls. The patients came from the PRODEM dementia registry. The controls came from the Austrian Stroke Prevention Study-Family.",
+    "sample_size": 264,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control diagnostic study on 3-Tesla MRI scans. Structural covariance networks are sets of brain areas whose grey matter varies together. Each person received a score for each of 20 such networks, taken from an earlier study of healthy people. A random forest classifier was trained on the Graz sample only and then tested on the Vienna sample. Models with the conventional markers alone were compared with models that also held the two networks that mattered most.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports that the three conventional markers together reached an accuracy of 82% in the Graz sample (sensitivity 80%, specificity 84%). With the two network scores added, accuracy was again 82% (sensitivity 81%, specificity 82%). In the Vienna sample accuracy was 88% without the network scores and 86% with them. The paper describes the increase as \"near zero and non-significant\" and gives no p-value for it. On their own, the two networks did separate patients from controls, with an accuracy of 74% in Graz and 80% in Vienna. Each conventional marker alone reached 74 to 77% in Graz and 73 to 82% in Vienna. In 82 Graz patients followed for a mean of 18 months, the two network scores were not associated with later cognitive change; the temporal network score was associated with verbal memory at the start. The authors conclude that the networks have diagnostic potential, but that the information gained beyond conventional MRI markers is limited."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "magnetic resonance imaging",
+    "structural covariance networks",
+    "grey matter",
+    "diagnosis",
+    "machine learning"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Structural covariance networks (grey matter MRI)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32431629/"
+  },
+  "id": "DF000000097292",
+  "url": "https://deepfind.com/r/DF000000097292",
+  "content_hash": "sha256:5ce02fb0a9c3cb78bf3c88cfab633cddacd774ff7c2cc0bf283eba11ac9be757",
+  "field": "Medicine"
+}

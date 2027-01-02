@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The amyloid comparison was made in male mice only, in 5 and 6 animals per group, at a single age of about 13 months, in one transgenic line, so a moderate effect of Bdnf haploinsufficiency on plaque load is not ruled out, nor is an effect at other ages, in females, or with complete loss of Bdnf, which is not viable in this design. Plaque load was measured in the hippocampus and plaque tau in the anterior cingulate cortex only, as area fractions on stained sections, not as soluble or insoluble Abeta levels. Being in mice, it does not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3700921",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3700921/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "The impact of Bdnf gene deficiency to the memory impairment and brain pathology of APPswe/PS1dE9 mouse model of Alzheimer's disease.",
+      "doi": "10.1371/journal.pone.0068722",
+      "pmid": "23844236"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, effect of Bdnf deficiency on amyloid pathology; abstract",
+    "evidence_quote": "There was no difference between Bdnf ^+/−^ and Bdnf ^+/+^ carriers in the hippocampal amyloid load (t_9_ = 0.49, p = 0.64; Fig. 3C )."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "Cross of APPswe/PS1dE9 with Bdnf heterozygous knockout mice: halving Bdnf dosage showed no significant difference in hippocampal amyloid load (5 and 6 mice) or plaque phospho-tau (8 and 8) in 13-month-old males, too few to rule out a moderate effect; spatial learning was impaired (published paper).",
+  "claim": "Heterozygous Bdnf gene deficiency, which halves brain BDNF protein, increases hippocampal amyloid load and the phospho-tau positive area around cortical plaques in 12 to 13 month old male APPswe/PS1dE9 mice, compared with APPswe/PS1dE9 mice carrying two Bdnf alleles.",
+  "tested_on": {
+    "description": "Male APPswe/PS1dE9 (APdE9) transgenic mice, backcrossed to C57BL6/J for 12 generations, crossed with Bdnf heterozygous knockout mice, so that the amyloid comparison was between APdE9 mice with two Bdnf alleles and APdE9 mice with one. Mice began behavioural testing at 12 months and were killed at 13 months. The amyloid load was measured in 5 and 6 mice per group and the plaque-associated tau in 8 and 8.",
+    "sample_size": 11,
+    "sample_unit": "male mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment using a genetic cross, giving 4 genotypes: wild type, Bdnf heterozygous, APdE9, and APdE9 with Bdnf heterozygosity. Spatial learning was tested in the Morris swim task over days 1 to 4 with five 60 second trials a day, a shorter day 5 and a probe trial without the platform; spontaneous exploration in a novel cage over 10 min; motor coordination on an accelerating rotarod. Amyloid load in the hippocampus was measured as the percentage of the examined surface area, and hyperphosphorylated tau around cortical plaques in the anterior cingulate cortex with the AT8 antibody, expressed as a percentage of the combined plaque surface area; this part was done in male mice only. BDNF and NGF protein were measured by ELISA, Bdnf mRNA by RT-PCR, and mature BDNF and phosphorylated TrkB by western blot, in separate groups of mice aged 3 to 15 months. Genotype groups were compared by t test for the amyloid measures and by analysis of variance with post hoc tests for behaviour.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that \"Bdnf deficiency did not alter amyloid plaque formation in APdE9 mice.\" For the hippocampal amyloid load there was no statistically significant difference between APdE9 mice carrying one and two Bdnf alleles (t(9) = 0.49, p = 0.64), and the phospho-tau positive area around cortical plaques in the anterior cingulate cortex did not differ significantly either (t(14) = 1.3, p = 0.22). The same cross did change behaviour: both the APdE9 and the Bdnf mutations impaired spatial learning in males, with an additive effect so that double mutant mice performed worst, while the locomotor hyperactivity of APdE9 mice was lost in the double mutants in males (F(1,31) = 0.0, p = 0.99) and females (F(1,30) = 0.08, p = 0.78), and female double mutants stayed longest on the rotarod. The authors also report that BDNF protein rose with age in the cortex of APdE9 mice while Bdnf mRNA and TrkB phosphorylation stayed unaltered, and that BDNF immunoreactivity formed a doughnut-like ring around plaques, which they read as BDNF being sequestered by plaques rather than signalling.",
+    "p_value": 0.64
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "BDNF",
+    "Bdnf haploinsufficiency",
+    "TrkB",
+    "amyloid plaques",
+    "phospho-tau",
+    "APPswe/PS1dE9 mice"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "Bdnf"
+    },
+    {
+      "type": "protein",
+      "name": "brain-derived neurotrophic factor"
+    },
+    {
+      "type": "model",
+      "name": "APPswe/PS1dE9 (APdE9) mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23844236/"
+  },
+  "id": "DF000000080802",
+  "url": "https://deepfind.com/r/DF000000080802",
+  "content_hash": "sha256:274e434f569e496ecff8a11cb6fe8c2a9c10d8a7fc77537e34c18c253911df6c",
+  "field": "Medicine"
+}

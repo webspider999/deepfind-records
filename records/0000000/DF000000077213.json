@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The paper gives no odds ratio, interval or power calculation, so a small effect cannot be ruled out. Cases were diagnosed clinically, while the earlier study used cases and controls confirmed after death. The authors name this as one possible reason for the different result. They also say that uncertainty in the haplotype network lowers the power of the second method. Only six variants were typed, so the study does not rule out other variants in or near the gene. It does not test whether tau protein matters in the disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC1800865",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1800865/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Haplotype-based association analysis of the MAPT locus in late onset Alzheimer's disease.",
+      "authors": "Mukherjee O, Kauwe JS, Mayo K, Morris JC, Goate AM",
+      "journal": "BMC genetics",
+      "year": "2007",
+      "doi": "10.1186/1471-2156-8-3",
+      "pmid": "17266761",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers in full text, section Results, Tables 1 to 3",
+    "evidence_quote": "We failed to detect evidence of association of the H1c haplotype at the MAPT locus with LOAD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2007-01"
+  },
+  "summary": "A case-control study of 361 people with late-onset Alzheimer's disease and 358 controls set out to repeat a reported link between the H1c version of the tau gene (MAPT) and the disease, and found no statistically significant association (published paper).",
+  "claim": "The H1c haplotype of the tau gene MAPT, a set of six neighbouring variants inherited together, is associated with late-onset Alzheimer's disease.",
+  "tested_on": {
+    "description": "361 unrelated people with a clinical diagnosis of dementia of the Alzheimer's type that began at age 60 or later, and 358 controls without dementia, older than 60 and matched for age and sex. All came from the patient registry of the Alzheimer's Disease Research Center at Washington University.",
+    "sample_size": 719,
+    "sample_unit": "people (361 with late-onset Alzheimer's disease, 358 controls)"
+  },
+  "method": {
+    "description": "Case-control genetic association study, meant to repeat the finding of Myers et al. (2005). Six variants that mark the H1c haplotype were typed. Each was compared between cases and controls with a chi-squared test, with adjustment for multiple testing by permutation. Haplotypes were compared with a regression-based test (WHAP). A second method, nested clade analysis, grouped haplotypes by their evolutionary relation and compared the groups with Fisher's exact test.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no evidence that H1c is associated with late-onset Alzheimer's disease, and so did not repeat the finding of Myers et al. (2005). None of the six variants differed significantly in frequency. For rs242557, singled out in earlier work, the major allele frequency was 0.64 in cases and 0.63 in controls (p = 0.73). The variant that separates the two main forms of the gene, H1 and H2, showed a trend (0.80 against 0.76, p = 0.06). Haplotype frequencies (for H1c the paper gives one figure, 0.100, without saying for which group) did not differ significantly between cases and controls, and the four comparisons of haplotype groups were not significant (p = 0.18 to 0.88). The authors conclude that their data do \"not support the positive association\" and that rs242557 is unlikely to be the variant that matters."
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "MAPT",
+    "tau",
+    "H1c haplotype",
+    "genetic association",
+    "replication"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "MAPT"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/17266761/"
+  },
+  "id": "DF000000077213",
+  "url": "https://deepfind.com/r/DF000000077213",
+  "content_hash": "sha256:4e317203b72ed6e16ea6914bc1d23aff4a5b3454d16aff6c4536d9b8fac2cec4",
+  "field": "Medicine"
+}

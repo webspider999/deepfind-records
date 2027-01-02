@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result is about gain on top of the CAIDE model with APOE e4. It does not mean that a polygenic score or memory complaints are unrelated to dementia. Only one polygenic score and one yes or no memory question were tested. The authors note that community diagnoses may be missed or wrong, that the type of dementia was often not recorded, and that the model had to be adapted to this cohort. They say the results cannot be applied to other ethnicities and age groups. There were only 139 Alzheimer's cases."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11331600",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331600/",
+    "licence": "CC BY 4.0|PUBLICDOMAINZERO 1.0",
+    "original_labels": {
+      "title": "Comparison of subjective cognitive decline and polygenic risk score in the prediction of all-cause dementia, Alzheimer's disease and vascular dementia.",
+      "doi": "10.1186/s13195-024-01559-9",
+      "pmid": "39160600"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusion; numbers in Tables 2, 3 and 5",
+    "evidence_quote": "However, both a PRS and SCD seem to be of limited, if any, predictive value if information on APOE ε4 carrier status is available."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "In a German cohort followed for 17 years, neither a polygenic risk score nor self-reported memory decline significantly improved prediction of Alzheimer's disease by the CAIDE risk model once the APOE e4 gene variant was included (5,089 people, published paper).",
+  "claim": "Adding a polygenic risk score or self-reported memory decline to the CAIDE dementia risk model that already includes APOE e4 status improves prediction of Alzheimer's disease in people aged 50 to 75.",
+  "tested_on": {
+    "description": "5,089 people from the ESTHER study in Saarland, Germany, aged 50 to 75 at the start and mainly of European descent. Of these, 139 were later diagnosed with Alzheimer's disease, as reported by their general practitioners. The rest had no dementia diagnosis.",
+    "sample_size": 5089,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study with up to 17 years of follow-up. The CAIDE model predicts dementia from age, education, sex, blood pressure, body mass index, cholesterol and physical activity. Its second version adds APOE e4, a gene variant linked to Alzheimer's disease. The authors added either a polygenic risk score (many small genetic risks combined, without the APOE region) or one yes or no question about short-term memory. Gain was judged by area under the curve and by how many people moved to a more fitting risk group (net reclassification).",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant improvement for Alzheimer's disease when APOE e4 was already in the model. The area under the curve stayed at 0.827 (95% CI 0.795 to 0.859) with either addition. Net reclassification was -0.5% for the polygenic score (p = 0.841) and 3.2% for memory decline (p = 0.128). The polygenic score was still weakly associated with Alzheimer's disease in that model (hazard ratio 1.20 per standard deviation, p = 0.049). Without APOE e4 in the model, the polygenic score did improve prediction: net reclassification was 8.4% (p = 0.026), and 19.6% in people aged 50 to 64 (p = 0.008). The area under the curve rose only from 0.793 to 0.808. Memory decline did not help for Alzheimer's disease in that version either (0.4%, p = 0.859), but it did for dementia of any cause and for vascular dementia. The authors conclude that both additions \"seem to be of limited, if any, predictive value if information on APOE ε4 carrier status is available\"."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "risk prediction",
+    "polygenic risk score",
+    "subjective cognitive decline",
+    "APOE",
+    "CAIDE"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "polygenic risk score for Alzheimer's disease"
+    },
+    {
+      "type": "method",
+      "name": "self-reported subjective cognitive decline"
+    },
+    {
+      "type": "model",
+      "name": "CAIDE dementia risk model"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39160600/"
+  },
+  "id": "DF000000064312",
+  "url": "https://deepfind.com/r/DF000000064312",
+  "content_hash": "sha256:541ed57a31c25c082496ea0a837c5879bf6a9973ff11c83441c9e28e9709339a",
+  "field": "Medicine"
+}

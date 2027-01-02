@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers deletion of the gene from the embryo onwards, which the authors say other coactivators such as SRC-2 or SRC-3 may make up for, and not knockdown in an adult, which an earlier study found did lower synaptic proteins and memory. Only male mice at one age in one amyloid line were used, with 6 per group and no reported test statistics, so a modest difference is not ruled out. Raising or activating SRC-1 was not tried, tau phosphorylation was not measured, and no behavioural or memory test was done. Results in mice do not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7311769",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7311769/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "SRC-1 Knockout Exerts No Effect on Amyloid β Deposition in APP/PS1 Mice.",
+      "authors": "Wu Q, Wang B, Li QF, Zhang X, Ntim M, Wu XF et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2020",
+      "doi": "10.3389/fnagi.2020.00145",
+      "pmid": "32625077",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections SRC-1 Knockout Exerts No Effect on Aβ Deposition in APP/PS1 Mice and SRC-1 Knockout Exerts No Effect on the Activation of Microglia and Astrocytes in APP/PS1 Mice, with Figures 2 to 4",
+    "evidence_quote": "The results showed that SRC-1 knockout neither affects the Aβ plaque and activation of glia, nor changes the expression of synaptic proteins in AD model mice."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "Controlled experiment in male APP/PS1 mice aged 8 to 9 months: knocking out the steroid receptor coactivator 1 gene gave no statistically significant difference in hippocampal amyloid plaques, astrocyte or microglial activation, or synaptic protein levels (6 mice per group, published paper).",
+  "claim": "Knockout of the steroid receptor coactivator 1 (SRC-1) gene from the embryo alters hippocampal amyloid beta plaque load, astrocyte and microglial activation, and the levels of the synaptic proteins PSD95, synapsin and GluR1 in male APP/PS1 mice aged 8 to 9 months, compared with APP/PS1 mice that carry the gene.",
+  "tested_on": {
+    "description": "Male APPswe/PS1 delta e9 mice on a C57BL/6J background, aged 8 to 9 months, an age at which plaques are clearly present, crossed over three generations with SRC-1 knockout mice so that SRC-1 null and SRC-1 carrying APP/PS1 littermates could be compared, with non-transgenic littermates as a further control. Six mice were in each group. Female mice were used only for breeding, and SRC-1 knockout and wild-type mice without the transgene, aged 3 to 4 months, were examined separately.",
+    "sample_size": 6,
+    "sample_unit": "mice per group"
+  },
+  "method": {
+    "description": "Controlled animal experiment with a gene knockout instead of a drug, so there was no dose. Hippocampus and cortex were examined by western blot for SRC-1, PSD95, synapsin, GluR1, amyloid precursor protein and BACE-1, with beta-actin as the loading control, and by staining of 16 micrometre sections for amyloid beta with the 6E10 antibody, for astrocytes with GFAP and for microglia with Iba-1. Plaque load was measured as percent area and as plaque number, glial activation as cell volume, and staining as mean integrated optical density in ImageJ. Two groups were compared by an unpaired two-tailed t-test and three or four groups by one-way ANOVA, with 0.05 as the threshold.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that the number and area of amyloid beta plaques in the hippocampus of SRC-1 knockout APP/PS1 mice were comparable to those in APP/PS1 mice carrying SRC-1, and that amyloid precursor protein and BACE-1 levels, both raised in APP/PS1 mice compared with non-transgenic mice, showed no statistically significant difference between them either. Astrocyte and microglial volume in the hippocampus was likewise similar between the two, although both were raised compared with non-transgenic mice. PSD95, synapsin and GluR1 were lower in APP/PS1 mice than in non-transgenic mice, but showed no statistically significant difference between SRC-1 knockout and SRC-1 carrying APP/PS1 mice. The paper gives these comparisons as non-significant in its figures without p-values or estimates. SRC-1 protein itself showed no statistically significant difference between APP/PS1 and wild-type mice. The authors conclude that \"the complete deletion of SRC-1 in the embryo exerts no effect on the pathogenesis of APP/PS1 mice\", while saying that a role for SRC-1 in Alzheimer's disease cannot be ruled out."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid beta",
+    "SRC-1",
+    "steroid receptor coactivator",
+    "synaptic proteins",
+    "neuroinflammation",
+    "APP/PS1 mouse"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "Ncoa1 (SRC-1)"
+    },
+    {
+      "type": "protein",
+      "name": "Steroid receptor coactivator 1"
+    },
+    {
+      "type": "model",
+      "name": "APPswe/PS1 delta e9 mouse"
+    },
+    {
+      "type": "protein",
+      "name": "Amyloid beta"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32625077/"
+  },
+  "id": "DF000000097777",
+  "url": "https://deepfind.com/r/DF000000097777",
+  "content_hash": "sha256:48493d766770f9dbde22c2682c26e5d6b261df4702dcae667aea8ec5da57e397",
+  "field": "Medicine"
+}

@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One age per line, 18 months for the Dutch mice, one counting method and whole-region counts, so region- or layer-specific loss within the neocortex or hippocampal subfields could go undetected, as the authors say, and later loss is not ruled out; they also analysed one time point only. With 9 transgenic and 8 control mice and with no estimate of effect size or confidence interval given, a moderate neuron loss in the Dutch line is not excluded. The isotropic fractionator counts nuclei in homogenised tissue, so it gives no information on synapses, neuron size or morphology. The two lines differ in age and background, so this does not isolate the effect of oligomers against fibrils. Being in mice, it does not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3551697",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3551697/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "The isotropic fractionator provides evidence for differential loss of hippocampal neurons in two mouse models of Alzheimer's disease.",
+      "doi": "10.1186/1750-1326-7-58",
+      "pmid": "23173713"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Findings; abstract, Findings and Conclusions",
+    "evidence_quote": "When we studied Dutch mutant APP mice, we found no significant differences from controls in total cell count, neuronal cell count, cell density, or neuronal density (Figure 2)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012"
+  },
+  "summary": "Cell counts by isotropic fractionator in 9 Dutch APP E693Q mice, which build up amyloid-beta oligomers without plaques, against 8 littermates: no significant difference in hippocampal neuron number or density, unlike TgCRND8 mice with plaques and fibrils (mice, published paper).",
+  "claim": "Amyloid-beta oligomer pathology on its own, as in 18 month old Dutch APP E693Q transgenic mice, causes loss of hippocampal neurons compared with non-transgenic littermates.",
+  "tested_on": {
+    "description": "9 Dutch APP E693Q transgenic mice aged 18 months on a C57BL/6J background, which accumulate intraneuronal amyloid-beta and oligomers but not fibrils or plaques, with 8 non-transgenic littermates as controls; alongside 8 TgCRND8 mice aged 6 months carrying the Swedish and Indiana APP mutations on a C3H/He-C57BL/6 background, with 7 wild type littermates. Ages were chosen because earlier studies showed clear behavioural impairment and amyloid deposition in TgCRND8 mice and intracellular accumulation in Dutch mice at these time points.",
+    "sample_size": 17,
+    "sample_unit": "mice, 9 Dutch APP and 8 littermates"
+  },
+  "method": {
+    "description": "Controlled animal experiment. Perfused and post-fixed brains were weighed, halved and dissected into cerebellum, hippocampus and neocortex. Each region was homogenised into an isotropic suspension of nuclei, stained with DAPI for total cell counts and with an anti-NeuN antibody for neuron counts, and counted in a hemocytometer, with volumes set so that at least 500 nuclei could be counted; counts were doubled to estimate the whole brain, and densities calculated per unit mass. Amyloid and APP species were shown by 6E10 immunostaining. Each transgenic line was compared with its own littermates by independent samples t test, two tailed, with Levene's test for homogeneity of variance.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that \"Our data support the hypothesis that TgCRND8 mice with a spectrum of Aβ plaque, fibril, and oligomer pathology exhibit neuronal loss whereas Dutch mice with only oligomers, showed no evidence for neuronal loss.\" For the Dutch mice the authors state that they found no significant differences from controls in total cell count, neuronal cell count, cell density or neuronal density, in hippocampus, neocortex or cerebellum, and no test statistics are given for these comparisons. In the TgCRND8 line, by contrast, there were 31.8% fewer hippocampal neurons than in non-transgenic littermates (t(12) = 2.391, p = 0.033), with no significant differences in neuron counts or densities in neocortex or cerebellum and none in total cell counts or densities. Total and regional brain weights did not differ significantly between transgenic mice and their littermates in either line. The authors conclude that the combination of plaques, fibrils and oligomers damages mouse hippocampal neurons more than amyloid-beta oligomers alone, and note that their whole brain and cerebellar counts agree with published estimates for wild type mice."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid beta oligomers",
+    "neuron loss",
+    "hippocampus",
+    "isotropic fractionator",
+    "Dutch APP E693Q mice",
+    "TgCRND8 mice"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "amyloid beta oligomers"
+    },
+    {
+      "type": "model",
+      "name": "Dutch APP E693Q transgenic mouse"
+    },
+    {
+      "type": "model",
+      "name": "TgCRND8 transgenic mouse"
+    },
+    {
+      "type": "method",
+      "name": "isotropic fractionator"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23173713/"
+  },
+  "id": "DF000000080026",
+  "url": "https://deepfind.com/r/DF000000080026",
+  "content_hash": "sha256:4c5cff4e023dc85b6b00ce10ec257a0a038caf40e2afdce76a00c312a0ca3fdb",
+  "field": "Medicine"
+}

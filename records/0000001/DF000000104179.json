@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The groups were very small (9 and 6 people with Alzheimer's disease), and the authors say this may have hampered statistical power, so a moderate loss cannot be ruled out. Only the right anterior cingulate cortex was examined, not the frontoinsular cortex, which also holds many of these neurons, and fork cells were not counted. Post-mortem tissue shows late disease, not early changes. Other brain pathology, such as vascular damage, was common in both Alzheimer's groups. Neurons that had stopped showing the GABRQ marker could have been missed."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8772094",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8772094/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "The behavioral variant of Alzheimer's disease does not show a selective loss of Von Economo and phylogenetically related neurons in the anterior cingulate cortex.",
+      "authors": "Singleton EH, Pijnenburg YAL, Gami-Patel P, Boon BDC, Bouwman F, Papma JM et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2022",
+      "doi": "10.1186/s13195-021-00947-9",
+      "pmid": "35057846",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, first paragraph; numbers in section Results",
+    "evidence_quote": "Contrary to our hypothesis, we found no selective loss of VENs and GABRQ-ir neurons in bvAD compared to tAD and controls."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-01"
+  },
+  "summary": "Post-mortem study: the behavioural variant of Alzheimer's disease (9 people) did not show a statistically significant loss of Von Economo and related neurons in the anterior cingulate cortex against typical Alzheimer's disease (6) or controls (13) (published paper).",
+  "claim": "The behavioural variant of Alzheimer's disease shows a selective loss of Von Economo neurons and related GABRQ-positive pyramidal neurons in the anterior cingulate cortex, compared with typical Alzheimer's disease and controls.",
+  "tested_on": {
+    "description": "Post-mortem human brain tissue from the Netherlands Brain Bank and the University of California San Francisco brain bank: 9 people with the behavioural variant of Alzheimer's disease, 6 with typical Alzheimer's disease, 13 cognitively unimpaired controls, and 18 with behavioural variant frontotemporal dementia (TDP-43 pathology) as a reference group.",
+    "sample_size": 46,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison of post-mortem tissue. Von Economo neurons (large bipolar nerve cells that have been linked to social behaviour) and pyramidal neurons carrying the GABRQ receptor subunit were stained and counted in Layer 5 of the right anterior cingulate cortex by two raters who did not know the diagnosis. Counts, and counts relative to all Layer 5 neurons, were compared by analysis of covariance adjusted for age, with Bonferroni correction.",
+    "design": "post-mortem case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference in Von Economo neurons between the behavioural variant (26.0 ± 15.3) and typical Alzheimer's disease (32.0 ± 18.1, p = 1.00) or controls (33.5 ± 20.3, p = 1.00). GABRQ-positive pyramidal neurons were also not significantly different: 260.4 in the behavioural variant, 349.8 in typical Alzheimer's disease (p = 0.38) and 339.4 in controls (p = 0.37). Ratios to all Layer 5 neurons gave the same picture. Against behavioural variant frontotemporal dementia, the behavioural variant of Alzheimer's disease had significantly more GABRQ-positive pyramidal neurons (abstract: 140.5 in frontotemporal dementia, p = 0.01), while Von Economo neurons did not differ significantly (10.9 ± 13.8, p = 0.13). The authors note a \"subtle, non-significant, trend towards intermediate levels of VENs\" in the behavioural variant. They conclude that, unlike in frontotemporal dementia, the behavioural symptoms may not be related to a loss of these neurons in this region."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "behavioural variant of Alzheimer's disease",
+    "Von Economo neurons",
+    "anterior cingulate cortex",
+    "post-mortem"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Von Economo neurons and GABRQ-immunoreactive pyramidal neurons"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35057846/"
+  },
+  "id": "DF000000104179",
+  "url": "https://deepfind.com/r/DF000000104179",
+  "content_hash": "sha256:a838aeb53204683b42c3bb0eaa35af1f75ec30149b5f06024aa9f27384b65348",
+  "field": "Medicine"
+}

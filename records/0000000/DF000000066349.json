@@ -1,0 +1,105 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers one dose of one RIPK1 inhibitor for 3 weeks, started 4 hours after the virus, in young male mice, so other doses, longer treatment, later start, females and older animals are not covered. Groups of 3 to 4 mice cannot rule out a modest effect, and the paper reports no test for the neuronal measures. The authors state that this drug is normally kept out of the brain by P-glycoprotein and argue only that the barrier may be leakier in disease; brain drug levels and RIPK1 activity were not measured, so the record does not show the target was reached in the brain. The model is sudden overexpression of mutant tau in one hippocampus, closer to frontotemporal dementia than to Alzheimer's disease, and no behavioural or memory test was done. Results in mice do not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11808139",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11808139/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "RIPK1 expression and inhibition in tauopathies: implications for neuroinflammation and neuroprotection.",
+      "authors": "Silva-Llanes I, Madruga E, Martínez A, Lastres-Becker I",
+      "journal": "Frontiers in neuroscience",
+      "year": "2024",
+      "doi": "10.3389/fnins.2024.1530809",
+      "pmid": "39931431",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 3.3 Hippocampal neurodegeneration induced by TAU P301L overexpression is not altered following treatment with GSK2982772, with Figure 3",
+    "evidence_quote": "However, this RIPK1 inhibitor failed to protect against the neurodegeneration caused by elevated TAU^P301L^ levels in the hippocampal region."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "Controlled experiment in 6-month-old male mice overexpressing human TAU P301L in one hippocampus: the RIPK1 inhibitor GSK2982772, 2.5 mg/kg daily for 3 weeks, lowered astrocyte activation but left the markers of hippocampal neurodegeneration unchanged, in groups of 3 to 4 mice (published paper).",
+  "claim": "The RIPK1 inhibitor GSK2982772 at 2.5 mg/kg daily by injection into the abdomen for 3 weeks protects hippocampal neurons, measured by calbindin-D28K, dentate granule cell layer and the synaptic markers Bdnf and Ptpro, against neurodegeneration caused by human TAU P301L overexpression in mice, compared with vehicle.",
+  "tested_on": {
+    "description": "Male wild-type C57BL/6 mice, 6 months old, given an adeno-associated virus in the right hippocampus that makes human TAU P301L, the full-length four-repeat form, under a human synapsin 1 promoter, with the left hippocampus as the untreated side. Each group held 3 to 4 mice in the figure legends for the measures reported, while the Methods state 4 to 5 mice a group and a total of 11 mice for the treatment study. Mice without correct human TAU expression were left out. Separate parts of the paper used 12-month-old TAU P301S transgenic mice and post-mortem hippocampus from 4 control donors, 4 people with Alzheimer's disease and 5 with progressive supranuclear palsy."
+  },
+  "method": {
+    "description": "Controlled animal experiment. 2 microlitres of virus at 3.5 x 10E12 particles per mL were injected into the right hippocampus under anaesthesia. Four hours later, daily injections into the abdomen began, of GSK2982772 at 2.5 mg/kg in 150 microlitres or of vehicle (5% N-methyl-2-pyrrolidone, 5% solutol HS-15, 95% saline), and ran for 3 weeks. Mice were randomised to treatment and the analysis was done blind to group. On day 21 the brains were taken for staining and for RT-qPCR. Neuronal measures were calbindin-D28K staining in CA3 and in the dentate gyrus, the area of the dentate granule cell layer by DAPI staining, and Bdnf and Ptpro transcript levels. Glial measures were counts of IBA1 positive microglia and GFAP positive astrocytes and the transcript levels of Iba1, Gfap, Glast1, Glt-1 and S100b. Groups were compared by two-way ANOVA with a Bonferroni post-test.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that TAU P301L overexpression lowered calbindin-D28K in CA3 and in the dentate gyrus, shrank the granule cell layer and lowered Bdnf and Ptpro, and that treatment with GSK2982772 did not restore any of these measures; no p-values, estimates or intervals are given for these comparisons. One measure went the other way: astrocyte activation fell with treatment, by 35% in astrocyte numbers and in Gfap transcript, a change the authors call significant. Microglial numbers fell by 19% and Iba1 transcript by 28.5%, which did not reach statistical significance, and Ripk1, RelA, Tnfa and Il1b transcripts were not changed by treatment. S100b, already raised by TAU P301L, rose further with treatment. The authors conclude that inhibiting RIPK1 may reduce tau-related astrogliosis but had no neuroprotective effect against tau-induced neurodegeneration."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "tauopathy",
+    "frontotemporal dementia",
+    "RIPK1",
+    "GSK2982772",
+    "neuroinflammation",
+    "astrogliosis",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "GSK2982772"
+    },
+    {
+      "type": "protein",
+      "name": "RIPK1"
+    },
+    {
+      "type": "protein",
+      "name": "Tau"
+    },
+    {
+      "type": "model",
+      "name": "AAV-TAU P301L mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Tauopathy"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39931431/"
+  },
+  "id": "DF000000066349",
+  "url": "https://deepfind.com/r/DF000000066349",
+  "content_hash": "sha256:db42f527ac3848ce7be1a2b02b30a93ae400604284e5c2444eaa2e81b7aaa959",
+  "field": "Medicine"
+}

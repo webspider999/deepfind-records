@@ -1,0 +1,105 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Mice, not people: this says nothing directly about microglial signalling in human Alzheimer's disease. The microglial arm covers male mice only, one age of 2 months, one model, one dose of clozapine-N-oxide at 1 mg/kg, 14 days of treatment, and the cortex alone, with no hippocampal measurement and no behavioural or cognitive outcome. With three and four mice per group, anything but a large difference would be missed. Receptor coverage in microglia was reduced in this model and functional Gq responses were not measured during the repeated dosing, so a weak or partial activation of the pathway cannot be ruled out. The result does not speak to shorter or longer treatment, other ages, other plaque stages, females, or activation of microglia together with astrocytes."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13782249",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13782249/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Astrocytic Gq Signaling in Mice Enhances Glial Engagement With Amyloid Plaques and Promotes Plaque Clearance In Vivo.",
+      "doi": "10.1002/glia.70253",
+      "pmid": "43052627"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 3.8 and Figure 8; section Discussion",
+    "evidence_quote": "In contrast, chronic activation of microglial Gq signaling alone did not measurably alter Aβ plaque burden under the experimental conditions tested."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2027"
+  },
+  "summary": "Controlled mouse experiment: 2 weeks of chemogenetic Gq activation in microglia did not change cortical plaque load, size or density in App NL-G-F mice (7 mice, 3 vehicle and 4 treated), whereas the same paper's astrocyte arm reduced plaque load in App NL-F cortex and hippocampus (published paper).",
+  "claim": "Sustained chemogenetic activation of Gq-coupled signalling in microglia, through the hM3Dq designer receptor in CX3CR1-positive cells driven by daily clozapine-N-oxide at 1 mg/kg for 2 weeks, lowers cortical amyloid-beta plaque burden in 2-month-old App NL-G-F knock-in mice, compared with vehicle.",
+  "tested_on": {
+    "description": "Male App NL-G-F knock-in mice, which carry a humanised amyloid precursor protein gene with the Swedish, Arctic and Beyreuther/Iberian mutations and deposit plaques from about 2 months of age. The mice also carried a tamoxifen-inducible Cre driver in CX3CR1-positive cells and the Cre-dependent hM3Dq receptor, so the receptor was expressed in microglia. They were 2 months old at treatment, the age at which receptor expression was highest.",
+    "sample_size": 7,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment with a designer receptor approach rather than viral delivery. Receptor expression was induced with tamoxifen at 75 mg/kg into the abdomen once daily for five days, and experiments were delayed for 1 month so that only long-lived microglia kept the receptor. Mice then received clozapine-N-oxide at 1 mg/kg or vehicle, 0.4% dimethyl sulfoxide in saline, into the abdomen once daily for 14 days. Brain sections were stained for amyloid-beta, and cortical plaque percent area, mean plaque area and plaque number normalised to the imaged area were measured with automated image analysis that was checked by hand, by experimenters blinded to treatment. Groups were compared by unpaired two-tailed Student's t-test. The same paper ran a separate arm in App NL-F mice with the receptor in astrocytes.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that activation of microglial Gq signalling showed no statistically significant difference from vehicle in cortical amyloid-beta plaque load (t(5) = 1.026, p = 0.3518), mean plaque size (t(5) = 2.373, p = 0.0637) or plaque density (t(5) = 2.119, p = 0.0876). The comparison covered seven mice, three on vehicle and four on clozapine-N-oxide. Treatment also left cortical Iba1 area (t(5) = 0.8052, p = 0.4573) and receptor area (t(5) = 1.986, p = 0.1038) unchanged, which the authors take to mean that it did not alter microglial density or receptor levels. The authors note a problem with the model: the share of Iba1-positive microglia carrying the receptor was markedly lower in App NL-G-F mice than in controls and fell further with advancing pathology, and across ages that share was negatively correlated with cortical amyloid load (r = -0.5966, n = 24, p = 0.0021). In the companion arm of the same paper, activation of Gq signalling in astrocytes of App NL-F mice significantly reduced amyloid percent area, mean plaque size and plaque number in both cortex and hippocampus, for example cortical percent area after 2 weeks with a genotype by treatment interaction of F(1,28) = 38.45, p < 0.0001. The two arms were run in different models, astrocytic activation in App NL-F mice and microglial activation in App NL-G-F mice, and the authors say their findings support an effect of astrocytic Gq activation under the conditions tested rather than definitively proving glial cell-type specificity, calling for a direct comparison of the two within the same amyloid model. The authors conclude that microglial Gq signalling in the conditions tested does not modulate plaque burden in vivo, and state plainly that this absence of a detectable change cannot establish that such signalling is insufficient to modulate amyloid pathology.",
+    "p_value": 0.3518
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "microglia",
+    "Gq signalling",
+    "DREADD",
+    "hM3Dq",
+    "clozapine-N-oxide",
+    "amyloid plaques",
+    "App NL-G-F",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "chemogenetic hM3Dq DREADD activation"
+    },
+    {
+      "type": "drug",
+      "name": "clozapine-N-oxide"
+    },
+    {
+      "type": "protein",
+      "name": "Gq-coupled signalling"
+    },
+    {
+      "type": "other",
+      "name": "microglia"
+    },
+    {
+      "type": "model",
+      "name": "App NL-G-F knock-in mice"
+    },
+    {
+      "type": "organism",
+      "name": "mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/43052627/"
+  },
+  "id": "DF000000076437",
+  "url": "https://deepfind.com/r/DF000000076437",
+  "content_hash": "sha256:71927e9b0cfdb22cea51afcc097f194e9fc72b1f0995e59509301307497694ea",
+  "field": "Medicine"
+}

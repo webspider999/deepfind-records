@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers one questionnaire with one cut-off, tau in Braak stage III/IV regions and a single time point. It does not cover earlier tau regions, which the study did not examine, other ways to define subjective decline, or later cognitive decline. The authors note that other studies, using continuous or different self-report measures, found some links with tau. They also say the sample is mostly white, highly educated and very healthy, so it does not represent the wider population."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9394026",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9394026/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Tau levels are higher in objective subtle cognitive decline but not subjective memory complaint.",
+      "authors": "Thomas KR, Weigand AJ, Edwards LC, Edmonds EC, Bangen KJ, Ortiz G et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2022",
+      "doi": "10.1186/s13195-022-01060-1",
+      "pmid": "35996158",
+      "article_types": [
+        "Journal Article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers in section Results and Table 1",
+    "evidence_quote": "Conversely, neither continuous tau levels nor rates of tau positivity differed between participants with and without SMC."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-08"
+  },
+  "summary": "A cross-sectional study of cognitively unimpaired older adults tested whether those who report memory problems (subjective memory complaint) have more tau protein on brain PET scans than those who do not, and found no statistically significant difference (236 people, published paper).",
+  "claim": "Cognitively unimpaired older adults with a subjective memory complaint have higher tau PET levels in Braak stage III/IV brain regions than those without such a complaint.",
+  "tested_on": {
+    "description": "236 cognitively unimpaired participants of the Alzheimer's Disease Neuroimaging Initiative (ADNI 2 and 3), mean age 70.82 years, 57.2% women, 92.4% White and highly educated. 159 had a subjective memory complaint and 77 did not.",
+    "sample_size": 236,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional analysis of baseline data from ADNI. A subjective memory complaint meant a score of 16 or more on the first 12 items of the Cognitive Change Index, a self-report questionnaire. Tau was measured by flortaucipir (AV-1451) PET in regions matching Braak stage III/IV, given as an uptake ratio (SUVR; higher means more tau). Groups were compared by analysis of covariance adjusted for age, sex, APOE ε4 status and pulse pressure. The share of people above a tau cut-off was also compared. The same was done for objective subtle cognitive decline, defined from memory and thinking tests.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference in tau PET levels between people with and without a subjective memory complaint (mean SUVR 1.43 against 1.44, adjusted p = .381). The share who were tau positive was 20.1% with a complaint and 18.2% without (p = .724). Adjusting also for amyloid on PET did not change the result. By contrast, people with objective subtle cognitive decline on tests had higher tau levels than those without (1.47 against 1.42, adjusted p = .035) and were more often tau positive (30.2% against 15.8%, p = .013). Having both a complaint and objective decline did not go with higher tau than objective decline alone (p = .216). The two classifications agreed very little (κ = 0.008). The authors conclude that objective subtle decline, but not subjective memory complaint, is associated with higher tau PET levels.",
+    "p_value": 0.381
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "subjective memory complaint",
+    "tau PET",
+    "preclinical Alzheimer's disease",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Subjective memory complaint (Cognitive Change Index)"
+    },
+    {
+      "type": "protein",
+      "name": "Tau (flortaucipir PET)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35996158/"
+  },
+  "id": "DF000000107768",
+  "url": "https://deepfind.com/r/DF000000107768",
+  "content_hash": "sha256:7ff21a4d9c1de586983b819eecc9cd45be970177f382c19a2d2712818026943b",
+  "field": "Medicine"
+}

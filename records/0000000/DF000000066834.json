@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This was a pilot study, and the authors call the sample relatively small, so it cannot rule out moderate differences. Diagnoses were clinical, without autopsy, and Alzheimer's changes may have been present in some of the comparison patients. Four of them had Parkinson's disease or Lewy body dementia, in which alpha-synuclein deposits in the skin are common, so the alpha-synuclein comparison is weaker still. Only skin near the ankle was tested. The authors note that alpha-synuclein deposits are less frequent there than at the neck. The result does not cover a comparison with healthy people, or methods that measure the amount of protein or its ability to seed clumping."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11882635",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11882635/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Overlapping presence of β-amyloid, tau, p-tau, and α-synuclein in skin nerve fibers in Alzheimer's disease.",
+      "authors": "Buchholz E, Machule ML, Buthut M, Stefanovski L, Rössling R, Prüss H",
+      "journal": "Journal of neurology",
+      "year": "2025",
+      "doi": "10.1007/s00415-025-12994-5",
+      "pmid": "40042672",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers in full text, section Results, Table 1",
+    "evidence_quote": "Frequencies of deposits were not significantly different between groups and protein frequency did not correlate with severity of cognitive impairment."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-03"
+  },
+  "summary": "In a small pilot study of skin biopsies, deposits of beta-amyloid, tau, p-tau and alpha-synuclein in nerve fibres were not significantly more common in 23 people with Alzheimer's disease than in 22 memory-clinic patients without it (45 people, published paper).",
+  "claim": "Deposits of beta-amyloid 1-42, tau, phosphorylated tau or phosphorylated alpha-synuclein in skin nerve fibres near the ankle are found more often in people with Alzheimer's disease than in memory-clinic patients without it.",
+  "tested_on": {
+    "description": "45 people from one memory clinic in Berlin, Germany, with a mean age of 68.5 years: 23 with a clinical diagnosis of Alzheimer's disease and 22 without it. The comparison group was mixed. It included 7 people with affective disorders, 2 with Parkinson's disease, 2 with Lewy body dementia and others with various neurological diseases. There were no healthy controls.",
+    "sample_size": 45,
+    "sample_unit": "people (23 with Alzheimer's disease, 22 without)"
+  },
+  "method": {
+    "description": "Case-control comparison. A 3 mm skin sample was taken about 10 cm above the ankle. Sections were stained with fluorescent antibodies for nerve fibres and for each of the four proteins, and were read under a confocal microscope by investigators blinded to the diagnosis. A person counted as positive if at least one nerve fibre showed the protein. Group frequencies were compared with an exact test.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the groups for any of the four proteins, without giving p-values. Beta-amyloid 1-42 was present in nerve fibres of 7 of 23 people with Alzheimer's disease (30.4%) and 7 of 22 without it (31.8%). Phosphorylated tau was present in 12 of 23 (52.2%) and 9 of 22 (40.9%). Tau was present in 19 of 23 (82.6%) and 16 of 22 (72.7%). Phosphorylated alpha-synuclein was present in 12 of 23 (52.2%) and 8 of 22 (36.4%). The frequency of deposits did not correlate with scores on the MMSE, a short cognitive test. The authors conclude that this yes-or-no assessment did not discriminate between the groups \"at this sample size\", and that quantitative detection may be required."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "skin biopsy",
+    "biomarker",
+    "beta-amyloid",
+    "tau",
+    "alpha-synuclein",
+    "diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Skin biopsy with immunofluorescence staining of nerve fibres"
+    },
+    {
+      "type": "protein",
+      "name": "Amyloid beta 1-42"
+    },
+    {
+      "type": "protein",
+      "name": "Tau"
+    },
+    {
+      "type": "protein",
+      "name": "Alpha-synuclein"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40042672/"
+  },
+  "id": "DF000000066834",
+  "url": "https://deepfind.com/r/DF000000066834",
+  "content_hash": "sha256:54ed07fd069214b1e4f0bd8a61c7f103a65453f520ae817e3d629455ca63ca90",
+  "field": "Medicine"
+}

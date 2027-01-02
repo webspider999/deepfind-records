@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The question was help that people felt was available, not help received. The interval for Alzheimer's disease runs from 0.69 to 1.44, so a modest association cannot be ruled out. Only 39.4% of the participants completed the fourth follow-up, and the authors name bias from dropout and a relatively short follow-up as limits. The results may differ in other countries and cultures. The study observed people and did not test giving them more help."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9372780",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9372780/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Association of Low Emotional and Tangible Support With Risk of Dementia Among Adults 60 Years and Older in South Korea.",
+      "authors": "Oh DJ, Yang HW, Kim TH, Kwak KP, Kim BJ, Kim SG et al.",
+      "journal": "JAMA network open",
+      "year": "2022",
+      "doi": "10.1001/jamanetworkopen.2022.26260",
+      "pmid": "35951325",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers in full text, section Results, tables 3 and 4",
+    "evidence_quote": "Low tangible support was not associated with a risk of all-cause dementia or AD regardless of sex."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-08"
+  },
+  "summary": "Cohort study: in 5852 adults aged 60 or older in South Korea, low tangible support (practical help from others) was not significantly associated with later dementia or Alzheimer's disease after adjustment, while low emotional support was, in women (published paper).",
+  "claim": "Older adults who report low tangible support, meaning little practical help from others when needed, have a higher risk of later dementia and Alzheimer's disease than those who report more tangible support.",
+  "tested_on": {
+    "description": "5852 adults aged 60 years or older in South Korea (2537 men and 3315 women, mean age 69.8 years) without dementia, severe psychiatric disorder or major neurological disorder at the start. They came from the Korean Longitudinal Study on Cognitive Aging and Dementia, a random national sample.",
+    "sample_size": 5852,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study with visits every 2 years and a mean follow-up of 5.9 years. Four questions of the Medical Outcomes Survey scored tangible support, such as someone to help when confined to bed or to prepare meals. Low meant below the 25th percentile. Psychiatrists diagnosed dementia. Cox models were adjusted for age, sex, education, health, depression, economic status, living situation and social activities.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that 1325 people had low tangible support and that 237 people developed dementia, 160 of them Alzheimer's disease. After adjustment, low tangible support was not significantly associated with dementia (hazard ratio 0.79, 95% CI 0.57 to 1.09, p=0.16) or Alzheimer's disease (0.99, 0.69 to 1.44, p=0.97). Ratios above 1 mean higher risk. The same held in men and in women. Before this adjustment, the incidence of Alzheimer's disease was higher with low tangible support in the whole sample (8.5 against 6.6 per 1000 person-years, p=0.002) and in women (11.1 against 8.4, p=0.01). Low emotional support was associated with dementia in the whole sample (1.42, 1.04 to 1.93, p=0.03), and in women with dementia (1.61, 1.10 to 2.36) and Alzheimer's disease (1.66, 1.07 to 2.57), but not significantly in men. The authors conclude that the link between social support and dementia depends on the type of support.",
+    "p_value": 0.97,
+    "effect": {
+      "measure": "adjusted hazard ratio for Alzheimer's disease, low against not low tangible support (above 1 means higher risk with low support)",
+      "value": 0.99,
+      "interval_low": 0.69,
+      "interval_high": 1.44,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "social support",
+    "risk factors"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Low tangible social support"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35951325/"
+  },
+  "id": "DF000000107574",
+  "url": "https://deepfind.com/r/DF000000107574",
+  "content_hash": "sha256:351596f4a2b3dac1eae6092ea0564fc9b1ab5485544b0b7e66385eb0385195af",
+  "field": "Medicine"
+}

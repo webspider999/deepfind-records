@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors name the small sample, the lack of random allocation and the lack of a group without any activity as limitations. Because the comparison group had social activities, the result does not compare training with doing nothing. The authors considered the training intensity low, and 15 of the 48 sessions were used to adjust the load. It does not cover higher intensity, longer training or other types of exercise. Effects on strength, daily function or caregivers were not reported."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5619337",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5619337/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Effects of weight training on cognitive functions in elderly with Alzheimer's disease.",
+      "authors": "Vital TM, Hernández SSS, Pedroso RV, Teixeira CVL, Garuffi M, Stein AM et al.",
+      "journal": "Dementia & neuropsychologia",
+      "year": "2012",
+      "doi": "10.1590/S1980-57642012DN06040009",
+      "pmid": "29213805",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; numbers in full text, section Results, Tables 2 and 3",
+    "evidence_quote": "In this study, no improvement in cognitive functions was evident in elderly with AD who followed a low intensity resistance exercise protocol."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012"
+  },
+  "summary": "In a small non-randomised trial, 16 weeks of low intensity weight training did not significantly change memory, clock drawing or verbal fluency scores in older people with mild to moderate Alzheimer's disease compared with social gatherings (34 people, published paper).",
+  "claim": "Low intensity weight training three times a week for 16 weeks improves cognitive functions in older people with mild to moderate Alzheimer's disease compared with social gathering sessions of the same frequency.",
+  "tested_on": {
+    "description": "34 older people with a clinical diagnosis of Alzheimer's disease (DSM-IV-TR), mild to moderate, in a university exercise programme in Rio Claro, Brazil. 17 did weight training (mean age 78.2 years, 14 women) and 17 attended social gatherings (mean age 77.6 years, 13 women). Mean baseline Mini-Mental State scores were 18.4 and 17.7.",
+    "sample_size": 34,
+    "sample_unit": "people with Alzheimer's disease (17 per group)"
+  },
+  "method": {
+    "description": "Controlled trial without randomisation. People were divided into groups by convenience, so that age, sex, education and clinical condition were similar. Both groups met three times a week for one hour over 16 weeks. Training was five exercises for arms, chest, back and legs, in three sets of 20 repetitions at 85% of the load set in a test, adjusted every 15 days. The comparison group had unstructured social activities such as music, reading, painting and short walks. A blinded evaluator gave the Brief Cognitive Battery (mainly memory), the Clock Drawing Test and a verbal fluency test before and after. Groups were compared with the Mann-Whitney test.",
+    "design": "non-randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the groups before or after the programme, and no significant change within either group. After 16 weeks the median delayed recall score was 0.0 in both groups (p = 0.9). Immediate memory was 5.0 with weight training and 3.0 with social gatherings (p = 0.1), and learning was 5.0 in both (p = 0.7). The Clock Drawing Test was 7.0 against 5.0 (p = 0.8) and verbal fluency 6.0 against 5.0 (p = 0.6). Higher scores are better on all of these. The volume of exercise rose by at least 50% over the programme. Everyone attended at least 70% of sessions. The paper gives no count of withdrawals or side effects. The authors conclude that no improvement in cognitive functions was evident with this low intensity programme, and suggest that more intense training be studied."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "weight training",
+    "resistance exercise",
+    "cognition",
+    "Brazil"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "weight training (low intensity resistance exercise)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29213805/"
+  },
+  "id": "DF000000089726",
+  "url": "https://deepfind.com/r/DF000000089726",
+  "content_hash": "sha256:99fca9b2ce439083bba40083bfd5d5634b69290712c604810a050f5510f00d35",
+  "field": "Medicine"
+}

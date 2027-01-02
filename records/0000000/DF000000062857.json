@@ -1,0 +1,104 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors name the small sample and limited power, so real differences may have been missed. The patients were a mixed group, from normal cognition to dementia, and some had had a brain haemorrhage. The more severely affected may have been left out by the long protocol. Amyloid beta 42 is also lowered by the vessel disease itself. The study looked at one time point, so it does not cover how fast cognition declines later."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11069247",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11069247/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "The relation of a cerebrospinal fluid profile associated with Alzheimer's disease with cognitive function and neuropsychiatric symptoms in sporadic cerebral amyloid angiopathy.",
+      "authors": "De Kort AM, Kaushik K, Kuiperij HB, Jäkel L, Li H, Tuladhar AM et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2024",
+      "doi": "10.1186/s13195-024-01454-3",
+      "pmid": "38704569",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; full text, section Results, Tables 2 and 3",
+    "evidence_quote": "In participants with sCAA, a CSF biomarker profile associated with AD does not impact global cognition or specific cognitive domains, or the presence of neuropsychiatric symptoms."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-05"
+  },
+  "summary": "Cross-sectional study in 54 patients with sporadic cerebral amyloid angiopathy: those with an Alzheimer's-type spinal fluid profile did not differ significantly from those without it in cognition or neuropsychiatric symptoms (54 people, published paper).",
+  "claim": "In people with sporadic cerebral amyloid angiopathy, those with a spinal fluid profile of Alzheimer's disease (low amyloid beta 42, high phosphorylated tau and high total tau) have worse cognition and more neuropsychiatric symptoms than those without it.",
+  "tested_on": {
+    "description": "Patients with probable sporadic cerebral amyloid angiopathy, a disease in which amyloid builds up in the walls of brain vessels, from two hospital studies in the Netherlands (BIONIC and FOCAS). Cognition was analysed in 23 patients with the Alzheimer's profile and 31 without it, mean ages 72 and 70. There were also 28 controls matched for age and sex.",
+    "sample_size": 54,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison. Patients were divided by fixed cut-offs for amyloid beta 42, phosphorylated tau and total tau in spinal fluid. Cognition was measured by the Montreal Cognitive Assessment (MoCA) and tests of six domains, turned into scores corrected for age, sex and education. Symptoms were measured by the Neuropsychiatric Inventory Questionnaire (NPI-Q, higher is worse) and an apathy scale. Groups were compared without correction for multiple testing.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports that median MoCA scores were 26 with the Alzheimer's profile and 25 without it (p = 0.59, higher is better). Global cognition was impaired in 44% and 23% (p = 0.14). Episodic memory did not differ significantly (p = 0.31), nor did the other domains, with executive function closest (p = 0.07). The NPI-Q total score was 2 with the profile and 0 without it (p = 0.21), and apathy was reported by informants in 44% and 36% (p = 0.54). Excluding patients with an earlier brain haemorrhage did not change the results. None of the single spinal fluid markers was associated with impaired cognition, impaired memory or symptoms. Hippocampal volume, measured at one of the two hospitals, was lower in patients with the Alzheimer's profile (median 4.63 against 5.15, p = 0.007) and was associated with impaired cognition (p = 0.007) and impaired memory (p = 0.014). The authors conclude that the profile does not affect cognition or symptoms in these patients."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "cerebral amyloid angiopathy",
+    "cerebrospinal fluid",
+    "biomarkers",
+    "tau",
+    "cognition",
+    "neuropsychiatric symptoms"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "phosphorylated tau"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta 42"
+    },
+    {
+      "type": "protein",
+      "name": "total tau"
+    },
+    {
+      "type": "condition",
+      "name": "Cerebral Amyloid Angiopathy"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38704569/"
+  },
+  "id": "DF000000062857",
+  "url": "https://deepfind.com/r/DF000000062857",
+  "content_hash": "sha256:28da8532e62a2b76dc5d4338310c1146e302a5e45249c0cc6d5bbcc746a13d1b",
+  "field": "Medicine"
+}

@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000114655",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 test of two tracers, [123I] MNI-388 and [123I] MNI-390, for brain scans (SPECT) of amyloid in Alzheimer's disease was stopped with 2 people enrolled: there \"seemed to be no uptake\" in the brain areas expected with amyloid; which tracer is meant is not said (registry entry).",
+  "claim": "SPECT with [123I] MNI-388 or [123I] MNI-390, as tested in this one trial, shows uptake in the brain areas where people with Alzheimer's disease have amyloid.",
+  "tested_on": {
+    "description": "People aged 50 or over: the trial was open to people with Alzheimer's disease and to healthy people. The registry gives 2 enrolled and does not say how many of each.",
+    "sample_size": 2,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1, listed as open label, though the description says the person analysing the scans was not to know the diagnosis. The plan was to give the tracer by injection, scan the brain with SPECT over up to 8 hours and compare people with Alzheimer's disease with similarly aged healthy people; the entry gives no planned numbers. This tests an imaging agent, not a treatment.",
+    "design": "single-group trial"
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"There seemed to be no uptake of the ligand in the areas of the brain expected for subjects with amyloid.\" No results are posted. The reason speaks of \"the ligand\" without saying which of the two it means, and the entry does not say who received which. A PubMed search for both tracers' names on 27 December 2026 found no paper; it may have been published under another name."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is about two imaging tracers on SPECT, in 2 people. It says nothing about other amyloid tracers or about any treatment. The registry gives no scan results, only this reason. It cannot be read as a separate negative result for each tracer."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer Disease",
+    "[123I] MNI-388",
+    "[123I] MNI-390",
+    "SPECT",
+    "beta-amyloid imaging"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "[123I] MNI-388",
+      "id": null
+    },
+    {
+      "type": "drug",
+      "name": "[123I] MNI-390",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00886951"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00886951",
+    "url": "https://clinicaltrials.gov/study/NCT00886951",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-27",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry by an AI model (Claude Opus 5.6) for DeepFind on 27 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and numbers are the registry's. The stop-reason category is the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "There seemed to be no uptake of the ligand in the areas of the brain expected for subjects with amyloid.",
+      "briefTitle": "Single Photon Emission Computed Tomography (SPECT) Imaging Study to Develop a Biomarker for Alzheimer's Disease",
+      "officialTitle": "Evaluation of [123I] MNI-388 and 123-I MNI-390 and SPECT as Markers of Beta-amyloid Protein Deposition in Subjects With Alzheimer Disease in Comparison to Healthy Subjects",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 2,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "statusVerifiedDate": "2019-04"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2009-03"
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-imaging-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT00886951: protocol section (no results posted)",
+    "evidence_quote": "There seemed to be no uptake of the ligand in the areas of the brain expected for subjects with amyloid."
+  },
+  "url": "https://deepfind.com/r/DF000000114655",
+  "content_hash": "sha256:6d0b8bf5e58288c11000066e55e94b6ab186a89a37cc35858329e7c070150608",
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes"
+}

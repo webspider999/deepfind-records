@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only the soluble part of the homogenate was tested, so species tied to plaques, tangles or other insoluble material are not covered. The authors call this a pilot study. It used 29 brains in all, one brain region and only 3 specimens per group in the depletion arm. A moderate contribution of amyloid-beta or tau could therefore have been missed. Modified, truncated or antibody-protected forms of amyloid-beta and tau could have remained after depletion. The authors say this calls for depletion with more anti-tau antibodies. The assay counts synaptic puncta in cultured neurons in defined medium, without astrocytes or microglia. It does not measure synaptic plasticity or other function. The toxic species was not identified and could in principle have been released during homogenisation. The result does not say that amyloid-beta or tau are harmless to synapses by other measures or at concentrations above this assay's detection limit. A study in cultured cells does not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8575250",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8575250/",
+    "licence": "PUBLICDOMAINZERO 1.0",
+    "original_labels": {
+      "title": "Unbiased high-content screening reveals Aβ- and tau-independent synaptotoxic activities in human brain homogenates from Alzheimer's patients and high-pathology controls.",
+      "doi": "10.1371/journal.pone.0259335",
+      "pmid": "34748596"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, subsection Immunodepletion of amyloid-beta and tau fails to rescue synapse loss, and Fig 6 legend",
+    "evidence_quote": "Furthermore, immunodepletion of Aβ and tau did not reduce synaptotoxic activity."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "Cell experiment on cultured mouse neurons: removing almost all immunoreactive amyloid-beta or tau from homogenates of 6 brains with Alzheimer pathology (3 cognitively normal, 3 mildly demented) did not reduce synaptotoxic activity, except in 1 of 6 fractions after tau removal (published paper).",
+  "claim": "The synapse-destroying activity of soluble homogenates of Alzheimer's disease brain is carried by soluble amyloid-beta and tau species. Depleting those species with antibodies therefore reduces the synapse loss the homogenates cause in cultured neurons.",
+  "tested_on": {
+    "description": "Soluble homogenates of fresh frozen frontal cortex from 29 people at a Washington University brain bank, aged 64.6 to 104.4 years. They were grouped by Clinical Dementia Rating. The groups were cognitively normal without Alzheimer pathology (3), cognitively normal with Alzheimer pathology (6), mildly demented (10) and severely demented (10). The antibody depletion comparison used 3 specimens each from the cognitively normal with pathology and mildly demented groups. The homogenates were applied to cultured hippocampal neurons from mice whose synaptic proteins carry fluorescent tags.",
+    "sample_size": 6,
+    "sample_unit": "post-mortem human brains in the depletion comparison (29 in the whole study)"
+  },
+  "method": {
+    "description": "Cell experiment with post-mortem human brain homogenates. Soluble homogenates were separated by size exclusion chromatography into 28 fractions. These were added to hippocampal neurons cultured for 21 days in 96-well plates, expressing presynaptic VAMP2-mRFP and postsynaptic PSD95-mVenus. Presynaptic, postsynaptic and colocalised puncta were counted by high-content imaging of the same fields before treatment and 24 and 72 hours after, in triplicate wells. To test the idea, amyloid-beta was removed with the HJ3.4 and HJ5.1 antibodies and, separately, tau with the HJ8.7 and HJ9.3 antibodies, on protein G agarose. The same chromatography and assay followed, and depletion was checked by ELISA. Colocalised puncta in fractions 16 to 21 were compared between depleted and untreated homogenates by two-way ANOVA with Dunnett's multiple comparisons test. Amyloid-beta 1-40, amyloid-beta 1-42, oligomeric amyloid-beta, total tau and phospho-tau were measured in the homogenates by ELISA.",
+    "design": "cell experiment using post-mortem human brain homogenates"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in synapse loss between depleted and untreated homogenates across fractions 16 to 21 (two-way ANOVA F = 0.5277, p = 0.8664). This was despite removal of almost all immunoreactive amyloid-beta and tau, as checked by ELISA. The single exception was fraction 20 after tau depletion (Dunnett's test p = 0.0145), which the Fig 6 legend attributes to the severely demented (CDR3) homogenates, although the methods describe the depletion arm as CDR0+ and CDR1 samples only (n = 3 for each group); the paper is inconsistent on this point. Depletion of either target slightly lowered the extent of synapse loss across these fractions without reaching significance. The synaptotoxic activity sat in fractions peaking between the 17 and 44 kDa standards and did not match the amyloid-beta or tau immunoreactive species. Fractions holding the previously identified high molecular weight soluble amyloid-beta aggregates were not toxic. Presynaptic and postsynaptic toxicity was raised to a similar extent in the Alzheimer cases and in the cognitively normal people with Alzheimer pathology. The authors conclude that the synaptotoxic activities in human brain lysates are independent of amyloid-beta and tau. They note this contrasts with their earlier work in 3xTg-AD mouse brain extracts, where depleting amyloid-beta partially rescued synapse loss.",
+    "p_value": 0.8664
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "synapse loss",
+    "amyloid-beta",
+    "tau",
+    "immunodepletion",
+    "high-content screening"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "amyloid-beta"
+    },
+    {
+      "type": "protein",
+      "name": "tau"
+    },
+    {
+      "type": "method",
+      "name": "immunodepletion with size exclusion chromatography"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34748596/"
+  },
+  "id": "DF000000103597",
+  "url": "https://deepfind.com/r/DF000000103597",
+  "content_hash": "sha256:9d164bc430120f06fa32e4177fc5a7f8751f0cf7b5bfad1ff05bb86976115f30",
+  "field": "Medicine"
+}

@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "IgG antibodies show past infection only. IgM antibodies were not measured, so active or reactivated infection, which the authors call the proposed pathway, was not tested. Use of antiviral drugs was not known. Only 397 people had no antibodies, and the interval does not rule out a hazard up to 1.68 times as high. Results may not hold in other ethnic groups or regions. The study is observational and did not test antiviral treatment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8062537",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8062537/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Herpes simplex virus 1 and the risk of dementia: a population-based study.",
+      "authors": "Murphy MJ, Fani L, Ikram MK, Ghanbari M, Ikram MA",
+      "journal": "Scientific reports",
+      "year": "2021",
+      "doi": "10.1038/s41598-021-87963-9",
+      "pmid": "33888766",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Table 3",
+    "evidence_quote": "Finally, HSV1 seropositivity was not associated with risk of dementia (adjusted hazard ratio 1.18, 95% CI 0.83; 1.68), similar for Alzheimer’s disease."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-04"
+  },
+  "summary": "Cohort study in the Netherlands: older adults with antibodies to herpes simplex virus 1 did not have a significantly higher risk of dementia or Alzheimer's disease over 9.1 years than those without, though their cognition declined more (1915 people, published paper).",
+  "claim": "Older adults in the general population who have been infected with herpes simplex virus 1, shown by IgG antibodies in blood, have a higher risk of developing dementia, including Alzheimer's disease, than those without such antibodies.",
+  "tested_on": {
+    "description": "1915 people without dementia from the population-based Rotterdam Study in the Netherlands, mean age 71.3 years, 56.7% women. 1518 (79.3%) had antibodies to herpes simplex virus 1. The authors describe the cohort as predominantly Caucasian.",
+    "sample_size": 1915,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study. IgG antibodies to herpes simplex virus 1 were measured in blood taken between 2002 and 2005. New cases of dementia were followed until 2016, on average for 9.1 years, and diagnosed by a panel. Risk was compared by Cox regression adjusted for age, sex, cardiovascular risk factors, education, APOE genotype and other factors. Change in cognitive test scores was compared between two visits, on average 6.5 years apart.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that 244 people developed dementia, 203 of them Alzheimer's disease. Antibodies were not significantly associated with dementia (206 of 1518 with antibodies, 38 of 397 without, adjusted hazard ratio 1.18, 95% CI 0.83 to 1.68) or with Alzheimer's disease (1.13, 95% CI 0.77 to 1.66). Higher antibody levels were not significantly associated with either (1.03, 95% CI 0.90 to 1.17, and 1.05, 95% CI 0.90 to 1.21, per standard deviation). The association with dementia varied between age groups (p = 0.034 for interaction). In contrast, people with antibodies declined more in global cognition (difference -0.16 standard deviations, 95% CI -0.26 to -0.07, 901 people). The authors conclude that the virus is associated with subtle cognitive disturbances but not with dementia risk in the general population.",
+    "effect": {
+      "measure": "adjusted hazard ratio for dementia of any cause, people with antibodies to herpes simplex virus 1 compared with people without (above 1 means higher risk with antibodies)",
+      "value": 1.18,
+      "interval_low": 0.83,
+      "interval_high": 1.68,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "herpes simplex virus 1",
+    "infection",
+    "antibodies",
+    "Rotterdam Study"
+  ],
+  "entities": [
+    {
+      "type": "organism",
+      "name": "Herpes simplex virus 1"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33888766/"
+  },
+  "id": "DF000000100978",
+  "url": "https://deepfind.com/r/DF000000100978",
+  "content_hash": "sha256:a111944fc137b2d9ad5136f5e70086a7104c84b5dc12a9cc50c310fb27114853",
+  "field": "Medicine"
+}

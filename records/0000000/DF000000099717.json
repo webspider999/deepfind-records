@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This was an observational study, so other differences between users and non-users may remain. Smoking, alcohol, body weight, APOE4 and the number of other medicines were not adjusted for. Diagnoses were taken from codes and not verified. The authors say that a gap of five years may be short for a disease that develops over 10 to 15 years. People who died or moved away were excluded. The result covers Alzheimer's disease and does not clear these medicines of a link with other dementias."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7713356",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7713356/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Proton pump inhibitors and the risk of Alzheimer's disease and non-Alzheimer's dementias.",
+      "authors": "Torres-Bondia F, Dakterzada F, Galván L, Buti M, Besanson G, Gill E et al.",
+      "journal": "Scientific reports",
+      "year": "2020",
+      "doi": "10.1038/s41598-020-78199-0",
+      "pmid": "33273636",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results",
+    "evidence_quote": "PPI use was not associated with the risk of AD (adjusted odds ratio (OR) 1.06) (95% CI 0.93–1.21; p = 0.408)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-12"
+  },
+  "summary": "Spanish health records cohort: use of proton pump inhibitors (stomach acid medicines) showed no significant association with new Alzheimer's disease after adjustment, though users of some of these drugs had a higher risk (36,360 users, 99,362 non-users, published paper).",
+  "claim": "People older than 45 years who use proton pump inhibitors have a higher risk of being diagnosed with Alzheimer's disease at least five years after starting them than people who never used them.",
+  "tested_on": {
+    "description": "36,360 users of proton pump inhibitors and 99,362 people who never used them, older than 45 years, in the health region of Lleida, Spain. Mean age was 66.9 and 66.8 years. People who took benzodiazepines or Z-drugs were left out. Users had more hypertension (50% against 18.1%) and diabetes (21.6% against 7%).",
+    "sample_size": 135722,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective cohort study with pharmacy and medical records from 2002 to 2015. Use meant at least one prescription. Diagnoses came from ICD-10 codes. At least five years had to pass between the first use and the diagnosis. Odds ratios were adjusted for age, sex, hypertension, diabetes and abnormal blood fats.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 429 cases of Alzheimer's disease in users (1.2%) and 696 in non-users (0.7%). The unadjusted odds ratio was 1.69 (95% CI 1.50 to 1.91). After adjustment it was 1.06 (95% CI 0.93 to 1.21, p = 0.408), which is not statistically significant. The highest dose group did not differ significantly from the lowest (adjusted odds ratio 1.20, 95% CI 0.91 to 1.61). Some results pointed the other way. The adjusted risk of Alzheimer's disease was higher with pantoprazole (odds ratio 1.35) and esomeprazole (1.47) than in non-users, while omeprazole, the most used drug, showed no significant increase (0.71). People who had used two types had a higher risk than those who used one (odds ratio 1.47, 95% CI 1.18 to 1.83), but this was not seen with more than two types. Combined use of these drugs also went with a slightly higher risk than no use (adjusted odds ratio 1.09, 95% CI 1.01 to 1.18). The risk of other dementias was slightly higher in users (adjusted odds ratio 1.20, 95% CI 1.05 to 1.37, p = 0.007). The authors conclude that the incidence of Alzheimer's disease was not higher among users.",
+    "p_value": 0.408,
+    "effect": {
+      "measure": "adjusted odds ratio of incident Alzheimer's disease, users of proton pump inhibitors against non-users (above 1 means higher risk in users)",
+      "value": 1.06,
+      "interval_low": 0.93,
+      "interval_high": 1.21,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "proton pump inhibitors",
+    "omeprazole",
+    "risk factor",
+    "drug safety"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Proton pump inhibitors"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33273636/"
+  },
+  "id": "DF000000099717",
+  "url": "https://deepfind.com/r/DF000000099717",
+  "content_hash": "sha256:50eb2178729dbd85aab08d1a2c774442bf14c95f4c63e0603dff49481c295941",
+  "field": "Medicine"
+}

@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that the samples may still have been too few to detect small differences, and that false negatives are possible, though they find this unlikely. RNA quality was fairly low on average. The tissue was a mixture of cell types, so a change in one cell type could be missed. Only two brain regions were studied, in people of white European descent. The result does not cover the other four microRNAs, blood or spinal fluid levels, or earlier stages of the disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9424308",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9424308/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Differential microRNA expression analyses across two brain regions in Alzheimer's disease.",
+      "doi": "10.1038/s41398-022-02108-4",
+      "pmid": "36038535"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers in section Results, Table 2",
+    "evidence_quote": "Hence, our data suggest that miR-125b-5p and miR-501-3p may be less relevant in AD pathogenesis than previously thought."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "Study of post-mortem human brains from 99 people with Alzheimer's disease and 91 controls: two microRNAs reported as raised in earlier studies, miR-125b-5p and miR-501-3p, showed no significant difference in either of two brain regions (190 people, published paper).",
+  "claim": "The levels of the microRNAs miR-125b-5p and miR-501-3p are higher in the superior temporal gyrus and entorhinal cortex of people who died with Alzheimer's disease than in those of elderly controls.",
+  "tested_on": {
+    "description": "Snap-frozen post-mortem brain tissue from the Oxford Brain Bank: 99 people with Alzheimer's disease confirmed by pathology and 91 elderly controls, all of white European descent by self-report. The superior temporal gyrus was available from all 190, and the entorhinal cortex from 90 patients and 84 controls.",
+    "sample_size": 190,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison of six microRNAs chosen because they ranked high in the authors' earlier meta-analysis (Takousis et al.). Levels were measured by quantitative PCR in the superior temporal gyrus and by small RNA sequencing in the entorhinal cortex. Models adjusted for age at death, sex, RNA quality, RNA purity and time from death to sampling. Tests were one-sided, with a threshold of 0.0167 to allow for six microRNAs.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that miR-125b-5p did not differ significantly between Alzheimer's disease and controls in the superior temporal gyrus (p = 0.605) or the entorhinal cortex (p = 0.233). For miR-501-3p the values were p = 0.902 and p = 0.0465, and the second, in the direction of higher levels, did not pass the study's threshold of 0.0167. In the earlier meta-analysis both had been raised, with p-values of 4.13E-13 and 2.03E-11. Pooled with the new samples, the support was weaker but still passed the meta-analysis threshold (4.15E-05 and 1.56E-06). Three other microRNAs, miR-129-5p, miR-132-5p and miR-138-5p, were significantly lower in Alzheimer's disease in both regions, in line with the earlier work, and miR-195-5p was raised in the entorhinal cortex only. The authors conclude that miR-125b-5p and miR-501-3p may be less relevant to the disease than previously thought."
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "microRNA",
+    "miR-125b-5p",
+    "miR-501-3p",
+    "post-mortem brain",
+    "gene expression",
+    "replication"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "miR-125b-5p"
+    },
+    {
+      "type": "gene",
+      "name": "miR-501-3p"
+    },
+    {
+      "type": "organism",
+      "name": "Homo sapiens"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36038535/"
+  },
+  "id": "DF000000108156",
+  "url": "https://deepfind.com/r/DF000000108156",
+  "content_hash": "sha256:b7c2576d93374ad0e0393cb2d2ee99c2ce057049ecea8143b96db547b324499c",
+  "field": "Medicine"
+}

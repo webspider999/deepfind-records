@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The mouse work does not show what happens in people. The paper does not state how many mice were analysed per test, and gives mostly images without statistics for the mice. Genetic background and the method of killing differed from the earlier studies, and the authors discuss both: they see the way tissue was harvested as a possible reason for the different results, and genetic background as a less likely one. Memory, nerve cell loss and tau pathology in mice that carry human tau were not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3614544",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3614544/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Role of p73 in Alzheimer disease: lack of association in mouse models or in human cohorts.",
+      "authors": "Vardarajan B, Vergote D, Tissir F, Logue M, Yang J, Daude N et al.",
+      "journal": "Molecular neurodegeneration",
+      "year": "2013",
+      "doi": "10.1186/1750-1326-8-10",
+      "pmid": "23414597",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion",
+    "evidence_quote": "Our results fail to support P73 as a contributor to AD pathogenesis."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013-02"
+  },
+  "summary": "Replication study in mice: loss of one copy of the Trp73 gene was not found to cause tau pathology in young TgCRND8 mice (an APP model of Alzheimer's disease) or in aged mice without the APP transgene, contrary to two earlier reports (published paper).",
+  "claim": "Loss of one copy of the Trp73 gene, or of its DeltaNp73 form, leads to abnormal phosphorylated or insoluble tau in the brains of young TgCRND8 mice and of aged mice without an APP transgene.",
+  "tested_on": {
+    "description": "Mice carrying one null copy of Trp73 crossed with TgCRND8 mice, which carry a mutant human APP transgene, on a C3H/C57BL6 background, examined at 45 to 270 days of age. Mice with one null copy of Trp73 and no APP transgene, examined up to 17 months. DeltaNp73-deficient mice with one or no working copy, examined at 15 to 24 months. Sex is not reported for these groups."
+  },
+  "method": {
+    "description": "Controlled animal experiment that repeated earlier work by Wetzel et al. with the same Trp73 null allele and the same APP line. Brains were compared with those of littermates without the mutation, and with tau transgenic mice as a positive control. Abnormal tau was looked for in insoluble protein fractions by western blot and in brain sections by immunostaining with the antibodies AT8, AT180, CP13, PHF1 and MC1, and by Gallyas silver staining in the DeltaNp73 mice.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant levels of insoluble phosphorylated tau and no tau staining in fixed hippocampus or frontal cortex of 45 to 70 day old compound mice, while the tau transgenic control mice were positive. Mice with one Trp73 copy at 9 months showed no signal differences in insoluble tau compared with wild type littermates, and no abnormal tau structures were seen in sections at 17 months. In aged DeltaNp73-deficient mice, staining did not differ significantly from controls. Some minor signals were seen: two antibodies gave some staining of cortical neurons in frozen sections at 85 days, unlike the pathology in the tau transgenic mice. There were minor slower-moving forms of soluble tau at 270 days. At 17 months there was a minor fraction of insoluble tau, which differed in kind from that of tau transgenic mice. The authors also found that killing mice by pentobarbital overdose, as in the earlier studies, raised tau phosphorylation. In a separate human analysis of 10 datasets (8309 cases and 7366 controls), none of 54 TP73 variants was nominally significant in the meta-analysis. The authors conclude that their results fail to support p73 as a contributor to Alzheimer's disease pathogenesis."
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "p73",
+    "Trp73",
+    "tau",
+    "TgCRND8 mice",
+    "replication"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "Trp73 (p73)"
+    },
+    {
+      "type": "model",
+      "name": "TgCRND8 mice"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23414597/"
+  },
+  "id": "DF000000080317",
+  "url": "https://deepfind.com/r/DF000000080317",
+  "content_hash": "sha256:2d8b78deb38d9ef5f490a8fe27a586e1a48280f8e0580501e25bcf04063a1b9a",
+  "field": "Medicine"
+}

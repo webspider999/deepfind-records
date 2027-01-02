@@ -1,0 +1,105 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Nine rats in all, with two per drug for the perispinal route and one per drug for the vein, and no statistical test, so a small amount of brain delivery is not ruled out. One injection site, one depth and one dose were studied, at a single time point: a 20-minute scan that began 5 minutes after injection. The rats were healthy, with no amyloid pathology and no inflammation to treat. The scan follows the iodine-125 label, not the activity of the drug. The result does not show what happens in people, in whom the perispinal anatomy and injection depth differ."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4642641",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4642641/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Central delivery of iodine-125-labeled cetuximab, etanercept and anakinra after perispinal injection in rats: possible implications for treating Alzheimer's disease.",
+      "authors": "Roerink ME, Groen RJ, Franssen G, Lemmers-van de Weem B, Boerman OC, van der Meer JW",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2015",
+      "doi": "10.1186/s13195-015-0149-7",
+      "pmid": "26560086",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; full text, sections Results, Discussion and Conclusions, and Table 1",
+    "evidence_quote": "In this study, no evidence could be found for the delivery of drugs to the central nervous system after perispinal injection."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015-11"
+  },
+  "summary": "In a biodistribution experiment in 9 healthy male rats, iodine-125-labelled cetuximab, etanercept and anakinra injected into the cervical perispinal region stayed at the injection site, with brain uptake of 0.10 %ID/g or less in all but one rat (published paper).",
+  "claim": "Injection of large-molecular-weight drugs such as etanercept into the cervical perispinal soft tissue, followed by 3 minutes in a head-down position, delivers them into the central nervous system in rats.",
+  "tested_on": {
+    "description": "Nine male Sprague-Dawley rats of average weight 250 g, age not given, anaesthetised with 2.5 to 3 % isoflurane. Healthy animals, not a model of Alzheimer's disease.",
+    "sample_size": 9,
+    "sample_unit": "rats"
+  },
+  "method": {
+    "description": "Controlled animal experiment repeating the perispinal route published by Tobinick et al. Cetuximab (146 kDa), etanercept (51 kDa) and anakinra (17 kDa) were labelled with iodine-125. 100 micrograms of cetuximab, 300 of etanercept and 300 of anakinra were labelled with 50 to 72 MBq iodine-125. Each rat received 150 microlitres. For each drug, two rats were injected over the cervical spine at C6-C7 with a 30-gauge needle at a depth of 6 mm, and one rat into the dorsal tail vein. All rats were held head down for 3 minutes. SPECT imaging started 5 minutes after injection and took 20 minutes, after which the rats were killed and uptake in blood, heart, brain and the injection region was measured as percentage of injected dose per gram of tissue.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that SPECT showed no intracranial accumulation of the labelled drugs in all but one animal, and that in the others the drugs were detected only at the injection region. Brain uptake was 0.10 %ID/g or less in every rat except the first. After perispinal injection, brain values were 0.01 %ID/g for both etanercept rats, 0.01 for the second cetuximab rat and 0.06 and 0.02 for the two anakinra rats, while the injection region held 1.10 and 0.93 %ID/g for etanercept, 17.15 for cetuximab and 10.86 and 7.31 for anakinra. After tail vein injection, brain values were 0.10, 0.08 and 0.04 %ID/g and blood and heart values were higher than after perispinal injection. The first rat injected perispinally had 4.05 %ID/g in the brain but only 0.06 %ID/g at the injection site, and it died during the scan, which the authors read as an accidental intrathecal injection. The paper posts no statistical test. The authors conclude that the previous claim could not be replicated and that they falsified the claim by Tobinick et al. about the vertebral venous system as a route past the blood-brain barrier."
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "drug delivery",
+    "blood-brain barrier",
+    "etanercept",
+    "TNF-alpha inhibition",
+    "rats",
+    "failed replication"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "perispinal injection"
+    },
+    {
+      "type": "drug",
+      "name": "etanercept"
+    },
+    {
+      "type": "drug",
+      "name": "cetuximab"
+    },
+    {
+      "type": "drug",
+      "name": "anakinra"
+    },
+    {
+      "type": "organism",
+      "name": "rat"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/26560086/"
+  },
+  "id": "DF000000085264",
+  "url": "https://deepfind.com/r/DF000000085264",
+  "content_hash": "sha256:8ff125aadffa6007e9765c2889ccd4af7a0d55f3f433ddbaba693d67991f8b76",
+  "field": "Medicine"
+}

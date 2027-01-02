@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers genetically predicted risk of stroke, not what happens to a person's brain after an actual stroke, and it does not cover small-vessel stroke or bleeding strokes tested separately. Few variants were used, only three for two of the stroke types, so smaller effects could be missed. Variants with P below 0.05 in the Alzheimer's data, rs42039 and rs17612742, were left out of the analysis. The stroke data came from several ancestries and the Alzheimer's data from people of European descent, which the authors say may affect the result. They also note possible unmeasured confounders. The main odds ratios are given without confidence intervals in the text."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7371994",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7371994/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Stroke and Alzheimer's Disease: A Mendelian Randomization Study.",
+      "authors": "Wang T, Ni QB, Wang K, Han Z, Sun BL",
+      "journal": "Frontiers in genetics",
+      "year": "2020",
+      "doi": "10.3389/fgene.2020.00581",
+      "pmid": "32760421",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, last sentence; numbers in full text, section Results, MR analyses",
+    "evidence_quote": "In conclusion, different types of stroke, including AS, AIS, LAS, and CES, would not be causally associated with AD risk."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "A Mendelian randomisation study tested whether genetically predicted stroke, overall or of the ischaemic type, causes a higher risk of Alzheimer's disease, using gene data from 17,008 patients and 37,154 controls, and found no statistically significant causal association (published paper).",
+  "claim": "Genetically predicted stroke (any stroke, any ischaemic stroke, large-artery atherosclerotic stroke or cardio-embolic stroke) causally raises the risk of Alzheimer's disease.",
+  "tested_on": {
+    "description": "Summary data from published genome-wide association studies. Stroke: 67,162 cases and 454,450 controls of several ancestries. Alzheimer's disease: 17,008 patients and 37,154 controls of European descent from stage 1 of the International Genomics of Alzheimer's Project (IGAP)."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, a method that uses gene variants linked to an exposure to test whether it causes an outcome. The instruments were 11 variants for any stroke, nine for any ischaemic stroke, three for large-artery atherosclerotic stroke and three for cardio-embolic stroke. Inverse variance weighted (IVW) analysis and weighted median regression gave the main results. MR-Egger regression was used to look for variants acting through other pathways. P below 0.05 counted as significant. The reverse direction was also tested.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant causal association with Alzheimer's disease in the main IVW analysis for any stroke (odds ratio 0.9618, P = 0.750), any ischaemic stroke (0.9021, P = 0.305), large-artery atherosclerotic stroke (1.0377, P = 0.568) or cardio-embolic stroke (0.938, P = 0.245). An odds ratio above 1 means higher risk. Weighted median results were also not significant (P = 0.274, 0.487, 0.793 and 0.331). In a further analysis of any stroke with nine variants, IVW was again not significant (P = 0.8492), while MR-Egger gave P = 0.0482 with an estimate of -1.725, towards lower risk, which the authors call \"a very weak association\". In the reverse direction, genetically predicted Alzheimer's disease was not significantly associated with any stroke (IVW P = 0.708). The authors conclude that these types of stroke \"would not be causally associated with AD risk\".",
+    "p_value": 0.75,
+    "effect": {
+      "measure": "odds ratio of Alzheimer's disease for genetically predicted any stroke (inverse variance weighted); above 1 means higher risk",
+      "value": 0.9618
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "stroke",
+    "ischaemic stroke",
+    "Mendelian randomisation"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Stroke (genetically predicted)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32760421/"
+  },
+  "id": "DF000000098068",
+  "url": "https://deepfind.com/r/DF000000098068",
+  "content_hash": "sha256:e482adc83c68f10419130091c780510fdd7521cc0035f936a27a29cad329de07",
+  "field": "Medicine"
+}

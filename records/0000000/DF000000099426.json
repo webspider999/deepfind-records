@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors note that subgroups were small, which raises the risk of missing a real difference, and that many tests were run without correction. The two groups came from different cohorts and differed in age. Few symptoms was judged from medical records, because NPI scores were missing for that group, so correlations with the NPI did not cover it. The result covers total levels in spinal fluid at one time point, not damage in particular brain regions."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7670701",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7670701/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Are neuropsychiatric symptoms in dementia linked to CSF biomarkers of synaptic and axonal degeneration?",
+      "authors": "Bloniecki V, Zetterberg H, Aarsland D, Vannini P, Kvartsberg H, Winblad B et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2020",
+      "doi": "10.1186/s13195-020-00718-y",
+      "pmid": "33203439",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers from section Results and Table 1",
+    "evidence_quote": "No significant differences were observed in CSF levels of Ng, GAP-43, and NFL between AD patients with high vs low levels of NPS, when adjusting for age."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-11"
+  },
+  "summary": "In people with Alzheimer's disease, spinal fluid neurogranin, GAP-43 and neurofilament light, markers of synapse and nerve fibre damage, did not differ significantly after age adjustment between those with many and those with few neuropsychiatric symptoms (64 people, published paper).",
+  "claim": "People with Alzheimer's disease who have many neuropsychiatric symptoms have higher cerebrospinal fluid levels of neurogranin, GAP-43 and neurofilament light than people with Alzheimer's disease who have few such symptoms.",
+  "tested_on": {
+    "description": "64 people with Alzheimer's disease from the memory clinic of Karolinska University Hospital, Stockholm, Sweden: 34 with many neuropsychiatric symptoms (Neuropsychiatric Inventory, NPI, above 10 points, median age 79.5) and 30 with few (no significant symptoms in their medical records, median age 70.0). The study also included people with vascular dementia (18), mixed dementia (27), mild cognitive impairment (12) and subjective cognitive impairment (30).",
+    "sample_size": 64,
+    "sample_unit": "people with Alzheimer's disease (34 with many and 30 with few symptoms)"
+  },
+  "method": {
+    "description": "Cross-sectional comparison of two cohorts from one clinic. The high-symptom group came from the baseline of an earlier randomised trial and the low-symptom group from a research database. Neurogranin and GAP-43 (synapse markers) and neurofilament light (nerve fibre marker) were measured by ELISA. Groups were compared by Mann-Whitney U test, then again within three age bands. Spearman correlations tested links with NPI scores (0 to 144, higher is worse).",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference between Alzheimer's patients with many and few symptoms in any of the three markers once age was taken into account. Before that step, neurofilament light was higher with many symptoms (median 1970 against 1455 ng/ml, p = 0.01), while neurogranin was lower (249 against 295 pg/ml, p = 0.03), opposite to what the authors expected. GAP-43 did not differ significantly (p = 0.15). In patients under 70, neurogranin tended to be lower with many symptoms (p = 0.06). None of the markers correlated significantly with symptoms within the Alzheimer's group. In vascular dementia there were negative correlations, such as between GAP-43 and disinhibition (r = -0.77, p = 0.01). There were also positive ones, between neurogranin and anxiety in mild cognitive impairment (r = 0.64, p = 0.04) and between neurofilament light and delusions in mixed dementia (r = 0.42, p = 0.03). The authors write that the findings are contrary to their hypothesis, and that low neurogranin may go with more severe symptoms early in the disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "neuropsychiatric symptoms",
+    "neurogranin",
+    "GAP-43",
+    "neurofilament light",
+    "cerebrospinal fluid biomarker"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Neurogranin"
+    },
+    {
+      "type": "protein",
+      "name": "GAP-43"
+    },
+    {
+      "type": "protein",
+      "name": "Neurofilament light"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33203439/"
+  },
+  "id": "DF000000099426",
+  "url": "https://deepfind.com/r/DF000000099426",
+  "content_hash": "sha256:645cb9815c4cb58824321975635898f2e17167bf6e0c204bc5a08ecaff85453a",
+  "field": "Medicine"
+}

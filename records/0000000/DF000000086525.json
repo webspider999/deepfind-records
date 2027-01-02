@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call the study relatively small and say that the large variation makes subtle differences between groups hard to find. The kit measured single alpha-synuclein molecules, pairs and fragments of similar size. The authors say that other molecular forms might give a different result. Controls were measured only once. Other populations, later disease stages, follow-up beyond two years and the use of alpha-synuclein together with other markers are not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5031325",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5031325/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Alpha-synuclein measured in cerebrospinal fluid from patients with Alzheimer's disease, mild cognitive impairment, or healthy controls: a two year follow-up study.",
+      "authors": "Berge G, Sando SB, Albrektsen G, Lauridsen C, Møller I, Grøntvedt GR et al.",
+      "journal": "BMC neurology",
+      "year": "2016",
+      "doi": "10.1186/s12883-016-0706-0",
+      "pmid": "27653987",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, α-Synuclein levels in CSF at baseline, and Table 2",
+    "evidence_quote": "No significant differences were found in mean α-synuclein levels between all the study groups at baseline."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016-09"
+  },
+  "summary": "Two-year cohort study: alpha-synuclein in spinal fluid, measured by ELISA, did not differ significantly between people with early Alzheimer's disease, people with mild cognitive impairment and healthy controls, or change differently over time in patients (74 patients, 25 controls, published paper).",
+  "claim": "The level of alpha-synuclein in cerebrospinal fluid, measured by ELISA, differs between people with early Alzheimer's disease, people with amnestic mild cognitive impairment who do or do not progress to Alzheimer's disease within two years, and healthy controls, so that it can serve as a biomarker of early Alzheimer's disease.",
+  "tested_on": {
+    "description": "Ethnic Norwegians aged 53 to 78 recruited at the University Hospital of Trondheim: 26 with early Alzheimer's disease (NINCDS-ADRDA criteria), 48 with amnestic mild cognitive impairment, and 25 healthy volunteers. Within two years, 25 of the 48 developed Alzheimer's disease and 23 did not (methods and Table 1; the paper's abstract gives these two numbers the other way round).",
+    "sample_size": 99,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Follow-up study with spinal taps at the start and after one and two years in patients, and once in controls. Alpha-synuclein was measured with a commercial ELISA kit (Invitrogen). Baseline means of the four groups were compared by one-way ANOVA. Change over time in the three patient groups was compared with a linear mixed model. Two extreme values, both in people who progressed to Alzheimer's disease, were left out of the main analysis and included in a second one.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports mean baseline alpha-synuclein levels of 494.4 pg/mL in Alzheimer's disease, 671.8 in people with mild cognitive impairment who later developed Alzheimer's disease, 568.6 in those who did not, and 514.4 in healthy controls. The four groups did not differ significantly (p = 0.26). Change over two years did not differ significantly between the three patient groups (p = 0.93 and p = 0.67 for two ways of modelling time). With the two extreme values included, the overall baseline test gave p = 0.08. The difference between those who later developed Alzheimer's disease and those who already had it gave p = 0.019, which missed the 1% level set for pairwise comparisons. Among those who later developed Alzheimer's disease, people with symptoms for 1 to 2 years had higher levels than people with a longer history (802.2 against 442.8 pg/mL, p = 0.01), in subgroups that the authors call small. Alpha-synuclein was associated with amyloid-beta 40, total tau and phosphorylated tau (p < 0.0005). The authors conclude that the lack of significant group differences and the large individual variation suggest that alpha-synuclein is not a useful biomarker for Alzheimer's disease.",
+    "p_value": 0.26
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "alpha-synuclein",
+    "cerebrospinal fluid",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "alpha-synuclein"
+    },
+    {
+      "type": "method",
+      "name": "ELISA"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27653987/"
+  },
+  "id": "DF000000086525",
+  "url": "https://deepfind.com/r/DF000000086525",
+  "content_hash": "sha256:90653c78e7e258b218e7351c3c18ff8cd2f60934cda0bd803da4c782969d83b4",
+  "field": "Medicine"
+}

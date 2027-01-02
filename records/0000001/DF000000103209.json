@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that their limited sample may have hidden true differences, and that two earlier studies with 142 people each did find differences in some of these measures. All participants were non-Hispanic White and highly educated. Tau was not measured. The time between scan and activity recording differed between the groups. The study took one point in time, so it does not show whether sleep or rhythm predicts later amyloid or memory decline. It does not cover people with symptoms."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8519157",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8519157/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Brain amyloid burden, sleep, and 24-hour rest/activity rhythms: screening findings from the Anti-Amyloid Treatment in Asymptomatic Alzheimer's and Longitudinal Evaluation of Amyloid Risk and Neurodegeneration Studies.",
+      "authors": "Spira AP, Zipunnikov V, Raman R, Choi J, Di J, Bai J et al.",
+      "journal": "Sleep advances : a journal of the Sleep Research Society",
+      "year": "2021",
+      "doi": "10.1093/sleepadvances/zpab015",
+      "pmid": "34661109",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, first paragraph; numbers in section Results, Tables 2 to 5",
+    "evidence_quote": "Contrary to our hypotheses, we found no significant differences between Aβ+ and Aβ− groups with regard to sleep parameters or standard cosinor or nonparametric RAR indices."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "In 59 cognitively unimpaired older adults, standard wrist-worn activity-monitor measures of sleep and daily rhythm did not differ significantly between those with and without amyloid on brain scans, though an exploratory method found differences at some hours (small sample, published paper).",
+  "claim": "Cognitively unimpaired older adults with elevated brain amyloid on a florbetapir PET scan have shorter sleep, more waking after sleep onset, longer time to fall asleep, and weaker and later daily rest and activity rhythms on standard actigraphy measures than those without elevated amyloid.",
+  "tested_on": {
+    "description": "59 cognitively unimpaired adults aged 65 to 85 (mean age 71.27 years, 59% women, all non-Hispanic White) from five US sites: 26 with elevated brain amyloid from the A4 trial and 33 without from the LEARN cohort. People with conditions such as sleep apnoea or restless legs, or taking medicines for sleep, were excluded.",
+    "sample_size": 59,
+    "sample_unit": "people (26 with elevated brain amyloid, 33 without)"
+  },
+  "method": {
+    "description": "Cross-sectional comparison in the screening phase of A4 and LEARN. Participants wore an activity monitor on the wrist for 5.66 days on average. The authors computed five sleep measures and six standard daily-rhythm measures, and compared the groups with t-tests and with regression adjusted for age, sex and education. Two people had too few valid days, so the rhythm measures cover 57. An exploratory method, function-on-scalar regression, compared the whole 24-hour activity curve.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant group difference in any standard measure. With and without amyloid, total sleep time was 416.82 and 424.60 minutes (p = .570), waking after sleep onset 38.40 and 37.25 minutes (p = .772), and time to fall asleep 10.77 and 12.63 minutes (p = .608). Rhythm strength (amplitude) was 2.34 and 2.28 (p = .516), and the time of peak activity 14:32 and 14:53 (p = .195). Adjusted analyses agreed. The exploratory method did find differences: people with amyloid were less active from 11:30 pm to 3:00 am and more active from 4:30 am to 8:30 am and from 12:30 pm to 5:30 pm (p < .05). Its overall test across the day was not significant (p = .409), and fewer differences appeared with 60-minute intervals. It also found day-to-day variability in activity to differ at some hours (overall test p = .063). The authors conclude that the exploratory method may pick up differences to which standard measures are less sensitive."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "preclinical Alzheimer's disease",
+    "sleep",
+    "actigraphy",
+    "circadian rhythm",
+    "amyloid PET"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Wrist actigraphy (sleep and rest/activity rhythm measures)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34661109/"
+  },
+  "id": "DF000000103209",
+  "url": "https://deepfind.com/r/DF000000103209",
+  "content_hash": "sha256:eed98ecd9498379f183b0fd3c07cb974c898a086a5900989ede586b0707687b6",
+  "field": "Medicine"
+}

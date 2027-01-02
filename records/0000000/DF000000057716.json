@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that the result may also be due to limited statistical power and should be interpreted with caution. They used a lenient threshold (p < 1 x 10^-5) to select gene variants, which they say explains comparatively little of the variance, and several exposure datasets were small (zinc 2,630 people, the four enzymes 3,301, tocopherol 6,266). Enzymes that act inside cells are diluted in blood, so blood levels may not reflect them. The study did not test antioxidant supplements or diet. It covers people of European ancestry only."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10076659",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10076659/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Neurodegenerative disease and antioxidant biomarkers: A bidirectional Mendelian randomization study.",
+      "doi": "10.3389/fneur.2023.1158366",
+      "pmid": "37034095"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; full text, section 3.1",
+    "evidence_quote": "There was no sufficient evidence that antioxidant imbalance has a significant causal effect on neurodegenerative diseases."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "Bidirectional Mendelian randomisation in Europeans: genetically predicted levels of 11 antioxidant markers showed no significant effect on Alzheimer's risk after correction, which the authors say may reflect limited power; in reverse, Alzheimer's was related to lower retinol (published paper).",
+  "claim": "Genetically predicted blood levels of antioxidant markers (among them ascorbate, retinol, tocopherol, uric acid, albumin, bilirubin, zinc and antioxidant enzymes) affect the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary results of genome-wide association studies in people of European ancestry. The main Alzheimer's data came from the International Genomics of Alzheimer's Project, with 21,982 cases and 41,944 controls. The antioxidant data came from studies of 2,630 to 343,836 people, among them the UK Biobank and the INTERVAL study."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, which uses inherited gene variants as stand-ins for the level of each marker. Eleven markers were tested against Alzheimer's disease, amyotrophic lateral sclerosis and Parkinson's disease, and in the reverse direction. The main analysis was inverse-variance weighted, with weighted median and MR-Egger as further methods. The Bonferroni threshold was p < 0.0015.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports that no antioxidant marker had a significant effect on the neurodegenerative diseases after Bonferroni correction. For Alzheimer's disease, the strongest signal was albumin, in the direction of higher risk (odds ratio 1.153, p = 0.034), which weakened after one outlying gene variant was removed (odds ratio 1.134, p = 0.056). Others were catalase (odds ratio 1.054, p = 0.098), glutathione peroxidase (odds ratio 1.020, p = 0.396) and uric acid (odds ratio 1.000, p = 0.952). In the reverse direction, genetically predicted Alzheimer's disease was significantly related to lower retinol (beta -0.023, p = 0.0007), and a second Alzheimer's dataset agreed (p = 0.025). The authors conclude that there was not sufficient evidence that antioxidant imbalance has a significant causal effect on neurodegenerative diseases."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "antioxidants",
+    "oxidative stress",
+    "Mendelian randomisation",
+    "genetics",
+    "vitamins"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "antioxidant biomarkers"
+    },
+    {
+      "type": "other",
+      "name": "retinol"
+    },
+    {
+      "type": "other",
+      "name": "ascorbate"
+    },
+    {
+      "type": "other",
+      "name": "uric acid"
+    },
+    {
+      "type": "protein",
+      "name": "albumin"
+    },
+    {
+      "type": "method",
+      "name": "Mendelian randomisation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37034095/"
+  },
+  "id": "DF000000057716",
+  "url": "https://deepfind.com/r/DF000000057716",
+  "content_hash": "sha256:377eca90104e21ba24fd086d098dea568c8566794ce57824f1e9e507b03da80d",
+  "field": "Medicine"
+}

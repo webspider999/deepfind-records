@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Small sample, with only 8 people in the group with suspected non-Alzheimer's pathophysiology, which the authors say may have affected the reliability of the comparisons. There was no group without cognitive complaints, and the two clinical stages were analysed together. One region of Brazil, one time point. The result does not cover dementia, change over time, or groups defined by PET scans, and differences too small for this sample could have been missed."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12978987",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12978987/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Differences in cognitive performance and neuroanatomy according to Alzheimer's disease pathophysiology.",
+      "doi": "10.1055/s-0046-1817040",
+      "pmid": "41813037"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results",
+    "evidence_quote": "However, the ATN classification groups did not differ in terms of cortical thickness ( p > 0.05)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "Cross-sectional MRI study of 72 older adults with memory complaints or mild cognitive impairment: grey matter measures did not differ between three biomarker groups (37, 8 and 27), but the suspected non-Alzheimer's group of 8 scored worse on attention/executive tests (p = 0.04) (published paper).",
+  "claim": "In older adults with subjective cognitive decline or mild cognitive impairment, cortical thickness and subcortical volume on MRI differ between the Alzheimer's disease continuum, suspected non-Alzheimer's pathophysiology and normal biomarker groups of the AT(N) classification.",
+  "tested_on": {
+    "description": "72 adults in Brazil (27 men and 45 women, mean age 64.13 years) without dementia: 56 with mild cognitive impairment and 16 with subjective cognitive decline. By spinal fluid markers, 37 were in the Alzheimer's disease continuum, 8 had suspected non-Alzheimer's pathophysiology and 27 had normal biomarkers.",
+    "sample_size": 72,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study. Groups were set by amyloid beta 42, phosphorylated tau 181 and total tau in spinal fluid. Cortical thickness and subcortical volume came from 3.0T MRI scans processed with FreeSurfer and were compared between groups by linear regression and analysis of variance, controlling for sex, age and years of schooling, with false discovery rate correction. Composite scores for memory, attention/executive function and verbal fluency were compared as well.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant differences in cortical thickness or subcortical volume among the three groups after correction for multiple comparisons (F = 0.7302, p = 0.603). The relation between cognitive scores and grey matter did not differ significantly between groups after correction either (p = 0.392). Before correction, memory was associated with thickness of the left fusiform gyrus (p = 0.000946), which the authors report for the Alzheimer's continuum group. Cognition did differ in one area: the group with suspected non-Alzheimer's pathophysiology scored worse on attention/executive function (p = 0.04), while memory (p = 0.91) and verbal fluency (p = 0.07) did not differ significantly. The authors conclude that cognition, but not grey matter measures, differs among the groups."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "subjective cognitive decline",
+    "AT(N) classification",
+    "MRI",
+    "cortical thickness",
+    "cerebrospinal fluid biomarkers"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "AT(N) biomarker classification"
+    },
+    {
+      "type": "method",
+      "name": "MRI cortical thickness and subcortical volume"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41813037/"
+  },
+  "id": "DF000000071975",
+  "url": "https://deepfind.com/r/DF000000071975",
+  "content_hash": "sha256:a8636b5e32ed643b86e413a499b7775845d7b9abd8776b6016c3915ee8c8b702",
+  "field": "Medicine"
+}

@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers people of Italian ancestry only. A small effect is not ruled out: the authors calculate a power of 57% to detect a small effect in the new sample, and the adjusted odds ratio was similar to the unadjusted one. The pooled studies differed significantly from one another. The rs25531 result is weakened by a deviation from Hardy-Weinberg equilibrium in controls. The two variants were not analysed together as haplotypes. The study was about the risk of the disease and does not cover behavioural symptoms within it."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3109656",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3109656/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "A novel study and meta-analysis of the genetic variation of the serotonin transporter promoter in the italian population do not support a large effect on Alzheimer's disease risk.",
+      "authors": "Polito L, Prato F, Rodilossi S, Ateri E, Galimberti D, Scarpini E et al.",
+      "journal": "International journal of Alzheimer's disease",
+      "year": "2011",
+      "doi": "10.4061/2011/312341",
+      "pmid": "21660253",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, last sentence; numbers in Results 3.1, 3.2 and Table 3",
+    "evidence_quote": "Overall, our findings are not supportive of a large genetic effect of the explored polymorphisms on AD risk."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2011"
+  },
+  "summary": "Italian case-control study: the short allele of the serotonin transporter variant 5-HTTLPR was more frequent in Alzheimer's disease, but not significantly after adjustment for age, sex and APOE, nor when Italian studies were pooled (417 people in the new sample, 1178 pooled, published paper).",
+  "claim": "The short (S) allele of the 5-HTTLPR variant in the promoter of the serotonin transporter gene SLC6A4 is associated with a higher risk of Alzheimer's disease in Italian people, independently of age, sex and APOE-e4.",
+  "tested_on": {
+    "description": "People of self-reported Italian ancestry from two hospitals in Milan: 235 with probable Alzheimer's disease by NINCDS-ADRDA criteria (mean age 78.6 years) and 207 controls without cognitive impairment (mean age 77.0 years). Genotypes of 220 patients and 197 controls were analysed.",
+    "sample_size": 417,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control genetic association study. The 5-HTTLPR length variant (short or long allele) and the nearby variant rs25531 were genotyped from blood DNA and compared between patients and controls with chi-square tests and odds ratios, and then in a logistic regression with age, sex, both variants and APOE-e4 status. The new data were also pooled in a meta-analysis with earlier Italian studies of 5-HTTLPR (1178 people in total).",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that, without adjustment, the short allele was more frequent in patients than in controls (47.5% versus 40.1%, odds ratio for the long versus the short allele 0.74, 95% CI 0.56 to 0.97, P = 0.03). People with two long alleles were also less often patients than carriers of the short allele (odds ratio 0.62, 95% CI 0.41 to 0.94, P = .02). In the logistic regression with age, sex, rs25531 and APOE-e4 status the contribution of 5-HTTLPR was no longer significant (odds ratio 0.61, 95% CI 0.38 to 1.05, P = .10). Allele frequencies did not differ significantly within carriers or within non-carriers of APOE-e4. Pooling the Italian studies gave an odds ratio for the long versus the short allele of 0.85 (95% CI 0.70 to 1.03, P = .08), and pooling thirteen studies of any ethnicity gave 0.97 (0.87 to 1.07). For rs25531 the allele frequencies did not differ significantly (odds ratio 0.75, 95% CI 0.45 to 1.24, P = 0.29). The authors conclude that their findings do not support a large genetic effect, that their own positive result is most likely inflated by type-I error, and that larger studies are needed."
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "SLC6A4",
+    "5-HTTLPR",
+    "serotonin transporter",
+    "genetic association",
+    "Italy"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "SLC6A4 (5-HTTLPR)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/21660253/"
+  },
+  "id": "DF000000078474",
+  "url": "https://deepfind.com/r/DF000000078474",
+  "content_hash": "sha256:880c67ca40b80db591a004a9640e8b3be563a159b1cd54d1a7c497c4cf8fcad5",
+  "field": "Medicine"
+}

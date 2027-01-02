@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors planned 30 people per group and reached 16 in all, and say that the small sample gave low power, so a benefit or harm could have been missed. The groups differed at the start in depression score (6.29 with the herbal medicine against 1.83 with placebo, p = 0.04). The herbal medicine was tested only as an add-on, at one dose, for 24 weeks, with no longer follow-up. The result does not cover its use alone, other stages of the disease or other herbal mixtures."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9902163",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9902163/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Efficacy of Kami Guibi-tang as an Add-On Therapy to Acetylcholinesterase Inhibitor for Cognitive Function in Mild Alzheimer's Disease: A Pilot Study.",
+      "authors": "Kim HR, Shin HY, Yim TB, Jahng GH, Jin C, Kwon S et al.",
+      "journal": "Evidence-based complementary and alternative medicine : eCAM",
+      "year": "2023",
+      "doi": "10.1155/2023/4846770",
+      "pmid": "36756039",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; numbers in full text, section 3.3, Tables 3 and 4",
+    "evidence_quote": "Compared to placebo, adding KGT to AChEI did not significantly improve cognitive function in SNSB in patients with mild AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "In a very small randomised pilot trial (16 people), the herbal medicine Kami Guibi-tang added to a cholinesterase inhibitor for 24 weeks did not significantly improve a cognitive test battery score compared with placebo in mild Alzheimer's disease (published paper).",
+  "claim": "Kami Guibi-tang granules, 3.0 g three times a day for 24 weeks, added to a cholinesterase inhibitor, improve cognitive function on the SNSB-D test battery more than placebo in people with mild Alzheimer's disease.",
+  "tested_on": {
+    "description": "16 people with mild Alzheimer's disease (inclusion age 55 to 90 years) at one hospital in Seoul, Korea, all on a stable cholinesterase inhibitor such as donepezil, rivastigmine or galantamine. Diagnosis was clinical, by a neurologist and a cognitive test battery, without amyloid or tau scans. People taking memantine were excluded.",
+    "sample_size": 16,
+    "sample_unit": "people randomised (9 herbal medicine, 7 placebo), of whom 14 finished"
+  },
+  "method": {
+    "description": "Randomised, double-blind, placebo-controlled pilot trial. Nine people were assigned to Kami Guibi-tang, a traditional medicine made from 15 herbs, and seven to placebo granules of the same look and taste, both for 24 weeks on top of their usual drug. The main outcome was change in the Seoul Neuropsychological Screening Battery, dementia version (SNSB-D, higher is better). Other cognitive, daily living, quality of life and behaviour scales were secondary. Changes were compared with the Wilcoxon rank-sum test.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the groups in SNSB-D change (p = 0.71). The mean score went from 119.86 to 112.93 with the herbal medicine and from 93.79 to 96.57 with placebo, and neither change was significant. None of the five cognitive areas differed significantly. Scores on a short test, the K-MMSE, fell significantly in both groups (by 2.57 and 3.43 points, p = 0.03 for each), without a significant difference between them (p = 0.80). Daily living, dementia severity, quality of life and behaviour scores did not differ significantly either. Two of nine people in the herbal group did not finish (one withdrew, one broke the protocol), and none of seven on placebo. No adverse events were reported with the herbal medicine, and one mild skin rash with placebo. The authors conclude that adding it did not significantly improve cognition in mild Alzheimer's disease. They suggest a benefit at an earlier stage, because 16 people with mild cognitive impairment who took it alone, without a cholinesterase inhibitor, in a separate pilot improved more, a comparison that was not randomised.",
+    "p_value": 0.71
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "Kami Guibi-tang",
+    "herbal medicine",
+    "cholinesterase inhibitor",
+    "add-on treatment",
+    "pilot trial"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Kami Guibi-tang"
+    },
+    {
+      "type": "drug",
+      "name": "Acetylcholinesterase inhibitor (background treatment)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36756039/"
+  },
+  "id": "DF000000110581",
+  "url": "https://deepfind.com/r/DF000000110581",
+  "content_hash": "sha256:5232e7393ad04bdafb963a733aa7130e9ceacb0909beda6c9040213d475aafab",
+  "field": "Medicine"
+}

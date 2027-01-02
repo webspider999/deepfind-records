@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say the study may have been under-powered, or its range of white matter damage too narrow, to detect a link, since people with significant movement problems were excluded. They had planned 25 people per group and could not recruit them. The study is cross-sectional and exploratory, from one city (a veterans hospital and a university research centre), and does not cover falls over time, people without cognitive impairment, or the location of the white matter damage."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5380746",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5380746/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "An Examination of Brain Abnormalities and Mobility in Individuals with Mild Cognitive Impairment and Alzheimer's Disease.",
+      "authors": "Fischer BL, Bacher R, Bendlin BB, Birdsill AC, Ly M, Hoscheidt SM et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2017",
+      "doi": "10.3389/fnagi.2017.00086",
+      "pmid": "28424612",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers in Table 2",
+    "evidence_quote": "In contrast to associations between gray matter volume and mobility, our hypothesis that total white matter lesion volume would be associated with mobility performance was not supported."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017"
+  },
+  "summary": "In 34 older people with mild cognitive impairment or Alzheimer's disease, the amount of white matter damage on brain scans was not significantly associated with three measures of walking and balance, but the authors say the study may have been too small (published paper).",
+  "claim": "In older people with mild cognitive impairment or Alzheimer's disease, a greater burden of white matter hyperintensities (bright spots of white matter damage on MRI) is associated with worse mobility on the Timed Up and Go test and the Dynamic Gait Index.",
+  "tested_on": {
+    "description": "34 people in Wisconsin, USA, 17 with mild cognitive impairment presumed due to Alzheimer's disease and 17 with Alzheimer's disease, analysed as one group. Mean age 78.4 years, 32% women, mean score 24.6 of 30 on the Mini-Mental State Examination. People who could not safely walk a short distance were excluded.",
+    "sample_size": 34,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study. White matter hyperintensity volume was measured on MRI and divided by the volume inside the skull. Mobility was measured by the Timed Up and Go test alone, the same test with a mental task added, and the Dynamic Gait Index. Linear regression included age, white matter burden and grey matter volume in six brain regions, with Bonferroni correction within each outcome.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between white matter burden (log transformed) and the Timed Up and Go test alone (estimate 0.19, adjusted 95% interval -1.51 to 1.89, unadjusted p = 0.75). The same held for the test with a mental task (estimate -1.62, -7.20 to 3.96, p = 0.40) and for the Dynamic Gait Index (estimate -0.22, -1.44 to 1.00, p = 0.60). All three adjusted p-values were 1.00. White matter burden was not significantly associated with executive function either (unadjusted p = 0.23), so the planned test of whether thinking skills mediate the link was not done. In the same study, larger cerebellum volume was associated with slower Timed Up and Go times (adjusted p = 0.02). Larger caudate volume was associated with faster times on the version with a mental task only before correction for multiple testing (p = 0.04, adjusted p = 0.35). The authors conclude that the role of white matter burden in mobility was negligible in these patients.",
+    "effect": {
+      "measure": "regression estimate for log white matter hyperintensity ratio on Timed Up and Go time in seconds (above 0 = slower with more damage), interval adjusted for multiple testing",
+      "value": 0.19,
+      "interval_low": -1.51,
+      "interval_high": 1.89,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "white matter hyperintensities",
+    "mobility",
+    "MRI"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "white matter hyperintensity burden"
+    },
+    {
+      "type": "method",
+      "name": "Timed Up and Go test"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28424612/"
+  },
+  "id": "DF000000087980",
+  "url": "https://deepfind.com/r/DF000000087980",
+  "content_hash": "sha256:242cf661d7eaa50bf8996f21ddd1daca00693781f9601a21e7dc35e40f4f4af1",
+  "field": "Medicine"
+}

@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The comparison rests on single plasma measurements of these eight elements in one case-control sample of 42 cases and 43 matched controls, so smaller differences cannot be ruled out; the zinc finding is in men only, resting on 23 male cases against 23 male controls. The co-regulation findings come from correlational analysis in the same sample, with no correction for multiple comparisons reported and no independent sample to test whether any of these measures separates cases from controls. Participants were all of European Caucasian background recruited in one part of England. Plasma levels are not a measure of metal levels in the brain."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5978903",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5978903/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Plasma metals as potential biomarkers in dementia: a case-control study in patients with sporadic Alzheimer's disease.",
+      "doi": "10.1007/s10534-018-0089-3",
+      "pmid": "29516299"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results and conclusions; full text, Results and discussion, with Table 1 (participant characteristics), Table 2 (plasma metal concentrations in females, males and combined sexes) and the table of strong correlations by sex.",
+    "evidence_quote": "In the whole study-group and in female participants, plasma metal levels did not differ between cases and controls."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018"
+  },
+  "summary": "Case-control study of plasma metals in 42 people with Alzheimer's and 43 matched controls: levels did not differ overall or in women; zinc was higher in the 23 male cases than the 23 male controls (10.8 against 10.0 micromol/L, P = 0.021), with more strong co-regulations in cases (published paper).",
+  "claim": "Plasma levels of the essential metals sodium, potassium, calcium, magnesium, iron, zinc and copper, and of selenium, differ between people with sporadic Alzheimer's disease and matched controls and can serve as biomarkers of the disease.",
+  "tested_on": {
+    "description": "42 people with probable sporadic Alzheimer's disease and 43 age- and gender-matched controls without cognitive impairment, recruited through memory clinics in Leeds and Dewsbury (England) and day hospitals and elderly medicine outpatient clinics in the Leeds area. All were of European Caucasian background. Mean age was 78.2 years (SEM 1.3) in cases and 78.1 (1.1) in controls, and 52.4% of cases and 53.5% of controls were male. Diagnosis of probable Alzheimer's disease followed NINCDS-ADRDA criteria. Median MMSE score was 21 in cases against 29 in controls, and 71.4% of cases against 32.6% of controls carried an ApoE4 allele. Patients with diagnosed type 1 or type 2 diabetes were excluded. The group was analysed as a whole and separately by sex; the footnote to Table 2 gives the sex-specific sizes as 23 male controls and 23 male cases, and 20 female controls and 19 female cases.",
+    "sample_size": 85,
+    "sample_unit": "people (42 with Alzheimer's disease, 43 matched controls)"
+  },
+  "method": {
+    "description": "Case-control study in which seven essential metals, sodium, potassium, calcium, magnesium, iron, zinc and copper, and selenium were measured in plasma by inductively coupled plasma mass-spectrometry in 42 Alzheimer's disease cases and 43 matched controls, compared between cases and controls in the whole study group and in men and women separately. Concentrations were log-transformed, compared by unpaired t-tests with Welch's correction for unequal variances and sample sizes, and back-transformed, with means given as 95% confidence intervals. Serial pairwise correlations between metals were generated, correlations with a Pearson coefficient above 0.5 or below -0.5 and P below 0.001 were treated as strong, and differences in correlation coefficients between cases and controls were tested by Fisher r-to-z transformation.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that \"In the whole study-group and in female participants, plasma metal levels did not differ between cases and controls.\", that in males there was moderate evidence that zinc levels trended towards increase in Alzheimer's disease, 10.8 micromol/L with a 95% confidence interval of 10.2 to 11.5, against 10.0 with 9.6 to 10.4 in controls, P = 0.021 (Table 2; the paper's own abstract prints the control mean as 10.2), and that correlational analysis showed an increased number of strong metal co-regulations in cases, with copper-sodium, R -0.03 in controls against 0.65 in cases, P = 0.009, and copper-calcium, R -0.01 against 0.65, P = 0.01, significant in males; the authors conclude that measurement of metals co-regulation in plasma may provide a useful representation of the metal perturbations taking place in the Alzheimer's disease brain and might be useful as plasma-based biomarkers."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "biomarker",
+    "plasma",
+    "metals",
+    "zinc",
+    "copper",
+    "case-control"
+  ],
+  "entities": [
+    {
+      "type": "material",
+      "name": "zinc"
+    },
+    {
+      "type": "material",
+      "name": "copper"
+    },
+    {
+      "type": "method",
+      "name": "inductively coupled plasma mass-spectrometry of plasma metals"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29516299/"
+  },
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "id": "DF000000091860",
+  "url": "https://deepfind.com/r/DF000000091860",
+  "content_hash": "sha256:cebae07c43cbbf4d728eca179a48498b53f2e476ce1f97c50ad20e6f1e829c6c",
+  "field": "Medicine"
+}

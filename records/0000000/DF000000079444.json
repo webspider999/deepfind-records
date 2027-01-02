@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call this a small scale study of a very specific type of judgement and ask for converging evidence from other methods. It covers cast shadows on a computer screen, not other lighting changes or real scenes. All participants searched with over 80% accuracy and could consent, so more severe Alzheimer's disease is not covered. The Alzheimer's group had slightly lower estimated earlier intelligence than the healthy older group (p = 0.024), and lower contrast sensitivity, though not significantly (p = 0.069)."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3454404",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3454404/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Dealing with illumination in visual scenes: effects of ageing and Alzheimer's disease.",
+      "authors": "Porter G, Leonards U, Troscianko T, Haworth J, Bayer A, Tales A",
+      "journal": "PloS one",
+      "year": "2012",
+      "doi": "10.1371/journal.pone.0045104",
+      "pmid": "23028786",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results",
+    "evidence_quote": "Contrary to predictions, this interaction of “shadow” colour with item orientation was maintained in healthy older and AD groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012"
+  },
+  "summary": "Case-control study with a visual search task: the processing that makes cast shadows hard to see did not differ significantly between people with Alzheimer's disease, healthy older people and young people (13, 16 and 18 people, published paper).",
+  "claim": "Alzheimer's disease and healthy ageing impair the visual processing that discounts cast shadows, so that the usual slower search for upright dark shadow-like shapes, compared with the same shapes inverted, is reduced or absent.",
+  "tested_on": {
+    "description": "13 people with probable Alzheimer's disease (mean age 76.3, Mini-Mental State Examination 16 to 26) and 16 cognitively healthy older adults (mean age 75.3), from memory clinics in Bristol and Cardiff, UK. The third group was 18 healthy young people aged 18 to 27. Four of the Alzheimer's group took a cholinesterase inhibitor.",
+    "sample_size": 47,
+    "sample_unit": "people analysed (13 with Alzheimer's disease, 16 healthy older, 18 young)"
+  },
+  "method": {
+    "description": "Case-control experiment. Participants searched a screen of 6 or 12 items for the one whose attached shadow-like shape had a different angle. The shapes were dark, like shadows, or white, unlike shadows, and stood upright or inverted. Upright dark shapes look like shadows cast by light from above. Reaction times were adjusted for each person's basic response speed. Analysis of variance tested whether the effect of shape colour and orientation differed between the groups.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that the three-way interaction of group, shadow colour and orientation was not significant (p = 0.435), against the authors' prediction. With all groups together, the shadow effect was present (p = 0.001). People with Alzheimer's disease were slower with upright than inverted dark shapes (p<0.001), as young people were. In healthy older people this difference was not significant in the joint analysis (p = 0.307) but was when the group was analysed alone (p = 0.010). With each group analysed alone, the interaction of colour and orientation was significant in young people (p = 0.002), but not in healthy older people (p = 0.057) or people with Alzheimer's disease (p = 0.275). That group was also slower with upright white shapes in the joint analysis (p = 0.011), which young people were not. After adjustment for basic speed, people with Alzheimer's disease were still slower overall than healthy older people (p = 0.030). The authors conclude that shadow processing appears robust to ageing and Alzheimer's disease, though it might be applied less selectively in Alzheimer's disease.",
+    "p_value": 0.435
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "ageing",
+    "visual perception",
+    "cast shadows",
+    "visual search"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Visual processing of cast shadows"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23028786/"
+  },
+  "id": "DF000000079444",
+  "url": "https://deepfind.com/r/DF000000079444",
+  "content_hash": "sha256:b4194c95ad8a7b804606881fa0f6dde4cd20e5276f47da0d1789a9ccdaa604e5",
+  "field": "Medicine"
+}

@@ -1,11 +1,10 @@
 {
   "format_version": "0.1",
   "id": "DF000000035988",
-  "url": "https://deepfind.com/r/DF000000035988",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 2 trial, \"Phase II Trial of AZD2014 in TSC1/2 Mutated or TSC1/2 Null GC Patients as Second-line Chemotherapy\", measuring Objective response rate (ORR) by RECIST 1.1, was terminated; reason given: \"lack of efficacy\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "summary": "A phase 2 trial of AZD2014 in stomach cancer with TSC1/2 changes was stopped for \"lack of efficacy\" after enrolling only 1 person; it was to measure tumour response (registry entry).",
   "claim": "In the trial \"Phase II Trial of AZD2014 in TSC1/2 Mutated or TSC1/2 Null GC Patients as Second-line Chemotherapy\", AZD2014 meets this trial's primary outcome: Objective response rate (ORR) by RECIST 1.1.",
   "tested_on": {
     "description": "Conditions listed in the registry: Cancer of Stomach",
@@ -24,11 +23,9 @@
   "stop_reasons": [
     "Negative"
   ],
-  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
-  "counts_against_claim": "yes",
   "transferability": {
     "scope": "unknown",
-    "does_not_apply_when": null
+    "does_not_apply_when": "One person: too few to say how often the drug works, or whether it never does."
   },
   "confidence_tier": "registry",
   "field": "Medicine",
@@ -56,8 +53,8 @@
     "record_id": "NCT03082833",
     "url": "https://clinicaltrials.gov/study/NCT03082833",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-11",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.13.4: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-26",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 26 December 2026, starting from the record's earlier version. The summary, claim, descriptions and limits are the model's wording or the earlier version's; quoted words and all numbers are the registry's. The stop-reason categories are the model's reading of the entry; the registry's stop reason is kept word for word in original_labels.whyStopped.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "lack of efficacy",
@@ -83,7 +80,16 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-19",
-    "result": "2018-11-16"
+    "result": "2018-11-16",
+    "updated": "2027-01-02"
   },
-  "content_hash": "sha256:33db7afd102965e3b4da6f622d0e3f529c6b7e531d7fca9456797ceb2146a0c3"
+  "url": "https://deepfind.com/r/DF000000035988",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "live-corrections, 2026-12-26",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT03082833: protocol section (no results posted)"
+  },
+  "content_hash": "sha256:a7b326c662355641e84a5d7b3260eeb6b5c585df5c2f9e867b8955120b97b2df",
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes"
 }

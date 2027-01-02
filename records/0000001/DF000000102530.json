@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that because the entire sample was physically active, this could explain the lack of significance. The study therefore does not compare active with inactive women. Activity was self-reported, not measured by a device. The authors call the number of subjects relatively modest. For the activity comparison the text gives no size of difference or interval, so smaller differences cannot be ruled out. Amyloid was measured once, so change over time was not tested. Men, people with dementia and other markers such as tau are not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8300898",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8300898/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Influence of Physical Activity Levels and Functional Capacity on Brain β-Amyloid Deposition in Older Women.",
+      "authors": "Pedrero-Chamizo R, Szoeke C, Dennerstein L, Campbell S",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2021",
+      "doi": "10.3389/fnagi.2021.697528",
+      "pmid": "34305574",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Association Between PA and Aβ Brain Concentrations",
+    "evidence_quote": "There were no significant differences in Aβ accumulation according to PA tertiles and APOE-ε4 genotype."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "In 117 older Australian women, nearly all of whom already met activity guidelines, brain amyloid on PET scans did not differ significantly between those reporting low, middle and high physical activity, with or without the APOE-e4 gene variant (published paper).",
+  "claim": "Among older women, a higher level of self-reported physical activity is associated with less amyloid in the brain on PET scans, overall or in carriers of the APOE-e4 gene variant.",
+  "tested_on": {
+    "description": "117 women from the Women's Healthy Ageing Project in Australia, a population-based cohort. Mean age was 69.7 years, mean score on the Mini-Mental State Examination was 28.5, and 39 (33.3%) carried the APOE-e4 variant. All but one met the guideline of at least 600 METs·min/week of activity.",
+    "sample_size": 117,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional analysis of data collected in 2012. Activity was reported on the International Physical Activity Questionnaire and split into three equal groups (lowest below 2769, highest above 6492 METs·min/week). Brain amyloid was measured by florbetaben PET as an uptake ratio (higher is more amyloid). Groups were compared with rank tests, overall and by APOE-e4 status. The study also measured functional capacity with the Timed Up and Go test, a timed 3-metre walk from a chair and back, in 98 women.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in brain amyloid between the three activity groups (p > 0.05). There was also none when women were split by APOE-e4 status. In the least active group, carriers tended to have more amyloid than non-carriers (p < 0.1). The other measure in the study did show a link. Amyloid differed between groups by speed on the Timed Up and Go test (p = 0.016), and among carriers the fastest third had significantly less amyloid than the other two thirds (p < 0.05). Times slower than cut-offs chosen from the same data went with higher odds of raised amyloid (adjusted odds ratio 8.12, 95% CI 2.26 to 29.19). The authors conclude that in physically active older women higher activity levels are not associated with reduced amyloid."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "physical activity",
+    "amyloid PET",
+    "APOE-e4",
+    "older women",
+    "prevention"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "physical activity (self-reported)"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34305574/"
+  },
+  "id": "DF000000102530",
+  "url": "https://deepfind.com/r/DF000000102530",
+  "content_hash": "sha256:19f383946d5af0e464d4b29c336b07d0741e0452259b9e6ffe736c8ec396608d",
+  "field": "Medicine"
+}

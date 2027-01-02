@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 13 people worsened, with two or three in each test fold, so the estimates are unstable. The authors name this as the main limitation. Everything was done within ADNI, without a test in an outside group. The result covers a strict definition of worsening within 24 months. It does not cover longer follow-up, groups in which worsening is more common, or models built on brain scans. Blood markers were only explored, because data were incomplete."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13243214",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13243214/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Machine learning for Alzheimer's disease progression under extreme class imbalance.",
+      "authors": "Akinwumi PO, Qian M, Olorunsogbon TA, Zhou C, Huang S",
+      "journal": "Frontiers in neuroscience",
+      "year": "2026",
+      "doi": "10.3389/fnins.2026.1736992",
+      "pmid": "42267321",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusion; section Results, Table 3 and Threshold optimization",
+    "evidence_quote": "XGBoost achieved strong discrimination, but low precision and high false-positive rates limit immediate clinical applicability."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "Prediction study: machine learning on routine baseline clinical data ranked people by risk of worsening towards Alzheimer's disease within 24 months, but with low precision and many false alarms (2,423 people, 13 who worsened, published paper).",
+  "claim": "Machine learning models that use only widely available baseline demographic, clinical and cognitive measures can predict who will worsen in diagnosis towards Alzheimer's disease within 24 months, precisely enough for clinical use.",
+  "tested_on": {
+    "description": "2,423 participants of the Alzheimer's Disease Neuroimaging Initiative (ADNI) with a diagnosis at baseline and follow-up within 24 months: cognitively normal, with mild cognitive impairment or with Alzheimer's disease. Only 13 (0.5%) had a lasting change to a worse diagnosis.",
+    "sample_size": 2423,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Two models, XGBoost (gradient-boosted decision trees) and logistic regression, were trained on baseline data and tested by 5-fold cross-validation within the same cohort. Measures were the area under the receiver operating curve (AUROC, ability to rank people by risk) and the area under the precision-recall curve (AUPRC, which reflects false alarms when cases are rare). Extra analyses tried weighting of the rare cases, other decision thresholds and other ways of filling in missing data.",
+    "design": "prediction model study with cross-validation"
+  },
+  "outcome": {
+    "description": "The published paper reports good ranking but low precision. XGBoost reached an AUROC of 0.912 (95% CI 0.837 to 0.963) and an AUPRC of 0.051 (0.024 to 0.122). Logistic regression reached 0.787 (0.629 to 0.924) and 0.038 (0.011 to 0.128). A higher value is better for both, and an AUPRC of about 0.005 would be expected from the share of cases alone. At its best threshold by F1 score, XGBoost found 3 of the 13 people who worsened and raised 39 false alarms (precision 0.071). Logistic regression found 4 and raised 42 (precision 0.087). Weighting the rare cases did not materially improve the results (XGBoost AUROC 0.901, AUPRC 0.044). The authors conclude that baseline data hold a measurable but limited signal, and that the models are an early proof of concept and not a tool ready for clinical use."
+  },
+  "failure_type": "method_dead_end",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "machine learning",
+    "disease progression",
+    "prediction model",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "machine learning"
+    },
+    {
+      "type": "method",
+      "name": "XGBoost"
+    },
+    {
+      "type": "method",
+      "name": "logistic regression"
+    },
+    {
+      "type": "dataset",
+      "name": "ADNI"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42267321/"
+  },
+  "id": "DF000000073527",
+  "url": "https://deepfind.com/r/DF000000073527",
+  "content_hash": "sha256:31653972c6fd6f88e1955760618e71cc76d7c8c758845c4e12e5e639fbe28618",
+  "field": "Medicine"
+}

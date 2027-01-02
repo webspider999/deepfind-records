@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers spontaneous K-complexes on one night in 20 people per group, so small differences are not ruled out. It does not say that K-complexes are unchanged in Alzheimer's dementia, where they were reduced. The authors note that amyloid and tau were not measured, so it is not known who had mild cognitive impairment due to Alzheimer's disease, and that sleep apnoea was not assessed in a standard way. Whether density predicts later conversion to Alzheimer's disease was not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5447933",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5447933/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "In Search of Sleep Biomarkers of Alzheimer's Disease: K-Complexes Do Not Discriminate between Patients with Mild Cognitive Impairment and Healthy Controls.",
+      "authors": "Reda F, Gorgoni M, Lauri G, Truglia I, Cordone S, Scarpelli S et al.",
+      "journal": "Brain sciences",
+      "year": "2017",
+      "doi": "10.3390/brainsci7050051",
+      "pmid": "28468235",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 3.3, KC Density",
+    "evidence_quote": "AD patients showed a significant KC density decrease compared with MCI patients and HCs, while no differences were observed between MCI patients and HCs."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017-04"
+  },
+  "summary": "Overnight sleep recording study found no statistically significant difference in K-complex density in stage 2 non-REM sleep between people with amnesic mild cognitive impairment and healthy controls, although it was lower in people with Alzheimer's disease (20 people in each group, published paper).",
+  "claim": "Spontaneous K-complex density during stage 2 non-REM sleep is lower in people with amnesic mild cognitive impairment than in healthy older controls, so that it could serve as an early marker of Alzheimer's disease.",
+  "tested_on": {
+    "description": "20 people with amnesic mild cognitive impairment (mean age 72.20 years, 8 men and 12 women, 10 single-domain and 10 multi-domain) seen at a university hospital in Rome, compared with 20 healthy controls and 20 people with Alzheimer's disease recorded in an earlier study by the same group. People with sleep disorders were excluded.",
+    "sample_size": 40,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Each person had one overnight polysomnography. A blinded scorer marked spontaneous K-complexes at the Fz electrode in stage 2 non-REM sleep. Density was the number of K-complexes divided by the minutes of stage 2 sleep. Groups were compared by one-way analysis of variance with post hoc t-tests. A control analysis split the mild cognitive impairment group into its two subtypes. Density was also correlated with MMSE score.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in K-complex density between mild cognitive impairment and healthy controls. Mean density was 0.81 in multi-domain and 0.79 in single-domain mild cognitive impairment and 0.82 in controls (p = 0.93 and p = 0.81 against controls). People with Alzheimer's disease had a lower density (0.47) than controls (p = 0.0007) and than people with mild cognitive impairment (p = 0.0015). Across participants, lower density went with lower MMSE scores (r = 0.38, p = 0.003). The share of slow-wave sleep was lower in mild cognitive impairment than in controls (p = 0.04). The authors conclude that the findings seem to exclude K-complex density as an early biomarker of Alzheimer's disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "sleep",
+    "K-complex",
+    "EEG",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Sleep K-complex density (polysomnography)"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28468235/"
+  },
+  "id": "DF000000088465",
+  "url": "https://deepfind.com/r/DF000000088465",
+  "content_hash": "sha256:1a44188a0e6af9496dad20c8649cbf5d3128ec83e98bca64265f54cf17b121a2",
+  "field": "Medicine"
+}

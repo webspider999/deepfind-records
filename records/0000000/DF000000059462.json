@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "All patients had memory complaints and no healthy people were included, which the authors say greatly hinders interpretation. The result therefore does not say whether barrier dysfunction is more common in Alzheimer's disease than in healthy ageing. Groups were small (21 to 70), and the authors say a larger sample may be needed. Only protein markers in fluid and serum at one time point were used, not brain imaging of the barrier. No correction across the seven markers and no power calculation is described."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10418506",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10418506/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Blood-Brain Barrier Dysfunction and Aβ42/40 Ratio Dose-Dependent Modulation with the ApoE Genotype within the ATN Framework.",
+      "authors": "Toniolo S, Di Lorenzo F, Bernardini S, Mercuri NB, Sancesario GM",
+      "journal": "International journal of molecular sciences",
+      "year": "2023",
+      "doi": "10.3390/ijms241512151",
+      "pmid": "37569528",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 5, Conclusions; numbers in section 2.1 and Table 2",
+    "evidence_quote": "Our data showed that BBB dysfunction does not change across different ATN subtypes and that is not correlated with cognitive impairment."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-07"
+  },
+  "summary": "In memory clinic patients in Italy, markers of blood-brain barrier dysfunction did not differ significantly between those with spinal fluid signs of Alzheimer's disease and those with normal or other marker profiles (172 people, published paper).",
+  "claim": "Among people with memory impairment, blood-brain barrier dysfunction, measured by the ratio of albumin in cerebrospinal fluid to albumin in serum, differs between groups defined by cerebrospinal fluid markers of amyloid, tau and neurodegeneration (the ATN system).",
+  "tested_on": {
+    "description": "172 patients with memory impairment from a memory clinic in Rome, recruited between 2014 and 2017. By their markers, 57 had a normal profile, 21 had amyloid changes only, 70 had Alzheimer's disease (amyloid and tau) and 24 had changes not typical of Alzheimer's disease. Mean ages were 68.3 to 71.9 years.",
+    "sample_size": 172,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison. Amyloid-beta 42 and 40, total tau and phosphorylated tau were measured in cerebrospinal fluid to form the four groups. Seven barrier markers were compared between the groups: total protein, albumin and immunoglobulin G in cerebrospinal fluid, albumin and immunoglobulin G in serum, the albumin ratio (Qalb, higher means a leakier barrier) and the IgG index. Links with the Mini-Mental State Examination, age, sex and APOE genotype were also tested.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference in any of the seven markers between the four groups. The mean albumin ratio was 7.6 (SD 4.4) in patients with a normal profile, 7.2 (3.0) with amyloid changes only, 6.9 (3.0) with Alzheimer's disease and 7.6 (4.6) with other changes (p = 0.690). The IgG index was also similar (p = 0.106). An abnormal albumin ratio was found in 31.2% of all patients, and the share did not differ between groups. Barrier markers were not correlated with the Mini-Mental State Examination and did not vary with APOE genotype. Women had a lower albumin ratio than men (p < 0.001). One link with an Alzheimer's marker was found: a higher albumin ratio went with lower amyloid-beta 40 (r = -0.190, p = 0.014), and this held only in patients with an abnormal ratio (r = -0.367, p = 0.009). The authors conclude that barrier dysfunction can occur in a substantial share of patients but is not unique to Alzheimer's disease.",
+    "p_value": 0.69
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "blood-brain barrier",
+    "albumin ratio",
+    "cerebrospinal fluid",
+    "ATN framework",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "blood-brain barrier dysfunction (CSF/serum albumin ratio)"
+    },
+    {
+      "type": "protein",
+      "name": "albumin"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37569528/"
+  },
+  "id": "DF000000059462",
+  "url": "https://deepfind.com/r/DF000000059462",
+  "content_hash": "sha256:61b01ca1f231dbfde05329ff90a7a78dd7adf2cc7b85e27c89f3413c3cf50cab",
+  "field": "Medicine"
+}

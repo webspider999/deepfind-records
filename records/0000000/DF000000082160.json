@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers 14 patients per group at one hospital, with clinical diagnoses only. The authors name the small sample as the main limitation and say it could hide subtle differences between the groups. They also say that automatic outlining may be imprecise at the borders of small regions and that misdiagnosis cannot be ruled out. The paper compared group averages and gives no sensitivity or specificity. It does not cover other vascular dementias, earlier disease stages or repeated scans."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3900523",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900523/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Comparison of medial temporal measures between Binswanger's disease and Alzheimer's disease.",
+      "authors": "Yin X, Liu C, Gui L, Zhao L, Zhang J, Wei L et al.",
+      "journal": "PloS one",
+      "year": "2014",
+      "doi": "10.1371/journal.pone.0086423",
+      "pmid": "24466084",
+      "article_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, Imaging data, and Table 3",
+    "evidence_quote": "There were no significant differences among all the structural measures between the AD and BD patients."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2014"
+  },
+  "summary": "In a small case-control MRI study, none of the medial temporal lobe measures, hippocampus size included, differed statistically significantly between 14 patients with Alzheimer's disease and 14 with Binswanger's disease, a vascular dementia (28 patients, published paper).",
+  "claim": "MRI measures of the medial temporal lobe (hippocampus and amygdala volume, and the volume, area, thickness and curvature of the entorhinal and perirhinal cortex) differ between patients with Alzheimer's disease and patients with Binswanger's disease.",
+  "tested_on": {
+    "description": "14 patients with probable Alzheimer's disease and 14 with Binswanger's disease, a slowly progressive dementia from small vessel disease, all from one hospital in Chongqing, China. Mean ages were 68.9 and 69.2 years. All had a Clinical Dementia Rating of at least 1. Diagnoses were clinical, without autopsy. 16 people with normal cognition served as controls.",
+    "sample_size": 28,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control study with one 3T MRI scan per person. FreeSurfer software measured the hippocampus, amygdala, entorhinal cortex and perirhinal cortex automatically. The groups were compared with adjustment for age, gender and total intracranial volume. A p-value below 0.005 counted as significant, to allow for multiple testing, followed by Bonferroni-corrected comparisons between pairs of groups.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant differences in any of the structural measures between the two patient groups. Mean hippocampal volume was 3221.1 mm3 in Alzheimer's disease and 3515.0 mm3 in Binswanger's disease (p = 0.21), against 4073.7 mm3 in controls. Mean entorhinal cortex thickness was 2.86 mm and 3.15 mm (p = 0.14), against 3.61 mm in controls. Mean amygdala volume was 1240.4 mm3 and 1307.3 mm3 (p = 1). Atrophy against the controls was more significant in Alzheimer's disease for most structures. Hippocampal volume was reduced with p < 0.001 in Alzheimer's disease and p = 0.01 in Binswanger's disease, which the authors call a trend. White matter lesion volume, which is not a medial temporal measure, was much larger in Binswanger's disease (p < 0.001). The authors conclude that medial temporal atrophy is a sensitive marker for Alzheimer's disease but \"is not sufficient for discrimination between AD and BD\"."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "Binswanger's disease",
+    "vascular dementia",
+    "MRI",
+    "hippocampus",
+    "differential diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "MRI measures of the medial temporal lobe"
+    },
+    {
+      "type": "condition",
+      "name": "Binswanger's disease"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/24466084/"
+  },
+  "id": "DF000000082160",
+  "url": "https://deepfind.com/r/DF000000082160",
+  "content_hash": "sha256:0fa6fd2f3064c614fe7bc36246aa79dcfd937ba975ea7d96ab743364f4db7b70",
+  "field": "Medicine"
+}

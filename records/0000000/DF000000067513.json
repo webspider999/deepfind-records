@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers deep brain regions only. The authors say iron in the cortex, which was not measured, might still show a link. They also say that null results do not rule out an effect, because measurement error or low iron reduces power. MRI measures only estimate iron and can be influenced by myelin. The result applies to people of European genetic ancestry, and UK Biobank volunteers are healthier than average. It concerns lifelong genetic differences, not iron-lowering treatment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "original_labels": {
+      "licence_checked_in": "the paper's own licence statement in PubMed Central, and Europe PMC",
+      "title": "MRI-derived brain iron, grey matter volume, and risk of dementia and Parkinson's disease: Observational and genetic analysis in the UK Biobank cohort.",
+      "authors": "Casanova F, Tian Q, Williamson DS, Qian Y, Zweibaum D, Ding J et al.",
+      "journal": "Neurobiology of disease",
+      "year": "2024",
+      "doi": "10.1016/j.nbd.2024.106539",
+      "pmid": "38789058",
+      "article_types": [
+        "Journal Article",
+        "Observational Study",
+        "Research Support, N.I.H., Intramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    },
+    "record_id": "PMC12048010",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12048010/",
+    "licence": "CC BY 4.0"
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Results, section 3.5; also Abstract, Findings, and Discussion",
+    "evidence_quote": "Other associations did not remain significant after multiple test correction, and we found no associations with AD for any region."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-07"
+  },
+  "summary": "In a genetic study of 39,533 UK Biobank brain scans, genetically predicted iron in eight deep brain regions was not significantly associated with Alzheimer's disease risk, though it was with Parkinson's disease and non-Alzheimer's dementia (published paper).",
+  "claim": "Genetically predicted higher iron in deep brain regions (such as the hippocampus, thalamus or putamen), estimated by MRI, raises the risk of Alzheimer's disease in people of European genetic ancestry.",
+  "tested_on": {
+    "description": "People of European genetic ancestry. Genetic links to brain iron came from 39,533 UK Biobank participants with brain MRI (mean age 64.3 years, 52.9% female). Genetic links to Alzheimer's disease came from a published study by Kunkle and colleagues, for which the paper lists 94,437 cases.",
+    "sample_size": 39533,
+    "sample_unit": "people with brain MRI"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, which uses inherited gene variants to test for a causal effect. Iron was estimated by two MRI measures, R2* and quantitative susceptibility mapping, in the accumbens, amygdala, caudate, hippocampus, pallidum, putamen, substantia nigra and thalamus. The main analysis was inverse-variance weighted, with weighted median and MR-Egger as checks and correction for eight tests.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between genetically predicted iron in any of the eight regions and Alzheimer's disease (p > 0.05). The main text gives no odds ratios for this result. Other outcomes in the same study were positive. Higher genetically predicted thalamus R2* was associated with more dementia other than Alzheimer's (odds ratio 1.36, 95% CI 1.16 to 1.60), though not significantly by the second measure, and higher predicted iron in the caudate, putamen and substantia nigra with more Parkinson's disease, though not every one of these results held after correction for multiple tests. In the other direction, genetic liability to Alzheimer's disease was associated with higher iron in the amygdala by one of the two measures (p = 0.0005). The authors say the result agrees with their earlier finding for iron in blood, but contrasts with studies that suggest a role of brain iron in amyloid plaques. They conclude that the data support a causal effect of iron for Parkinson's disease and non-Alzheimer's dementia."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "brain iron",
+    "Mendelian randomisation",
+    "MRI",
+    "UK Biobank"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Brain iron"
+    },
+    {
+      "type": "method",
+      "name": "Mendelian randomisation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38789058/"
+  },
+  "id": "DF000000067513",
+  "url": "https://deepfind.com/r/DF000000067513",
+  "content_hash": "sha256:9600b470af7184351f71b3ee6f53085936143a1ee640c4dcc631f6b489c88468",
+  "field": "Medicine"
+}

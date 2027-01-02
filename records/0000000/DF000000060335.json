@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result is about a combined arm motion score. The score combined arm peak velocity with the variability and asymmetry of arm movement, and left out mean arm range of motion. Single arm measures may still differ: arm peak velocity did differ between groups. The main text gives no accuracy figure for arm motion. It covers one clinic, small groups, one device, a 3 metre walk and one counting task. Patients had mild to moderate dementia, so severe dementia is not covered. Controls were younger and better educated than the Alzheimer's group. The authors note that they set no obstacles and so may have missed the key function of arm swing, and they advise paying more attention to differences between the right and left arms in future studies."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10770261",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10770261/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Using dual-task gait to recognize Alzheimer's disease and mild cognitive impairment: a cross-sectional study.",
+      "authors": "Li Z, Zhu J, Liu J, Shi M, Liu P, Guo J et al.",
+      "journal": "Frontiers in human neuroscience",
+      "year": "2023",
+      "doi": "10.3389/fnhum.2023.1284805",
+      "pmid": "38188506",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.5 Utilizing gait domains to identify AD and MCI; also Abstract, results",
+    "evidence_quote": "Arm motion did not exhibit effective discrimination in either task state."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "In a cross-sectional study with body sensors, an arm motion score from walking did not separate Alzheimer's disease or mild cognitive impairment from normal cognition well enough, though arm speed was lower in both patient groups (102 people, published paper).",
+  "claim": "An arm motion score taken from body sensors during a short walking test, with or without a counting task, distinguishes people with Alzheimer's disease, people with mild cognitive impairment and cognitively normal adults from one another.",
+  "tested_on": {
+    "description": "102 adults aged 45 to 85 years in Chengdu, China: 27 with probable Alzheimer's dementia by National Institute on Aging-Alzheimer's Association criteria (clinical dementia rating 1 to 2), 35 with mild cognitive impairment, and 40 cognitively healthy people from a health screening centre. All could walk without aids.",
+    "sample_size": 102,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study with convenience sampling. People wore ten motion sensors during the Timed Up and Go walking test, once walking freely and once while subtracting sevens from 100. Eighteen gait measures were reduced by factor analysis to a few gait domains, one of them arm motion. The domains were related to the Montreal Cognitive Assessment (MoCA) by regression with age and education. ROC curves tested how well they told the groups apart. The authors counted a domain as accurate at an AUC of 0.7 or more with P < 0.05.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports that arm motion \"did not exhibit effective discrimination in either task state\". The main text gives no AUC for it. Arm motion was also not significantly associated with MoCA scores in either walking task (P > 0.05). In favour of the idea, two single arm measures differed between groups after adjustment for age and education. Mean arm peak velocity in free walking was 134.89 degrees per second in Alzheimer's disease, 145.55 in mild cognitive impairment and 197.27 in controls (overall P = 0.001). Each patient group differed from controls, but the two patient groups did not differ significantly from each other. Arm range of motion differed only with the counting task (P = 0.015). Other gait domains did better. Asymmetry of pace in free walking separated Alzheimer's disease from controls with an AUC of 0.744 (95% CI 0.628 to 0.861). Variability in dual-task walking separated mild cognitive impairment from controls with an AUC of 0.702 (95% CI 0.582 to 0.823). The authors conclude that there is no reliable evidence that arm movements can be used to identify either condition."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "gait",
+    "arm swing",
+    "wearable sensors",
+    "diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "arm motion during walking (wearable sensor gait analysis)"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38188506/"
+  },
+  "id": "DF000000060335",
+  "url": "https://deepfind.com/r/DF000000060335",
+  "content_hash": "sha256:fb81246b489a1119f9dac07253e6a51f114fb8a1d04b3480761b46ffe8d2fafb",
+  "field": "Medicine"
+}

@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A very small pilot study, so real thinning could have been missed. The authors name the limited sample size, the single time point and the incomplete data as limitations. The diagnosis was clinical, without spinal fluid or amyloid scan results. It covers amnestic mild cognitive impairment, not Alzheimer's dementia, and the overall nerve fibre layer in the right eye only. The paper does not mention a correction for the several regions and ratios that were compared, though it looked at them only after the overall correlation was significant."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8119792",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8119792/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Relation of retinal and hippocampal thickness in patients with amnestic mild cognitive impairment and healthy controls.",
+      "authors": "Donix M, Wittig D, Hermann W, Haussmann R, Dittmer M, Bienert F et al.",
+      "journal": "Brain and behavior",
+      "year": "2021",
+      "doi": "10.1002/brb3.2035",
+      "pmid": "33448670",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, first sentence; numbers in section Results, Table 1",
+    "evidence_quote": "We show that patients with amnestic MCI and cognitively healthy participants do not differ in hippocampal and retinal thickness."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-05"
+  },
+  "summary": "Small pilot case-control study: neither the retinal nerve fibre layer (eye scan) nor the hippocampus (MRI) was significantly thinner in 11 people with amnestic mild cognitive impairment than in 12 healthy older people, though a ratio of the two differed (published paper).",
+  "claim": "People with amnestic mild cognitive impairment have a thinner peripapillary retinal nerve fibre layer on optical coherence tomography, and a thinner hippocampus on MRI, than healthy people of similar age.",
+  "tested_on": {
+    "description": "11 people with amnestic mild cognitive impairment (mean age 68.6 years, 5 women) and 12 healthy controls (mean age 65.1 years, 5 women) from a university hospital's memory clinic, recruited in 2016 and 2017. Memory impairment was defined by a word list recall score at least 1 standard deviation below norms."
+  },
+  "method": {
+    "description": "Cross-sectional pilot case-control study. Optical coherence tomography, a light-based eye scan, measured the thickness of the nerve fibre layer around the optic nerve in the right eye. MRI at 3 Tesla measured hippocampal thickness with a method that unfolds the tissue on a flat map. Groups were compared by analysis of variance, controlled for age, at p < .05. Two people had no eye scan and two controls had no MRI.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant group difference in either measure. Mean retinal nerve fibre layer thickness was 97.8 μm in patients and 90.6 μm in controls (p = .09), so the patients' mean was higher, not lower. Hippocampal thickness was 2.4 mm in both groups on the left (p = .41) and on the right (p = .36). The authors' second hypothesis did hold in one region: the ratio of hippocampal thickness to nasal retinal thickness was significantly smaller in patients (left p = .031, right p = .022), but not for other retinal regions. This ratio also correlated with memory and executive test scores. Hippocampal and retinal thickness were correlated in the controls (left hippocampus r = .8, p = .017) but not in the patients. The authors conclude that combining eye and MRI measures tells more about early neurodegeneration than either one alone."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "optical coherence tomography",
+    "retina",
+    "hippocampus",
+    "MRI",
+    "pilot study"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Optical coherence tomography of the retinal nerve fibre layer"
+    },
+    {
+      "type": "method",
+      "name": "MRI hippocampal thickness"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33448670/"
+  },
+  "id": "DF000000101269",
+  "url": "https://deepfind.com/r/DF000000101269",
+  "content_hash": "sha256:6eaa9c1894ac3bd733a2a9bd699680ef73afa76fa58632e0f1dc9b8b2a25fcd8",
+  "field": "Medicine"
+}

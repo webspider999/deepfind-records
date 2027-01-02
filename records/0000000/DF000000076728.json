@@ -1,0 +1,109 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only active drugs were compared, so it does not show whether any of them helps compared with no treatment. The records held no cognitive test scores, and the combined outcome has not been validated against such tests. How severe the dementia was at the start was known for only 1.4% of people. Deaths, hospital data and prescriptions by specialists were not captured. It compares the first drug chosen, not continued use, and most people stopped the first drug during follow-up. The study had 80% power to detect hazard ratios of 0.90 or 1.11, so smaller differences are not ruled out. Unmeasured differences between the groups may remain."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13807355",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807355/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Donepezil Versus Rivastigmine or Galantamine and Dementia Progression in German General Practices: An Active-Comparator New-User Cohort Study.",
+      "authors": "Bohlken J, Riedel-Heller SG, Kostev K",
+      "journal": "Pharmaceuticals (Basel, Switzerland)",
+      "year": "2026",
+      "doi": "10.3390/ph19111853",
+      "pmid": "43093436",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 2.3 Main Analysis",
+    "evidence_quote": "In the main analysis with overlap weights, initial treatment with donepezil compared with rivastigmine or galantamine was not associated with a different risk of the composite outcome (HR 0.97; 95% CI 0.89–1.04; p = 0.37; Table 3)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-11"
+  },
+  "summary": "Cohort study: starting donepezil rather than rivastigmine or galantamine had no statistically significant association with dementia progression, judged by six stand-in signs in routine records, in German general practice patients with dementia (6,248 people, published paper).",
+  "claim": "Among people aged 65 or older with newly recorded dementia in German general practices, starting treatment with donepezil is associated with a different risk of dementia progression, judged by stand-in signs in routine records, than starting with rivastigmine or galantamine.",
+  "tested_on": {
+    "description": "6,248 people aged 65 or older with newly recorded Alzheimer's, vascular or unspecified dementia in 991 German general practices, 2011 to 2024. 3,536 started donepezil and 2,712 started rivastigmine (1,988) or galantamine (724). Mean age was about 80. Almost two-thirds had dementia of unspecified type, and 2,519 had a recorded diagnosis of Alzheimer's disease.",
+    "sample_size": 6248,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective cohort study with already collected records from the IQVIA Disease Analyzer database. Groups followed the first drug prescribed, whether or not it was continued, and were balanced on recorded characteristics by weighting. Progression meant the first new record of any of six signs: mood-related symptoms, faecal incontinence, dehydration, a first antipsychotic, a first memantine prescription or nursing home admission. Median follow-up was 530 days with donepezil and 477 days with the other two. Cox models compared the groups.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that progression was recorded in 1,638 of 3,536 people who started donepezil (46.3%) and 1,220 of 2,712 who started rivastigmine or galantamine (45.0%). The weighted hazard ratio was 0.97 (95% interval 0.89 to 1.04, p = 0.37), where below 1 favours donepezil. After five years the weighted share with progression was 68.4% against 67.9%. Separate comparisons gave 0.94 (0.86 to 1.02) against rivastigmine and 1.02 (0.90 to 1.16) against galantamine. In people with recorded Alzheimer's disease it was 0.99 (0.87 to 1.12). One of the six signs favoured donepezil: nursing home admission (0.84, 0.73 to 0.97, p = 0.02). This did not survive correction for multiple testing (adjusted p = 0.10) and was not seen in those with Alzheimer's disease (0.96, 0.76 to 1.21). Recorded stomach and bowel symptoms were less frequent with donepezil (0.74, 0.59 to 0.94). Records ended early, by death or loss to follow-up, in 30.4% and 33.1%. The authors conclude that there was no detectable difference, and that this does not demonstrate that the drugs are equivalent.",
+    "p_value": 0.37,
+    "effect": {
+      "measure": "hazard ratio for recorded dementia progression, donepezil against rivastigmine or galantamine (below 1 favours donepezil)",
+      "value": 0.97,
+      "interval_low": 0.89,
+      "interval_high": 1.04,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "donepezil",
+    "rivastigmine",
+    "galantamine",
+    "acetylcholinesterase inhibitors",
+    "general practice"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "donepezil"
+    },
+    {
+      "type": "drug",
+      "name": "rivastigmine"
+    },
+    {
+      "type": "drug",
+      "name": "galantamine"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/43093436/"
+  },
+  "id": "DF000000076728",
+  "url": "https://deepfind.com/r/DF000000076728",
+  "content_hash": "sha256:f69f1c350e83c797720a7642d007983dbba1f415e12de05e943e881aed9c42b2",
+  "field": "Medicine"
+}

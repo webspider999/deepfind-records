@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The groups were small (8 to 12 people), and the Bayes factors for the two main tests lie in the range that the paper itself calls too imprecise to decide. Many people scored at or near the maximum on word repetition, which the authors name as a limitation because it can hide differences. Hearing loss was self-reported and not measured. The authors note that other studies with harder listening tasks did find a speech-sound deficit in lvPPA. The result does not show what happens later in the disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12482198",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12482198/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Disentangling phonology from phonological short-term memory in Alzheimer's disease phenotypes.",
+      "authors": "Henderson SK, Halai A, Tsvetanov KA, Cope TE, Patterson KE, Rowe JB et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2025",
+      "doi": "10.1186/s13195-025-01856-x",
+      "pmid": "41029835",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Demographics and clinical details, and Table 1; abstract",
+    "evidence_quote": "Notably, there was no evidence for a difference in word and non-word repetition scores across all groups, as well as between 1 and 3 syllable length non-words (P > 0.05, 0.33 < BF < 1)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-09"
+  },
+  "summary": "Case-control study: people with the logopenic form of aphasia linked to Alzheimer's disease did not repeat single words or non-words clearly worse than typical Alzheimer's patients or healthy controls, unlike tests with more memory load (27 patients and 12 controls, published paper).",
+  "claim": "People with the logopenic variant of primary progressive aphasia (lvPPA) have a core deficit in processing speech sounds, seen as poorer repetition of single words and non-words than in healthy people or people with typical Alzheimer's disease, beyond their short-term memory problem.",
+  "tested_on": {
+    "description": "27 patients from memory clinics in Cambridge, UK, diagnosed with lvPPA and Alzheimer's disease: 9 with typical memory-led Alzheimer's disease, 10 with lvPPA, and 8 who had met the definition of lvPPA before but now had wider cognitive problems (lvPPA+). 12 healthy controls of similar age took part. All were White and had English as their first language.",
+    "sample_size": 39,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison. Repeating single words (maximum score 24) and made-up words (maximum score 30) served as tests of speech-sound processing with little memory load. Repeating long words and phrases and digit span served as tests of verbal short-term memory. Groups were compared with Bayesian analysis of variance. A Bayes factor (BF) above 3 counted as at least moderate evidence for a difference and one below 0.33 as evidence for none. Values in between were too imprecise to decide. Self-reported hearing loss was also tested.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no evidence for a group difference in repeating words (BF 0.89) or non-words (BF 0.36). Mean non-word scores out of 30 were 25.25 in controls, 22.56 in typical Alzheimer's disease, 22.40 in lvPPA and 21.50 in lvPPA+. Mean word scores out of 24 were 24.00, 23.33, 23.90 and 22.50. In contrast, repeating long words and phrases (BF above 100) and forward digit span (BF above 100) were clearly worse in both lvPPA groups than in controls. People who reported hearing loss did worse on non-words in all groups (BF 49.30). When hearing loss was in the model, groups did differ on word repetition (BF 4.90), with the effect of hearing loss seen in the lvPPA+ group. In the two lvPPA groups combined, poorer non-word repetition went with less help from sound cues in naming (r = 0.57, BF 5.11). The authors conclude that people with lvPPA have an impairment of working memory or buffering and not a core speech-sound impairment."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "logopenic variant primary progressive aphasia",
+    "phonology",
+    "non-word repetition",
+    "working memory",
+    "language"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Phonological processing (word and non-word repetition)"
+    },
+    {
+      "type": "condition",
+      "name": "Primary Progressive Aphasia, logopenic variant"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41029835/"
+  },
+  "id": "DF000000069356",
+  "url": "https://deepfind.com/r/DF000000069356",
+  "content_hash": "sha256:b6131da3aab3bb22a045cf8eafc41f067097f7bbc441d637cb7bfac14e89ac8c",
+  "field": "Medicine"
+}

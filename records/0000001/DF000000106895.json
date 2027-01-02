@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study was retrospective and people were not assigned to treatment, so the groups may differ in ways that hide or mimic an effect. Users more often had a history of depression, and its severity was not known. Drug, dose and duration varied. Some subgroups were small, such as 33 cognitively normal users and 30 users with Alzheimer's dementia. The results do not cover long treatment started before amyloid builds up, which the authors still consider possibly protective. They call for a controlled randomised trial. Effects on mood were not studied."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9260503",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9260503/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Selective Serotonin Reuptake Inhibitor-Treatment Does Not Show Beneficial Effects on Cognition or Amyloid Burden in Cognitively Impaired and Cognitively Normal Subjects.",
+      "authors": "Bouter Y, Bouter C",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2022",
+      "doi": "10.3389/fnagi.2022.883256",
+      "pmid": "35813957",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; numbers in full text, section Results",
+    "evidence_quote": "Overall, SSRI-treatment did not show beneficial effects on amyloid load nor on cognition."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In 1,149 older people from the ADNI cohort, the 164 taking SSRI antidepressants did not differ significantly from the others in brain amyloid on PET or in cognition, at baseline or follow-up, although longer SSRI use correlated with less amyloid (published paper).",
+  "claim": "Older people with normal cognition, mild cognitive impairment or Alzheimer's dementia who take a selective serotonin reuptake inhibitor (SSRI) have less brain amyloid on PET and better cognition on the ADAS scale than those who do not.",
+  "tested_on": {
+    "description": "1,149 people from the Alzheimer's Disease Neuroimaging Initiative (ADNI), aged 57 to 93: 160 with Alzheimer's dementia, 595 with mild cognitive impairment and 394 with normal cognition. At the time of the scan 164 took an SSRI (131 cognitively impaired, 33 cognitively normal), mostly citalopram (69) or sertraline (48), for a mean of 56.27 months. A history of depression was recorded in 300 people and was more common among SSRI users.",
+    "sample_size": 1149,
+    "sample_unit": "people (164 SSRI users, 985 non-users)"
+  },
+  "method": {
+    "description": "Retrospective analysis of already collected cohort data, with no random assignment. Amyloid was measured by florbetapir PET and cognition by the Alzheimer's Disease Assessment Scale cognitive subscale (ADAS, higher is worse). SSRI users and non-users were compared within each diagnostic group, and by history of depression. Follow-up scans (650 people) and scores (646 people) came after a mean of about 26 months, with second and third follow-ups in fewer people without dementia.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in amyloid between SSRI users and non-users with Alzheimer's dementia (p = 0.667), mild cognitive impairment (p = 0.169) or normal cognition (p = 0.188). Splitting by history of depression did not change this. ADAS scores did not differ significantly after adjustment for age, sex and education (p = 0.238, 0.153 and 0.063). Before adjustment, users scored worse in the cognitively impaired group (22.43 against 19.0, p = 0.0126) and in the cognitively normal group (11.5 against 9.1, p = 0.0383). Changes in amyloid and in ADAS did not differ significantly at any follow-up, although ADAS scores rose (worsened) somewhat more in users, for example by 6.9 against 3.1 points at the third follow-up in mild cognitive impairment. One result pointed the other way. Among users, longer treatment correlated with lower amyloid in cognitively normal people (r = -0.4965, p = 0.0038) and in cognitively impaired people (r = -0.1958, p = 0.025). Dose showed no such relation. The authors conclude that SSRI treatment \"did not show beneficial effects on amyloid load nor on cognition\" here, but that its effect on Alzheimer's pathology remains unclear."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "SSRI",
+    "antidepressants",
+    "citalopram",
+    "sertraline",
+    "amyloid PET",
+    "cognition",
+    "drug repurposing",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "selective serotonin reuptake inhibitors (SSRI)"
+    },
+    {
+      "type": "dataset",
+      "name": "Alzheimer's Disease Neuroimaging Initiative (ADNI)"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35813957/"
+  },
+  "id": "DF000000106895",
+  "url": "https://deepfind.com/r/DF000000106895",
+  "content_hash": "sha256:a22c3e6d45ec33aeb08c0220b1958c8e017609f395c2ffd2ae49fbc68f7118b5",
+  "field": "Medicine"
+}

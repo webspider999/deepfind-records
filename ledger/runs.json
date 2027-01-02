@@ -290,6 +290,176 @@
           "records": 22
         }
       ]
+    },
+    {
+      "run": "alz-papers-2027-01-01",
+      "mapper": "written by claude-opus-5-6 and claude-opus-5 and claude-opus (version not recorded) for DeepFind, instructions alzheimers-source-map paper guide, 2026-12-24",
+      "source": "PubMed Central",
+      "trials_read": 615,
+      "records": 615,
+      "counts_against_claim": {
+        "yes": 323,
+        "unclear": 292,
+        "no": 0
+      },
+      "selection": [
+        {
+          "step": "records written from the full text of open-licence papers that name Alzheimer's disease, one at a time",
+          "records": 615
+        },
+        {
+          "step": "then passed another language model's check (Claude Opus 5.5) of each record against its paper",
+          "records": 561
+        },
+        {
+          "step": "then left after a random sample of 60 was read blind against the papers by separate AI reviewers, who caught all 6 altered records mixed in with them: no main result was misread, 4 of the 60 had a wrong or missing detail and 1 paper was not read in full, and those 5 are held back; at that rate, some 7 in 100 of the others may carry a small fault of that kind",
+          "records": 556
+        },
+        {
+          "step": "then left after 15 were held back: they say yes although a null result rests on fewer than ten in a group, or although the claim held in part",
+          "records": 541
+        },
+        {
+          "step": "issued",
+          "records": 541
+        }
+      ]
+    },
+    {
+      "run": "alz-rest-2027-01-01",
+      "mapper": "written by claude-opus-5-6 for DeepFind, instructions alzheimers-ctgov-rest guide, 2026-12-24",
+      "source": "ClinicalTrials.gov",
+      "trials_read": 33,
+      "records": 33,
+      "counts_against_claim": {
+        "yes": 9,
+        "unclear": 20,
+        "no": 4
+      },
+      "selection": [
+        {
+          "step": "records it wrote from them, one at a time",
+          "records": 33
+        },
+        {
+          "step": "then passed another language model's check (Claude Opus 5.5) of each record against its registry entry",
+          "records": 30
+        },
+        {
+          "step": "then each was read blind against its registry entry by a separate AI reviewer, who caught the altered records mixed in with them; the reader would have marked 2 of them unclear; they say no, as the format does for a stop for business reasons, by DeepFind's decision of 1 Jan 2027",
+          "records": 30
+        },
+        {
+          "step": "issued",
+          "records": 30
+        }
+      ]
+    },
+    {
+      "run": "alz-imaging-2027-01-01",
+      "mapper": "written by claude-opus-5-6 for DeepFind, instructions alzheimers-imaging-1",
+      "source": "ClinicalTrials.gov",
+      "trials_read": 5,
+      "records": 5,
+      "counts_against_claim": {
+        "yes": 5,
+        "unclear": 0,
+        "no": 0
+      },
+      "selection": [
+        {
+          "step": "records it wrote from them, one at a time",
+          "records": 5
+        },
+        {
+          "step": "then passed another language model's check (Claude Opus 5.5) of each record against its registry entry",
+          "records": 5
+        },
+        {
+          "step": "then each was read blind against its registry entry by a separate AI reviewer, who caught the altered records mixed in with them",
+          "records": 5
+        },
+        {
+          "step": "issued",
+          "records": 5
+        }
+      ]
+    },
+    {
+      "run": "alz-unlabelled-2027-01-01",
+      "mapper": "written by claude-opus-5-6 for DeepFind, instructions alzheimers-unlabelled-1",
+      "source": "ClinicalTrials.gov",
+      "trials_read": 2,
+      "records": 2,
+      "counts_against_claim": {
+        "yes": 2,
+        "unclear": 0,
+        "no": 0
+      },
+      "selection": [
+        {
+          "step": "records it wrote from them, one at a time",
+          "records": 2
+        },
+        {
+          "step": "then passed another language model's check (Claude Opus 5.5) of each record against its registry entry",
+          "records": 2
+        },
+        {
+          "step": "then held back where the registry posts a result the record does not show",
+          "records": 1
+        },
+        {
+          "step": "then each was read blind against its registry entry by a separate AI reviewer, who caught the altered records mixed in with them",
+          "records": 1
+        },
+        {
+          "step": "issued",
+          "records": 1
+        }
+      ]
+    },
+    {
+      "run": "alz-missing-2027-01-01",
+      "mapper": "written by claude-opus-5-6 for DeepFind, instructions missing-failures, 2026-12-26",
+      "source": "ClinicalTrials.gov",
+      "trials_read": 2,
+      "records": 2,
+      "counts_against_claim": {
+        "yes": 2,
+        "unclear": 0,
+        "no": 0
+      },
+      "selection": [
+        {
+          "step": "records it wrote from them, one at a time",
+          "records": 2
+        },
+        {
+          "step": "then passed another language model's check (Claude Opus 5.5) of each record against its registry entry",
+          "records": 1
+        },
+        {
+          "step": "then each was read blind against its registry entry by a separate AI reviewer, who caught the altered records mixed in with them",
+          "records": 1
+        },
+        {
+          "step": "issued",
+          "records": 1
+        }
+      ]
+    },
+    {
+      "run": "live-corrections-2027-01-01",
+      "mapper": "written by claude-opus-5-6 for DeepFind, instructions live-corrections, 2026-12-26",
+      "source": "ClinicalTrials.gov",
+      "trials_read": 60,
+      "records": 18,
+      "counts_against_claim": {
+        "yes": 12,
+        "unclear": 6,
+        "no": 0
+      }
     }
   ]
 }

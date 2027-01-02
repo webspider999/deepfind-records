@@ -1,0 +1,103 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers people of European ancestry and the risk of getting the disease, not its progression or treatment. The estimates stand for lifelong small differences in blood levels, not for supplements taken at a certain age. The analyses of ascorbate and retinol rest on one variant each, had less power and could miss small to modest effects. The variants for beta-carotene also lower lycopene and lutein, so they do not reflect beta-carotene alone. Vitamin E was not analysed because no suitable variants were available."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6358036",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6358036/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Circulating antioxidants and Alzheimer disease prevention: a Mendelian randomization study.",
+      "authors": "Williams DM, Hägg S, Pedersen NL",
+      "journal": "The American journal of clinical nutrition",
+      "year": "2019",
+      "doi": "10.1093/ajcn/nqy225",
+      "pmid": "30596810",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; numbers in Results, Table 1",
+    "evidence_quote": "Our findings suggest that higher exposure to ascorbate, β-carotene, retinol, or urate does not lower the risk of AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019-01"
+  },
+  "summary": "Mendelian randomisation study in people of European ancestry: genetically predicted higher blood levels of vitamin C, beta-carotene, vitamin A (retinol) or urate were not associated with a lower risk of late-onset Alzheimer's disease (17,008 cases and 37,154 controls, published paper).",
+  "claim": "Genetically predicted higher circulating levels of ascorbate (vitamin C), beta-carotene, retinol (vitamin A) or urate lower the risk of late-onset Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Published summary data of 17,008 people with late-onset Alzheimer's disease and 37,154 controls of European ancestry from stage 1 of the International Genomics of Alzheimer's Project (IGAP). Genetic variants for the four antioxidants came from separate published genetic studies, also in people of European ancestry.",
+    "sample_size": 54162,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. Genetic variants that shift blood levels served as stand-ins for lifelong exposure: 1 variant for ascorbate, 4 for beta-carotene, 1 for retinol and 30 for urate. Their associations with Alzheimer's disease were combined by the ratio of coefficients and inverse-variance weighting. For urate, further methods (weighted median, weighted mode, MR-Egger, a subset of 14 variants) checked for bias from variants acting through other routes.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports odds ratios for Alzheimer's disease close to 1: ascorbate 1.00 (95% CI 0.99 to 1.02) per micromole per litre, beta-carotene 1.02 (1.00 to 1.03) and retinol 1.05 (0.94 to 1.18) per 10% higher level, and urate 1.03 (0.96 to 1.10) per mg/dL. Odds ratios above 1 mean higher risk, so none pointed to protection, and beta-carotene was associated with a marginally higher risk. The other urate methods gave largely consistent results, with little sign of bias from other pathways (MR-Egger intercept P = 0.22). The authors conclude that higher exposure to these four antioxidants does not lower the risk of Alzheimer's disease, and that earlier observational studies may have overstated their role."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "antioxidants",
+    "vitamin C",
+    "beta-carotene",
+    "vitamin A",
+    "urate",
+    "Mendelian randomisation"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "ascorbate (vitamin C)"
+    },
+    {
+      "type": "other",
+      "name": "beta-carotene"
+    },
+    {
+      "type": "other",
+      "name": "retinol (vitamin A)"
+    },
+    {
+      "type": "other",
+      "name": "urate"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30596810/"
+  },
+  "id": "DF000000093412",
+  "url": "https://deepfind.com/r/DF000000093412",
+  "content_hash": "sha256:503701a42450e339d819a4fb5e0be644adf938ef8e0c315f4789f5fb951e1aeb",
+  "field": "Medicine"
+}

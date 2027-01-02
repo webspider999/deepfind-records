@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers mostly European ancestry. It tests inherited liability to type 2 diabetes, not blood sugar control, how long someone has had diabetes, or diabetes drugs. The authors say that small effects may have been missed, and that indirect pathways and shared causes are not ruled out. They also name possible bias from cases inferred from family history. All-cause and vascular dementia were not separate outcomes."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13183148",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13183148/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Associations of gut bacterial classes Clostridia and Deltaproteobacteria with type 2 diabetes and Alzheimer's disease: A two-sample Mendelian randomization study.",
+      "authors": "Gao X, Wang L",
+      "journal": "Medicine",
+      "year": "2026",
+      "doi": "10.1097/MD.0000000000048685",
+      "pmid": "42152315",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusion; numbers in section 3.1 and Table 3",
+    "evidence_quote": "However, no robust evidence for a direct genetically proxied effect of T2DM on AD was observed."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-05"
+  },
+  "summary": "Mendelian randomisation study in people of mostly European ancestry: genetically predicted type 2 diabetes had no statistically significant association with the risk of Alzheimer's disease, a result the authors call statistically inconclusive (published paper).",
+  "claim": "Genetically predicted type 2 diabetes has a direct causal effect on the risk of Alzheimer's disease in people of mostly European ancestry.",
+  "tested_on": {
+    "description": "Summary genetic data. Type 2 diabetes: 74,124 cases and 824,006 controls of European ancestry (DIAMANTE Consortium). Alzheimer's disease: 111,326 cases, some of them inferred from family history, and 677,663 controls, mostly of European ancestry (Bellenguez et al.)."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation with already collected data. 184 independent genetic variants tied to type 2 diabetes stood in for the disease. The inverse variance weighted method was the main analysis. MR-Egger, weighted median and weighted mode methods were added, with tests for heterogeneity and pleiotropy. Odds ratios above 1 point to a higher risk of Alzheimer's disease.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between genetically predicted type 2 diabetes and Alzheimer's disease in the main analysis: odds ratio 0.98 (95% CI 0.94 to 1.02, p = .28). MR-Egger gave 0.93 (0.82 to 1.06), the weighted median 0.99 (0.94 to 1.04) and the weighted mode 0.98 (0.92 to 1.05), none of them significant. Tests found no evidence of heterogeneity or directional pleiotropy. The authors write that this null finding \"should be interpreted as statistically inconclusive rather than mechanistically informative\". The same paper also tested gut bacteria: a higher genetically predicted abundance of the class Clostridia was associated with a lower risk of Alzheimer's disease (odds ratio 0.86, 95% CI 0.77 to 0.96).",
+    "p_value": 0.281,
+    "effect": {
+      "measure": "odds ratio of Alzheimer's disease for genetically predicted type 2 diabetes (inverse variance weighted; above 1 means higher risk)",
+      "value": 0.98,
+      "interval_low": 0.94,
+      "interval_high": 1.02,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "type 2 diabetes",
+    "Mendelian randomisation",
+    "genetics",
+    "risk factors"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Type 2 diabetes (genetic liability)"
+    },
+    {
+      "type": "method",
+      "name": "Two-sample Mendelian randomisation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42152315/"
+  },
+  "id": "DF000000073042",
+  "url": "https://deepfind.com/r/DF000000073042",
+  "content_hash": "sha256:22cc6b540f7860885b2376e2dd291c75aa6fde49e6d3fc45669f03376b459e6d",
+  "field": "Medicine"
+}

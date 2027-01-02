@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that the cohort is much smaller than those of genome-wide studies and lacks statistical power for variants with small effects, so the result does not rule out a small association. It covers five variants in one UK brain donor cohort, with diagnosis as the outcome and not the amount of amyloid. Cases and controls differed in sex, age at death and APOE ε4, which the analysis adjusted for. The cell results do not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11765370",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11765370/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "OAS1: A Protective Mechanism for Alzheimer's Disease? An Exploration of Data and Possible Mechanisms.",
+      "authors": "Elsworthy RJ, Pearce A, Masoudzadeh F, Koska K, Lodhiya H, Meher G et al.",
+      "journal": "International journal of molecular sciences",
+      "year": "2025",
+      "doi": "10.3390/ijms26020524",
+      "pmid": "39859237",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3 Discussion, second paragraph; section 2 Results; Table 1",
+    "evidence_quote": "This study did not replicate the genetic association observed in the previous studies [9,10,13] focusing on the eQTL SNP rs1131454."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-01"
+  },
+  "summary": "A genetic study of UK brain donors tried to repeat an earlier finding that variants of the immune gene OAS1 are linked to Alzheimer's disease risk, and found no significant association for any of five variants in a sample the authors call too small (445 patients and 373 controls, published paper).",
+  "claim": "Common variants across the OAS1 gene, among them rs1131454 with a protective minor G allele, are associated with Alzheimer's disease in the Brains for Dementia Research cohort.",
+  "tested_on": {
+    "description": "Deceased UK brain donors from the Brains for Dementia Research cohort: 445 with clinically diagnosed and pathology-confirmed Alzheimer's disease (mean age at death 83.4 years) and 373 controls who were cognitively normal and had no Alzheimer's pathology (86.3 years).",
+    "sample_size": 818,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control genetic association study. Five variants (rs1131454, rs4766676, rs6489867, rs10735079 and rs10774671) were genotyped with TaqMan assays and each was tested by logistic regression adjusted for sex, age at death and number of APOE ε4 alleles. OAS1 expression was also examined in RNA-sequencing data from frontal cortex of 16 donors, and double-stranded RNA was measured in human astrocytes grown from cell lines.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the five OAS1 variants was significantly associated with Alzheimer's disease, so the earlier finding of Magusali and colleagues (2021) for rs1131454 (odds ratio 0.82, p = 0.0082, a lower risk with the G allele) was not replicated. OAS1 expression did not differ significantly between 8 Alzheimer's and 8 control brains. Other parts of the study were favourable to a role for the gene: the 6 carriers of the minor allele of rs10774671 had higher OAS1 expression than the 10 non-carriers (p = 0.005, one-tailed), and double-stranded RNA, which activates the OAS1 enzyme, rose in astrocytes from one healthy control cell line exposed to amyloid beta oligomers (p = 0.028). The authors conclude that the cohort was too small to support the earlier association and that OAS1 warrants further exploration."
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "OAS1",
+    "genetic association",
+    "replication",
+    "neuroinflammation",
+    "brain donors"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "OAS1"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39859237/"
+  },
+  "id": "DF000000066058",
+  "url": "https://deepfind.com/r/DF000000066058",
+  "content_hash": "sha256:849d9560c7cbddd4442370c07398aab584fc1ca6f370da29fb380f97aaa5f253",
+  "field": "Medicine"
+}

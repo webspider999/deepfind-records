@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The outcome is dementia of any cause, not Alzheimer's disease alone. The authors say that few dementia cases and few people with severe kidney impairment could have kept them from detecting an association. Kidney function was estimated from creatinine, which can overestimate it in people with little muscle. Participants were mostly highly educated white city dwellers in Sweden. This is an observational study, so it cannot settle cause. It does not cover kidney failure or dialysis as such."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12687484",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12687484/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Kidney Function, Alzheimer Disease Blood Biomarkers, and Dementia Risk in Community-Dwelling Older Adults.",
+      "doi": "10.1212/WNL.0000000000214446",
+      "pmid": "41337685"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Kidney Function and the Hazard of Dementia; also Abstract",
+    "evidence_quote": "Compared with participants with preserved kidney function, and independently from confounders, those with impaired kidney function did not show an increased hazard of dementia (HR, 0.93 [95% CI 0.72–1.21])."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "In a Swedish cohort of 2,279 older people without dementia, impaired kidney function did not raise the adjusted hazard of later dementia (hazard ratio 0.93, 0.72 to 1.21), but went with higher levels of most Alzheimer's markers and a stronger link between high NfL and dementia (published paper).",
+  "claim": "In older people without dementia, impaired kidney function (an estimated filtration rate below 60 mL/min/1.73 m2) is independently associated with a higher hazard of developing dementia of any cause than preserved kidney function.",
+  "tested_on": {
+    "description": "2,279 people aged 60 or older without dementia at the start, from the Swedish National Study on Aging and Care in Kungsholmen (SNAC-K), Stockholm. Median age was 72 years and 62% were women. Of these, 557 had impaired and 1,722 had preserved kidney function. Those with impaired function were older (median 82 against 66 years).",
+    "sample_size": 2279,
+    "sample_unit": "people without dementia at the start (557 with impaired, 1,722 with preserved kidney function)"
+  },
+  "method": {
+    "description": "Population-based cohort study with a mean follow-up of 8.3 years and a maximum of 16. Kidney function was the filtration rate estimated from creatinine in blood. Dementia was diagnosed by physicians with DSM-IV criteria, and records of people who died were searched. Cox regression was adjusted for age, sex, education, APOE e4, anaemia, cardiovascular and cerebrovascular disease and body mass index. A second analysis let kidney function and other conditions change over time. Blood markers of Alzheimer's disease were measured once, at the start.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 362 new dementia cases, 141 of 557 people with impaired kidney function and 221 of 1,722 with preserved function. Before adjustment dementia was more frequent with impaired function (3.72 against 1.46 per 100 person years). After adjustment the hazard did not differ significantly (hazard ratio 0.93, 95% interval 0.72 to 1.21). The analysis over time agreed, with a hazard ratio of 0.98 (0.65 to 1.48) at a filtration rate of 30 against 60. Lower kidney function did go with higher levels of tau markers, NfL and GFAP, but not of the amyloid beta 42/40 ratio. High NfL, a marker of nerve damage, was more strongly linked to dementia with impaired function (3.85) than with preserved function (1.84), but the interaction was not significant (p = 0.064) except when NfL was treated as continuous (p = 0.005). The authors conclude that impaired kidney function did not independently raise dementia risk but \"seemed to accelerate\" dementia in people with signs of nerve damage.",
+    "effect": {
+      "measure": "adjusted hazard ratio of dementia of any cause, impaired against preserved kidney function (above 1 = more dementia with impaired function)",
+      "value": 0.93,
+      "interval_low": 0.72,
+      "interval_high": 1.21,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia risk",
+    "kidney function",
+    "chronic kidney disease",
+    "blood biomarkers",
+    "population cohort"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Impaired kidney function (eGFR below 60)"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41337685/"
+  },
+  "id": "DF000000070326",
+  "url": "https://deepfind.com/r/DF000000070326",
+  "content_hash": "sha256:aff272b49785688999dca03b2ca4f1924b9a44b0b3da0bc0551294cb30dfa50d",
+  "field": "Medicine"
+}

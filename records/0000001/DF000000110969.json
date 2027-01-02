@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is an observational study, so it cannot show cause. Diagnoses came from insurance codes, which may be inaccurate. Blood uric acid was not available, and drugs for gout were not taken into account. The authors did not test whether the effect of gout truly differs by age. They describe no correction for the many subgroups. Unmeasured factors such as genetics and family history may remain. The cohort was Korean, mostly male and aged 40 or over, so other populations are not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9988850",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9988850/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Longitudinal follow-up study of the association with gout and Alzheimer's disease and Parkinson's disease in Korea.",
+      "authors": "Lee EJ, Kim SY, Choi HG, Kim YH, Kwon MJ, Kim JH et al.",
+      "journal": "Scientific reports",
+      "year": "2023",
+      "doi": "10.1038/s41598-023-30379-4",
+      "pmid": "36878976",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, Table 2",
+    "evidence_quote": "The adjusted hazard ratios (HRs) of AD and PD in the gout group were 1.01 and 1.16 times higher than controls, but these differences were not statistically significant (95% confidence interval [CI] = 0.92–1.12 and 95% CI = 0.97–1.38, respectively)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-03"
+  },
+  "summary": "In a Korean insurance cohort of 18,079 people with gout and 72,316 matched people without it, gout was not significantly associated with later Alzheimer's disease overall, though risk was higher in those under 60 with gout (published paper).",
+  "claim": "Among Korean adults aged 40 or over, people with gout have a different risk, lower or higher, of later being diagnosed with Alzheimer's disease than matched people without gout.",
+  "tested_on": {
+    "description": "90,395 people from the Korean National Health Insurance Service-Health Screening Cohort: 18,079 first diagnosed with gout between 2003 and 2015 and 72,316 without gout. 80.1% were men. People with earlier Alzheimer's or Parkinson's disease were excluded.",
+    "sample_size": 90395,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Longitudinal cohort study of insurance records. Each person with gout was matched to four without it on age, sex, income and area of residence. Gout and Alzheimer's disease were each defined by at least two clinic visits with the diagnostic code. Cox models compared the risk of Alzheimer's disease within 13 years, adjusted for weight, smoking, alcohol, blood pressure, blood glucose, cholesterol, other illnesses and Parkinson's disease.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 4.91 new Alzheimer's diagnoses per 1000 person-years with gout and 4.71 without. The adjusted hazard ratio was 1.01 (95% CI 0.92 to 1.12, p = 0.825; above 1 means higher risk with gout). In 47,225 people under 60, the risk was significantly higher with gout (adjusted hazard ratio 1.46, 95% CI 1.07 to 2.00, p = 0.018), at 0.90 against 0.55 diagnoses per 1000 person-years. In people aged 60 or over it was not (0.97, 95% CI 0.87 to 1.08, p = 0.559). None of the other subgroups, by sex, weight, blood pressure, glucose or cholesterol, showed a significant association. The paper also tested Parkinson's disease, with no significant overall difference (1.16, 95% CI 0.97 to 1.38). The authors conclude that the study \"supports the possibility that gout does not significantly influence the occurrences of AD and PD\", and that the finding in younger people needs further study.",
+    "p_value": 0.825,
+    "effect": {
+      "measure": "adjusted hazard ratio for Alzheimer's disease, gout against no gout (above 1 means higher risk with gout)",
+      "value": 1.01,
+      "interval_low": 0.92,
+      "interval_high": 1.12,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "gout",
+    "uric acid",
+    "risk factor",
+    "Korea",
+    "insurance records"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "gout"
+    },
+    {
+      "type": "condition",
+      "name": "Gout"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36878976/"
+  },
+  "id": "DF000000110969",
+  "url": "https://deepfind.com/r/DF000000110969",
+  "content_hash": "sha256:83f458569d168b123d63eabbc5bb52b6346d360e381d98e0038a3e036acb50cf",
+  "field": "Medicine"
+}

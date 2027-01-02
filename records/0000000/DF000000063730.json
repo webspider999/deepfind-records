@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study looked at one point in time in midlife. It does not cover older adults, dementia incidence, amyloid or tau markers, or a change of diet. The authors note that participants were an estimated 24 years from predicted dementia onset, so changes may have been too subtle to detect. Diet was self-reported over 2 to 3 months. Only 331 people had the global cognition and spatial memory tests. The sample was highly educated with very little ethnic diversity."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11236004",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11236004/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "The Mediterranean diet is not associated with neuroimaging or cognition in middle-aged adults: a cross-sectional analysis of the PREVENT dementia programme.",
+      "authors": "Gregory S, Buller-Peralta I, Bridgeman K, Góngora VC, Dounavi ME, Low A et al.",
+      "journal": "European journal of neurology",
+      "year": "2024",
+      "doi": "10.1111/ene.16345",
+      "pmid": "38794967",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers in full text, section Results, Table 3",
+    "evidence_quote": "There were no significant associations between any MedDiet scoring method and any of the primary or secondary outcomes."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-08"
+  },
+  "summary": "In dementia-free adults aged 40 to 59 in the UK and Ireland, closer adherence to a Mediterranean diet was not significantly associated with hippocampal volume, white matter damage or cognition after full adjustment and correction for multiple testing (516 people, published paper).",
+  "claim": "In middle-aged adults without dementia, closer adherence to a Mediterranean diet is associated with larger hippocampal volume, less white matter hyperintensity volume and better cognitive test scores.",
+  "tested_on": {
+    "description": "Adults aged 40 to 59 without dementia from the PREVENT dementia programme, at five sites in the UK and Ireland. The white matter analysis had 516 people (60% women, mean age 51.23 years) and the hippocampal analysis 504. Just over half had a parent with dementia, 38.4% carried the APOE e4 gene variant, and most were highly educated and white.",
+    "sample_size": 516,
+    "sample_unit": "people in the white matter analysis (504 in the hippocampal analysis)"
+  },
+  "method": {
+    "description": "Cross-sectional analysis of baseline data from an observational cohort. Three Mediterranean diet scores were calculated from a food questionnaire covering the last 2 to 3 months. The Pyramid score was the main one. The two primary outcomes were hippocampal volume and white matter hyperintensity volume on 3 T MRI. Regression models were adjusted for head size, energy intake, a propensity score (age, sex, education, APOE and other factors) and a Western diet score, with correction for multiple testing.",
+    "design": "cross-sectional cohort analysis"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between any of the three diet scores and either primary outcome. In fully adjusted models, the Pyramid score gave p = 0.11 for hippocampal volume (beta -15.53, standard error 9.64, towards a smaller volume with a higher score) and p = 0.25 for white matter hyperintensity volume (beta -0.005, standard error 0.005). Higher Pyramid scores went with better global cognition on the ACE-III test (331 people). This survived correction for multiple testing only in the unadjusted model (p = 0.0008), not after full adjustment (p = 0.02 before correction). Higher diet scores also went with a smaller volume of CA1, a part of the hippocampus (p = 0.02 for Pyramid), but not after correction. Cortical thickness, a spatial memory test and a memory binding test showed no significant association. Results did not differ notably between women and men. The authors conclude that they \"did not find evidence for an association\" in midlife.",
+    "p_value": 0.11
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Mediterranean diet",
+    "midlife",
+    "hippocampal volume",
+    "white matter hyperintensities",
+    "cognition",
+    "MRI",
+    "dementia prevention"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Mediterranean diet"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38794967/"
+  },
+  "id": "DF000000063730",
+  "url": "https://deepfind.com/r/DF000000063730",
+  "content_hash": "sha256:1cb88511575767f5d97221dfa267ad0c15e47c4d85109644c9a81899ca515d0c",
+  "field": "Medicine"
+}

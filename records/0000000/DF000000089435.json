@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Very small study with one measurement per person. The groups differed in age and schooling, and depression was more common in patients (6 of 14 against 1 of 28); the comparison was not adjusted for this. Of 41 men with Alzheimer's disease who were selected, 14 took part. The authors name as limitations that testosterone loosely bound to albumin was not examined and that the groups were not matched for age. A real difference in free testosterone cannot be ruled out. The study does not show whether testosterone level affects later risk of dementia, and does not cover women or testosterone treatment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5619082",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5619082/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Testosterone profile in older men with Alzheimer's disease.",
+      "authors": "Dusi CRA, Morillo LS, Magaldi RM, Machado AN, Liberman S, Jacob Filho W",
+      "journal": "Dementia & neuropsychologia",
+      "year": "2008",
+      "doi": "10.1590/S1980-57642009DN20400010",
+      "pmid": "29213587",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers in full text, section Results, table 2",
+    "evidence_quote": "There were no statistically significant differences between the two groups for testosterone levels, although a trend was observed for the Alzheimer’s disease group to present lower levels than the control group (p=0.066)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2008"
+  },
+  "summary": "Case-control study: testosterone in blood was not significantly lower in 14 older men with Alzheimer's disease than in 28 men without dementia; free testosterone was lower in patients but just missed significance (p=0.066) (published paper).",
+  "claim": "Older men with mild or moderate Alzheimer's disease have lower blood levels of total and free testosterone than older men without dementia.",
+  "tested_on": {
+    "description": "14 men with probable or possible Alzheimer's disease of mild or moderate severity and 28 men without dementia, all aged over 60, seen at one university hospital in São Paulo, Brazil. Mean age was 79.3 years in patients and 72.0 years in controls (p=0.001).",
+    "sample_size": 42,
+    "sample_unit": "men"
+  },
+  "method": {
+    "description": "Case-control comparison at one time point. Morning blood was taken within fifteen days of the clinical evaluation. Total testosterone and sex hormone binding globulin (SHBG, the protein that carries testosterone) were measured, and free testosterone was calculated from them. Groups were compared with Student's t test or the Kruskal-Wallis test.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in testosterone between the groups. Total testosterone was similar (p=0.98). Mean free testosterone was 222.4 pmol/L in men with Alzheimer's disease and 272.3 pmol/L in controls, a difference that just missed significance (p=0.066 in the abstract). Mean SHBG was 73.1 nmol/L in patients and 56.2 nmol/L in controls (p=0.072). Free testosterone tended to fall with age, also short of significance (p=0.068). The authors conclude that there was no significant difference between the groups. They say that the trend towards lower free testosterone may be due to the higher age of the patients.",
+    "p_value": 0.066
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "testosterone",
+    "sex hormones",
+    "men"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Testosterone level in blood"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29213587/"
+  },
+  "id": "DF000000089435",
+  "url": "https://deepfind.com/r/DF000000089435",
+  "content_hash": "sha256:92d4e469c4c6fa474a23e57dcc578f4d08824cff8c9dea0f1bfc7a9bebff1f43",
+  "field": "Medicine"
+}

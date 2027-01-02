@@ -1,0 +1,85 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The Alzheimer's group was the smallest and had the shortest follow-up, 1.4 years on average against 2.9 in controls. The authors call this a major limitation and say the finding in Alzheimer's disease needs validation with more data. The result does not say that brain age is normal in Alzheimer's disease, since it was higher than in controls. The participants were mostly White. Brain age here reflects grey matter volume only."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11534682",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11534682/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Longitudinal accelerated brain age in mild cognitive impairment and Alzheimer's disease.",
+      "doi": "10.3389/fnagi.2024.1433426",
+      "pmid": "39503045"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Model 3; numbers from Tables 1, 4 and 5",
+    "evidence_quote": "This showed that the MCI group showed a faster rate of brain aging over time compared to the HC while the AD group did not (Table 5 and Figure 2)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "In repeated MRI scans, brain age, an age estimate computed from grey matter, did not rise significantly faster in Alzheimer's disease than in healthy controls, though it was higher in Alzheimer's and rose faster in mild cognitive impairment (42 with Alzheimer's, 59 controls, published paper).",
+  "claim": "Brain age, estimated by machine learning from grey matter volume on MRI, increases faster over time in people with Alzheimer's disease than in healthy controls.",
+  "tested_on": {
+    "description": "183 people from the first phase of the Alzheimer's Disease Neuroimaging Initiative (ADNI-1) scanned at 3 Tesla: 59 healthy controls, 82 with mild cognitive impairment and 42 with Alzheimer's disease. Mean ages were 75.7, 74.9 and 75.0 years, and at least 93.2% in each group were White.",
+    "sample_size": 183,
+    "sample_unit": "people (42 with Alzheimer's disease and 59 healthy controls in this comparison)"
+  },
+  "method": {
+    "description": "Secondary analysis of a cohort, using 677 MRI scans. A model trained earlier on 757 other people without Alzheimer's pathology estimated each person's age from grey matter volume. Change in this brain age since the first scan was compared between groups with mixed effects models, adjusted for sex, education, race and age. The significance limit for the overall models was set at 0.0167 for three models.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that the yearly rise in brain age did not differ significantly between Alzheimer's disease and healthy controls (estimate -0.037376 years per year, standard error 0.1131029, p = 0.7414). The rise was faster in mild cognitive impairment than in controls (0.3157218, p = 0.0002). A second model using chronological age found no significant difference in slope for either group, but brain age was higher overall in Alzheimer's disease (by 1.1618634 years, p = 0.0263) and mild cognitive impairment (by 0.9109336 years, p = 0.0393). Before adjustment, brain age rose by 1.6 years per year in Alzheimer's disease, 1.5 in mild cognitive impairment and 0.9 in controls (p = 0.027 across groups). The authors conclude that, contrary to their hypothesis, only mild cognitive impairment showed faster brain ageing. They suggest that Alzheimer's disease may already have passed this phase.",
+    "p_value": 0.7414,
+    "effect": {
+      "measure": "difference in yearly rise of brain age, Alzheimer's disease minus healthy controls (years per year, above 0 means faster in Alzheimer's disease)",
+      "value": -0.037376
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "brain age",
+    "MRI",
+    "machine learning",
+    "mild cognitive impairment"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Brain age estimated from grey matter MRI"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39503045/"
+  },
+  "id": "DF000000065088",
+  "url": "https://deepfind.com/r/DF000000065088",
+  "content_hash": "sha256:42c2704afafd6c7f90bc19d0e6c30e5d92fba1e6de57bf27d7f84b864283ef96",
+  "field": "Medicine"
+}

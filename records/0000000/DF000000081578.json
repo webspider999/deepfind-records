@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The people were generally healthy and close in age, and were scanned once. The authors say links might appear later, after more age-related shrinkage, or in subregions of the hippocampus that were not measured. At most 13 people had two ε4 copies, and they were pooled with other carriers. The result says nothing on whether these genes affect the risk of Alzheimer's disease, and does not cover people who have the disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3829876",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3829876/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Alzheimer's disease susceptibility genes APOE and TOMM40, and hippocampal volumes in the Lothian birth cohort 1936.",
+      "authors": "Lyall DM, Royle NA, Harris SE, Bastin ME, Maniega SM, Murray C et al.",
+      "journal": "PloS one",
+      "year": "2013",
+      "doi": "10.1371/journal.pone.0080513",
+      "pmid": "24260406",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Tables 3, 5 and 6",
+    "evidence_quote": "No significant effects of APOE ε or TOMM40 523 genotype were found on hippocampal volumes when analysed raw, or when adjusted for either intracranial or total brain tissue volumes."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "Cohort study of brain scans in Scottish adults aged about 73 without dementia: the Alzheimer's risk genes APOE and TOMM40 (its '523' repeat length) showed no statistically significant association with the volume of the hippocampus, the brain's memory area (624 to 636 people, published paper).",
+  "claim": "In community-dwelling adults aged about 73 without dementia, APOE ε genotype and TOMM40 rs10524523 ('523') repeat length are associated with the volume of the left or right hippocampus on MRI.",
+  "tested_on": {
+    "description": "Members of the Lothian Birth Cohort 1936 in Scotland, mean age 72.7 years, 47.6% women, generally healthy. No participant reported dementia, and people scoring below 24 on the Mini-Mental State Examination were left out. The APOE analysis covered 624 people and the TOMM40 analysis 636.",
+    "sample_size": 624,
+    "sample_unit": "people (APOE analysis; 636 in the TOMM40 analysis)"
+  },
+  "method": {
+    "description": "Cross-sectional genetic association study in a cohort. Hippocampal volume was measured on 1.5 T brain MRI by software with manual correction. APOE ε4 carriers were compared with non-carriers, and ε2 carriers without ε4 with ε3/ε3 carriers. TOMM40 was compared by short, long and very long repeat. All models adjusted for age and sex, and were run raw, adjusted for skull volume and adjusted for brain tissue volume.",
+    "design": "cohort study (cross-sectional genetic association)"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association of either gene with left or right hippocampal volume. For APOE ε4 carriers against non-carriers, adjusted for skull volume, p was 0.228 on the left and 0.154 on the right. The adjusted left volumes averaged 3061.01 mm3 in carriers and 3104.24 mm3 in non-carriers. For ε2 the lowest p-value was 0.077. For TOMM40 in the whole sample the p-values ran from 0.198 to 0.319, and they were also above 0.05 within the ε3/ε4 and ε3/ε3 subgroups. One re-analysis differed. When volume was expressed as a share of skull volume, ε4 carriers had a smaller right hippocampus (p = 0.034). The authors consider that method less suitable, because it does not fully remove the effect of head size. They conclude that they did not replicate two earlier large studies that linked APOE to hippocampal volume, and that those findings may partly reflect chance."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "APOE",
+    "TOMM40",
+    "hippocampus",
+    "MRI",
+    "genetic association",
+    "Lothian Birth Cohort 1936"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "gene",
+      "name": "TOMM40"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/24260406/"
+  },
+  "id": "DF000000081578",
+  "url": "https://deepfind.com/r/DF000000081578",
+  "content_hash": "sha256:aa8a180b8949c8bd872535fa8766e2126cc089509cf40dda20a5c896760cc1fe",
+  "field": "Medicine"
+}

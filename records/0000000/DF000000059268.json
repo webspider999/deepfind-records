@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 20 people with impaired kidney function were diagnosed with Alzheimer's disease, so the interval is wide and a moderately higher or lower risk is not ruled out. Too few people had severe kidney disease (filtration rate below 30) to study it separately. The authors note that dementia may have been missed, diagnosed late or misdiagnosed in general practice. The result applies to people of European descent. The blood marker analysis was at one time point."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10408272",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10408272/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Association of Kidney Function With Development of Alzheimer Disease and Other Dementias and Dementia-Related Blood Biomarkers.",
+      "authors": "Stocker H, Beyer L, Trares K, Perna L, Rujescu D, Holleczek B et al.",
+      "journal": "JAMA network open",
+      "year": "2023",
+      "doi": "10.1001/jamanetworkopen.2022.52387",
+      "pmid": "36692879",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; numbers in full text, section Results, Kidney Function and Dementia Risk, Tables 2 and 3",
+    "evidence_quote": "In this population-based study of community-dwelling adults, reduced kidney function was associated with increased levels of dementia-related blood biomarkers but not increased dementia risk."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-01"
+  },
+  "summary": "In a German cohort followed for up to 17 years, impaired kidney function at the start was not significantly associated with a higher risk of Alzheimer's disease or any dementia after adjustment for age and sex, though it went with higher levels of two blood markers (6256 people, published paper).",
+  "claim": "Adults aged 50 to 75 with impaired kidney function (estimated filtration rate below 60 mL/min/1.73 m2) have a higher risk of being diagnosed with Alzheimer's disease or any dementia within 17 years than those with normal kidney function (90 or above), independent of age and sex.",
+  "tested_on": {
+    "description": "6256 community-dwelling adults aged 50 to 75 (mean 61.7 years, 54.4% women) from the ESTHER study in Saarland, Germany, enrolled by general practitioners from 2000 to 2002. Nearly all were of European descent. Kidney function was normal in 2363, mildly decreased in 3418 and impaired in 475. Blood markers were measured in 766 of them, 261 of whom later developed dementia.",
+    "sample_size": 6256,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Population-based cohort study. Kidney function was estimated from creatinine and cystatin C in baseline blood samples. Dementia diagnoses came from general practitioners' records. Cox regression compared impaired with normal kidney function, first adjusted for age and sex, then for many further factors such as education, blood pressure, diabetes, stroke and medication. In the subsample, blood levels of neurofilament light (NfL), phosphorylated tau (p-tau181) and glial fibrillary acidic protein (GFAP) were compared by kidney function at baseline.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 510 diagnoses of dementia, 164 of them Alzheimer's disease. After adjustment for age and sex, impaired kidney function was not significantly associated with Alzheimer's disease (hazard ratio 0.94, 95% interval 0.55 to 1.63, 20 cases in the impaired group). The same held for any dementia (0.95, 0.69 to 1.29) and vascular dementia (1.06, 0.65 to 1.70). Full adjustment gave 0.98 (0.55 to 1.74) for Alzheimer's disease. Without adjustment the risk looked higher (2.64, 1.57 to 4.44, for Alzheimer's disease), but this was not present in models adjusted only for age. By contrast, impaired kidney function was associated with higher blood levels of NfL (p < 0.001) and p-tau181 (p = 0.003) after adjustment for age and sex. For GFAP this was seen in men only (p = 0.006, women p = 0.11). The authors conclude that reduced kidney function was associated with higher marker levels but not with higher dementia risk, and that it may affect how accurate such blood tests are.",
+    "effect": {
+      "measure": "hazard ratio of Alzheimer's disease diagnosis for impaired against normal kidney function, adjusted for age and sex (above 1 = higher risk with impaired kidney function)",
+      "value": 0.94,
+      "interval_low": 0.55,
+      "interval_high": 1.63,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "kidney function",
+    "glomerular filtration rate",
+    "blood biomarkers",
+    "ESTHER cohort"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "impaired kidney function (estimated glomerular filtration rate)"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36692879/"
+  },
+  "id": "DF000000059268",
+  "url": "https://deepfind.com/r/DF000000059268",
+  "content_hash": "sha256:ed0e18da4276db6630feb6c228ac3459ac58b8a5accdd8ce7a130da5e5da024a",
+  "field": "Medicine"
+}

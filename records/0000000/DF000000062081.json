@@ -1,0 +1,105 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The biomarkers were measured once, in baseline blood, and the authors say this may understate their value because inflammation can change over follow-up. The panel covers inflammation-related proteins only, so other kinds of biomarker are untouched, and the result says nothing about the CAIDE model's own accuracy, which stayed around 0.7 in the whole cohort. The intervals around the change in area under the curve leave a gain of up to about 0.03 possible. Dementia subtypes came from community records, Alzheimer's cases were few, and the CAIDE model had to be refitted to this cohort, which the authors say hampers direct comparison with the original Finnish model. Participants were aged 50 to 75 and mainly of European descent, so the authors say the results may not carry over to other populations."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10988812",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10988812/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Addition of inflammation-related biomarkers to the CAIDE model for risk prediction of all-cause dementia, Alzheimer's disease and vascular dementia in a prospective study.",
+      "authors": "Trares K, Wiesenfarth M, Stocker H, Perna L, Petrera A, Hauck SM et al.",
+      "journal": "Immunity & ageing : I & A",
+      "year": "2024",
+      "doi": "10.1186/s12979-024-00427-2",
+      "pmid": "38570813",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, discrimination performance, and Table 2",
+    "evidence_quote": "However, inflammatory biomarkers selected by the LASSO logistic regression did not improve the models’ discriminative performance."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-04"
+  },
+  "summary": "Nested case-cohort study in a German population cohort: adding inflammation-related blood proteins to the CAIDE dementia risk model did not raise its accuracy in predicting Alzheimer's disease over 20 years (173 cases and 1,356 controls, published paper).",
+  "claim": "Adding inflammation-related blood proteins, measured once at baseline with the Olink Target 96 inflammation panel and selected by LASSO regression, improves the CAIDE risk model's ability to tell who will develop Alzheimer's disease.",
+  "tested_on": {
+    "description": "Participants of the ESTHER study, a population-based cohort recruited at general practice health checkups in Saarland, Germany, between 2000 and 2002, aged 50 to 75 years at recruitment and mainly of European descent. Of 9,940 in the cohort, a nested case-cohort sample gave 173 people with an Alzheimer's diagnosis and 1,356 controls for the Alzheimer's analysis. Median follow-up was 16.3 years.",
+    "sample_size": 1529,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Nested case-cohort study with prediction modelling. 69 of the inflammation-related biomarkers on the Olink Target 96 inflammation panel, measured in baseline serum, were eligible. Dementia diagnoses over 20 years came from questionnaires to general practitioners with supporting specialist records. LASSO logistic regression picked biomarkers while the CAIDE model variables (age, education, sex, systolic blood pressure, body mass index, total cholesterol and physical activity, with APOE e4 carrier status added in model 2) were forced into the model unpenalised. Areas under the curve and 95% intervals came from 500 bootstrap samples, with bootstrap intervals for the difference in area under the curve between the CAIDE model alone and the CAIDE model plus biomarkers. The analysis was repeated in mid-life (50 to 64 years) and late-life (65 to 75 years) subsamples, and a sensitivity analysis, done for CAIDE model 1 and all-cause dementia only, penalised the CAIDE variables too.",
+    "design": "nested case-cohort prediction model study"
+  },
+  "outcome": {
+    "description": "The published paper reports that LASSO regression picked 7 inflammation-related biomarkers for Alzheimer's disease with CAIDE model 2 (3 with model 1), and that adding them left discrimination unchanged. For CAIDE model 2, which includes APOE e4, the area under the curve was 0.752 (95% CI 0.704 to 0.798) without the biomarkers and 0.749 (0.692 to 0.800) with them, a change of -0.002 (bootstrap interval -0.049 to 0.029). For CAIDE model 1, without APOE e4, it was 0.702 (0.649 to 0.747) both without and with the biomarkers, a change of 0.000 (-0.051 to 0.038). The pattern held in the mid-life subsample (0.751 falling to 0.737 for model 2) and the late-life subsample (0.651 and 0.650). The best discrimination of any model was CAIDE model 2 for Alzheimer's disease without the biomarkers. The authors note that the biomarkers were themselves significantly associated with dementia outcomes, and conclude that despite a lack of improvement in dementia risk prediction they may serve as a starting point for work on how dementia arises.",
+    "effect": {
+      "measure": "change in area under the curve for Alzheimer's disease when the 7 selected inflammation-related biomarkers are added to CAIDE model 2 (above 0 means better discrimination)",
+      "value": -0.002,
+      "interval_low": -0.049,
+      "interval_high": 0.029,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "risk prediction",
+    "CAIDE model",
+    "inflammation biomarkers",
+    "Olink",
+    "ESTHER study"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "CAIDE dementia risk prediction model"
+    },
+    {
+      "type": "method",
+      "name": "Olink Target 96 inflammation panel"
+    },
+    {
+      "type": "dataset",
+      "name": "ESTHER study"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38570813/"
+  },
+  "id": "DF000000062081",
+  "url": "https://deepfind.com/r/DF000000062081",
+  "content_hash": "sha256:475664ce3c10870c9b2e704ff0be3a4c3825ee9816011a3e077535e36bda1b02",
+  "field": "Medicine"
+}

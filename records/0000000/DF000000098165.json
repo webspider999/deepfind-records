@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This does not cover other variants of the prion gene, or Creutzfeldt-Jakob disease, for which this variant is a known risk factor. The participants were mainly of European descent, and the authors say the findings do not carry over to other ethnic groups. The intervals leave room for a modest effect, mainly for VV, the smallest group. The link with mild cognitive impairment was measured at one time only, so it does not show who goes on to dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "original_labels": {
+      "licence_checked_in": "the paper's own licence statement in PubMed Central, and Europe PMC",
+      "title": "Prion protein codon 129 polymorphism in mild cognitive impairment and dementia: the Rotterdam Study.",
+      "authors": "Karamujić-Čomić H, Ahmad S, Lysen TS, Heshmatollah A, Roshchupkin GV, Vernooij MW et al.",
+      "journal": "Brain communications",
+      "year": "2020",
+      "doi": "10.1093/braincomms/fcaa030",
+      "pmid": "32954288",
+      "article_types": [
+        "Journal Article"
+      ]
+    },
+    "record_id": "PMC7425338",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7425338/",
+    "licence": "CC BY 4.0"
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section PRNP M129V and other outcomes, and Tables 2 and 3",
+    "evidence_quote": "The codon 129 polymorphism was not associated with the risk of incident dementia or Alzheimer's disease."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "In a cohort of 11,070 people, the prion gene codon 129 genotype was not statistically significantly associated with new dementia or Alzheimer's disease, though one genotype (MM) went with more mild cognitive impairment in 3605 of the participants (published paper).",
+  "claim": "People with two copies of the same version of codon 129 in the prion protein gene (methionine/methionine or valine/valine) have a higher risk of developing Alzheimer's disease or any dementia than people with one of each.",
+  "tested_on": {
+    "description": "11,070 participants of the population-based Rotterdam Study in the Netherlands, mainly of European descent, aged about 45 years or older at the start. Follow-up for dementia ran until 1 January 2015. Mild cognitive impairment was assessed in 3605 participants.",
+    "sample_size": 11070,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study. The codon 129 variant (M129V) of the prion protein gene, PRNP, was taken from genome-wide genotype data. People with methionine/methionine (MM) or valine/valine (VV) were compared with people with one of each (MV). Cox models tested new dementia and new Alzheimer's disease, adjusted for age and sex. Logistic regression tested mild cognitive impairment, measured at one time. MRI brain and hippocampal volumes were a secondary analysis.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between the codon 129 genotype and new Alzheimer's disease. Compared with MV, the hazard ratio was 1.01 (95% CI 0.87 to 1.15, P = 0.82) for MM and 1.06 (95% CI 0.87 to 1.29, P = 0.56) for VV, where above 1 means higher risk. There were 480 Alzheimer's cases among 4680 people with MM, 500 among 4884 with MV and 125 among 1202 with VV. For any dementia the hazard ratio was 1.01 (95% CI 0.90 to 1.13, P = 0.90) for MM and 1.16 (95% CI 0.98 to 1.37, P = 0.09) for VV. Brain and hippocampal volumes were also not significantly associated with the genotype. The result for mild cognitive impairment was different: it was more common with MM than with MV (odds ratio 1.40, 95% CI 1.11 to 1.78, P = 0.005), and the result for VV was similar but not significant (odds ratio 1.37, 95% CI 0.96 to 1.97, P = 0.08). The authors conclude that MM carriers more often have mild cognitive impairment, but that the variant is not associated with dementia or Alzheimer's disease in the general population.",
+    "p_value": 0.82,
+    "effect": {
+      "measure": "hazard ratio of new Alzheimer's disease, methionine/methionine against methionine/valine, adjusted for age and sex (above 1 means higher risk)",
+      "value": 1.01,
+      "interval_low": 0.87,
+      "interval_high": 1.15,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "PRNP",
+    "prion protein",
+    "genetics",
+    "mild cognitive impairment"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "PRNP codon 129 variant (M129V)"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32954288/"
+  },
+  "id": "DF000000098165",
+  "url": "https://deepfind.com/r/DF000000098165",
+  "content_hash": "sha256:47cd5e75052aa74c9caa7119819fc574ddb4769446c95456aeadd06b34c5a428",
+  "field": "Medicine"
+}

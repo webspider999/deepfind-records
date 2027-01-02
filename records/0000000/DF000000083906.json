@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "All groups were active, so the trial does not compare the programmes with no activity. The authors say that the primary scale has a ceiling effect in people with little impairment, so small changes could be missed. They add that one year is short for dementia prevention, that practice may explain the test gains, and that dropout may have biased the findings. Adherence was lowest in the combined group (65%). Other frequencies of activity and people with dementia are not covered. No biological markers were measured."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4380493",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4380493/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Would older adults with mild cognitive impairment adhere to and benefit from a structured lifestyle activity intervention to enhance cognition?: a cluster randomized controlled trial.",
+      "authors": "Lam LC, Chan WC, Leung T, Fung AW, Leung EM",
+      "journal": "PloS one",
+      "year": "2015",
+      "doi": "10.1371/journal.pone.0118173",
+      "pmid": "25826620",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Study Outcomes at study end and Table 3",
+    "evidence_quote": "There was no change in CDR-SOB and DAD-IADL scores across time and intervention groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015"
+  },
+  "summary": "Cluster randomised trial: 12 months of physical exercise, cognitive activity or both gave no statistically significant gain over social activity on a dementia rating scale (CDR sum of boxes) in older adults with mild cognitive impairment (555 people, published paper).",
+  "claim": "Structured physical exercise, cognitive activity, or both combined, three one-hour sessions a week for 12 months, improves Clinical Dementia Rating sum of boxes scores more than social activity in older adults with mild cognitive impairment.",
+  "tested_on": {
+    "description": "555 Chinese adults aged 60 or over with mild cognitive impairment, living in the community and recruited through social centres in Hong Kong. Their mean age was 75.4 years and 78.2% were women. In 260 one area of cognition was impaired and in 295 more than one. People with dementia or on anti-dementia medicines were excluded.",
+    "sample_size": 555,
+    "sample_unit": "people randomised in activity groups (145 cognitive, 132 combined, 147 physical, 131 social)"
+  },
+  "method": {
+    "description": "Single-blind cluster randomised trial. Activity groups of 12 to 15 people were randomised to cognitive activity (145 people), combined cognitive and physical activity (132), physical exercise (147) or social activity as active control (131). Each programme had three one-hour sessions a week for 12 months, at a centre or at home. The primary outcome was the Clinical Dementia Rating sum of boxes, where higher is worse. Secondary outcomes were cognitive tests and daily functioning. Analysis was by intention to treat with multilevel models.",
+    "design": "cluster randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference between the groups over time in the primary outcome (intervention by time p = 0.61). Mean scores went from 0.9 to 0.8 with cognitive activity and with exercise, and stayed at 1.0 with combined and with social activity. Daily functioning (p = 0.80) and two global cognitive tests, the ADAS-Cog (p = 0.20) and the Mini-Mental State Examination (p = 0.23), also showed no significant group differences. Verbal fluency improved more with combined activity (p< 0.001). ADAS-Cog, delayed recall and verbal fluency improved over time across the groups, social activity included. In a post hoc subgroup with one impaired area, combined activity did better on ADAS-Cog (p = 0.02), delayed recall (p = 0.02) and verbal fluency (p = 0.006). People who attended more sessions improved more on ADAS-Cog (p < 0.001) and delayed recall (p = 0.008), which was not a randomised comparison. At 12 months 423 people (76.2%) had the final assessment. Eighteen developed dementia: five each with cognitive, combined and social activity, three with exercise. Eight died of physical illnesses, and no adverse events linked to the programmes were reported. The authors conclude that the programmes were not associated with changes in everyday functioning, though some cognitive scores improved over time.",
+    "p_value": 0.61
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "physical exercise",
+    "cognitive activity",
+    "lifestyle intervention",
+    "dementia prevention"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Physical exercise"
+    },
+    {
+      "type": "other",
+      "name": "Cognitive activity"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25826620/"
+  },
+  "id": "DF000000083906",
+  "url": "https://deepfind.com/r/DF000000083906",
+  "content_hash": "sha256:ec4e67b271480a59e0bf6d33a94319307ea438f41656bf94122f51071d38048e",
+  "field": "Medicine"
+}

@@ -1,0 +1,115 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers one high dose of one lipopolysaccharide serotype, weekly for 9 weeks, in one tau-transgenic line from 2 to about 6 months of age, with counting 4 weeks after the last injection. An effect during active inflammation, at other doses, with longer treatment, or in older animals is not covered. The interval for AT8 tangles still allows up to 7.856 more tangles per section in the treated group. Tangles were counted in the brainstem only, since this line makes none in the hippocampus, and only neurons with visible fibrillary inclusions were counted. Microglial shape rested on 3 mice per group. No behavioural or memory measures were taken. Results in mice do not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11536299",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11536299/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "TLR4-mediated chronic neuroinflammation has no effect on tangle pathology in a tauopathy mouse model.",
+      "authors": "Basheer N, Muhammadi MK, Freites CL, Avila M, Momand MUD, Hryntsova N et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2024",
+      "doi": "10.3389/fnagi.2024.1468602",
+      "pmid": "39503044",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.3 LPS-mediated chronic TLR4 stimulation did not affect the number of tau inclusions",
+    "evidence_quote": "We found no significant difference in the tangle-bearing neuron count between the LPS-treated group and the sham-treated group stained with AT8 (mean difference 2.63; 95% CI -7.856, 13.118; p = 0.599; Figures 7C,D) or DC217 (mean difference 0.63; 95% CI -8.761, 10.031; p = 0.8939; Figures 7E,F)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "Controlled experiment in male and female tau-transgenic R3m4 mice given lipopolysaccharide 5 mg/kg weekly for 9 weeks from 2 months of age: microglia increased, but brainstem tangle counts showed no statistically significant difference from sham (8 mice per group, published paper).",
+  "claim": "Chronic Toll-like receptor 4 stimulation by weekly intraperitoneal lipopolysaccharide at 5 mg/kg for 9 weeks increases the number of tangle-bearing neurons in the brainstem of tau-transgenic R3m4 mice that express human truncated 151-391/3R tau, compared with sham injections.",
+  "tested_on": {
+    "description": "Tau-transgenic R3m4 mice expressing human truncated tau, amino acids 151 to 391, three-repeat form, under the Thy1 promoter, which develop tangles in the brainstem. Treatment started at 2 months of age. 20 age and weight matched mice were randomly split into a sham group of 10, 5 male and 5 female, and a lipopolysaccharide group of 10, 5 male and 5 female. Tangles and microglia were counted in 8 mice per group, and microglial shape was measured in 3 per group. A separate dose check used wild-type C57BL/6J mice, 3 female per group, 2 months old, 20 to 23 g.",
+    "sample_size": 16,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment. Lipopolysaccharide from E. coli O26:B6, 1 mg/mL in phosphate-buffered saline, was injected into the abdomen once a week for 9 weeks at 5 mg/kg body weight, about 120 microlitres; the sham group had phosphate-buffered saline the same way. Mice were killed 4 weeks after the last injection to let the sharp reaction to it pass. Brainstem and hippocampal sections were stained for tau phosphorylated at Ser202 and Thr205 (AT8) and at Thr217 (DC217), for Iba-1 and CD68 on microglia, and for GFAP. Tangle-bearing neurons, microglia and signal intensity were counted semiautomatically in QuPath across 8 brainstem and 6 hippocampal sections per mouse, and microglial shape was measured in the pontine reticular nucleus. The groups were compared with a mixed effects model with mouse as a random effect, giving the mean difference, sham minus treated, with a 95% interval.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in the number of tangle-bearing neurons in the brainstem: for AT8 the mean difference, sham minus treated, was 2.63 (95% confidence interval -7.856 to 13.118, p = 0.599) and for DC217 it was 0.63 (-8.761 to 10.031, p = 0.8939). Tau phosphorylation intensity in the brainstem also showed no statistically significant difference (0.07, -2.806 to 2.948, p = 0.9584). The treatment did act on microglia, though CD68 positive cells showed no apparent difference. Iba-1 positive cells in the brainstem were more numerous after lipopolysaccharide (mean difference -746.13, -1007.618 to -484.632, p < 0.0001), giving 22 microglia per AT8 tangle against 13 in the sham group, a 1.7-fold rise. Their cell area was smaller (437.79, 244.309 to 631.276, p < 0.0001), while perimeter, circularity, solidity, aspect ratio and branching showed no statistically significant difference. One measure went against the idea: tau phosphorylation in the hippocampus, where this line forms no tangles, was lower after lipopolysaccharide (21.95, 19.631 to 24.267, p < 0.0341). The authors conclude that chronic Toll-like receptor 4 stimulation causes marked microglial activation but does not influence tau tangle formation.",
+    "p_value": 0.599,
+    "effect": {
+      "measure": "mean difference in AT8 positive tangle-bearing neurons per brainstem section, sham minus lipopolysaccharide",
+      "value": 2.63,
+      "interval_low": -7.856,
+      "interval_high": 13.118,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "tauopathy",
+    "neurofibrillary tangles",
+    "Toll-like receptor 4",
+    "lipopolysaccharide",
+    "neuroinflammation",
+    "microglia",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Toll-like receptor 4"
+    },
+    {
+      "type": "drug",
+      "name": "Lipopolysaccharide"
+    },
+    {
+      "type": "protein",
+      "name": "Tau"
+    },
+    {
+      "type": "model",
+      "name": "R3m4 tau-transgenic mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Tauopathy"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39503044/"
+  },
+  "id": "DF000000065185",
+  "url": "https://deepfind.com/r/DF000000065185",
+  "content_hash": "sha256:900d8756c1713fc16a31f48ca4103c573d7a5e5b1aa48383e3718ba8e94a7509",
+  "field": "Medicine"
+}

@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers vascular risk and brain scans taken at about the same time in cognitively normal, mostly White and well educated people. It does not cover vascular risk in midlife, change over time, people with cognitive impairment, or single risk factors such as high blood pressure, which were not examined separately. People with severe heart or brain vessel disease could not join the PET study, so high vascular risk was under-represented. The authors say the sample was too small to reach 80% power for weak correlations (below 0.3). The study does not test whether vascular risk raises the risk of dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8682073",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8682073/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Vascular risk is not associated with PET measures of Alzheimer's disease neuropathology among cognitively normal older adults.",
+      "authors": "Bilgel M, Bannerjee A, Shafer A, An Y, Resnick SM",
+      "journal": "Neuroimage. Reports",
+      "year": "2021",
+      "doi": "10.1016/j.ynirp.2021.100068",
+      "pmid": "34927122",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; numbers in full text, section 3.1.2",
+    "evidence_quote": "Our data provide moderate evidence towards the lack of an association between vascular risk and concurrent AD neuropathology among cognitively normal older adults."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-12"
+  },
+  "summary": "A cross-sectional PET study tested whether cognitively normal older adults with a higher 10-year risk of cardiovascular disease have more amyloid or tau, the proteins that mark Alzheimer's disease, in the brain, and found no statistically significant association (87 people, published paper).",
+  "claim": "Among cognitively normal older adults, higher concurrent vascular risk (Framingham 10-year cardiovascular risk score) is associated with more amyloid-β and tau in the brain on PET.",
+  "tested_on": {
+    "description": "87 cognitively normal participants of the Baltimore Longitudinal Study of Aging in the United States (51 women, 36 men; median age 77 years, interquartile range 70 to 83), mostly White and well educated. 21 were amyloid positive on PET.",
+    "sample_size": 87,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional analysis of data from the Baltimore Longitudinal Study of Aging. Vascular risk was the estimated chance of cardiovascular disease within 10 years from the Framingham equations, and in a second analysis a score built from eight vascular measures. Amyloid was measured by PiB PET, and tau by flortaucipir PET in two brain regions, the entorhinal cortex and the inferior temporal gyrus. The study used correlations, group comparisons and Bayes factors. Here a Bayes factor above 1 favours no association, 1 to 3 being weak and 3 to 10 moderate evidence.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant correlation between vascular risk and tau in the entorhinal cortex (r = -0.11, 95% CI -0.32 to 0.099, p = 0.3) or the inferior temporal gyrus (r = -0.022, 95% CI -0.23 to 0.19, p = 0.8). Vascular risk did not differ significantly between amyloid-positive and amyloid-negative people (difference in means -0.018, 95% CI -0.078 to 0.043, p = 0.56). Bayes factors favoured no association: 2.4 and 4.0 for tau in the two regions and 3.4 for amyloid group. The second vascular score gave similar null results. As expected, higher vascular risk went with more white matter lesions (r = 0.24, p = 0.03), and amyloid-positive people had more tau in both regions. The authors conclude that there is moderate evidence for the lack of an association, and that vascular risk and Alzheimer's brain changes \"may constitute independent pathways\" to cognitive impairment and dementia."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "vascular risk",
+    "amyloid PET",
+    "tau PET",
+    "preclinical Alzheimer's disease"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Vascular risk (Framingham 10-year cardiovascular risk score)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34927122/"
+  },
+  "id": "DF000000103888",
+  "url": "https://deepfind.com/r/DF000000103888",
+  "content_hash": "sha256:d7e5503510edd631d171cc1cba44620cef562979716f9640f451a3c65186b2b8",
+  "field": "Medicine"
+}

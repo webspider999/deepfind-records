@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This compares RNA in brains after death, so it cannot show cause or what happened earlier in the disease. It covers tau RNA, not tau protein or tangles, and it did not test whether TDP-43 matters for Alzheimer's symptoms in other ways. The groups were small, 14 and 15 cases, and no interval is given, so smaller differences cannot be ruled out. The authors note that cell loss and scarring in diseased tissue could have confounded the results, though they expected this to be similar in the two Alzheimer's groups."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "original_labels": {
+      "licence_checked_in": "the paper's own licence statement in PubMed Central, and Europe PMC",
+      "title": "Lack of association between TDP-43 pathology and tau mis-splicing in Alzheimer's disease.",
+      "authors": "Niblock M, Hortobágyi T, Troakes C, Al-Sarraj S, Spickett C, Jones R et al.",
+      "journal": "Neurobiology of aging",
+      "year": "2016",
+      "doi": "10.1016/j.neurobiolaging.2015.09.022",
+      "pmid": "26507309",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    },
+    "record_id": "PMC4706155",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4706155/",
+    "licence": "CC BY 4.0"
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, Results; quote from the Discussion",
+    "evidence_quote": "Levels of E10 inclusion were not significantly different between AD cases with or without TDP-43 pathology; however, we found a borderline significant increase in 4R tau in the combined AD cases compared to controls."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016-01"
+  },
+  "summary": "In post-mortem brain tissue from 14 Alzheimer's cases with TDP-43 protein inclusions and 15 without, the balance of two tau RNA forms (4R/3R ratio) and the total amount of tau RNA were not statistically significantly different between the two groups (published paper).",
+  "claim": "In Alzheimer's disease, brains with TDP-43 inclusions have a different balance of tau RNA forms (4R/3R ratio) or a different total level of tau RNA from brains without them.",
+  "tested_on": {
+    "description": "Frozen post-mortem human brain tissue: 14 Alzheimer's cases with inclusions of the protein TDP-43, 15 Alzheimer's cases without them, and 15 age-matched healthy controls without dementia. The amygdala is the region described in the main text.",
+    "sample_size": 29,
+    "sample_unit": "Alzheimer's cases (14 with and 15 without TDP-43 inclusions)"
+  },
+  "method": {
+    "description": "Case-control comparison of post-mortem tissue. TDP-43 inclusions were identified by antibody staining. Tau messenger RNA was measured by reverse transcription PCR, to compare forms that contain exon 10 (4R) with forms that lack it (3R). Groups were compared by one-way ANOVA and Student t test.",
+    "design": "case-control study of post-mortem brain tissue"
+  },
+  "outcome": {
+    "description": "The published paper reports that the average 4R/3R ratio was not statistically significantly different between Alzheimer's cases with and without TDP-43 inclusions in any of the brain regions examined. The total level of tau RNA was also not significantly different between these two groups. The main text gives no p-values for this. In the amygdala, each Alzheimer's group on its own showed a borderline significant increase in the 4R/3R ratio compared with healthy controls, whose ratios ranged from 0.7 to 1.2. The authors report that tau RNA levels did not differ between Alzheimer's cases and controls. They conclude that TDP-43 does not critically regulate the expression or splicing of tau in Alzheimer's disease, and that it may contribute to the disease in ways that do not involve tau."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "TDP-43",
+    "tau splicing",
+    "post-mortem brain"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "TDP-43"
+    },
+    {
+      "type": "gene",
+      "name": "MAPT (tau)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/26507309/"
+  },
+  "id": "DF000000085361",
+  "url": "https://deepfind.com/r/DF000000085361",
+  "content_hash": "sha256:2941f4865869b56eb514fd0ee4503d318f90fd061a7a10846fd0c4e86e9fee16",
+  "field": "Medicine"
+}

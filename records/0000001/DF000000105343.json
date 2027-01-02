@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that choosing only unimpaired people narrowed the range of cognitive scores, and that a small effect may have gone undetected. Tau was limited to early stages (Braak I to II), so the result does not cover wider tau spread. It also does not cover people with amyloid build-up or with cognitive impairment. Participants were motivated, well educated volunteers with few illnesses. The study looked at one time point and does not show whether tau predicts later decline. There was no second cohort to check the findings."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8991917",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8991917/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Mesial temporal tau in amyloid-β-negative cognitively normal older persons.",
+      "authors": "Krishnadas N, Doré V, Groot C, Lamb F, Bourgeat P, Burnham SC et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2022",
+      "doi": "10.1186/s13195-022-00993-x",
+      "pmid": "35395950",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Results (MTL is the mesial temporal lobe); full text, Results, Table 4",
+    "evidence_quote": "Age contributed to the variance in cognitive scores but MTL tau did not."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-04"
+  },
+  "summary": "In a cross-sectional PET study of older Australians without amyloid build-up and with normal cognition, tau in the mesial temporal lobe was not statistically significantly associated with cognitive scores once age was accounted for (199 people, published paper).",
+  "claim": "In cognitively unimpaired older people without amyloid build-up, more tau in the mesial temporal lobe on an 18F-MK6240 PET scan is associated with worse cognitive scores.",
+  "tested_on": {
+    "description": "199 cognitively unimpaired people from the Australian Imaging Biomarker and Lifestyle (AIBL) study, aged 60 or older, mean age about 75 years. All were amyloid-negative on PET (Centiloid below 25). They had been stable as unimpaired for 5.3 years on average before the tau scan.",
+    "sample_size": 199,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study. Tau was measured by PET with the tracer 18F-MK6240 in the mesial temporal lobe, which includes the hippocampus and entorhinal cortex. Cognition was measured by the MMSE and by composite scores for memory, for non-memory skills and for early Alzheimer's change (AIBL-PACC). Regression models held age and tau together. The 10% of people with the highest tau were also compared with the rest.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports that tau in the mesial temporal lobe did not contribute significantly to any cognitive score in models with age. The standardised coefficients were -0.001 for the MMSE (p = 0.99), -0.04 for memory (p = 0.62), 0.03 for non-memory skills (p = 0.71) and -0.03 for the AIBL-PACC (p = 0.69). A negative value would mean worse scores with more tau. There was also no correlation between tau and any cognitive score without age in the analysis. Without adjustment for age, the 20 people with the highest tau had worse non-memory (p = 0.03) and AIBL-PACC scores (p = 0.04) than the other 179. They were also older (78.3 against 74.3 years). MMSE and memory scores did not differ significantly between these groups. Tau did not differ significantly between people with and without a memory complaint. Tau was associated with higher age (r = 0.24, p < 0.001), and the group with the highest tau had smaller hippocampi, also after correction for age (p = 0.04). The authors conclude that tau in this region was related to age and to smaller hippocampi but not to subjective or objective cognitive impairment."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "tau",
+    "PET imaging",
+    "cognition",
+    "ageing",
+    "amyloid-negative"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Tau in the mesial temporal lobe, measured by 18F-MK6240 PET"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35395950/"
+  },
+  "id": "DF000000105343",
+  "url": "https://deepfind.com/r/DF000000105343",
+  "content_hash": "sha256:721659d0a37100755a7d76b286699d106878328bdfdc6732f398f4cbd56e67a7",
+  "field": "Medicine"
+}

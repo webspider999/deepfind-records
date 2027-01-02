@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers one transgenic line on an FVB/NJ background, one promoter, and ages up to about 6 months. It does not show what happens in people. Neurodegeneration was judged only by Fluoro-Jade C and amyloid staining in three mice per sex and variant, with no counts, so a small amount of cell loss could have been missed. Older ages, markers of tau pathology or synapse loss, and counts of neurons were not examined. The authors note that basal calcium was not raised in slices, unlike in their earlier cultured neurons, and that compensation in transgenic animals is possible, so the intended rise in neuronal calcium may not have been achieved."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7037127",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7037127/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Transgenic Mice Overexpressing Human STIM2 and ORAI1 in Neurons Exhibit Changes in Behavior and Calcium Homeostasis but Show No Signs of Neurodegeneration.",
+      "authors": "Majewski L, Maciąg F, Boguszewski PM, Kuznicki J",
+      "journal": "International journal of molecular sciences",
+      "year": "2020",
+      "doi": "10.3390/ijms21030842",
+      "pmid": "32012922",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 2.4, section 3 and the legend of Figure 4",
+    "evidence_quote": "We conclude that changes of calcium homeostasis induced by overexpression of STIM2 and ORAI1 had no substantial adverse effects on neurons and did not lead to early neurodegeneration."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-01"
+  },
+  "summary": "Controlled mouse experiment: neurons overproducing human STIM2 and ORAI1 changed calcium handling but gave no signs of degenerating neurons or amyloid plaques by 6 months, against the authors' expectation of premature neurodegeneration (published paper).",
+  "claim": "Overproduction of human STIM2 and ORAI1 in mouse neurons raises basal cytosolic calcium and brings on premature neurodegeneration, seen as degenerating neurons and amyloid deposition, by 6 months of age.",
+  "tested_on": {
+    "description": "FVB/NJ-Tg(STIM2/ORAI1)Ibd double transgenic mice, which overproduce human STIM2 and ORAI1 in neurons from a Thy-1.2 cassette, with wildtype FVB/NJ mice as controls. Both sexes were studied and reported separately. Behaviour was tested at postnatal day 180. Slices for calcium imaging came from mice of about 25 days and slices for field recordings from mice of about 12 months."
+  },
+  "method": {
+    "description": "Controlled animal experiment comparing double transgenic mice with wildtype mice of the same background. Degenerating neurons were stained with Fluoro-Jade C and amyloid plaques with Amylo-Glo RTD, in three mice per sex and per variant. Behaviour was tested in 12 wildtype and 13 transgenic males and in 12 wildtype and 15 transgenic females, with the rotarod, open field, elevated plus maze, fear conditioning and novel object recognition tests, compared by the Mann-Whitney U test. Calcium was measured in CA1 pyramidal neurons of acute hippocampal slices with the Fura-2 AM dye in a modified calcium addback assay, in 9 wildtype and 12 transgenic slices. Field potentials were recorded in the CA3 to CA1 projection in 16 wildtype and 19 transgenic female slices and in 9 slices per group in males, compared by Student's t-test. Transgene expression in cortex and hippocampus was confirmed by quantitative PCR.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that staining with Fluoro-Jade C for degenerating neurons and with Amylo-Glo RTD for amyloid plaques gave no signs of neurodegeneration in transgenic mice of either sex, judged from images of three mice per sex and variant, with no counts and no statistical test reported. Basal cytosolic calcium in hippocampal slices was not statistically significantly changed, unlike the authors' earlier result in cultured neurons, although the calcium signal tended to decay more slowly after glutamate and influx on calcium addback was moderately higher. Cued and contextual fear learning were comparable across sexes and variants. Transgenic females moved more in the open field and showed a modest decrease in basal synaptic transmission, with population spike amplitudes and paired-pulse ratios unchanged. Transgenic males spent less time on the rotarod, entered the open arms of the elevated plus maze more, and discriminated the novel object differently, while the same recordings in male mice gave no statistically significant differences in the parameters tested. Phosphorylation of GluR1 at Ser845 showed no major difference between the two variants. The authors conclude that the changes in calcium homeostasis had no substantial adverse effects on neurons and did not lead to early neurodegeneration."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "calcium hypothesis",
+    "store-operated calcium entry",
+    "STIM2",
+    "ORAI1",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "STIM2"
+    },
+    {
+      "type": "gene",
+      "name": "ORAI1"
+    },
+    {
+      "type": "model",
+      "name": "FVB/NJ-Tg(STIM2/ORAI1)Ibd mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32012922/"
+  },
+  "id": "DF000000096613",
+  "url": "https://deepfind.com/r/DF000000096613",
+  "content_hash": "sha256:06c16f17f6d4398c1b6c5d2aca06445551dc4bb31ecc71a83578f87f8dac9f35",
+  "field": "Medicine"
+}

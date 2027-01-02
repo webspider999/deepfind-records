@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The interval is wide, so a moderate increase or a small decrease in risk is not ruled out. It covers lifelong genetic liability to pain at several body sites, not a single painful condition, pain severity or pain treatment. The authors note that no genetic markers specific to nerve pain or tissue pain were available, and that they could not analyse by disease stage. Results apply to people of mainly European ancestry."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9108392",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9108392/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Sleep, Pain, and Neurodegeneration: A Mendelian Randomization Study.",
+      "authors": "Grover S, Sharma M, International Age-related Macular Degeneration Genomics Consortium (IAMDGC)",
+      "journal": "Frontiers in neurology",
+      "year": "2022",
+      "doi": "10.3389/fneur.2022.765321",
+      "pmid": "35585838",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Causal Effect Estimation; numbers from Tables 2 and 3",
+    "evidence_quote": "However, we did not observe any role of pain in predisposition to AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "A Mendelian randomisation study found no statistically significant effect of genetic liability to chronic pain at several body sites on Alzheimer's disease risk in its main analysis (P = 0.1523), though one of three secondary methods pointed to higher risk (published paper).",
+  "claim": "Genetic liability to multisite chronic pain raises the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary results of genome-wide studies in people of mainly European ancestry. The pain study covered up to 387,649 people. The Alzheimer's data came from a published genome-wide study; the paper's text says 71,880 cases. Its Table 1 instead lists 16,144 cases and 17,832 controls for Alzheimer's disease, and gives the 71,880 cases to age-related macular degeneration. No individual patient records were used."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, which uses inherited gene variants as stand-ins for a trait to test whether it affects a disease. Of 41 independent variants linked to multisite chronic pain, 32 were used for Alzheimer's disease. The main analysis was the inverse-variance weighted method. MR-Egger, weighted median and weighted mode were secondary methods. Because 35 tests were run on pain, six sleep traits and five diseases, the threshold for significance was set at 0.05 divided by 35.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant effect of genetic liability to multisite chronic pain on Alzheimer's disease in the main analysis: odds ratio 1.373 (95% interval 0.884 to 2.133, P = 0.1523), where values above 1 mean higher risk. The weighted median (1.143, P = 0.6338) and weighted mode (1.026, P = 0.9667) methods were also not significant. The MR-Egger method did give a significant and very imprecise estimate of higher risk (25.956, interval 3.919 to 171.909, P = 0.0014). Its intercept test, which looks for variants acting through other routes, was significant too (P = 0.0029). In the reverse direction, liability to Alzheimer's disease had no significant effect on chronic pain (P = 0.3181). For comparison, genetic liability to short sleep showed a suggestive link with higher Alzheimer's risk (odds ratio 1.256, P = 0.0044), which was lost once overlapping UK Biobank samples were removed. The authors conclude that they found no evidence for a role of pain in neurodegenerative diseases, Alzheimer's disease included.",
+    "p_value": 0.1523,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease per unit of genetic liability to multisite chronic pain (inverse-variance weighted, above 1 means higher risk)",
+      "value": 1.373,
+      "interval_low": 0.884,
+      "interval_high": 2.133,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "chronic pain",
+    "genetics",
+    "Mendelian randomisation",
+    "risk factor"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Multisite chronic pain (genetic liability)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35585838/"
+  },
+  "id": "DF000000106022",
+  "url": "https://deepfind.com/r/DF000000106022",
+  "content_hash": "sha256:91396adac9db46aa737f5b82f32fab94622e7ad70e0f6ef7b9dac9443e00267d",
+  "field": "Medicine"
+}

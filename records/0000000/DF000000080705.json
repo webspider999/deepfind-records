@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers one human monocyte cell line, one preparation of mostly monomeric amyloid beta 1-42 at up to 10 micromolar, a single 24 hour exposure, and viability measured only by MTT reduction. It does not show what happens in people, in brain cells or with oligomeric amyloid beta. No p-value, effect size or power is given for the null comparisons, and only three experiments were run, so a smaller protective effect of S100A9 cannot be ruled out. Markers of apoptosis, longer exposures and other amounts of recombinant S100A9 were not tested. The same paper reports that loss of extracellular S100A9 did lower antimicrobial activity, so S100A9 was not without function in this system."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3693929",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3693929/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Amyloid-β peptide-induced extracellular S100A9 depletion is associated with decrease of antimicrobial peptide activity in human THP-1 monocytes.",
+      "authors": "Lee EO, Yang JH, Chang KA, Suh YH, Chong YH",
+      "journal": "Journal of neuroinflammation",
+      "year": "2013",
+      "doi": "10.1186/1742-2094-10-68",
+      "pmid": "23721320",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Aβ1-42-induced depletion of extracellular S100A9 was not associated with Aβ1-42-dependent cytotoxicity, and the legend of Figure 5",
+    "evidence_quote": "These results demonstrate that extracellular depletion of S100A9 was not directly associated with the cytotoxicity in response to mostly Aβ1-42 monomers in human monocytic THP-1 cells."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013-05"
+  },
+  "summary": "Cell experiment in human THP-1 monocytes: adding recombinant S100A9 did not significantly reduce the cell death caused by mostly monomeric amyloid beta 1-42, and removing S100A9 with siRNA did not itself cause cell death (published paper).",
+  "claim": "Loss of extracellular S100A9 mediates the cytotoxicity of mostly monomeric amyloid beta 1-42 in human THP-1 monocytes, so that replacing S100A9 lessens that cytotoxicity and removing S100A9 causes cell death by itself.",
+  "tested_on": {
+    "description": "The human monocytic cell line THP-1, from the American Type Culture Collection, grown in RPMI-1640 with 10 percent heat-inactivated fetal calf serum and moved to serum-free RPMI-1640 with 0.5 percent glucose for 1 hour before treatment. As a cell line, it has no sex or age in this experiment, and the paper gives none for the donor. Human peripheral blood mononuclear cells from healthy donors were used only as a positive control on western blots.",
+    "sample_size": 3,
+    "sample_unit": "independent experiments"
+  },
+  "method": {
+    "description": "Cell experiment. THP-1 cells were treated for 24 hours with a preparation of mostly monomeric amyloid beta 1-42 at up to 10 micromolar, with or without 10 micrograms per ml of recombinant S100A9 or of heat-inactivated recombinant S100A9, and viability was measured by MTT reduction. In a second test cells were given recombinant S100A9 alone in rising amounts up to 10 micrograms per ml. In a third, cells were transfected with S100A9 siRNA or control siRNA at 100 ng per ml for 24 hours before the MTT assay. S100A9 in the conditioned medium was measured by western blot after 24 hours. Values are means and standard errors of triplicate experiments, compared by one-way analysis of variance with Student's t-test, with the threshold at 0.05.",
+    "design": "cell experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that amyloid beta 1-42 at 10 micromolar significantly raised cytotoxicity in the MTT assay, while 10 micrograms per ml of recombinant S100A9 did not significantly lessen it, and heat-inactivated recombinant S100A9 behaved the same way. Recombinant S100A9 alone, up to 10 micrograms per ml, had little effect on viability. Depletion of S100A9 by siRNA at 100 ng per ml did not significantly bring on cell death. For these comparisons the figure gives means and standard errors of triplicate experiments and no p-value. In the same cells amyloid beta 1-42 did lower the release of S100A9 into the medium in a dose-dependent way, P less than 0.01, alongside a rise in intracellular calcium. The authors report as a separate finding that this loss of S100A9 lowered the antimicrobial activity of the medium against E coli. The authors conclude that extracellular depletion of S100A9 was not directly associated with the cytotoxicity of mostly monomeric amyloid beta 1-42 in these cells."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "S100A9",
+    "amyloid beta",
+    "innate immunity",
+    "THP-1 cells",
+    "cytotoxicity"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "S100A9"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta 1-42"
+    },
+    {
+      "type": "model",
+      "name": "human THP-1 monocytic cell line"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23721320/"
+  },
+  "id": "DF000000080705",
+  "url": "https://deepfind.com/r/DF000000080705",
+  "content_hash": "sha256:b81495b523b1f516113f3a070f9140c60656d8dee07803b5d4babb92e35a4fb6",
+  "field": "Medicine"
+}

@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 73 people had abnormal tau, and the memory analyses with tau covered only 318 and 317 people, without saying how many of them had abnormal tau, so small effects are not ruled out. The study looked at scores at one time, not at decline. The authors suggest that an effect of tau may be detectable only once cognitive impairment is present. Tau was measured only in spinal fluid, with different cut-offs between centres, and the authors say that tau PET scans or MRI might give different results. The result does not cover people with mild cognitive impairment or dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6027060",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6027060/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Amyloid-β, Tau, and Cognition in Cognitively Normal Older Individuals: Examining the Necessity to Adjust for Biomarker Status in Normative Data.",
+      "authors": "Bos I, Vos SJB, Jansen WJ, Vandenberghe R, Gabel S, Estanga A et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2018",
+      "doi": "10.3389/fnagi.2018.00193",
+      "pmid": "29988624",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, Aβ, tau, and cognition; section Results, Table 2 (model 3)",
+    "evidence_quote": "We found that tau did not influence cognitive test performance in addition to Aβ, nor in absence of Aβ."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018"
+  },
+  "summary": "Study of people with normal cognition in Europe and North America: abnormal tau in spinal fluid was not significantly associated with scores on five tests of memory, verbal fluency, attention and executive functioning, while abnormal amyloid beta was linked to worse scores on some (published paper).",
+  "claim": "In cognitively normal people aged above 40, abnormal tau in cerebrospinal fluid (both total and phosphorylated tau abnormal) is associated with worse scores on tests of memory, verbal fluency, attention and executive functioning, independently of amyloid beta status.",
+  "tested_on": {
+    "description": "Cognitively normal people aged above 40 from eight European cohorts and the Alzheimer's Disease Neuroimaging Initiative (ADNI). 907 were included, with a mean age of 68.0 years. Tau was known for the 569 who had spinal fluid data, and 73 of them had abnormal tau.",
+    "sample_size": 569,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional analysis of pooled cohort data. The tests were immediate and delayed recall of a 15-word list (AVLT), naming animals in 1 minute (Verbal Fluency Test), and parts A and B of the Trail Making Test, timed in seconds. Linear mixed models included age, gender, years of education and amyloid beta status, and then tau status. Tau was also tested without amyloid beta in the model. Cut-offs for abnormal values were those of each centre.",
+    "design": "cross-sectional cohort analysis"
+  },
+  "outcome": {
+    "description": "The published paper reports that tau status was not significantly associated with any of the five tests. With amyloid beta in the model, the coefficients for abnormal tau (± standard error) were -0.74 ± 1.43 words for immediate recall (318 people) and -0.61 ± 0.55 words for delayed recall (317 people). They were -0.50 ± 0.75 words for verbal fluency (414), -0.73 ± 1.63 seconds for Trail Making part A (567) and -2.38 ± 3.11 seconds for part B (563), where more seconds is worse, so both Trail Making coefficients point to slightly faster times with abnormal tau. Results for tau without amyloid beta in the model were also not significant. Abnormal amyloid beta was associated with slower Trail Making times, and with lower memory scores at higher ages. The authors conclude that tau did not influence test performance in addition to amyloid beta, nor in its absence. They say this does not agree with earlier studies."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "preclinical Alzheimer's disease",
+    "tau",
+    "cerebrospinal fluid",
+    "cognition",
+    "neuropsychological tests",
+    "cognitively normal"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "tau"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29988624/"
+  },
+  "id": "DF000000092248",
+  "url": "https://deepfind.com/r/DF000000092248",
+  "content_hash": "sha256:12e65e1bd863856556a7775a62836e73ea0465b28f94f40b1999f6b34ac1badf",
+  "field": "Medicine"
+}

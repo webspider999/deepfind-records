@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is an experiment in mice and does not show what happens in people. The receptor is absent from all cells from conception rather than blocked in adults, so compensation by other purinergic receptors is possible and is the authors' own explanation. IL-1beta was measured in brain without external priming; the authors note that the earlier studies reporting P2X7-dependent IL-1beta release used LPS priming or acute hippocampal amyloid beta injection, and that P2X7 receptor deficient microglia did fail to release IL-1beta after LPS priming and ATP in this study. The amyloid beta and sAPP measurements used 4 mice per group and the microglial measurements 5 to 6, so smaller differences in IL-1beta or sAPPalpha cannot be ruled out, and the cytokine and sAPP values are given in figures rather than in the text. It covers one chronic amyloid model, mostly male mice at one age, whole brain extracts rather than single regions or cell types, and says nothing about tau."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6756107",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6756107/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "New role of P2X7 receptor in an Alzheimer's disease mouse model.",
+      "doi": "10.1038/s41380-018-0108-3",
+      "pmid": "29934546"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections Results (Figures 2h, i and 4c) and Discussion",
+    "evidence_quote": "However, the lack of P2X7R did not significantly affect the release of IL-1β or the levels of non-amyloidogenic fragment, sAPPα, in AD mice."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "Controlled experiment in APPPS1 mice crossed to P2X7 receptor knockout mice, where losing the receptor lowered brain amyloid beta and rescued memory but made no statistically significant difference to brain IL-1beta or sAPPalpha levels, the mechanisms expected (4 mice per group, published paper).",
+  "claim": "In APPPS1 mice, the P2X7 receptor drives brain IL-1beta release and drives cleavage of amyloid precursor protein to the non-amyloidogenic fragment sAPPalpha, so that mice lacking the receptor have lower brain IL-1beta and lower sAPPalpha levels than APPPS1 mice.",
+  "tested_on": {
+    "description": "APPPS1 transgenic mice, heterozygous, crossed with homozygous P2X7 receptor knockout mice, both lines on a C57BL/6 background, with wild-type littermates as controls; the main comparisons used 10-month-old males, and the findings were repeated in 8-month-old females, with IL-1beta also measured in 12-month-old females and 15-month-old males.",
+    "sample_size": 4,
+    "sample_unit": "mice per group"
+  },
+  "method": {
+    "description": "Controlled animal experiment comparing APPPS1 mice with APPPS1 mice lacking the P2X7 receptor (APPPS1xP2X7Rko), alongside wild-type and P2X7 receptor knockout mice. Spatial memory was measured in the Morris water maze (10-month-old males, 11 wild-type, 13 knockout, 11 APPPS1, 6 APPPS1xP2X7Rko). Amyloid beta plaque load was measured by Congo red staining of isocortical regions and soluble amyloid beta 38, 40 and 42, sAPPalpha and sAPPbeta by ELISA in whole brain extracts (4 APPPS1 against 4 APPPS1xP2X7Rko males). Brain cytokines including IL-1beta were measured in 10-month-old males and in females without external priming, and microglial phenotype (MHCII, CD11c, iNOS, p40) by flow cytometry. Loss of the receptor was confirmed by flow cytometry and by the absence of IL-1beta release from LPS-primed, ATP-stimulated microglia. Groups were compared with Student's t-test and one-way or two-way ANOVA with Bonferroni post hoc tests.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports similar levels of sAPPalpha and sAPPbeta fragments in whole brains of APPPS1xP2X7Rko and APPPS1 mice, and the authors state that P2X7 receptor deficiency did not modulate amyloid precursor protein processing in these mice; the same held in 8-month-old females. For cytokines, the paper reports no significant differences in the expression of the cytokines studied between 10-month-old male APPPS1xP2X7Rko and APPPS1 mice, and comparable IL-1beta levels in 8-month-old and 12-month-old females and 15-month-old males, with no priming. Against this, the measures the receptor's loss did change went the authors' way: amyloid beta plaque load was lower in APPPS1xP2X7Rko mice (frontal cortex 1.58 plus or minus 0.16 % against APPPS1 2.54 plus or minus 0.18 %; sensorimotor cortex 1.84 plus or minus 0.14 % against 2.90 plus or minus 0.26 %, between-genotype difference P less than 0.01), soluble amyloid beta was lower (amyloid beta 38 8.4 plus or minus 1.0 pg/mg, 40 67.4 plus or minus 8.0 pg/mL, 42 26.6 plus or minus 4.2 pg/mL against APPPS1 15.6 plus or minus 1.6, 109.4 plus or minus 11.1 and 48.2 plus or minus 4.3, n = 4 per group), and the memory deficit of APPPS1 mice in the probe test was rescued (APPPS1 against APPPS1xP2X7Rko P less than 0.025, wild-type against APPPS1xP2X7Rko P greater than 0.766). Microglial activation markers also showed no statistically significant difference between APPPS1xP2X7Rko (CD11c 14.0 plus or minus 2.1 %, iNOS-high 1.60 plus or minus 0.50 %, n = 6) and APPPS1 mice (CD11c 17.1 plus or minus 1.8 %, iNOS-high 1.78 plus or minus 0.14 %, n = 5), as did GFAP signal density and total amyloid precursor protein. The authors conclude that the benefits of P2X7 receptor deficiency were not mediated by the sAPPalpha pathway, IL-1beta processing, microglial activation or phagocytosis, and point instead to chemokine release, particularly CCL3, and recruitment of CD8-positive T cells."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "P2X7 receptor",
+    "IL-1 beta",
+    "sAPPalpha",
+    "amyloid precursor protein processing",
+    "NLRP3 inflammasome",
+    "APPPS1",
+    "animal model"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "P2X7 receptor (P2RX7)"
+    },
+    {
+      "type": "protein",
+      "name": "interleukin 1 beta"
+    },
+    {
+      "type": "protein",
+      "name": "sAPPalpha"
+    },
+    {
+      "type": "model",
+      "name": "APPPS1 mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29934546/"
+  },
+  "id": "DF000000095255",
+  "url": "https://deepfind.com/r/DF000000095255",
+  "content_hash": "sha256:e23a6fe4f79b650053ada1704ce864ddc229e68da913bb3c2cb349dc2aa15a0f",
+  "field": "Medicine"
+}

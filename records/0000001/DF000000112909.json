@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "Hearing aids with counselling were tested against health education on 3-year cognitive change in cognitively healthy older adults with hearing loss; no statistically significant difference overall, but less decline in one planned subgroup (977 enrolled, registry entry and published paper).",
+  "claim": "Hearing aids with audiological counselling slow 3-year decline in global cognition in adults aged 70 to 84 with untreated hearing loss and without substantial cognitive impairment, compared with health education.",
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "cognitive decline",
+    "dementia prevention",
+    "hearing aids",
+    "hearing loss",
+    "non-drug"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "hearing intervention (hearing aids and audiological counselling)"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Decline"
+    },
+    {
+      "type": "condition",
+      "name": "Hearing Loss"
+    }
+  ],
+  "id": "DF000000112909",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "It covers 3 years only, and people with little decline: the authors say that the new volunteers declined slowly, which leaves little room for an effect. The authors link the smaller decline in the ARIC group to that group's higher risk of cognitive decline, and suggest that hearing treatment may slow decline over 3 years in older adults at such higher risk; that result came from a prespecified sensitivity analysis, not from the primary one. By the paper, 16.5% of the health education group got hearing aids on their own, nobody was blinded, and the analysis of new cognitive impairment may have been underpowered. It does not cover people with dementia, with severe hearing loss or already using hearing aids."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Aging and Cognitive Health Evaluation in Elders (ACHIEVE)",
+      "officialTitle": "Aging and Cognitive Health Evaluation in Elders (ACHIEVE) Randomized Trial",
+      "enrollmentInfo": {
+        "count": 977,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2024-02-01",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03243422",
+    "record_id": "NCT03243422",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 37478886",
+    "evidence_quote": "Change in Global Cognitive Function"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-06-12"
+  },
+  "tested_on": {
+    "description": "977 community-dwelling adults in the United States aged 70 to 84, with untreated adult-onset hearing loss (30 to under 70 decibels in the better ear) and a Mini-Mental State Exam score of at least 23, or 25 with some college. They were not chosen for Alzheimer's disease. 238 came from a long-running heart health study (ARIC) and 739 were new volunteers.",
+    "sample_size": 977,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Randomised, open label, parallel groups, four sites: hearing aids and other hearing devices with four 1-hour sessions of hearing rehabilitation over the first 2 to 3 months and booster visits every six months, or individual sessions with a health educator on healthy ageing. Follow-up lasted 3 years.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean change in a global cognition score from baseline to year 3 (in standard deviations; lower is worse): hearing intervention -0.200 (n=490), health education -0.202 (n=487); difference 0.002 (95% confidence interval -0.077 to 0.081; p=0.96). No statistically significant difference on the memory (p=0.15), executive function (p=0.69) or language (p=0.70) scores, or in how many people developed cognitive impairment: 45 of 490 people against 49 of 487 (p=0.59). In a prespecified analysis the effect differed by where people came from (p value for interaction 0.010 in the published paper). Among those from the ARIC study, who were older and had more risk factors, decline was smaller with the hearing intervention: -0.211 (n=120) against -0.402 (n=118), p=0.027. Among the new volunteers it was -0.213 (n=370) against -0.151 (n=369), p=0.18. Deaths: 21 of 490 with the hearing intervention and 20 of 487 with health education. Outer ear infection was reported in 9 of 490 against 2 of 487 people and earwax blockage in 28 of 490 against 15 of 487.",
+    "p_value": 0.96
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03243422",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37478886/"
+  },
+  "url": "https://deepfind.com/r/DF000000112909",
+  "content_hash": "sha256:58012976f0fbde665c4c19b1754481be42e5d79bd197da41c3f8847c0c4127a8"
+}

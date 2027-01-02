@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This does not question the link between the variant and Alzheimer's disease, which the same paper confirms. It covers healthy volunteers at one time point, not people with symptoms or change over years. The authors say that the imaging part may have been underpowered for subtle changes, since the sample size was planned from studies of patients. They also say that the PK11195 tracer has limited sensitivity. There was no group with APOE e4 and without the variant, so the two genes' shares in the double-carrier result cannot be separated."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13023201",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13023201/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Genetic validation of ABI3 p.Ser209Phe variant and its effects on early brain pathology in asymptomatic elderly individuals.",
+      "authors": "Koivumäki M, Martiskainen H, Takalo M, Lehtisalo J, Ngandu T, FinnGen et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2026",
+      "doi": "10.1186/s13195-026-01984-y",
+      "pmid": "41709289",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; full text, section Results, Table 1",
+    "evidence_quote": "The variant alone does not significantly influence cortical Aβ deposition, neuroinflammation, or brain structure."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-02"
+  },
+  "summary": "In cognitively healthy older Finns, 19 carriers of the ABI3 S209F Alzheimer's risk variant without APOE e4 did not differ significantly from 20 non-carriers in amyloid or microglial activity on brain PET scans, in a study that may have been underpowered (published paper).",
+  "claim": "In cognitively healthy adults aged 50 or over with the APOE e3/e3 genotype, carriers of the ABI3 S209F variant have more cortical amyloid and more microglial activity on PET scans than non-carriers.",
+  "tested_on": {
+    "description": "Cognitively healthy people aged 50 or over in Finland, recruited by genotype from a biobank and the FINGER cohort. There were 19 carriers of ABI3 S209F with APOE e3/e3, 19 carriers with APOE e4/e3, and 20 non-carriers with APOE e3/e3. Mean ages were 69.5 to 71.4 years.",
+    "sample_size": 39,
+    "sample_unit": "people (19 carriers without APOE e4, 20 non-carriers)"
+  },
+  "method": {
+    "description": "Cross-sectional comparison of three genotype groups. Amyloid was measured by PET with the tracer PiB and microglial activity by PET with the tracer PK11195 (56 scans each), both averaged over the same cortical regions. MRI brain volumes and a battery of cognitive tests were also compared. Models were adjusted for age and sex, with Tukey's correction for pairwise comparisons. In a separate part, the variant was tested against disease diagnoses in the FinnGen biobank.",
+    "design": "cross-sectional imaging study by genotype"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in cortical amyloid between carriers without APOE e4 and non-carriers (mean ratio 1.67 against 1.75, higher means more amyloid, p = 0.75). Microglial activity over the cortex did not differ significantly between the three groups (p = 0.83), nor did brain volumes or cognitive test scores. Carriers who also had APOE e4 had more amyloid than carriers without it (2.0 against 1.67, p = 0.017), but not significantly more than non-carriers in the region average (p = 0.76). A point-by-point analysis found higher amyloid and small regional increases in microglial signal in this double-carrier group against both other groups. In the biobank part, the variant was associated with a higher risk of Alzheimer's disease (odds ratio 1.22, 95% interval 1.09 to 1.38, p = 0.0012) and earlier onset, but not significantly with dementia overall (odds ratio 1.10, p = 0.06). The authors conclude that the variant alone does not significantly affect cortical amyloid or neuroinflammation and may act together with APOE e4.",
+    "p_value": 0.75
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "ABI3",
+    "rs616338",
+    "APOE",
+    "amyloid PET",
+    "microglia",
+    "TSPO PET",
+    "FinnGen"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "ABI3 S209F (rs616338)"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41709289/"
+  },
+  "id": "DF000000072266",
+  "url": "https://deepfind.com/r/DF000000072266",
+  "content_hash": "sha256:b50f761a624e7886a4e0e771a9d083c7de3d577f2e1d990bf40999ef07dba6d2",
+  "field": "Medicine"
+}

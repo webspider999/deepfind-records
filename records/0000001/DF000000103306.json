@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers one dose for 12 months in clinically diagnosed mild-to-moderate disease. It does not cover longer treatment, earlier stages such as mild cognitive impairment, prevention, or other drugs of the class. The trial was sized to detect a 25% difference in atrophy rate, and the authors say the null findings might reflect insufficient statistical power. They also note that losartan may not have entered the brain as much as expected and that patients were not selected by biomarkers. Nearly all participants were white."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8528717",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8528717/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Safety and efficacy of losartan for the reduction of brain atrophy in clinically diagnosed Alzheimer's disease (the RADAR trial): a double-blind, randomised, placebo-controlled, phase 2 trial.",
+      "authors": "Kehoe PG, Turner N, Howden B, Jarutyte L, Clegg SL, Malone IB et al.",
+      "journal": "The Lancet. Neurology",
+      "year": "2021",
+      "doi": "10.1016/S1474-4422(21)00263-5",
+      "pmid": "34687634",
+      "article_types": [
+        "Clinical Trial, Phase II",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Summary, Interpretation; numbers from section Results and Table 2",
+    "evidence_quote": "12 months of treatment with losartan was well tolerated but was not effective in reducing the rate of brain atrophy in individuals with clinically diagnosed mild-to-moderate Alzheimer's disease."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-11"
+  },
+  "summary": "In a randomised, double-blind phase 2 trial, losartan 100 mg daily for 12 months did not significantly reduce brain volume loss on MRI compared with placebo in people with mild-to-moderate Alzheimer's disease (211 people randomised, published paper).",
+  "claim": "Losartan 100 mg daily for 12 months slows whole brain volume loss on MRI, compared with placebo, in people with clinically diagnosed mild-to-moderate Alzheimer's disease.",
+  "tested_on": {
+    "description": "211 people aged 55 years or older with clinically diagnosed mild-to-moderate probable Alzheimer's disease (MMSE 15 to 28), with or without high blood pressure, at 23 UK National Health Service hospital trusts. They were not taking other drugs acting on angiotensin. Other dementia drugs and other blood pressure drugs were allowed.",
+    "sample_size": 171,
+    "sample_unit": "people with primary outcome data, of 211 randomised"
+  },
+  "method": {
+    "description": "Randomised, double-blind, placebo-controlled phase 2 trial (RADAR). After an open-label phase that tested tolerance, 105 people were assigned to losartan and 106 to placebo daily for 12 months. The primary outcome was change in whole brain volume on MRI, measured by the boundary shift interval (a higher value means more loss), adjusted for baseline volume, age, baseline atrophy score and site. Primary outcome data were available for 171 people. Secondary outcomes included cognition, behaviour, daily living, quality of life, white matter hyperintensities and blood pressure.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports a mean brain volume loss over 12 months of 20.0 mL (SD 10.8) with losartan and 19.1 mL (SD 10.3) with placebo. The adjusted difference was 1.23 mL (95% CI -1.72 to 4.19, p=0.41). The change calculated from total brain volumes also did not differ significantly (-2.29 mL, 95% CI -6.46 to 0.89, p=0.14). These figures are from the results section and its table, while the abstract prints the two group means the other way round. There was no evidence of a difference in cognition (ADAS-cog p=0.64, MMSE p=0.56), behaviour, daily living, quality of life or white matter hyperintensities (p=0.70). Losartan lowered systolic blood pressure by 6.96 mm Hg more than placebo (p<0.0001). Serious adverse events were reported as 22 with losartan and 20 with placebo, among them six and one infections. One person died in each group, which the results section calls unrelated to treatment and the abstract calls treatment-related. The authors conclude that losartan was well tolerated but was not effective in reducing the rate of brain atrophy.",
+    "p_value": 0.41,
+    "effect": {
+      "measure": "adjusted mean difference in brain volume loss over 12 months by boundary shift interval, mL, losartan minus placebo (above 0 means more loss with losartan)",
+      "value": 1.23,
+      "interval_low": -1.72,
+      "interval_high": 4.19,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "losartan",
+    "angiotensin receptor blocker",
+    "brain atrophy",
+    "MRI"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Losartan"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34687634/",
+    "registration": "https://www.isrctn.com/ISRCTN93682878"
+  },
+  "id": "DF000000103306",
+  "url": "https://deepfind.com/r/DF000000103306",
+  "content_hash": "sha256:744f8d29486b857d6b3409d46ff83a65d5fa537023b2c29deb13d1ebd52496c1",
+  "field": "Medicine"
+}

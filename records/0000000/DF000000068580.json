@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers a single session with fixed current settings, measured while the current was on. It does not cover repeated treatment over weeks, other settings or electrode positions. The authors call the sample relatively small and give no power estimate. Most swallows were already safe without stimulation, which left little room to improve. People with more severe disease were excluded, as were those who could not cooperate or did not tolerate the stimulation. The scan without stimulation always came first."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12302327",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12302327/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Immediate Effect of Neuromuscular Electrical Stimulation on Swallowing in Elderly People with Alzheimer's Dementia.",
+      "authors": "Ribeiro EG, Oliveira CMDS, Mourão AM, Vicente LCC, Motta AR, Honório HM et al.",
+      "journal": "International archives of otorhinolaryngology",
+      "year": "2025",
+      "doi": "10.1055/s-0045-1802579",
+      "pmid": "40735128",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusion; section Results, Tables 2 to 6",
+    "evidence_quote": "The application of NMES did not generate immediate changes in PTT and swallowing safety in elderly people with AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-07"
+  },
+  "summary": "In 30 older people with Alzheimer's dementia, electrical stimulation of the neck muscles during swallowing did not significantly change swallowing safety or throat transit time against no stimulation, and motor-level current reduced hyoid bone movement for pudding (p = 0.02) (published paper).",
+  "claim": "Neuromuscular electrical stimulation of the front of the neck, at sensory level (3 mA) or motor level (9 mA), immediately changes swallowing safety and pharyngeal transit time in older people with Alzheimer's dementia, compared with swallowing without stimulation.",
+  "tested_on": {
+    "description": "30 people with a medical diagnosis of Alzheimer's dementia, aged 65 to 98 years (mean 82.79), 22 of them women, seen at a hospital centre for older people in Brazil. Dementia was rated CDR 1 in 12, CDR 2 in 12 and CDR 3 in 6. All had reduced movement of the larynx in swallowing. Most had mild swallowing difficulty (17 people) or functional swallowing (7 people).",
+    "sample_size": 30,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Experimental study in which each person was their own comparison. Swallowing was filmed by X-ray (videofluoroscopy) first without stimulation, then with sensory-level and motor-level stimulation in random order. The current was fixed at 80 Hz and 700 microseconds. People swallowed liquid (5 mL and 10 mL), pudding and solid food. The measures were penetration and aspiration (food or drink entering the airway), pharyngeal transit time (time to pass the throat) and displacement of the hyoid bone. They were compared by repeated measures analysis of variance or the Friedman test.",
+    "design": "within-person controlled experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant differences on the penetration and aspiration scale for 5 mL liquid (p = 0.54), 10 mL liquid (p = 0.46), pudding (p = 0.54) or solid food (p = 0.89). Swallows rated as altered made up 26.7% without stimulation and 21.7% with either level. Pharyngeal transit time did not differ significantly either (p = 0.44, 0.28, 0.24 and 0.07, in the same order). Hyoid bone displacement with pudding was smaller with motor-level stimulation than without (median 1.71 against 1.88 cm, p = 0.02). It did not differ significantly for liquids or solid food. The authors conclude that stimulation made no immediate change in transit time or swallowing safety. They suggest that the smaller hyoid movement reflects resistance that might make people swallow with more effort, and that the lack of a negative effect on safety supports studies of longer therapy."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dysphagia",
+    "swallowing",
+    "neuromuscular electrical stimulation",
+    "videofluoroscopy",
+    "rehabilitation"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "neuromuscular electrical stimulation"
+    },
+    {
+      "type": "condition",
+      "name": "Dysphagia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40735128/"
+  },
+  "id": "DF000000068580",
+  "url": "https://deepfind.com/r/DF000000068580",
+  "content_hash": "sha256:772c502a042df9a5e532158d9a6e3c3d47855d9e3be80f5567ee4ca472915434",
+  "field": "Medicine"
+}

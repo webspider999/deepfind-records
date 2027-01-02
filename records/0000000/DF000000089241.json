@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say the null may be due to the small sample, and more than half of the selected patients were lost. People who died or moved to an institution were left out, so the study says nothing on those outcomes. Depressive symptoms were studied, not diagnosed major depression, and most of the affected group took antidepressants, which the authors say may have prevented greater loss. There were only two assessments, and symptoms arising in between were not recorded."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5619070",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5619070/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Impact of depressive symptoms in outcome of Alzheimer's disease.",
+      "authors": "Garavello APE, Magaldi RM, Paschoal SMP, Jacob Filho W",
+      "journal": "Dementia & neuropsychologia",
+      "year": "2010",
+      "doi": "10.1590/S1980-57642010DN40400015",
+      "pmid": "29213709",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, last paragraph; numbers in Results, Tables 1, 3 and 4",
+    "evidence_quote": "In conclusion, depressive symptoms were not associated to worst evolution of cognition and functionality in mild to moderate AD patients."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2010"
+  },
+  "summary": "In a small Brazilian follow-up study over 2 to 4 years, 11 people with Alzheimer's disease and depressive symptoms did not decline significantly differently in cognition or daily function from 18 without them, but their caregivers reported more stress (29 people, published paper).",
+  "claim": "People with mild or moderate Alzheimer's disease who have depressive symptoms at diagnosis have a worse course in cognition and daily function over 2 to 4 years than those without depressive symptoms.",
+  "tested_on": {
+    "description": "29 people aged 60 or older with probable or possible Alzheimer's disease, mild or moderate, seen at a university hospital centre in São Paulo, Brazil. 11 had depressive symptoms at the first assessment and 18 did not. All took a cholinesterase inhibitor. Antidepressants were used by 81.8% of those with depressive symptoms and 11.1% of those without.",
+    "sample_size": 29,
+    "sample_unit": "people with Alzheimer's disease (11 with and 18 without depressive symptoms)"
+  },
+  "method": {
+    "description": "Cohort study with a first assessment taken from medical records and a second one after 2 to 4 years. Depressive symptoms were defined by medical interview plus questions from the CAMDEX interview or the Neuropsychiatric Inventory. Cognition was measured with the CAMCOG (0 to 107, higher is better) and a delayed recall test. Daily function was measured with the Pfeffer questionnaire (0 to 30, higher is worse) and caregiver stress with the Zarit interview (higher is worse). The change over time in the two groups was compared by non-parametric repeated measures analysis of variance.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the groups in how cognition or daily function changed. The mean CAMCOG score fell from 52.77 to 47.90 with depressive symptoms and from 66.29 to 58.00 without (p = 0.238 for a different course). The mean Pfeffer score rose from 13.27 to 22.18 and from 9.65 to 20.44 (p = 0.548). Delayed recall did not differ significantly in its course either (p = 0.200). Caregiver stress was higher in the group with depressive symptoms at both time points (p < 0.001 for the groups overall, p = 0.003 at the first assessment), and rose in both groups without a significant difference in the rise (p = 0.741). Of 62 patients first selected, 53% were not analysed, among them 6 who died in each group and 3 with severe Alzheimer's disease, all from the group with depressive symptoms. The authors conclude that depressive symptoms were not associated with a worse course in cognition and function, but with a greater emotional burden on caregivers."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "depressive symptoms",
+    "disease progression",
+    "caregiver burden",
+    "Brazil"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "depressive symptoms"
+    },
+    {
+      "type": "condition",
+      "name": "Depression"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29213709/"
+  },
+  "id": "DF000000089241",
+  "url": "https://deepfind.com/r/DF000000089241",
+  "content_hash": "sha256:24c53cadc0f5e678b696d3eee1b95b103e389241b56ba770fe3d6dc67fbd3075",
+  "field": "Medicine"
+}

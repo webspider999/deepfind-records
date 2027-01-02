@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The tests used T cells from blood, not from the brain or spinal fluid. The authors say the result does not rule out differences for other proteins, for chemically modified forms of the same proteins, or at other stages or forms of the disease. Diagnosis was clinical, without confirmation after death, and only some patients had biomarker tests. The groups were not matched for ethnicity (65% of patients and 92.5% of controls were white). The text gives no effect sizes or intervals, so a smaller difference cannot be ruled out."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7481378",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7481378/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "T Cell Responses to Neural Autoantigens Are Similar in Alzheimer's Disease Patients and Age-Matched Healthy Controls.",
+      "authors": "Dhanwani R, Pham J, Premlal ALR, Frazier A, Kumar A, Pero ME et al.",
+      "journal": "Frontiers in neuroscience",
+      "year": "2020",
+      "doi": "10.3389/fnins.2020.00874",
+      "pmid": "32982670",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Cytokine Responses to Neural and Microbial Antigens in AD and Age-Matched HC; also Abstract",
+    "evidence_quote": "While T cell reactivity was detected for all tested antigens, no significant differences in total response magnitude (Figure 2A) or specific cytokines (Figure 3) were observed between AD patients and age-matched HC."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "Blood T cells from people with Alzheimer's disease and healthy people of similar age showed no statistically significant difference in their response to five brain proteins, including amyloid beta and tau, in laboratory tests (104 people enrolled, 17 to 44 per group and protein, published paper).",
+  "claim": "Blood T cells of people with Alzheimer's disease respond differently to the brain proteins APP, amyloid beta, tau, alpha-synuclein and TDP-43 than T cells of healthy people of similar age.",
+  "tested_on": {
+    "description": "Blood cells from 51 people with clinically diagnosed Alzheimer's disease (median age 69, 51% men) and 53 healthy controls (median age 68, 43% men), recruited at a university centre in the United States and through a San Diego research company.",
+    "sample_size": 104,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison in the laboratory. Blood immune cells were stimulated for 2 weeks with pools of peptides from each protein. The release of three signalling molecules (interferon gamma, IL-5 and IL-10) was then counted with a Fluorospot assay. Group sizes ran from 17 patients and 24 controls for TDP-43 to 44 patients and 40 controls for alpha-synuclein. T cell growth was tested in 6 patients and 6 controls. Groups were compared with a two-tailed Mann-Whitney test. Peptides from whooping cough bacteria (pertussis) and from two herpesviruses were tested too.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports T cell responses to all tested proteins, stronger to tau than to APP, amyloid beta or alpha-synuclein, with no significant difference between patients and controls in total response or in any single signalling molecule. T cell growth did not differ in the small subset of 6 and 6 people. No correlation was detected between responses and age, time since diagnosis or cognitive score. When only white participants were compared, the brain protein responses still did not differ significantly, but the response to pertussis was higher in Alzheimer's disease. Main blood cell types were similar, except that one subset of CD4 memory T cells (TEMRA) was less frequent in patients. The authors conclude that their observations \"have not identified a key role of neuronal antigen-specific T cell responses in AD\"."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "T cells",
+    "autoimmunity",
+    "tau",
+    "amyloid beta",
+    "neuroinflammation"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "T cell responses to neural autoantigens"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "protein",
+      "name": "tau"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32982670/"
+  },
+  "id": "DF000000098359",
+  "url": "https://deepfind.com/r/DF000000098359",
+  "content_hash": "sha256:046634598656690d9de110e4b1073f36b26f1b7a29008b84b92b0de7086d748c",
+  "field": "Medicine"
+}

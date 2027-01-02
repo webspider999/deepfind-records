@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This does not cover other ancestries, or delirium by subtype or severity, which the data did not separate. It does not test whether delirium speeds up decline in people who already have Alzheimer's disease, and the authors say it does not contradict that idea. The delirium data had only 2,612 cases, and the nine variants were picked with a relaxed threshold. The authors say they cannot completely rule out an influence of delirium on Alzheimer's and call for larger samples."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "original_labels": {
+      "licence_checked_in": "the paper's own licence statement in PubMed Central, and Europe PMC",
+      "title": "Causal relationships between delirium and Alzheimer's disease: a bidirectional two-sample Mendelian randomization study.",
+      "authors": "Zheng J, Du X, Yang L, Fu H",
+      "journal": "European journal of medical research",
+      "year": "2023",
+      "doi": "10.1186/s40001-023-01245-w",
+      "pmid": "37550780",
+      "article_types": [
+        "Observational Study",
+        "Journal Article"
+      ]
+    },
+    "record_id": "PMC10405368",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10405368/",
+    "licence": "CC BY 4.0"
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Effect of delirium on Alzheimer's disease; quote from the Discussion",
+    "evidence_quote": "Although we did not find that delirium can increase the risk for developing AD, it is not contradictory to the conclusion that delirium can accelerate cognitive decline in AD patients."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-08"
+  },
+  "summary": "In a Mendelian randomisation study in people of European ancestry, genetically predicted delirium was not statistically significantly associated with Alzheimer's disease (odds ratio 0.98), while genetically predicted Alzheimer's was associated with a higher risk of delirium (published paper).",
+  "claim": "Genetically predicted delirium raises the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary genetic data from people of European ancestry. Delirium: FinnGen, 2,612 cases and 325,306 controls of Finnish ancestry. Alzheimer's disease: the International Genomics of Alzheimer's Project (IGAP), 21,982 patients and 41,944 controls, all non-Hispanic White.",
+    "sample_size": 63926,
+    "sample_unit": "people in the Alzheimer's disease genetic data"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, which uses gene variants linked to a trait to test whether the trait causes a disease. It was run in both directions on already collected FinnGen and IGAP data. Nine variants stood for delirium, chosen with a relaxed threshold (P < 5 × 10^-6) to get enough of them. The main analysis was the inverse-variance weighted method. Four other methods and a leave-one-out analysis checked it.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports that genetically predicted delirium was not statistically significantly associated with Alzheimer's disease. The odds ratio was 0.98 (95% CI 0.91 to 1.05, P = 0.544), where above 1 would mean a higher risk of Alzheimer's. The four other methods gave odds ratios of 0.91 to 0.98, none significant (P = 0.212 to 0.780). No single variant drove the result. In the other direction, genetically predicted Alzheimer's disease was associated with a higher risk of delirium (odds ratio 1.32, 95% CI 1.13 to 1.54, P = 3.91E-04). One of the five methods, MR Egger, just missed significance in that direction, and the variants did not all agree (heterogeneity P = 0.029). The authors conclude that delirium is not associated with an increased risk of Alzheimer's disease, and that Alzheimer's is a potential causal risk factor for delirium.",
+    "p_value": 0.544,
+    "effect": {
+      "measure": "odds ratio of Alzheimer's disease for genetically predicted delirium, inverse-variance weighted (above 1 means higher risk)",
+      "value": 0.98,
+      "interval_low": 0.91,
+      "interval_high": 1.05,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "delirium",
+    "Mendelian randomisation",
+    "genetics"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "genetically predicted delirium"
+    },
+    {
+      "type": "method",
+      "name": "Mendelian randomisation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37550780/"
+  },
+  "id": "DF000000059171",
+  "url": "https://deepfind.com/r/DF000000059171",
+  "content_hash": "sha256:cef16c9ce54e29913d572f917dee9858fda655edeefa67ba86e010cb9ccc97d1",
+  "field": "Medicine"
+}

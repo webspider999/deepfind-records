@@ -1,0 +1,85 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The intervals are wide, above all in the Chinese cohort, so a sizeable effect either way is not ruled out. The five variants explained around 0.36% of the variation in cigarettes per day. The authors ask for larger East Asian datasets. It covers the number of cigarettes per day, not starting or stopping smoking, and not other health effects of smoking. It may not apply to other ethnic groups. The authors add that the body may adapt to genetic effects on smoking, which could weaken the association."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10213305",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10213305/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Mendelian randomization analyses of smoking and Alzheimer's disease in Chinese and Japanese populations.",
+      "authors": "Zhu Y, Guan Y, Xiao X, Jiao B, Liao X, Zhou H et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2023",
+      "doi": "10.3389/fnagi.2023.1157051",
+      "pmid": "37251809",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; full text, sections 3.1.2 and 3.2.2, Tables 2 and 4",
+    "evidence_quote": "This MR study, for the first time in Chinese and Japanese populations, found no significant association between smoking and AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "Mendelian randomisation study: genetically higher smoking quantity (cigarettes per day) was not significantly associated with the risk of Alzheimer's disease in a Chinese cohort (1,000 cases) or a Japanese cohort (3,962 cases), with wide margins of error (published paper).",
+  "claim": "Genetically predicted higher smoking quantity (cigarettes per day) has a causal effect on the risk of Alzheimer's disease in Chinese and Japanese people.",
+  "tested_on": {
+    "description": "A Chinese cohort of 1,000 people with clinically probable Alzheimer's disease from Xiangya Hospital in Hunan and 500 cognitively normal controls from the surrounding community. A Japanese cohort of 3,962 people with probable or possible Alzheimer's disease and 4,074 controls with normal cognition, from published summary data. Diagnoses followed the 2011 NIA-AA criteria."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. Genetic variants linked to cigarettes per day in BioBank Japan (up to 72,655 people) stood in for smoking quantity: five variants for the Chinese cohort and four for the Japanese cohort. The main estimate was fixed-effect inverse-variance weighted. Weighted median and MR-Egger estimates, tests for variants acting through other routes, and leaving out one variant at a time were the checks. The significance level was p < 0.05.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association in either cohort. In the Chinese cohort the odds ratio was 0.510 (95% CI 0.149 to 1.749, p = 0.284). In the Japanese cohort it was 1.170 (95% CI 0.790 to 1.734, p = 0.434). An odds ratio above 1 means higher risk with heavier smoking, so the two estimates point in opposite directions. The weighted median and MR-Egger estimates were not significant either (Chinese cohort p = 0.133 and p = 0.348, Japanese cohort p = 0.768 and p = 0.890). Tests found no sign of variants acting through other routes. The authors conclude that there is no genetic evidence of a causal relationship in these populations. They note that earlier Mendelian randomisation studies in European populations linked genetically heavier smoking to a lower risk."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "smoking",
+    "East Asian populations"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Smoking quantity (cigarettes per day)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37251809/"
+  },
+  "id": "DF000000058492",
+  "url": "https://deepfind.com/r/DF000000058492",
+  "content_hash": "sha256:4acdfabe903d4d11ca772e2cebf2fa62a7d72b5219abcb2e6829e5339f43d7ce",
+  "field": "Medicine"
+}

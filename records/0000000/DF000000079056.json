@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The work is in the 3xTg-AD mouse line and does not show what happens in people. BDNF was cut to about half, since homozygous knockout mice do not survive, so a deeper loss of BDNF, like the near-complete removal used in the earlier culture study, is not covered; the knockout was present from conception, so compensation during development cannot be ruled out, although the authors report no statistically significant change in TrkB or downstream signalling. The transgenes are driven by a Thy1.2 promoter, so an effect of BDNF on the native APP or tau promoter would not be seen. One age window (15 to 17 months) and small groups (4 to 6 mice) were used, so moderate differences in amyloid-beta or tau could have been missed, and pathology was measured biochemically and by immunostaining pattern rather than by plaque and tangle counts. Cognition and synaptic measures were not tested, and raising BDNF was not tested here."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3411687",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3411687/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Genetic knockdown of brain-derived neurotrophic factor in 3xTg-AD mice does not alter Aβ or tau pathology.",
+      "doi": "10.1371/journal.pone.0039566",
+      "pmid": "22870188"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, subsection on comparable amyloid-beta and tau pathology, and section Discussion",
+    "evidence_quote": "These findings indicate that chronic reduction of BDNF does not exacerbate the development of Aβ and tau pathology, and instead suggests the reduced BDNF levels found in AD patients are a consequence of these pathologies."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012"
+  },
+  "summary": "Controlled animal experiment: aged 3xTg-AD mice carrying a heterozygous BDNF knockout had 43% less cortical BDNF protein than 3xTg-AD littermates, with no significant difference in amyloid-beta or tau pathology, though only 4 to 6 mice per group were compared (mice, published paper).",
+  "claim": "Chronic genetic reduction of brain-derived neurotrophic factor to about half of normal levels exacerbates amyloid-beta and tau pathology in aged 3xTg-AD mice.",
+  "tested_on": {
+    "description": "Male and female 3xTg-AD mice aged 15 to 17 months, hemizygous for APP Swedish, tau P301L and PS1 M146V, that were either heterozygous BDNF knockout or wild-type for BDNF, age- and sex-matched; plus naive 24-month-old homozygous 3xTg-AD mice and wildtype controls in a first comparison.",
+    "sample_size": 4,
+    "sample_unit": "mice per group for the amyloid-beta ELISA; 6 per group for the tau and APP western blots"
+  },
+  "method": {
+    "description": "Controlled animal experiment. Homozygous 3xTg-AD mice were crossed with heterozygous BDNF knockout mice (homozygous knockout is lethal within 2 weeks), giving littermates hemizygous for the three transgenes and either heterozygous knockout or wild-type for BDNF, which served as controls, and the mice were aged to 15 to 17 months. Cortical BDNF was measured by ELISA (4 per group); soluble and insoluble amyloid-beta 1-40 and amyloid-beta 1-42 by sandwich ELISA (4 per group); amyloid precursor protein with its C83 and C99 fragments, SORLA, total tau, phospho-tau at Ser202/Thr205, Thr231 and Thr181, TrkA, TrkB and their phosphorylated forms, Akt and Erk1/2 by western blot (6 per group); and amyloid-beta and human tau by immunofluorescence in CA1 and cortex. Group means were compared.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that mice with the heterozygous BDNF knockout had a 43% reduction in cortical BDNF protein compared with their BDNF wild-type 3xTg-AD controls (4 per group, p = 0.015), while soluble and insoluble amyloid-beta 1-40 and amyloid-beta 1-42 were comparable between the groups (4 per group), as was the pattern of amyloid-beta and human tau immunostaining in CA1 and cortex. Western blots showed no statistically significant differences in amyloid precursor protein, its C83 and C99 fragments, SORLA, total tau or any phospho-tau epitope tested (6 per group), and none in TrkB, phosphorylated TrkB, TrkA, phosphorylated TrkA, Akt or Erk1/2. In naive 24-month-old homozygous 3xTg-AD mice, mature BDNF was comparable to wildtype controls, and proBDNF averaged 67% higher without reaching statistical significance (3 per group, p = 0.16). The authors conclude that chronic reduction of BDNF does not exacerbate the development of amyloid-beta and tau pathology and suggest instead that the lower BDNF of patients follows from the pathology."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "BDNF",
+    "amyloid-beta",
+    "tau",
+    "3xTg-AD mice",
+    "neurotrophin"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "BDNF"
+    },
+    {
+      "type": "model",
+      "name": "3xTg-AD mouse"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid-beta"
+    },
+    {
+      "type": "protein",
+      "name": "tau"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/22870188/"
+  },
+  "id": "DF000000079056",
+  "url": "https://deepfind.com/r/DF000000079056",
+  "content_hash": "sha256:45794012f5a41ee250caea8588171d5137244efab292b7f64512d12be0bd1727",
+  "field": "Medicine"
+}

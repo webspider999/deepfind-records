@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result is about pathology at autopsy, not about a diagnosis of dementia. It covers a combined score, not single risk factors. The intervals are wide, and the authors say some analyses may have been underpowered. They also say that early death from vascular disease may have hidden an association, that brain donors may differ from other people, and that few participants were of non-European descent. Mid-life risk scores varied little in this sample."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6917310",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6917310/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Mid-life and late-life vascular risk factor burden and neuropathology in old age.",
+      "doi": "10.1002/acn3.50936",
+      "pmid": "31691546"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Associations between mid-life vascular risk burden and neuropathology; Table 3",
+    "evidence_quote": "Mid‐life vascular risk burden was not significantly associated with any proteinopathy outcomes (Braak NFT stage, CAA, CERAD plaque score)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "In an autopsy study from the Framingham Heart Study, higher vascular risk burden at about age 55 was not significantly associated with Alzheimer's tangle stage, plaque score or amyloid in vessels, though it was with vascular brain damage (129 people, published paper).",
+  "claim": "Higher vascular risk factor burden in mid-life, measured with the Framingham Stroke Risk Profile, is associated with more Alzheimer's disease pathology at autopsy decades later.",
+  "tested_on": {
+    "description": "129 deceased participants of the community-based Framingham Heart Study in the USA (60 men, 69 women) who gave their brains to its brain bank. Median age was 55.1 years at the mid-life measurement and 84.1 years at death. They were mostly of European descent.",
+    "sample_size": 129,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study with autopsy. Vascular risk burden was scored with the Framingham Stroke Risk Profile (age, blood pressure, smoking, blood pressure drugs, diabetes, heart disease, atrial fibrillation) in mid-life and again before death. Neuropathologists blinded to clinical data graded Braak stage (tau tangles), neuritic plaque score, cerebral amyloid angiopathy (amyloid in vessel walls) and vascular damage. Regression models were adjusted for gender, the ApoE e4 gene variant and time to death.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between mid-life vascular risk and any Alzheimer's measure. Odds ratios per one-point higher score, where above 1 means more pathology, were 1.15 for Braak stage (95% CI 0.73 to 1.82, p = 0.554), 0.86 for neuritic plaque score (0.54 to 1.37, p = 0.525) and 1.15 for amyloid in vessels (0.71 to 1.86, p = 0.575). Results stayed non-significant after adjusting for late-life risk and after weighting for who joins a brain bank. Mid-life risk was associated with vascular damage, for example cortical infarcts (odds ratio 3.99, 95% CI 1.65 to 9.65). In the weighted analysis only the link with atherosclerosis stayed significant. Late-life vascular risk was associated with a higher Braak stage (1.03, 95% CI 1.01 to 1.05, p = 0.012), but not in the weighted analysis (p = 0.206). The authors conclude that mid-life vascular risk predicted cerebrovascular but not Alzheimer's pathology.",
+    "effect": {
+      "measure": "odds ratio for a higher Braak tangle stage per one-point higher mid-life Framingham Stroke Risk Profile score (above 1 means more pathology)",
+      "value": 1.15,
+      "interval_low": 0.73,
+      "interval_high": 1.82,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "vascular risk factors",
+    "mid-life",
+    "neuropathology",
+    "Framingham Heart Study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "mid-life vascular risk factor burden"
+    },
+    {
+      "type": "method",
+      "name": "Framingham Stroke Risk Profile"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31691546/"
+  },
+  "id": "DF000000095837",
+  "url": "https://deepfind.com/r/DF000000095837",
+  "content_hash": "sha256:e0eb96a450deccb301f62718d253d2b3c5e9a09c507e0138492fb2c312404d8d",
+  "field": "Medicine"
+}

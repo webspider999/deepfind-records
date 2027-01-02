@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study is small and gives no confidence interval or power, so modest effects cannot be ruled out. The findings in men rest on about 40 people per group. Only six variants were typed, so other parts of the gene are not covered. APOE was not typed and could not be taken into account. The result covers Tibetans in one region. The authors note that other studies found links for some of these variants in Finnish and Han Chinese people. Neprilysin levels or activity were not measured."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7994707",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7994707/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "The Association between Neprilysin gene polymorphisms and Alzheimer's disease in Tibetan population.",
+      "authors": "Chen S, Mima D, Jin H, Dan Q, Wang F, Cai J et al.",
+      "journal": "Brain and behavior",
+      "year": "2021",
+      "doi": "10.1002/brb3.2002",
+      "pmid": "33314757",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, 3.3 Neprilysin polymorphism; Tables 3 to 5",
+    "evidence_quote": "However, there was no significant difference (p > .05) in genotype frequency and allele frequency distribution of the 6 SNPs between AD group and control group in the Tibetan population (p > .05) (Table 3)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-03"
+  },
+  "summary": "In a small case-control study in Tibetans (99 people with Alzheimer's disease, 113 controls), none of six neprilysin gene variants differed significantly in frequency between the groups, though two did in men alone, with no mention of correction for multiple testing (published paper).",
+  "claim": "Common variants of the neprilysin gene (rs701109, rs989692, rs9829757, rs3736187, rs1816558, rs6776185) differ in frequency between Tibetan people with sporadic Alzheimer's disease and healthy Tibetan controls.",
+  "tested_on": {
+    "description": "Tibetan people from an epidemiological study in Lhasa, China, of people aged over 50 (2011 to 2012). There were 99 patients with probable sporadic Alzheimer's disease (43 men, 56 women, mean age 68.4) and 113 age-matched controls without cognitive impairment (42 men, 71 women, mean age 67.2).",
+    "sample_size": 212,
+    "sample_unit": "people (99 with Alzheimer's disease, 113 controls)"
+  },
+  "method": {
+    "description": "Case-control genetic association study. DNA from blood was typed for six single-letter variants of the gene for neprilysin, an enzyme that breaks down amyloid beta. Genotype and allele frequencies were compared with the chi-squared test or Fisher's exact test, in everyone and then in men and women separately. Between 5 and 7 samples per variant could not be typed.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between patients and controls in genotype or allele frequency for any of the six variants. Allele p-values ran from .240 (rs701109, C allele 71.43% against 66.06%) to .797 (rs9829757). Genotype p-values ran from .480 to 1.000. In men alone two variants did differ. The C allele of rs701109 made up 75.00% of alleles in male patients and 57.50% in male controls (p = .0209), though the genotypes did not differ significantly (p = .0651). The T allele of rs3736187 made up 93.90% against 81.25% (p = .0171, genotypes p = .0323). For a third variant, rs989692, the discussion gives a borderline allele p-value of .049 in men (genotypes p = .13), which the authors call marginal. In women neither variant differed significantly (allele p = .698 and .6877). The paper mentions no correction for multiple testing. The authors conclude that the two alleles \"might be risk factors of male AD patients in the Tibetan population\" and that more ethnic groups and participants are needed."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "neprilysin",
+    "MME gene",
+    "genetic association",
+    "amyloid beta",
+    "Tibetan population"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "NEP (neprilysin)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33314757/"
+  },
+  "id": "DF000000100687",
+  "url": "https://deepfind.com/r/DF000000100687",
+  "content_hash": "sha256:5d11e8b6e2b6c236758a3f0031958770d4a38746b885ea3b2458028f8e443a29",
+  "field": "Medicine"
+}

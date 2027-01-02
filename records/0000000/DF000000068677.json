@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers the phase before and around the point where amyloid becomes abnormal, not later stages, in which other studies found faster shrinkage. Only the basal forebrain and hippocampus were measured. The authors say that MRI volumes do not pick up subtle damage to nerve cells or synapses and vary more in small regions. Tau and inflammation were not assessed. The groups were defined afterwards from the scans, and all stayed free of dementia. The volunteers were healthy and well educated, so other populations may differ."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12305117",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12305117/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Amyloid accumulation, brain atrophy, and cognitive decline in emergent Alzheimer's disease.",
+      "authors": "Xia Y, Bourgeat P, Doré V, Fripp J, Lim YY, Laws SM et al.",
+      "journal": "Alzheimer's & dementia (Amsterdam, Netherlands)",
+      "year": "2025",
+      "doi": "10.1002/dad2.70155",
+      "pmid": "40735048",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results; Table 2",
+    "evidence_quote": "No significant differences in rate of volume loss in either BF subregion or the hippocampus was detected between groups (Figure 2)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "In older Australians without cognitive impairment, the 65 whose brain amyloid rose from low to abnormal did not lose basal forebrain or hippocampal volume significantly faster than the 328 whose amyloid stayed low, though their memory scores changed slightly less favourably (published paper).",
+  "claim": "In cognitively unimpaired older people with low brain amyloid at the start, those whose amyloid then rises to an abnormal level lose volume in the basal forebrain and hippocampus faster than those whose amyloid stays low.",
+  "tested_on": {
+    "description": "People over 60 without cognitive impairment (408 selected; mean age 71.6, 58.6% female) from the Australian AIBL study of ageing, all below 15 Centiloids on an amyloid PET scan at the start. In 65 amyloid rose to 20 Centiloids or more, called emergent Alzheimer's disease by the authors. In 328 it stayed below 15. A further 15 in between were excluded.",
+    "sample_size": 393,
+    "sample_unit": "people (65 with rising amyloid, 328 with stable low amyloid)"
+  },
+  "method": {
+    "description": "Retrospective analysis of a long-running cohort, with up to 15 years of repeated amyloid PET, MRI and cognitive tests (mean follow-up 8.7 years in the rising group, 6.5 in the stable group). Volumes of two parts of the basal forebrain (Ch4p and Ch1/Ch2, areas rich in cells that use acetylcholine) and of the hippocampus were measured on MRI. Rates of change were compared with mixed-effects models adjusted for age, sex and education.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in the rate of volume loss between the groups. For the group-by-time term (standardised, negative means faster loss with rising amyloid) the values were −0.044 (SE 0.056, p = 0.429) for Ch4p, −0.040 (SE 0.045, p = 0.378) for Ch1/Ch2 and −0.006 (SE 0.045, p = 0.895) for the hippocampus. Effect sizes were very small (Cohen's d 0.062 or less). Amyloid itself rose by 4.326 Centiloids a year in one group and changed by −0.032 a year in the other. Memory differed slightly but significantly (p = 0.006, d = 0.189). The stable group improved a little, and the rising group did not. Attention and executive function did not differ significantly. Within the rising group, faster Ch4p loss was correlated with worse change in memory (r = 0.31, p = 0.013) and attention (r = 0.31, p = 0.014). Other amyloid cut-offs (15 and 25 Centiloids) gave consistent results. The authors conclude that early amyloid build-up occurs \"in the absence of measurable accelerated atrophy in the BF or hippocampus\" (BF is the basal forebrain)."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid beta",
+    "preclinical Alzheimer's disease",
+    "basal forebrain",
+    "hippocampus",
+    "brain atrophy",
+    "MRI",
+    "AIBL"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "method",
+      "name": "MRI volumetry"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40735048/"
+  },
+  "id": "DF000000068677",
+  "url": "https://deepfind.com/r/DF000000068677",
+  "content_hash": "sha256:0a07eff377bd1ae2c6c9edeec6410245d578df87136c615a07c8998abd3f75f0",
+  "field": "Medicine"
+}

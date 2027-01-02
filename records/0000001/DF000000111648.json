@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "Vitamin D3 2000 IU and omega-3 1 g a day were each tested against placebo on change in a cognitive score over 2.8 years in healthy people aged 60 or older; neither slowed decline significantly, and omega-3 did worse on one secondary test (3,424 enrolled, registry entry and published papers).",
+  "claim": "Vitamin D3 2000 IU a day, or marine omega-3 fatty acids 1 g a day, slows cognitive decline (global score of eight telephone tests over 2.8 years) more than placebo in generally healthy people aged 60 or older (VITAL-Cog).",
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "cognitive decline",
+    "prevention",
+    "vitamin D",
+    "omega-3 fatty acids",
+    "dietary supplement"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Vitamin D3"
+    },
+    {
+      "type": "drug",
+      "name": "Omega-3 Fatty Acids"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Decline"
+    }
+  ],
+  "id": "DF000000111648",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers one dose of each supplement over two to three years in mostly healthy, well-educated people, few of whom were short of vitamin D or omega-3. People could take up to 800 IU a day of their own vitamin D during the trial, which narrows the contrast with placebo; they were asked not to take their own omega-3. The authors say the follow-up may have been too short, and the decline too small, to find a modest effect. Only 2,483 of the 3,424 people had both tests, by the published papers. It says nothing about people who already have memory problems, mild cognitive impairment or dementia. The omega-3 result is published separately (PMID 35415212)."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "A Large Randomized Trial of Vitamin D, Omega-3 Fatty Acids and Cognitive Decline",
+      "officialTitle": "A Large Randomized Trial of Vitamin D, Omega-3 Fatty Acids and Cognitive Decline",
+      "enrollmentInfo": {
+        "count": 3424,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-04-21",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01669915",
+    "record_id": "NCT01669915",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 34853363",
+    "evidence_quote": "Change in Global Composite Score for Cognitive Decline"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-12-31"
+  },
+  "tested_on": {
+    "description": "3,424 people aged 60 or older in the United States who took part in the larger VITAL trial, had no history of cancer, heart disease or stroke, and agreed to telephone tests. They were not chosen for memory problems or Alzheimer's disease, and no test for the disease is mentioned. About half had some post-college study.",
+    "sample_size": 3424,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Randomised, triple-blind, factorial: vitamin D3 2000 IU a day with omega-3 (one 1 g fish oil capsule a day with 465 mg EPA and 375 mg DHA), vitamin D3 with omega-3 placebo, omega-3 with vitamin D placebo, or both placebos. Eight cognitive tests by telephone at the start and again after 2.8 years on average. Each supplement was compared with its own placebo across the whole group.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean change in the global score over 2.8 years (average of standardised scores of eight tests; higher is better): vitamin D3 -0.24 (n=1,710), its placebo -0.25 (n=1,714); omega-3 -0.25 (n=1,699), its placebo -0.24 (n=1,725). Difference in the yearly rate of change, supplement minus placebo: vitamin D3 0.01 (95% CI -0.01 to 0.02; p=0.31), omega-3 -0.01 (95% CI -0.02 to 0.003; p=0.14); neither statistically significant. Secondary results (threshold for significance set at 0.0167): on general cognition (TICS, 0 to 41, higher is better) the yearly change was significantly worse with omega-3 than with placebo, difference -0.10 points a year (95% CI -0.17 to -0.04; p=0.003); the memory score leaned the same way without reaching that threshold (p=0.03), and executive function showed no significant difference (p=0.68). Vitamin D3 showed no significant difference on any of the three. The published paper on vitamin D3, which pools this trial with a smaller one, reports a slower decline with vitamin D3 among Black participants (0.04 a year, 95% CI 0.01 to 0.08), a planned subgroup analysis that the authors want confirmed. Deaths listed in the entry: 41 of 1,710 with vitamin D3 and 26 of 1,714 with its placebo; 42 of 1,699 with omega-3 and 25 of 1,725 with its placebo. Serious adverse events: 138 of 1,710 and 117 of 1,714; 134 of 1,699 and 121 of 1,725. The entry posts no test for these counts."
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01669915",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34853363/"
+  },
+  "url": "https://deepfind.com/r/DF000000111648",
+  "content_hash": "sha256:fa514d5e558bcfc81ce1a2a154240b691ea6af672f19f4685194c562480bdcbf"
+}

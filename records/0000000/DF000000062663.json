@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say the impairment and dementia groups were arguably too small. Doctors had used the test results and the scans to make the diagnoses, so accuracy may be overestimated. The authors suggest that routine clinic scans and the segmentation software may have hidden real differences. The result does not cover other MRI measures or software, prediction of later decline, or diagnoses confirmed by biomarkers."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11061200",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11061200/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Combining neuropsychological assessment and structural neuroimaging to identify early Alzheimer's disease in a memory clinic cohort.",
+      "doi": "10.1002/brb3.3505",
+      "pmid": "38688879"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section 3.2.3",
+    "evidence_quote": "Combining the neuropsychological and MRI measures improved group membership prediction over the MRI measures alone but did not improve group membership prediction over the neuropsychological measures alone."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "In a memory clinic study, adding automated MRI volumes of three memory-related brain regions to neuropsychological tests did not significantly improve sorting people into healthy, memory-complaint, mild impairment or Alzheimer's dementia groups (published paper).",
+  "claim": "Adding automated MRI volumes of the entorhinal cortex, transentorhinal cortex and hippocampus to neuropsychological tests improves the identification of amnestic mild cognitive impairment and mild Alzheimer's dementia over the tests alone.",
+  "tested_on": {
+    "description": "People aged 50 or over in Melbourne, Australia: 40 healthy controls, 38 patients with memory complaints but normal tests, 16 with amnestic mild cognitive impairment and 16 with mild probable Alzheimer's dementia. Patients came from the records of one hospital clinic (2006 to 2018). Diagnoses were clinical, without amyloid scans or other disease-specific markers.",
+    "sample_size": 110,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Diagnostic comparison using clinic records and recruited controls. People had Wechsler intelligence and memory tests and a 1.5 or 3.0 T MRI scan. Software (ASHS-T1) measured the brain volumes. Three statistical models predicted the diagnostic group: tests only (processing speed and general memory), MRI only, and both together. A likelihood-ratio test compared the combined model with each single one.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports that the combined model did not significantly improve prediction over the neuropsychological tests alone (p = .199). It did improve on MRI alone (p = 7.0E-21). Overall accuracy was 0.70 with tests alone (95% CI 0.60 to 0.78), 0.54 with MRI alone (0.44 to 0.63) and 0.73 with both (0.64 to 0.81). For mild cognitive impairment, accuracy was 0.31 with tests alone, 0.06 with MRI alone and 0.31 with both. For Alzheimer's dementia it was 0.60 with tests alone (0.32 to 0.84), 0.56 with MRI alone and 0.80 with both (0.52 to 0.96). In the combined model none of the three volumes was a significant predictor. In group averages, hippocampal and transentorhinal volumes were smaller in both patient groups than in healthy controls. The authors conclude that the MRI volumes \"contributed no diagnostic value over and above the determinations made through neuropsychological assessment\".",
+    "p_value": 0.199
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "MRI",
+    "hippocampal volume",
+    "neuropsychological tests",
+    "diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "automated MRI volumetry of mesial temporal regions (ASHS-T1)"
+    },
+    {
+      "type": "method",
+      "name": "neuropsychological assessment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38688879/"
+  },
+  "id": "DF000000062663",
+  "url": "https://deepfind.com/r/DF000000062663",
+  "content_hash": "sha256:056111828ea9699ee4c3ffc3457a420bfaab53a865f5455e78289008f46da9b6",
+  "field": "Medicine"
+}

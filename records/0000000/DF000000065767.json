@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only common variants in people of European ancestry were tested. The authors call the sample modest for this kind of study and say larger samples could still find variants, so small effects are not ruled out, and neither are rare variants. The rating scale measures dementia severity in general and has floor and ceiling effects. Diagnosis was clinical, and in the ADNI patients with spinal fluid data some had no sign of amyloid or tau, so some may not have had Alzheimer's disease. The result is about speed of decline in patients, not about the risk of getting the disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11717250",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11717250/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Patient stratification by genetic risk in Alzheimer's disease is only effective in the presence of phenotypic heterogeneity.",
+      "authors": "Euesden J, Ali M, Robins C, Surendran P, Gormley P, Alzheimer’s Disease Neuroimaging Initiative (ADNI) et al.",
+      "journal": "PloS one",
+      "year": "2025",
+      "doi": "10.1371/journal.pone.0310977",
+      "pmid": "39787209",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, GWAS of cognitive decline",
+    "evidence_quote": "These results provided no evidence for large-effect, common-variant loci involved in the rate of memory decline, suggesting that patient stratification based on common genetic risk factors for progression may have limited utility."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "Genome-wide association study in four pooled cohorts: no common genetic variant reached genome-wide significance for association with the rate of decline on the Clinical Dementia Rating in patients with Alzheimer's disease (7241 people, published paper).",
+  "claim": "Common genetic variants are associated, at genome-wide significance, with how fast people with Alzheimer's disease decline on the Clinical Dementia Rating Sum of Boxes.",
+  "tested_on": {
+    "description": "7241 patients of European ancestry with clinically defined Alzheimer's disease: 1842 from two phase 3 trials of rosiglitazone, 878 from ADNI, 3608 from the National Alzheimer's Coordinating Center and 913 from the Knight Alzheimer's Disease Research Center. Mean age at baseline was 73.7 to 83.77 years by cohort.",
+    "sample_size": 7241,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-only genome-wide association study on already collected data. For each patient the rate of change on the Clinical Dementia Rating Sum of Boxes (higher is worse) was estimated with a mixed model. 7,454,167 variants with a frequency above 1% were tested in each cohort by linear regression, adjusted for ancestry, baseline score, age, gender and education, and the four cohorts were combined by meta-analysis. The significance threshold was 5×10⁻⁸. Polygenic risk scores and Mendelian randomisation with protein data were added.",
+    "design": "genome-wide association study"
+  },
+  "outcome": {
+    "description": "The published paper reports that no variant reached genome-wide significance in any single cohort or in the combined analysis. Of 68 known Alzheimer's risk variants that could be tested, 13 had p < 0.05 and none had p < 0.001. The share of variation in decline explained by common variants was estimated at 0.0452 (standard error 0.0545). No protein in brain, cerebrospinal fluid or plasma was significant after correction in Mendelian randomisation. A polygenic score for Alzheimer's risk just missed the paper's threshold of 0.001 in the combined cohorts (p = 0.0011), but was associated with faster decline in ADNI alone (p = 8.6×10⁻⁶), which the authors put down to APOE ε4. In a separate follow-up test in ADNI, outside the genome-wide scan, the number of APOE ε4 alleles was associated with decline (p = 1.65×10⁻⁸). The authors conclude that there is no evidence for large genetic effects on the rate of cognitive decline in patients."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "genome-wide association study",
+    "cognitive decline",
+    "disease progression",
+    "polygenic risk score"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "common genetic variants"
+    },
+    {
+      "type": "method",
+      "name": "genome-wide association study"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39787209/"
+  },
+  "id": "DF000000065767",
+  "url": "https://deepfind.com/r/DF000000065767",
+  "content_hash": "sha256:ee13a45ce32fab51bb155302c747d6cf865779fe0ff87597df693848c418a2e6",
+  "field": "Medicine"
+}

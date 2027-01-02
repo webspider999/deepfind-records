@@ -1,0 +1,113 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Treatment was not assigned at random, and dose, duration and overlap of the medicines were not controlled. The combination group had more strokes (20.8% against 8.8%) and more diabetes. Only people with a second MMSE were included, so those who worsened quickly or changed hospital may be missing. The authors note that testing six subscales raises the issue of multiple comparisons. The result does not cover severe dementia, nootropics used alone, or more sensitive tests of thinking. Side effects are not reported."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9409895",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9409895/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Effectiveness of Nootropics in Combination with Cholinesterase Inhibitors on Cognitive Function in Mild-to-Moderate Dementia: A Study Using Real-World Data.",
+      "authors": "Kang M, Lee DB, Kwon S, Lee E, Kim WJ",
+      "journal": "Journal of clinical medicine",
+      "year": "2022",
+      "doi": "10.3390/jcm11164661",
+      "pmid": "36012898",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.2",
+    "evidence_quote": "A linear mixed-effects model analysis with the MMSE total score as the dependent variable also revealed no significant treatment-by-time interaction (F = 1.48, df = 1581, p = 0.224)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-08"
+  },
+  "summary": "In Korean hospital records of 583 people with dementia, adding nootropics to a cholinesterase inhibitor was not associated with significantly less decline in total MMSE score after about a year than the inhibitor alone, though language scores declined less in Alzheimer's (published paper).",
+  "claim": "In people with mild-to-moderate dementia, adding a prescribed nootropic (choline alfoscerate, ginkgo biloba extract, acetyl-L-carnitine, nicergoline or oxiracetam) to a cholinesterase inhibitor is associated with less decline on the MMSE over about 1 year than a cholinesterase inhibitor alone.",
+  "tested_on": {
+    "description": "583 patients aged 60 to 89 of a Korean university health system, starting their first cholinesterase inhibitor between 2012 and 2015, with an MMSE score of 10 to 26. Mean age was 75.5 years. Main diagnoses were Alzheimer's dementia (447), vascular dementia (80) and other dementia (56).",
+    "sample_size": 583,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective comparison of electronic medical records: 410 people on a cholinesterase inhibitor only and 173 who were also prescribed at least one nootropic. The MMSE (higher is better) was taken at the start and 300 to 400 days later. A mixed-effects model, adjusted for age, sex and other illnesses, compared the change in the total score and in six subscale scores. Each dementia type was also analysed separately.",
+    "design": "retrospective cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports a mean change in MMSE total score of -1.13 on a cholinesterase inhibitor alone and -0.71 with a nootropic added, which was not a statistically significant difference (F = 1.48, p = 0.224). In Alzheimer's dementia the changes were -1.30 and -0.75 (F = 2.10, p = 0.148). The total score also did not differ significantly in vascular dementia (p = 0.540) or other dementia (p = 0.906). In the whole group no subscale differed significantly. In Alzheimer's dementia the language subscale did, with a change of -0.34 on the inhibitor alone and 0.04 with a nootropic (F = 6.86, p = 0.009). This held in people who took their medicines regularly (p = 0.002). In vascular dementia the attention and calculation subscale favoured the combination (p = 0.038). Among people with Alzheimer's dementia on a combination, the total score fell less with choline alfoscerate (-0.28) or ginkgo biloba extract (-0.51) than with the other nootropics (-2.81, p = 0.006); this did not compare them with the inhibitor alone. The authors conclude that there was partial effectiveness on some cognitive domains in Alzheimer's dementia and that well-controlled studies are needed.",
+    "p_value": 0.224
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "nootropics",
+    "choline alfoscerate",
+    "ginkgo biloba",
+    "cholinesterase inhibitors",
+    "add-on treatment",
+    "MMSE"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "choline alfoscerate"
+    },
+    {
+      "type": "drug",
+      "name": "ginkgo biloba extract"
+    },
+    {
+      "type": "drug",
+      "name": "acetyl-L-carnitine"
+    },
+    {
+      "type": "drug",
+      "name": "nicergoline"
+    },
+    {
+      "type": "drug",
+      "name": "oxiracetam"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36012898/"
+  },
+  "id": "DF000000107962",
+  "url": "https://deepfind.com/r/DF000000107962",
+  "content_hash": "sha256:27df993e11a3fa48958be79c850840f90a7353e87ab21f4d40edb69edf181199",
+  "field": "Medicine"
+}

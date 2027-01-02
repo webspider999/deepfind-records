@@ -1,0 +1,105 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is about the inherited integrated form of the virus, present from birth in about 1% of people, and not about an ordinary acquired herpesvirus 6 infection, which almost everyone in the cohort had. The assay did not separate the 6A and 6B types of the virus, which the authors say could matter biologically. The confidence intervals leave a rise in Alzheimer's risk of up to about 40% possible, so a modest effect is not ruled out. Only 49 Alzheimer's cases occurred in carriers. Inflammation markers were measured once, at recruitment. UK Biobank volunteers are healthier and better off than the general population, and 92.9% were of white British ethnicity, so the authors say the results cannot be generalised beyond populations of mostly European ancestry. No cerebrospinal fluid was available, so brain inflammation itself was not measured."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13424958",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13424958/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Associations of Inherited Chromosomally-Integrated Human Herpesvirus 6 With Dementia Incidence, Inflammation, and Other Dementia Risk Factors in the UK Biobank.",
+      "authors": "Qiya Z, Mandic M, Waterboer T, Ruijie X, Brenner H, Schöttker B",
+      "journal": "Journal of medical virology",
+      "year": "2026",
+      "doi": "10.1002/jmv.71085",
+      "pmid": "42533535",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Longitudinal Associations of iciHHV-6 Status With Dementia Outcomes, and Table 5",
+    "evidence_quote": "All potential associations between iciHHV‐6 and dementia outcomes were not statistically significant in all of the tested models (Table 5)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-08"
+  },
+  "summary": "UK Biobank cohort of 247,731 adults followed a median of 13.6 years: carrying inherited chromosomally-integrated human herpesvirus 6 showed no statistically significant association with the incidence of Alzheimer's dementia (published paper).",
+  "claim": "Testing positive for inherited chromosomally-integrated human herpesvirus 6, that is the virus's DNA built into the chromosomes of every cell and passed on from a parent, raises the incidence of Alzheimer's dementia in middle-aged and older adults.",
+  "tested_on": {
+    "description": "247,731 UK Biobank participants recruited in England, Scotland and Wales between March 2006 and October 2010, aged 55 to 69 years at recruitment, 53.3% women, 92.9% of European British ethnicity. 3,388 of them (1.4%) tested positive for the integrated virus. During follow-up 6,615 were diagnosed with dementia of any cause, 3,340 with Alzheimer's dementia and 1,708 with vascular dementia; 49 of the Alzheimer's cases were in virus carriers.",
+    "sample_size": 247731,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study using UK Biobank data. Integrated virus status was determined for all participants by TaqMan qPCR targeting the U7 and DR1 regions of the viral genome against a human beta-globin reference; only samples scored likely positive counted as positive. Dementia diagnoses came from linked National Health Service hospital, primary care, death and cancer records over a median of 13.6 years. Cox proportional hazards regression gave hazard ratios for all-cause dementia, Alzheimer's dementia and vascular dementia. Five models adjusted in turn for sociodemographic factors, then APOE e4 status and telomere length, then lifestyle, then diseases and physical function, and finally C-reactive protein. Antibody responses to the viral antigens IE1A, IE1B and p101k, inflammation markers and other dementia risk factors were examined cross-sectionally.",
+    "design": "prospective cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the associations between the integrated virus and the dementia outcomes was statistically significant, in any of the five models. For Alzheimer's dementia the hazard ratio was 1.05 (95% CI 0.80 to 1.40) adjusted for sociodemographic factors and 1.03 (95% CI 0.78 to 1.37) in the fullest model. For dementia of any cause it was 1.10 (95% CI 0.91 to 1.34) and 1.08 (95% CI 0.89 to 1.32), and for vascular dementia 1.04 (95% CI 0.70 to 1.54) and 1.01 (95% CI 0.68 to 1.49). The assay worked as intended: carriers had higher antibody responses to the viral antigens IE1A (p = 0.002) and IE1B (p < 0.001), though not to p101k (p = 0.160). Against the inflammation hypothesis, carriers had lower C-reactive protein (p = 0.029) and 10% lower odds of subclinical inflammation (odds ratio 0.90, 95% CI 0.82 to 0.98), with no significant difference in the other inflammation markers. The authors conclude that their findings do not support suggestions that the integrated virus is a risk factor for dementia and increased inflammation.",
+    "effect": {
+      "measure": "hazard ratio for incident Alzheimer's dementia in carriers of the integrated virus compared with non-carriers, fullest adjusted model (above 1 means higher risk)",
+      "value": 1.03,
+      "interval_low": 0.78,
+      "interval_high": 1.37,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "human herpesvirus 6",
+    "infection hypothesis",
+    "inflammation",
+    "UK Biobank",
+    "cohort study"
+  ],
+  "entities": [
+    {
+      "type": "organism",
+      "name": "human herpesvirus 6"
+    },
+    {
+      "type": "other",
+      "name": "inherited chromosomally-integrated human herpesvirus 6"
+    },
+    {
+      "type": "dataset",
+      "name": "UK Biobank"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42533535/"
+  },
+  "id": "DF000000074303",
+  "url": "https://deepfind.com/r/DF000000074303",
+  "content_hash": "sha256:3787bd30022f4fe9dd89963a8039ccf5edf76c84bf9c0cadb8280a9e0c778353",
+  "field": "Medicine"
+}

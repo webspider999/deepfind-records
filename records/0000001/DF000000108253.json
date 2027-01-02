@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 82 people took the drugs, and the authors say this may have limited the power, so a benefit cannot be ruled out. Doses and uric acid levels were not available. The 75% cut-off was arbitrary. People were not assigned to the drugs by chance, and users were older, heavier and more often men, so remaining differences could have influenced the result. Smoking and alcohol were not adjusted for. The study measured cognitive change, not diagnoses of dementia or Alzheimer's disease. Other urate-lowering drugs were not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9467991",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9467991/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Association between urate-lowering therapies and cognitive decline in community-dwelling older adults.",
+      "doi": "10.1038/s41598-022-17808-6",
+      "pmid": "36097005"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; full text, section Results, Table 2",
+    "evidence_quote": "Use of ULT was not associated with reduced cognitive decline over a 5-year follow-up among community-dwelling older adults at risk of dementia."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "Cohort study: use of the gout drugs allopurinol or febuxostat was not significantly associated with slower cognitive decline over 5 years in older adults with memory complaints, at risk of dementia (1673 people, 82 of them treated, published paper).",
+  "claim": "Long-term use of urate-lowering drugs (allopurinol or febuxostat), for at least 75% of a 5-year period, is associated with slower cognitive decline than no use in community-dwelling adults aged 70 or older at risk of dementia.",
+  "tested_on": {
+    "description": "1673 people aged 70 years or older living at home in France and Monaco, with a memory complaint, a limitation in a daily activity or slow walking, from the Multidomain Alzheimer Preventive Trial (MAPT). Mean age was 75.33 years and 64.85% were women. 51 used the drugs for at least 75% of the time, 31 for less and 1591 never.",
+    "sample_size": 1673,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Observational analysis of data from a randomised prevention trial that was not designed to test these drugs. Cognition was measured by a composite of four tests (higher is better) at the start, at 6 months and yearly for 5 years. Mixed linear models compared the change between groups, adjusted for age, sex, body mass index, hypertension, diabetes, starting score and the trial's own treatments (omega 3, a lifestyle programme, both or placebo).",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference in cognitive change over 5 years between users and non-users. Against non-users, the adjusted difference was 0.144 points in favour of those treated at least 75% of the time (95% CI -0.075 to 0.363, p = 0.196). It was 0.103 points for those treated for less (-0.148 to 0.353, p = 0.421). At 3 years the adjusted difference for longer use was 0.162 (-0.011 to 0.335, p = 0.066). Within the groups, only non-users declined significantly (-0.173, -0.212 to -0.135, p < 0.0001). Change in the longer treated group was -0.088 (-0.300 to 0.124, p = 0.414). The authors conclude that use of these drugs was not associated with reduced cognitive decline in this population, and that larger studies are needed because so few people were treated.",
+    "p_value": 0.196,
+    "effect": {
+      "measure": "adjusted difference in 5-year change of the composite cognitive score, users for at least 75% of the time minus non-users (above 0 favours users)",
+      "value": 0.144,
+      "interval_low": -0.075,
+      "interval_high": 0.363,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "cognitive decline",
+    "allopurinol",
+    "febuxostat",
+    "prevention",
+    "urate-lowering therapy"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Allopurinol"
+    },
+    {
+      "type": "drug",
+      "name": "Febuxostat"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36097005/"
+  },
+  "id": "DF000000108253",
+  "url": "https://deepfind.com/r/DF000000108253",
+  "content_hash": "sha256:5b695d71c68ad85c9c5e3aed9d7f240aa6f69732da7b6088090cf907a2ed8556",
+  "field": "Medicine"
+}

@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Mice, not people: this says nothing directly about ketamine in human Alzheimer's disease. It covers one dose, 10 mg/kg, by one route, in one model, with treatment beginning at postnatal day 45 or day 119, so other doses, routes, earlier or later starts, longer dosing and other models are untested. The read-outs were auditory gap detection, startle and plaque measures in two regions, with no memory or learning task, no measure of synapse number, soluble amyloid-beta, inflammation or the mTOR pathway the authors name as a possible mechanism, so a plasticity effect without a change in these measures is not excluded. With about a dozen transgenic mice per protocol, small effects on plaque load are not ruled out, as the authors state for the acute protocol. The background strain carries mutations linked to blindness and age-related hearing loss."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11830726",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11830726/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Ketamine does not rescue plaque load or gap detection in the 5XFAD mouse model of Alzheimer's disease.",
+      "doi": "10.3389/fnagi.2025.1505908",
+      "pmid": "39963471"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, Results sections on chronic and acute dosing and on plaque load, Figures 1 to 4; section Discussion",
+    "evidence_quote": "We found that ketamine had no effect on plaque load, nor any effect on gap detection, for either acute or chronic dosing."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "Controlled mouse experiment: sub-anaesthetic ketamine at 10 mg/kg, as one dose or daily for 15 weeks, showed no statistically significant difference from saline in auditory gap detection or plaque load in 5XFAD mice, and chronic dosing raised mean plaque size in one region (published paper).",
+  "claim": "Sub-anaesthetic ketamine at 10 mg/kg into the abdomen, given either as a single dose at postnatal day 119 or daily from postnatal day 45 for 111 days, rescues or prevents auditory gap detection deficits and lowers amyloid plaque load in 5XFAD mice, compared with saline.",
+  "tested_on": {
+    "description": "Mice heterozygous for the 5XFAD transgene, which carries five familial Alzheimer's mutations, on a B6SJLF1/J hybrid background, and wild-type littermates. There were 27 5XFAD mice in all, seven females and six males in the acute protocol and six females and eight males in the chronic protocol, with 35 wild-type mice. Treatment spanned postnatal day 45 to about day 156 in the chronic protocol and day 119 to 134 in the acute protocol.",
+    "sample_size": 27,
+    "sample_unit": "5XFAD mice, split between the acute and the chronic protocol"
+  },
+  "method": {
+    "description": "Controlled animal experiment in four groups, 5XFAD and wild-type mice each given ketamine or saline into the abdomen. In the chronic protocol, baseline behaviour was recorded at postnatal day 45, then daily injections began, with testing daily for 7 days from day 60 and again at days 90, 120 and 150. In the acute protocol, a single dose followed baseline testing at day 119, with 7 days of testing over the next 2 weeks. Behaviour was auditory gap detection, in which a brief gap in continuous noise weakens the startle response to a loud sound, measured for gaps of 4, 32 and 256 milliseconds, together with pure startle amplitude and body weight. Within 24 hours of the last session, brains were stained for amyloid-beta 42, and plaque coverage, plaque density and mean plaque size were measured in primary auditory cortex, including deep layers alone, and in the caudal pontine reticular nucleus. Groups were compared with non-parametric tests, including Mann-Whitney and signed-rank comparisons corrected for multiple comparisons, with effect sizes reported.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that ketamine changed neither gap detection nor plaque load under either protocol. Gap detection at 4 and 32 milliseconds showed no treatment or genotype differences in the chronic protocol, and the group difference at 256 milliseconds followed genotype, with 5XFAD mice worsening with age, not treatment. After a single dose, no group changed significantly between baseline and the following 2 weeks, and the improvement at 4 milliseconds appeared after both saline and ketamine, so the authors read it as practice. For plaque load after chronic dosing, no measure differed in auditory cortex, including the deep layers examined separately, and the one significant treatment effect was an increase in mean plaque size in the caudal pontine reticular nucleus, which the authors call the opposite of a beneficial effect. After a single dose, plaque coverage and density in cortex were driven by sex, with more plaque in females, and the small non-significant differences favouring ketamine had effect sizes of 0.05 and 0.08, needing about five times the sample to test. Chronic ketamine did raise startle amplitude in 5XFAD mice, an effect size of 0.18 at day 120, which the authors ascribe to handling and repeated testing rather than rescue. Gap detection deficits correlated strongly with plaque load in both regions, which the authors take as confirming the measure as an early marker, and ketamine did not alter those correlations. The authors conclude that ketamine has no beneficial effect on gap detection deficits or plaque load in this model under either regimen."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "ketamine",
+    "5XFAD",
+    "amyloid plaques",
+    "gap detection",
+    "auditory cortex",
+    "startle response",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "ketamine"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid-beta 42"
+    },
+    {
+      "type": "method",
+      "name": "auditory gap detection task"
+    },
+    {
+      "type": "model",
+      "name": "5XFAD mice"
+    },
+    {
+      "type": "organism",
+      "name": "mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39963471/"
+  },
+  "id": "DF000000066446",
+  "url": "https://deepfind.com/r/DF000000066446",
+  "content_hash": "sha256:9ae4e9e24c873d931c7e63f10ada768812e760aa7f88b9b3bc6568cd2d416498",
+  "field": "Medicine"
+}

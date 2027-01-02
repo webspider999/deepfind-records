@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One variant of the gene in one population was tested. Other ABCA1 variants and other populations are not covered. The paper gives no odds ratio, confidence interval or power estimate for ABCA1, so a small association cannot be ruled out. Only 36 patients and 7 controls carried APOE e4, so the comparison among carriers is very small. Age at onset was not known and could not be studied."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3371965",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3371965/",
+    "licence": "CC BY 2.5",
+    "original_labels": {
+      "title": "The Association between Sporadic Alzheimer's Disease and the Human ABCA1 and APOE Gene Polymorphisms in Iranian Population.",
+      "authors": "Khorram Khorshid HR, Gozalpour E, Kamali K, Ohadi M, Karimloo M, Shahhosseiny MH",
+      "journal": "Iranian Red Crescent medical journal",
+      "year": "2011",
+      "doi": null,
+      "pmid": "22737475",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, Tables 4 and 5",
+    "evidence_quote": "There was no significant association between ABCA1 polymorphism and AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2011-04"
+  },
+  "summary": "Case-control study in Iran in which the ABCA1 gene variant R219K showed no statistically significant association with sporadic Alzheimer's disease, overall, by sex or by APOE e4 status, while APOE e4 did (154 patients and 162 controls, published paper).",
+  "claim": "The ABCA1 gene variant R219K is associated with sporadic Alzheimer's disease in the Iranian population.",
+  "tested_on": {
+    "description": "154 people with Alzheimer's disease, diagnosed by a psychiatrist with DSM-IV criteria (mean age 78.55 years), and 162 controls without known neuropsychiatric disease (mean age 77.14 years). They were recruited in Tehran, Iran, in 2007 and 2008. People with a family history of dementia were excluded.",
+    "sample_size": 316,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control study. DNA from blood was typed for the ABCA1 variant R219K (alleles G and A) and for the APOE e2, e3 and e4 alleles with a method that cuts amplified DNA with enzymes. Genotype and allele frequencies were compared between patients and controls with logistic regression, chi-square or Fisher's exact tests. The comparison was repeated by sex and by APOE e4 status. The groups were similar in age, sex, education and ethnic background, and no adjustment was made.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in ABCA1 R219K between patients and controls. The A allele made up 42.5% of alleles in patients and 40.4% in controls (p = 0.592). The GA genotype was found in 48.7% of patients and 45.1% of controls (p = 0.451), and the AA genotype in 18.2% and 17.9% (p = 0.696), both against GG. No significant difference appeared in women or men taken separately, or in APOE e4 carriers or non-carriers. In the same people APOE e4 was associated with Alzheimer's disease. The e3e4 genotype was found in 20.8% of patients and 3.7% of controls (odds ratio 6.52 against e3e3, 95% confidence interval 2.63 to 16.17). The authors conclude that ABCA1 was not associated with Alzheimer's disease in this population, in APOE e4 carriers or non-carriers. They note that earlier studies in other populations gave both positive and negative results.",
+    "p_value": 0.592
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "ABCA1",
+    "R219K",
+    "APOE",
+    "cholesterol",
+    "genetic association",
+    "Iran"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "ABCA1"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/22737475/"
+  },
+  "id": "DF000000078959",
+  "url": "https://deepfind.com/r/DF000000078959",
+  "content_hash": "sha256:e9e82b3af8d878206764b91c7e110ce11604d0b1765d9c363147fc73e99f784b",
+  "field": "Medicine"
+}

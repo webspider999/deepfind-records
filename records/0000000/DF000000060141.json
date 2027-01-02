@@ -1,0 +1,103 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers male veterans, mostly White, decades after the trauma, and says nothing about women, civilians or whether dementia develops later. All controls had been in the same war, and the authors note that brain injuries were likely under-reported and that a non-veteran control group is needed. Severity, number and timing of injuries were not available. Repeat amyloid scans were too few to analyse, and the brain injury group was small in the tau analysis (18 veterans). It is an observational comparison."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10578246",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10578246/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Posttraumatic Stress and Traumatic Brain Injury: Cognition, Behavior, and Neuroimaging Markers in Vietnam Veterans.",
+      "authors": "Marcolini S, Rojczyk P, Seitz-Holland J, Koerte IK, Alosco ML, Bouix S et al.",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "year": "2023",
+      "doi": "10.3233/JAD-221304",
+      "pmid": "37694363",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Conclusions; full text, section Results, Group differences in neuroimaging measures, Tables 3 and 4",
+    "evidence_quote": "Findings did not support an association between PTSD, TBI, and Alzheimer’s disease pathology based on amyloid and tau PET."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "In a comparison of older male Vietnam war veterans with post-traumatic stress disorder (PTSD), traumatic brain injury, both or neither, brain scans showed no significant group differences in amyloid (230 veterans) or tau (120 veterans), the proteins that mark Alzheimer's disease (published paper).",
+  "claim": "Older male Vietnam war veterans with PTSD, traumatic brain injury or both have more brain amyloid and more temporal lobe tau on PET than veterans with neither condition.",
+  "tested_on": {
+    "description": "Male Vietnam war veterans aged 60 to 80 years from the ADNI-DOD study, none with dementia at baseline in the sample with complete cognitive data (49 of 285 had mild cognitive impairment, 2 of them controls). Amyloid PET: 70 with PTSD, 32 with traumatic brain injury, 61 with both and 67 controls. Tau PET: 38, 18, 37 and 27.",
+    "sample_size": 230,
+    "sample_unit": "people with amyloid PET"
+  },
+  "method": {
+    "description": "Analysis of already collected ADNI-DOD data. Amyloid was measured with florbetapir PET in frontal, cingulate, parietal and temporal regions and as a cortical composite, and tau with flortaucipir PET in a temporal region, as uptake ratios (higher means more tracer uptake). The four groups were compared by analysis of covariance adjusted for age, education and scanner site, with false discovery rate correction. Tau PET was repeated after about one year in 62 veterans. Cognition, behaviour and white matter were also compared.",
+    "design": "cross-sectional comparison within a cohort study, with one-year follow-up"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant group differences in the cortical amyloid composite (mean uptake ratio 1.24 with PTSD, 1.26 with brain injury, 1.30 with both, 1.30 in controls, p = .57), in any of the four amyloid regions (p from .34 to .66) or in temporal tau (1.15, 1.18, 1.14 and 1.15, p = .68). The change in tau over about one year did not differ significantly either (p = 0.12). Other measures did differ: compared with controls, veterans with PTSD had worse naming and daily functioning, those with both conditions had worse executive functioning, and both of these groups had more neuropsychiatric disturbances. One white matter tract, the uncinate fasciculus, declined over a year in 17 veterans with PTSD but not in 15 controls (p = 0.001). The authors conclude that the findings did not support an association between PTSD, brain injury and Alzheimer's disease pathology on PET.",
+    "p_value": 0.57
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "post-traumatic stress disorder",
+    "traumatic brain injury",
+    "amyloid PET",
+    "tau PET",
+    "veterans",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "post-traumatic stress disorder and traumatic brain injury as risk factors"
+    },
+    {
+      "type": "method",
+      "name": "amyloid and tau PET"
+    },
+    {
+      "type": "condition",
+      "name": "Stress Disorders, Post-Traumatic"
+    },
+    {
+      "type": "condition",
+      "name": "Brain Injuries, Traumatic"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37694363/"
+  },
+  "id": "DF000000060141",
+  "url": "https://deepfind.com/r/DF000000060141",
+  "content_hash": "sha256:efbe40e72626df92d97a01f2630ddfe11ea7be743364267478ddb212f125c20c",
+  "field": "Medicine"
+}

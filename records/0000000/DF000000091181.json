@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The sample was small and planned to detect large differences only. The authors note that over 800 people would be needed to detect a difference as small as one reported in a larger study. It does not cover severe Alzheimer's disease, people with glaucoma, change over time in the same person, or patterns of thinning and thickening in small macular areas. Controls came from a community registry and patients from a memory clinic, and Alzheimer's disease was diagnosed clinically."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5805310",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5805310/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Evaluation of inner retinal layers as biomarkers in mild cognitive impairment to moderate Alzheimer's disease.",
+      "authors": "Lad EM, Mukherjee D, Stinnett SS, Cousins SW, Potter GG, Burke JR et al.",
+      "journal": "PloS one",
+      "year": "2018",
+      "doi": "10.1371/journal.pone.0192646",
+      "pmid": "29420642",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results",
+    "evidence_quote": "No statistically significant differences were observed between groups in thickness of NFL or GCIPL on OCTs of the macula or the optic nerve."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018"
+  },
+  "summary": "Case-control study of optical coherence tomography of the retina: thickness of the nerve fibre and ganglion cell layers did not differ significantly between people with mild cognitive impairment, mild to moderate Alzheimer's disease and cognitively normal controls (48 people, published paper).",
+  "claim": "On optical coherence tomography of the macula and optic nerve, the retinal nerve fibre layer and ganglion cell-inner plexiform layer are thinner on average in people with mild cognitive impairment or mild to moderate Alzheimer's disease than in cognitively normal people of similar age.",
+  "tested_on": {
+    "description": "15 people with mild cognitive impairment, 15 with mild to moderate Alzheimer's disease (probable Alzheimer's disease by NINCDS-ADRDA criteria) and 18 cognitively normal controls matched for age, all aged 50 or over, at one academic centre (Duke, United States). People with glaucoma, age-related macular degeneration and other major eye disease were excluded.",
+    "sample_size": 48,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional case-control study. Both eyes were scanned with Spectralis optical coherence tomography. The nerve fibre layer and the ganglion cell-inner plexiform layer were measured with the DOCTRAP software, with masked manual correction, over regions of the macula and clock hours around the optic nerve. The nerve fibre layer around the optic nerve was also measured with the Heidelberg software. Group means were compared with generalised estimating equations that allowed for two eyes per person. A separate multivariate regression related the thickness of 17 areas to the diagnosis.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the three groups in either layer. Mean global thickness for Alzheimer's disease, mild cognitive impairment and controls was 64.14, 63.71 and 64.08 for the macular ganglion cell-inner plexiform layer (p = 0.993), 39.29, 36.68 and 37.71 for the macular nerve fibre layer (p = 0.220), and 100.7, 95.69 and 97.15 for the nerve fibre layer around the optic nerve (p = 0.561). Regional comparisons adjusted for multiple testing, and the six regions measured with the Heidelberg software (p from 0.220 to 0.648), were not significant either. In the separate multivariate regression, some macular areas were significantly thinner and others significantly thicker in patients than in controls, also after correction for multiple comparisons. The authors conclude that their primary findings go against earlier reports of a thinner nerve fibre layer, and suggest that these layers may change dynamically as the disease progresses."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "optical coherence tomography",
+    "retina",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Optical coherence tomography of retinal nerve fibre layer and ganglion cell-inner plexiform layer thickness"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29420642/"
+  },
+  "id": "DF000000091181",
+  "url": "https://deepfind.com/r/DF000000091181",
+  "content_hash": "sha256:51331218551cf1a147aa19b947803ca4b372fe69ceb3cb03c9261334bc507e6e",
+  "field": "Medicine"
+}

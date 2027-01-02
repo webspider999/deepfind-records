@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In nursing home residents with dementia who resisted mouth care, adding threat-reduction techniques (MOUTh) did not significantly reduce resistance, against the same care alone; they accepted and completed care more often, a secondary result (100 enrolled, registry entry and published paper).",
+  "claim": "Managing Oral Hygiene Using Threat Reduction (MOUTh), added to evidence-based mouth care for 3 weeks, lowers care-resistant behaviour (Resistiveness to Care Scale) more, compared with evidence-based mouth care alone, in nursing home residents with dementia who resist mouth care.",
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "dementia",
+    "care-resistant behaviour",
+    "mouth care",
+    "nursing homes",
+    "non-drug treatment"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Managing Oral Hygiene Using Threat Reduction"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia",
+      "id": "MeSH:D003704"
+    }
+  ],
+  "id": "DF000000111454",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Three weeks of care given by trained research staff, not by the homes' own staff. The control group also got careful mouth care from trained people, so the result does not compare MOUTh with ordinary nursing home care. It covers people with dementia of any type who resist mouth care; no separate result is given for Alzheimer's disease. It does not cover people with swallowing problems. It is about resistance and oral health; with MOUTh, mouth care was accepted and completed more often."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Reducing Care-Resistant Behaviors During Oral Hygiene in Persons With Dementia",
+      "officialTitle": "Reducing Care-Resistant Behaviors During Oral Hygiene in Persons With Dementia",
+      "enrollmentInfo": {
+        "count": 100,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2018-06-07",
+      "phases": [
+        "NA"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01363258",
+    "record_id": "NCT01363258",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 30004139",
+    "evidence_quote": "Care-Resistant Behavior"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015-11"
+  },
+  "tested_on": {
+    "description": "100 residents of 9 nursing homes in the United States, aged 55 or older, with dementia of any type (Alzheimer's disease, vascular or Lewy body dementia among them) and identified by staff as resisting mouth care. Their dementia was moderate to severe. They had to be able to hold a toothbrush; people with swallowing problems that needed thickened liquids could not join.",
+    "sample_size": 100,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Randomised, triple-blind according to the registry entry, parallel groups. After 7 days of observed usual care, trained research staff gave everybody evidence-based mouth care twice daily for 21 days. In the MOUTh group the staff had also been trained to recognise resistance and to use techniques that lower the sense of threat, such as a calm approach at eye level, short cues, gestures, distraction and guiding hand over hand. The control group got the same mouth care without these techniques.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Completed. Posted result, primary outcome: intensity of care-resistant behaviour (Resistiveness to Care Scale, 0 to 25 observed; higher means more frequent and more intense resistance; model-based means): MOUTh 6.3 in the observation week and 4.91 at follow-up, control 4.84 and 4.42; p=0.1433 for the difference between the groups in change over time. The published paper reports that this intensity was analysed only for sessions in which resistance occurred. How often resistance occurred rose alike in both groups: from 47% to 52% of sessions with MOUTh and from 53% to 57% in the control group (p=0.8837). Oral health, a second primary outcome in the paper and secondary in the entry (Oral Health Assessment Tool, 0 to 16, higher is worse), improved in both groups with no statistically significant difference: 4.86 to 3.42 with MOUTh, 4.93 to 3.83 in the control group. Secondary results in the paper favoured MOUTh: the estimated share of attempts in which residents agreed to mouth care was 0.87 against 0.76, and the share in which it was completed 0.85 against 0.74, both statistically significant by the threshold the authors had set, and mouth care lasted significantly longer (4.96 against 4.26 minutes). The authors conclude that the techniques help staff to manage resistance, not to remove it. Serious adverse events: none in either group. The entry and the paper disagree on group sizes: 54 control and 46 MOUTh in the entry, 46 control and 54 MOUTh in the paper.",
+    "p_value": 0.1433
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01363258",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30004139/"
+  },
+  "url": "https://deepfind.com/r/DF000000111454",
+  "content_hash": "sha256:2e0e3001a4533d34d175f2690b83fe78bfa85b1de3fd2c06b7af865e2e7d1dd3"
+}

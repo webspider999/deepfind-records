@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a mouse study and does not show what happens in people. It covers amyloid-driven models only, with no tau pathology, and the authors note that the inflammasome may still matter for tau. Behaviour and memory were not measured here, so the result speaks to pathology and not to cognition. The APP/PS1 line used is a fast, overexpressing amyloid model and differs from the line used in the earlier report, and the earlier report analysed mice at 16 weeks. The absence of printed group sizes for the plaque load panels and of effect estimates or intervals means a smaller effect could have been missed. The single-cell work pooled 3 mice a genotype at each age, so it cannot show mouse-to-mouse variation. Nlrp3 was absent from conception and in every cell, which is not the same as blocking it with a drug in an adult."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10863058",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10863058/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Inflammasome signaling is dispensable for ß-amyloid-induced neuropathology in preclinical models of Alzheimer's disease.",
+      "authors": "Srinivasan S, Kancheva D, De Ren S, Saito T, Jans M, Boone F et al.",
+      "journal": "Frontiers in immunology",
+      "year": "2024",
+      "doi": "10.3389/fimmu.2024.1323409",
+      "pmid": "38352874",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, subsection on microglial caspase-1 deletion and full-body Nlrp3 deletion in APP/PS1 mice; group sizes from the legend of Figure 5",
+    "evidence_quote": "Contrasting a previous report (33), these results show that full-body Nlrp3 deletion has little measurable impact on Aβ-induced neuropathology in APP/PS1 mice."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "Deleting the Nlrp3 inflammasome gene throughout the body showed no statistically significant reduction in hippocampal or cortical amyloid plaque load or microglia numbers in APP/PS1 mice at 4, 6 and 10 months, against an earlier report in this model (14 to 23 mice a group, published paper).",
+  "claim": "Deleting the Nlrp3 inflammasome gene throughout the body lowers amyloid plaque load and microgliosis in APP/PS1 mice, as an earlier study in an APP/PS1 model reported.",
+  "tested_on": {
+    "description": "APP/PS1 mice (the Jucker line, carrying mutant human amyloid precursor protein with mutant presenilin-1) crossed with Nlrp3 knockout mice, compared with Nlrp3-sufficient APP/PS1 littermates at 4, 6 and 10 months of age. All mice were backcrossed to C57BL/6 for at least 8 generations and housed at Janssen Pharmaceutica, Belgium. The legends for this cohort do not state how many were male and how many female."
+  },
+  "method": {
+    "description": "Controlled animal experiment with a constitutive genetic deletion, so no drug or dose was given. Nlrp3 knockout mice were crossed to APP/PS1 transgenics and littermates of the four resulting genotypes were compared. Amyloid plaque load was measured by 4G8 staining in hippocampus and cortex, microglia by Iba1 counts, plaque-associated dystrophic neurites by N25 and sAPP staining, neurons by NeuN staining, and amyloid-beta 40 and 42 by biochemical measurement. Groups of 14 to 23 mice were compared by one-way analysis of variance with Sidak's test for multiple comparisons. Single-cell RNA sequencing of brain immune cells from 3 mice a genotype a time point, pooled, compared microglial states.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant differences in hippocampal or cortical amyloid plaque load between Nlrp3-sufficient and Nlrp3-deficient APP/PS1 mice at 4, 6 or 10 months. Microgliosis rose with age in APP/PS1 mice but Nlrp3 deletion did not change microglia numbers in hippocampus or cortex. At 4 months there was a trend toward fewer plaque-associated dystrophic neurites in Nlrp3 knockout APP/PS1 mice that did not reach statistical significance, with no statistically significant difference between the genotypes at the older ages. Neuron counts by NeuN staining and amyloid-beta 40 and 42 levels were similar in the two genotypes. Single-cell RNA sequencing of 40547 microglia found similar proportions of microglial states, including disease-associated microglia. The authors state that this contrasts with a previous report in APP/PS1 mice, and conclude that inflammasome activation has a negligible effect on amyloid-induced neuropathology in these models. They list possible reasons for the discrepancy, among them a different APP/PS1 strain and a different age at analysis in the earlier study."
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "NLRP3 inflammasome",
+    "neuroinflammation",
+    "microglia",
+    "APP/PS1 mice",
+    "amyloid plaques",
+    "failed replication"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "Nlrp3"
+    },
+    {
+      "type": "protein",
+      "name": "caspase-1"
+    },
+    {
+      "type": "model",
+      "name": "APP/PS1 mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38352874/"
+  },
+  "id": "DF000000060917",
+  "url": "https://deepfind.com/r/DF000000060917",
+  "content_hash": "sha256:2066c436e9f6d26a336fb510520e698c342687e686ce2f02d0a51a272cc34175",
+  "field": "Medicine"
+}

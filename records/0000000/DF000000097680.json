@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Small and short: 19 and 17 people and 8 weeks, with no estimate of how large a cognitive effect could have been missed. Only people without a smell disorder took part, so the result may not hold for others with the disease, as the authors say. Most took anti-dementia drugs, which may have influenced the scores. The text does not say whether patients, caregivers or raters knew the group. The result covers cedar fragrance in this form only and no other scents or ways of smell stimulation."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7292212",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7292212/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Examination of the influence of cedar fragrance on cognitive function and behavioral and psychological symptoms of dementia in Alzheimer type dementia.",
+      "authors": "Takahashi Y, Shindo S, Kanbayashi T, Takeshima M, Imanishi A, Mishima K",
+      "journal": "Neuropsychopharmacology reports",
+      "year": "2020",
+      "doi": "10.1002/npr2.12096",
+      "pmid": "32037737",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results; Abstract",
+    "evidence_quote": "There was no significant difference between the intervention group and the control group in ADAS‐cog score (Figure 2C)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-03"
+  },
+  "summary": "Randomised trial: 8 weeks of cedar fragrance did not significantly change cognition (ADAS-cog) against the same product without fragrance in Alzheimer type dementia, although behavioural symptoms and caregiver burden improved (19 and 17 people, published paper).",
+  "claim": "Exposure to cedar fragrance for 8 weeks improves cognitive function, measured by ADAS-cog, compared with the same product without fragrance in people with Alzheimer type dementia and an intact sense of smell.",
+  "tested_on": {
+    "description": "Outpatients in Japan with probable Alzheimer type dementia (NINCDS/ADRDA criteria), mostly mild to moderate, who passed a smell test: 19 in the fragrance group (mean age 76.2 years) and 17 in the control group (75.8 years). Most took anti-dementia medication: 15 of 19 and 14 of 17.",
+    "sample_size": 36,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Randomised controlled trial. After a 4 week lead-in, homes were given a disinfecting ethanol as a room diffuser and as a spray for clothing and bedding. It held cedar leaf fragrance in one group and no added fragrance in the other. Anti-dementia drugs were continued unchanged. Cognition (ADAS-cog), behavioural symptoms (NPI) and caregiver burden (J-ZBI) were rated at the start and at 4 and 8 weeks and compared with Student's t test.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference in the cognitive score ADAS-cog between the cedar fragrance group and the control group. The text gives no scores, p-value or interval for it. The two other measures favoured the fragrance. The behavioural symptom score (NPI) and the caregiver burden score (J-ZBI) were significantly lower than in the control group at 4 and 8 weeks, where lower is better. Among the NPI items, agitation, anxiety and irritability differed significantly. No subjects complained of discomfort from the fragrance. The authors conclude that cedar fragrance can improve behavioural symptoms and reduce caregiver burden, and that their results did not show an improvement in cognitive function. They note that the fragrance also reached the caregivers, which may have contributed to the better ratings of behaviour and burden."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "aromatherapy",
+    "cedar fragrance",
+    "cognition",
+    "behavioural symptoms"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "cedar fragrance"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32037737/"
+  },
+  "id": "DF000000097680",
+  "url": "https://deepfind.com/r/DF000000097680",
+  "content_hash": "sha256:4cbeb052dcec0beee16ffb69da727c9195abe01b3e129b0ef21738cde1177dd2",
+  "field": "Medicine"
+}

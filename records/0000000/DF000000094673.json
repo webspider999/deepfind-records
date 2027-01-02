@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call this a preliminary study and say it was underpowered, so it does not show that lithium leaves GSK3 unchanged. Plasma lithium stayed below the levels reached in the rats. There was no placebo group and full samples came from five people. Only markers in blood cells, isolated with one procedure and read mostly by immunoblot, were tested. Brain GSK3, memory, thinking and progression to dementia were not measured as outcomes in the volunteers. Higher doses and longer treatment are not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6610581",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6610581/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Recruitment, Retainment, and Biomarkers of Response; A Pilot Trial of Lithium in Humans With Mild Cognitive Impairment.",
+      "authors": "Duthie A, van Aalten L, MacDonald C, McNeilly A, Gallagher J, Geddes J et al.",
+      "journal": "Frontiers in molecular neuroscience",
+      "year": "2019",
+      "doi": "10.3389/fnmol.2019.00163",
+      "pmid": "31316348",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Does Lithium Affect GSK3 Biomarkers in Human PBMCs",
+    "evidence_quote": "There was no difference between GSK3 biomarkers in MCI and control PBMC preparations and no significant effect of chronic lithium on the robust GSK3 biomarkers, indicating that the dose reached may not be sufficient to modify these markers."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "Uncontrolled pilot study: in people with mild cognitive impairment, lithium tablets raised stepwise to 400 mg a day did not significantly change GSK3 enzyme markers in blood cells, and the cell samples varied too much to be a reliable measure (5 people with full samples, published paper).",
+  "claim": "Markers of the enzyme GSK3 measured in peripheral blood mononuclear cells can show that lithium, raised stepwise from 100 to 400 mg a day over 9 weeks, inhibits GSK3 in people with mild cognitive impairment.",
+  "tested_on": {
+    "description": "11 people over 55 with mild cognitive impairment by Petersen's criteria, a condition with a high risk of progression to Alzheimer's disease, recruited in Tayside, Scotland. Six withdrew from the lithium phase. Five gave all eight blood cell samples.",
+    "sample_size": 5,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Open pilot study without a placebo group. Volunteers took lithium tablets at 100, then 200, then 400 mg a day for 3 weeks each, followed by a 3-week washout. Mononuclear cells were isolated from blood at baseline, 1 and 3 weeks after each dose change, and after washout. Phosphorylation of GSK3 and of the related protein PKB was measured by immunoblot and GSK3 activity by immunoprecipitation assay. Lithium in plasma was measured at the same visits. A separate arm compared the markers between people with mild cognitive impairment and controls. The markers had first been tried out in male Wistar rats given a single lithium injection.",
+    "design": "uncontrolled pilot study with a supporting animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant effect of lithium on the phosphorylation of GSK3 or PKB, or on the activity of either form of GSK3 (p > 0.05). At 400 mg a day plasma lithium was 0.33 to 0.61 mmol/l. The blood cell samples were very uneven, also within one person: 13 of the 45 samples taken without lithium (the separate arm and the baseline visits) had noticeable protein degradation. In the separate arm the marker did not differ significantly between mild cognitive impairment and controls either (ratio 0.0295 against 0.0283, p > 0.05). In rats, a single lithium injection did raise GSK3 beta phosphorylation and lower its activity in blood cells (p < 0.05), but no marker changed significantly in the brain regions studied. Of the 11 volunteers, 6 reported side effects and 6 withdrew, 4 of them because of side effects. None of the events was serious. The authors conclude that they failed to establish a panel of GSK3 markers to track early disease or drug response, mainly because of the poor quality of marker detection in these cells."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "lithium",
+    "GSK3",
+    "blood biomarkers",
+    "pilot study"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "lithium"
+    },
+    {
+      "type": "protein",
+      "name": "glycogen synthase kinase-3"
+    },
+    {
+      "type": "condition",
+      "name": "mild cognitive impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31316348/"
+  },
+  "id": "DF000000094673",
+  "url": "https://deepfind.com/r/DF000000094673",
+  "content_hash": "sha256:2cd53c234519c245ff723727715c7118969d802b8319470dafe5f6a13e9e12f4",
+  "field": "Medicine"
+}

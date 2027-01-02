@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers pattern visual evoked potentials only. Flash visual evoked potentials were not recorded, which the authors name as a limitation. Only mild-to-moderate disease was studied, at one time point, and the authors say severe stages may show further changes. The study was small, gives no interval for the group comparison, and does not rule out a smaller difference. The controls were matched for sex but were younger on average (64.0 against 75.9 years); the authors found no significant correlation of latencies with age in either group."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3864196",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3864196/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "Comparison of visual evoked potentials and retinal nerve fiber layer thickness in Alzheimer's disease.",
+      "authors": "Kromer R, Serbecic N, Hausner L, Froelich L, Beutelspacher SC",
+      "journal": "Frontiers in neurology",
+      "year": "2013",
+      "doi": "10.3389/fneur.2013.00203",
+      "pmid": "24379800",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results",
+    "evidence_quote": "We found no significant difference between the VEP latencies of the AD patients and those of the control patients."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "In a case-control study, pattern visual evoked potential latencies (timing of the brain's response to a checkerboard) showed no statistically significant difference between people with mild-to-moderate Alzheimer's disease and healthy controls (44 people, published paper).",
+  "claim": "The N75 and P100 latencies of the pattern visual evoked potential differ between people with mild-to-moderate Alzheimer's disease and sex-matched healthy controls.",
+  "tested_on": {
+    "description": "22 people with mild-to-moderate Alzheimer's disease (42 eyes, mean age 75.9 years, 14 women) diagnosed at a memory clinic in Mannheim, Germany, and 22 sex-matched healthy controls (43 eyes, mean age 64.0 years). People with glaucoma, high myopia, earlier eye surgery or abnormal visual fields were not included.",
+    "sample_size": 44,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control study at one time point. Pattern-reversal visual evoked potentials were recorded with large (1 degree) and small (0.25 degree) checks, and the N75 and P100 latencies were measured. Retinal nerve fibre layer thickness was measured by spectral domain optical coherence tomography with eye tracking. The mean of both eyes was used. Latencies were compared between groups and correlated with nerve fibre layer thickness in the patients, with Bonferroni correction.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in N75 or P100 latencies between people with Alzheimer's disease and controls (P > 0.05). It shows the group values only in a figure. All patients had values within the 95% reference interval taken as normal. In the patients, latencies did not correlate significantly with global retinal nerve fibre layer thickness (N75: r = 0.271, P = 0.222; P100: r = 0.322, P = 0.144) or with any single sector of it. They also did not correlate significantly with the MMSE score, a test of cognition (group mean 22.59). The nerve fibre layer itself was marked as pathologic in 32 of 42 patient eyes (76.19%). The authors conclude that pattern visual evoked potentials \"may not be useful for diagnosing AD\"."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "visual evoked potentials",
+    "retinal nerve fibre layer",
+    "optical coherence tomography",
+    "diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "pattern visual evoked potential"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/24379800/"
+  },
+  "id": "DF000000081675",
+  "url": "https://deepfind.com/r/DF000000081675",
+  "content_hash": "sha256:5b2971fe6b5ba1dbe4393df5be9262b5f0a1c88443f2a1572eacd652e69065af",
+  "field": "Medicine"
+}

@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors name the small number of subjects, the lack of long-term follow-up and the lack of an objective measure of how well patients kept to the exercise. They suggest that 12 weeks, exercise without resistance and training of the legs only may have been too little to build muscle mass in the whole body. The sample size was calculated for hip strength, not muscle mass. Only women with moderate disease in one hospital were studied. Walking, daily function and cognition after the exercise were not reported."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8227277",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8227277/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "A Simple Bedside Exercise Method to Enhance Lower Limb Muscle Strength in Moderate Alzheimer's Disease Patients with Sarcopenia.",
+      "authors": "Yun JH, Kim DH, Chang MC",
+      "journal": "Healthcare (Basel, Switzerland)",
+      "year": "2021",
+      "doi": "10.3390/healthcare9060680",
+      "pmid": "34200042",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Results; numbers in full text, section Results, Table 2",
+    "evidence_quote": "However, no significant differences in SMI were found between the two groups."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-06"
+  },
+  "summary": "In a small randomised trial, 12 weeks of balloon kicking in bed did not significantly raise muscle mass against a control group in women with moderate Alzheimer's disease and muscle loss, although leg strength rose significantly (26 people, published paper).",
+  "claim": "Kicking a hanging balloon while lying in bed, 30 minutes a day on five days a week for 12 weeks, increases skeletal muscle mass compared with a control group in women with moderate Alzheimer's disease and sarcopenia.",
+  "tested_on": {
+    "description": "26 women aged 67 to 84 years (mean age 78.2) in a nursing hospital, with moderate Alzheimer's disease (Clinical Dementia Rating 2, MMSE score 13 to 20) and sarcopenia, meaning age-related loss of muscle, defined by low muscle mass.",
+    "sample_size": 26,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Randomised controlled trial with 13 women per group. The exercise group kicked a balloon hung from the ceiling, lying down and supervised by a physical therapist, for 60 sessions, with extra practice encouraged. All patients had routine treatment including nutritional support. The skeletal muscle mass index was measured by bioelectrical impedance. Hip and knee strength were measured with a handheld device. Examiners did not know the groups. Changes over 12 weeks were compared by the Mann-Whitney U test.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the groups in the change in skeletal muscle mass index (p = 0.160). It changed by 0.01 (+/- 0.07) in the exercise group, from 5.15 to 5.16 kg/m2, and by -0.01 (+/- 0.02) in the control group, from 5.16 to 5.15. Leg strength improved significantly more with exercise (p < 0.001 for both muscle groups). Hip flexion strength rose by 0.28 N/kg against a change of -0.01 in controls, and knee extension by 0.18 against -0.02. One patient in each group dropped out because their general condition worsened, so 12 per group were analysed. The authors conclude that the exercise can help to increase muscle strength but did not increase muscle mass.",
+    "p_value": 0.16
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "exercise",
+    "sarcopenia",
+    "muscle mass"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "balloon kicking in bed"
+    },
+    {
+      "type": "condition",
+      "name": "Sarcopenia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34200042/"
+  },
+  "id": "DF000000101948",
+  "url": "https://deepfind.com/r/DF000000101948",
+  "content_hash": "sha256:1b1ba6d96c3e25556ae01f556b6983452123a13fa53d21e38f8cdc00e118d9fd",
+  "field": "Medicine"
+}

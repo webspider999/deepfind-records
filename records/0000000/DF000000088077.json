@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A small, single-centre study at one time point. The authors did not measure error-related negativity, the response to one's own mistakes, which an earlier study found reduced in Alzheimer's disease. They also did not study mild cognitive impairment or other dementias. The task was a simple game with random outcomes, so the result may not hold for harder tasks or tasks with real learning. The explanations offered for the larger response were not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5408015",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5408015/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Enhanced Feedback-Related Negativity in Alzheimer's Disease.",
+      "authors": "Nitta E, Onoda K, Ishitobi F, Okazaki R, Mishima S, Nagai A et al.",
+      "journal": "Frontiers in human neuroscience",
+      "year": "2017",
+      "doi": "10.3389/fnhum.2017.00179",
+      "pmid": "28503138",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section FRN in Difference Waves, Table 2",
+    "evidence_quote": "Contrary to our hypothesis, FRN amplitude increased in AD patients, compared with the healthy elderly."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017"
+  },
+  "summary": "The brain-wave response to win or loss feedback in a gambling game (feedback-related negativity), expected to be weaker in Alzheimer's disease, was significantly larger in 24 patients than in healthy older people, though similar to that of young adults (published paper).",
+  "claim": "Feedback-related negativity, the brain's electrical response to feedback about winning or losing, is smaller in people with Alzheimer's disease than in healthy older people during a simple gambling task.",
+  "tested_on": {
+    "description": "24 people in Japan with Alzheimer's disease by NINCDS-ADRDA criteria (15 men and 9 women, mean age 71.5), 21 of them at Clinical Dementia Rating 1 and 3 at rating 2. They were compared with healthy older people (mean age 69.6, group size given as 20 in the text, as 13 men and 10 women beside it, and as 25 in a table) and 19 healthy young people (mean age 22.2)."
+  },
+  "method": {
+    "description": "Cross-sectional comparison. Each person chose one of two coloured squares 120 times and then saw a win or a loss of 100 yen, with equal odds. Brain waves were recorded with electroencephalography (EEG). Feedback-related negativity was the lowest point 150 to 450 ms after feedback in the loss-minus-win waveform. It is thought to reflect how the brain monitors its own performance. Groups were compared by analysis of variance with Tukey post hoc tests.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports a significant group effect on the size of the response (p = 0.021). It was larger in Alzheimer's disease than in healthy older people (post hoc p = 0.015), the opposite of the authors' hypothesis. The same direction was seen at two frontal and central electrodes when win and loss responses were analysed separately. In young adults the size was almost the same as in patients. The other half of the hypothesis, a delayed response, held in part. The delay in the difference waveform was significant against young people (p = 0.002), and the authors also describe it as delayed against older people. A later brain wave, P300, was smaller in patients than in both other groups, as expected. In patients a larger feedback response went with higher depression scores (r = -0.495, p = 0.023, uncorrected). The authors speculate that the larger response may reflect a compensatory mechanism, a negative bias in mood, or both.",
+    "p_value": 0.015
+  },
+  "failure_type": "opposite_result",
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "feedback-related negativity",
+    "EEG",
+    "event-related potentials",
+    "executive function",
+    "performance monitoring"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "feedback-related negativity (EEG)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28503138/"
+  },
+  "id": "DF000000088077",
+  "url": "https://deepfind.com/r/DF000000088077",
+  "content_hash": "sha256:85136d518bfd3db225e2cb42e723e2391c3669822fc5e621594e23e3332041a8",
+  "field": "Medicine"
+}

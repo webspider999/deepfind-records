@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Mental demands were rated for each occupation as a group, not for the person's own job, and the authors note that the ratings date from 2002 while the participants had worked earlier. Homemakers were excluded because the database has no code for them. The people were at least 60 at the start and came from one area of northern Sweden. Other kinds of work complexity, such as work with people, and mental activity outside work were not tested. The hazard ratios are per single point on a score with a standard deviation of about 10, so an interval close to 1 does not by itself rule out a modest association across the whole range."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7242828",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7242828/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Mental Demands at Work and Risk of Dementia.",
+      "doi": "10.3233/JAD-190920",
+      "pmid": "32083580"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Table 2",
+    "evidence_quote": "The results revealed no significant association between mental demands at work and incidence of dementia."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "Population cohort study in Sweden: people aged 60 and over whose main occupation had higher mental demands did not have a significantly lower risk of dementia, including Alzheimer's disease, over a mean follow-up of 13.6 years and up to 24 years (1,227 people, published paper).",
+  "claim": "High mental demands in a person's main lifetime occupation are associated with a lower risk of later all-cause dementia and Alzheimer's disease in people aged 60 and older.",
+  "tested_on": {
+    "description": "1,227 dementia-free people aged 60 to 85 at the start, randomly sampled from the population register of Umeå, Sweden (Betula project). Mean age was 70.2 years and 57% were women. During follow-up 376 developed dementia, 199 of them Alzheimer's disease.",
+    "sample_size": 1227,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study on data from the Betula project. The main lifetime occupation, given in a questionnaire, was linked to the O*NET database of occupations, and 21 ratings of the cognitive ability a job needs were summed into one score of mental demands. Dementia was diagnosed from tests, interviews and medical records by DSM IV criteria. Cox hazard models were adjusted for age and gender, then also for education, smoking, alcohol, cardiovascular disorders and APOE ε4 status.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant association between the score of mental demands at work and dementia. In the fully adjusted model the hazard ratio per point on the score was 0.99 (95% CI 0.98 to 1.01) for all-cause dementia, 1.00 (0.98 to 1.02) for Alzheimer's disease and 0.99 (0.97 to 1.01) for vascular dementia, where a value below 1 would mean lower risk. The model adjusted only for age and gender gave similar results, and so did an analysis without people who developed dementia within five years. The authors conclude that high mental demands at work may not reduce the risk of dementia later in life and that the study cannot be considered to support the hypothesis of cognitive reserve.",
+    "effect": {
+      "measure": "hazard ratio for all-cause dementia per one point higher mental demands score, fully adjusted (below 1 means lower risk)",
+      "value": 0.99,
+      "interval_low": 0.98,
+      "interval_high": 1.01,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "occupation",
+    "cognitive reserve",
+    "cohort study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "mental demands at work"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    },
+    {
+      "type": "condition",
+      "name": "dementia"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32083580/"
+  },
+  "id": "DF000000097583",
+  "url": "https://deepfind.com/r/DF000000097583",
+  "content_hash": "sha256:b088dd7256289b6b6abfd08e824839dece99b3276ced6d5f3a26789c6ebe4fd6",
+  "field": "Medicine"
+}

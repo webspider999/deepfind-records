@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One transgenic line, male mice only, one diet composition, one start age of four months and one feeding period of six months. Animal work does not show what a high-fat diet does in people. Group sizes are not reported beyond at least three replicates, no estimates of effect size or intervals are given, and the main comparisons are shown as figures, so a modest worsening of amyloid or memory cannot be ruled out. Amyloid was judged by staining intensity rather than by plaque counts or biochemical measurement of amyloid-beta, and tau was not examined. A diet started later in life, or in a model with tau pathology, is not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8217439",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8217439/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "High-Fat Diet Alleviates Neuroinflammation and Metabolic Disorders of APP/PS1 Mice and the Intervention With Chinese Medicine.",
+      "authors": "Fan X, Liu B, Zhou J, Gu X, Zhou Y, Yang Y et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2021",
+      "doi": "10.3389/fnagi.2021.658376",
+      "pmid": "34168550",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, HFD had no Effect on Cognitive Impairment or Cerebral Pathology in APP/PS1 Mice",
+    "evidence_quote": "The results indicated there was no significant effect on Aβ levels or contextual memory due to HFD treatment."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "Controlled animal experiment: six months of a high-fat diet made APP/PS1 Alzheimer's model mice obese and raised blood lipids and blood inflammation, but amyloid-beta deposition and water-maze memory were no worse than in APP/PS1 mice on chow (group sizes not given, published paper).",
+  "claim": "Six months of a high-fat diet containing 15 per cent lard, 20 per cent sucrose, 1.2 per cent cholesterol and 0.2 per cent cholate worsens amyloid-beta deposition in the brain and memory performance in APP/PS1 transgenic mice, compared with APP/PS1 mice fed ordinary chow.",
+  "tested_on": {
+    "description": "Male APP/PS1 transgenic mice (C57BL/6J-TgN background) started at four months of age, with male C57BL/6J wild type mice on chow as the normal group. The mice were specific pathogen free, housed singly with food and water available at all times."
+  },
+  "method": {
+    "description": "Controlled experiment in mice. APP/PS1 mice were allocated at random to ordinary chow (the AD group) or to a high-fat diet of 63.6 per cent basic feed, 15 per cent lard, 20 per cent sucrose, 1.2 per cent cholesterol and 0.2 per cent cholate for six months. Four further high-fat groups received a herbal decoction at two doses, berberine or donepezil by gavage and are not part of this comparison. Spatial memory was tested in the Morris water maze (escape latency over training days, then platform crossings and distance and time in the target quadrant in a probe trial). Brains were examined by haematoxylin and eosin and Congo red staining, and by immunohistochemistry for amyloid-beta 1-42, GFAP and MHC class II. Brain cytokines were measured by RT-PCR and ELISA, and blood lipids and ten blood cytokines in serum. Groups were compared by t test or one-way analysis of variance; the paper states only that at least three replicates were analysed per experiment.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that water maze results in the high-fat group were similar to those in the APP/PS1 chow group, with both worse than wild type controls on the probe trial, while on escape latency only the chow group differed significantly from wild type. Amyloid-beta deposition on Congo red staining and immunohistochemistry was raised in both APP/PS1 groups against wild type and not further raised by the diet (\"The results indicated there was no significant effect on Aβ levels or contextual memory due to HFD treatment.\"). No group means or p-values for these comparisons are given in the text, only figures. The diet did change the body: clear weight gain, and raised serum total cholesterol, triglycerides, the LDL to HDL ratio and free fatty acids, with serum TNF-alpha, IL-1beta and KC/GRO higher than in the chow group. In the brain, the opposite of the expected direction was seen: messenger RNA for several pro-inflammatory cytokines was significantly lower after the diet, ELISA showed lower IL-1beta, and COX-2 and 5-LOX protein were reduced. The authors conclude that there was still obvious damage in the mice on the high-fat diet but no deterioration, and even a slight remission of brain inflammation, while calling the overall effect difficult to define."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "high-fat diet",
+    "APP/PS1 mice",
+    "amyloid beta",
+    "neuroinflammation",
+    "animal experiment"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "high-fat diet"
+    },
+    {
+      "type": "model",
+      "name": "APP/PS1 transgenic mouse"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34168550/"
+  },
+  "id": "DF000000101851",
+  "url": "https://deepfind.com/r/DF000000101851",
+  "content_hash": "sha256:49efe779b6491da8c2227153c79584ee6e556581275f486afd938b5940c2682d",
+  "field": "Medicine"
+}

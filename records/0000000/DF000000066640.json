@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Five mice per group and a single cognitive test, which the authors name as a limitation, so a moderate gain in recognition memory could have been missed. Training was one protocol of fixed length, frequency and intensity, begun only after ovarian failure was complete; the authors suggest that starting during perimenopause, or training harder or longer, might give another result. The mice are a chemical model of menopause without amyloid plaques or tau pathology, and the authors note that the chemical may not reproduce every aspect of natural menopause and that hormones other than estrogen may be involved. Results in mice do not show what happens in women."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11851326",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11851326/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Accelerated ovarian failure results in brain alterations related to Alzheimer's disease that are not recovered by high-intensity interval training in mice.",
+      "doi": "10.1002/alz.14463",
+      "pmid": "39711362"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.4 Effects of HIIT initiated at the onset of menopause (day 120 post-VCD injection); also Abstract, results",
+    "evidence_quote": "These results demonstrate that when initiated at the onset of menopause, 8 weeks of HIIT does not improve recognition memory when measured by NORT in VCD‐injected mice."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "Controlled experiment in female mice with chemically induced ovarian failure (5 trained, 5 sedentary): 8 weeks of treadmill HIIT from menopause onset did not change novel object recognition, though it lowered prefrontal BACE1 activity and raised ADAM10 and hippocampal PSD95 (published paper).",
+  "claim": "High-intensity interval training on a treadmill, 10 minute sessions three days a week for 8 weeks begun at the onset of menopause, 120 days after 4-vinylcyclohexene diepoxide injection, improves recognition memory measured by the novel object recognition discrimination index in female mice with accelerated ovarian failure.",
+  "tested_on": {
+    "description": "Female CD-1 mice, bought at 10 to 12 weeks of age and left a week to settle, then given 4-vinylcyclohexene diepoxide into the abdomen, 160 mg/kg body mass daily for 15 days, which depletes ovarian follicles over 120 days and leaves the mice without cycles, a model of the move from perimenopause to menopause. For the exercise part, 5 mice were trained and 5 stayed sedentary.",
+    "sample_size": 10,
+    "sample_unit": "mice (5 trained, 5 sedentary)"
+  },
+  "method": {
+    "description": "Controlled animal experiment. After ovarian failure was complete at day 120, ovarian-failure mice were assigned to training or to stay sedentary. Training followed a 2 week treadmill familiarisation and ran for 8 weeks, three sessions a week of 10 minutes at a 25 degree incline, each with a 3 minute warm-up, three 1 minute sprint intervals separated by 1 minute of recovery, and a final 1 minute dash, with speeds raised every 2 weeks. Recognition memory was tested 134 and 176 days after injection, that is after 2 and 8 weeks of training, in a novel object recognition test with inter-trial intervals of 1 and 4 hours, tracked automatically and scored as the discrimination index, the share of object exploration time spent on the novel object. Prefrontal cortex and hippocampus were then measured by western blot for amyloid precursor protein, its fragments, BACE1, ADAM10, NeuN, PSD95 and SNAP25, with activity assays for BACE1 and ADAM10. Groups were compared by two-way or three-way ANOVA with Tukey post hoc tests, with values more than two standard deviations from the mean removed as outliers.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that at 134 and 176 days after injection there were no differences in the discrimination index whatever the exercise status (P greater than 0.05), with a main effect of inter-trial interval time (P = 0.0328). The authors state that 8 weeks of this training started at the onset of menopause does not improve recognition memory on this test. NeuN content in the prefrontal cortex was lower at 176 days in both trained and sedentary mice (P = 0.030), so it was not recovered either. Other measures moved in favour of training: BACE1 enzyme activity in the prefrontal cortex was lower in the trained groups (P = 0.0002), ADAM10 activity there was higher (P = 0.0482), ADAM10 protein content in the hippocampus was higher (P = 0.0366), and PSD95 protein content in the hippocampus was higher. The untreated part of the study found the ovarian-failure mice had a lower discrimination index than controls at 60 and 176 days and across all time points (P = 0.00001), so a deficit was present when training began. The authors conclude that training can blunt some neuronal effects of ovarian hormone loss but did not recover memory, and that the right intensity, duration and timing still have to be worked out."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "menopause",
+    "ovarian failure",
+    "exercise",
+    "high-intensity interval training",
+    "recognition memory",
+    "BACE1",
+    "ADAM10"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "high-intensity interval training"
+    },
+    {
+      "type": "model",
+      "name": "4-vinylcyclohexene diepoxide accelerated ovarian failure mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39711362/"
+  },
+  "id": "DF000000066640",
+  "url": "https://deepfind.com/r/DF000000066640",
+  "content_hash": "sha256:08bbe96fe3e37e5a6ed269c6d051a126880257b404b5d45e3b2a22eee96dd470",
+  "field": "Medicine"
+}

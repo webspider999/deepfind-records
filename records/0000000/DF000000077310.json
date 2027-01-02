@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say a small effect that cannot be reproduced regularly in samples of about 2,500 people remains possible, as does a genetic difference from the earlier study populations. The paper gives no odds ratio or interval. The sample was mainly of Northern European heritage, so other ancestries are not covered. The E4/E4 comparison had only 25 controls. It tests one common variant for disease risk, not rare ABCA1 variants or the role of the ABCA1 protein. 794 of the 2,656 people had already been analysed in an earlier study that also found no dependence of risk on this variant."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC1857699",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1857699/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Apolipoprotein E levels in cerebrospinal fluid and the effects of ABCA1 polymorphisms.",
+      "authors": "Wahrle SE, Shah AR, Fagan AM, Smemo S, Kauwe JS, Grupe A et al.",
+      "journal": "Molecular neurodegeneration",
+      "year": "2007",
+      "doi": "10.1186/1750-1326-2-7",
+      "pmid": "17430597",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, Table 3",
+    "evidence_quote": "Moreover, in a separate sample of 1225 AD cases and 1431 controls, we found no association between the ABCA1 SNP rs2230806 and AD as has been previously reported."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2007-04"
+  },
+  "summary": "Genetic case-control study that tried to replicate a reported link between the ABCA1 gene variant rs2230806 (R219K) and Alzheimer's disease found no statistically significant association (1,225 cases and 1,431 controls, published paper).",
+  "claim": "The ABCA1 gene variant rs2230806 (R219K) is associated with the risk of Alzheimer's disease.",
+  "tested_on": {
+    "description": "1,225 people with Alzheimer's disease and 1,431 controls from three collections: Washington University (794 people), the University of California-San Diego and the United Kingdom (1,862 people together). The authors describe the sample as primarily Caucasian with Northern European heritage.",
+    "sample_size": 2656,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison. The variant was genotyped by allele-specific real-time PCR. Genotype counts (AA, AG, GG) in cases and controls were compared with chi-square tests, in the whole sample and in groups by APOE genotype and in women.",
+    "design": "genetic case-control association study"
+  },
+  "outcome": {
+    "description": "The published paper reports that the A allele had a frequency of 0.260 in people with Alzheimer's disease and 0.265 in controls, with no statistically significant difference in genotypes (p = 0.76). Groups by APOE genotype also showed no significant difference: E3/E3 p = 0.93, E4/E3 p = 0.10, E4/E4 p = 0.86. The result in women was p = 0.99. This did not replicate the association with altered Alzheimer's risk that some earlier groups had reported and others had not. The authors believe it most likely that the variant contributes either a very small amount or not at all to overall risk. In a separate part of the study, ten ABCA1 variants including this one were not significantly associated with apoE protein levels in spinal fluid, measured in 168 people of whom 102 to 144 had usable genotypes for each variant.",
+    "p_value": 0.76
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "ABCA1",
+    "rs2230806",
+    "genetic association",
+    "replication",
+    "apoE"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "ABCA1"
+    },
+    {
+      "type": "other",
+      "name": "rs2230806 (R219K)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/17430597/"
+  },
+  "id": "DF000000077310",
+  "url": "https://deepfind.com/r/DF000000077310",
+  "content_hash": "sha256:a3a846a4a695f2c165f7364306977bb075ae676cfd6104a62bbb74f47e20c86e",
+  "field": "Medicine"
+}

@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One mouse line and one supplemented dose, begun at one age, with 3 months of treatment before pathology and 7.5 months before behaviour. The paper gives neither an effect size nor an exact p-value for the plaque or behaviour comparison, and group sizes are given only as 4 to 7 animals, so small differences cannot be ruled in or out. Sex is not reported, so a sex difference cannot be seen. Animals that are not vitamin D deficient at the start, lower doses, shorter courses, other mouse lines and other outcomes are not covered. The result does not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9381901",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9381901/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Vitamin D supplementation worsens Alzheimer's progression: Animal model and human cohort studies.",
+      "doi": "10.1111/acel.13670",
+      "pmid": "35822270"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 3.2 Faster disease progression after vitamin D supplementation in AD mice, and the legend of Figure 1",
+    "evidence_quote": "Moreover, supplementation of vitamin D led to increased Aβ deposition and exacerbated AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "Controlled experiment in APP/PS1 Alzheimer's mice (4 to 7 per group): a diet of 8044 IU/kg vitamin D3 from 4.5 months increased hippocampal amyloid plaque area and worsened Morris water maze performance versus a 600 IU/kg sufficient diet, reported only as p < 0.05 (published paper).",
+  "claim": "A vitamin D3-supplemented diet of 8044 IU/kg cholecalciferol, started at 4.5 months of age, lowers hippocampal amyloid plaque load and improves Morris water maze performance in APP/PS1 Alzheimer's model mice compared with a vitamin D-sufficient diet of 600 IU/kg cholecalciferol.",
+  "tested_on": {
+    "description": "Double transgenic APP/PS1 mice (Jackson Laboratory 037565-JAX) bred with wild-type B6C3F1/Bltw mice on a C57BL/6 N background, fed from 4.5 months of age, an age the authors call mid-stage disease, when vitamin D deficiency is already evident in this line. The sex of the mice is not reported. Wild-type mice served as a comparison for serum vitamin D levels.",
+    "sample_size": 4,
+    "sample_unit": "mice per group (4 to 7 per group)"
+  },
+  "method": {
+    "description": "Controlled dietary experiment. From 4.5 months of age APP/PS1 mice were fed either a vitamin D3-supplemented diet (8044 IU/kg cholecalciferol) or a vitamin D3-sufficient diet (600 IU/kg cholecalciferol), for 3 months before brain tissue was taken and for 7.5 months before behavioural testing. Amyloid plaques (anti-Aβ, D54D2) and gliosis (anti-GFAP) were stained in hippocampal sections and the plaque surface area was measured by image analysis in five consecutive sections per animal (4 to 7 animals). Aβ, BACE1, nicastrin, TNF-α and autophagy proteins were measured by western blot in hippocampal lysates. Cognition was tested in the Morris water maze. Serum 25(OH)D3 was measured by enzyme immunoassay. Groups were compared by unpaired t-test and one-way ANOVA.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that APP/PS1 mice given the supplemented diet for 3 months had more severe amyloid plaque deposits and reactive gliosis in the hippocampus than mice on the sufficient diet, with the quantified plaque surface area marked significant at p < 0.05 by one-way ANOVA in the figure legend. Western blots of hippocampal lysates showed raised Aβ, BACE1, nicastrin, TNF-α and autophagy markers in the supplemented mice. After 7.5 months of supplementation the mice did worse in the Morris water maze than controls, also marked p < 0.05. Serum 25(OH)D3 stayed within a physiological range after supplementation, which the authors give as reason to exclude a toxic dose. In parallel cell work, calcitriol or calcidiol added to SH-SY5Y cells exposed to 4 μM Aβ42 raised apoptosis and autophagy in a dose-dependent way. No measure favoured supplementation. The authors conclude that over-supplementation of vitamin D can exacerbate Alzheimer's neurodegeneration and caution against prolonged use of vitamin D by patients with the disease."
+  },
+  "failure_type": "opposite_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "vitamin D",
+    "cholecalciferol",
+    "amyloid beta",
+    "APP/PS1 mice",
+    "dietary supplement"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "cholecalciferol (vitamin D3)"
+    },
+    {
+      "type": "model",
+      "name": "APP/PS1 mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35822270/"
+  },
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "id": "DF000000107671",
+  "url": "https://deepfind.com/r/DF000000107671",
+  "content_hash": "sha256:ff0545d20fabceaf6a58cd5aea5d44bdfb61553faa196760c55f3de6e66eb0d3",
+  "field": "Medicine"
+}

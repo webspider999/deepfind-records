@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result is about inherited differences in blood levels. It does not test inflammation inside the brain, inflammation at a given stage of the disease, or any treatment. By the authors' calculation some markers had too little power, and small effects could have been missed. Markers of adaptive immunity had few genetic variants to work with. The authors also note that they could not assess competing risk such as death, that most Alzheimer's cases were diagnosed clinically and not confirmed by pathology, and that the findings may not hold outside European ancestry."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8129147",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8129147/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Circulating biomarkers of immunity and inflammation, risk of Alzheimer's disease, and hippocampal volume: a Mendelian randomization study.",
+      "authors": "Fani L, Georgakis MK, Ikram MA, Ikram MK, Malik R, Dichgans M",
+      "journal": "Translational psychiatry",
+      "year": "2021",
+      "doi": "10.1038/s41398-021-01400-z",
+      "pmid": "34001857",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Primary exposures with AD",
+    "evidence_quote": "Following P-value correction for multiple comparisons using FDR < 5% (Q-value < 0.05), none of the immune cells or signaling molecules showed statistically significant associations with AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-05"
+  },
+  "summary": "Mendelian randomisation study: genetically predicted blood levels of 12 immune cell markers and 5 inflammation molecules, such as CRP and IL-6, were not significantly associated with Alzheimer's disease or hippocampal volume after multiple-testing correction (21,982 cases, published paper).",
+  "claim": "Genetically predicted circulating levels of immune cells and inflammation molecules (such as platelet, lymphocyte, CD4 and CD8 counts, IL-6, fibrinogen, CRP and Lp-PLA2) affect the risk of Alzheimer's disease and hippocampal volume in people of European ancestry.",
+  "tested_on": {
+    "description": "Published genome-wide association results from people of European ancestry: 21,982 people with Alzheimer's disease and 41,944 controls (IGAP, mostly clinically diagnosed) and 33,536 people with hippocampal volume measured (ENIGMA and CHARGE consortia)."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. Genetic variants linked to each marker in other published studies served as stand-ins for its blood level. The 17 primary markers were 12 immune cell counts and ratios and 5 signalling molecules (IL-6, fibrinogen, CRP, Lp-PLA2 activity and Lp-PLA2 mass). Secondary markers included 23 cytokines or growth factors, IL-1, ICAM-1 and P-selectin. Variant effects were pooled with inverse variance-weighted meta-analysis, corrected for multiple comparisons at a false discovery rate below 5% (Q-value below 0.05), with further sensitivity and cluster analyses.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the primary or secondary markers was significantly associated with Alzheimer's disease or hippocampal volume after correction for multiple comparisons. The strongest suggestive signal for Alzheimer's disease was a higher CD4 count (odds ratio 1.32, P = 0.005, Q = 0.170), which rested on a single genetic variant, followed by CRP (P = 0.029 before correction). Platelet-to-lymphocyte ratio had a suggestive association with hippocampal volume (P = 0.037 before correction). Among the secondary markers MIP-1b (P = 0.024) was suggestive for Alzheimer's disease, and stem cell factor (P = 0.031) and ICAM-1 (P = 0.016) for hippocampal volume. There was heterogeneity between variants, and for several markers the direction of the estimate changed between methods. The authors conclude that the study suggests genetically predicted circulating biomarkers of immunity and inflammation are not associated with Alzheimer's risk or hippocampal volume."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "inflammation",
+    "immune cells",
+    "hippocampal volume"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Circulating immune cell counts"
+    },
+    {
+      "type": "protein",
+      "name": "C-reactive protein"
+    },
+    {
+      "type": "protein",
+      "name": "Interleukin-6"
+    },
+    {
+      "type": "protein",
+      "name": "Fibrinogen"
+    },
+    {
+      "type": "protein",
+      "name": "Lipoprotein-associated phospholipase A2"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34001857/"
+  },
+  "id": "DF000000101463",
+  "url": "https://deepfind.com/r/DF000000101463",
+  "content_hash": "sha256:04b6ac0b142315d064b5f0f6eaf6dd7bf96faeba9ad34996899b5d9cbbefd3e7",
+  "field": "Medicine"
+}

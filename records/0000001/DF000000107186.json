@@ -1,0 +1,105 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers 12 chosen variants in two genes, not the whole genes or rare variants. The weights were set, in the authors' word, \"arbitrarily\" from functional studies, so scores with other weights could behave differently. No interval or power is given, so small associations are not ruled out. The authors describe the AIBL participants recruited for the study as 99.9% Caucasian. The result concerns inherited variants and not the level of P2X7 protein on blood cells."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9322488",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9322488/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Identification of Leukocyte Surface P2X7 as a Biomarker Associated with Alzheimer's Disease.",
+      "authors": "Li Y, Huang X, Fowler C, Lim YY, Laws SM, Faux N et al.",
+      "journal": "International journal of molecular sciences",
+      "year": "2022",
+      "doi": "10.3390/ijms23147867",
+      "pmid": "35887215",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Discussion, section 3.4; numbers in section 2.4 and Table 2",
+    "evidence_quote": "Further PRS analysis with added functional notes did not show any difference between MCI/AD cases and CN controls either."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-07"
+  },
+  "summary": "Scores built from 12 variants of the genes for the immune receptors P2X7 and P2X4 did not differ significantly between people with mild cognitive impairment or Alzheimer's disease and cognitively normal people in an Australian and a North American cohort (published paper).",
+  "claim": "Polygenic scores built from variants in P2RX7 and P2RX4 that change the pore or phagocytic function of the P2X7 receptor are associated with a clinical diagnosis of mild cognitive impairment or Alzheimer's disease.",
+  "tested_on": {
+    "description": "900 participants of the Australian Imaging, Biomarker & Lifestyle study (AIBL) and 786 participants of the Alzheimer's Disease Neuroimaging Initiative (ADNI, United States and Canada). Together they were 902 cognitively normal people, 456 with mild cognitive impairment and 328 with Alzheimer's disease.",
+    "sample_size": 1686,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control genetic analysis of data already collected by AIBL and ADNI. Twelve variants in P2RX7 and P2RX4 were chosen from earlier functional studies and the literature. Each was tested for association with clinical diagnosis. Two scores were then compared between cases and controls: one from 10 variants tied to the receptor's pore function and one from three variants tied to its phagocytic function. The weight of each variant was set by the authors from laboratory studies of its function, not from genome-wide association results.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that no differences between cases and controls were observed for either score. In the combined cohort the mean pore score was 0.279 in cognitively normal people, 0.284 in mild cognitive impairment and 0.261 in Alzheimer's disease. The mean phagocytic score was -0.055, -0.059 and -0.061. No p-value is given for the scores in the main text. Of the single variants, only rs17525809 reached the authors' threshold, in AIBL alone (p = 0.05). The main part of the study, which measured the receptor itself, did find lower P2X7 protein on blood immune cells in people with a positive amyloid scan than in people with a negative one, in a discovery cohort and again in a second group. The authors conclude that this lower level is likely caused by environmental changes rather than genetic factors."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "P2X7",
+    "polygenic risk score",
+    "genetic association",
+    "ADNI",
+    "AIBL"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "P2RX7"
+    },
+    {
+      "type": "gene",
+      "name": "P2RX4"
+    },
+    {
+      "type": "method",
+      "name": "polygenic risk score"
+    },
+    {
+      "type": "dataset",
+      "name": "Alzheimer's Disease Neuroimaging Initiative (ADNI)"
+    },
+    {
+      "type": "dataset",
+      "name": "Australian Imaging, Biomarker & Lifestyle study (AIBL)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35887215/"
+  },
+  "id": "DF000000107186",
+  "url": "https://deepfind.com/r/DF000000107186",
+  "content_hash": "sha256:9c02041fbbf3d214b9f2dfc174f91e7cfb5f55382bb5416987d675a9a989bcb0",
+  "field": "Medicine"
+}

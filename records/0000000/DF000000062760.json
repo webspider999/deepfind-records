@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Many intervals are wide, so sizeable effects in either direction are not ruled out for single foods. The study looked at single habits from a questionnaire. It could not test whole dietary patterns such as the Mediterranean diet. All data came from people of European ancestry. The authors say that effect sizes and dose-response could not be accurately estimated. They also say that the result does not rule out that diet could speed up decline in people who already have Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11067192",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11067192/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Dietary factors and Alzheimer's disease risk: a Mendelian randomization study.",
+      "authors": "Meng Q, Chen C, Zhu M, Huang Y",
+      "journal": "European journal of medical research",
+      "year": "2024",
+      "doi": "10.1186/s40001-024-01821-8",
+      "pmid": "38698427",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Results; full text, section Causal relationship between dietary habits and AD",
+    "evidence_quote": "The MR analysis conducted in this study found no statistically significant causal association between 20 dietary habits and the risk of AD (All p > 0.05)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-05"
+  },
+  "summary": "In a Mendelian randomisation study of people of European ancestry, none of 20 genetically predicted dietary habits, such as coffee, fish or fresh fruit intake, was statistically significantly associated with the risk of Alzheimer's disease (63,926 people, published paper).",
+  "claim": "Genetically predicted dietary habits, such as intake of coffee, tea, fish, meat, fruit, vegetables, cheese, salt or alcohol, change the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary data from genome-wide association studies in people of European ancestry. Dietary habits came from UK Biobank questionnaires. Alzheimer's disease data came from a meta-analysis by the IGAP consortium with 21,982 cases and 41,944 controls.",
+    "sample_size": 63926,
+    "sample_unit": "people in the Alzheimer's disease dataset (21,982 cases and 41,944 controls)"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation, which uses gene variants linked to a habit as stand-ins for that habit. Between 7 variants (poultry) and 89 variants (alcohol frequency) were used per habit. The main method was inverse variance weighting. MR-Egger, weighted median, simple mode and weighted mode were further methods. Tests for heterogeneity, for variants acting by other routes and leave-one-out tests were run. Significance was set at p < 0.05.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the dietary habits was statistically significantly associated with Alzheimer's disease (all p > 0.05). A ratio above 1 would mean higher risk with more of the habit. Examples are coffee (odds ratio 0.833, 95% CI 0.505 to 1.369), tea (1.158, 95% CI 0.888 to 1.512), oily fish (0.808, 95% CI 0.578 to 1.128) and fresh fruit (1.171, 95% CI 0.683 to 2.009). Others are processed meat (1.342, 95% CI 0.837 to 2.156), added salt (1.052, 95% CI 0.689 to 1.610) and alcoholic drinks per week (1.162, 95% CI 0.803 to 1.678). Hot drink temperature came closest (0.547, 95% CI 0.292 to 1.024, p = 0.069). The other methods agreed. The variants for eight measures, among them coffee, dried fruit and alcohol, gave results that differed from each other (heterogeneity). No sign was found of variants acting by other routes. The authors conclude that their analysis did not support a causal genetic link between dietary habits and the risk of Alzheimer's disease, and that the result needs caution and further study."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "diet",
+    "Mendelian randomisation",
+    "risk factors",
+    "genetics",
+    "UK Biobank"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Genetically predicted dietary habits (UK Biobank food and drink questions)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38698427/"
+  },
+  "id": "DF000000062760",
+  "url": "https://deepfind.com/r/DF000000062760",
+  "content_hash": "sha256:0f06b24d344249a082d6f7be4989e2047ecbec806ac0137fa35cf76ffeb83b39",
+  "field": "Medicine"
+}

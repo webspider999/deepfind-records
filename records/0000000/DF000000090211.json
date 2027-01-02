@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a simplified computer model and does not show what happens in people or animals. It covers only constant, brain-wide changes in excitability, one wiring map and one rule for damage, in which even normally active regions are harmed. It had no neuronal plasticity. The authors say that other choices of model or damage rule may give different results, that model time does not match real time, and that advice on drugs would be too ambitious at this point."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5627940",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5627940/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Altering neuronal excitability to preserve network connectivity in a computational model of Alzheimer's disease.",
+      "authors": "de Haan W, van Straaten ECW, Gouw AA, Stam CJ",
+      "journal": "PLoS computational biology",
+      "year": "2017",
+      "doi": "10.1371/journal.pcbi.1005707",
+      "pmid": "28938009",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; hypothesis in Introduction; results in Experiments 1 to 4 and Overall intervention performance",
+    "evidence_quote": "We conclude that, in this computational model, the most successful strategy to preserve network integrity is, contrary to our hypothesis, a selective stimulation of excitatory neurons."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017-09"
+  },
+  "summary": "In a computer model of Alzheimer-like brain network damage, damping all neurons was expected to be the best of six strategies, but stimulating only excitatory neurons preserved the network longest, although damping still did better than no intervention (published paper).",
+  "claim": "In a computer model of a human brain network damaged by its own neuronal activity, as a stand-in for Alzheimer's disease, lowering the excitability of all neurons (global inhibition) preserves network function better than five other ways of raising or lowering excitability.",
+  "tested_on": {
+    "description": "A computer simulation, with no patients or animals. The model has 78 connected brain regions, each a group of excitatory and inhibitory neurons, wired by a published map of human brain connections. Connections weaken according to how active each region is, which the authors describe as producing Alzheimer-like network damage."
+  },
+  "method": {
+    "description": "Simulation study. Six strategies changed the firing threshold of the neurons: stimulation or inhibition of all neurons, of excitatory neurons only, or of inhibitory neurons only. Each started after ten cycles of damage and stayed constant. They were compared with no intervention and with an undamaged network, with ten runs per condition and t-tests. Measures were brain rhythm (alpha power and peak frequency), functional connectivity and network structure. A summary score counted how long the measures stayed near normal.",
+    "design": "computer simulation study"
+  },
+  "outcome": {
+    "description": "The published paper reports that, contrary to the authors' hypothesis, selective stimulation of excitatory neurons was the most successful strategy, not global inhibition. It kept functional connectivity at normal or high levels most successfully, until a sudden drop around cycle 30, while connectivity without intervention broke down around cycle 20. It also kept a normal level of alpha power longest. Global inhibition was not without benefit. It was named among the better strategies for alpha power, local connectivity, network robustness and hub structure, and the authors say that inhibitory strategies performed fairly well. Network breakdown was inevitable under every strategy. With the best strategy, structural connections were better kept at cycle 20 but had suffered more by cycle 40. The text gives no test between the strategies and no score values. The authors conclude that interventions in complex networks can have counterintuitive results."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "computational model",
+    "neuronal excitability",
+    "brain networks",
+    "functional connectivity"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "global inhibition of neuronal excitability (simulated)"
+    },
+    {
+      "type": "model",
+      "name": "neural mass network model with activity-dependent degeneration"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28938009/"
+  },
+  "id": "DF000000090211",
+  "url": "https://deepfind.com/r/DF000000090211",
+  "content_hash": "sha256:30d7dbfdc17719d77e2bd41eaa3bfe53ab4398f691e80e7e345d49d3069b6226",
+  "field": "Medicine"
+}

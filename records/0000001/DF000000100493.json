@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Cultured cells, not animals or people: this does not show what memantine does to microglia in the brain of a person with Alzheimer's disease, and the authors name reliance on in vitro work as a major limitation. It covers one concentration, 5 micromolar for 12 hours, two cell lines and primary mouse cells, with TNF as the only stimulus, and does not cover other doses, longer exposure, amyloid-beta as the stimulus, or microglia from an Alzheimer's model. The authors note that memantine's block of NMDA receptors is strongly voltage dependent and that whether microglia carry functional NMDA receptors is disputed, so the setting may not allow the drug to act; they also note that mRNA and protein levels need not match. Two proteins did change, so a direct effect on other microglial pathways is not ruled out."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7969939",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7969939/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Effect of memantine, an anti-Alzheimer's drug, on rodent microglial cells in vitro.",
+      "doi": "10.1038/s41598-021-85625-4",
+      "pmid": "33731780"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections Results (Pretreatment with memantine did not affect production of NO or intracellular Ca elevation induced by TNF; Pretreatment with memantine did not affect phagocytic activity) and Figures 1, 2, 4 and 5, and Table 1",
+    "evidence_quote": "In addition, pretreatment with memantine did not affect the amount of human β-Amyloid (1–42) phagocytosed by rodent microglial cells."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "Cell experiment in rat HAPI, mouse 6-3 and mouse primary microglia: 12 hour pretreatment with 5 micromolar memantine did not change TNF-induced nitric oxide or calcium rises, inflammatory gene expression or amyloid-beta phagocytosis, but significantly raised ADAMTS4 and ABCA7 (published paper).",
+  "claim": "Pretreatment with memantine at 5 micromolar for 12 hours directly lowers TNF-induced nitric oxide production and intracellular calcium elevation, shifts pro-inflammatory and anti-inflammatory gene expression, and changes amyloid-beta (1-42) phagocytosis in cultured rodent microglial cells.",
+  "tested_on": {
+    "description": "Cultured rodent microglial cells: the rat HAPI cell line, the mouse 6-3 cell line and mouse primary microglial cells. No animals were treated and no people were studied."
+  },
+  "method": {
+    "description": "Cell experiment. Cells were pretreated with memantine, 5 micromolar for 12 hours (50 micromolar in one nitric oxide experiment), then stimulated with human recombinant TNF, 0.1 nanograms per millilitre for the nitric oxide measurement in rat HAPI cells and 3 nanograms per millilitre for the calcium measurement. Nitric oxide was measured as DAF-2 fluorescence 15 minutes after TNF, with the iNOS inhibitor L-NIL as a control, and intracellular calcium by Fura-2 imaging, with ATP at 100 micromolar as a positive control. Pro-inflammatory (TNF, IL-1 beta, IL-6, CD45) and anti-inflammatory (IL-10, TGF-beta, arginase) mRNA were measured by quantitative RT-PCR in mouse primary cells. Phagocytosis was measured as the amount of 5-FAM-labelled human amyloid-beta (1-42) taken up by mouse primary cells, 65 cells in control and 61 in memantine from 4 independent experiments each. Thirteen phagocytosis-related proteins, among them TREM2, DAP12 and neprilysin, were measured by flow cytometry in mouse 6-3 cells, 9 independent experiments each. The same protocol was used as in the authors' earlier report on donepezil. MK801 at 10 micromolar was tested in the same way.",
+    "design": "cell experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that TNF raised nitric oxide and calcium as expected, so the assays worked. With memantine pretreatment, the TNF-induced rise in DAF-2 fluorescence at 15 minutes in rat HAPI cells was 0.439 plus or minus 0.023 in 145 cells against 0.437 plus or minus 0.024 in 135 control cells (p=0.48), and 0.436 plus or minus 0.046 in 47 cells at 50 micromolar (p=0.49). The TNF-induced calcium elevation was 88.3 plus or minus 8.9 nanomolar in 136 memantine-treated mouse primary cells against 92.8 plus or minus 7.7 nanomolar in 137 control cells (p=0.35), and 20.4 plus or minus 14.2 against 22.1 plus or minus 18.9 nanomolar in mouse 6-3 cells (p=0.47). Memantine had no significant effect on the mRNA of TNF, IL-1 beta, IL-6, CD45, IL-10, TGF-beta or arginase, and did not change the amount of amyloid-beta (1-42) phagocytosed. Of thirteen phagocytosis-related proteins, eleven, including TREM2, DAP12 and neprilysin, were unchanged. Going the other way, memantine significantly increased ADAMTS4 and ABCA7, which the authors note are linked to microglial anti-inflammatory function and phagocytic activity. The authors conclude that memantine could not directly modulate intracellular nitric oxide and calcium mobilisation or phagocytic activity in these cells, but state that they cannot conclude that memantine has no direct effects on phagocytosis and degradation of amyloid-beta, and that their in vitro result fits reports that memantine acts on microglia indirectly in animal models.",
+    "p_value": 0.48
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "memantine",
+    "microglia",
+    "neuroinflammation",
+    "NMDA receptor",
+    "phagocytosis",
+    "amyloid-beta",
+    "cell culture"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "memantine"
+    },
+    {
+      "type": "drug",
+      "name": "MK801"
+    },
+    {
+      "type": "protein",
+      "name": "TREM2"
+    },
+    {
+      "type": "protein",
+      "name": "neprilysin"
+    },
+    {
+      "type": "model",
+      "name": "rat HAPI and mouse 6-3 microglial cell lines and mouse primary microglia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33731780/"
+  },
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "id": "DF000000100493",
+  "url": "https://deepfind.com/r/DF000000100493",
+  "content_hash": "sha256:7ac42978d0536928c2b5c9c8d0bbf1afca8a689b73bb0fb9a7ba0ca81038947d",
+  "field": "Medicine"
+}

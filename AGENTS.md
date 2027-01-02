@@ -40,7 +40,7 @@ working for the terms below, in plain words, whenever you use or copy these reco
 - **Check `known-problems.json` before you rely on a record** (here, or at https://deepfind.com/known-problems.json). The
   record's own JSON does not say it has a known problem; its page and text on deepfind.com do. Its classes are checks on
   ClinicalTrials.gov records, so a record of another source not listed there is not known to be free of problems. The
-  file lists the issued records with a known problem, by class, with what a reader may get wrong; for 8 the answer is or may be `unclear`, not the
+  file lists the issued records with a known problem, by class, with what a reader may get wrong; for 4 the answer is or may be `unclear`, not the
   `yes` they carry (`answer_if_confirmed`), for example a record whose own stop reason names a decision beyond the trial,
   when the format says evidence from outside a trial never counts. A listed record whose problem a new mapper fixes gets
   its next version, and one whose answer a reading confirms is `unclear` gets a new version that says so; until then, tell the person you work for about its problem when you use it.

@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One scan per person, so it does not show whether amyloid builds up later or whether depression comes before Alzheimer's disease. Tau was not measured. Most patients took antidepressants. By design many controls carried APOE e4 (42.3% against 25.0% of patients), for which the analysis was adjusted. The authors say that their mixed sample may not stand for all late-life depression and that subgroups were small. The paper gives no interval for the amyloid difference in the main text. Milder depression is not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8342521",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8342521/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Lower regional gray matter volume in the absence of higher cortical amyloid burden in late-life depression.",
+      "authors": "Takamiya A, Vande Casteele T, Koole M, De Winter FL, Bouckaert F, Van den Stock J et al.",
+      "journal": "Scientific reports",
+      "year": "2021",
+      "doi": "10.1038/s41598-021-95206-0",
+      "pmid": "34354136",
+      "article_types": [
+        "Clinical Trial",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Regional differences in amyloid deposition and GMV",
+    "evidence_quote": "In contrast, no statistically significant group differences in amyloid deposition were detected in the whole-brain analysis."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-08"
+  },
+  "summary": "PET study comparing older adults with severe late-life depression and healthy controls: brain amyloid, a marker of Alzheimer's disease, showed no statistically significant difference between the groups (100 people, published paper).",
+  "claim": "Older adults with severe late-life depression and no dementia have higher brain amyloid deposition on flutemetamol PET than healthy controls of similar age and sex.",
+  "tested_on": {
+    "description": "48 people over 55 with a current major depressive disorder (mean age 74.1, 33 female) from a psychiatric centre in Leuven, Belgium, and 52 healthy controls (mean age 72.4, 37 female). People with dementia or referred for cognitive assessment were not included.",
+    "sample_size": 100,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison. Everyone had an amyloid PET scan with the tracer [18F]-flutemetamol and a structural MRI scan. Amyloid was measured as the standardised uptake value ratio, where higher means more amyloid. Groups were compared across the whole brain, adjusted for age and APOE e4 carrier status. Amyloid was also compared in the regions where depressed people had less gray matter.",
+    "design": "cross-sectional case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant group differences in amyloid deposition in the whole-brain analysis. Amyloid in the regions with lower gray matter volume did not differ between groups either. Counted as amyloid positive were 10 patients and 12 controls. Within the depressed group, amyloid was not significantly associated with gray matter volume (left temporal p = 0.44, left parietal p = 0.10, right occipital p = 0.76). The depressed group did have significantly lower gray matter volume than controls in left temporal, left parietal and right occipital regions. Lower left temporal volume was associated with poorer episodic memory (p = 0.001). The authors suggest that amyloid might not play a central or proximal role in late-life depression."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "late-life depression",
+    "amyloid PET",
+    "flutemetamol",
+    "gray matter volume"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Amyloid beta (brain deposition on PET)"
+    },
+    {
+      "type": "method",
+      "name": "[18F]-flutemetamol PET"
+    },
+    {
+      "type": "condition",
+      "name": "Late-life depression"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34354136/"
+  },
+  "id": "DF000000102724",
+  "url": "https://deepfind.com/r/DF000000102724",
+  "content_hash": "sha256:737541a7234c8137e91656951f0f2630c76159df832004516ccbb5a18af6fc29",
+  "field": "Medicine"
+}

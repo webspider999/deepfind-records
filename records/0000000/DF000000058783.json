@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers atrophy on MRI at one time point, not dementia diagnoses. Amyloid and tau were not measured. The authors note that the cohort is at an age where Alzheimer pathology is expected to be uncommon, that it was predominantly non-Hispanic White, and that volunteers from a clinical trial with long follow-up may not represent most people with type 1 diabetes. It does not cover older ages, type 2 diabetes or changes over time."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10236234",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10236234/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Patterns of Regional Brain Atrophy and Brain Aging in Middle- and Older-Aged Adults With Type 1 Diabetes.",
+      "authors": "Habes M, Jacobson AM, Braffett BH, Rashid T, Ryan CM, Shou H et al.",
+      "journal": "JAMA network open",
+      "year": "2023",
+      "doi": "10.1001/jamanetworkopen.2023.16182",
+      "pmid": "37261829",
+      "article_types": [
+        "Randomized Controlled Trial",
+        "Observational Study",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, SPARE Indices of Brain Atrophy",
+    "evidence_quote": "In contrast, SPARE-AD values were comparable between the 2 groups, suggesting that, at least within this middle age and older age range, there is no greater atrophy in regions typically affected in AD (Figure 1)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-06"
+  },
+  "summary": "In an MRI study of people with long-standing type 1 diabetes, a score for Alzheimer-like brain atrophy was not significantly different from that of controls without diabetes, while predicted brain age was higher (416 people with diabetes and 99 controls, published paper).",
+  "claim": "Middle-aged and older adults with long-standing type 1 diabetes have greater Alzheimer-like regional brain atrophy on MRI, measured by the SPARE-AD score, than demographically similar adults without diabetes.",
+  "tested_on": {
+    "description": "416 people with type 1 diabetes from the DCCT/EDIC study, median age 60 years (range 44 to 74) and median diabetes duration 37 years (range 30 to 51), and 99 demographically similar adults without diabetes or serious current illness, at centres in the US and Canada. The participants were not selected for dementia.",
+    "sample_size": 515,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study with cross-sectional MRI data collected in 2018 to 2019 as an ancillary study to DCCT/EDIC. A machine learning score, SPARE-AD, measured atrophy in regions affected in Alzheimer's disease (higher means more Alzheimer-like atrophy). It had been trained on 221 people with Alzheimer's disease and positive amyloid status and 256 amyloid-negative controls. A second score, SPARE-BA, gave predicted brain age. Linear mixed models compared the groups, with adjustment for age, sex and scanner.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that SPARE-AD values \"were comparable between the 2 groups\", with \"no significant difference observed\" between participants with type 1 diabetes and controls. The text gives no estimate or p-value for this comparison. Most temporal lobe regions, which weigh heavily in SPARE-AD, did not show significant differences between the groups. Predicted brain age was higher in type 1 diabetes, which the authors describe as approximately 6 additional years of brain aging (β 6.16, SE 0.71, against β 1.04, SE 0.04, in controls; P < .001), and several regions, including the thalamus and putamen, showed more atrophy. Among participants with type 1 diabetes, a higher SPARE-AD score was associated with lower psychomotor and mental efficiency and lower immediate and delayed recall. The authors conclude that type 1 diabetes goes with an acceleration of brain aging \"without any early signs of AD-related neurodegeneration\"."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "type 1 diabetes",
+    "MRI",
+    "brain atrophy",
+    "brain age"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "SPARE-AD atrophy score"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Type 1"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37261829/"
+  },
+  "id": "DF000000058783",
+  "url": "https://deepfind.com/r/DF000000058783",
+  "content_hash": "sha256:4f180ee5ebf4945491d29099451c3a5ef64687b69af6ca07c70e62530e39c5ad",
+  "field": "Medicine"
+}

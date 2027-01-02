@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result concerns FDG-PET at the resolution of ADNI scans, with voxels of about 3 mm or more, while the locus coeruleus is only about 2 mm wide. The authors say blurring at its edges, age-related loss in the older controls or extra activity of surviving cells may have hidden a difference. It does not show that the nucleus is unaffected in Alzheimer's disease, and it does not cover MRI of the region, mild cognitive impairment, younger controls or change over time. Diagnosis was clinical, scanners differed between sites, and 122 of 571 datasets were left out for poor MRI quality."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "original_labels": {
+      "licence_checked_in": "the paper's own licence statement in PubMed Central, and Europe PMC",
+      "title": "FDG-PET assessment of the locus coeruleus in Alzheimer's disease.",
+      "authors": "Liu KY, Acosta-Cabronero J, Hong YT, Yi YJ, Hämmerer D, Howard R et al.",
+      "journal": "Neuroimage. Reports",
+      "year": "2021",
+      "doi": "10.1016/j.ynirp.2020.100002",
+      "pmid": "34396361",
+      "article_types": [
+        "Journal Article"
+      ]
+    },
+    "record_id": "PMC8262255",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8262255/",
+    "licence": "CC BY 4.0"
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; the comparison itself is in the full text, section Results and Fig. 3",
+    "evidence_quote": "The results do not support the current application of LC FDG-PET signal as an in vivo biomarker for AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-03"
+  },
+  "summary": "In brain scans from 193 people with Alzheimer's disease and 256 healthy controls, FDG-PET signal in the locus coeruleus, a small brainstem nucleus, did not differ significantly, while other regions affected in the disease did (published paper).",
+  "claim": "FDG-PET signal in the locus coeruleus is lower in people with Alzheimer's disease than in healthy controls of similar age, so that it could serve as a marker of the disease.",
+  "tested_on": {
+    "description": "193 people with a clinical diagnosis of Alzheimer's disease (mean age 74.6 years, 40% female) and 256 cognitively healthy controls (mean age 74.5 years, 48% female) from the North American ADNI study.",
+    "sample_size": 449,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control analysis of scans already collected by ADNI. FDG-PET, which reflects glucose use, was aligned to each person's MRI. Signal in the locus coeruleus was measured with four published maps of the region, then with enlarged maps and peak values, relative to the pons or the cerebellar vermis. Groups were compared by t-test and Cohen's d. Regions known to be strongly or little affected in Alzheimer's disease were measured as a check.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in locus coeruleus signal between the groups, whether median or maximum values were used, with any of the four original or the enlarged maps. All effect sizes were negligible (Cohen's d below 0.2), also after adjusting for years of education. The check worked: the mammillary bodies, which are similar in size, showed a significantly lower signal in Alzheimer's disease (d = 0.5 to 0.6), as did the posterior cingulate, anterior cingulate and amygdala (d = 0.5 to 0.8 across these regions). The authors conclude that the results do not support the current use of locus coeruleus FDG-PET signal as a marker in living people with Alzheimer's disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "locus coeruleus",
+    "FDG-PET",
+    "biomarker",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "FDG-PET"
+    },
+    {
+      "type": "other",
+      "name": "Locus coeruleus"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34396361/"
+  },
+  "id": "DF000000102045",
+  "url": "https://deepfind.com/r/DF000000102045",
+  "content_hash": "sha256:f894dd1586e04cb9dcc25462ad798d7f8bfbf30a956c1e4ac0c13224e43bd351",
+  "field": "Medicine"
+}

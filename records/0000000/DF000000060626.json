@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 7 of the 217 people scored above the clinical cut point for depression, so the result does not cover clinical depression, which the authors give as a possible reason why other studies found associations. Few people had abnormal tau (6%). Everyone was 70 years old and cognitively normal, and all measures were taken at one time point, so nothing is shown about change over time. Complaints were assessed with two single questions about the last month. The paper gives no intervals for the correlations."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10803123",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10803123/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Biomarkers of Alzheimer's Disease and Cerebrovascular Disease in Relation to Depressive Symptomatology in Individuals With Subjective Cognitive Decline.",
+      "authors": "Zapater-Fajarí M, Diaz-Galvan P, Cedres N, Rydberg Sterner T, Rydén L, Sacuiu S et al.",
+      "journal": "The journals of gerontology. Series A, Biological sciences and medical sciences",
+      "year": "2024",
+      "doi": "10.1093/gerona/glad216",
+      "pmid": "37708068",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Correlations of Depressive Symptomatology With Biomarkers of Brain Pathology, Table 3; Abstract, results",
+    "evidence_quote": "We did not find any significant correlation between MADRS-9 scores and p-tau, Aβ42/40, or WMSA biomarkers (all p > .05; Table 3)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-02"
+  },
+  "summary": "In 217 cognitively normal Swedish 70-year-olds, many with memory or concentration complaints, depressive symptoms (mostly within the normal range) did not significantly correlate with spinal fluid markers of Alzheimer's disease or with white matter damage on brain scans (published paper).",
+  "claim": "In cognitively normal 70-year-olds, with or without subjective memory or concentration complaints, more depressive symptoms are associated with more abnormal spinal fluid markers of Alzheimer's disease (amyloid-beta 42/40 ratio, phosphorylated tau) and with more white matter damage on MRI.",
+  "tested_on": {
+    "description": "217 people aged 70 from the population-based Gothenburg H70 Birth Cohort 1944 Studies in Sweden, 52.5% women, all with normal results on cognitive tests. 119 reported memory complaints, 23 concentration complaints and 89 neither, and some people reported both. People with major depression, other psychiatric illness or antidepressant treatment were excluded.",
+    "sample_size": 217,
+    "sample_unit": "people (216 for the amyloid-beta 42/40 ratio)"
+  },
+  "method": {
+    "description": "Cross-sectional analysis. Depressive symptoms were scored with the Montgomery-Asberg Depression Rating Scale without its concentration item (higher = more symptoms). Spinal fluid was tested for phosphorylated tau and the amyloid-beta 42/40 ratio (lower = more amyloid build-up). White matter damage was measured on two kinds of MRI image. Depression scores were correlated with each marker. Separate regression models tested which factors went with memory or concentration complaints.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant correlation between depressive symptom scores and any marker (all p > .05). The correlations were -.087 for phosphorylated tau, -.070 for the amyloid-beta 42/40 ratio, and -.015 and -.051 for the two measures of white matter damage. Depressive symptoms were associated with the complaints themselves: memory complaints (odds ratio 1.114 per point, p = .025) and concentration complaints (1.223, p = .008). A lower amyloid-beta 42/40 ratio was associated with concentration complaints (p = .001). Phosphorylated tau only came close to significance for memory complaints (p = .053). The authors conclude that depressive symptoms in people with subjective cognitive decline \"can be interpreted as an independent phenomenon of AD and CVD biomarkers\", where CVD stands for cerebrovascular disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "subjective cognitive decline",
+    "depressive symptoms",
+    "amyloid-beta",
+    "phosphorylated tau",
+    "white matter damage"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Depressive symptoms"
+    },
+    {
+      "type": "other",
+      "name": "Cerebrospinal fluid amyloid-beta 42/40 ratio and phosphorylated tau"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37708068/"
+  },
+  "id": "DF000000060626",
+  "url": "https://deepfind.com/r/DF000000060626",
+  "content_hash": "sha256:a17f9e4fc1264e1a617e3b1132e8961729d81e88ae6ca94be366362fc3924942",
+  "field": "Medicine"
+}

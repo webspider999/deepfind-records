@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The variant is rare and the groups were small, so a modest difference is not ruled out. Tissue came from one brain bank, one main brain region and the end of life. The study did not test how well the receptor binds or signals. It does not question the link between the variant and the risk of Alzheimer's disease, and it does not cover other TREM2 variants."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5124229",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5124229/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Expression and processing analyses of wild type and p.R47H TREM2 variant in Alzheimer's disease brains.",
+      "authors": "Ma L, Allen M, Sakae N, Ertekin-Taner N, Graff-Radford NR, Dickson DW et al.",
+      "journal": "Molecular neurodegeneration",
+      "year": "2016",
+      "doi": "10.1186/s13024-016-0137-9",
+      "pmid": "27887626",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Findings, section Quantitative analysis of TREM2 transcripts in control and AD brains, and Table 2; protein in section Expression and deglycosylation profiles of WT and p.R47H TREM2",
+    "evidence_quote": "The Wilcoxon-rank-sum test indicated higher TREM2 and TREM2alt levels in carriers of the p.R47H risk allele; however, differences between the two groups were not statistically significant"
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016-11"
+  },
+  "summary": "In post-mortem brains of people with Alzheimer's disease, carriers of the TREM2 p.R47H risk variant showed no statistically significant difference from non-carriers in TREM2 gene activity, protein level or protein processing (RNA from 15 carriers and 26 non-carriers, published paper).",
+  "claim": "In the brains of people with Alzheimer's disease, the TREM2 p.R47H risk variant changes how much TREM2 is made or how the TREM2 protein is processed, compared with non-carriers.",
+  "tested_on": {
+    "description": "Post-mortem temporal cortex from the Mayo Clinic brain bank in Jacksonville. RNA was compared in 15 p.R47H carriers and 26 non-carriers, with a mean age at death of 81.5 and 79.7 years. All had confirmed Alzheimer's disease, with one case of posterior cortical atrophy, an Alzheimer's subtype, in each group. Protein was compared in 16 samples per group.",
+    "sample_size": 41,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control study of brain tissue. All TREM2 transcripts, and a short form that codes for soluble TREM2, were measured by quantitative PCR. TREM2 protein forms (mature, immature and the cut end fragment) were measured by Western blot, relative to actin and to the microglia marker Iba1. Two enzymes that remove sugar chains were used to check how the protein is processed. RNA levels were compared with the Wilcoxon rank sum test.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between carriers and non-carriers. With the median of non-carriers set at 1, the median in carriers was 1.20 for all TREM2 transcripts (p = 7.61E-02) and 0.97 for the short form (p = 6.02E-01). Total TREM2 protein, the ratio of immature to mature protein, and the amount of the cut fragment also did not differ significantly. The sugar-removing enzymes acted on the protein in the same way in both groups. The authors describe a non-significant trend towards higher TREM2 mRNA and protein in carriers. They contrast this with a recent study that found raised mRNA but lowered protein in carriers. In a separate comparison, TREM2 transcripts were higher in 33 brains with Alzheimer's disease than in 33 control brains. The authors conclude that the variant does not affect TREM2 levels or processing, and that their data fit an effect on how the receptor binds."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "TREM2",
+    "R47H",
+    "gene expression",
+    "post-mortem brain",
+    "microglia"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "TREM2 p.R47H"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27887626/"
+  },
+  "id": "DF000000087204",
+  "url": "https://deepfind.com/r/DF000000087204",
+  "content_hash": "sha256:761c15b0d3919dc2f6eec8b91a1bb2ff3d2928e7fd09ae15b2888f24cd8390e9",
+  "field": "Medicine"
+}

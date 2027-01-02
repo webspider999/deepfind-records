@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This was not a randomised trial, so differences between people who are given metformin and people who are not may have shaped the result. Most cohorts had no data on how long people had had diabetes. The wide intervals, above all for Alzheimer's disease, leave room for associations that the study could not detect. Dose and length of metformin use are not analysed. The result does not cover people without diabetes, people who already have Alzheimer's disease, or newer diabetes drugs, and most participants were of European ancestry."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6377188",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6377188/",
+    "licence": "CC0 1.0",
+    "original_labels": {
+      "title": "Association of metformin, sulfonylurea and insulin use with brain structure and function and risk of dementia and Alzheimer's disease: Pooled analysis from 5 cohorts.",
+      "authors": "Weinstein G, Davis-Plourde KL, Conner S, Himali JJ, Beiser AS, Lee A et al.",
+      "journal": "PloS one",
+      "year": "2019",
+      "doi": "10.1371/journal.pone.0212293",
+      "pmid": "30768625",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, N.I.H., Intramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, first paragraph; numbers in Table 2 (model 3 and model 4), Table 3 and Table 4",
+    "evidence_quote": "In addition, metformin and sulfonylurea use was not associated with dementia risk nor with other measures of cognitive aging."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "In a pooled analysis of 5 population cohorts, metformin use in people with diabetes was not associated with a lower risk of new dementia or Alzheimer's disease than non-use, nor with cognition or brain volumes on MRI (3,590 people in the dementia analysis, 1,243 with MRI, published paper).",
+  "claim": "In people with diabetes, metformin use is associated with a lower risk of new dementia and Alzheimer's disease than non-use, independently of blood sugar control.",
+  "tested_on": {
+    "description": "3,590 people with diabetes from five population-based cohorts: the Framingham Heart Study, the Rotterdam Study, the ARIC Study, the AGES-Reykjavik Study and SALSA. A sixth study, the Israel Diabetes and Cognitive Decline study, added people to the cross-sectional cognition and MRI analyses.",
+    "sample_size": 3590,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Metformin users, on metformin alone or with other drugs, were compared with non-users in each cohort, and the results were pooled by fixed-effect meta-analysis. New dementia (5 cohorts) and Alzheimer's disease (4 cohorts) were analysed with Cox models over about 5 to 12 years, and cognition and brain MRI measures with regression models. The main model was adjusted for age, sex, education, lifestyle, vascular conditions, depression, body mass index, blood sugar measures and ApoE4. Sulfonylureas and insulin were studied in the same way.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports hazard ratios above 1, which point to higher risk with metformin, but without statistical significance in the main model: 1.36 for dementia (95% CI 0.98 to 1.89, p = 0.063) and 1.61 for Alzheimer's disease (95% CI 0.89 to 2.9, p = 0.116). After further adjustment for kidney function the dementia result became significant in the direction of higher risk (1.42, 95% CI 1.02 to 1.98, p = 0.038). Metformin use was not significantly associated with global cognition (p = 0.274), change in global cognition (p = 0.650), total brain volume, hippocampal volume or white matter hyperintensity volume. The authors conclude that metformin and sulfonylurea use was not associated with dementia risk or other measures of cognitive ageing, and that insulin use was associated with a higher risk of dementia.",
+    "p_value": 0.063,
+    "effect": {
+      "measure": "hazard ratio for new dementia, metformin users against non-users (above 1 means higher risk with metformin)",
+      "value": 1.36,
+      "interval_low": 0.98,
+      "interval_high": 1.89,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "metformin",
+    "diabetes",
+    "cohort study"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Metformin"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Type 2"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30768625/"
+  },
+  "id": "DF000000093509",
+  "url": "https://deepfind.com/r/DF000000093509",
+  "content_hash": "sha256:e592c8bda3f97b0727cbb7ab68c9cdb7dbeeeb9c9f49c5dff05293cdca3e3524",
+  "field": "Medicine"
+}

@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is an observational study in very old German patients, so it does not test the effect of changing the diet, eating these foods in mid-life, or whole diets such as the Mediterranean diet. Intake was self-reported once, by frequency and not amount. The authors note that total energy intake could not be adjusted for, that measurement error may have biased results towards the null, that fatty fish, berries and green leafy vegetables were not asked about separately, and that there was no correction for multiple testing. They expected small associations, which the study may not rule out."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6073331",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6073331/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Prospective Associations between Single Foods, Alzheimer's Dementia and Memory Decline in the Elderly.",
+      "authors": "Fischer K, Melo van Lent D, Wolfsgruber S, Weinhold L, Kleineidam L, Bickel H et al.",
+      "journal": "Nutrients",
+      "year": "2018",
+      "doi": "10.3390/nu10070852",
+      "pmid": "29966314",
+      "article_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 5 Conclusions; numbers from Table 3 and Table 4",
+    "evidence_quote": "In conclusion, we found no evidence for the single foods studied to be protective against memory decline and AD, with the exception of red wine, which reduced the risk for AD only in men, while increasing it in women."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-06"
+  },
+  "summary": "In a cohort of German primary care patients aged 75 or older, eating or drinking more fruits and vegetables, fresh fish, olive oil, coffee or green tea was not significantly associated with fewer new cases of Alzheimer's dementia or slower memory decline over 10 years (2622 people, published paper).",
+  "claim": "In people aged 75 or older without dementia, higher self-reported intake of fruits and vegetables, fresh fish, olive oil, coffee or green tea, each taken as a single food, is associated with a lower incidence of Alzheimer's dementia and slower verbal memory decline over 10 years.",
+  "tested_on": {
+    "description": "2622 primary care patients in six German cities (AgeCoDe cohort), without dementia at the first follow-up visit, mean age 81.2 years, 65.3% women. 418 of them developed Alzheimer's dementia during 10 years.",
+    "sample_size": 2622,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective cohort study. A short questionnaire at the first follow-up visit asked how often each of eight foods or drinks was usually taken, scored 0 (never) to 4 (each day). Follow-up visits took place every 18 months. Alzheimer's dementia (mixed dementia included) was diagnosed by consensus, and verbal memory was scored 0 to 100 from three CERAD word list tests. Joint models of both outcomes were adjusted for age, gender, BMI, education, APOE ε4 status, smoking, physical activity, depression, hypercholesterolemia and other illnesses.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports hazard ratios for Alzheimer's dementia per food (below 1 means fewer cases with higher intake): fruits and vegetables 1.08 (95% CI 0.80 to 1.46, P = 0.609), fresh fish 0.98 (0.87 to 1.11, P = 0.754), olive oil 1.00 (0.93 to 1.07, P = 0.969), coffee 0.97 (0.90 to 1.04, P = 0.338) and green tea 0.94 (0.86 to 1.02, P = 0.129). None of these foods was significantly associated with memory decline either (P from 0.241 to 0.681). White wine was also not significantly associated with Alzheimer's dementia in the whole sample (1.00, P = 0.875), but higher intake went with a higher incidence in APOE ε4 carriers (1.21, 95% CI 1.01 to 1.46, P = 0.044). Red wine was the exception: higher intake was associated with a lower incidence of Alzheimer's dementia overall (0.92, 95% CI 0.85 to 0.99, P = 0.045) and in men (0.82, P < 0.001), but with a higher incidence in women (1.15, P = 0.044). The authors conclude that they found no evidence for the single foods to be protective, with the exception of red wine in men."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "diet",
+    "memory decline",
+    "cohort study",
+    "prevention"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "single food intake (fruits and vegetables, fresh fish, olive oil, coffee, green tea)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29966314/"
+  },
+  "id": "DF000000092636",
+  "url": "https://deepfind.com/r/DF000000092636",
+  "content_hash": "sha256:602d261c3cb25e879c58a7bd9c6e3c1617dd45aedea9318bc389664ad111f01d",
+  "field": "Medicine"
+}

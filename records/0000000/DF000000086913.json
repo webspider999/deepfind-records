@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result concerns common variants at CHI3L1 found in one centre's sample of 379 people. It does not say that YKL-40 is useless as a marker: its level was higher in cognitively impaired people here. Rare variants and effects in particular ancestries were not tested for disease risk. The authors say that variants with only suggestive links to YKL-40 were not associated with disease risk, age at onset or progression either. Confidence intervals for risk, onset and progression are not given in the text. The authors say that a larger sample would be needed to confirm further loci for YKL-40."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5105244",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5105244/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Chitinase-3-like 1 protein (CHI3L1) locus influences cerebrospinal fluid levels of YKL-40.",
+      "authors": "Deming Y, Black K, Carrell D, Cai Y, Del-Aguila JL, Fernandez MV et al.",
+      "journal": "BMC neurology",
+      "year": "2016",
+      "doi": "10.1186/s12883-016-0742-9",
+      "pmid": "27832767",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers from full text, section Results and Table 3",
+    "evidence_quote": "We found that genetic variants on the CH13L1 locus were significantly associated with CSF YKL-40 levels, but not AD risk, age at onset, or disease progression."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016-11"
+  },
+  "summary": "Variants at the CHI3L1 gene that are strongly associated with spinal fluid levels of the protein YKL-40 were not significantly associated with Alzheimer's disease risk (25,580 cases and 48,466 controls), nor with age at onset or progression, in a genetic association study (published paper).",
+  "claim": "Genetic variants at the CHI3L1 locus that are associated with cerebrospinal fluid YKL-40 levels, such as rs10399931, are also associated with Alzheimer's disease risk, age at onset or disease progression.",
+  "tested_on": {
+    "description": "YKL-40 levels: 379 people from the Knight Alzheimer's Disease Research Center (299 cognitively normal and 80 cognitively impaired, mean age 70.86). Alzheimer's risk: published data on 25,580 cases and 48,466 controls from the International Genomics of Alzheimer's Project (I-GAP). Progression: 1,646 people with Alzheimer's disease from longitudinal studies. Age at onset: data from an earlier genome-wide study, whose size the text does not give.",
+    "sample_size": 74046,
+    "sample_unit": "people (25,580 Alzheimer's disease cases and 48,466 controls, risk test)"
+  },
+  "method": {
+    "description": "Genetic association study. A genome-wide scan first looked for variants linked to spinal fluid YKL-40, a protein made by the gene CHI3L1 and tied to inflammation. The variants that passed the genome-wide threshold were then looked up in earlier genome-wide results for Alzheimer's risk and age at onset. Progression was tested as yearly change in the Clinical Dementia Rating Sum of Boxes with a repeated measures model.",
+    "design": "genetic association study"
+  },
+  "outcome": {
+    "description": "The published paper reports 14 variants with genome-wide significant links to YKL-40 levels, all at CHI3L1. The strongest was rs10399931 (p = 1.76 × 10^-14, β = -0.575), which explained 12.74% of the variance in YKL-40. None of these variants was significantly associated with Alzheimer's disease risk (rs10399931: p = 0.763, β = 0.006), age at onset (p = 0.197, β = 0.026) or progression (p = 0.142, β = -0.072). YKL-40 itself was higher in people with cognitive impairment than in cognitively normal people (366.37 against 290.18 ng/mL, p = 0.015) and correlated with p-tau181 (r = 0.521). Adjusting YKL-40 for the genotype raised that correlation to 0.573 (p = 0.006). The authors conclude that YKL-40 is likely a biomarker for Alzheimer's disease, but that they found no evidence that it is an endophenotype, meaning a marker that shares its genetic basis with the disease.",
+    "p_value": 0.763
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "CHI3L1",
+    "YKL-40",
+    "genetic association",
+    "cerebrospinal fluid biomarker"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "CHI3L1"
+    },
+    {
+      "type": "protein",
+      "name": "YKL-40"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27832767/"
+  },
+  "id": "DF000000086913",
+  "url": "https://deepfind.com/r/DF000000086913",
+  "content_hash": "sha256:f19f0f012631103ed322139431e5154c082f05eeef2fa70d2a4a8d5f9bbc2eda",
+  "field": "Medicine"
+}

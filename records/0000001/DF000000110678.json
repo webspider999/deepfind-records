@@ -1,0 +1,86 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study covers people of European descent, apart from the forearm dataset of mixed ancestry, and the authors say it remains to be explored whether the result holds in Asian populations. They did not analyse men and women separately. Bone mineral density stands in for osteoporosis here, so fracture itself was not tested. The paper's text reports its effect sizes only in figures, so how large an effect this study could still have missed cannot be read from it, and the age band 15 to 30 rested on one genetic variant. Genetically predicted bone density is a lifelong tendency and not the same as bone loss in later life, and the finding says nothing about whether treating osteoporosis changes the course of Alzheimer's disease, which the authors say needs randomised trials."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9905740",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9905740/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "No genetic causal association between Alzheimer's disease and osteoporosis: A bidirectional two-sample Mendelian randomization study.",
+      "doi": "10.3389/fnagi.2023.1090223",
+      "pmid": "36761181"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; full text, section Results, Effects of BMD at different sites on AD, and section Discussion",
+    "evidence_quote": "This study found that there is no bidirectional causal relationship between osteoporosis and AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "Bidirectional two-sample Mendelian randomisation in people of European descent: genetically predicted bone mineral density, the measure used to diagnose osteoporosis, showed no statistically significant causal effect on Alzheimer's disease risk at any site or age band (published paper).",
+  "claim": "Genetically predicted low bone mineral density, that is osteoporosis, measured at the femoral neck, lumbar spine, forearm, heel or whole body, causally raises the risk of Alzheimer's disease in people of European descent.",
+  "tested_on": {
+    "description": "Summary statistics from published genome-wide association studies, almost all in people of European descent. Alzheimer's disease came from an open GWAS dataset of 21,982 patients and 41,944 controls. Bone mineral density came from GEFOS and UK Biobank datasets: lumbar spine 28,498 people, forearm 8,143 (mixed ancestry), femoral neck 32,735, heel 265,627 and whole body 56,284, plus whole-body measurements split by age (11,807 aged 0 to 15, 4,180 aged 15 to 30, 10,062 aged 30 to 45, 18,805 aged 45 to 60 and 22,504 over 60)."
+  },
+  "method": {
+    "description": "Bidirectional two-sample Mendelian randomisation. Instrumental variables were genetic variants reaching genome-wide significance (p below 5 x 10 to the minus 8), independent of one another (r squared below 0.001), with an F statistic of 10 or more. There were 68 for whole-body, 3 for forearm, 16 for femoral neck, 19 for lumbar spine and 296 for heel bone mineral density, and 7, 1, 9, 18 and 18 for the five age bands. The main estimate was random-effects inverse-variance weighted, with MR-Egger, weighted median and weighted mode as further estimates. Heterogeneity was tested with Cochran's Q, horizontal pleiotropy with the MR-Egger intercept, and robustness with leave-one-out analysis. Analyses were repeated after removing variants that PhenoScanner linked to other traits. The same was done in the reverse direction, from Alzheimer's disease to bone mineral density.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports that inverse-variance weighted analysis found no evidence of a causal effect of bone mineral density at any site on Alzheimer's disease, all with p above 0.05, and that MR-Egger, the weighted median and the weighted mode agreed. The same held for bone mineral density in each of the five age bands. In the reverse direction, no significant causal effect of Alzheimer's disease on bone mineral density at any site or age was found, before or after removing variants tied to cholesterol, coronary artery disease, body mass index, blood counts and other traits. Cochran's Q showed no heterogeneity except for heel bone mineral density, where the weighted median was used instead and still showed no significant causal relationship, and the MR-Egger intercepts showed no directional pleiotropy. The effect sizes themselves are given only in the paper's figures. The authors conclude that there is no causal relationship in either direction between osteoporosis and Alzheimer's disease, and suggest the association seen in clinics may come from a shared disease mechanism."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "osteoporosis",
+    "bone mineral density",
+    "Mendelian randomisation",
+    "risk factor"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "osteoporosis"
+    },
+    {
+      "type": "other",
+      "name": "bone mineral density"
+    },
+    {
+      "type": "method",
+      "name": "bidirectional two-sample Mendelian randomisation"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36761181/"
+  },
+  "id": "DF000000110678",
+  "url": "https://deepfind.com/r/DF000000110678",
+  "content_hash": "sha256:a7a4712ad9d11b1f52c26959d4438597075a1dadee290de0519f01b20fec6fb9",
+  "field": "Medicine"
+}

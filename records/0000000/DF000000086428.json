@@ -1,0 +1,110 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The guideline was voluntary, so physician adherence could not be measured, and the paper reports that prescribing hardly changed and the pain and breathing instruments were not used regularly; the result therefore covers this guideline as introduced in a 1-hour meeting with reminder e-mails, a newsletter and phone calls, not the guideline as fully used. Discomfort levels at the start were already low compared with earlier studies, although the authors say the fall in both arms shows that there was room for improvement. It covers Dutch nursing homes with resident elderly care physicians and pneumonia diagnosed clinically, not hospital care or other countries, and acute pneumonia rather than other causes of discomfort. The confidence intervals still allow a discomfort reduction of up to about 7 per cent, so a small benefit is not ruled out, and the trial was powered for a 3 point difference on the discomfort scale. A pre-specified subgroup result suggests the guideline was least effective for residents who died within 20 days."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4981997",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4981997/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Improving comfort in people with dementia and pneumonia: a cluster randomized trial.",
+      "authors": "van der Maaden T, de Vet HC, Achterberg WP, Boersma F, Schols JM, Mehr DR et al.",
+      "journal": "BMC medicine",
+      "year": "2016",
+      "doi": "10.1186/s12916-016-0663-x",
+      "pmid": "27515720",
+      "article_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; full text, section Results, Effect of the intervention on discomfort and symptoms and secondary outcomes, and Table 3",
+    "evidence_quote": "When compared to usual care, the practice guideline for optimal symptom relief did not relieve discomfort and symptoms in nursing home residents with dementia and pneumonia."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016-08"
+  },
+  "summary": "Cluster randomised trial in 32 Dutch nursing homes: a physician practice guideline for relieving pneumonia symptoms left discomfort, pain and respiratory distress no lower than usual care in residents with dementia (189 pneumonia episodes in the randomised phase, published paper).",
+  "claim": "A consensus-based physician practice guideline for optimal symptom relief, comprising a symptom checklist, observational instruments and tailored treatment recommendations, lowers observed discomfort, pain and respiratory distress compared with usual care in nursing home residents who have dementia and pneumonia.",
+  "tested_on": {
+    "description": "Nursing home residents with dementia and a physician-diagnosed episode of pneumonia in 32 Dutch nursing homes, 2012 to 2015. Across all 399 observed episodes in both phases: mean age 84.2 years, 57.9 per cent female, mean dementia severity 16.1 on the Bedford Alzheimer Nursing Severity Scale. Dementia type was Alzheimer's in 37.8 per cent, vascular in 21.1 per cent, mixed in 15.3 per cent, other in 8.3 per cent and unknown in 17.6 per cent. Antibiotics were given in 87.1 per cent of episodes.",
+    "sample_size": 189,
+    "sample_unit": "pneumonia episodes"
+  },
+  "method": {
+    "description": "Single-blind, multicentre, cluster randomised controlled trial with the nursing home as the cluster and outcomes measured in residents. All homes first ran a pre-intervention phase of usual care, then matched clusters were randomised by sealed envelope to the guideline (16 homes) or to usual care (16 homes). Observers blinded to condition, treatment and allocation rated residents up to 13 times from the day of diagnosis to day 13 to 15 on four scales: discomfort (DS-DAT, range 0 to 27), lack of comfort (reverse EOLD-CAD, range 14 to 42), pain (PAINAD, range 0 to 10) and respiratory distress (RDOS, range 0 to 16). Higher scores are worse on each. Log-transformed scores were compared by longitudinal multilevel linear regression, so each coefficient is a ratio of intervention homes to control homes in the intervention phase, adjusted for the pre-intervention phase, age, sex, season, dementia severity, dementia type, death within 20 days and baseline differences.",
+    "design": "cluster randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant benefit of the guideline on any of the four scales in the randomised comparison. Adjusted ratios of intervention homes to control homes were 1.11 (95 per cent confidence interval 0.93 to 1.31) for discomfort, 1.01 (0.98 to 1.05) for lack of comfort, 1.04 (0.93 to 1.15) for pain and 1.11 (0.99 to 1.24 in Table 3; the abstract prints 0.90 to 1.24) for respiratory distress, where 1 means the two arms scored alike and above 1 favours the control homes. Unadjusted ratios were close to these. Death within 14 days was 20.2 per cent in intervention homes and 18.8 per cent in control homes during the intervention phase. Symptom-relieving treatments were much alike in the two arms, and oxygen was given less often in intervention homes (20.6 per cent against 35.9 per cent). Separately, and not an effect of the guideline, in both arms together scores were lower in the intervention phase than in the pre-intervention phase, significantly so for lack of comfort (0.98, 0.97 to 1.00) and respiratory distress (0.92, 0.87 to 0.98). The authors conclude that the guideline did not relieve discomfort and symptoms and that an intervention aimed at awareness may work better.",
+    "effect": {
+      "measure": "ratio of discomfort score (DS-DAT) in intervention homes to control homes in the intervention phase, adjusted, above 1 favours control homes",
+      "value": 1.11,
+      "interval_low": 0.93,
+      "interval_high": 1.31,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "pneumonia",
+    "palliative care",
+    "practice guideline",
+    "nursing homes",
+    "cluster randomised trial"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "practice guideline for optimal symptom relief in pneumonia and dementia"
+    },
+    {
+      "type": "method",
+      "name": "Discomfort Scale-Dementia of Alzheimer Type (DS-DAT)"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Pneumonia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27515720/"
+  },
+  "id": "DF000000086428",
+  "url": "https://deepfind.com/r/DF000000086428",
+  "content_hash": "sha256:2b226d6b4b32e399d58116ef27ab51b7741ef0f929a08715d64cb8c0b9a1d544",
+  "field": "Medicine"
+}

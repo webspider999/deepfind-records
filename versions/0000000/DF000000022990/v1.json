@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000022990",
+  "url": "https://deepfind.com/r/DF000000022990",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A trial, \"Olaparib in Subjects With Advanced Pancreatic Acinar Cell Carcinoma\", measuring Proportion of Participants With Partial…, was terminated; reason given: \"…to low accrual and insufficient efficacy seen in first few…\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "claim": "In the trial \"Olaparib in Subjects With Advanced Pancreatic Acinar Cell Carcinoma\", Olaparib meets this trial's primary outcome: Proportion of Participants With Partial Response (PR) or Complete Response (CR) Reported Along With a 95% Two-sided Confidence Interval (and 1 more primary outcome).",
+  "tested_on": {
+    "description": "Conditions listed in the registry: Pancreatic Acinar Cell Carcinoma",
+    "sample_size": 5,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2 interventional study; single group; open label; primary purpose: treatment. Interventions: Olaparib (drug); ECG (diagnostic test); CT CAP (diagnostic test); Tumor Biopsy (procedure)",
+    "design": "single-group trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"The study was terminated due to low accrual and insufficient efficacy seen in first few participants treated.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Proportion of Participants With Partial Response (PR) or Complete Response (CR) Reported Along With a 95% Two-sided…\"; number; Proportion of participants; 2 rows): Arm 1 Cohort 1 Olaparib in Pancreatic Acinar Cell Carcinoma (n=4): \"Complete Response\" 0, \"Partial Response\" 0."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
+  "counts_against_claim": "yes",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": null
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Pancreatic Acinar Cell Carcinoma",
+    "Olaparib"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Olaparib",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT05286827"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT05286827",
+    "url": "https://clinicaltrials.gov/study/NCT05286827",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-03",
+    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was terminated due to low accrual and insufficient efficacy seen in first few participants treated.",
+      "briefTitle": "Olaparib in Subjects With Advanced Pancreatic Acinar Cell Carcinoma",
+      "officialTitle": "Phase II Study of Olaparib in Subjects With Advanced Pancreatic Acinar Cell Carcinoma",
+      "briefSummary": "Background:\n\nPancreatic Acinar Cell Carcinoma (PACC) is a rare pancreatic tumor. People with PACC usually present with advanced disease, and their prognosis is poor. Researchers want to learn if a cancer drug called olaparib can help.\n\nObjective:\n\nTo see if olaparib is an effective treatment for PACC.\n\nEligibility:\n\nPeople aged 18 and older with PACC whose cancer did not respond to previous treatments or is not eligible for surgery.\n\nDesign:\n\nParticipants will be screened with the following:\n\nMedical history\n\nPhysical exam\n\nBlood and urine tests\n\nElectrocardiogram (to test heart function)\n\nComputed tomography (CT) scans\n\nPregnancy test (if needed)\n\nTumor biopsy (if a sample is not available)\n\nTreatment will be given in 28-day cycles. Participants will take olaparib by mouth twice daily for each cycle. They will keep a medicine diary. They will receive treatment for up to 2 years. They may stop treatment early if their cancer gets worse or they have serious side effects.\n\nParticipants will have study visits at the beginning of each cycle. At visits, they will repeat some screening tests. They will be asked about any changes in medicines they are taking and how they are feeling. They will have CT scans every 8 weeks starting in cycle 2.\n\nParticipants will give blood samples for research. They may have optional tumor biopsies.\n\nParticipants will have 2 follow-up visits in the 30 days after treatment ends or before they begin a new anti-cancer treatment. Then they will be contacted every 3 months by phone for 1 year.\n\nParticipation will last for up to 3 years.",
+      "phases": [
+        "PHASE2"
+      ],
+      "enrollmentInfo": {
+        "count": 5,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2026-08-14"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2026-12-04",
+    "result": "2025-09-25"
+  },
+  "content_hash": "sha256:11cfe048452f656fa8e9a51cca3935642540e88e47fd260e7b9cbec77b755591"
+}

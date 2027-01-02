@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The matched groups were small, and the paper gives no estimate, interval or power for this comparison, so a modest difference cannot be ruled out. Diagnosis was clinical, without biomarkers or autopsy, and the authors say other brain diseases may have been present. The result covers plasma only, not serum, spinal fluid or brain, and not mild cognitive impairment. It does not test whether miR-146a predicts later disease. The authors call for larger cohorts."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6978630",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6978630/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "miR-146a Plasma Levels Are Not Altered in Alzheimer's Disease but Correlate With Age and Illness Severity.",
+      "authors": "Maffioletti E, Milanesi E, Ansari A, Zanetti O, Galluzzi S, Geroldi C et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2019",
+      "doi": "10.3389/fnagi.2019.00366",
+      "pmid": "32009940",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results",
+    "evidence_quote": "The comparison of miR-146a levels between AD patients and CTRL revealed no significant difference (p = 0.884, Supplementary Figure S1)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "In a case-control study, blood plasma levels of the microRNA miR-146a did not differ significantly between people with probable Alzheimer's disease and age-matched controls, though in patients higher levels went with lower cognitive scores (33 patients, 28 controls, published paper).",
+  "claim": "Blood plasma levels of the microRNA miR-146a are altered in people with probable Alzheimer's disease compared with age-matched people without the disease.",
+  "tested_on": {
+    "description": "33 people with probable Alzheimer's disease (25 women, 8 men, mean age 74.6) and 28 non-affected controls (17 women, 11 men, mean age 72.0). They were chosen for similar age from a larger group of 49 patients and 45 controls. Patients came from a memory clinic in Brescia, Italy, and were diagnosed by the clinical NINCDS-ADRDA criteria. All patients were on stable drug treatment.",
+    "sample_size": 61,
+    "sample_unit": "people (33 patients, 28 controls)"
+  },
+  "method": {
+    "description": "Case-control study. miR-146a, a small RNA that regulates genes involved in inflammation, was measured in fasting morning blood plasma by quantitative real-time PCR and set against an added control RNA (cel-miR-39). Groups were compared by t-test. Links with age and with the Mini-Mental State Examination (MMSE, lower is worse) were tested by correlation in the larger group.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant difference in plasma miR-146a between 33 patients and 28 age-matched controls (p = 0.884). In the larger, unmatched group of 49 patients and 45 controls (two outlying samples were left out), levels were higher in patients (p = 0.020). The patients there were older (77.67 against 66.33 years), and the difference was no longer significant once age was taken into account (p = 0.924). Levels rose with age in the whole group (p = 1.4*10^-5) and in controls (p = 0.0003), but not in patients alone (p = 0.991). Among 43 patients with a score, higher levels went with lower MMSE scores (p = 0.007). The authors conclude that miR-146a is not altered in patients' plasma but is related to age and illness severity.",
+    "p_value": 0.884
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "microRNA",
+    "miR-146a",
+    "blood biomarker",
+    "plasma"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "miR-146a"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32009940/"
+  },
+  "id": "DF000000096225",
+  "url": "https://deepfind.com/r/DF000000096225",
+  "content_hash": "sha256:2e4f8406730209c1f99f2883530c631950e6e639fcde1ff795505deb05317033",
+  "field": "Medicine"
+}

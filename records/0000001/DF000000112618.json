@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In a phase 4 pilot trial, low-dose lithium was tested against placebo over 2 years in mild cognitive impairment; none of 6 co-primary outcomes (cognition, brain volume, BDNF) met the preset threshold, though verbal memory leaned to lithium (83 enrolled, registry entry and published paper).",
+  "claim": "Low-dose lithium carbonate taken daily for 2 years slows decline in memory and cognition, slows loss of hippocampal and cortical volume, and raises brain-derived neurotrophic factor more than placebo in adults aged 60 or older with mild cognitive impairment.",
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "pilot trial",
+    "lithium carbonate",
+    "lithium",
+    "mild cognitive impairment",
+    "prevention"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "lithium"
+    },
+    {
+      "type": "condition",
+      "name": "Mild cognitive impairment"
+    }
+  ],
+  "id": "DF000000112618",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This was a pilot feasibility trial, too small to rule out an effect, and the verbal memory result leaves open a benefit that a larger trial would have to test. The mean lithium blood level was 0.17 mEq/L, far below the 0.6 to 0.8 planned in the entry, so it says nothing about higher doses. More than a third of each group stopped the study drug early. Most people had no raised brain amyloid, so it does not show what lithium does in people with proven Alzheimer's disease, or in dementia. Exploratory results leaned more towards lithium in the few people with raised amyloid who finished (11 on lithium and 10 on placebo had it at the start), for verbal memory and hippocampal volume, but the authors say that such small numbers limit what can be read from this."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Lithium As a Treatment to Prevent Impairment of Cognition in Elders",
+      "officialTitle": "Evaluation of Brain and Cognitive Changes in Older Adults With MCI Taking Lithium to Prevent Alzheimer Type Dementia",
+      "enrollmentInfo": {
+        "count": 83,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2025-09-11",
+      "phases": [
+        "PHASE4"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03185208",
+    "record_id": "NCT03185208",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 41770546",
+    "evidence_quote": "California Verbal Learning Test II"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-08-06"
+  },
+  "tested_on": {
+    "description": "Adults aged 60 or older with mild cognitive impairment and no major psychiatric or neurological illness. Signs of Alzheimer's disease were not required: the published paper says that 27 of 41 people on lithium and 27 of 39 on placebo had no raised brain amyloid on PET.",
+    "sample_size": 83,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 4, randomised, quadruple-blind, parallel groups, at one centre in Pittsburgh: lithium carbonate capsules, starting at 150 mg or 300 mg and adjusted to the highest dose tolerated (41 people), or matching placebo with made-up blood levels to keep the blinding (42 people randomised, 39 started), for 2 years. The mean lithium dose reached was 195 mg a day.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Completed. Posted primary results: mean at year 2, with the test of whether change over time differed between the groups (year 1 means are left out; the tests use both years). Verbal memory (California Verbal Learning Test II delayed recall, 0 to 16; higher is better): lithium 6.46 (n=37), placebo 5.10 (n=31), p=0.048. Visual memory (Brief Visuospatial Memory Test delayed recall, 0 to 12; higher is better): lithium 5.69 (n=36), placebo 6.19 (n=31), p=0.78. Preclinical Alzheimer cognitive composite (Z-score; higher is better): lithium -0.67 (n=37), placebo -0.19 (n=28), p=0.80; the lithium group had started lower (-0.36 against 0.41). Brain-derived neurotrophic factor (log scale): lithium 14.5 (n=38), placebo 14.3 (n=31), p=0.93. Cortical grey matter volume (cubic mm): lithium 411,270 (n=28), placebo 402,212 (n=22), p=0.78. Hippocampal volume (cubic mm): lithium 7,369 (n=28), placebo 6,884 (n=22), p=0.087. The published paper set its threshold at a p value below .01 because there were six co-primary outcomes, and none met it. Verbal memory came closest: it fell by 0.73 points a year with lithium and 1.42 with placebo (difference 0.69, 95% confidence interval 0.01 to 1.37). A seventh registered primary outcome, GSK-3 beta activity, could not be measured. Serious adverse events: 12 of 41 people on lithium and 9 of 39 on placebo; one person on placebo died. More common with lithium: diarrhoea (12 of 41 against 6 of 39), tiredness (12 of 41 against 6 of 39), tremor (10 of 41 against 6 of 39), swelling (5 of 41 against 1 of 39) and raised calcium (5 of 41 against 0 of 39). The authors call this a pilot feasibility trial."
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03185208",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41770546/"
+  },
+  "url": "https://deepfind.com/r/DF000000112618",
+  "content_hash": "sha256:3cbb3c412d195fdaec2c01c206d2572af2e61a654fb75a4d9ad48ada726efc2b"
+}

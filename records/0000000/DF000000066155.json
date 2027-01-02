@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors name the small number of samples as an important limitation, and no power calculation is given, so a modest association is not ruled out. Blood was taken from people who already had the diagnosis or not, so the study does not test whether endothelin-1 predicts later disease. No Hispanic or Latinx people with Alzheimer's were included. There were no amyloid or tau measurements to confirm the diagnosis, and the assay was not a routine commercial one. Levels in the brain or spinal fluid, disease stages and subtypes were not covered."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11766246",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11766246/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Plasma Endothelin-1 Levels: Non-Predictors of Alzheimer's Disease Reveal Age Correlation in African American Women.",
+      "authors": "Zagol-Ikapitte IA, Tabatabai MA, Wilus DM, Alcendor DJ",
+      "journal": "Journal of clinical medicine",
+      "year": "2025",
+      "doi": "10.3390/jcm14020635",
+      "pmid": "39860641",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 4 Discussion; section 3 Results, Table 5",
+    "evidence_quote": "Based on our data, ET-1 was clearly not a significant factor in predicting AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-01"
+  },
+  "summary": "Case-control study in the United States: endothelin-1, a protein that narrows blood vessels, measured in blood plasma was not significantly associated with probable Alzheimer's disease in African American and non-Hispanic White people (113 people, published paper).",
+  "claim": "The level of endothelin-1 in blood plasma is higher in people with probable Alzheimer's disease than in controls, among African American and non-Hispanic White older people.",
+  "tested_on": {
+    "description": "African American and non-Hispanic White people in the United States, mean age 73.65 years at blood draw. About half had probable Alzheimer's disease. The control group was mixed: it included people with normal test results, but also controls with cerebrovascular disease or head injury and Lewy body variant dementia.",
+    "sample_size": 113,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control study of stored plasma from an earlier cohort, 113 observations after two datasets were merged. Endothelin-1 was measured by mass spectrometry with a method developed in-house, as the mean of two replicates. Groups were compared with t-tests and correlations. A logistic regression related endothelin-1 to probable Alzheimer's disease, controlling for sex, race and age at blood draw.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports an adjusted odds ratio for probable Alzheimer's disease of 0.991 for endothelin-1 (95% CI 0.974 to 1.009, p = 0.319), where below 1 means lower odds with higher levels. The mean level was 37.51 with probable Alzheimer's disease and 40.78 ng/mL without. The difference between people with and without Alzheimer's was not significant among African Americans (p = 0.929) or non-Hispanic Whites (p = 0.388). Correlations between endothelin-1 and Alzheimer's status were not significant in women or men either. In African American women, endothelin-1 rose with age when Alzheimer's status was controlled for (r = 0.385, p = 0.016). The authors conclude that endothelin-1 was clearly not a significant factor in predicting Alzheimer's disease in this study, and that a larger study is needed for validation.",
+    "p_value": 0.319,
+    "effect": {
+      "measure": "adjusted odds ratio of probable Alzheimer's disease per unit (ng/mL) of plasma endothelin-1 (above 1 means higher odds with higher levels)",
+      "value": 0.991,
+      "interval_low": 0.974,
+      "interval_high": 1.009,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "endothelin-1",
+    "blood biomarker",
+    "plasma",
+    "African American",
+    "health disparities"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "endothelin-1"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39860641/"
+  },
+  "id": "DF000000066155",
+  "url": "https://deepfind.com/r/DF000000066155",
+  "content_hash": "sha256:93917ab2d38e612019a930b0c49e6d88fbbfee391185fa9c32a53002b0308b76",
+  "field": "Medicine"
+}

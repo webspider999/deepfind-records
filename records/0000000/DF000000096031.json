@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This covers treated people who already had mild-to-moderate Alzheimer's dementia and abnormal amyloid, at one Swedish clinic. It does not cover earlier stages, people without treatment, tau scans or blood tests. Two groups were small (12 and 17 people) and 50 of the 129 completed 3 years, so smaller differences are not ruled out. Biomarkers were measured only at the start, and the study was neither placebo controlled nor randomised."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6951013",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6951013/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Cerebro-spinal fluid biomarker levels: phosphorylated tau (T) and total tau (N) as markers for rate of progression in Alzheimer's disease.",
+      "authors": "Wattmo C, Blennow K, Hansson O",
+      "journal": "BMC neurology",
+      "year": "2020",
+      "doi": "10.1186/s12883-019-1591-0",
+      "pmid": "31918679",
+      "article_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Observational Study"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Short-term response to ChEI therapy and longitudinal outcomes, Table 2",
+    "evidence_quote": "The annual decline in cognition or ADL did not differ between the AT(N) biomarker profiles in any of the scales (Table 2)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-01"
+  },
+  "summary": "Cohort study in mild-to-moderate Alzheimer's disease on cholinesterase inhibitors: yearly decline did not differ significantly between four spinal fluid amyloid and tau profiles, although higher tau as a continuous value went weakly with faster decline (129 people, published paper).",
+  "claim": "In people with mild-to-moderate Alzheimer's disease treated with cholinesterase inhibitors, the spinal fluid AT(N) profile (normal or abnormal phosphorylated tau and total tau, with abnormal amyloid) at the start of treatment is associated with the yearly rate of decline on the MMSE, ADAS-cog, IADL and PSMS scales.",
+  "tested_on": {
+    "description": "129 people clinically diagnosed with mild-to-moderate Alzheimer's disease (MMSE 10 to 26) at one memory clinic in Malmö, Sweden, part of the Swedish Alzheimer Treatment Study. All had abnormal spinal fluid amyloid-β42.",
+    "sample_size": 129,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Prospective, observational, open-label study. Spinal fluid was taken once, at the start of cholinesterase inhibitor treatment (donepezil, rivastigmine or galantamine). People were grouped by cut-offs for phosphorylated tau (T) and total tau (N): both normal (58), only phosphorylated tau abnormal (12), only total tau abnormal (17), both abnormal (42). Cognition (MMSE, ADAS-cog), a global rating (CIBIC) and daily living (IADL, PSMS) were assessed about every 6 months over 3 years. Yearly change per person was compared between the four groups by one-way analysis of variance with Bonferroni correction.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the four profiles in yearly decline. Mean change per year, negative meaning worse, for both markers normal, only phosphorylated tau abnormal, only total tau abnormal and both abnormal was -1.7, -1.4, -1.1 and -2.9 on the MMSE (p = 0.361), -1.7, -2.7, -2.8 and -3.9 on the ADAS-cog (p = 0.286), -2.6, -3.1, -2.8 and -4.2 on the IADL (p = 0.148), and -1.7, -1.4, -1.2 and -1.4 on the PSMS (p = 0.891). Two other analyses pointed the other way. More people with both markers normal were rated globally improved or unchanged at 12 (p = 0.034), 30 (p = 0.005) and 36 months (p = 0.029), but not at the other visits. With marker levels as continuous values, higher tau went weakly with faster decline (total tau and MMSE, rs = -0.183, p = 0.040; phosphorylated tau and ADAS-cog, rs = -0.242, p = 0.007; total tau and IADL, rs = -0.184, p = 0.040). By genotype these correlations were significant in APOE ε4 carriers and not in non-carriers. The authors conclude that the AT(N) profiles have limited utility to predict progression rates."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "cerebrospinal fluid",
+    "AT(N)",
+    "tau",
+    "disease progression",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Cerebrospinal fluid AT(N) biomarker profile"
+    },
+    {
+      "type": "protein",
+      "name": "Phosphorylated tau"
+    },
+    {
+      "type": "protein",
+      "name": "Total tau"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31918679/"
+  },
+  "id": "DF000000096031",
+  "url": "https://deepfind.com/r/DF000000096031",
+  "content_hash": "sha256:f2062b214ab16bb303ac2a82aab4e01543dd99ae89817f4d8be7c961bb779258",
+  "field": "Medicine"
+}

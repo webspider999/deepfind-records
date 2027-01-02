@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study was small, so modest differences could have been missed, mainly in rewording, where scores varied widely (standard deviation 5.05 in patients and 2.54 in healthy adults). Naming scores were close to the maximum of 17 in both groups. It covers 17 familiar actions of breaking, cutting or taking things apart, shown on video, with general verbs such as \"to cut\" accepted as correct. It does not cover less familiar actions, stricter scoring, the naming of objects, or severe dementia. The authors raise the possibility that patients use more general verbs to make up for lost word meaning."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5619583",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5619583/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Textual reading comprehension and naming in Alzheimer's disease patients.",
+      "authors": "Rinaldi J, Sbardelloto G, Kristensen CH, Parente MAMP",
+      "journal": "Dementia & neuropsychologia",
+      "year": "2008",
+      "doi": "10.1590/S1980-57642009DN20200010",
+      "pmid": "29213556",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; scores in full text, Results, Table 3",
+    "evidence_quote": "The naming and reformulation of actions tasks did not show significant differences among the patients and their controls."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2008"
+  },
+  "summary": "In a small comparison, 17 people with mild or moderate Alzheimer's disease did not differ significantly from 11 healthy older adults in naming filmed everyday actions or rewording those names, although they retold short stories significantly worse (28 people, published paper).",
+  "claim": "People with mild or moderate Alzheimer's disease perform worse than healthy older adults at naming actions shown in short videos and at rewording those action names.",
+  "tested_on": {
+    "description": "28 native speakers of Brazilian Portuguese with more than four years of schooling: 17 with probable Alzheimer's disease (8 mild, 9 moderate) by DSM-IV and NINCDS-ADRDA criteria, and 11 healthy older adults from the community. Mean age was 78.44 years in the Alzheimer's group and 78.27 in the healthy group.",
+    "sample_size": 28,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison. Participants watched 17 short videos of a woman performing an action, such as peeling a banana, and said what she had done (naming). They were then asked to say it with another word (rewording). Three raters scored the verbs as conventional or not. Participants also read four short stories on a screen and retold them. Groups were compared with the Kruskal-Wallis test.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between people with Alzheimer's disease and healthy older adults in naming actions (mean 15.35 against 15.64, p = 0.324) or in rewording them (mean 9.41 against 11.36, p = 0.407). Higher scores are better. Mild and moderate patients did not differ significantly from each other either (naming p = 0.757, rewording p = 0.309). Story retelling did separate the groups: people with Alzheimer's disease recalled a mean of 39.71% of the story content against 81.22% in healthy adults (p < 0.001). Rewording scores correlated with recall of some of the stories, which the authors take as a sign that trouble with reformulating adds to the trouble with retelling. The authors had expected patients to do worse on both kinds of task. They conclude that naming of actions is preserved in Alzheimer's disease, at least for fairly familiar actions and when a wide range of answers is accepted.",
+    "p_value": 0.324
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "language",
+    "action naming",
+    "verbs",
+    "neuropsychology"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Action naming task (videos)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29213556/"
+  },
+  "id": "DF000000090114",
+  "url": "https://deepfind.com/r/DF000000090114",
+  "content_hash": "sha256:80fd8c9194d3c6bcf2b4145adb77e9601db76fe9d28f9b0d952b5a9a22cd51d3",
+  "field": "Medicine"
+}

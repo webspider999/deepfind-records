@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In a phase 2 trial, pimavanserin 20 or 34 mg daily was tested against placebo on agitation (CMAI) over 12 weeks in Alzheimer's disease with agitation; no significant difference, but recruitment ended early for business reasons, leaving it underpowered (111 enrolled, registry entry).",
+  "claim": "Pimavanserin 20 mg or 34 mg once daily reduces agitation and aggression (Cohen-Mansfield Agitation Inventory at week 12) more than placebo in people with probable Alzheimer's disease and agitation.",
+  "failure_type": "stopped_early",
+  "confidence_tier": "registry",
+  "tags": [
+    "Alzheimer's disease",
+    "agitation",
+    "pimavanserin",
+    "underpowered trial"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "pimavanserin"
+    }
+  ],
+  "id": "DF000000112327",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "In the trial's own result neither dose had a significant advantage over placebo, and the figures leaned towards placebo. It is marked as not counting against the claim only because recruitment was stopped for business reasons, not because the result favoured the drug. The entry says that the trial, cut from 432 to 111 people, was no longer adequately powered to detect an effect, so it cannot rule one out. The groups differed in agitation at the start, and 27 of 35 people on 20 mg, 29 of 36 on 34 mg and 27 of 40 on placebo completed the trial. It covers 12 weeks in people with agitation; it does not cover other symptoms such as psychosis, or longer use."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "briefTitle": "Study to Examine the Safety and Efficacy of Pimavanserin for the Treatment of Agitation and Aggression in Alzheimer's Disease (SERENE)",
+      "officialTitle": "A Double-Blind, Placebo-Controlled Study to Examine the Safety and Efficacy of Pimavanserin for the Treatment of Agitation and Aggression in Alzheimer's Disease",
+      "enrollmentInfo": {
+        "count": 111,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2019-03-28",
+      "phases": [
+        "PHASE2"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT02992132",
+    "record_id": "NCT02992132",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Cohen-Mansfield Agitation Inventory (CMAI)"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-02-16"
+  },
+  "tested_on": {
+    "description": "111 people aged 50 or older with probable Alzheimer's disease who met criteria for agitation, living at home or in a care facility and able to come to the clinic.",
+    "sample_size": 111,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: pimavanserin 20 mg (35 people), pimavanserin 34 mg (36) or placebo (40), two tablets once daily by mouth for 12 weeks. Antipsychotics were washed out first, apart from any that the protocol allowed. A cholinesterase inhibitor or memantine was allowed if stable for at least 12 weeks. The plan was about 432 people.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Terminated. The entry says that recruitment was stopped \"For business reasons, and not related to safety\". Posted primary result, change in the Cohen-Mansfield Agitation Inventory total (29 to 203; higher is worse) from baseline to week 12. Estimated difference in least-squares means (mixed model): 5.1 for 20 mg and placebo (95% confidence interval -4.8 to 15.0) and 1.0 for 34 mg and placebo (-8.5 to 10.5). Both intervals include zero, so neither dose differed significantly; the entry gives no p-value and does not say which group was taken from which. Mean change among those seen at week 12: 20 mg -3.7 (n=28), 34 mg -12.3 (n=29), placebo -16.8 (n=29), so agitation fell numerically most on placebo. The 20 mg group started with less agitation: mean 56.9, against 68.0 on 34 mg and 70.3 on placebo. Mean scores at week 12 were 52.5, 53.7 and 54.3. Carer burden (Zarit, 0 to 88; higher is worse) changed by -4.9, -5.5 and -6.5, with no test posted. Harm, in the order 20 mg, 34 mg, placebo: serious adverse events in 4 of 35, 3 of 36 and 3 of 40 people; insomnia in 4 of 35, 3 of 36 and 0 of 40; no deaths."
+  },
+  "stop_reasons": [
+    "Business or Administrative"
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT02992132"
+  },
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "no",
+  "url": "https://deepfind.com/r/DF000000112327",
+  "content_hash": "sha256:d1034e2d78b813dc4e3d459469d1486c95c6f122f13a4b3019d0b369aa357e26"
+}

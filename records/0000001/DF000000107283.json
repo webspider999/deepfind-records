@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "All measures were taken once, so the study cannot show which condition came first or whether one causes the other. The authors name limited sample size and power as one possible reason for the lack of association. People with ungradable photographs were left out, and they more often had Alzheimer's disease, which may have hidden a difference. Participants came mostly from specialised clinics and were mostly Chinese, so the result may not carry over to the general population or other groups. It does not test whether macular degeneration raises the later risk of Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9329945",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9329945/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Age-Related Eye Diseases in Individuals With Mild Cognitive Impairment and Alzheimer's Disease.",
+      "authors": "Chua J, Zhang Z, Wong D, Tan B, Kulantayan B, Sng CCA et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2022",
+      "doi": "10.3389/fnagi.2022.933853",
+      "pmid": "35912080",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results; also Abstract, results, and Table 2",
+    "evidence_quote": "Neurological diagnosis was not significantly associated with an increased odds of having any AMD (OR = 0.75, 95%CI = 0.45–1.24; Table 2)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In a memory clinic study in Singapore, Alzheimer's disease had no statistically significant association with age-related macular degeneration on retinal photographs, while diabetic retinopathy was more common in patients until diabetes was adjusted for (592 people, published paper).",
+  "claim": "Age-related macular degeneration is more common in people with Alzheimer's disease or with cognitive impairment without dementia than in people with no cognitive impairment, in Asian adults aged 50 and older.",
+  "tested_on": {
+    "description": "592 adults aged 50 and older in Singapore, mostly Chinese, with retinal photographs good enough to grade: 216 grouped as Alzheimer's disease (mean age 74.7), some of whom had vascular dementia, 252 with cognitive impairment but no dementia (72.8) and 124 with no cognitive impairment (68.3). Diagnoses were clinical. People with known glaucoma were excluded.",
+    "sample_size": 592,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional study at memory clinics, with some unimpaired people from the community, 2009 to 2020. One trained grader who did not know the participants' characteristics graded photographs of both eyes for age-related macular degeneration and diabetic retinopathy. Logistic regression compared the groups, adjusted for age, sex, ethnicity, education and marital status.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports macular degeneration in 58.3% of people with Alzheimer's disease, 62.3% with cognitive impairment without dementia and 58.9% with no impairment. The adjusted odds ratio against no impairment was 0.75 (95% interval 0.45 to 1.24) for Alzheimer's disease and 0.95 (0.60 to 1.51) for impairment without dementia. An odds ratio above 1 would mean more eye disease. When the people with vascular dementia were taken out of the Alzheimer's group, the odds ratio for Alzheimer's disease was 0.83 (0.49 to 1.40). Early and intermediate or worse macular degeneration were not associated either. Moderate or worse diabetic retinopathy was more common in Alzheimer's disease (13.9% against 5.6%, odds ratio 2.95, 1.15 to 7.60). After adjustment for diabetes this was no longer significant (1.83, 0.66 to 5.04). The authors conclude that Alzheimer's disease was not associated with macular degeneration and that the retinopathy link came from more diabetes in that group. They still state that patients have increased odds of moderate or worse retinopathy and may benefit from eye screening.",
+    "effect": {
+      "measure": "adjusted odds ratio of age-related macular degeneration, Alzheimer's disease against no cognitive impairment (above 1 means more common in Alzheimer's disease)",
+      "value": 0.75,
+      "interval_low": 0.45,
+      "interval_high": 1.24,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "age-related macular degeneration",
+    "diabetic retinopathy",
+    "eye disease"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Age-Related Macular Degeneration"
+    },
+    {
+      "type": "other",
+      "name": "age-related eye disease on retinal photographs"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35912080/"
+  },
+  "id": "DF000000107283",
+  "url": "https://deepfind.com/r/DF000000107283",
+  "content_hash": "sha256:87d487f2c5502f42c195899e954b80996ee14c75a959f648b4f8f709af1ff473",
+  "field": "Medicine"
+}

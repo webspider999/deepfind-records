@@ -1,0 +1,85 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors calculate that with 35 or more samples per group the intersectin-1 result might reach statistical significance, so a smaller difference is not ruled out. They also name the varying delay between death and tissue sampling, and other serious illnesses such as sepsis, as possible influences. Only protein amount was measured, in two brain regions and at one time point, not intersectin-1 activity or RNA."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6602587",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6602587/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "The Down Syndrome-Associated Protein, Regulator of Calcineurin-1, is Altered in Alzheimer's Disease and Dementia with Lewy Bodies.",
+      "authors": "N M, AIBL Research Group, C F, I V, Ca M, Rc K et al.",
+      "journal": "Journal of Alzheimer's disease & Parkinsonism",
+      "year": "2019",
+      "doi": "10.4172/2161-0460.1000462",
+      "pmid": "31263630",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; group sizes in full text, section Results, and legends of Figures 1 and 3",
+    "evidence_quote": "There were no differences in the levels of ITSN1-L and −S between AD and the control, nor between other types of dementia and the control."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "In post-mortem brain and white blood cells, levels of the protein intersectin-1 did not differ significantly between Alzheimer's disease and controls in groups the authors call possibly too small, while a second protein, RCAN1, was raised in temporal cortex (published paper).",
+  "claim": "Levels of intersectin-1 protein (long and short forms) are altered in the frontal and temporal cortex and in the white blood cells of people with Alzheimer's disease compared with controls.",
+  "tested_on": {
+    "description": "Human post-mortem frontal and temporal cortex from people with Alzheimer's disease (mean age 78.3) and controls without neurological disorders (mean age 80.8), from two brain banks. White blood cells came from a separate group in the Australian AIBL study: 50 people with Alzheimer's disease and 20 age-matched healthy controls."
+  },
+  "method": {
+    "description": "Case-control comparison. The long and short forms of intersectin-1 were measured by western blot, a test that shows protein amount as the density of a band. Alzheimer's and control samples were compared with a two-tailed t-test. Brain groups were 6 to 12 Alzheimer's and 6 to 10 control samples for frontal cortex, and 11 to 22 and 8 to 10 for temporal cortex. The blood comparison used 36 to 50 Alzheimer's and 11 to 20 control samples.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in either form of intersectin-1 between Alzheimer's disease and controls, in frontal cortex, temporal cortex or white blood cells. No p-values are given for these comparisons. Intersectin-1 also did not differ significantly from controls in dementia with Lewy bodies or in other non-Alzheimer's dementias. The second protein studied, RCAN1, was significantly higher in Alzheimer's temporal cortex (p=0.022) and in dementia with Lewy bodies temporal cortex (p=0.011, 3 samples), but in Alzheimer's disease not in frontal cortex or white blood cells. The authors note that their finding conflicts with an earlier report of raised intersectin-1 RNA in Alzheimer's brain, and that protein and RNA levels may not move together."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "post-mortem brain",
+    "white blood cells",
+    "Down syndrome",
+    "endocytosis"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Intersectin-1 (ITSN1)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31263630/"
+  },
+  "id": "DF000000094479",
+  "url": "https://deepfind.com/r/DF000000094479",
+  "content_hash": "sha256:7cd040b2b9dc41a1a592e4b853c28593fb74552a9eb54629c697efe0f7eca9d3",
+  "field": "Medicine"
+}

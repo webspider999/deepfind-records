@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "id": "DF000000114558",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "summary": "A phase 1 test of [123I] MNI-168 brain scans (SPECT) as a marker of amyloid in Alzheimer's disease was stopped with 2 people enrolled: too little of the tracer reached the brain (\"inadequate brain uptake\", registry entry).",
+  "claim": "Enough of the tracer [123I] MNI-168 is taken up by the brain for SPECT scans to show amyloid in Alzheimer's disease.",
+  "tested_on": {
+    "description": "People aged 50 or over: the trial was open to people with Alzheimer's disease and to healthy people. The registry gives 2 enrolled and does not say how many of each.",
+    "sample_size": 2,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 1, open label. The plan was to give the tracer by injection, take a series of SPECT scans of the brain and compare people with Alzheimer's disease with similarly aged healthy people; the entry gives no planned numbers. This tests an imaging agent, not a treatment.",
+    "design": "non-randomised trial"
+  },
+  "outcome": {
+    "description": "Terminated. Reason given in the registry: \"Assessment of data shows inadequate brain uptake, suggesting the tracer is inadequate as an imaging biomarker of brain amyloid.\" No results are posted. A PubMed search for the tracer's name on 27 December 2026 found no paper; it may have been published under another name."
+  },
+  "failure_type": "stopped_early",
+  "stop_reasons": [
+    "Negative"
+  ],
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is about one imaging tracer on SPECT, in 2 people. It says nothing about other amyloid tracers or about any treatment. The registry gives no scan results, only this reason."
+  },
+  "confidence_tier": "registry",
+  "field": "Medicine",
+  "tags": [
+    "Alzheimer Disease",
+    "[123I] MNI-168",
+    "SPECT",
+    "beta-amyloid imaging"
+  ],
+  "entities": [
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    },
+    {
+      "type": "drug",
+      "name": "[123I] MNI-168",
+      "id": null
+    }
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT00870519"
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "record_id": "NCT00870519",
+    "url": "https://clinicaltrials.gov/study/NCT00870519",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-27",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry by an AI model (Claude Opus 5.6) for DeepFind on 27 December 2026. The summary, claim, descriptions and limits are the model's wording; quoted words and numbers are the registry's. The stop-reason category is the model's reading of the registry's stop reason, which is kept word for word in original_labels.whyStopped.",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Assessment of data shows inadequate brain uptake, suggesting the tracer is inadequate as an imaging biomarker of brain amyloid.",
+      "briefTitle": "Brain Imaging Study in Subjects With Alzheimer Disease in Comparison to Healthy Subjects",
+      "officialTitle": "Evaluation of [123I] MNI-168 and SPECT as a Marker of Beta-amyloid Protein Deposition in Subjects With Alzheimer Disease in Comparison to Healthy Subjects",
+      "phases": [
+        "PHASE1"
+      ],
+      "enrollmentInfo": {
+        "count": 2,
+        "type": "ACTUAL"
+      },
+      "hasResults": false,
+      "statusVerifiedDate": "2019-04"
+    }
+  },
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2010-12"
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-imaging-1",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT00870519: protocol section (no results posted)",
+    "evidence_quote": "Assessment of data shows inadequate brain uptake, suggesting the tracer is inadequate as an imaging biomarker of brain amyloid."
+  },
+  "url": "https://deepfind.com/r/DF000000114558",
+  "content_hash": "sha256:3300647f64c0b217c83411f610089d54286577eafc8b6d4fda26a93121e052e3",
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes"
+}

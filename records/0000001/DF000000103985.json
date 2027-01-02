@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only one variant represented S100β, and it came from a genetic study that the authors call relatively small. A weaker association is not ruled out. The authors ask for validation in other cohorts. The S100β data came from people of European ancestry, all close to 72.5 years old and relatively healthy, so other groups may differ. The result concerns S100β in blood serum, not in spinal fluid or brain tissue. It does not test whether S100β is useful as a marker of existing disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8686327",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8686327/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "The genetic and epigenetic profile of serum S100β in the Lothian Birth Cohort 1936 and its relationship to Alzheimer's disease.",
+      "authors": "A Gadd D, I McGeachan R, F Hillary R, L McCartney D, E Harris S, A Sherwood R et al.",
+      "journal": "Wellcome open research",
+      "year": "2021",
+      "doi": "10.12688/wellcomeopenres.17322.2",
+      "pmid": "35028426",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results",
+    "evidence_quote": "There was no evidence of a causal association between S100β levels and Alzheimer’s disease or vice versa and no evidence for colocalisation between S100β and Alzheimer’s disease loci."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "In a Mendelian randomisation study using one genetic variant for blood levels of S100β, a protein marker of brain inflammation, genetically predicted S100β was not statistically significantly associated with Alzheimer's disease, nor the reverse (published paper).",
+  "claim": "Genetically predicted serum levels of the protein S100β are associated with the risk of Alzheimer's disease, or genetic liability to Alzheimer's disease is associated with serum S100β levels, which would point to a causal link in at least one direction.",
+  "tested_on": {
+    "description": "Genetic data from people. The S100β data came from 769 relatively healthy older adults of European ancestry in the Lothian Birth Cohort 1936 in Scotland (mean age 72.5 years, 47.7% women). None reported a dementia diagnosis at recruitment. The Alzheimer's data were published summary results by Jansen and colleagues, with 71,880 cases and 383,378 controls."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation in both directions, which uses inherited variants as stand-ins for an exposure. A genome-wide study of serum S100β in the 769 people supplied one independent variant (rs8128872), which explained 9% of the variance in S100β. Its effect on Alzheimer's disease was estimated with the Wald ratio. For the reverse direction, 29 variants for Alzheimer's disease were tested against S100β with five methods. A colocalisation analysis asked whether both traits share a causal variant in the S100β region.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between genetically predicted S100β and Alzheimer's disease (odds ratio 1.0002, where 1 means equal risk, p = 0.95, one variant). In the reverse direction none of the five methods gave a statistically significant result with 29 variants (inverse variance weighted beta -0.53, standard error 0.38, p = 0.16, other methods p = 0.31 to 0.96). The colocalisation analysis gave a posterior probability of 0.99 that the region holds a causal variant for S100β only, and 0 for a variant shared with Alzheimer's disease. The variant was a strong instrument for S100β (F = 76.67). The authors conclude that they \"found no evidence for a causal relationship between serum S100β and Alzheimer’s disease\". They say that either blood S100β is not directly related to the disease, or any association is more modest than the study could reliably detect.",
+    "p_value": 0.95,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease per unit of genetically predicted serum S100β (Wald ratio, one variant; above 1 means higher risk)",
+      "value": 1.0002
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "S100β",
+    "neuroinflammation",
+    "blood biomarker"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "S100β"
+    },
+    {
+      "type": "gene",
+      "name": "S100B"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35028426/"
+  },
+  "id": "DF000000103985",
+  "url": "https://deepfind.com/r/DF000000103985",
+  "content_hash": "sha256:8ec0a48e28c51d685aab55b91f59e413f28d974418b6b80ccc03050a8c957f4f",
+  "field": "Medicine"
+}

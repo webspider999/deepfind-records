@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers one BACE1 inhibitor given in food, treatment lengths of 3 months or continuously to 21.5 months, and start ages of 12 and 18.5 months in one mouse line. It does not cover other ways of lowering amyloid beta, such as antibodies, other doses, or treatment started between the ages tested, and it does not show what happens in people, since APPPS1 mice model amyloid deposition and not the whole of Alzheimer's disease. Neurodegeneration was judged from a fluid marker, NfL, and from proteomics, not from cell counts or behaviour. The authors note that the seeding assay rested on pooled extracts and few host mice, that the analyses were cross-sectional rather than longitudinal, and that staining and immunoassay gave different degrees of amyloid beta reduction. Smaller benefits of treatment in amyloid-laden mice are not ruled out, as NfL did rise more slowly than in controls."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9705543",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9705543/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Experimental evidence for temporal uncoupling of brain Aβ deposition and neurodegenerative sequelae.",
+      "doi": "10.1038/s41467-022-34538-5",
+      "pmid": "36443293"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, CSF NfL continues to increase after inhibition of Aβ generation; Figure 4 legend",
+    "evidence_quote": "Short-term inhibition of Aβ generation in amyloid-laden mice reduced Aβ deposition and associated glial changes, but failed to reduce Aβ seeding activity, and CSF NfL continued to increase although at a slower pace."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "Controlled experiment in APPPS1 mice (transgenic amyloid model): 3 months of the BACE1 inhibitor NB-360 in amyloid-laden mice cut brain amyloid beta and microglial activation below baseline, yet CSF NfL still rose above baseline, though more slowly than in untreated controls (published paper).",
+  "claim": "Blocking amyloid beta generation with the BACE1 inhibitor NB-360 in food for 3 months, started in amyloid-laden APPPS1 mice aged 12 or 18.5 months, stops the rise of neurofilament light chain in the cerebrospinal fluid, a marker of neurodegeneration.",
+  "tested_on": {
+    "description": "APPPS1 mice, a transgenic line that deposits amyloid beta in the brain, male and female, treated from 12 months (adult) or 18.5 months (aged) of age, with untreated mice collected at the start of each treatment as baseline. Wild-type mice were treated as controls. Comparison groups came from the same colony, and some data on untreated APPPS1 mice were taken from the authors' earlier studies. Human data on familial Alzheimer's disease came from the published Dominantly Inherited Alzheimer Network study."
+  },
+  "method": {
+    "description": "Controlled animal experiment. Mice ate food pellets containing the BACE1 inhibitor NB-360, which the authors state lowers amyloid beta production in mice by more than 90%, or control pellets, for 3 months, starting at 1.5, 12 or 18.5 months of age, with further groups treated continuously from 1.5 or 12 months until 21.5 months. Brain amyloid beta was measured by immunoassay and by staining, microglial activation by soluble Trem2 and Iba1 staining, tau in the cerebrospinal fluid by immunoassay, and neurofilament light chain in the cerebrospinal fluid as the marker of neurodegeneration. Brain amyloid beta seeding activity was measured by injecting pooled, serially diluted brain extract into the hippocampus of young APP23 host mice and reading the dilution at which half of them showed induced deposition. Groups held 9 to 16 mice and were compared by analysis of variance with Tukey tests, or by two-tailed unpaired t-tests for the long-term groups.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that in the adult and aged groups 3 months of the inhibitor lowered brain amyloid beta below the baseline level, and lowered microglial activation below baseline as well, but that cerebrospinal fluid NfL still rose significantly above baseline in the 15-month and 21.5-month-old treated mice (analysis of variance for both age groups, P < 0.001). NfL was lower in treated mice than in age-matched control mice, so the rise was slower, not absent. Brain amyloid beta seeding activity was not consistently changed by treatment in amyloid-laden mice. The rise in cerebrospinal fluid tau was blocked but not reversed. Pointing the other way, when the same treatment began at 1.5 months, before deposition, NfL did not rise above the level of normal ageing, even though these mice still showed some amyloid beta deposition, microglial activation and strong seeding activity, and continuous treatment from 1.5 to 21.5 months left NfL at wild-type levels. The authors conclude that amyloid beta aggregation is not kinetically coupled to neurotoxicity, and that neurodegeneration begins once seeding activity is saturated and before deposition reaches half-maximal levels."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "BACE1 inhibitor",
+    "NB-360",
+    "amyloid beta",
+    "neurofilament light chain",
+    "APPPS1 mice",
+    "animal study"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "NB-360"
+    },
+    {
+      "type": "protein",
+      "name": "BACE1"
+    },
+    {
+      "type": "protein",
+      "name": "neurofilament light chain"
+    },
+    {
+      "type": "model",
+      "name": "APPPS1 mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36443293/"
+  },
+  "id": "DF000000109902",
+  "url": "https://deepfind.com/r/DF000000109902",
+  "content_hash": "sha256:9c6792b5807a846efa0aac54ff248d40e97c45a7f9daa0fbb043f6f23032cfa0",
+  "field": "Medicine"
+}

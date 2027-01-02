@@ -1,11 +1,10 @@
 {
   "format_version": "0.1",
   "id": "DF000000004754",
-  "url": "https://deepfind.com/r/DF000000004754",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A trial, \"Magnetic Anastomosis Device Relief of Malignant Gastric Outlet Obstruction\", measuring Success Rate Associated With the Creation of a…, was terminated; reason given: \"Failure to achieve one of the primary endpoints\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "summary": "A trial of a magnetic device with a stent to bypass a blocked stomach outlet in cancer (18 enrolled) was stopped for \"Failure to achieve one of the primary endpoints\"; the registry also says enrolment stopped after a patient died following stent migration (registry entry).",
   "claim": "In the trial \"Magnetic Anastomosis Device Relief of Malignant Gastric Outlet Obstruction\", Cook Magnetic Anastomosis Device (MAD) with Stent meets this trial's primary outcome: Success Rate Associated With the Creation of a Gastro-jejunal Anastomosis Using the Cook Magnetic Anastomosis Device With Trans-anastomotic Deployment of a Gastro-jejunal or Duodenal Stent.",
   "tested_on": {
     "description": "Conditions listed in the registry: Gastric Outlet Obstruction",
@@ -18,17 +17,16 @@
     "preregistered": true
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Failure to achieve one of the primary endpoints.\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Success Rate Associated With the Creation of a Gastro-jejunal Anastomosis Using the Cook Magnetic Anastomosis Device…\"; number; participants): Magnetic Anastomosis Device (MAD) With Stent (n=18): 12."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Failure to achieve one of the primary endpoints.\" Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Success Rate Associated With the Creation of a Gastro-jejunal Anastomosis Using the Cook Magnetic Anastomosis Device…\"; number; participants): Magnetic Anastomosis Device (MAD) With Stent (n=18): 12. The entry's limitations note says: \"Enrollment was stopped in Feb 2009, due to the death of a patient after distal stent migration.\" Its serious adverse events table, for the 12 people who completed, lists 10 deaths: 1 put down to peritonitis or sepsis after stent migration, 8 to progressive cancer and 1 to another illness. Two more people died of progressive cancer before completing the trial. Stent migration is listed in 4 of the 12. The trial's published paper, linked here, says it was ended because of a serious adverse event: a stent perforation that led to a patient's death. It reports stent migration in 3 patients, where the registry lists 4. Its authors call the magnetic method feasible and safe, but say the stent it needs led to serious harm and a death, so the current system cannot be recommended for clinical use. The posted result counts success in placing the magnets, making the opening and placing the stent."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
-    "Negative"
+    "Negative",
+    "Safety and Side Effects"
   ],
-  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
-  "counts_against_claim": "yes",
   "transferability": {
     "scope": "unknown",
-    "does_not_apply_when": null
+    "does_not_apply_when": "Eighteen people with advanced cancer and no comparison group. The entry does not say which main goal was missed."
   },
   "confidence_tier": "registry",
   "field": "Medicine",
@@ -54,15 +52,16 @@
     }
   ],
   "links": {
-    "registration": "https://clinicaltrials.gov/study/NCT00487552"
+    "registration": "https://clinicaltrials.gov/study/NCT00487552",
+    "report": "https://doi.org/10.1016/j.gie.2010.05.025"
   },
   "source": {
     "name": "ClinicalTrials.gov",
     "record_id": "NCT00487552",
     "url": "https://clinicaltrials.gov/study/NCT00487552",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-26",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 26 December 2026, starting from the record's earlier version. The summary, claim, descriptions and limits are the model's wording or the earlier version's; quoted words are the registry's, and so are the numbers except those the text gives as the trial's published paper's, taken from its abstract. The stop-reason categories are the model's reading of the entry; the registry's stop reason is kept word for word in original_labels.whyStopped.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Failure to achieve one of the primary endpoints.",
@@ -77,7 +76,8 @@
         "type": "ACTUAL"
       },
       "hasResults": true,
-      "lastUpdatePostDate": "2017-08-23"
+      "lastUpdatePostDate": "2017-08-23",
+      "limitationsAndCaveats": "Enrollment was stopped in Feb 2009, due to the death of a patient after distal stent migration."
     }
   },
   "origin": "import",
@@ -88,7 +88,16 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2011-04"
+    "result": "2011-04",
+    "updated": "2027-01-02"
   },
-  "content_hash": "sha256:3516076223390c3a38ddfec6075069ce9241bcc6514f2e961cf859d23a70ca8c"
+  "url": "https://deepfind.com/r/DF000000004754",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "live-corrections, 2026-12-26",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT00487552: protocol section and posted results; https://doi.org/10.1016/j.gie.2010.05.025 (abstract)"
+  },
+  "content_hash": "sha256:a5e0ddda5178cd87ddd1b0980277d9930bdd950e7d646233bd68f11d501bd1c6",
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes"
 }

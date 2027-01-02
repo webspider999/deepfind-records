@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that the sample size was low. CCR5 delta32 was rare, with 15 carriers in all, so even a sizeable effect of it could be missed. The study covers people from care centres in one Iranian city and only these two variants, not the rest of the two genes. The authors mention another study, in north-western Iran, that did find an association for CCR2 but not CCR5, and four studies from Italy and Spain that found no significant differences. Diagnosis was clinical. Gene activity and speed of decline were not measured."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3586912",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3586912/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "Ccr2-64i and Ccr5 Δ32 Polymorphisms in Patients with Late-Onset Alzheimer's disease; A Study from Iran (Ccr2-64i And Ccr5 Δ32 Polymorphisms in Alzheimer's disease).",
+      "authors": "Khorram Khorshid HR, Manoochehri M, Nasehi L, Ohadi M, Rahgozar M, Kamali K",
+      "journal": "Iranian journal of basic medical sciences",
+      "year": "2012",
+      "doi": null,
+      "pmid": "23493039",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers in full text, section Results, Tables 3 and 4",
+    "evidence_quote": "Statistical analysis showed no significant difference in the distributions of CCR5∆32 and CCR2-64I between the AD patients and healthy controls (P> 0.05)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012-07"
+  },
+  "summary": "In a small case-control study in Iran (156 people with late-onset Alzheimer's disease, 161 controls), two variants of immune receptor genes, CCR5 delta32 and CCR2-64I, were not significantly associated with the disease (published paper).",
+  "claim": "The CCR5 delta32 deletion and the CCR2-64I variant, in two genes for receptors that guide immune cells, are associated with the risk of late-onset Alzheimer's disease in the Iranian population.",
+  "tested_on": {
+    "description": "People older than 65 from elderly care centres in Tehran, Iran: 156 with Alzheimer's disease diagnosed by a psychiatrist with DSM-IV criteria (mean age 78.55 years) and 161 controls without serious neurological or psychological disorder (mean age 77.14 years). About 61% of patients and 64% of controls were of Fars background.",
+    "sample_size": 317,
+    "sample_unit": "people (156 with Alzheimer's disease, 161 controls)"
+  },
+  "method": {
+    "description": "Case-control genetic association study. DNA from blood was copied by PCR and typed for the CCR5 delta32 deletion by fragment size and for CCR2-64I with a cutting enzyme. Genotype and allele frequencies were compared by logistic regression and a chi-squared test. Analyses were repeated by sex, genetic background and whether people carried the APOE e4 allele, a known risk variant.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association for either variant. One copy of CCR5 delta32 was carried by 7 of 156 patients (4.5%) and 8 of 161 controls (5%) (p = 0.95), and nobody had two copies. One copy of CCR2-64I was carried by 21 patients (13.5%) and 28 controls (17.4%) (p = 0.41), and two copies by 2 people in each group (p = 0.62). The CCR2-64I allele made up 8% of patients' alleles and 10% of controls' (p = 0.48). Splitting people by sex, genetic background or APOE e4 gave no statistically significant difference either. The authors conclude that the study \"failed to show an association\" in the Iranian population, and they recommend larger studies to confirm it."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "CCR5",
+    "CCR2",
+    "chemokine receptor",
+    "genetic association",
+    "Iran"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "CCR5"
+    },
+    {
+      "type": "gene",
+      "name": "CCR2"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23493039/"
+  },
+  "id": "DF000000080220",
+  "url": "https://deepfind.com/r/DF000000080220",
+  "content_hash": "sha256:54609ec3834994e5b95a81c85b4ceab7e50e9e43b54e422d9f5bc68be555e869",
+  "field": "Medicine"
+}

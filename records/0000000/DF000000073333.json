@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is buffer work with synthetic peptide, so it does not show what the assay would do with cerebrospinal fluid, blood or brain tissue from people. It covers full-length amyloid beta 1-42 and the truncated 11-42 form as substrate with the antibodies and buffers used here. The authors say that amyloid beta 1-40 and other truncated peptides with less tendency to clump, and other blocking reagents, might still work, so the idea is not ruled out for every substrate. No statistical test, no replicate count beyond three or four wells and no detection limit for amyloid beta are given, so how much better a changed protocol would have to be is not quantified."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13238379",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13238379/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Analysis of Single Particles of Amyloid Beta and α-Synuclein With Seeded Amplification for the Diagnosis of Alzheimer's and Parkinson's Disease.",
+      "authors": "Dybala A, Pils M, Bannach O, Tamgüney G, Riesner D",
+      "journal": "Biotechnology and applied biochemistry",
+      "year": "2026",
+      "doi": "10.1002/bab.70083",
+      "pmid": "41171961",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, Seeded Aggregation and Self-Aggregation in the Abeta System; also Abstract",
+    "evidence_quote": "Consequently, the seeded aggregation approach is not suitable for AD diagnostics."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-06"
+  },
+  "summary": "Laboratory assay study: amplifying synthetic amyloid beta 1-42 seeds with added monomer and reading them by single-particle fluorescence microscopy could not tell seeded growth from the substrate's own clumping at the low seed levels a diagnosis would need (published paper).",
+  "claim": "Seeded amplification of amyloid beta 1-42 aggregates with added amyloid beta monomer, read out by surface-based fluorescence intensity distribution analysis, detects amyloid beta seeds at the low concentrations found in body fluids, and so can serve as a diagnostic test for Alzheimer's disease.",
+  "tested_on": {
+    "description": "Synthetic amyloid beta 1-42 seeds and monomers in buffer, in 384-well glass-bottom microtitre plates. No human or animal samples were used in the amyloid beta experiments."
+  },
+  "method": {
+    "description": "Assay development with synthetic peptide. Fluorescently labelled amyloid beta 1-42 seeds were either captured on immobilised amyloid beta antibodies (NAB228 or 6E10) on glass and then incubated with labelled amyloid beta 1-42 monomer as substrate, or amplified free in solution and captured afterwards. Growth was read as the count of pixels above a fluorescence cutoff set to the brightest 0.1% of background pixels, from four replicate wells, and separately by thioflavin T fluorescence over time in triplicate. Seed concentrations were stepped down from 1 micromolar to the nanomolar range. Blocking peptide amyloid beta 1-14, bovine serum albumin and a truncated amyloid beta 11-42 substrate were tried as ways to hold back self-aggregation.",
+    "design": "laboratory assay development study"
+  },
+  "outcome": {
+    "description": "The published paper reports that amplification worked at a seed concentration of 1 micromolar with 100 nanomolar substrate, the signal rising with time over 1, 5.5 and 57 hours. At nanomolar seed concentrations the substrate's own aggregation took over and hid the seeded signal. In solution, thioflavin T curves separated seeded growth, which was linear, from self-aggregation, which was sigmoidal, down to 100 nanomolar seeds, while 10 nanomolar seeds were obscured. Blocking peptide, bovine serum albumin and the truncated amyloid beta 11-42 substrate did not separate the two. The authors note that amyloid beta 1-42 begins to self-aggregate at 60 to 120 nanomolar, against 10 to 15 micromolar for alpha-synuclein, and conclude that the seeded aggregation approach is not suitable for Alzheimer's diagnostics, while the same approach reached 1 picomolar for alpha-synuclein seeds."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid beta",
+    "diagnostic assay",
+    "seed amplification",
+    "biomarker detection",
+    "method dead end"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "amyloid beta 1-42"
+    },
+    {
+      "type": "method",
+      "name": "surface-based fluorescence intensity distribution analysis (sFIDA)"
+    },
+    {
+      "type": "method",
+      "name": "seeded aggregation amplification"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41171961/"
+  },
+  "id": "DF000000073333",
+  "url": "https://deepfind.com/r/DF000000073333",
+  "content_hash": "sha256:a97a5860b4d896ba17167235b573fb84ff47861169fdfd1427b4302f0ecaab98",
+  "field": "Medicine"
+}

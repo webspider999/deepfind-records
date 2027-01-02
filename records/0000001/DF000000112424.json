@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In the COSMOS-Mind trial, 3 years of daily cocoa extract was tested against placebo on global cognition in older adults; no statistically significant difference for cocoa, while the trial's multivitamin part did show a benefit (2,262 enrolled, registry entry and published paper).",
+  "claim": "Cocoa extract with 500 mg of flavanols a day for 3 years improves or protects global cognition (a combined score of telephone tests) more than placebo in people aged 65 or older.",
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "confidence_tier": "published",
+  "tags": [
+    "Alzheimer's disease",
+    "prevention",
+    "cocoa extract",
+    "flavanols",
+    "dietary supplement",
+    "cognition",
+    "COSMOS-Mind"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "cocoa extract"
+    },
+    {
+      "type": "condition",
+      "name": "cognitive decline"
+    }
+  ],
+  "id": "DF000000112424",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This record is about cocoa extract only and must not be read as a failure of the multivitamin. It covers one dose, which the authors say may have been too low, for 3 years in generally healthy, well educated and mostly White older adults; it says nothing about people with Alzheimer's disease or diagnosed memory problems. Tests were done once a year, so a short-lived effect could have been missed. Everyone's scores rose at first, probably from practice, and 79% were tested in year 3."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "COcoa Supplement and Multivitamin Outcomes Study for the Mind",
+      "officialTitle": "COcoa Supplement and Multivitamin Outcomes Study-Mind",
+      "enrollmentInfo": {
+        "count": 2262,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2023-08-22"
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03035201",
+    "record_id": "NCT03035201",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 36102337",
+    "evidence_quote": "Global Cognitive Function: Average Change Over Follow-up From Baseline"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-02-12"
+  },
+  "tested_on": {
+    "description": "2,262 men and women aged 65 or older in the United States from the general population (mean age 73, 60% women, 89% non-Hispanic White), who could do the tests by telephone and did not use insulin. They were not chosen for memory problems.",
+    "sample_size": 2262,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Randomised, double-blind, two-by-two factorial trial, part of the larger COSMOS trial: each person took cocoa extract (500 mg flavanols a day, including 80 mg epicatechin) or its placebo, and also a daily multivitamin-mineral or its placebo, for 3 years. Tests were given by telephone at the start and every year. The primary comparison was everyone on cocoa against everyone on cocoa placebo, with or without the multivitamin. The registry files the study as observational.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Completed. Posted primary result, mean change in the global cognition score (z-score, average of years 1 to 3 against the start; higher is better): cocoa with multivitamin 0.24 (n=571), cocoa with multivitamin placebo 0.15 (n=553), cocoa placebo with multivitamin 0.20 (n=551), both placebos 0.15 (n=587). Cocoa minus cocoa placebo: 0.03 (95% confidence interval -0.02 to 0.08), p value 0.28 in the published paper; the entry prints a p-value below 0.05 for this comparison, which does not fit its own interval. Cocoa also made no statistically significant difference to memory (p value 0.40) or executive function (p value 0.23) in the paper. New mild cognitive impairment, posted: 47 of 916 people on cocoa and 63 of 940 on placebo (p=0.15). The other half of the trial, a planned secondary comparison, went well: the multivitamin improved global cognition against its placebo (difference 0.07, 0.02 to 0.12, p value 0.007), which the authors want confirmed in another trial. The paper reports no safety concerns and gives no counts.",
+    "p_value": 0.28
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03035201",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36102337/"
+  },
+  "url": "https://deepfind.com/r/DF000000112424",
+  "content_hash": "sha256:3b498852626a0608785fdd779be37dfb07576b236308f558fbebe58862755880"
+}

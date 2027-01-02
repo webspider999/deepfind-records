@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is an association in insurance records, not a trial. The records held no blood pressure, smoking, education or APOE data, and the diagnosis rests on codes and prescriptions. The authors warn of possible selection bias and say that the results may not apply beyond people with ischaemic heart disease. A person could count in more than one drug group, so some ACE inhibitor users also took ARBs. Users were compared with non-users of RAS drugs, not with users of another blood pressure drug. It does not cover treatment of people who already have Alzheimer's disease."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10025478",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10025478/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Neuroprotective effect of angiotensin II receptor blockers on the risk of incident Alzheimer's disease: A nationwide population-based cohort study.",
+      "authors": "Lee HW, Kim S, Jo Y, Kim Y, Ye BS, Yu YM",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2023",
+      "doi": "10.3389/fnagi.2023.1137197",
+      "pmid": "36949774",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Renin-angiotensin system inhibitor use and AD risk, and Table 3",
+    "evidence_quote": "ACEIs did not show significant association with the AD incidence (aHR = 1.03; 95% CI = 0.97–1.10)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "In a Korean cohort of people with heart disease, use of blood pressure drugs called ACE inhibitors was not significantly associated with a lower risk of Alzheimer's disease than no such use, whereas use of the related ARBs was (57,420 people, 10,933 on ACE inhibitors, published paper).",
+  "claim": "In people aged 60 or older with ischaemic heart disease, use of angiotensin-converting enzyme (ACE) inhibitors is associated with a lower risk of developing Alzheimer's disease than use of no renin-angiotensin system drug.",
+  "tested_on": {
+    "description": "57,420 people in South Korea aged 60 or older with ischaemic heart disease diagnosed in the first half of 2009 and no dementia at the start: 28,710 new users of renin-angiotensin system (RAS) drugs, mean age 69.6, and 28,710 matched non-users, mean age 69.9. 10,933 used an ACE inhibitor at least once.",
+    "sample_size": 57420,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Retrospective cohort study with national health insurance claims from 2008 to 2019. RAS drugs are ACE inhibitors and angiotensin II receptor blockers (ARBs). Users were matched to non-users by propensity score. New Alzheimer's disease meant a diagnostic code from a neurology or psychiatry department plus at least two prescriptions of an Alzheimer's drug, counted after a 1-year lag. Hazard ratios were adjusted for age, sex, insurance, other diseases, other medicines and follow-up time. Drugs were also grouped by whether they cross the blood-brain barrier.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports 7,303 new cases of Alzheimer's disease. ACE inhibitor use was not significantly associated with the risk (adjusted hazard ratio 1.03, 95% interval 0.97 to 1.10, above 1 means higher risk). The same held for ACE inhibitors that cross the blood-brain barrier (1.03, 0.96 to 1.10). For those that cross it poorly, the table shows a higher risk (1.18, 1.06 to 1.31), although the abstract says there was no significant association for either kind. All RAS drugs together showed no significant association (0.99, 0.94 to 1.03, p = 0.5886). Use of ARBs was associated with a lower risk (0.94, 0.90 to 0.99). This was clearest for ARBs that cross the blood-brain barrier (0.83, 0.78 to 0.88), with lower risk at longer use (p for trend < 0.001). The authors conclude that long-term use of ARBs that cross the barrier, but not of ACE inhibitors, was associated with a lower risk.",
+    "effect": {
+      "measure": "adjusted hazard ratio for new Alzheimer's disease, ACE inhibitor users against non-users of RAS drugs (above 1 means higher risk with ACE inhibitors)",
+      "value": 1.03,
+      "interval_low": 0.97,
+      "interval_high": 1.1,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "ACE inhibitors",
+    "angiotensin II receptor blockers",
+    "blood pressure drugs",
+    "dementia prevention",
+    "cohort study"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "angiotensin-converting enzyme (ACE) inhibitors"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36949774/"
+  },
+  "id": "DF000000057425",
+  "url": "https://deepfind.com/r/DF000000057425",
+  "content_hash": "sha256:555b8c72bf910e40dee102a841eb8c9de34892bac55126c5743d510e5a285ca5",
+  "field": "Medicine"
+}

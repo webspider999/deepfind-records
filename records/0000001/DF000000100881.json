@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The groups were very small, and the authors say that this may explain the lack of significance in some results. About two thirds of the people dropped out, which the authors say may have caused bias. Of the 40 who stayed, 11 had changed diagnostic group by the end, 6 of them from mild cognitive impairment back to preserved cognition. They also suggest that practice on the tests, new treatments and physical activity may have raised the battery scores. Walking was measured once per visit. The study covers mild disease and two short tests of executive function. It cannot rule out a moderate link between the two changes."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8049569",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8049569/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Changes in executive function and gait in people with mild cognitive impairment and Alzheimer disease.",
+      "authors": "Cezar NOC, Ansai JH, de Oliveira MPB, da Silva DCP, Vale FAC, Takahashi ACM et al.",
+      "journal": "Dementia & neuropsychologia",
+      "year": "2021",
+      "doi": "10.1590/1980-57642021dn15-010006",
+      "pmid": "33907598",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers in full text, section Results, Tables 2 and 3",
+    "evidence_quote": "No significant association was found between changes in gait speed and executive function."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "In 40 older people in Brazil followed for 32 months, only 15 with mild cognitive impairment and 6 with Alzheimer's disease, changes in walking speed were not significantly correlated with changes in executive function, though 2 of 12 links with steps or cadence were (published paper).",
+  "claim": "Over 32 months, changes in walking speed on the 10-metre walk test go together with changes in executive function (planning and mental control) in older people with preserved cognition, mild cognitive impairment or mild Alzheimer's disease.",
+  "tested_on": {
+    "description": "Community-dwelling people aged 65 or older in Brazil, a convenience sample: 19 with preserved cognition, 15 with mild cognitive impairment (14 of them women) and 6 with mild Alzheimer's disease diagnosed by a neurologist. The other 84 people assessed at the start (67.74%) dropped out through death, illness, lack of interest, moving away or lost contact.",
+    "sample_size": 40,
+    "sample_unit": "people followed up (19 with preserved cognition, 15 with mild cognitive impairment, 6 with Alzheimer's disease)"
+  },
+  "method": {
+    "description": "Longitudinal study with two assessments 32 months apart. Executive function was scored with the Frontal Assessment Battery (0 to 18) and the clock-drawing test (0 to 10), where higher is better. Walking speed, number of steps and cadence (steps per minute) came from one 10-metre walk. Changes in each were compared with Pearson's correlation, separately in each group. The paper describes no correction for the number of tests.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant correlation between change in the Frontal Assessment Battery and change in walking speed with preserved cognition (p = 0.146), mild cognitive impairment (p = 0.108) or Alzheimer's disease (p = 0.851). The clock-drawing test gave the same picture (p = 0.819, 0.635 and 0.747). Two other links were significant. In the 6 people with Alzheimer's disease, a better battery score went with fewer steps (r = -0.978, p = 0.001), and in preserved cognition it went with higher cadence (r = 0.472, p = 0.042). Walking slowed in the groups with preserved cognition and Alzheimer's disease, while battery scores rose in all groups (p = 0.003). The authors conclude that the two changes \"do not go hand in hand\" and that walking declines first."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "gait speed",
+    "executive function",
+    "longitudinal study"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Gait speed"
+    },
+    {
+      "type": "method",
+      "name": "Frontal Assessment Battery"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33907598/"
+  },
+  "id": "DF000000100881",
+  "url": "https://deepfind.com/r/DF000000100881",
+  "content_hash": "sha256:f304dd07f63c2d2cafab0c158fcac1283f3117e8c0cf3f1dee8bf10cd51de945",
+  "field": "Medicine"
+}

@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In a small phase 2 trial stopped for business reasons, azeliragon 5 mg daily was tested against placebo, both added to standard drugs, on cognition (ADAS-cog14) at 6 months in mild Alzheimer's with impaired glucose tolerance; no statistically significant difference (43 enrolled, registry entry).",
+  "claim": "Azeliragon 5 mg once daily added to a cholinesterase inhibitor or memantine slows cognitive decline (ADAS-cog14 at month 6) more than placebo added to the same drugs in people with mild Alzheimer's disease and impaired glucose tolerance (Elevage study).",
+  "failure_type": "stopped_early",
+  "confidence_tier": "registry",
+  "tags": [
+    "Alzheimer's disease",
+    "azeliragon",
+    "TTP488",
+    "RAGE",
+    "impaired glucose tolerance"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "azeliragon"
+    }
+  ],
+  "id": "DF000000113782",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The trial's own result showed no significant advantage of azeliragon and leaned slightly against it. It is marked as not counting against the claim only because of the reason for the stop, not because the result favoured the drug. Too small to rule out an effect in either direction: 43 people joined, 19 of 21 on azeliragon and 18 of 22 on placebo completed, and it was stopped for a reason that is not a finding about the drug. It covers 6 months only; the planned 18-month part has no posted results. It says nothing about other doses, about people with normal blood sugar, or about people not taking a cholinesterase inhibitor or memantine."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "TERMINATED",
+      "briefTitle": "Study of Azeliragon in Patients With Mild Alzheimer's Disease and Impaired Glucose Tolerance",
+      "officialTitle": "Randomized, Double-blind, Placebo-controlled, Multicenter Studies to Evaluate the Safety and Efficacy of Azeliragon as a Treatment for Subjects With Mild Alzheimer's Disease and Impaired Glucose Tolerance",
+      "enrollmentInfo": {
+        "count": 43,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2022-01-21",
+      "phases": [
+        "PHASE2"
+      ],
+      "whyStopped": "for business reasons"
+    },
+    "url": "https://clinicaltrials.gov/study/NCT03980730",
+    "record_id": "NCT03980730",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome",
+    "evidence_quote": "Part 1 : Change From Baseline in the Alzheimer's Disease Assessment Scale - Cognitive Subscale (ADAS-cog14) at Month 6"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-01-29"
+  },
+  "tested_on": {
+    "description": "43 people aged 50 to 85 with probable Alzheimer's disease of mild stage (Mini-Mental State Examination 21 to 26) and raised blood sugar (haemoglobin A1c 6.5% to 9.5%), on a stable cholinesterase inhibitor or memantine for at least 2 months.",
+    "sample_size": 43,
+    "sample_unit": "participants enrolled"
+  },
+  "method": {
+    "description": "Phase 2, randomised, quadruple-blind, parallel groups: azeliragon 5 mg (21 people) or placebo (22 people), one capsule a day by mouth, for 6 months in part 1. A part 2 of 18 months was planned. Everybody was to stay on a cholinesterase inhibitor or memantine.",
+    "design": "randomised controlled trial",
+    "preregistered": true
+  },
+  "outcome": {
+    "description": "Terminated. The entry gives the reason as \"for business reasons\". Results are posted for part 1 only. Posted primary result, change in ADAS-cog14 from baseline to month 6 (least-squares mean; 0 to 90, higher is worse): azeliragon 1.8 (n=21), placebo 0.4 (n=22); p=0.2057, not statistically significant, and numerically worse on azeliragon. The entry posts no test for the secondary scales at month 6, and they point in both directions. Numerically better on azeliragon: CDR-sb (0 to 18, higher is worse) 0.6 against 1.3, and the Functional Activities Questionnaire (0 to 30, higher is worse) -0.5 against 2.8. Numerically worse on azeliragon: Amsterdam-IADL (20 to 80, lower is worse) 6.2 against 9.3. About the same: Mini-Mental State Examination -1.8 against -1.7. Side effects led 2 people on azeliragon and 0 on placebo to stop the drug; 1 of 21 and 0 of 22 had a serious adverse event, and nobody died.",
+    "p_value": 0.2057
+  },
+  "stop_reasons": [
+    "Business or Administrative"
+  ],
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT03980730"
+  },
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "no",
+  "url": "https://deepfind.com/r/DF000000113782",
+  "content_hash": "sha256:09149dc259f9d40cf86770c654205be18ada151eadc7ad2fec97523977f1f14b"
+}

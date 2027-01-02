@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result is about lifetime depression. The authors say that it does not rule out a genetic link with depression that starts late in life, because few participants had it and those analyses had low power. Most participants were too young to have Alzheimer's disease, so family history reported by participants was used instead. The study covers common variants in UK cohorts and not rare variants or other populations, and the authors say that it may be underpowered for very small effects. The Scottish depression data were not suitable for the genetic correlation method."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5416691",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5416691/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Assessing the presence of shared genetic architecture between Alzheimer's disease and major depressive disorder using genome-wide association data.",
+      "authors": "Gibson J, Russ TC, Adams MJ, Clarke TK, Howard DM, Hall LS et al.",
+      "journal": "Translational psychiatry",
+      "year": "2017",
+      "doi": "10.1038/tp.2017.49",
+      "pmid": "28418403",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, last sentence; full text, section Results, LD score regression and Polygenic risk score analysis, Tables 1 and 2",
+    "evidence_quote": "This study found no evidence to support a common polygenic structure for AD and MDD, suggesting that the comorbidity of these disorders is not explained by common genetic variants."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2017-04"
+  },
+  "summary": "A genetic study tested whether Alzheimer's disease and major depression share common risk variants, using genetic correlation and polygenic risk scores in Generation Scotland (19,889 people) and UK Biobank (25,118), and found no significant overlap (published paper).",
+  "claim": "Alzheimer's disease and lifetime major depressive disorder share a common polygenic basis, seen as a genetic correlation between them and as an association of the polygenic risk score for one with the other.",
+  "tested_on": {
+    "description": "Two UK population cohorts: 19,889 people in Generation Scotland's Scottish Family Health Study (mean age 47.4 years, 2,654 with lifetime major depression) and 25,118 people in UK Biobank (mean age 57.2 years, 9,130 classed as depression cases). Summary data came from earlier genome-wide studies of Alzheimer's disease (17,008 cases, 37,154 controls) and major depression (9,240 cases, 9,519 controls).",
+    "sample_size": 45007,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Two methods were used. Linkage disequilibrium score regression estimated the genetic correlation between Alzheimer's disease and depression in UK Biobank. Polygenic risk scores for each disorder, at five p-value thresholds, were tested against depression status and against a self-reported family history of Alzheimer's disease, which stood in for the disease because too few participants had it. Age of depression onset was tested in further analyses.",
+    "design": "genetic association study"
+  },
+  "outcome": {
+    "description": "The published paper reports a genetic correlation of -0.103 (standard error 0.190, P = 0.589), not significantly different from zero. The polygenic score for Alzheimer's disease was not associated with depression status in either cohort at any threshold, nor with age of depression onset. The polygenic score for depression was associated with a family history of Alzheimer's disease at three of five thresholds in the Scottish cohort (strongest at P = 1.55 × 10^-2), but this did not survive correction for multiple testing and was not seen in UK Biobank. The authors conclude that they found no evidence for a common polygenic structure and that common genetic variants do not explain why the two disorders occur together.",
+    "p_value": 0.589,
+    "effect": {
+      "measure": "genetic correlation between Alzheimer's disease and major depression (0 means none, 1 means full overlap)",
+      "value": -0.103
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "major depressive disorder",
+    "polygenic risk score",
+    "genetic correlation",
+    "UK Biobank"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Linkage disequilibrium score regression"
+    },
+    {
+      "type": "method",
+      "name": "Polygenic risk score"
+    },
+    {
+      "type": "condition",
+      "name": "Depressive Disorder, Major"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/28418403/"
+  },
+  "id": "DF000000088174",
+  "url": "https://deepfind.com/r/DF000000088174",
+  "content_hash": "sha256:9ba273805df67c7056fb23331ae503831f4f8a60561051464c3b61e383d1a3c1",
+  "field": "Medicine"
+}

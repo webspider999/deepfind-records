@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One measurement per person, in one memory clinic cohort, with 21 to 25 people per group. The authors name the small sample as a limitation, and smaller differences are not ruled out. They cite two earlier studies that agree and one small study that found higher levels in both diseases. They say that change of VEGF over time in these patients should still be studied. VEGF in blood or brain tissue and the soluble VEGF receptors were not measured. The controls were people with cognitive complaints, not people without complaints."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6015445",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6015445/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Vascular Endothelial Growth Factor remains unchanged in cerebrospinal fluid of patients with Alzheimer's disease and vascular dementia.",
+      "authors": "Chakraborty A, Chatterjee M, Twaalfhoven H, Del Campo Milan M, Teunissen CE, Scheltens P et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2018",
+      "doi": "10.1186/s13195-018-0385-8",
+      "pmid": "29933741",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; full text, section Results, VEGF levels in the CSF are comparable in controls, AD, and vAD patients",
+    "evidence_quote": "Our study suggests that VEGF levels in the CSF do not reflect the cerebral vascular alterations in either AD or VaD patients."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2018-06"
+  },
+  "summary": "Case-control study: the blood-vessel growth protein VEGF in spinal fluid did not differ significantly between people with Alzheimer's disease with or without microbleeds, people with vascular dementia and controls with cognitive complaints only (21 to 25 per group, published paper).",
+  "claim": "The level of vascular endothelial growth factor (VEGF) in cerebrospinal fluid is altered in people with Alzheimer's disease who have microbleeds on MRI and in people with vascular dementia, compared with people with Alzheimer's disease without microbleeds and controls with subjective cognitive decline.",
+  "tested_on": {
+    "description": "People from the Amsterdam Dementia Cohort, a memory clinic in the Netherlands: 25 with Alzheimer's disease without microbleeds, 25 with Alzheimer's disease and microbleeds, 21 with vascular dementia and 21 controls. The controls had cognitive complaints but normal clinical results. Group mean ages were 65.9 to 68.6 years.",
+    "sample_size": 92,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control study with groups matched for age and gender. Alzheimer's was diagnosed by the NIA-AA guidelines and vascular dementia by the NINDS-AIREN criteria. Microbleeds were counted on MRI by raters who did not know the clinical data. VEGF was measured in cerebrospinal fluid with a Meso Scale Discovery immunoassay. The four groups were compared by analysis of covariance with correction for age and sex.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports mean cerebrospinal fluid VEGF levels of 2.7 pg/ml in controls, 2.8 in Alzheimer's without microbleeds, 2.7 in Alzheimer's with microbleeds and 3.1 in vascular dementia. The groups did not differ significantly after adjustment for age and sex (F(3,83) = 0.807, p = 0.493). VEGF was not significantly correlated with the Mini-Mental State Examination score (r = -0.02, p = 0.79), amyloid beta 42 (p = 0.46), total tau (p = 0.53) or phosphorylated tau (p = 0.70). VEGF did rise with age (r = 0.22, p = 0.03) and was higher in the 54 males than in the 38 females (p = 0.006). The authors conclude that VEGF in cerebrospinal fluid does not reflect the vascular changes in either disease.",
+    "p_value": 0.493
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "vascular dementia",
+    "cerebrospinal fluid",
+    "biomarker",
+    "VEGF",
+    "microbleeds"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Vascular endothelial growth factor (VEGF)"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia, Vascular"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29933741/"
+  },
+  "id": "DF000000092151",
+  "url": "https://deepfind.com/r/DF000000092151",
+  "content_hash": "sha256:e6a625140d27d316c6603f19472223fd7416f23df2afc44c69254d7f5c5562cb",
+  "field": "Medicine"
+}

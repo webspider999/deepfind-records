@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One small sample from one hospital, diagnosed clinically and not by autopsy, with moderate dementia on average. Only one linear index of one brain region was measured, by hand on film. The result does not cover hippocampal, frontal or temporal lobe measures, volumetric or automated methods, combinations of measures, or early disease. There was no healthy comparison group, so it does not show whether the index separates either dementia from normal ageing. The authors note that the index is a non-specific finding that also changes with normal ageing."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC5619081",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5619081/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Subcortical atrophy in frontotemporal dementia and Alzheimer's disease: Significance for the differential diagnosis and correlations with clinical manifestations.",
+      "authors": "Vieira RT, Caixeta L",
+      "journal": "Dementia & neuropsychologia",
+      "year": "2008",
+      "doi": "10.1590/S1980-57642009DN20400009",
+      "pmid": "29213586",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; full text, section Results, Table 1",
+    "evidence_quote": "A linear measurement of cerebral subcortical atrophy did not differentiate AD from FTD in this sample."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2008"
+  },
+  "summary": "In a study in Brazil, the Bifrontal Index, a simple ratio of brain ventricle width to skull width on MRI, did not differ significantly between 21 people with Alzheimer's disease and 23 with frontotemporal dementia (published paper).",
+  "claim": "The Bifrontal Index, a linear measure of subcortical brain atrophy on MRI, differs between people with Alzheimer's disease and people with frontotemporal dementia and so helps to tell the two apart.",
+  "tested_on": {
+    "description": "44 people with dementia (22 men and 22 women, aged 33 to 89) at one university hospital in Goiás, Brazil: 21 with probable Alzheimer's disease by NINCDS-ADRDA criteria and 23 with frontotemporal dementia by the criteria of Neary and colleagues. Mean Mini-Mental State score was 13.19 and 13.82.",
+    "sample_size": 44,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison. On one axial slice of a 1.5-T T1-weighted MRI scan, the widest distance between the tips of the frontal horns of the ventricles was measured with a caliper on film. It was divided by the skull width at the same level and multiplied by 100. A higher index means more atrophy. The groups were compared with the Mann-Whitney test. Spearman correlations were run within each group with age, disease duration, education, cognition, daily functioning and dementia severity.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports a mean Bifrontal Index of 35.05 (SD 5.01, 95% interval 32.76 to 37.33) in Alzheimer's disease and 34.90 (SD 5.33, 32.6 to 37.21) in frontotemporal dementia, a difference that was not statistically significant (p = 0.742). The groups also did not differ significantly in age (mean 73.52 years in Alzheimer's disease, 63.95 in frontotemporal dementia, p = 0.310), disease duration, cognition, daily functioning or education. The index did follow severity in part. A higher index went with lower Mini-Mental State scores in Alzheimer's disease (rs = -0.491, p = 0.024) and in frontotemporal dementia (rs = -0.647, p = 0.001). It went with worse daily functioning significantly in Alzheimer's disease only (rs = 0.495, p = 0.023). It was not significantly correlated with the Clinical Dementia Rating in either group. The authors conclude that such a linear measure \"probably is not useful for providing a differential diagnosis between AD and FTD\".",
+    "p_value": 0.742
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "frontotemporal dementia",
+    "MRI",
+    "Bifrontal Index",
+    "subcortical atrophy",
+    "differential diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Bifrontal Index on MRI"
+    },
+    {
+      "type": "condition",
+      "name": "Frontotemporal Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/29213586/"
+  },
+  "id": "DF000000089338",
+  "url": "https://deepfind.com/r/DF000000089338",
+  "content_hash": "sha256:f724d72a62a75e4a726c6c363778f78394ba4c54390ff591b80529d2eb672ec5",
+  "field": "Medicine"
+}

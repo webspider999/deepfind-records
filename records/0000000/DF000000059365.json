@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result compares two genetic scores. It does not say that genetic scores fail to predict Alzheimer's disease, since both were associated with it. Only people of European ancestry were included, and only common variants. It covers this choice of 24 traits and this way of combining them. Environment, behaviour and social conditions were not in the model, which the authors name as a gap. The authors say that they do not fully explain why the two scores perform alike."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10416111",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10416111/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "The prediction of Alzheimer's disease through multi-trait genetic modeling.",
+      "authors": "Clark K, Fu W, Liu CL, Ho PC, Wang H, Lee WP et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2023",
+      "doi": "10.3389/fnagi.2023.1168638",
+      "pmid": "37577355",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, 2.2 Evaluating MetaGRS",
+    "evidence_quote": "Nevertheless the C-index suggests the MetaGRS has a predictive power equivalent to AD PCA-GRS (C-index for MetaGRS = 0.642, C-index for AD PCA-GRS = 0.645, Figure 4A)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023"
+  },
+  "summary": "Adding genetic scores for 24 other traits, such as education, blood fats and smoking, to an Alzheimer's genetic risk score did not improve prediction over the Alzheimer's score alone in an independent US cohort (C-index 0.642 against 0.645) (2,053 people, published paper).",
+  "claim": "A combined genetic score built from Alzheimer's disease and 24 other traits (MetaGRS) predicts Alzheimer's disease better than a genetic score for Alzheimer's disease alone in people of European ancestry.",
+  "tested_on": {
+    "description": "People of European ancestry in two US collections from Alzheimer's disease research centres. The score was built in 3,174 people (1,662 with Alzheimer's disease, 1,512 controls) from the National Alzheimer's Coordinating Center. It was tested in 2,053 people from the University of Pittsburgh centre, about 60% of them with Alzheimer's disease.",
+    "sample_size": 2053,
+    "sample_unit": "people in the test cohort"
+  },
+  "method": {
+    "description": "Prediction study with already collected genetic data. A genetic risk score was calculated for each of 25 traits from published genome-wide studies. Elastic net regression, which gives each score a weight and allows for overlap between them, combined the 25 into one score in the first collection. The combined score and the Alzheimer's score alone were then compared in the second collection with Cox models of age at onset and logistic models of diagnosis. Models were adjusted for age, sex and ancestry. The C-index and AUC show how well a score separates people, where higher is better. The analysis was repeated by APOE e4 status, with APOE added as a covariate and with the APOE region removed.",
+    "design": "genetic risk prediction study with an independent test cohort"
+  },
+  "outcome": {
+    "description": "The published paper reports near identical performance of the two scores in the test cohort. The C-index was 0.642 for the combined score and 0.645 for the Alzheimer's score alone. The hazard ratio per standard deviation was 1.577 and 1.579, and the AUC was 0.7110 and 0.7113. No statistical test of the difference between the two is given. In APOE e4 carriers the C-index was 0.578 for both. In non-carriers the hazard ratio was 1.327 for the combined score and 1.334 for the Alzheimer's score alone; the odds ratio and AUC in logistic models were slightly higher for the combined score, which the authors do not regard as a considerable improvement. Removing the APOE region did not change the picture. Most of the other traits received a weight of about zero. Both scores did better than a model with no genetic information (C-index 0.529). The authors conclude that the combined score is \"effectively equivalent\" in prediction power to the Alzheimer's score."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "polygenic risk score",
+    "genetic prediction",
+    "multi-trait score",
+    "APOE"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "MetaGRS (multi-trait genetic risk score)"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37577355/"
+  },
+  "id": "DF000000059365",
+  "url": "https://deepfind.com/r/DF000000059365",
+  "content_hash": "sha256:cfde69285dcf81e496e69e77a936bd9882ad1552e4c97d0168b272dc0552612c",
+  "field": "Medicine"
+}

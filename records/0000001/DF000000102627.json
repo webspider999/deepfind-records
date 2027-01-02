@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The paper gives no single AUC for all ages together, and does not give the number of people in each age and education group. There was no group of cognitively healthy people without complaints. Other subtypes of mild cognitive impairment, other dementias, people older than 85, people without schooling and populations outside Greece are not covered. Only the WAIS-R version was tested, not later versions of the test. Whether the score predicts later decline was not studied."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8301784",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8301784/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Discriminant Validity of the WAIS-R Digit Symbol Substitution Test in Subjective Cognitive Decline, Mild Cognitive Impairment (Amnestic Subtype) and Alzheimer's Disease Dementia (ADD) in Greece.",
+      "authors": "Tsatali M, Poptsi E, Moraitou D, Agogiatou C, Bakoglidou E, Gialaouzidis M et al.",
+      "journal": "Brain sciences",
+      "year": "2021",
+      "doi": "10.3390/brainsci11070881",
+      "pmid": "34209189",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, DSST Discriminant Potential Regarding SCD, aMCI and ADD; Table 2",
+    "evidence_quote": "However, DSST score could not detect SCD from aMCI population across all ages as well as educational groups, according to the results of our study."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-06"
+  },
+  "summary": "Diagnostic study in Greek older adults: the Digit Symbol Substitution Test (WAIS-R) did not reliably separate subjective cognitive decline from amnestic mild cognitive impairment, reaching significance only at ages 66 to 75, though it did separate both from Alzheimer's dementia (published paper).",
+  "claim": "The score on the Digit Symbol Substitution Test of the WAIS-R separates older adults with subjective cognitive decline from those with amnestic mild cognitive impairment across age and education groups.",
+  "tested_on": {
+    "description": "Greek adults aged 50 to 85 seen at two Alzheimer Hellas day care centres in Thessaloniki from 2008 to 2019: 63 with subjective cognitive decline (complaints without objective deficits) and 182 with amnestic mild cognitive impairment. A further 243 people had mild Alzheimer's disease dementia. People who could not read or write were excluded.",
+    "sample_size": 245,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Diagnostic accuracy study using an existing clinic database, from which a random 30% of the people with amnestic mild cognitive impairment were taken. In the 90-second paper-and-pencil test people match symbols to numbers, and higher scores are better. Areas under the ROC curve (AUC, where 1.0 is perfect and values below 0.7 were called poor) were calculated for each pair of diagnoses, separately in three age bands and three education levels. Path analysis tested whether age, education, gender and diagnosis predicted the score.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports that the test did not separate subjective cognitive decline from amnestic mild cognitive impairment in six of nine age and education groups. In those six, at ages 50 to 65 and 76 to 85, the AUC ranged from 0.333 to 0.700 and none was statistically significant (p = 0.141 to 0.814). At ages 66 to 75 it was significant at every education level: AUC 0.761 with low (p = 0.039), 0.825 with middle (p < 0.001) and 0.800 with high education (p = 0.001). Mean scores were 41.13 in subjective cognitive decline, 32.40 in mild cognitive impairment and 13.46 in Alzheimer's dementia, and diagnosis predicted the score in the path model. Alzheimer's dementia was separated from subjective cognitive decline with AUCs of 0.890 to 1.000 (significant in eight of nine groups), and from mild cognitive impairment with AUCs of 0.767 to 1.000. The authors conclude that the test is unable to separate subjective cognitive decline from amnestic mild cognitive impairment and may be insensitive to incipient cognitive decline, while its value for detecting Alzheimer's dementia is good to excellent."
+  },
+  "failure_type": "method_dead_end",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "subjective cognitive decline",
+    "neuropsychological test",
+    "diagnosis"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Digit Symbol Substitution Test (WAIS-R)"
+    },
+    {
+      "type": "condition",
+      "name": "Cognitive Dysfunction"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34209189/"
+  },
+  "id": "DF000000102627",
+  "url": "https://deepfind.com/r/DF000000102627",
+  "content_hash": "sha256:9319760c76f48bac511b210ae3541e8fea294a810c3059986f44fc96e2dc502b",
+  "field": "Medicine"
+}

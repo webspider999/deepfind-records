@@ -1,0 +1,94 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 28 people were followed, and the authors say the results should be interpreted with caution. They note that PK11195 has a low signal to noise ratio, so subtle differences could be missed. They also note that the MMSE may not be the most sensitive measure of decline, and that translocator protein PET cannot tell different states of immune cells apart. It does not cover newer tracers, people without symptoms, repeated scans or shorter follow-up."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12751148",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12751148/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Neuroinflammation PET and long-term cognition and survival in symptomatic Alzheimer's disease.",
+      "authors": "Rikken RM, Yaqub M, Coomans EM, Dicks E, van der Vlies AE, Windhorst AD et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2025",
+      "doi": "10.1186/s13195-025-01915-3",
+      "pmid": "41272848",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; numbers from section Results",
+    "evidence_quote": "In contrast to our hypothesis, we did not find a predictive effect of neuroinflammation measured by [^11^C]PK11195 PET on long-term cognition or survival in AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-11"
+  },
+  "summary": "In a small cohort with up to 15.7 years of follow-up, a brain inflammation PET scan (PK11195) was not significantly associated with later decline on the MMSE or with survival in mild cognitive impairment or dementia due to Alzheimer's (28 people, published paper).",
+  "claim": "In people with mild cognitive impairment or dementia due to Alzheimer's disease, a higher PK11195 PET signal, taken as a measure of brain inflammation, is associated with faster long-term decline on the Mini-Mental State Examination and with higher mortality.",
+  "tested_on": {
+    "description": "28 people from the Amsterdam Dementia Cohort: 19 with Alzheimer's dementia (average age 69) and 9 with mild cognitive impairment due to Alzheimer's disease (average age 72). All had amyloid changes in spinal fluid. 21 amyloid-negative healthy controls were used only to compare scans, as they had no follow-up data.",
+    "sample_size": 28,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study using older scans. PK11195 is a PET tracer that binds to translocator protein, which is found mainly on the brain's immune cells. The signal was summarised as two patterns across brain regions (principal components) and as one set of regions linked to Alzheimer's disease. Decline on the Mini-Mental State Examination (MMSE), over up to 11.7 years (median 4.1, counting scores from before the scan), was analysed with linear mixed models. Survival, up to 15.7 years after the scan, was analysed with Cox models. Models were adjusted for age, sex and diagnosis.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between the PK11195 signal and change in MMSE over time (first pattern: P = 0.79, second pattern: P = 0.45, Alzheimer's regions: P = 0.62). These are the values in the results section. The abstract gives slightly different ones (0.73, 0.44 and 0.57). MMSE itself fell significantly over time (P < 0.001). The signal was also not significantly associated with survival. Hazard ratios for death were 0.90 (95% interval 0.80 to 1.03, P = 0.13) for the first pattern and 0.96 (0.75 to 1.23, P = 0.72) for the second. For the Alzheimer's regions the ratio was 0.02, with a very wide interval (0.00 to 1.33, P = 0.06). Values below 1 mean fewer deaths with a higher signal, which is not the direction the authors expected. The scan signal did not differ significantly between Alzheimer's dementia, mild cognitive impairment and healthy controls. The authors conclude that, contrary to their hypothesis, the scan did not predict long-term cognition or survival."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "neuroinflammation",
+    "PET imaging",
+    "TSPO",
+    "survival",
+    "cognitive decline"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "PK11195 PET"
+    },
+    {
+      "type": "protein",
+      "name": "Translocator protein (TSPO)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41272848/"
+  },
+  "id": "DF000000070811",
+  "url": "https://deepfind.com/r/DF000000070811",
+  "content_hash": "sha256:7a553251ee7cb4eeda6520ec8e6b3592172be37108c6e1f7c558bfb452379e07",
+  "field": "Medicine"
+}

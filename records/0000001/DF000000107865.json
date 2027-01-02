@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This does not show what happens in people, and does not test bariatric surgery in obesity, where the clinical reports come from. One mouse model of familial Alzheimer's disease was used, in females only, at one age, with one operation and one interval before testing. Mice were operated at 5 months, when plaques are already present, so an earlier intervention is not covered. Glucose and cholesterol fell only within the normal range, so a larger metabolic change might act differently. The authors note wide variation within groups and say a greater number of animals would have given more power to find an effect, so a small benefit is not ruled out. Post-prandial GLP-1 could not be measured for technical reasons."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9403181",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9403181/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Sleeve Gastrectomy Reduces Glycemia but Does Not Affect Cognitive Impairment in Lean 5xFAD Mice.",
+      "authors": "Samuel I, Ben-Haroush Schyr R, Arad Y, Attali T, Azulai S, Bergel M et al.",
+      "journal": "Frontiers in neuroscience",
+      "year": "2022",
+      "doi": "10.3389/fnins.2022.937663",
+      "pmid": "36033613",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; full text, sections Results on behavioural tests and amyloid plaques, and Conclusion",
+    "evidence_quote": "In conclusion, SG leads to an improved metabolic profile in lean female 5xFAD mice without inducing weight loss but does not affect the brain pathology or behavioral phenotype."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "In lean female 5xFAD mice, sleeve gastrectomy at 5 months of age lowered blood glucose and total cholesterol but left spatial memory tests and amyloid plaque counts no different from sham surgery 90 days later (5 to 13 mice per group, published paper).",
+  "claim": "Sleeve gastrectomy, compared with sham surgery, improves long-term spatial memory and lowers brain amyloid load in lean, normoglycaemic female 5xFAD mice operated at 5 months of age, through effects that do not depend on weight loss.",
+  "tested_on": {
+    "description": "Lean, normoglycaemic female 5xFAD mice, which carry mutant human APP and PSEN1 transgenes as a model of early onset Alzheimer's disease, and their wild-type female littermates, operated at 5 months of age and studied for 90 days."
+  },
+  "method": {
+    "description": "Controlled animal experiment. Female 5xFAD mice and wild-type littermates were randomised at 5 months of age to sleeve gastrectomy, in which a clip was placed across the greater curvature of the stomach and the excluded part excised, or to sham surgery with the same incision and stomach handling. Group sizes are given as 13, 7, 8 and 12 mice for the metabolic measures and 5 to 13 mice across the behavioural and histological measures, without stating which group each number belongs to. Weight and non-fasting glucose were measured weekly for 70 days. Long-term spatial memory was tested about two to three months after surgery with a T-maze, an open field habituation test and a radial arm water maze. Mice were killed 90 days after surgery, when plasma lipids, glucose and insulin were measured. Brain sections were stained for human amyloid beta with the 6E10 antibody, for mature plaques with Thioflavin T, and for the glial markers GFAP and Iba1, and hippocampal insoluble amyloid beta 42 was measured by ELISA. Comparisons used two-way and three-way analysis of variance with Tukey post hoc tests, or Student's t-test, with correction for multiple testing.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that surgery lowered mean non-fasting and fasting blood glucose, total cholesterol and high-density lipoprotein in both genotypes, while weight in 5xFAD mice, fasting insulin, low-density lipoprotein and triglycerides showed no statistically significant difference, surgery having reduced weight in wild-type mice only. For the memory tests, 5xFAD mice performed worse than wild-type littermates. Surgery type did not change the number of entries into the novel arm of the T-maze, nor the change in distance walked in the open field. It also did not change errors or trial times in the radial arm water maze, including the first trial of the second day. A principal component analysis of the behavioural measures separated the mice by genotype and not by surgery. In the brain, amyloid spots in cortex and hippocampus, Thioflavin T positive plaques, hippocampal insoluble amyloid beta 42, and GFAP and Iba1 staining showed no statistically significant difference between operated and sham 5xFAD mice. Walking distance and swimming speed were unaffected, so movement was not impaired. The authors conclude that sleeve gastrectomy improved the metabolic profile without affecting the behavioural or amyloid phenotype, and that the cognitive benefit seen in patients after bariatric surgery is probably due to weight loss and the easing of obesity rather than to surgery itself."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "bariatric surgery",
+    "sleeve gastrectomy",
+    "glycaemia",
+    "amyloid beta",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "sleeve gastrectomy"
+    },
+    {
+      "type": "model",
+      "name": "5xFAD mouse"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta 42"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/36033613/"
+  },
+  "id": "DF000000107865",
+  "url": "https://deepfind.com/r/DF000000107865",
+  "content_hash": "sha256:c745425a3663584731bfdf140ec533f4ea4300d5c98fefad0d02fb03fd869e03",
+  "field": "Medicine"
+}

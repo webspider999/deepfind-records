@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers white participants only. The full scores explained 1.8% to 4.3% of the variation in blood lipids, and measured lipids were available for only 550 people. The authors state over 99% power for odds ratios between 1.20 and 1.70 per SD of the total cholesterol score, so smaller effects could have been missed. Many general population controls were under 60 years or of unknown age and could still develop the disease. The APOE region was left out. The result is about blood lipids and not about cholesterol in the brain, and it does not test statins or any other treatment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4165594",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4165594/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Genetic predisposition to increased blood cholesterol and triglyceride lipid levels and risk of Alzheimer disease: a Mendelian randomization analysis.",
+      "authors": "Proitsi P, Lupton MK, Velayudhan L, Newhouse S, Fogh I, Tsolaki M et al.",
+      "journal": "PLoS medicine",
+      "year": "2014",
+      "doi": "10.1371/journal.pmed.1001713",
+      "pmid": "25226301",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; full text, section Results, Table 4",
+    "evidence_quote": "Genetic predisposition to increased blood cholesterol and triglyceride lipid levels is not associated with elevated LOAD risk."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2014-09"
+  },
+  "summary": "Mendelian randomisation study: genetic scores for higher blood levels of total, LDL and HDL cholesterol and triglycerides were not significantly associated with late-onset Alzheimer's disease in white participants (10,578 people, published paper).",
+  "claim": "Genetically raised blood levels of total cholesterol, LDL cholesterol, HDL cholesterol or triglycerides increase the risk of late-onset Alzheimer's disease in white people.",
+  "tested_on": {
+    "description": "10,578 white participants from six genome-wide studies, including UK cohorts, AddNeuroMed and ADNI: 3,914 with probable or definite late-onset Alzheimer's disease (onset at 60 years or later), 1,675 older people without it and 4,989 people from the general population.",
+    "sample_size": 10578,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Mendelian randomisation. A weighted genetic risk score was built for each lipid from 157 known lipid gene regions, leaving out the APOE region. Each score was tested against disease status by logistic regression in three study groups, and the results were scaled to the lipid level and pooled by fixed effects meta-analysis. A second set of scores used only variants linked to a single lipid. The link between scores and measured lipids was estimated in 550 people from AddNeuroMed.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant association of any of the four full scores with late-onset Alzheimer's disease. The pooled odds ratios per 1 unit increase were 0.954 for total cholesterol (95% CI 0.76 to 1.21, p = 0.688), 0.901 for LDL cholesterol (0.65 to 1.25, p = 0.530), 1.005 for HDL cholesterol (0.82 to 1.24, p = 0.962) and 1.104 for triglycerides (0.89 to 1.37, p = 0.362). An odds ratio above 1 means higher risk. With the scores that used variants linked to one lipid only, there was a weak positive association for HDL cholesterol (odds ratio 1.049 per SD of the score, p = 0.036) and none for the others. The authors regard those scores as weaker instruments. Leaving out the general population controls gave similar results. The authors conclude that genetically raised lipid levels are not causally associated with the risk of late-onset Alzheimer's disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "cholesterol",
+    "triglycerides",
+    "genetic risk score"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "total cholesterol"
+    },
+    {
+      "type": "other",
+      "name": "LDL cholesterol"
+    },
+    {
+      "type": "other",
+      "name": "HDL cholesterol"
+    },
+    {
+      "type": "other",
+      "name": "triglycerides"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25226301/"
+  },
+  "id": "DF000000083130",
+  "url": "https://deepfind.com/r/DF000000083130",
+  "content_hash": "sha256:da82d88bdcc67f3cfbef91bb79ff44eca3c87f0e3f9ef2359622620b81b2e9cb",
+  "field": "Medicine"
+}

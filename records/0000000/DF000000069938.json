@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call this a pilot study with a limited sample and ask for caution, so a modest difference is not ruled out; their sample size calculation was powered (24 per group, 80%) only for a DHEA-S difference of 0.35 (2.11 against 2.46, common SD 0.42). Few patients had severe disease. The diagnosis was clinical. Hormones were measured once and in blood only, not in the brain or spinal fluid. The study says nothing on whether low DHEA-S comes before the disease or whether taking DHEA helps. It covers one centre in Serbia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12611291",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12611291/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "The Link Between Serum Levels of Dehydroepiandrosterone and Alzheimer's Disease: A Pilot Study in the Serbian Population.",
+      "authors": "Nenezic N, Dragicevic Jeremic J, Rancic N, Dejanovic B, Kostic D, Nenezic D et al.",
+      "journal": "Cureus",
+      "year": "2025",
+      "doi": "10.7759/cureus.94489",
+      "pmid": "41235013",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; numbers in full text, section Results, Tables 2 to 4",
+    "evidence_quote": "No statistically significant difference in serum DHEA-S concentrations was found between patients with AD and controls."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-10"
+  },
+  "summary": "In a Serbian pilot study of 45 people with probable Alzheimer's disease and 40 matched healthy controls, blood levels of the hormone DHEA-S did not differ significantly between the groups, while the stress hormone cortisol was significantly higher in the patients (published paper).",
+  "claim": "Blood serum levels of dehydroepiandrosterone sulfate (DHEA-S) are lower in people with clinically probable Alzheimer's disease than in cognitively intact people of similar age and sex.",
+  "tested_on": {
+    "description": "45 people over 60 with clinically probable Alzheimer's disease by the 2011 NIA-AA criteria (mean age 76.33 years, 57.8% men, most with very mild to moderate dementia) and 40 cognitively intact controls (mean age 74.33 years, 50.0% men), at one hospital clinic in Belgrade, Serbia.",
+    "sample_size": 85,
+    "sample_unit": "people (45 with Alzheimer's disease, 40 controls)"
+  },
+  "method": {
+    "description": "Case-control pilot study. Blood was taken at about 8:00 a.m. after a 12-hour fast. The hormone DHEA-S and cortisol were measured in serum, and the ratio of cortisol to DHEA-S was calculated. Medians were compared with the Mann-Whitney test, overall and by sex and age group. People taking medicines that could affect DHEA-S were excluded.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in DHEA-S: the median was 1.48 µmol/L in patients and 1.54 µmol/L in controls (p = 0.748). There was no significant difference in men (p = 0.273) or women (p = 0.857) either. At age 66 to 75, the median was lower in patients (0.88 against 1.56), but not significantly (p = 0.067). Cortisol was significantly higher in patients (398.85 against 337.40 nmol/L, p = 0.026). The ratio of cortisol to DHEA-S was higher in patients without reaching significance (275.57 against 208.89, p = 0.078), and significantly higher only at age 66 to 75 (p = 0.031). The paper mentions no correction for multiple testing. The authors conclude that DHEA-S alone was not significantly associated with the disease, but that an imbalance between the two hormones may play a part. They still write that the results partially support the idea that lower DHEA-S is linked with the disease.",
+    "p_value": 0.748
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "DHEA-S",
+    "cortisol",
+    "neurosteroids",
+    "blood biomarker"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Dehydroepiandrosterone sulfate (DHEA-S)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41235013/"
+  },
+  "id": "DF000000069938",
+  "url": "https://deepfind.com/r/DF000000069938",
+  "content_hash": "sha256:fe5b2030b33e0ad492a59fb61add4fef250517b59c7e50191fb3a0001a8f6ea6",
+  "field": "Medicine"
+}

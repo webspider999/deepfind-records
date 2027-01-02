@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers common variants (frequency of at least 5%) and additive effects only. The authors say that rare variants, very small effects and more complex interactions between genes or with the environment are not ruled out, and that much larger samples are needed for small effects. The result concerns two markers in cerebrospinal fluid. It does not question the link of these genes with the risk of Alzheimer's disease. The two sample sets were measured with different assays."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3036586",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3036586/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Fine mapping of genetic variants in BIN1, CLU, CR1 and PICALM for association with cerebrospinal fluid biomarkers for Alzheimer's disease.",
+      "authors": "Kauwe JS, Cruchaga C, Karch CM, Sadler B, Lee M, Mayo K et al.",
+      "journal": "PloS one",
+      "year": "2011",
+      "doi": "10.1371/journal.pone.0015918",
+      "pmid": "21347408",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Discussion; numbers in section Results, Tables 3 and 4",
+    "evidence_quote": "The lack of significant associations suggests that there is not likely to be a strong additive genetic effect between the SNPs in this study and CSF levels of Aβ_42_ or ptau_181_."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2011-02"
+  },
+  "summary": "In a genetic association study, 233 common variants in the Alzheimer's risk genes BIN1, CLU, CR1 and PICALM were not significantly associated with amyloid-beta 42 or ptau181 in cerebrospinal fluid after correction for multiple testing (664 people, published paper).",
+  "claim": "Common variants in BIN1, CLU, CR1 or PICALM, genes linked to Alzheimer's risk, are associated in an additive way with levels of amyloid-beta 42 or ptau181 in cerebrospinal fluid.",
+  "tested_on": {
+    "description": "664 people with and without dementia: 407 from Washington University in St. Louis (102 cases, 305 controls, mean age 69) and 257 from the Alzheimer's Disease Neuroimaging Initiative, ADNI, in the United States and Canada (154 cases, 103 controls, mean age 76).",
+    "sample_size": 664,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Genetic association study of two sets of samples, separately and combined. Variants covering the four genes and their surroundings were genotyped, and 233 passed quality control. Each was tested against levels of amyloid-beta 42 and of tau phosphorylated at threonine 181 (ptau181), adjusting for APOE e4 and dementia rating, and for age and site where they applied. Leaving out the dementia rating did not change the conclusions. The threshold after Bonferroni correction for 233 tests was 0.00021. Sets of variants per gene and haplotypes were also tested.",
+    "design": "genetic association study"
+  },
+  "outcome": {
+    "description": "The published paper reports that no single variant passed the corrected threshold of 0.00021 for either marker in the combined sample. The variants found in earlier genome-wide studies had these p-values for amyloid-beta 42 and ptau181: BIN1 rs744373 0.44 and 0.79, CLU rs11136000 0.79 and 0.78, CR1 rs6656401 0.63 and 0.52, PICALM rs3851179 1.0 and 0.54. The lowest values were for ptau181: 0.00098 for PICALM rs638509 and 0.0010 for CLU rs2439497. Taken as a set, the CLU variants gave p = 0.034 for ptau181, which did not survive correction for four sets. The other sets were not significant. In people without APOE e4, one PICALM variant, rs11234542, reached p = 5.31×10^-5 for ptau181. The authors still describe these subgroup analyses as not statistically significant. They calculate a power above 0.80 to detect a 1.05-fold difference. They conclude that a strong additive effect of these variants on the two markers is not likely."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "genetic association",
+    "cerebrospinal fluid",
+    "amyloid-beta 42",
+    "ptau181",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "BIN1"
+    },
+    {
+      "type": "gene",
+      "name": "CLU"
+    },
+    {
+      "type": "gene",
+      "name": "CR1"
+    },
+    {
+      "type": "gene",
+      "name": "PICALM"
+    },
+    {
+      "type": "dataset",
+      "name": "Alzheimer's Disease Neuroimaging Initiative (ADNI)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/21347408/"
+  },
+  "id": "DF000000078183",
+  "url": "https://deepfind.com/r/DF000000078183",
+  "content_hash": "sha256:81ff5d9a41de57be1a95a082f7f2054a977df9d29a3205cf201ebfa6c3bee3eb",
+  "field": "Medicine"
+}

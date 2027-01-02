@@ -1,0 +1,122 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only the parietal lobe was studied, where the authors say pathology occurs late in the disease. Other brain regions, single cell types, splicing and protein levels are not covered. The authors say that with 112 brains the study may be underpowered to observe more subtle changes in gene expression. The result does not question the link between these variants and Alzheimer's risk, and it covers European American donors only."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3511432",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3511432/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Expression of novel Alzheimer's disease risk genes in control and Alzheimer's disease brains.",
+      "authors": "Karch CM, Jeng AT, Nowotny P, Cady J, Cruchaga C, Goate AM",
+      "journal": "PloS one",
+      "year": "2012",
+      "doi": "10.1371/journal.pone.0050976",
+      "pmid": "23226438",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results and Table 3",
+    "evidence_quote": "We failed to detect an association between GWAS SNPs and gene expression levels in our brain series."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012"
+  },
+  "summary": "Post-mortem brain study: gene variants linked to late onset Alzheimer's disease in genome-wide studies showed no detectable association with the expression level of their own genes in the parietal lobe (112 donors with and without Alzheimer's disease, published paper).",
+  "claim": "Risk variants found by genome-wide association studies of late onset Alzheimer's disease, in or near ABCA7, BIN1, CD2AP, CD33, CLU, CR1, EPHA1, MS4A6A and PICALM, are associated with the expression level of those genes in the human parietal lobe.",
+  "tested_on": {
+    "description": "Post-mortem parietal lobe tissue from 112 European American donors in the USA: 73 with autopsy-confirmed Alzheimer's disease (mean age 87) and 39 cognitively normal controls (mean age 86).",
+    "sample_size": 112,
+    "sample_unit": "brain donors (73 with Alzheimer's disease, 39 controls)"
+  },
+  "method": {
+    "description": "Case-control brain tissue study. Gene expression (mRNA) was measured by real-time PCR and set against the housekeeping gene GAPDH. The risk variants were genotyped in the same brains. Analysis of covariance with an additive genetic model tested whether the number of minor alleles was associated with expression, with covariates chosen separately for each gene. The tests were repeated after correcting for markers of neurons, microglia and astrocytes.",
+    "design": "case-control study (post-mortem brain tissue)"
+  },
+  "outcome": {
+    "description": "The published paper reports that no association was detected between any of the risk variants and expression of its gene, either after correcting for total cells or for specific cell types. In the main analysis (corrected for total cells) the smallest p-value was 0.0610, for rs9349407 and CD2AP (beta -0.18). The other p-values ranged from 0.1217 to 0.9630. In separate tests, a few variants were associated with disease measures: the ABCA7 variant rs3764650 with later age at onset and shorter disease (p = 0.0040 for each), and rs670139 with the Braak tangle score (p = 0.0411). Expression of some of the genes, such as ABCA7, CD33 and CR1, was itself associated with disease measures. The authors call the associations in the study marginal and say they would not survive multiple test correction. They conclude that they failed to identify any variants that influence expression independent of disease status. They suggest that the functional variants may be rare, or may alter splicing or inducible expression."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "gene expression",
+    "genome-wide association study",
+    "risk variants",
+    "parietal lobe",
+    "post-mortem brain"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "ABCA7"
+    },
+    {
+      "type": "gene",
+      "name": "BIN1"
+    },
+    {
+      "type": "gene",
+      "name": "CD2AP"
+    },
+    {
+      "type": "gene",
+      "name": "CD33"
+    },
+    {
+      "type": "gene",
+      "name": "CLU"
+    },
+    {
+      "type": "gene",
+      "name": "CR1"
+    },
+    {
+      "type": "gene",
+      "name": "EPHA1"
+    },
+    {
+      "type": "gene",
+      "name": "MS4A6A"
+    },
+    {
+      "type": "gene",
+      "name": "PICALM"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23226438/"
+  },
+  "id": "DF000000079735",
+  "url": "https://deepfind.com/r/DF000000079735",
+  "content_hash": "sha256:3f7b7eefb57426864a76aa065950fdf7d568231a719b12138744347951860fcf",
+  "field": "Medicine"
+}

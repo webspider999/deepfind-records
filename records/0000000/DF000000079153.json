@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Female mice of one transgenic line, one product at one dose and route (1 g/kg weekly intraperitoneally) for 3 or 8 months from 4 months of age, so other doses, routes, products, schedules, males, later disease stages and people are not covered. The mice raised neutralising antibodies to human IgG, which the authors show did not correlate with the outcomes and did not stop brain penetration, but which still separates this from treatment of patients with a human product. Behaviour and cognition were not tested, so the record says nothing about memory. Amyloid was measured in hippocampus and serum, with plaque load read as relative plaque area, and groups of 14 to 16 mice leave moderate reductions in insoluble amyloid unexcluded. The higher soluble amyloid-beta after 8 months is an association with treatment in this model and its mechanism was not established."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3416679",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3416679/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Effects of human intravenous immunoglobulin on amyloid pathology and neuroinflammation in a mouse model of Alzheimer's disease.",
+      "doi": "10.1186/1742-2094-9-105",
+      "pmid": "22642812"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, subsection Effects of hIVIG treatment on amyloid pathology in APdE9 mice",
+    "evidence_quote": "We found no evidence for reduction in Aβ pathology; instead 8 months of hIVIG treatment significantly increased soluble levels of Aβ40 and Aβ42."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2012"
+  },
+  "summary": "Controlled animal experiment: weekly human IVIg 1 g/kg for 3 or 8 months did not cut plaque load in APP/PS1dE9 mice and at 8 months raised soluble hippocampal amyloid-beta 40 and 42, but lowered CD45 microglial activation and cortical TNF-alpha and raised adult-born neurons (mice, published paper).",
+  "claim": "Weekly intraperitoneal human intravenous immunoglobulin (Gammagard Liquid) at 1 g/kg, started at 4 months of age and given for 3 or 8 months, reduces brain amyloid-beta levels and amyloid plaque load in APP/PS1dE9 transgenic mice.",
+  "tested_on": {
+    "description": "Female APPswe/PS1dE9 transgenic mice backcrossed to C57BL/6J, treated from 4 months of age, with wild-type littermates; the 8 month experiment analysed 16 immunoglobulin-treated and 15 saline-treated transgenic mice and the 3 month experiment 16 and 14.",
+    "sample_size": 31,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment with two durations. Four-month-old mice were randomly assigned to weekly intraperitoneal human intravenous immunoglobulin (Gammagard Liquid) at 1 g/kg or saline at 10 mL/kg for 3 months or for 8 months, and were killed a week after the last injection. Soluble and insoluble hippocampal amyloid-beta 40 and amyloid-beta 42 and serum amyloid-beta 40 were measured by ELISA, amyloid plaques by 6E10 or WO2 immunostaining and Congo red, glial markers GFAP, Iba-1, CD68 and CD45 by immunohistochemistry with confocal analysis of 955 individual microglia, TNF-alpha and IL-1 beta messenger RNA in frontal cortex by quantitative RT-PCR, and adult-born neurons by doublecortin staining in the dentate gyrus. Groups were compared by Student's t-test or two-way ANOVA, and anti-human IgG titres were measured and correlated with the main outcomes.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that after 3 months of treatment there were no treatment effects on soluble or insoluble hippocampal amyloid-beta 40 or amyloid-beta 42, on serum amyloid-beta 40, on plaque burden by 6E10 and Congo red, or on CD45 staining (for example serum amyloid-beta 40 0.56 plus or minus 0.07 with saline against 0.64 plus or minus 0.07 with the immunoglobulin, P = 0.67). After 8 months, soluble hippocampal amyloid-beta 40 was significantly higher in treated mice (t = 2.3, P = 0.03) as was amyloid-beta 42 (t = 2.8, P = 0.009), which for amyloid-beta 42 held after excluding mice with high anti-human IgG titres (P = 0.038); insoluble amyloid-beta 40 and 42 were also higher but not significantly (P > 0.21), and amyloid load by WO2 (P = 0.37), dense core plaque area by Congo red (P = 0.47) and serum amyloid-beta 40 (P = 0.92) showed no treatment difference. On the other side, 8 months of treatment significantly lowered hippocampal CD45 immunoreactivity by about 30% and cortical TNF-alpha expression (treatment effect P = 0.007) and raised the number of doublecortin positive neurons in the dentate gyrus (P = 0.003), while GFAP, bulk Iba-1 and CD68 immunostaining and IL-1 beta were unchanged. Confocal analysis of 955 individual microglia separated three sub-populations and showed that treatment significantly reduced CD45 in type B cells (P < 0.02) and significantly raised Iba-1 in type B (P < 0.0001) and type C cells (P = 0.0001), which the authors read as a specific immunomodulatory shift rather than general suppression. The authors conclude that the ability of this treatment to affect amyloid burden is limited, and that its immunomodulatory and neurogenic effects may account for the benefit reported in patients.",
+    "p_value": 0.009
+  },
+  "failure_type": "opposite_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "intravenous immunoglobulin",
+    "Gammagard",
+    "amyloid-beta",
+    "neuroinflammation",
+    "APP/PS1dE9 mice"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "human intravenous immunoglobulin (Gammagard Liquid)"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid-beta"
+    },
+    {
+      "type": "model",
+      "name": "APPswe/PS1dE9 mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/22642812/"
+  },
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "id": "DF000000079153",
+  "url": "https://deepfind.com/r/DF000000079153",
+  "content_hash": "sha256:431edcf11048c6fcf3e355985db82de110d5ce0dc494e94a47524220efc644c1",
+  "field": "Medicine"
+}

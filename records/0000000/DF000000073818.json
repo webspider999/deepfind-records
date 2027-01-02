@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only women aged 65 and older, with limited racial and ethnic diversity. One MRI measure of brain age, five clocks from blood, and one scan per woman, so change over time was not measured. The authors say that results may differ for men, wider age ranges, other brain age measures and newer clocks. The result does not mean that the clocks are unrelated to dementia: the authors report earlier work in this cohort linking AgeAccelGrim2 to later cognitive impairment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13285947",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13285947/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Association of epigenetic age acceleration with MRI biomarkers of aging and Alzheimer's disease neurodegeneration.",
+      "authors": "McEvoy LK, Zhang B, Nguyen S, Maihofer AX, Nievergelt CM, Casanova R et al.",
+      "journal": "Aging",
+      "year": "2026",
+      "doi": "10.18632/aging.206369",
+      "pmid": "41949889",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, figure 1",
+    "evidence_quote": "Using linear regression models adjusting for relevant covariates, we observed no associations between any epigenetic clock and accelerated brain aging based on SPARE-BA."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-04"
+  },
+  "summary": "Cohort study: none of five epigenetic clocks (blood DNA measures of biological ageing) was significantly associated with an older-looking brain on MRI about 8 years later in older women, though one clock was associated with an Alzheimer-like shrinkage score (1,196 people, published paper).",
+  "claim": "Faster biological ageing in blood, measured by any of five epigenetic clocks (IEAA, EEAA, AgeAccelPheno, AgeAccelGrim2, DunedinPACE), is associated with a brain that looks older than its age on MRI about 8 years later in older women.",
+  "tested_on": {
+    "description": "1,196 women aged 65 and older living in the community in the United States. They took part in the Women's Health Initiative Memory Study, a hormone therapy trial, and were cognitively unimpaired when they joined.",
+    "sample_size": 1196,
+    "sample_unit": "women"
+  },
+  "method": {
+    "description": "Analysis of already collected cohort data. DNA methylation (chemical marks on DNA) was measured in blood at the start and turned into five epigenetic clocks. MRI scans followed an average of 8 years later. A computer score called SPARE-BA gave each brain a predicted age, and its excess over true age was the outcome. A second primary outcome, the AD-PS score, measured likeness to the shrinkage seen in Alzheimer's dementia. Linear regression was adjusted for age, treatment arm, education, smoking, race, activity, weight and diseases. The significance threshold was P≤0.01, to allow for five clocks.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the five clocks was significantly associated with excess brain age, in minimally or fully adjusted models. Leaving out 46 women with mild cognitive impairment or dementia at the time of the scan did not change the results. On the second primary outcome, one clock, AgeAccelGrim2, was associated with a more Alzheimer-like score (β = 0.015, 95% CI 0.004 to 0.027, p = 0.01), which survived correction for multiple comparisons. The other four clocks were not. AgeAccelGrim2 was also associated with smaller total brain volume and smaller frontal and temporal lobes but not with hippocampus or entorhinal cortex volume. The authors link this to a DNA marker of smoking, and conclude that epigenetic clocks and brain age capture different aspects of ageing."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "brain ageing",
+    "epigenetic clocks",
+    "DNA methylation",
+    "MRI"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Epigenetic clocks (IEAA, EEAA, AgeAccelPheno, AgeAccelGrim2, DunedinPACE)"
+    },
+    {
+      "type": "method",
+      "name": "SPARE-BA MRI brain age score"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41949889/"
+  },
+  "id": "DF000000073818",
+  "url": "https://deepfind.com/r/DF000000073818",
+  "content_hash": "sha256:34034287b4bb8db997155b6f71575db68004c78c860a9588bdfb9d126715f09d",
+  "field": "Medicine"
+}

@@ -1,0 +1,89 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Other doses, earlier or longer treatment and other chelators are not covered. The study tested one dose and schedule, 1.6 mg thrice weekly in peanut butter, over six months in three mouse lines. Female tau and tau/APP mice were too impaired by 14 months for the memory test, so memory results in those models come from males. The immunoblots used male brains only. Few APP mice were available (3 to 8 per arm), and their brains were not analysed. The authors' power estimate assumed an effect size of 1.24 with 10 mice per strain, sex and treatment, so smaller benefits could have been missed. Brain iron itself was not measured, so whether the drug lowered iron in these mice is not shown. The possible reduction in hyperphosphorylated tau was not accompanied by better function. A study in mice does not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8945800",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8945800/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Effects of Deferasirox in Alzheimer's Disease and Tauopathy Animal Models.",
+      "doi": "10.3390/biom12030365",
+      "pmid": "35327557"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 3 Results, subsections Contextual Fear Conditioning and Rotarod, and section 4 Discussion",
+    "evidence_quote": "In the particular conditions of this study, deferasirox treatment of AD and tauopathy models did not demonstrate protection of memory or motor ability."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022"
+  },
+  "summary": "Controlled animal experiment: oral deferasirox 1.6 mg thrice weekly from 8 to 14 months of age did not significantly change contextual fear conditioning memory or rotarod performance in Tg2576, JNPL3 tau or tau/APP mice, though hyperphosphorylated tau tended to fall (mice, published paper).",
+  "claim": "The oral iron chelator deferasirox, at 1.6 mg thrice weekly from 8 to 14 months of age, protects memory and motor function in Tg2576 APP, JNPL3 tau and tau/APP transgenic mice. Memory was measured by contextual fear conditioning and motor function by rotarod.",
+  "tested_on": {
+    "description": "Three transgenic mouse models bred at the Chinese University of Hong Kong, male and female, treated from 8 to 14 months of age. Tg2576 (APP) mice were hemizygous for human amyloid precursor protein with the Swedish mutation. JNPL3 (tau) mice were homozygous for human tau with the P301L mutation. Their cross (tau/APP) carried one copy of each transgene. In all, 106 mice entered treatment.",
+    "sample_size": 106,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment with blinded assessors and random assignment, not pre-registered. Mice received 1.6 mg deferasirox in peanut butter thrice weekly, or no drug, from 8 to 14 months of age. The authors equate this dose to 17 to 27 mg/kg daily for mice weighing 40 to 25 g. Memory was measured by contextual fear conditioning (context and cue, as percentage of time frozen) and motor function by accelerating rotarod. Each was tested before and after treatment, and the change per mouse was compared between arms by independent t-test. Hyperphosphorylated tau was measured in medulla sections by AT8 immunohistochemistry. It was also measured in a paired helical filament fraction of brainstem and spinal cord by AT8 immunoblotting of the 64 kD band. Mortality was compared by Fisher's exact test. The authors estimated 75% power for 10 mice per strain, sex and treatment.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant treatment difference in the change in fear conditioning memory in any model. Changes are given without against with deferasirox. In tau mice, context memory changed -9.4 ± 27% against 2.9 ± 25% (p = 0.33) and cue memory -16 ± 17% against -6.2 ± 37% (p = 0.47). In tau/APP mice, context changed -18 ± 29% against -8.9 ± 35% (p = 0.56) and cue -33 ± 28% against -8.9 ± 20% (p = 0.062). In APP mice, context changed -11 ± 20% against -19 ± 22% (p = 0.43) and cue +2.8 ± 24% against -12 ± 25% (p = 0.19). Rotarod times showed no significant difference either (tau p = 0.94, tau/APP p = 0.96, APP p = 1.00). Deferasirox was not associated with survival: 9 treated and 11 untreated mice died. Some tau measures were lower with the drug. On immunoblot, phosphorylated tau was 53% lower in tau/APP mice, 26 ± 12 against 12 ± 14 units (p = 0.03 in the text, 0.034 in the figure legend). The 24% decrease in tau mice was not significant (p = 0.64), nor was the smaller tangle area in tau (p = 0.22) or tau/APP mice (p = 0.57). The authors conclude that the drug did not protect memory or motor ability in these conditions but may have decreased hyperphosphorylated tau. They say the tau findings need replication because p-values were high and many comparisons were made."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "tauopathy",
+    "deferasirox",
+    "iron chelation",
+    "contextual fear conditioning",
+    "rotarod"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "deferasirox"
+    },
+    {
+      "type": "protein",
+      "name": "hyperphosphorylated tau"
+    },
+    {
+      "type": "model",
+      "name": "Tg2576 and JNPL3 transgenic mice"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35327557/"
+  },
+  "id": "DF000000105149",
+  "url": "https://deepfind.com/r/DF000000105149",
+  "content_hash": "sha256:37b35ca92314f676e122305e4e7e6c168f55b6e86aa02ed7a895cf15bdbef92f",
+  "field": "Medicine"
+}

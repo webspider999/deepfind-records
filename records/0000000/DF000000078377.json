@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One mouse line, male mice only, two drugs at one or two doses, treatment from 4 to 8 months of age, 12 to 14 mice per group. There was no wild-type group in the behavioural test, so the size of any deficit in this cohort is unknown, and the drugs' target was barely active in these mice, which the authors call a limitation of the model. Longer treatment, older mice, other doses and other behavioural tests were not covered, and the result does not show what these drugs do in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3105011",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3105011/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Chronic apocynin treatment attenuates beta amyloid plaque size and microglial number in hAPP(751)(SL) mice.",
+      "authors": "Lull ME, Levesque S, Surace MJ, Block ML",
+      "journal": "PloS one",
+      "year": "2011",
+      "doi": "10.1371/journal.pone.0020153",
+      "pmid": "21655287",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Neither dextromethorphan nor apocynin improve behavioral deficits in hAPP(751)SL mice; also in the Abstract, Results",
+    "evidence_quote": "No significant changes were seen in escape latency or swimming path between groups on any of the days (Table S2)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2011"
+  },
+  "summary": "Apocynin 10 mg/kg or dextromethorphan 7.5 or 15 mg/kg daily by gavage for 4 months showed no statistically significant difference from saline in Morris water maze learning or memory in male hAPP(751)SL mice (53 mice, published paper).",
+  "claim": "Daily oral apocynin 10 mg/kg or dextromethorphan 7.5 or 15 mg/kg for 4 months, started at 4 months of age, reduces learning and memory deficits and preserves hippocampal synapse density in male hAPP(751)SL mice, compared with saline.",
+  "tested_on": {
+    "description": "Fifty-three male hAPP(751)SL transgenic mice on a C57BL/6xCBA background, carrying human amyloid precursor protein 751 with the London and Swedish mutations, treated from 4 to 8 months of age. Cultured microglia from timed-pregnant Fisher 344 rats were used for the separate laboratory tests.",
+    "sample_size": 53,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment. Mice were randomly assigned to saline (14 mice), dextromethorphan 15 mg/kg (13 mice), dextromethorphan 7.5 mg/kg (12 mice) or apocynin 10 mg/kg (14 mice), given daily by oral gavage for 4 months from 4 months of age. At the end, learning was tested in the Morris water maze, three trials a day over 4 days, with escape latency and swimming path measured, then a probe trial with the platform removed, measuring time in the target quadrant and target crossings. Hippocampal synapse density was measured by synaptophysin staining in CA1, CA3 and the dentate gyrus, and plaque size, microglial number and brain markers of inflammation and oxidative stress were also measured. Groups were compared by analysis of variance with Bonferroni or Kruskal-Wallis with Dunn post-hoc tests.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between groups in escape latency or swimming path on any day, and none in time in the target quadrant or number of target crossings in the probe trial, with the values given in a supplementary table. All groups improved across the 4 days, so each learned the task. A trend towards a shorter swimming path with apocynin appeared on day 2 only (analysis of variance p = 0.084, t-test p = 0.024) and on no other day or test. Synapse density in CA1, CA3 and the dentate gyrus did not differ between groups. Measures that went the other way: apocynin reduced plaque size and the number of cortical microglia compared with saline. Brain NADPH oxidase activation, tumour necrosis factor alpha (about 100 pg/mg protein), nitrotyrosine (1.32 micrograms/mL) and malondialdehyde (about 2.5 microM) were low in all groups and unchanged by either drug. The authors conclude that both drugs failed to act on learning and memory tasks or synaptic density in these mice."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "apocynin",
+    "dextromethorphan",
+    "NADPH oxidase inhibitor",
+    "hAPP(751)SL mice",
+    "animal study"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "apocynin"
+    },
+    {
+      "type": "drug",
+      "name": "dextromethorphan"
+    },
+    {
+      "type": "protein",
+      "name": "NADPH oxidase"
+    },
+    {
+      "type": "model",
+      "name": "hAPP(751)SL mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/21655287/"
+  },
+  "id": "DF000000078377",
+  "url": "https://deepfind.com/r/DF000000078377",
+  "content_hash": "sha256:728c3fdf3062ce70fc6ba91c9835a0d1e17306c48dab62a78e3f408c241323fd",
+  "field": "Medicine"
+}

@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers mild, clinically diagnosed Alzheimer's disease and two doses for up to 24 months. Most people on 400 mg stopped early (mean treatment 11.4 months), and fewer of them were assessed at 24 months (68.4%, against 81.8% on 200 mg and 83.8% on placebo). The authors report that sensitivity analyses for missing data gave similar results. They say that effects too small to detect cannot be ruled out, that adherence was a problem, and that the doses may have been too low compared with those in animal studies. It does not cover prevention, or people before symptoms."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6865324",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6865324/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Minocycline at 2 Different Dosages vs Placebo for Patients With Mild Alzheimer Disease: A Randomized Clinical Trial.",
+      "authors": "Howard R, Zubko O, Bradley R, Harper E, Pank L, O'Brien J et al.",
+      "journal": "JAMA neurology",
+      "year": "2020",
+      "doi": "10.1001/jamaneurol.2019.3762",
+      "pmid": "31738372",
+      "article_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; numbers from the abstract, section Results and Table 2",
+    "evidence_quote": "Minocycline did not delay the progress of cognitive or functional impairment in people with mild AD during a 2-year period."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-02"
+  },
+  "summary": "Randomised trial: minocycline, 200 mg or 400 mg a day for 24 months, gave no statistically significant difference from placebo in the decline of cognition (sMMSE) or daily functioning (BADLS) in mild Alzheimer's disease (544 people, published paper).",
+  "claim": "Minocycline hydrochloride, 200 mg or 400 mg a day for 24 months, slows the decline in cognition (sMMSE) and daily functioning (BADLS) compared with placebo in people with mild Alzheimer's disease (MADE trial).",
+  "tested_on": {
+    "description": "544 people (241 women and 303 men, mean age 74.3 years) with possible or probable mild Alzheimer's disease and a Standardised Mini-Mental State Examination score of 24 or more (mean 26.4), from 32 National Health Service memory clinics in England and Scotland. No biomarkers were used to confirm the diagnosis.",
+    "sample_size": 544,
+    "sample_unit": "people analysed (184 on 400 mg, 181 on 200 mg, 179 on placebo)"
+  },
+  "method": {
+    "description": "Double-blind randomised trial, recruitment May 23, 2014, to April 14, 2016. 554 people were randomised and the 544 who started treatment were analysed: 184 on minocycline 400 mg a day, 181 on 200 mg a day and 179 on placebo, for 24 months. The co-primary outcomes were the rate of decline on the Standardised Mini-Mental State Examination (sMMSE, 0 to 30, higher is better) and the Bristol Activities of Daily Living Scale (BADLS, 0 to 60, higher is worse). The planned comparisons were any dose against placebo and 400 mg against 200 mg, by intention-to-treat repeated-measures regression.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "The published paper reports that over 24 months sMMSE fell by 4.1 points in the combined minocycline groups and 4.3 points with placebo (treatment effect 0.1 points in favour of minocycline, 95% CI -1.1 to 1.2, P = .90). BADLS worsened by 5.7 points on 400 mg, 6.6 on 200 mg and 6.2 on placebo (any dose against placebo -0.53, 95% CI -2.4 to 1.3, P = .57). The 400 mg group declined less on sMMSE than the 200 mg group (3.3 and 4.7 points; treatment effect 1.2, 95% CI -0.1 to 2.5), but not significantly (P = .08), which the authors call likely a chance finding, and BADLS did not differ significantly between the doses (P = .77). Only 28.8% completed treatment on 400 mg, against 61.9% on 200 mg and 63.7% on placebo (P < .001), with more people stopping because of gastrointestinal symptoms (42, 15 and 10), dizziness (14, 3 and 1) and skin effects (10, 5 and 1). Serious adverse events numbered 78, 69 and 105, and deaths 10, 6 and 12. The authors conclude that minocycline did not delay cognitive or functional impairment in mild Alzheimer's disease over 2 years and that 400 mg is poorly tolerated.",
+    "effect": {
+      "measure": "difference in 24-month sMMSE decline, points, any dose of minocycline against placebo (positive favours minocycline); one of two co-primary outcomes",
+      "value": 0.1,
+      "interval_low": -1.1,
+      "interval_high": 1.2,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "minocycline",
+    "anti-inflammatory",
+    "drug repurposing"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "Minocycline"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31738372/",
+    "registration": "https://www.isrctn.com/ISRCTN16105064"
+  },
+  "id": "DF000000095643",
+  "url": "https://deepfind.com/r/DF000000095643",
+  "content_hash": "sha256:2facfece327a388328c8f308b8b97bbe93bd75b083f43322f5899795540f6d47",
+  "field": "Medicine"
+}

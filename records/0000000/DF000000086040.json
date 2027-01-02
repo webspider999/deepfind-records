@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only 10 patients and 6 controls were studied, and the authors say larger cohorts must confirm the result and that rare cases cannot be excluded. Only the frontal cortex was examined, not the hippocampus or other regions. The result is about neurons with gains or losses of whole or most of a chromosome. Other brain cells were sequenced from only one patient and one control, so the authors cannot rule out a role in microglia or astrocytes. Neurons lost before death could not be examined."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4888403",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4888403/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Single-cell whole genome sequencing reveals no evidence for common aneuploidy in normal and Alzheimer's disease neurons.",
+      "authors": "van den Bos H, Spierings DC, Taudt AS, Bakker B, Porubský D, Falconer E et al.",
+      "journal": "Genome biology",
+      "year": "2016",
+      "doi": "10.1186/s13059-016-0976-2",
+      "pmid": "27246599",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results and discussion, Low level of neuronal aneuploidy in AD",
+    "evidence_quote": "The total neuronal aneuploidy rates in AD were comparably low as in control samples (0.6 %, 95 % CI: 0.2–1.3 %, n = 893)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016-05"
+  },
+  "summary": "Single-cell genome sequencing of post-mortem frontal cortex: neurons with an abnormal number of chromosomes were equally rare in Alzheimer's disease (0.6% of 893 neurons, 10 patients) and in controls (0.7% of 589 neurons, 6 people) (published paper).",
+  "claim": "Neurons in the frontal cortex of people with Alzheimer's disease more often have an abnormal number of chromosomes (aneuploidy), such as an extra chromosome 21, than neurons of people without dementia.",
+  "tested_on": {
+    "description": "Fresh-frozen post-mortem frontal cortex from 10 patients with Alzheimer's disease (Braak stage III to VI, aged 64 to 92) and 6 controls without dementia (Braak stage 0 to I, aged 69 to 93), from the Dutch Brain Bank and the University Medical Center Groningen.",
+    "sample_size": 16,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control laboratory study. Single nuclei of neurons were sorted with the marker NeuN and their whole genome was sequenced at low depth without pre-amplification. An algorithm called AneuFinder set the copy number of each chromosome in each cell. Libraries that failed quality control were left out. Neurons from one person with Down's syndrome served as a positive control. The share of neurons with gain or loss of one or more chromosomes was reported for patients and controls and compared with rates from earlier studies that used fluorescence in situ hybridisation (FISH).",
+    "design": "case-control study of post-mortem brain tissue"
+  },
+  "outcome": {
+    "description": "The published paper reports aneuploidy in 0.6% of neurons from patients (95% CI 0.2 to 1.3%, 893 neurons) and 0.7% from controls (95% CI 0.2 to 1.8%, 589 neurons). It gives no p-value for patients against controls. The five aneuploid neurons in the patient group came from three patients, and the four in the control group came from one person. No selective gain of chromosomes 11, 17 or 21 was seen in patients. The method did find three copies of chromosome 21 in all 36 neurons of the Down's syndrome sample. The rates were significantly lower than those of two earlier FISH studies (p < 0.001 for the patients, for the chromosomes compared). The authors conclude that their results do not support an important role for neuronal aneuploidy in the pathogenesis of Alzheimer's disease."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "aneuploidy",
+    "single-cell sequencing",
+    "neurons",
+    "chromosome 21"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "neuronal aneuploidy"
+    },
+    {
+      "type": "method",
+      "name": "single-cell whole genome sequencing"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/27246599/"
+  },
+  "id": "DF000000086040",
+  "url": "https://deepfind.com/r/DF000000086040",
+  "content_hash": "sha256:431c9c3c591c40060cf8bdf1f50aafaddcce80ab304fcbf35c2c2369337589fa",
+  "field": "Medicine"
+}

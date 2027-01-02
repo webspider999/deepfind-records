@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors name the small sample as a limitation, and the interval of 0.40 to 1.45 leaves room for a modest association in either direction. Controls were free of Alzheimer's disease but not of brain disease: 61.4% had features of another dementia. More of the Alzheimer's group were women, and results were not adjusted for sex, smoking or APOE genotype. The study looks at people at death, so it does not show whether one disease raises the later risk of the other. It covers people aged 75 and above at one US centre."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6768473",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6768473/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Comorbidity of age-related macular degeneration with Alzheimer's disease: A histopathologic case-control study.",
+      "authors": "Smilnak GJ, Deans JR, Doraiswamy PM, Stinnett S, Whitson HE, Lad EM",
+      "journal": "PloS one",
+      "year": "2019",
+      "doi": "10.1371/journal.pone.0223199",
+      "pmid": "31568508",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, discussion; full text, section Results and Tables 2 and 3",
+    "evidence_quote": "No significant effect of AD diagnosis or pathologic severity on AMD comorbidity was found, suggesting that any shared mechanisms between AMD and AD may be nondeterministic."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "In an autopsy study of people aged 75 and above, age-related macular degeneration was not significantly more common in 115 with Alzheimer's disease confirmed in brain tissue (53.0%) than in 57 age-matched controls (59.6%) (published paper).",
+  "claim": "Age-related macular degeneration is more common in people aged 75 and above with Alzheimer's disease confirmed by brain autopsy than in age-matched people without Alzheimer's disease.",
+  "tested_on": {
+    "description": "Eyes and brains of people aged 75 and above who had an autopsy at Duke University Medical Center, USA: 115 with Alzheimer's disease (Braak stage III to VI with moderate or frequent plaques, mean age 86.8, 66.1% female) and 57 controls (Braak stage 0 to II, mean age 86.6, 49.1% female).",
+    "sample_size": 172,
+    "sample_unit": "people (autopsy cases)"
+  },
+  "method": {
+    "description": "Retrospective case-control study using autopsy reports and patient charts. Age-related macular degeneration, an eye disease that damages central vision, was graded under the microscope with the Sarks scale and counted as present from grade III. The main analysis compared its rate between the groups with a one-tailed test. Severity of the eye disease and stage of Alzheimer's disease were also compared, without correction for multiple comparisons.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports macular degeneration in 53.0% of people with Alzheimer's disease and 59.6% of controls, so the rate was not significantly higher in Alzheimer's disease (z = 0.820, p = 0.794, one-tailed). The odds ratio was 0.76 (95% CI 0.40 to 1.45, p = 0.413), where below 1 means less common in Alzheimer's disease. It was 0.72 (0.35 to 1.44) for Braak stages III to IV and 0.85 (0.38 to 1.90) for stages V to VI. Severity of the eye disease did not differ significantly between the groups (p = 0.706), and macular degeneration was not significantly associated with Braak stage (p = 0.602). Advanced glaucoma, a secondary question, was also not significantly different (13.9% against 17.5%, p = 0.412). The authors conclude that the two diseases are not associated with each other at the individual level and probably have distinct disease processes.",
+    "p_value": 0.794,
+    "effect": {
+      "measure": "odds ratio for age-related macular degeneration, Alzheimer's disease (Braak III to VI) against controls (Braak 0 to II)",
+      "value": 0.76,
+      "interval_low": 0.4,
+      "interval_high": 1.45,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "age-related macular degeneration",
+    "autopsy",
+    "comorbidity"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Age-related macular degeneration as a comorbidity"
+    },
+    {
+      "type": "condition",
+      "name": "Macular Degeneration"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31568508/"
+  },
+  "id": "DF000000095352",
+  "url": "https://deepfind.com/r/DF000000095352",
+  "content_hash": "sha256:5411d1e473ebd4ad6bcbe9c59da1c11f0d364764495d7982809771f170d15243",
+  "field": "Medicine"
+}

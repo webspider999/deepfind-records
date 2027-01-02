@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a mouse study and does not show what happens in people. It covers one formulation at one dose of 24 mg/kg/day, given from 10 to 14 months of age, so earlier treatment, longer treatment and higher doses are untested, and the authors suggest a higher dose might have worked better. Each group held 8 mice but only 4 per group were analysed for plaques, and the power calculation came from cognitive outcomes in earlier work, so small changes in plaque load could have been missed. Cognition, tau pathology and microglia were not measured here, and brain levels of curcumin were not reported. The finding of higher GFAP protein rests on one whole-brain measure and was not matched by the astrocyte counts in the hippocampus."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11649387",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11649387/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "The effects of a bioavailable curcumin formulation on Alzheimer's disease pathologies: A potential risk for neuroinflammation.",
+      "authors": "Cade S, Prestidge C, Zhou XF, Bobrovskaya L",
+      "journal": "Ibrain",
+      "year": "2024",
+      "doi": "10.1002/ibra.12187",
+      "pmid": "39691427",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections 3.1, 3.2, 3.5 Results and 5 Conclusion",
+    "evidence_quote": "The bioavailable curcumin formulation was unable to alter the size or number of amyloid plaques in a transgenic mouse model."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024"
+  },
+  "summary": "In APPswe/PS1dE9 Alzheimer's model mice, a bioavailable curcumin formulation at 24 mg/kg/day from 10 to 14 months of age did not significantly change amyloid plaque number or size, and brain GFAP protein rose (8 mice per group assigned, 4 analysed for plaques; published paper).",
+  "claim": "A bioavailable micelle curcumin formulation given in drinking water at 24 mg/kg/day for 4 months, from 10 to 14 months of age, reduces the number and size of amyloid plaques and the number of reactive astrocytes in the brain of APPswe/PS1dE9 mice, compared with the Soluplus vehicle at 264 mg/kg/day.",
+  "tested_on": {
+    "description": "Male and female APPswe/PS1dE9 mice on a C57/BL6J background, which carry a chimeric amyloid precursor protein transgene with the Swedish familial mutation and mutant presenilin-1 and develop plaques by 6 months of age. Treated mice ran from 10 to 14 months of age. Baseline groups were wild-type and transgenic mice aged 9 months. Each group held 8 mice, with equal numbers of males and females, bred at the University of South Australia.",
+    "sample_size": 16,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment with four groups of 8 mice assigned, of which 4 per group entered the plaque and astrocyte analyses (3 for vehicle astrocytes) and 6 per group the Western blots: wild-type baseline at 9 months, transgenic baseline at 9 months, transgenic given Soluplus vehicle at 264 mg/kg/day, and transgenic given the curcumin formulation at 24 mg/kg/day of curcumin. Curcumin was encapsulated in micelles and given in drinking water from 10 months of age for 4 months, with tissue taken at 14 months. Amyloid plaques were counted and measured in cortex and hippocampus with Congo red staining and with 6E10 staining for amyloid beta. Western blots measured phosphorylated and total amyloid precursor protein, both JNK isoforms, p75NTR, phosphorylated and total BACE1, sortilin, soluble APP alpha as a measure of TACE activity, and GFAP. Reactive astrocytes were counted by GFAP staining in hippocampus and dentate gyrus. Groups were compared by one-way analysis of variance with Tukey tests, or Kruskal-Wallis with Dunn tests for non-normal data, with p below 0.05 counted as significant. Cognition was not measured.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant differences across the groups in the number of Congo red plaques in cortex or hippocampus, and no significant difference in the area fraction, although the vehicle group showed a higher area fraction than the 9-month transgenic baseline. With 6E10 staining, plaque numbers in the cortex did not differ significantly, and in the hippocampus the curcumin group had more amyloid-positive plaques than the 9-month transgenic baseline, but not more than vehicle. Phosphorylated amyloid precursor protein at Threonine 668, total amyloid precursor protein, phosphorylated JNK and sortilin were unchanged. Pointing in curcumin's favour, the rise in total protein of both JNK isoforms seen in vehicle mice was significantly reduced by curcumin, phosphorylated BACE1 at Serine 498 was significantly higher than in both baseline groups, and total BACE1 was significantly lower than in the transgenic baseline. Against it, soluble APP alpha, a measure of the non-amyloid pathway, was significantly reduced by curcumin compared with vehicle, and whole-brain GFAP protein was significantly higher in curcumin-treated mice than in every other group. Astrocyte counts did not differ significantly from vehicle in hippocampus or dentate gyrus. The authors conclude that the formulation did not alter plaque pathology and that a higher dose may carry a risk of aggravating neuroinflammation."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "curcumin",
+    "amyloid plaques",
+    "neuroinflammation",
+    "astrocytes",
+    "animal model"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "curcumin micelle formulation"
+    },
+    {
+      "type": "model",
+      "name": "APPswe/PS1dE9 mouse"
+    },
+    {
+      "type": "protein",
+      "name": "glial fibrillary acidic protein"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39691427/"
+  },
+  "id": "DF000000065670",
+  "url": "https://deepfind.com/r/DF000000065670",
+  "content_hash": "sha256:7419a23cdccd8c05e15d2c9907e09b80ec18389bcd9d2c97b411292c8e526a80",
+  "field": "Medicine"
+}

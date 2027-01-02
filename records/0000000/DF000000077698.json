@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "This is a study in mice and does not show what happens in people. It covers one dose, 5 mg/kg a day, one route, one mouse line and 3 weeks of treatment; the authors say a longer or more potent treatment could still help. Plaque size was read from methoxy-XO4, which labels the dense core and not the amyloid halo around it, so a small change there would have been missed. Groups were small, 3 to 9 animals depending on the measure, so modest effects could not be ruled out. Cognition was not measured, and plaque number and new plaque formation were not the endpoints."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC2687427",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2687427/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Existing plaques and neuritic abnormalities in APP:PS1 mice are not affected by administration of the gamma-secretase inhibitor LY-411575.",
+      "authors": "Garcia-Alloza M, Subramanian M, Thyssen D, Borrelli LA, Fauq A, Das P et al.",
+      "journal": "Molecular neurodegeneration",
+      "year": "2009",
+      "doi": "10.1186/1750-1326-4-19",
+      "pmid": "19419556",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Conclusion; the plaque result is in Results, In vivo effect of LY-411575 on size of existing plaques, and Figure 1",
+    "evidence_quote": "All together, our data suggest that the γ-secretase inhibitor LY-411575 can successfully reduce Aβ plasma and brain levels in treated mice, but has no effect over a 3 week period on established amyloid deposits or the neuronal abnormalities associated with senile plaques."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2009-05"
+  },
+  "summary": "Controlled mouse experiment: 3 weeks of the gamma secretase inhibitor LY-411575, 5 mg/kg a day by mouth, lowered amyloid beta in plasma and brain but gave no statistically significant difference in the size of plaques already present in aged APPswe/PS1dE9 mice (published paper).",
+  "claim": "LY-411575, given by mouth at 5 mg/kg a day for 3 weeks, reduces the size of amyloid plaques already present in 10 to 11 month old APPswe/PS1dE9 mice, and reverses the neuritic abnormalities around those plaques.",
+  "tested_on": {
+    "description": "APPswe/PS1dE9 transgenic mice crossed with a thy-1:YFP line so that neurons glow, aged 10 to 11 months, with amyloid plaques and neuritic abnormalities already established. The paper does not state the sex of the mice."
+  },
+  "method": {
+    "description": "Controlled experiment with repeated imaging in living mice. LY-411575 5 mg/kg or vehicle was given daily by gavage for 3 weeks. Plaques were labelled with methoxy-XO4 and neurites were followed through a cranial window by multiphoton microscopy, each plaque and neurite serving as its own control. Imaging was done before treatment and then weekly for 3 weeks. Plaque size and neurite curvature ratio were compared by two-way ANOVA for repeated measures; the statistics section assigns dystrophy size and neurite diameter to one-way ANOVA, while Table 1 reports a sessionXtreatment term for both. Amyloid beta 40 and 42 in plasma and in brain were measured by ELISA. Plaque data came from 16 to 57 plaques in 6 to 7 animals, curvature data from 44 to 138 neurites in 8 to 9 animals, dystrophy and diameter data from 3 to 4 mice, plasma from 3 to 5 mice and brain from 4 to 6 mice.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in the size of existing plaques: the treatment by session effect was F 3,218 = 1.087, P = 0.356, with a trend towards a slight reduction from week 2 onwards. Neurite curvature showed no statistically significant difference either, F 3,561 = 0.171, P = 0.916. Dystrophy size and neurite shaft diameter showed none, F 3,1968 = 1.461, P = 0.223 and F 3,329 = 0.884, P = 0.450. Dystrophy size normalised to plaque size showed none, F 3,129 = 0.428, P = 0.734. The drug did reach its target: plasma amyloid beta 40 and 42 fell about 60% from the first week of treatment (P < 0.05), and soluble and insoluble amyloid beta 40 and 42 in brain were lower at the end of treatment (P < 0.05). No adverse effects were seen during treatment. The authors conclude that LY-411575 lowers amyloid beta in plasma and brain, yet over 3 weeks it left established deposits and the neuronal abnormalities around plaques unchanged, and that inhibiting amyloid beta production is less effective for reversing existing plaques than for preventing new ones.",
+    "p_value": 0.356
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "amyloid beta",
+    "gamma secretase inhibitor",
+    "transgenic mice",
+    "in vivo imaging"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "LY-411575"
+    },
+    {
+      "type": "protein",
+      "name": "gamma secretase"
+    },
+    {
+      "type": "model",
+      "name": "APPswe/PS1dE9 x thy-1:YFP mice"
+    },
+    {
+      "type": "method",
+      "name": "multiphoton in vivo imaging"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/19419556/"
+  },
+  "id": "DF000000077698",
+  "url": "https://deepfind.com/r/DF000000077698",
+  "content_hash": "sha256:ad8cf574b02ff64788156afea0489699e06ddcb29f5a60a000ae4cee44027190",
+  "field": "Medicine"
+}

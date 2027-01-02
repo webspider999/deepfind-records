@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers p-tau181 only. Other forms such as p-tau217 were found in saliva but not measured in the patients. The unimpaired group was small (13 people), which lowers statistical power, and some of them had no spinal fluid amyloid result. The groups differed in age and sex. The best way to collect and handle saliva is not known, and oral hygiene or medicines may affect it. The clinics are referral centres with more complex cases, so results may differ elsewhere. No sensitivity or specificity was reported in the text."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12705599",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12705599/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Saliva phosphorylated tau concentration is not associated with Alzheimer's disease, cerebrospinal fluid or blood biomarkers.",
+      "authors": "Gleerup HS, Sanna F, Koutarapu S, Lantero-Rodriguez J, Montoliu-Gaya L, Hanrieder J et al.",
+      "journal": "Frontiers in neuroscience",
+      "year": "2025",
+      "doi": "10.3389/fnins.2025.1718237",
+      "pmid": "41409616",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, interpretation; full text, sections 3.4 and 3.5, Tables 1 and 2",
+    "evidence_quote": "For this reason, we conclude that saliva p-tau181 is not acceptable as a biomarker for AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "Biomarker study: p-tau181 in saliva did not differ significantly between people with cognitive impairment and amyloid pathology, those with impairment without it, and unimpaired people, while p-tau181 in blood plasma did (125 memory clinic participants, published paper).",
+  "claim": "The concentration of phosphorylated tau 181 (p-tau181) in saliva distinguishes cognitively impaired people with amyloid pathology from impaired people without it and from cognitively unimpaired people, and tracks p-tau181 in blood and spinal fluid.",
+  "tested_on": {
+    "description": "125 participants at two memory clinics in Denmark in 2019: 13 cognitively unimpaired, 57 cognitively impaired with amyloid pathology and 55 cognitively impaired without it, judged by spinal fluid. The impaired groups included Alzheimer's dementia (34), mild cognitive impairment (36) and other dementias.",
+    "sample_size": 125,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional diagnostic biomarker study. Saliva, blood and spinal fluid were collected at about the same time. An ultrasensitive single molecule array (Simoa) measured p-tau181 in saliva and plasma. Saliva values were analysed as measured and divided by total saliva protein. Groups were compared with the Kruskal-Wallis test, and links between fluids with Spearman's rank correlation, at p < 0.05. Mass spectrometry and tissue staining checked that p-tau is present in saliva and saliva glands.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant group difference in saliva p-tau181. Mean levels were 238 pg/mL in unimpaired people, 362 in the impaired group with amyloid pathology and 357 in the impaired group without it (p = 0.41). After dividing by total protein they were 0.47, 0.51 and 0.51 (p = 0.45). In the same people plasma p-tau181 did differ (4.4, 8.3 and 6.7 pg/mL, p < 0.01). That was mainly between the amyloid group and unimpaired people (p < 0.01), and not significant between the two impaired groups (p = 0.06). Across all 125 people saliva p-tau181 was not significantly associated with plasma p-tau181 (p = 0.32), spinal fluid p-tau181 (p = 0.56) or spinal fluid total tau (p = 0.49). One link did appear, in the 57 people with amyloid pathology: protein-adjusted saliva p-tau181 with spinal fluid total tau (R2 = 0.13, p < 0.01; the paper's abstract reports the same figure as rho = 0.13). The checks confirmed that p-tau181 is present in saliva and saliva glands. The authors conclude that saliva p-tau181 is not acceptable as a biomarker for Alzheimer's disease. They suggest that much of it may come from the saliva glands and not from the brain.",
+    "p_value": 0.41
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "biomarkers",
+    "saliva",
+    "p-tau181",
+    "Simoa"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Phosphorylated tau 181 (p-tau181)"
+    },
+    {
+      "type": "method",
+      "name": "Saliva p-tau181 immunoassay (Simoa)"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41409616/"
+  },
+  "id": "DF000000070423",
+  "url": "https://deepfind.com/r/DF000000070423",
+  "content_hash": "sha256:4e233ae64a2b7638a1652e4561b7892f8111666cce0f214c121fb4ee36bf7590",
+  "field": "Medicine"
+}

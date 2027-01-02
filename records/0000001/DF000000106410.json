@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Small, single-centre study of blood only. It says nothing about these genes in the brain, about their proteins, or about gene variants. The authors say that the sample was not large enough, and that POLB may change only in brain tissue. A smaller difference cannot be ruled out. The authors also warn that the significant correlation values they report may be due to the small number of patients and may be misleading. No measure of diagnostic accuracy was given."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC9192179",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9192179/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Evaluation of Utilizing the Distinct Genes as Predictive Biomarkers in Late-Onset Alzheimer's Disease.",
+      "authors": "Kenanoglu S, Kandemir N, Akalin H, Gokce N, Gol MF, Gultekin M et al.",
+      "journal": "Global medical genetics",
+      "year": "2022",
+      "doi": "10.1055/s-0042-1743570",
+      "pmid": "35707770",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results; numbers in table 2",
+    "evidence_quote": "In terms of gene expression levels, there was no difference between the patient and control groups in HTRA2 , DRD3 , HS1BP3 , and POLB genes."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2022-06"
+  },
+  "summary": "Case-control study: blood expression of the genes HTRA2, DRD3, HS1BP3 and POLB did not differ significantly between 22 people with late-onset Alzheimer's disease and 28 controls, while two other tested genes, PARP1 and SLC1A2, were lower in patients (published paper).",
+  "claim": "Messenger RNA levels of HTRA2, DRD3, HS1BP3 and POLB in blood white cells differ between people with late-onset Alzheimer's disease and older adults without dementia, so that they could serve as blood markers.",
+  "tested_on": {
+    "description": "22 people with late-onset Alzheimer's disease (17 men, 5 women, aged 65 to 83) and 28 adults without dementia (15 men, 13 women, aged 65 to 78), from one neurology department. Ethical approval came from Erciyes University. The diagnosis used the Mini-Mental State Examination and other neurological tests.",
+    "sample_size": 50,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control comparison. RNA was taken from white cells in one blood sample per person. The levels of six genes were measured by quantitative real-time PCR and normalised to the ACTB gene. Groups were compared with the Mann-Whitney test, with p<0.05 as significant. The six genes were PARP1, POLB, HTRA2, SLC1A2, HS1BP3 and DRD3.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between patients and controls for four of the six genes. Mean relative expression in patients and controls was 0.79 and 2.26 for HTRA2 (p=0.89), 1.09 and 1.46 for DRD3 (p=0.95), 1.07 and 2.19 for HS1BP3 (p=0.53), and 2.08 and 2.19 for POLB (p=0.821). The other two genes were significantly lower in patients: SLC1A2 (1.01 and 1.83, p=0.048) and PARP1 (1.11 and 1.69, p=0.044). The paper mentions no correction for testing six genes. The authors conclude that PARP1 and SLC1A2 may be blood markers, and that the HTRA2 level in blood is not informative for diagnosis or prognosis."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "late-onset Alzheimer's disease",
+    "gene expression",
+    "blood biomarker"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "HTRA2"
+    },
+    {
+      "type": "gene",
+      "name": "DRD3"
+    },
+    {
+      "type": "gene",
+      "name": "HS1BP3"
+    },
+    {
+      "type": "gene",
+      "name": "POLB"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/35707770/"
+  },
+  "id": "DF000000106410",
+  "url": "https://deepfind.com/r/DF000000106410",
+  "content_hash": "sha256:8ab5291fc381cce6c74c5bad1ec8cc15dea0ddaf0c5fcbfa652a0fba5203791c",
+  "field": "Medicine"
+}

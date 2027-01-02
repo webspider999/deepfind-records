@@ -1,0 +1,105 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Mice, not people: this says nothing directly about RHBDL4 in human Alzheimer's disease. It covers one age, 5 months, when plaque load is still low, two transgenic models that overexpress mutant human APP, and germline loss of RHBDL4 from conception rather than a treatment given later, so nothing follows about blocking RHBDL4 in an adult or at a later stage. The memory benefit was seen only in females and only after stratification, and males had no deficit to improve. Groups of 5 to 10 animals per sex leave small differences unmeasured. Two memory tests were used, both short-term, with no spatial learning task, no measure of plaque burden in these animals and no electrophysiology. Whether the raised amyloid-beta would have harmed cognition at a later age was not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11993729",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11993729/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Loss of the APP regulator RHBDL4 preserves memory in an Alzheimer's disease mouse model.",
+      "doi": "10.1038/s41419-025-07579-z",
+      "pmid": "40221411"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, Results section on cognition being preserved in the absence of RHBDL4, Figure 3A and 3B; section Discussion",
+    "evidence_quote": "Contrary to expectations, as assessed by cognitive tests, RHBDL4 absence rescued cognition in 5-month-old female APPtg mice."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "Controlled mouse experiment: knocking out the protease RHBDL4 in APP transgenic mice raised brain APP and amyloidogenic fragments yet memory did not worsen, and in female mice Y maze and novel object performance was preserved rather than impaired (published paper).",
+  "claim": "Loss of the APP-cleaving protease RHBDL4 in APP transgenic J20 mice, which raises total brain APP and amyloidogenic processing products such as beta-secretase C-terminal fragments and amyloid-beta 40, worsens memory at 5 months of age compared with APP transgenic mice carrying RHBDL4.",
+  "tested_on": {
+    "description": "Male and female littermate mice of five genotypes at 5 months of age: wild-type, APP transgenic J20 carrying human APP with the Swedish and Indiana mutations, RHBDL4 knockout, and APP transgenic mice with one or both RHBDL4 alleles deleted. Group sizes were 12 to 17 mice for the pooled Y maze analysis, 7 to 8 females and 5 to 9 males. A second strain, McGill-Thy1-APP, was tested in the Y maze as well."
+  },
+  "method": {
+    "description": "Controlled animal experiment on a mouse cross, with no randomisation because groups were set by genotype, sex and age, and a group size of 7 chosen in advance by power analysis. The age of 5 months was picked as the point where these mice begin to show cognitive impairment and early plaque deposition. Brain APP and beta-secretase C-terminal fragments were measured by protein blot, and soluble amyloid-beta 38, 40 and 42, their ratios and formic-acid-soluble amyloid-beta by immunoassay. Memory was tested by spontaneous alternation in a Y maze and by index of preference in a novel object recognition test. Groups were compared by one-way analysis of variance with Dunnett's multiple comparison test where the overall test was significant, after checks of normality and variance, first pooled and then stratified by sex. Beta-catenin and its phosphorylated form were measured by protein blot in brain, with RNA sequencing of knockout mouse fibroblasts used to point to that pathway.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that RHBDL4 loss did raise APP and its amyloidogenic products. Total brain APP was higher in APP transgenic mice lacking RHBDL4, and beta-secretase C-terminal fragments were significantly higher in the heterozygous cross than in APP transgenic mice. Soluble amyloid-beta 40 rose significantly in female APP transgenic mice when RHBDL4 was knocked out, with a trend for the other species. Memory did not follow. In the pooled analysis the Y maze showed a significant overall difference (p = 0.002), driven by APP transgenic mice performing worse than wild-type, with no significant difference between APP transgenic mice and either RHBDL4-deleted cross, and the novel object test showed no significant overall relationship (p = 0.077). Stratified by sex, the Y maze was significant in females (p = 0.003) but not males (p = 0.172), and the novel object test was significant in females (p = 0.012) but not males (p = 0.129). In females, APP transgenic mice performed worse than wild-type and than both RHBDL4-deleted crosses on both tests, so memory was preserved, not worsened, where amyloidogenic processing had increased. Male APP transgenic mice showed no deficit at this age. The same direction was seen in the Y maze in a second model, McGill-Thy1-APP. The authors describe this as contrary to expectations and propose that RHBDL4 loss spares beta-catenin from degradation, which they report as raised activity in female brains, as the reason memory held up.",
+    "p_value": 0.077
+  },
+  "failure_type": "opposite_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "RHBDL4",
+    "RHBDD1",
+    "amyloid precursor protein",
+    "amyloid-beta",
+    "beta-catenin",
+    "J20 mouse",
+    "sex difference",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "RHBDD1 (RHBDL4)"
+    },
+    {
+      "type": "protein",
+      "name": "RHBDL4 protease"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid precursor protein"
+    },
+    {
+      "type": "protein",
+      "name": "beta-catenin"
+    },
+    {
+      "type": "model",
+      "name": "APP transgenic J20 mice crossed to RHBDL4 knockout"
+    },
+    {
+      "type": "organism",
+      "name": "mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40221411/"
+  },
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus",
+  "id": "DF000000067222",
+  "url": "https://deepfind.com/r/DF000000067222",
+  "content_hash": "sha256:c47bc72132563abfcf6680bcf25a11d4952fd22dd0ab9e3320fd8b8bb6a2c028",
+  "field": "Medicine"
+}

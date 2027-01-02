@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One mouse line of a pair, one preventive and one therapeutic schedule, one route, and doses of 20 and 40 mg/kg/day only; 6 to 11 mice per group, with no sex split reported. The repeat-domain line aggregates faster and loses neurons, so the result need not hold for slower tauopathies, and the paper's full-length Tau line did respond to preventive treatment. Water maze testing was the only cognitive read-out reported for this line; the open field is reported only as showing no differences in average velocity or distance covered, and the result does not show what methylene blue does in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4425867",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4425867/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Preventive methylene blue treatment preserves cognition in mice expressing full-length pro-aggregant human Tau.",
+      "authors": "Hochgräfe K, Sydow A, Matenia D, Cadinu D, Könen S, Petrova O et al.",
+      "journal": "Acta neuropathologica communications",
+      "year": "2015",
+      "doi": "10.1186/s40478-015-0204-4",
+      "pmid": "25958115",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Preventive and therapeutic MB treatments of TauRD mice; cognitive results in the same section and in the Abstract, Results",
+    "evidence_quote": "Both treatments failed to decrease the level of insoluble Tau (exogenous and endogenous, Additional file 8: Figure S8) and did not protect synapses or induce protein degradation via autophagy (data not shown)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015-05"
+  },
+  "summary": "Oral methylene blue 20 mg/kg/day, whether given from 1.5 months of age for 14.5 months or from 15 months of age for 3 months, did not avert or recover the water maze deficits of mice expressing the pro-aggregant Tau repeat domain TauRD-deltaK280 (published paper).",
+  "claim": "Oral methylene blue 20 mg/kg/day prevents or reverses the learning and memory deficits and lowers insoluble Tau in mice expressing the pro-aggregant Tau repeat domain TauRD-deltaK280, whether given preventively for 14.5 months from 1.5 months of age or after onset for 3 months from 15 months of age.",
+  "tested_on": {
+    "description": "Bigenic inducible mice on a C57BL/6 background expressing the pro-aggregant human Tau repeat domain TauRD-deltaK280 from birth, a line that forms neurofibrillary tangles and loses neurons, with cognitive decline from about 10 months of age. Non-transgenic littermates served as controls. Each group held 6 to 11 age and gender matched animals; the paper does not give the sex split."
+  },
+  "method": {
+    "description": "Controlled animal experiment. Methylene blue was given in drinking water sweetened with saccharin at a daily dose of 20 mg/kg (0.25 mM solution). One group had it for 14.5 months from 1.5 months of age (preventive) and another for 3 months from 15 months of age, 5 months after onset of decline (therapeutic). A third group received 40 mg/kg for 3 months from 12 months of age. Vehicle groups drank water with saccharin, and wild-type littermates were included. Learning and memory were tested in the open field and Morris water maze, with path length to the hidden platform and quadrant preference in probe trials tested against the 25 percent chance level by two-tailed one sample t-test. Insoluble Tau was measured by sarcosyl extraction, aggregates by Gallyas silver staining, and synapses and protein degradation by staining and blotting.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that after 14.5 months of preventive methylene blue the treated TauRD-deltaK280 mice did not learn the location of the hidden platform. Their path lengths were like those of untreated littermates and longer than those of wild-type mice, and they showed no statistically significant preference for the target quadrant in the probe trials. Therapeutic treatment for 3 months after onset did not recover learning or memory either. Neither protocol lowered insoluble human or mouse Tau, protected synapses or raised autophagy. The higher dose of 40 mg/kg for 3 months went the other way, raising sarcosyl-insoluble Tau about 2 to 3 fold and the number of tangle-positive cells in the hippocampus, with phosphorylated Tau unchanged. Cultured N2a cells expressing the same Tau accumulated aggregates with rising methylene blue and died above 100 nM. In the paper's other line, expressing full-length pro-aggregant Tau-deltaK280, preventive methylene blue did preserve cognition. The authors conclude that 20 mg/kg/day was not enough to suppress aggregation of the repeat domain and its neurotoxic consequences."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "methylene blue",
+    "tau aggregation inhibitor",
+    "tauopathy",
+    "transgenic mice",
+    "animal study"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "methylene blue"
+    },
+    {
+      "type": "protein",
+      "name": "tau"
+    },
+    {
+      "type": "model",
+      "name": "TauRD-deltaK280 transgenic mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25958115/"
+  },
+  "id": "DF000000084391",
+  "url": "https://deepfind.com/r/DF000000084391",
+  "content_hash": "sha256:d1a7026997d2b7d4693a9d4387b01477c2282931c37843629e3c1cb7f5e10b26",
+  "field": "Medicine"
+}

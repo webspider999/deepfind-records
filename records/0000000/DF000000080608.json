@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Mice, not people: this says nothing directly about bexarotene in human Alzheimer's disease. It covers acute dosing only, at 100 mg/kg for 3, 7 or 14 days, in one mouse line at 8 and 11 months; the authors say it is unknown whether chronic administration or other dosing strategies would have a beneficial effect. Groups were small (3 to 13 mice), so modest differences in plaque area or freezing are not ruled out. Soluble amyloid-beta species were not measured here. The authors note that the bexarotene formulation used in the original work was not available to them, so a difference in formulation cannot be excluded. Because the fear-conditioning deficit in the model was not robust, this test is weak evidence about rescue of memory."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3693923",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3693923/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "Treatment with bexarotene, a compound that increases apolipoprotein-E, provides no cognitive benefit in mutant APP/PS1 mice.",
+      "authors": "LaClair KD, Manaye KF, Lee DL, Allard JS, Savonenko AV, Troncoso JC et al.",
+      "journal": "Molecular neurodegeneration",
+      "year": "2013",
+      "doi": "10.1186/1750-1326-8-18",
+      "pmid": "23764200",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, Findings; full text, section Results and Figures 1 to 3; section Discussion",
+    "evidence_quote": "While ABCA1 was upregulated in mutant APP/PS1 mice treated with bexarotene, this drug failed to attenuate Aβ plaques or cognitive deficits in these mice."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013-06"
+  },
+  "summary": "Attempted replication in APPswe/PS1dE9 mice: daily oral bexarotene at 100 mg/kg raised brain ABCA1 by 50% but showed no statistically significant difference from vehicle in amyloid plaque area or in fear memory, unlike the earlier report it set out to repeat (published paper).",
+  "claim": "Acute daily oral bexarotene at 100 mg/kg lowers amyloid-beta plaque burden in cortex and hippocampus and rescues context-dependent and conditioned-stimulus-dependent fear memory in APPswe/PS1dE9 mice, compared with vehicle.",
+  "tested_on": {
+    "description": "APPswe/PS1dE9 mice (B6.Cg-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax), male and female, 8 and 11 months old for plaque and microglial measures and 8 months old with non-transgenic littermates for fear conditioning; separate female cohorts at 5, 8 and 10 months for the alternative conditioning protocol."
+  },
+  "method": {
+    "description": "Controlled animal experiment, set up to repeat the experiments of Cramer and colleagues (reference 13 in the paper), whose protocol was followed for fear conditioning. Mice were given bexarotene at 100 mg/kg or vehicle by daily oral gavage, for 3 days for the ABCA1 measurement, 7 days for fear conditioning and 14 days for plaque and Iba1 measures. Two vehicles were compared, under 15% DMSO in milk (as in the earlier work) and corn oil. Brain ABCA1 was measured by protein blot of cortex normalised to beta-tubulin III. Plaque area in cortex and hippocampus was measured by stereological estimation on sections stained with ubiquitin or 7B6 antibodies, by two investigators blinded to group. Microglia were stained for Iba1 and their morphology classified as ramified or amoeboid. Fear memory was measured as percentage time freezing in a context test 24 hours after training and a cue test 24 hours later, with a second, higher-sensitivity context protocol in further cohorts. Groups were compared by analysis of variance in factorial designs of treatment, vehicle, sex and genotype.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that bexarotene engaged its target: brain ABCA1 rose by 50% after three days (F(1,13)=5.261, p=0.027), and the vehicle used made no significant difference. Against that, plaque burden in bexarotene-treated mice did not differ significantly from vehicle in cortex (F(1,29)=0.002, p=0.965) or hippocampus (F(1,29)=0.398, p=0.533), with sample size estimates giving a power of 88% or more. Iba1 staining was also no different (cortex F(1,27)=2.231, p=0.147; hippocampus F(1,27)=2.127, p=0.156), and the amoeboid, clustered microglial morphology appeared unchanged. In fear conditioning, freezing during training was similar across groups (F(7,44)=3.905, p=0.002 overall, with Tukey comparisons of p=0.182 for transgenic males and p=1.000 for transgenic females between treatments), and the context test 24 hours later showed no significant differences among any of the groups (F(7,44)=1.794, p=0.113); cue-dependent freezing did not differ significantly between bexarotene and vehicle either. Plaque load was significantly lower in males than females at 11 months (cortex F(1,19)=20.177, p<0.0005; hippocampus F(1,19)=14.045, p=0.001). Using a higher-sensitivity protocol the authors found a context-freezing deficit in transgenic females at 8 months (F(1,17)=5.943, p=0.026) that was absent at 10 months (F(1,18)=2.824, p=0.110). The authors conclude that their data failed to replicate the apparent benefit of acute bexarotene reported earlier, that freezing may not be a robust or reliable measure of cognitive deficit in this model, and that the current cognitive preclinical data do not validate the potential of this drug for Alzheimer's therapy.",
+    "p_value": 0.113
+  },
+  "failure_type": "failed_replication",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "bexarotene",
+    "retinoid X receptor",
+    "apolipoprotein E",
+    "ABCA1",
+    "amyloid plaques",
+    "fear conditioning",
+    "failed replication",
+    "mouse model"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "bexarotene"
+    },
+    {
+      "type": "protein",
+      "name": "ABCA1"
+    },
+    {
+      "type": "protein",
+      "name": "apolipoprotein E"
+    },
+    {
+      "type": "model",
+      "name": "APPswe/PS1dE9 mice"
+    },
+    {
+      "type": "organism",
+      "name": "mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23764200/"
+  },
+  "id": "DF000000080608",
+  "url": "https://deepfind.com/r/DF000000080608",
+  "content_hash": "sha256:540697aa21b7acba3467a4bba03951d9180884f3dc141103614c7292bb8ea7c5",
+  "field": "Medicine"
+}

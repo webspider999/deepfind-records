@@ -1,0 +1,93 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "One saliva sample per person, measured once, one assay and two Danish clinics. It does not cover other saliva markers, change over time, or acute brain injury. There were only 17 healthy controls, and 135 patients had a matching plasma sample. The authors note that repeated saliva measurements varied more than plasma measurements and that recovery of added protein in saliva was slightly below standard criteria. They say that this cannot account for the missing association, but that saliva collection and handling need to be improved and standardised."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8141589",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8141589/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Saliva Neurofilament Light Chain Is Not a Diagnostic Biomarker for Neurodegeneration in a Mixed Memory Clinic Population.",
+      "authors": "Gleerup HS, Sanna F, Høgh P, Simrén J, Blennow K, Zetterberg H et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2021",
+      "doi": "10.3389/fnagi.2021.659898",
+      "pmid": "34040512",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Neurofilament Light Chain Levels in Saliva and Plasma, Table 2",
+    "evidence_quote": "No statistically significant differences were found in salivary NfL concentration across the diagnostic groups, but as expected, significant increases were found for plasma NfL in dementia cases (P < 0.0001)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021"
+  },
+  "summary": "In a memory clinic study, neurofilament light chain (a nerve damage marker) in saliva did not differ significantly between people with Alzheimer's, mild cognitive impairment, other dementias and 17 healthy controls (169 people, published paper).",
+  "claim": "The concentration of neurofilament light chain in saliva differs between people with Alzheimer's disease, people with mild cognitive impairment, people with other dementias and healthy controls, so that it can serve as a diagnostic marker in a memory clinic.",
+  "tested_on": {
+    "description": "152 consecutive patients referred for cognitive assessment and lumbar puncture at two memory clinics in Denmark in 2019: 49 with Alzheimer's disease, 47 with mild cognitive impairment and 56 with other dementias or conditions. 17 healthy controls without amyloid changes were added. Average ages in the groups were 68.4 to 74.0 years.",
+    "sample_size": 169,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Comparison of diagnostic groups at one time point. Neurofilament light chain, a protein released when nerve fibres are damaged, was measured in unstimulated saliva and in blood plasma with a single molecule array (Simoa) assay. Saliva values were also divided by total saliva protein. Groups were compared with Kruskal-Wallis tests. Correlations with plasma levels and with amyloid and tau in spinal fluid used Spearman's method.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in salivary neurofilament light chain between the four groups (P = 0.79). Mean levels were 2.3 pg/ml in healthy controls, 1.8 in mild cognitive impairment, 2.1 in Alzheimer's disease and 2.1 in other dementias. After dividing by total saliva protein the result was similar (P = 0.88). The protein could be measured in 162 of 169 saliva samples. In plasma, the same protein did differ between the groups (P < 0.0001), with means of 12.5, 20.6, 24.0 and 31.8 pg/ml in the same order. Saliva and plasma levels were not significantly correlated in any group. In the whole dataset, saliva levels divided by total saliva protein were not significantly correlated with amyloid beta 42 (P = 0.38), phosphorylated tau (P = 0.37) or total tau (P = 0.75) in spinal fluid. The authors conclude that the protein can be measured in saliva but that its level there does not reflect neurodegeneration in the brain.",
+    "p_value": 0.79
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "biomarker",
+    "saliva",
+    "neurofilament light chain"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Neurofilament light chain"
+    },
+    {
+      "type": "method",
+      "name": "Saliva test"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34040512/"
+  },
+  "id": "DF000000101560",
+  "url": "https://deepfind.com/r/DF000000101560",
+  "content_hash": "sha256:2f32f03dc231dfdceca6d6f345c08a3b7a1f406b985192efbfb10f8bc123cf37",
+  "field": "Medicine"
+}

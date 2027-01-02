@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors set out to compare many kinds of pathology between the two types and stated no expected direction. The nonamnestic group had only 15 people. The authors call the study small and say that larger samples are needed to detect or rule out smaller differences. It covers people who died while still at the stage of mild cognitive impairment, mostly elderly volunteers. The authors say that they may not represent everyone with the condition, and that the programme may have recruited more people with Parkinson's disease. It does not show which type goes on to dementia more often. The paper reports no correction for testing many measures."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4545878",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4545878/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Neuropathological comparisons of amnestic and nonamnestic mild cognitive impairment.",
+      "authors": "Dugger BN, Davis K, Malek-Ahmadi M, Hentz JG, Sandhu S, Beach TG et al.",
+      "journal": "BMC neurology",
+      "year": "2015",
+      "doi": "10.1186/s12883-015-0403-4",
+      "pmid": "26289075",
+      "article_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Differences and similarities between aMCI and naMCI, and Tables 2 and 3",
+    "evidence_quote": "Subjects met clinicopathological criteria for co-existent PD in 24 % aMCI and 47 % naMCI while neuropathological criteria for AD were met in equal percentages of aMCI and of naMCI cases (53 %)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2015-08"
+  },
+  "summary": "In a small autopsy study, 53% of people who died with amnestic mild cognitive impairment (memory affected) and 53% with the nonamnestic type met neuropathological criteria for Alzheimer's disease, not a statistically significant difference (34 and 15 people, published paper).",
+  "claim": "People who die with amnestic mild cognitive impairment meet neuropathological criteria for Alzheimer's disease at autopsy more often than people who die with nonamnestic mild cognitive impairment.",
+  "tested_on": {
+    "description": "49 brain donors in Arizona, USA, who had mild cognitive impairment without dementia at their last visit before death: 34 with the amnestic type and 15 with the nonamnestic type. Mean age at death was 88 and 83 years.",
+    "sample_size": 49,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Comparison of autopsy records from the Brain and Body Donation Program, for deaths between January 1997 and July 2014. Pathologists who did not know the clinical type rated plaques, tangles, Lewy bodies, infarcts, white matter damage and amyloid in blood vessels. Alzheimer's disease meant an \"intermediate\" or \"high\" rating by the NIA-Reagan criteria. The two types were compared, and the data were then adjusted for age at death.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that neuropathological criteria for Alzheimer's disease were met by 18 of 34 people with the amnestic type and 8 of 15 with the nonamnestic type (53% in each, p = 1.00). Neuritic plaque ratings (p = 0.90) and the stage of tangle spread (p = 0.22) also did not differ significantly. Some findings pointed towards the idea. Tangle scores were higher with the amnestic type in the temporal lobe (1 against 0.6) and the parietal lobe (0.4 against 0.1), both p = 0.07. After adjustment for age at death the temporal lobe difference stood at p = 0.05 (95% confidence interval 0.00 to 0.69), which the abstract calls the only significant difference. Lewy bodies in the temporal lobe were denser with the nonamnestic type (p = 0.04) before that adjustment. The authors conclude that no single pathology strongly separated the two types, and that the amnestic type may tend towards more tangles in some regions.",
+    "p_value": 1.0
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "neuropathology",
+    "autopsy",
+    "neurofibrillary tangles",
+    "Lewy bodies"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Amnestic versus nonamnestic type of mild cognitive impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Mild cognitive impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/26289075/"
+  },
+  "id": "DF000000084973",
+  "url": "https://deepfind.com/r/DF000000084973",
+  "content_hash": "sha256:4d3e88b3e7a1c74b8a4cc07ca2c1884c327525597d28c030185dd92ef84919ea",
+  "field": "Medicine"
+}

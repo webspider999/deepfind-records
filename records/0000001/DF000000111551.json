@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "field": "Medicine",
+  "origin": "import",
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "summary": "In a phase 4 pilot trial, donepezil 5 to 10 mg daily or placebo was added to antidepressants in older people with depression and mild cognitive impairment; no statistically significant difference in cognition over 62 weeks (61 randomised, registry entry and published paper).",
+  "claim": "Donepezil 5 to 10 mg daily added to stable antidepressant treatment improves cognition (ADAS-Cog and word-list recall) over 62 weeks, compared with adding placebo, in older people with both depression and mild cognitive impairment.",
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "confidence_tier": "published",
+  "tags": [
+    "mild cognitive impairment",
+    "pilot trial",
+    "donepezil",
+    "cholinesterase inhibitor",
+    "depression",
+    "add-on treatment"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "donepezil"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment",
+      "id": "MeSH:D060825"
+    },
+    {
+      "type": "condition",
+      "name": "Depression"
+    }
+  ],
+  "id": "DF000000111551",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The registry entry calls this a pilot trial. The paper calls its size a moderate one and a limitation, but judges that a larger trial would be unlikely to show a benefit; 81 people were recruited (its calculation asked for 80), of whom 61 were randomised, and 23 people in each group finished. It covers donepezil only as an addition to an antidepressant, in people who had both depression and mild cognitive impairment, not people with Alzheimer's disease dementia or with mild cognitive impairment alone. Too few people developed dementia to judge an effect on that."
+  },
+  "source": {
+    "name": "ClinicalTrials.gov",
+    "licence": "ClinicalTrials.gov terms and conditions",
+    "retrieved": "2026-12-24",
+    "original_labels": {
+      "overallStatus": "COMPLETED",
+      "briefTitle": "Combination Treatment Study for Memory Impairment and Depression",
+      "officialTitle": "Pilot Combination Treatment Trial of Mild Cognitive Impairment With Depression",
+      "enrollmentInfo": {
+        "count": 86,
+        "type": "ACTUAL"
+      },
+      "hasResults": true,
+      "lastUpdatePostDate": "2017-10-17",
+      "phases": [
+        "PHASE4"
+      ]
+    },
+    "url": "https://clinicaltrials.gov/study/NCT01658228",
+    "record_id": "NCT01658228",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) from the registry entry and its posted results and the linked paper; classification added by DeepFind."
+  },
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-ctgov-rest guide, 2026-12-24",
+    "evidence_location": "Registry entry, posted results, primary outcome; published paper, PMID 30037778",
+    "evidence_quote": "Selective Reminding Test (SRT) Total Recall"
+  },
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2016-01"
+  },
+  "tested_on": {
+    "description": "61 people aged 55 or older with depression and mild cognitive impairment who had first taken open antidepressants for 16 weeks (30 people donepezil, 31 people placebo). People with dementia or probable Alzheimer's disease were excluded."
+  },
+  "method": {
+    "description": "Phase 4, randomised, quadruple-blind, parallel groups: after 16 weeks of open citalopram (up to 20 mg daily) or, if needed, venlafaxine (up to 225 mg daily), people were assigned to add-on donepezil, 5 mg raised to 10 mg daily if tolerated, or placebo for another 62 weeks. In that first phase about a third of the 79 people who started (35.44%) were moved on to other antidepressants. Antidepressants continued in both groups. The mean final donepezil dose was 6.5 mg daily.",
+    "design": "randomised controlled trial"
+  },
+  "outcome": {
+    "description": "Completed. Posted result, primary outcome: the entry gives the word-recall scores (Selective Reminding Test) at week 16, when people were randomised, so they show only that the groups started alike: total recall 45.6 words with donepezil (n=30) and 46.6 with placebo (n=31), delayed recall 7.4 and 7.4. The effect of treatment is in the published paper, which reports no statistically significant difference between donepezil and placebo across weeks 40, 64 and 78 on ADAS-Cog (p value 0.13) or total recall (p value 0.68); it gives the test results without group means and says that the small, nonsignificant differences on the main measures favoured placebo. Delayed recall (p value 0.58) and daily function (Functional Activities Questionnaire, p value 0.47) did not differ significantly either. Four people developed dementia, two in each group. In the registry entry, serious adverse events affected 8 of 30 people with donepezil and 7 of 31 with placebo; diarrhoea affected 12 of 30 and 6 of 31, and falls 2 of 30 and 5 of 31.",
+    "p_value": 0.68
+  },
+  "links": {
+    "registration": "https://clinicaltrials.gov/study/NCT01658228",
+    "report": "https://pubmed.ncbi.nlm.nih.gov/30037778/"
+  },
+  "url": "https://deepfind.com/r/DF000000111551",
+  "content_hash": "sha256:77e1b5ff0b39b170246e6ce97bccf3f5e25a2f722ff078f39c84e50040b202bc"
+}

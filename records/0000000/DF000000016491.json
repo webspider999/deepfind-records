@@ -1,11 +1,10 @@
 {
   "format_version": "0.1",
   "id": "DF000000016491",
-  "url": "https://deepfind.com/r/DF000000016491",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 2 trial, \"Open-label Extension Study to Assess Safety and Tolerability of LYC-30937-EC in Subjects With Active Ulcerative Colitis\", measuring only safety, was terminated; reason given: \"Lack of efficacy of test drug\", read by a classifier as lack of efficacy or futility (registry entry).",
+  "summary": "An open-label phase 2 extension trial of LYC-30937-EC in ulcerative colitis (112 enrolled) was stopped for \"Lack of efficacy of test drug\"; it measured safety in people who had finished an earlier placebo-controlled trial, so that likely rests on the earlier one (registry entry).",
   "claim": "In the trial \"Open-label Extension Study to Assess Safety and Tolerability of LYC-30937-EC in Subjects With Active Ulcerative Colitis\", LYC-30937-EC shows a benefit (this trial's primary outcomes measure only safety).",
   "tested_on": {
     "description": "Conditions listed in the registry: Colitis, Ulcerative",
@@ -18,17 +17,15 @@
     "preregistered": true
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy of test drug\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Number of Subjects With Types of Adverse Events (AEs), Serious Adverse Events and AEs That Led to Discontinuation of…\"; number of participants; Participants; 3 rows): LYC-30937-EC (n=111): \"Subjects with ≥ 1 AE\" 56, \"Subjects with ≥ 1 SAE\" 6, \"Subjects with AE leading to…\" 9."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy of test drug\". Results posted on ClinicalTrials.gov: yes. Posted result for the first primary outcome (\"Number of Subjects With Types of Adverse Events (AEs), Serious Adverse Events and AEs That Led to Discontinuation of…\"; number of participants; Participants; 3 rows): LYC-30937-EC (n=111): \"Subjects with ≥ 1 AE\" 56, \"Subjects with ≥ 1 SAE\" 6, \"Subjects with AE leading to…\" 9. The entry says people entered it on completing the 8-week placebo-controlled study LYC-30937-2001, registered separately as NCT02762500. It had no comparison group."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
-    "Negative"
+    "Another Study"
   ],
-  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
-  "counts_against_claim": "yes",
   "transferability": {
     "scope": "unknown",
-    "does_not_apply_when": null
+    "does_not_apply_when": "Does not itself test whether LYC-30937-EC works: no comparison group, and side effects as the main outcome."
   },
   "confidence_tier": "registry",
   "field": "Medicine",
@@ -56,8 +53,8 @@
     "record_id": "NCT02764229",
     "url": "https://clinicaltrials.gov/study/NCT02764229",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-26",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 26 December 2026, starting from the record's earlier version. The summary, claim, descriptions and limits are the model's wording or the earlier version's; quoted words and all numbers are the registry's. The stop-reason categories are the model's reading of the entry; the registry's stop reason is kept word for word in original_labels.whyStopped.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Lack of efficacy of test drug",
@@ -83,7 +80,16 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2018-07-18"
+    "result": "2018-07-18",
+    "updated": "2027-01-02"
   },
-  "content_hash": "sha256:9a590922743a2447f51dc4ac5997339232f3e923fa5dee8c619c979c2e1dc960"
+  "url": "https://deepfind.com/r/DF000000016491",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "live-corrections, 2026-12-26",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT02764229: protocol section and posted results"
+  },
+  "content_hash": "sha256:ccf5d7a5106e411ae9567afb195dff091666978714b3f26722cdf2eeb4317b0d",
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear"
 }

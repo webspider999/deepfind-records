@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The variants reflect small, lifelong differences in PDE5, not taking a drug in higher doses for a shorter time later in life. The authors say the estimates should not be read as the effect of the medicine. The study did not test treatment of people who already have Alzheimer's disease, or memory. It covers mainly European ancestry. The analysis by sex may be underpowered, since only around 0.8% of people were cases. Subgroups by age or APOE ε4 status were not analysed. Most cases were diagnosed clinically and not at autopsy."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12686590",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12686590/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Phosphodiesterase-5 Inhibition and Alzheimer's Disease Risk: A Mendelian Randomisation Study.",
+      "doi": "10.1111/acel.70265",
+      "pmid": "41078087"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 3.1 Main Analysis",
+    "evidence_quote": "No evidence of a causal association between PDE5 inhibition and AD risk was found in the main analyses."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "Mendelian randomisation study: genetic variants standing in for lifelong lower PDE5 activity (the target of sildenafil) were not significantly associated with the risk of Alzheimer's disease in people of European ancestry (17,008 cases and 37,154 controls, published paper).",
+  "claim": "Genetically proxied inhibition of phosphodiesterase 5 (PDE5), the enzyme blocked by sildenafil and tadalafil, lowers the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Published genome-wide association results from people of European ancestry. The main outcome data were 17,008 people with Alzheimer's disease and 37,154 controls (Lambert et al. 2013, stage 1). Three later datasets of 398,108 to 487,511 people were used as secondary outcomes. The analysis by sex used UK Biobank: 262,037 females with 2030 cases and 220,352 males with 1722 cases.",
+    "sample_size": 54162,
+    "sample_unit": "people (17,008 cases and 37,154 controls)"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. Five genetic variants in the PDE5 gene region, linked to PDE5 gene expression in blood, stood in for PDE5 inhibition. Their effects were scaled by diastolic blood pressure (757,601 people) to match a daily 100 mg dose of sildenafil, taken as a fall of 5.5 mmHg. The main estimate was inverse-variance weighted and allowed for correlation between variants. Checks adjusted for body mass index, left out one variant at a time, and used two other variants tied to PDE5 protein levels.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports little evidence of an association between genetically proxied PDE5 inhibition and Alzheimer's disease in the main dataset (OR = 1.00, 95% CI 0.96 to 1.04, p = 0.96). An odds ratio below 1 would mean lower risk. The authors say the three other datasets gave consistent results, shown in a figure. By sex the scaled odds ratio was 1.04 in males (95% CI 0.97 to 1.11, p = 0.3) and 0.95 in females (95% CI 0.88 to 1.03, p = 0.2). The checks for body mass index, for single variants and with protein-based variants agreed with the main result. The authors conclude that PDE5 inhibitors are unlikely to decrease the risk of Alzheimer's disease, and that further research is needed.",
+    "p_value": 0.96,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease, scaled to a daily 100 mg dose of sildenafil (below 1 = lower risk)",
+      "value": 1.0,
+      "interval_low": 0.96,
+      "interval_high": 1.04,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "PDE5 inhibitors",
+    "sildenafil",
+    "drug repurposing"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Phosphodiesterase 5 (PDE5)"
+    },
+    {
+      "type": "drug",
+      "name": "sildenafil"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41078087/"
+  },
+  "id": "DF000000070229",
+  "url": "https://deepfind.com/r/DF000000070229",
+  "content_hash": "sha256:1c72d0fd0470fb472b109fe360752979a9bc693162a8beac21874b40cfa712d8",
+  "field": "Medicine"
+}

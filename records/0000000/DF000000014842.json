@@ -1,12 +1,11 @@
 {
   "format_version": "0.1",
   "id": "DF000000014842",
-  "url": "https://deepfind.com/r/DF000000014842",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A trial, \"The Effect of Human Amniotic Membrane Allograft on Functional Recovery After Flexor Tendon Repair\", measuring Total range of movement of the injured finger, was terminated; reason given: \"Unfavorable results\", read by a classifier as lack of efficacy or futility (registry entry).",
-  "claim": "In the trial \"The Effect of Human Amniotic Membrane Allograft on Functional Recovery After Flexor Tendon Repair\", The use of amnionic membrane allograft meets this trial's primary outcome: Total range of movement of the injured finger.",
+  "summary": "A pilot trial of wrapping a repaired finger tendon in human amniotic membrane (5 enrolled, no comparison group) was stopped for \"Unfavorable results\"; its paper reports one very stiff finger that needed more surgery and one failed repair (registry entry and published paper).",
+  "claim": "Wrapping a repaired flexor tendon in human amniotic membrane improves the finger's total range of movement at 6 months.",
   "tested_on": {
     "description": "Conditions listed in the registry: Flexor Tendon Injury",
     "sample_size": 5,
@@ -18,17 +17,15 @@
     "preregistered": true
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Unfavorable results\". Results posted on ClinicalTrials.gov: no."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Unfavorable results\". Results posted on ClinicalTrials.gov: no. The entry calls it a pilot study for a later randomised trial. It had no comparison group. The trial's published paper, linked here, says it stopped after 5 patients: one had extensive stiffness and needed further surgery, one had a failed repair, and three had fair to good results. Its authors think a clinically relevant improvement over existing techniques is improbable."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
     "Negative"
   ],
-  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
-  "counts_against_claim": "yes",
   "transferability": {
     "scope": "unknown",
-    "does_not_apply_when": null
+    "does_not_apply_when": "Five people and no comparison group. The paper says it is unclear whether the membrane, the technique or an uneven spread of complications caused the poor results."
   },
   "confidence_tier": "registry",
   "field": "Medicine",
@@ -49,15 +46,16 @@
     }
   ],
   "links": {
-    "registration": "https://clinicaltrials.gov/study/NCT02361814"
+    "registration": "https://clinicaltrials.gov/study/NCT02361814",
+    "report": "https://doi.org/10.1016/j.jhsa.2017.03.006"
   },
   "source": {
     "name": "ClinicalTrials.gov",
     "record_id": "NCT02361814",
     "url": "https://clinicaltrials.gov/study/NCT02361814",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-26",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 26 December 2026, starting from the record's earlier version. The summary, claim, descriptions and limits are the model's wording or the earlier version's; quoted words are the registry's, and so are the numbers except those the text gives as the trial's published paper's, taken from its abstract. The stop-reason categories are the model's reading of the entry; the registry's stop reason is kept word for word in original_labels.whyStopped.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Unfavorable results",
@@ -83,7 +81,16 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2016-09"
+    "result": "2016-09",
+    "updated": "2027-01-02"
   },
-  "content_hash": "sha256:c84f586569fa57f3f07a85289c77b172d9a1c06b13aa807cec415c48893d5a85"
+  "url": "https://deepfind.com/r/DF000000014842",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "live-corrections, 2026-12-26",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT02361814: protocol section (no results posted); https://doi.org/10.1016/j.jhsa.2017.03.006 (abstract)"
+  },
+  "content_hash": "sha256:c27145ab370a82ef865f0c9533e11dd48285ba14e88a807b4af6300b8dfb4c9d",
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes"
 }

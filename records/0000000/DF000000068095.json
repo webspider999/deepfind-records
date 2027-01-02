@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Longer feeding, older mice, other doses and other behavioural tests of spatial and learning memory are not covered. The study tested one extract preparation at one planned dose of 100 mg/kg a day (132 to 143 mg/kg eaten) for 8 weeks in mice aged 6 to 8 months. Working memory was read by a single cross-maze test on one occasion. The authors note that wild-type and App NL-G-F mice did not differ significantly in alternation either, so the test showed no deficit for the extract to improve. They add that it may not have been sensitive enough. Group means for the memory test are not given in the text, so small differences cannot be ruled out. A study in mice does not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5 corrected it; the model that wrote the first draft was not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12114250",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12114250/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Dietary Supplementation of Edible Mushroom Phallus atrovolvatus Aqueous Extract Attenuates Brain Changes in the App^NL-G-F^ Mouse Model of Alzheimer's Disease.",
+      "doi": "10.3390/nu17101677",
+      "pmid": "40431417"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.11 Effects of MAE Supplementation on Working Memory; also Abstract, results",
+    "evidence_quote": "Surprisingly, there was no significant difference (p ≥ 0.05) in % alternation observed in all treated groups, comparing between genotypes and diet treatment (Figure 9)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "Controlled animal experiment in which 8 weeks of dietary Phallus atrovolvatus extract (100 mg/kg planned, 132 to 143 mg/kg eaten) did not change cross-maze alternation in App NL-G-F or wild-type mice, which did not differ on this test; hippocampal amyloid beta and gliosis fell (published paper).",
+  "claim": "An aqueous extract of the edible mushroom Phallus atrovolvatus, fed at a planned 100 mg/kg body weight a day for 8 weeks, improves working memory in App NL-G-F mice compared with vehicle. Working memory was measured as the percentage of alternations in the cross-maze test.",
+  "tested_on": {
+    "description": "Male and female App NL-G-F knock-in mice and their littermate wild-type C57BL/6J controls, from a colony at the University of North Dakota. The App NL-G-F mice carry the Swedish, Arctic and Iberian mutations in humanised amyloid beta regions without APP overexpression. Mice were 6 to 8 months old at the start, with 8 to 11 mice per group."
+  },
+  "method": {
+    "description": "Mice were randomly assigned by genotype, sex and treatment to 8 groups. They were given either a sucralose water gel vehicle or the same vehicle containing the mushroom extract at 0.5 mg per g, freely available for 8 weeks. The planned dose was 100 mg/kg body weight a day, and the amounts eaten gave 132.0 to 143.1 mg/kg. Working memory was measured at the end of the treatment with a 10 min cross-maze test, scoring the percentage of alternations with ANY-maze software. Groups were compared by two-way analysis of variance followed by Tukey's test. In the same animals, hippocampal amyloid beta was measured by immunohistochemistry and by ELISA. Gliosis, a reaction of the brain's support cells, was measured by Iba-1 and GFAP immunostaining.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in the percentage of alternations in the cross-maze test in any of the 8 groups. This held between the vehicle and extract diets and between the genotypes (p ≥ 0.05, two-way analysis of variance followed by Tukey's test). The text gives no group means. Brain measures in the same animals did move in the extract's favour. In female App NL-G-F mice the extract significantly reduced (p < 0.05) amyloid beta immunostaining in the hippocampus and insoluble amyloid beta 1-40 by ELISA. In male App NL-G-F mice immunostaining was not reduced, but soluble amyloid beta 1-40 and insoluble amyloid beta 1-42 by ELISA were significantly lower. The extract significantly lowered Iba-1 staining in wild-type and App NL-G-F groups of both sexes. It significantly lowered GFAP staining in male wild-type and male App NL-G-F mice but not in females. The authors conclude that the extract showed neuroprotective potential against disease-related changes in the brain, with no adverse impact on gut health and memory. They suggest that the test chosen may not have been sensitive enough, or that memory deficits may not yet have appeared at the age tested."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "Phallus atrovolvatus",
+    "mushroom polysaccharide",
+    "dietary supplement",
+    "working memory",
+    "App NL-G-F mice",
+    "neuroinflammation"
+  ],
+  "entities": [
+    {
+      "type": "material",
+      "name": "Phallus atrovolvatus aqueous extract"
+    },
+    {
+      "type": "model",
+      "name": "App NL-G-F knock-in mouse"
+    },
+    {
+      "type": "method",
+      "name": "cross-maze alternation test"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40431417/"
+  },
+  "id": "DF000000068095",
+  "url": "https://deepfind.com/r/DF000000068095",
+  "content_hash": "sha256:85459dffb1a985233b0b487fd76905fad050c782a45c5f84bf216f94b576890f",
+  "field": "Medicine"
+}

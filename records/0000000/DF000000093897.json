@@ -1,0 +1,86 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "A small pilot: 16 of the 22 people were assessed right after training and 15 at 3 months. The authors name the small sample and low power as limitations. The anodal group had lower scores on a word-list memory test at the start (p = 0.029 and 0.041). Several tests were compared, and the paper does not say whether the p-values that favour sham hold after correction. The result covers one stimulation site, reference on the shoulder, 2 mA, given before and not during training, twice a week. It does not test stimulation without training, other sites, or people with Alzheimer's dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6473050",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6473050/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Cognitive Training and Transcranial Direct Current Stimulation in Mild Cognitive Impairment: A Randomized Pilot Trial.",
+      "doi": "10.3389/fnins.2019.00307",
+      "pmid": "31031581"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion, Mechanism of Action; p-values from Table 4",
+    "evidence_quote": "Nonetheless, tDCS did not enhance any of the cognitive gains over and above the levels accelerated by training alone in the present study."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019"
+  },
+  "summary": "Pilot randomised trial: anodal brain stimulation (tDCS) over the left inferior frontal gyrus before reasoning training did not add to cognitive gains versus sham in mild cognitive impairment, and three test scores favoured sham right after training (22 people randomised, published paper).",
+  "claim": "Anodal tDCS (2 mA for 20 minutes) over the left inferior frontal gyrus just before each of 8 sessions of gist-reasoning training (SMART) over 4 weeks increases the cognitive gains from the training, compared with sham tDCS plus the same training, in people with mild cognitive impairment.",
+  "tested_on": {
+    "description": "22 people with mild cognitive impairment by Petersen or ADNI criteria, from the Dallas Fort Worth community in the USA (15 women and 7 men, mean age 62.91 years, mean Mini Mental Status Examination score 27.91, Clinical Dementia Rating 0.5). The paper gives no test for Alzheimer's biomarkers.",
+    "sample_size": 22,
+    "sample_unit": "people randomised (12 anodal, 10 sham)"
+  },
+  "method": {
+    "description": "Blinded randomised pilot trial. 12 people were assigned to anodal tDCS and 10 to sham tDCS (current for 20 seconds in total). The reference electrode was on the opposite shoulder. Both groups had the same small-group SMART training right after each stimulation, two 1-hour sessions a week. Executive function and memory tests were given before training, right after it and 3 months later, and compared with mixed models (group by time). Resting cerebral blood flow was measured by MRI before and right after training.",
+    "design": "randomised controlled trial (pilot)"
+  },
+  "outcome": {
+    "description": "The published paper reports that the prediction that anodal tDCS would add to the training \"was not supported\". Right after training the group by time comparison favoured sham plus training on inhibition (DKEFS colour word interference, p = 0.047), innovation (Test of Strategic Learning, p = 0.010) and episodic memory (memory for facts, p = 0.048), and did not differ significantly on complex abstraction (p = 0.79). At 3 months none of the four differed significantly (p = 0.971, 0.820, 0.127 and 0.315). Blood flow in the right middle frontal cortex rose more with anodal tDCS than with sham (cluster-wise p = 0.05), but the change was not significantly related to the change in cognition. Both groups taken together improved after training on several measures, such as conceptual reasoning (p = 0.033) and immediate word recall (p = 0.002), without an untrained group to compare with. The authors conclude that stimulation at this place and time seemingly blocked some benefits of the training."
+  },
+  "failure_type": "opposite_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "mild cognitive impairment",
+    "Alzheimer's disease",
+    "transcranial direct current stimulation",
+    "cognitive training"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Transcranial direct current stimulation"
+    },
+    {
+      "type": "method",
+      "name": "Strategic Memory Advanced Reasoning Training (SMART)"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31031581/",
+    "registration": "https://clinicaltrials.gov/study/NCT02588209"
+  },
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus",
+  "id": "DF000000093897",
+  "url": "https://deepfind.com/r/DF000000093897",
+  "content_hash": "sha256:d0e19d2cd14618b466c5d90a6c5609fb8a82caa5d8ce9568e6aca083f618d185",
+  "field": "Medicine"
+}

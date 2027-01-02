@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Applies to people of European ancestry only. The variants explained 3.55% of the variation in age at menarche and 4.69% in age at menopause, and the intervals do not rule out small effects. The authors name possible effects of the variants through other pathways and self-reported ages, which may lower power. The length of the reproductive period was not tested, and neither was hormone replacement therapy or any other treatment."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8386554",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8386554/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "The role of age at menarche and age at menopause in Alzheimer's disease: evidence from a bidirectional mendelian randomization study.",
+      "authors": "Li M, Lin J, Liang S, Chen Z, Bai Y, Long X et al.",
+      "journal": "Aging",
+      "year": "2021",
+      "doi": "10.18632/aging.203384",
+      "pmid": "34347623",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results, Table 1",
+    "evidence_quote": "Our bidirectional MR study provides no evidence for a causal relationship between the genetically determined age at menarche or age at menopause and AD susceptibility, or vice versa."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-08"
+  },
+  "summary": "Mendelian randomisation study: genetically predicted age at menarche and age at menopause were not significantly associated with the risk of Alzheimer's disease in people of European ancestry (17,008 cases and 37,154 controls, published paper).",
+  "claim": "Genetically predicted age at menarche or age at menopause has a causal effect on the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary data from genome-wide association studies in people of European ancestry: 182,416 women for age at menarche and 69,360 women for age at natural menopause (ReproGen consortium), and 17,008 people with Alzheimer's disease and 37,154 controls (stage 1 of the International Genomics of Alzheimer's Project), confirmed by autopsy or clinical diagnosis.",
+    "sample_size": 54162,
+    "sample_unit": "people (17,008 cases and 37,154 controls)"
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation run in both directions on published summary statistics. Variants linked to age at menarche or menopause at genome-wide significance served as instruments. The main estimate was inverse variance-weighted, after removing variants that may act through other traits, and was compared with weighted median and MR Egger estimates and with tests for outliers and heterogeneity.",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant causal relationship of either trait with Alzheimer's disease. For age at menarche the odds ratio per 1-SD increase in mean age was 0.926 (95% CI 0.803 to 1.066, p = 0.284), and for age at menopause it was 0.981 (95% CI 0.941 to 1.022, p = 0.352; the paper's Table 1 gives 0.975, 0.935 to 1.017, p = 0.241). An odds ratio below 1 means lower risk with later age. Before variants were removed, the estimates were 0.903 (0.807 to 1.010, p = 0.075) and 0.991 (0.957 to 1.026, p = 0.611). Weighted median and MR Egger estimates were not significant either. In the other direction, genetic predisposition to Alzheimer's disease was not significantly associated with age at menarche (p = 0.793) or menopause (p = 0.598). The authors conclude that there is no evidence of a causal effect in either direction."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "Mendelian randomisation",
+    "age at menarche",
+    "age at menopause",
+    "oestrogen"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "age at menarche"
+    },
+    {
+      "type": "other",
+      "name": "age at menopause"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34347623/"
+  },
+  "id": "DF000000103015",
+  "url": "https://deepfind.com/r/DF000000103015",
+  "content_hash": "sha256:2a89d4bd6b8c4e7a2660cf5797618e86a78b251f5e39d29d174baa06e910587c",
+  "field": "Medicine"
+}

@@ -1,0 +1,98 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors name the small sample as the main limitation, since it reduced the power to detect effects on MRI measures, so a real difference cannot be ruled out. The result does not cover longer programmes or longer follow-up, people who already have dementia, or other scan types such as amyloid PET. It does not go against the cognitive benefit reported for the whole trial. Brain changes over two years were small in this group. This paper does not report side effects."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6549301",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6549301/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Brain volumes and cortical thickness on MRI in the Finnish Geriatric Intervention Study to Prevent Cognitive Impairment and Disability (FINGER).",
+      "authors": "Stephen R, Liu Y, Ngandu T, Antikainen R, Hulkkonen J, Koikkalainen J et al.",
+      "journal": "Alzheimer's research & therapy",
+      "year": "2019",
+      "doi": "10.1186/s13195-019-0506-z",
+      "pmid": "31164160",
+      "article_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, Table 2",
+    "evidence_quote": "No significant differences between the intervention and control groups were found on the changes in MRI measures."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2019-06"
+  },
+  "summary": "Small exploratory MRI sub-study of the FINGER trial: two years of diet, exercise, cognitive training and vascular care did not significantly slow brain shrinkage in older adults at risk of dementia, although the full trial had reported a cognitive benefit (112 people, published paper).",
+  "claim": "A two-year programme of diet, exercise, cognitive training and vascular risk management slows brain volume loss, cortical thinning and the growth of white matter lesions, compared with general health advice, in people aged 60 to 77 at increased risk of dementia.",
+  "tested_on": {
+    "description": "People from the general population in Finland aged 60 to 77 years, with a raised dementia risk score and cognition at or slightly below the level expected for their age, but without dementia. Of 1260 trial participants, 132 had a usable first MRI scan (68 intervention, 64 control) and 112 had a second scan after two years (59 intervention, 53 control).",
+    "sample_size": 112,
+    "sample_unit": "people with two MRI scans"
+  },
+  "method": {
+    "description": "Exploratory sub-study of a randomised controlled trial, with outcome assessors blinded to group. The programme group had nutrition sessions, supervised exercise, cognitive training and management of metabolic and vascular risk factors. The control group had regular health advice. Regional brain volumes, cortical thickness and white matter lesion volume were measured by MRI at the start and after two years, and changes were compared between groups with correction for multiple comparisons.",
+    "design": "randomised controlled trial (exploratory MRI sub-study)"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant differences between the groups in the change of any MRI measure. Hippocampal volume changed by -1.30% a year with the programme and -1.50% with health advice (p = 0.56). Total grey matter volume changed by -0.70% and -0.60% a year (p = 0.64). Cortical thickness in regions typical of Alzheimer's disease changed by -0.68% and -0.39% a year (p = 0.24). White matter lesions grew by 7.0% and 11.6% a year (p = 0.58, 96 people). The full FINGER trial had reported benefits of the programme on cognition. In post hoc analyses of the MRI sub-study, without correction for multiple testing, the benefit on processing speed was larger in people with a thicker cortex at the start (interaction p = 0.021). The authors conclude that the sub-study showed no significant group differences in brain changes. They suggest that two years may not have been long enough to see them."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia prevention",
+    "lifestyle intervention",
+    "multidomain intervention",
+    "MRI",
+    "brain atrophy",
+    "white matter lesions",
+    "FINGER"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "FINGER multidomain lifestyle intervention"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31164160/",
+    "registration": "https://clinicaltrials.gov/study/NCT01041989"
+  },
+  "id": "DF000000094285",
+  "url": "https://deepfind.com/r/DF000000094285",
+  "content_hash": "sha256:c77b5f3f6d6f7618069b67b6a53f70bfd6a2f7035c2e78a940a8b40754700bf3",
+  "field": "Medicine"
+}

@@ -1,11 +1,10 @@
 {
   "format_version": "0.1",
   "id": "DF000000024057",
-  "url": "https://deepfind.com/r/DF000000024057",
-  "version": 1,
+  "version": 2,
   "status": "active",
   "record_licence": "CC-BY-4.0",
-  "summary": "A phase 3 trial, \"Long-term Extension of GTX-102 in Angelman Syndrome\" (66 enrolled), measuring only safety, was terminated; reason given: \"Lack of efficacy\", which an automatic classifier reads as lack of efficacy or futility (registry entry).",
+  "summary": "A phase 3 long-term extension trial of GTX-102 (apazunersen) in Angelman syndrome (66 enrolled, no comparison group) was stopped for \"Lack of efficacy\"; its main outcome was side effects, and the registry does not say whose results the reason rests on (registry entry).",
   "claim": "In the trial \"Long-term Extension of GTX-102 in Angelman Syndrome\", GTX-102 (apazunersen) shows a benefit (this trial's primary outcomes measure only safety).",
   "tested_on": {
     "description": "Conditions listed in the registry: Angelman Syndrome",
@@ -18,17 +17,15 @@
     "preregistered": true
   },
   "outcome": {
-    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy\". Results posted on ClinicalTrials.gov: no."
+    "description": "Overall status in the registry: TERMINATED. Reason given in the registry: \"Lack of efficacy\". Results posted on ClinicalTrials.gov: no. People entered from earlier GTX-102 studies. Measures of efficacy were secondary outcomes. The drug's sham-controlled trial, NCT06617429, was stopped with the same words. The entry does not say whether the judgment came from this trial or from that one."
   },
   "failure_type": "stopped_early",
   "stop_reasons": [
-    "Negative"
+    "No Context"
   ],
-  "stop_reasons_by": "model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21",
-  "counts_against_claim": "yes",
   "transferability": {
     "scope": "unknown",
-    "does_not_apply_when": null
+    "does_not_apply_when": "Cannot show by itself whether GTX-102 works: no comparison group, and side effects as the main outcome."
   },
   "confidence_tier": "registry",
   "field": "Medicine",
@@ -56,8 +53,8 @@
     "record_id": "NCT06415344",
     "url": "https://clinicaltrials.gov/study/NCT06415344",
     "licence": "ClinicalTrials.gov terms and conditions",
-    "retrieved": "2026-12-03",
-    "changes": "Rewritten into this format by the DeepFind ClinicalTrials.gov mapper 0.12: claim and summary sentence written by DeepFind around the registry's own title and stop reason, quoted (treatment taken from the experimental arms); stop-reason categories assigned by model:opentargets/clinical_trial_stop_reasons@5594f9e5cb21 from the registry's stop-reason text, which is kept in original_labels.whyStopped as the registry displays it (its markdown and HTML escapes removed); the condition entities are ClinicalTrials.gov's own MeSH indexing, kept where a term shares a word with a listed condition or keyword.",
+    "retrieved": "2026-12-26",
+    "changes": "Written into this format from the trial's ClinicalTrials.gov entry, including its posted results where there are any, by an AI model (Claude Opus 5.6) for DeepFind on 26 December 2026, starting from the record's earlier version. The summary, claim, descriptions and limits are the model's wording or the earlier version's; quoted words and all numbers are the registry's. The stop-reason categories are the model's reading of the entry; the registry's stop reason is kept word for word in original_labels.whyStopped.",
     "original_labels": {
       "overallStatus": "TERMINATED",
       "whyStopped": "Lack of efficacy",
@@ -83,7 +80,16 @@
   "performed_by": "humans",
   "dates": {
     "added": "2026-12-04",
-    "result": "2026-10-30"
+    "result": "2026-10-30",
+    "updated": "2027-01-02"
   },
-  "content_hash": "sha256:2f26ffcaad5a6c6f7be7201e1edf17f97765eba6494958eebc8192689b700497"
+  "url": "https://deepfind.com/r/DF000000024057",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "live-corrections, 2026-12-26",
+    "evidence_location": "https://clinicaltrials.gov/study/NCT06415344: protocol section (no results posted)"
+  },
+  "content_hash": "sha256:db75756c2931c6ab240604246d15f435c8688dd7ca3e947814974b831450ef6b",
+  "stop_reasons_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear"
 }

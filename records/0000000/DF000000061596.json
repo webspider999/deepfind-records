@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The confidence intervals are wide, so a clearly higher prevalence in Alzheimer's disease is not ruled out. The authors point out that controls were younger and relatively few. They also did not measure physical performance, which may have led to too few diagnoses by EWGSOP1. All participants came from one specialist centre. The result does not cover older patients or people in nursing homes, and does not mean that muscle strength is unaffected."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6 and Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10958903",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10958903/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Sarcopenia in subjects with Alzheimer's disease: prevalence and comparison of agreement between EGWSOP1, EGWSOP2, and FNIH criteria.",
+      "authors": "Barone R, Bramato G, Gnoni V, Giugno A, Urso D, Zecca C et al.",
+      "journal": "BMC geriatrics",
+      "year": "2024",
+      "doi": "10.1186/s12877-024-04890-w",
+      "pmid": "38515016",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6 and claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, Table 1",
+    "evidence_quote": "No significant difference in sarcopenia prevalence was observed between AD patients and controls."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2024-03"
+  },
+  "summary": "Cross-sectional study in Italy of 145 patients with Alzheimer's disease and 51 people with normal cognition: sarcopenia, the loss of muscle mass and strength, was not significantly more common in the patients by any of three sets of criteria (published paper).",
+  "claim": "Sarcopenia, diagnosed by the EWGSOP1, EWGSOP2 or FNIH criteria, is more common in people with Alzheimer's disease than in older adults with normal cognition.",
+  "tested_on": {
+    "description": "145 consecutive patients with mild or major neurocognitive disorder due to Alzheimer's disease (61 men, 84 women, mean age 71.51) and 51 people without objective cognitive deficits (20 men, 31 women, mean age 64.71), all seen at one centre for neurodegenerative diseases in Tricase, Italy. The controls had been referred there for suspected neurological disorders or complaints about their memory or thinking.",
+    "sample_size": 196,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison. Handgrip strength was measured with a dynamometer and muscle mass by bioelectrical impedance. Sarcopenia was diagnosed by two sets of European criteria (EWGSOP1 of 2010 and EWGSOP2 of 2018) and those of the Foundation for the National Institutes of Health (FNIH). The link between sarcopenia and Alzheimer's disease was tested by logistic regression adjusted for age, sex and body mass index.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports that sarcopenia was present in 23.4% of patients and 11.8% of controls by EWGSOP1, 3.4% and 2% by EWGSOP2, and 9.7% and 5.9% by FNIH. After adjustment none of the associations with Alzheimer's disease was significant. The odds ratios were 1.97 for EWGSOP1 (95% CI 0.62 to 3.19, p = 0.25), 1.03 for EWGSOP2 (95% CI 0.10 to 9.89, p = 0.98) and 4.01 for FNIH (95% CI 0.77 to 20.83, p = 0.10). Muscle mass did not differ significantly, but handgrip strength was lower in patients (p < 0.0005), and so was strength per unit of muscle mass (p < 0.001). Sarcopenia was more common in men than in women with Alzheimer's disease. The authors conclude that patients and controls show comparable prevalence."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "sarcopenia",
+    "muscle strength",
+    "muscle mass",
+    "handgrip strength",
+    "prevalence"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "sarcopenia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/38515016/"
+  },
+  "id": "DF000000061596",
+  "url": "https://deepfind.com/r/DF000000061596",
+  "content_hash": "sha256:b842a2007406d01af05fd9c0768cde613d318f327c2740ec78d3fdfb97c75321",
+  "field": "Medicine"
+}

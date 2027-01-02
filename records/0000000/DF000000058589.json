@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers one dose, 0.125 mg per mouse, one route and one schedule, three times a week from 2 to 5 months of age, in one mouse line. Groups were 5 treated against 8 untreated 5XFAD mice and were analysed separately by sex, and the paper does not give the number of mice in each sex and treatment group, so small or sex-specific effects could not be ruled out. Memory was measured by the Y-maze alone. Amyloid beta 40 was measured in only 8 of the 24 brains, selected on their Y-maze performance, and amyloid beta 42, plaque load and tau were not measured. This is a study in mice and does not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC10221567",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10221567/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Preliminary In Vitro and In Vivo Insights of In Silico Candidate Repurposed Drugs for Alzheimer's Disease.",
+      "authors": "Savva K, Zachariou M, Kynigopoulos D, Fella E, Vitali MI, Kosofidou X et al.",
+      "journal": "Life (Basel, Switzerland)",
+      "year": "2023",
+      "doi": "10.3390/life13051095",
+      "pmid": "37240740",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, sections 3.2 Y-Maze Test before and after Tetrabenazine Treatment in 5XFAD Mice and 3.3 ELISA Test of Aβ Peptide in 5XFAD Mice, with Figures 4 and 5",
+    "evidence_quote": "The administration of TBZ at the selected dose and therapeutic regimen in 5XFAD in male and female mice showed no significant effect in behavioral tests using the Y-maze and the ELISA immunoassay of Aβ40."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2023-04"
+  },
+  "summary": "Small controlled experiment in 5XFAD mice: tetrabenazine 0.125 mg by oral gavage three times a week for 3 months from 2 months of age gave no statistically significant difference in Y-maze alternation or brain amyloid beta 40 against water (published paper).",
+  "claim": "Tetrabenazine, 0.125 mg given by oral gavage three times a week for 3 months from 2 months of age, improves working memory measured by Y-maze spontaneous alternation and lowers brain amyloid beta 40 in male and female 5XFAD mice.",
+  "tested_on": {
+    "description": "Male and female 5XFAD mice, which carry human amyloid precursor protein and presenilin 1 transgenes with 5 familial Alzheimer's disease mutations, and wild-type mice of both sexes. Treatment started at 2 months of age and ran for 3 months. In total 11 male and 13 female mice were used.",
+    "sample_size": 13,
+    "sample_unit": "5XFAD mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment with a water-treated control group. Tetrabenazine 0.125 mg, suspended in 50 microlitres of phosphate-buffered saline with 2% corn flour, was given by oral gavage three times a week for 3 months; control mice had only water in their diet. Of 24 mice, 13 were 5XFAD, 8 of them control and 5 given the drug, and 11 were wild-type, 5 control and 6 given the drug. Working memory was measured as correct alternations in a 6 minute Y-maze spontaneous alternation test, run before treatment and again 3 months later. Amyloid beta 40 was measured by ELISA in one brain hemisphere of 8 of the 24 mice, the ones the authors picked on their Y-maze performance, in three technical replicates. Y-maze comparisons within a group used a paired t-test, comparisons between groups a non-paired t-test, and the ELISA an unpaired Wilcoxon test, each group split by sex and genotype.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in Y-maze correct alternations in any comparison involving tetrabenazine, either within a group before and after treatment or between groups. The only statistically significant change was a fall in correct alternations in water-treated wild-type female mice between the two tests, p-value = 0.03. Amyloid beta 40 by ELISA showed no statistically significant difference in any comparison. The paper reports trends, without a test, that go in different directions in the two sexes, and its own sections disagree about the males: the results section says amyloid beta 40 was lower in tetrabenazine-treated 5XFAD male mice than in water-treated 5XFAD males, while the discussion says it was higher. Both sections report a trend to lower amyloid beta 40 in treated female mice. In the same paper's in vitro assay tetrabenazine did not inhibit BACE1 but increased its enzymatic activity, which the authors read as pointing to amyloid beta accumulation. The authors conclude that tetrabenazine showed no significant effect as a potential treatment for Alzheimer's disease, while also stating that the mouse results are preliminary, with one concentration and a very small sample, so that no conclusions can be drawn."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "tetrabenazine",
+    "drug repurposing",
+    "5XFAD mice",
+    "amyloid beta 40",
+    "Y-maze"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "tetrabenazine"
+    },
+    {
+      "type": "model",
+      "name": "5XFAD mouse"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta 40"
+    },
+    {
+      "type": "method",
+      "name": "Y-maze spontaneous alternation test"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/37240740/"
+  },
+  "id": "DF000000058589",
+  "url": "https://deepfind.com/r/DF000000058589",
+  "content_hash": "sha256:9b07e97a1ae65e53df6d67422eec9ed337a41c95c176a9978e60f94efc5ebf98",
+  "field": "Medicine"
+}

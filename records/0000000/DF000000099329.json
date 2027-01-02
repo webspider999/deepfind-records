@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "It covers one cohort, a two-year interval, one verbal memory score and two average scan measures of the fornix. It does not cover people who already had Alzheimer's disease, or other nerve bundles. The authors say that the scan measures may have been affected by surrounding spinal fluid, that not all participants would go on to develop Alzheimer's disease, and that the subgroup results rest on small samples. The paper's text gives no interval for the null result."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7647989",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7647989/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Verbal memory and hippocampal volume predict subsequent fornix microstructure in those at risk for Alzheimer's disease.",
+      "authors": "Yu J, Lee TMC, Alzheimer’s Disease Neuroimaging Initiative",
+      "journal": "Brain imaging and behavior",
+      "year": "2020",
+      "doi": "10.1007/s11682-019-00183-8",
+      "pmid": "31494824",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Cross-lagged analyses of fornix WM and memory",
+    "evidence_quote": "However, the reverse associations were not significant; Fornix FA and MD at baseline did not significantly predict ADNI-MEM at follow-up (ps ≥ .741), after controlling for baseline ADNI-MEM."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020-12"
+  },
+  "summary": "In 115 people at risk for Alzheimer's disease (ADNI), brain-scan measures of the fornix, a memory-related nerve bundle, did not significantly predict memory two years later once memory at the start was allowed for (ps ≥ .741); poorer memory did predict a worse fornix (published paper).",
+  "claim": "In people without dementia who are at risk for Alzheimer's disease, worse fornix microstructure on a diffusion MRI scan (lower fractional anisotropy or higher mean diffusivity) predicts lower verbal memory scores two years later, beyond memory at the start.",
+  "tested_on": {
+    "description": "115 participants (61 men, 54 women, mean age 73.1) of the Alzheimer's Disease Neuroimaging Initiative (ADNI) in the phases ADNI GO and ADNI 2. At the start 68 had mild cognitive impairment due to Alzheimer's disease and 47 were cognitively normal but had low amyloid-beta in spinal fluid, a copy of the APOE ε4 gene, or later converted.",
+    "sample_size": 115,
+    "sample_unit": "people at risk for Alzheimer's disease (98 with valid diffusion scans at both times)"
+  },
+  "method": {
+    "description": "Cohort study of already collected ADNI data, with scans and tests at the start and two years later. Fractional anisotropy and mean diffusivity of the fornix came from diffusion MRI, and memory from a combined score of verbal memory tests (ADNI-MEM). Cross-lagged structural equation models tested both directions at once, adjusted for the starting value, age, sex and education. Missing scan data were handled statistically: 98 of the 115 had valid diffusion scans at both times.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that fornix fractional anisotropy and mean diffusivity at the start did not significantly predict memory two years later (ps ≥ .741), after allowing for memory at the start. The other direction was significant: poorer memory at the start predicted a worse fornix two years later (ps ≤ .046), though for mean diffusivity this was no longer significant in some subgroups (p = .148 in 108 people, p = .058 in 94), and in 40 people without abnormal amyloid it was not significant for either measure (ps ≥ .091). A smaller hippocampus at the start also predicted a worse fornix (ps ≤ .002) and poorer memory (β = .14, p = .007). The fornix did not significantly predict later hippocampal volume in the whole group (ps ≥ .172). It did so for fractional anisotropy in 68 people with both abnormal amyloid and abnormal tau (p = .025), and for mean diffusivity in 40 people without abnormal amyloid (p = .027). The authors conclude that the fornix changes late, after memory and hippocampal volume have declined, and that this limits its use in early detection."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "fornix",
+    "diffusion tensor imaging",
+    "mild cognitive impairment",
+    "ADNI",
+    "prediction"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Diffusion tensor imaging of the fornix"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31494824/"
+  },
+  "id": "DF000000099329",
+  "url": "https://deepfind.com/r/DF000000099329",
+  "content_hash": "sha256:ba122a6bb862e0baa425d0b479f6e91fc7bb4da8dac0e4cad2234ec32d71736e",
+  "field": "Medicine"
+}

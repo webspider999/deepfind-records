@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say that non-significant findings should not be read as evidence of absence. The study had at least 80% power only for large effects (odds ratio about 2.2 or more) and 19 to 30% power for an odds ratio of 1.5. Telomere length was not measured. Patients with the mutation were compared with unrelated people without dementia, not with other mutation carriers, so it does not show whether the variants change age at onset or course. It covers one mutation, one region and five variants."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13214640",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13214640/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Regulatory Variation at TERT and TERC Shows Limited Association with Early-Onset Alzheimer's Disease in Carriers of the Mexican Founder Mutation PSEN1 A431E.",
+      "authors": "Gazcón-Rivas CP, Roa-Bruzón IY, Duany-Almira LF, Valdéz-Gaxiola CA, Dumois-Petersen S, Figuera-Villanueva LE et al.",
+      "journal": "Medical sciences (Basel, Switzerland)",
+      "year": "2026",
+      "doi": "10.3390/medsci14020228",
+      "pmid": "42201020",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; numbers in full text, section 3.4, Tables 3 to 7",
+    "evidence_quote": "Overall, common regulatory variants in TERT did not show strong independent effects on EOAD susceptibility in PSEN1 A431E carriers."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-04"
+  },
+  "summary": "Five common variants in the telomere genes TERT and TERC showed no significant allele-level association with early-onset Alzheimer's disease in 69 Mexican carriers of the PSEN1 A431E mutation against 179 controls; one TERC genotype was more common in patients (p = 0.0002) (published paper).",
+  "claim": "Common variants of the telomere maintenance genes TERT (rs2242652, rs2853677, rs2736100, rs10069690) and TERC (rs12696304) are associated with early-onset Alzheimer's disease in carriers of the PSEN1 A431E mutation from Western Mexico, compared with people without dementia.",
+  "tested_on": {
+    "description": "69 people from Western Mexico with early-onset Alzheimer's disease who carry the inherited PSEN1 A431E mutation (median age at onset 42 years), and 179 unrelated controls from the same region without dementia or mild cognitive impairment (median age 47 years).",
+    "sample_size": 248,
+    "sample_unit": "people (69 patients with the PSEN1 A431E mutation, 179 controls)"
+  },
+  "method": {
+    "description": "Cross-sectional case-control genetic study. DNA from blood was typed for five variants chosen for earlier links to telomere length. Telomeres are the protective ends of chromosomes. Allele and genotype frequencies were compared with chi-square or Fisher's exact tests, as odds ratios under several inheritance models. The methods name a Bonferroni correction for the number of variants. Multivariable regression was not done because personal data were incomplete; the TERC result was adjusted for sex and age by stratified analysis.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant allele-level association for any of the five variants. Allele odds ratios for the four TERT variants ran from 0.75 (95% interval 0.48 to 1.16, p = 0.1913, rs2853677) to 1.18 (0.75 to 1.87, p = 0.4760, rs10069690), and the TERC variant gave 1.21 (0.81 to 1.80, p = 0.3439). Two genotype results were significant. The GC genotype of the TERC variant was more common in patients (57.97% against 28.49%, odds ratio 3.47, 1.81 to 6.63, p = 0.0002), while the GG genotype was not (1.00, 0.43 to 2.35). GC and GG taken together were also more common in patients (2.33, 1.27 to 4.26, p = 0.0062), and the TERC association stayed significant after stratified adjustment for sex and age (5.42, 1.23 to 23.82, p = 0.013). The GG genotype of the TERT variant rs2853677 was found in 0 patients and 22 controls (p = 0.0478). The authors call these findings nominal, preliminary or exploratory. They conclude that common TERT variants did not show strong independent effects, and that the TERC region deserves further study."
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "early-onset Alzheimer's disease",
+    "PSEN1",
+    "TERT",
+    "TERC",
+    "telomere",
+    "genetic association",
+    "Mexico"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "TERT"
+    },
+    {
+      "type": "gene",
+      "name": "TERC"
+    },
+    {
+      "type": "gene",
+      "name": "PSEN1"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42201020/"
+  },
+  "id": "DF000000073139",
+  "url": "https://deepfind.com/r/DF000000073139",
+  "content_hash": "sha256:b1bbe08f31b2fdc79dd59034d31ca5250486e74b018c3d3d4b9025468ccc1677",
+  "field": "Medicine"
+}

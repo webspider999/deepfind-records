@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The dilatation test was done on isolated artery segments outside the body, in 3 to 6 mice per group, at one dose and one route, in two age cohorts of one mouse line. It does not show what happens to blood vessels in people. The worsening may be specific to mice that carry transforming growth factor-beta 1 driven vessel pathology, since pioglitazone did not change the reactivity of wild-type vessels and earlier work in amyloid-only and TGF-only mice reported recovery. Other doses, shorter treatment and in-body measures of vessel reactivity were not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3715495",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3715495/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Pioglitazone improves reversal learning and exerts mixed cerebrovascular effects in a mouse model of Alzheimer's disease with combined amyloid-β and cerebrovascular pathology.",
+      "authors": "Papadopoulos P, Rosa-Neto P, Rochford J, Hamel E",
+      "journal": "PloS one",
+      "year": "2013",
+      "doi": "10.1371/journal.pone.0068612",
+      "pmid": "23874687",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Pioglitazone effects on brain vessel reactivity and fibrosis; values in Table 1 and Table 2",
+    "evidence_quote": "However, pioglitazone significantly deteriorated the dilatory responses to ACh and CGRP, resulting in no dilatation and weak contractile responses at high agonist concentrations (Figure 3A)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "Pioglitazone 20 mg/kg/day in chow did not restore the weakened dilatation of brain arteries to acetylcholine and CGRP in A/T mice carrying both amyloid and cerebrovascular pathology, but made it worse, with dilatation turning into weak constriction (published paper).",
+  "claim": "Pioglitazone 20 mg/kg/day in chow, for 6 months in adult mice or 3 months in aged mice, restores the dilatation of middle cerebral artery segments to acetylcholine and calcitonin gene-related peptide in A/T mice that carry amyloid and transforming growth factor-beta 1 pathology, compared with untreated A/T mice.",
+  "tested_on": {
+    "description": "Bitransgenic A/T mice on a C57BL/6J background overexpressing human APPSwe,Ind and a constitutively active transforming growth factor-beta 1, with wild-type littermates. Adult cohort 12 months old at endpoint, aged cohort 18 to 21 months old. Males and females evenly distributed in each group. The vessel study used 3 to 6 mice per group in the adult cohort and 3 to 4 in the aged cohort."
+  },
+  "method": {
+    "description": "Controlled animal experiment. Pioglitazone 20 mg/kg/day was given in chow for 6 months (adult cohort, 8 to 11 mice per group) or 3 months (aged cohort, 5 to 7 mice per group); control mice ate plain chow. After the live tests, middle cerebral artery segments 40 to 70 microns wide were cannulated, pressurised at 60 mm Hg and superfused with oxygenated Krebs solution. Dilatation to acetylcholine and calcitonin gene-related peptide was measured on vessels pre-constricted with serotonin, along with the nitric oxide donor sodium nitroprusside, constriction to endothelin-1 and serotonin, and the diameter fall under nitric oxide synthase inhibition with L-NNA. Groups were compared by two-way analysis of variance with a Newman-Keuls post-hoc test.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that untreated A/T mice already had weaker maximal dilatation to acetylcholine than wild-type mice (adult 23.7 plus or minus 3.6 percent against 51.2 plus or minus 2.5 percent, p < 0.001). After pioglitazone the adult A/T response became a weak constriction (minus 3.1 plus or minus 3.6 percent, p < 0.001 against untreated A/T mice). The response to calcitonin gene-related peptide fell from 31.9 plus or minus 3.2 percent to minus 0.4 plus or minus 2.0 percent (p < 0.001). In aged A/T mice the same responses fell from 26.0 plus or minus 1.3 to 16.0 plus or minus 2.2 percent and from 25.3 plus or minus 1.4 to 9.9 plus or minus 2.1 percent (p < 0.001). Constriction to endothelin-1 and serotonin was unchanged, so smooth muscle was intact, and agonist potencies were comparable where they were determined, which excludes acetylcholine and calcitonin gene-related peptide in treated A/T mice. Dilatation to the nitric oxide donor sodium nitroprusside also fell in treated adult A/T mice, from 59.5 plus or minus 3.2 to 15.5 plus or minus 10.1 percent, with small constrictions at low concentrations. Measures that went the other way: pioglitazone restored baseline nitric oxide synthesis fully in adult and partly in aged A/T mice. It also normalised the blood flow response to whisker stimulation at both ages and improved the glucose uptake response in aged mice (6.4 plus or minus 1.3 against 1.3 plus or minus 1.1 percent activation ratio untreated). Cortical astroglial and hippocampal microglial activation fell at both ages, while reversal learning improved in the adult cohort only; spatial learning and memory were not rescued at either age. The authors state that recovery of cerebrovascular reactivity was anticipated and that the impaired dilatations were instead aggravated."
+  },
+  "failure_type": "opposite_result",
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "pioglitazone",
+    "PPAR gamma agonist",
+    "cerebrovascular reactivity",
+    "A/T mice",
+    "animal study"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "pioglitazone"
+    },
+    {
+      "type": "protein",
+      "name": "peroxisome proliferator-activated receptor gamma"
+    },
+    {
+      "type": "model",
+      "name": "APPSwe,Ind and TGF-beta1 bitransgenic A/T mouse"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/23874687/"
+  },
+  "id": "DF000000080996",
+  "url": "https://deepfind.com/r/DF000000080996",
+  "content_hash": "sha256:52d8b20c05f05024d8d4a9c229404729f2886723bd3365be0928913d00e1c76c",
+  "field": "Medicine"
+}

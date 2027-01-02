@@ -1,0 +1,95 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call it a pilot study with relatively small groups. They calculated power only for odds ratios of 1.5 or higher, so a smaller association could have been missed. It covers one variant in people from one part of Italy, and the paper notes that an earlier study in Han Chinese people did find an association, with the G allele, while a smaller study in India did not. Blood levels were available for only part of the group. APOE genotype was known for only 30 patients and 40 controls. People with mild cognitive impairment were not studied."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4068058",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4068058/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "A pilot study evaluating the contribution of SLC19A1 (RFC-1) 80G>a polymorphism to Alzheimer's disease in Italian Caucasians.",
+      "authors": "Coppedè F, Tannorella P, Tognoni G, Bagnoli S, Bongioanni P, Nacmias B et al.",
+      "journal": "BioMed research international",
+      "year": "2014",
+      "doi": "10.1155/2014/608104",
+      "pmid": "24995314",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section 3.1 and Table 2",
+    "evidence_quote": "No difference in the distribution of allele and genotype frequencies was observed between AD patients and controls."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2014"
+  },
+  "summary": "In an Italian case-control pilot study of 192 patients and 186 controls, the 80G>A variant of the folate carrier gene SLC19A1 (RFC-1) was not significantly associated with sporadic late-onset Alzheimer's; the A allele made up 0.46 of alleles in patients and 0.47 in controls (published paper).",
+  "claim": "The c.80G>A variant (rs1051266) of the reduced folate carrier gene SLC19A1 (RFC-1) is associated with the risk of sporadic late-onset Alzheimer's disease in Italian Caucasians.",
+  "tested_on": {
+    "description": "192 patients with sporadic late-onset Alzheimer's disease (DSM-IV criteria, mean age 76.4) and 186 healthy controls without cognitive impairment or a family history of dementia (mean age 73.5). All were Caucasians from northern Tuscany and neighbouring areas in Italy, seen in Pisa and Florence.",
+    "sample_size": 378,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control genetic association study. Controls were matched for age, sex and origin. The variant was read from blood DNA. Allele and genotype frequencies were compared by chi-square tests and logistic regression, with and without adjustment for age and sex. The authors calculated 80% power to detect odds ratios of 1.5 or higher. Blood folate, homocysteine and vitamin B12 were measured in 104 patients and 64 controls.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association. The A allele made up 0.46 of alleles in patients and 0.47 in controls (adjusted odds ratio 0.98, 95% CI 0.72 to 1.32, P = 0.88). Against the GG genotype, the adjusted odds ratio was 0.97 (95% CI 0.58 to 1.62) for GA and 0.94 (95% CI 0.50 to 1.78) for AA, where 1 means equal odds. Genotype was not significantly associated with folate (P = 0.51), homocysteine (P = 0.55) or vitamin B12 (P = 0.63) either. Folate itself was lower in patients than in controls after adjustment (P = 0.04). The authors conclude that the results do not support the variant as an independent risk factor for sporadic Alzheimer's disease in Italian Caucasians. They ask for a large prospective study to confirm this.",
+    "p_value": 0.88,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease, A allele against G allele, adjusted for age and sex (above 1 means higher odds with A)",
+      "value": 0.98,
+      "interval_low": 0.72,
+      "interval_high": 1.32,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "genetic association",
+    "folate metabolism",
+    "Italy"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "SLC19A1 (RFC-1) rs1051266"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/24995314/"
+  },
+  "id": "DF000000082645",
+  "url": "https://deepfind.com/r/DF000000082645",
+  "content_hash": "sha256:c1123635425ac94b2b963851259107a68cdfc062a00631e45c353f2153fe3242",
+  "field": "Medicine"
+}

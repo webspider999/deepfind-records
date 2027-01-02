@@ -1,0 +1,100 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers one score of 32 variants, European ancestry and sporadic early-onset disease only. Newer scores with more variants were not tested. The authors say that sample size is a limiting factor and that more subtle effects might be seen in a larger early-onset cohort. The result does not mean that early-onset disease has no genetic basis: the authors point to other genetic risk factors that this score does not capture."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12802089",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12802089/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Alzheimer's disease polygenic risk in early- and late-onset Alzheimer's disease.",
+      "authors": "Pentchev JV, Jackson T, Khan N, Rosewood TJ, Huang YN, Nho K et al.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "year": "2026",
+      "doi": "10.1002/alz.71066",
+      "pmid": "41532810",
+      "article_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.3 AD predictors",
+    "evidence_quote": "However, assessment of the model including both PGS_z_ and APOE ε4 showed that PGS_z_ was not associated with EOAD independent of APOE in the LEADS cohort, with the final model only including APOE ε4 (OR 1.71, p = 0.05)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-01"
+  },
+  "summary": "Genetic study in people of European ancestry: a polygenic score built for late-onset Alzheimer's disease was not a statistically significant predictor of early-onset Alzheimer's disease once APOE e4 carrier status was in the model (395 people, published paper).",
+  "claim": "A polygenic score for late-onset Alzheimer's disease predicts early-onset Alzheimer's disease against cognitively normal controls independent of APOE e4 carrier status, in people of European ancestry.",
+  "tested_on": {
+    "description": "People of European genetic ancestry in the LEADS study of sporadic early-onset Alzheimer's disease: 330 with amyloid-positive early-onset disease (mean age at onset 55.6) and similarly aged cognitively normal controls. Known carriers of disease-causing gene variants were left out. People with late-onset disease and controls from the ADNI study served for comparison.",
+    "sample_size": 395,
+    "sample_unit": "people in the LEADS case-control model"
+  },
+  "method": {
+    "description": "Case-control analysis of already collected LEADS and ADNI data. The score summed 32 common genetic variants with weights from an earlier study. Higher means more genetic risk. Logistic regression tested it as a predictor of case status, with and without APOE e4 carrier status. The score was also tested against age at onset, cognition, amyloid PET and spinal fluid markers.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that in LEADS the score alone showed a trend for early-onset disease (odds ratio 1.32, p = 0.060). With APOE e4 carrier status added, the score was not associated with early-onset disease, and only APOE e4 stayed in the model (odds ratio 1.71, p = 0.05). The score groups did not differ significantly in age at onset (p = 0.106) or in the MMSE test of cognition (p = 0.417). In ADNI the same score did predict late-onset disease beyond APOE e4 (odds ratio 1.62, p < 0.001). In LEADS a higher score was associated with higher spinal fluid SNAP-25, a synapse protein (p = 2.3 × 10^-5). Among early-onset patients it went with less amyloid on PET (r = -0.177, p = 0.005), while in the spinal fluid of LEADS participants overall, controls included, a higher score went with a lower Aβ42/40 ratio (uncorrected p = 0.03), which suggests more amyloid; the authors call these findings contradictory. The authors conclude that late-onset polygenic risk contributed minimally to early-onset disease but may still be biologically informative."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "early-onset Alzheimer's disease",
+    "polygenic score",
+    "genetics",
+    "APOE",
+    "LEADS",
+    "ADNI"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "Late-onset Alzheimer's disease polygenic score (PGS000026)"
+    },
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "condition",
+      "name": "Early-onset Alzheimer Disease"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/41532810/"
+  },
+  "id": "DF000000071296",
+  "url": "https://deepfind.com/r/DF000000071296",
+  "content_hash": "sha256:9eb2ce1de6e1c0fce3a2657991eea4d3711201e62e02c808a1e133fd9ff07032",
+  "field": "Medicine"
+}

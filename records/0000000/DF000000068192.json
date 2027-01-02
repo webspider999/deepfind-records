@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Covers only a first recorded concussion in young, active adults, not repeated concussions, older people or later dementia. The risk score came from people of European ancestry and may not carry over to others, which the authors call the main limitation. Time to return to play also depends on other injuries and on psychological factors that were not considered. The authors say low power may explain the APOE result. The many tests were not described as corrected for multiple testing. Brain scans were not used."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12152024",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12152024/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Association of Alzheimer's Disease Polygenic Risk Score with Concussion Severity and Recovery Metrics.",
+      "authors": "Dybing KM, McAllister TW, Wu YC, McDonald BC, Broglio SP, Mihalik JP et al.",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "year": "2025",
+      "doi": "10.1007/s40279-024-02150-w",
+      "pmid": "39821585",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusions; full text, section Results, Table 2",
+    "evidence_quote": "Our findings suggest high AD genetic risk is not associated with more severe concussions or poor recovery in young adults."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-06"
+  },
+  "summary": "Cohort study: a higher genetic risk score for Alzheimer's disease was not consistently associated with more severe concussion or slower recovery in US student athletes and military academy students (931 people, published paper).",
+  "claim": "Young adults with a higher polygenic risk score for Alzheimer's disease have more severe concussions or recover from them more slowly than those with a lower score.",
+  "tested_on": {
+    "description": "931 unrelated US college athletes and military service academy students with a first recorded concussion in the CARE Consortium study, about 20 years old on average, more men than women. 731 had European and 135 African genetic ancestry. None was studied for Alzheimer's disease itself.",
+    "sample_size": 931,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort data from the NCAA-DoD CARE Consortium. A published Alzheimer's disease polygenic risk score was calculated from 37 gene variants. Linear regression tested it against days to being free of symptoms, days to return to play, number and severity of symptoms (SCAT), balance errors (BESS) and a short cognitive test (SAC). Recovery was analysed separately in people who returned to play in under 24 days and in those who took longer. Results by APOE genotype were compared in 900 people.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant association between the risk score and any of the four severity measures in the full sample: balance errors p = 0.502, cognitive test p = 0.546, symptom severity p = 0.688, number of symptoms p = 0.580. Symptom scores were available for 471 people. In those who returned to play in under 24 days, a higher score went with a longer time to return, 0.412 days per standard deviation (95% CI 0.055 to 0.769, p = 0.024). This was no longer significant after adjustment for ancestry, sex, loss of consciousness and military or civilian origin (p = 0.054). In those who took longer to return, the score was not associated with that time (p = 0.778). Time to being free of symptoms was not significantly associated (p = 0.062 and p = 0.664 in the two recovery groups). In people of African ancestry a higher score went with fewer symptoms (p = 0.028), against the expected direction. Severity and recovery did not differ significantly by APOE genotype. The authors conclude that Alzheimer's genetic risk is unlikely to be strongly associated with concussion severity or recovery in this sample."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "polygenic risk score",
+    "concussion",
+    "APOE",
+    "young adults"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Alzheimer's disease polygenic risk score"
+    },
+    {
+      "type": "condition",
+      "name": "Brain Concussion"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39821585/"
+  },
+  "id": "DF000000068192",
+  "url": "https://deepfind.com/r/DF000000068192",
+  "content_hash": "sha256:60c1777cd8e9373147652ecc472f531785521b915f6fa53ab3ed7450179c4647",
+  "field": "Medicine"
+}

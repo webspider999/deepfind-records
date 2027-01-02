@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The genetic variants were only weakly tied to periodontitis, and the authors say that this pulls estimates towards no association and that a small effect may have been missed. The two periodontitis studies shared no variants, possibly because they defined the disease differently. The method reflects an average lifetime risk, so it does not show whether gum disease in a certain period of life matters. The study does not test infection with Porphyromonas gingivalis directly, treatment of periodontitis or people of other ancestry."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC6980529",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6980529/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Mixed evidence for the relationship between periodontitis and Alzheimer's disease: A bidirectional Mendelian randomization study.",
+      "authors": "Sun YQ, Richmond RC, Chen Y, Mai XM",
+      "journal": "PloS one",
+      "year": "2020",
+      "doi": "10.1371/journal.pone.0228206",
+      "pmid": "31978120",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract; full text, section Results and Table 1",
+    "evidence_quote": "In summary, we did not find convincing evidence to support periodontitis being a causal factor for the development of AD."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "A Mendelian randomisation study in people of European ancestry tested whether genetically predicted chronic periodontitis raises the risk of Alzheimer's disease, and a weak association seen with five genetic variants was not confirmed with seven other variants (published paper).",
+  "claim": "Genetically predicted chronic periodontitis raises the risk of Alzheimer's disease in people of European ancestry.",
+  "tested_on": {
+    "description": "Summary data from published genome-wide studies in people of European ancestry: periodontitis (4,924 cases and 7,301 controls in the first study, 12,289 cases and 22,326 controls in the second) and clinically diagnosed Alzheimer's disease (21,982 cases and 41,944 controls)."
+  },
+  "method": {
+    "description": "Two-sample Mendelian randomisation. Five genetic variants from the first periodontitis study were used as stand-ins for periodontitis, and seven non-overlapping variants from the second study were used to validate the result. The main estimate came from the inverse-variance weighted method, with weighted median, MR-Egger and MR-RAPS as checks. The reverse direction, Alzheimer's disease to periodontitis, was tested with 20 variants from a larger Alzheimer's data set (30,344 cases and 52,427 controls).",
+    "design": "Mendelian randomisation"
+  },
+  "outcome": {
+    "description": "The published paper reports a weak association of genetically predicted periodontitis with a higher risk of Alzheimer's disease with the five variants (odds ratio 1.10, 95% CI 1.02 to 1.19, P = 0.02). The MR-RAPS method agreed (P = 0.02), the weighted median (1.08, 95% CI 0.98 to 1.20) and MR-Egger (0.97, 95% CI 0.68 to 1.39) were not statistically significant. In the validation with the seven other variants there was no statistically significant association (odds ratio 0.97, 95% CI 0.87 to 1.08, P = 0.59). In the reverse direction the odds ratio was 1.00 (95% CI 0.96 to 1.04, P = 0.85). The authors conclude that they did not find convincing evidence to support periodontitis being a causal factor for the development of Alzheimer's disease."
+  },
+  "failure_type": "null_result",
+  "failure_degree": "partial",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "periodontitis",
+    "Mendelian randomisation",
+    "genetics",
+    "risk factors"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Genetically predicted chronic periodontitis"
+    },
+    {
+      "type": "method",
+      "name": "Mendelian randomisation"
+    },
+    {
+      "type": "condition",
+      "name": "Periodontitis"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/31978120/"
+  },
+  "id": "DF000000096322",
+  "url": "https://deepfind.com/r/DF000000096322",
+  "content_hash": "sha256:66bd93182d5666c80a3b31073323d47f8e74d6e8465683ba5ba002068f88bc0c",
+  "field": "Medicine"
+}

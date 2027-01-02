@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The study was small. The authors state that it had 27% power to detect differences in C3435T genotypes between Alzheimer's disease and controls, and that 173 people per group would be needed for 80% power. A true difference is therefore not ruled out. It covers three variants of one gene in very old, almost all Caucasian patients of one clinic. P-glycoprotein amount or function in the brain was not measured. The authors say it is not clear whether these variants change its function at the blood-brain barrier."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC1586192",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1586192/",
+    "licence": "CC BY 2.0",
+    "original_labels": {
+      "title": "ABCB1 genotypes and haplotypes in patients with dementia and age-matched non-demented control patients.",
+      "authors": "Frankfort SV, Doodeman VD, Bakker R, Tulner LR, van Campen JP, Smits PH et al.",
+      "journal": "Molecular neurodegeneration",
+      "year": "2006",
+      "doi": "10.1186/1750-1326-1-13",
+      "pmid": "16999857",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Findings, results paragraph on Hardy Weinberg Equilibrium and frequencies; numbers in Table 1",
+    "evidence_quote": "No statistical differences were observed for genotype data, allele frequencies and haplotype data between patients with dementia and age-matched controls, nor between patients with different types of dementia and age-matched controls."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2006-09"
+  },
+  "summary": "Small Dutch case-control study with low power (27% for one variant): three common variants of the ABCB1 gene, which makes P-glycoprotein, did not differ significantly in frequency between people with dementia, including Alzheimer's disease, and controls without dementia (published paper).",
+  "claim": "Genotype, allele or haplotype frequencies of the ABCB1 variants C1236T, G2677T/A and C3435T differ between elderly people with dementia, including Alzheimer's disease, and age-matched people without dementia.",
+  "tested_on": {
+    "description": "154 people seen at the geriatric day clinic of the Slotervaart Hospital in Amsterdam, the Netherlands: 48 with Alzheimer's disease, 19 with vascular dementia, 26 with other dementia, 20 with mild cognitive impairment and 41 controls without cognitive impairment. Mean age was 81.7 years and 98.1% were Caucasian.",
+    "sample_size": 154,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Case-control genetic study. DNA from blood was sequenced for C1236T, G2677T/A and C3435T. Haplotypes, the combinations of the three variants, were inferred in 148 people. Frequencies were compared by chi-square tests with Bonferroni correction for multiple testing. Logistic regression checked whether the APOE e4 allele was a confounder. The authors also calculated the power of the Alzheimer's comparison.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference in genotype, allele or haplotype frequencies between patients with dementia and controls, or between any dementia type and controls. It gives no p-values for this. The T allele frequency of C1236T was 0.490 in Alzheimer's disease and 0.463 in controls. For G2677T/A it was 0.479 and 0.488, and for C3435T 0.625 and 0.561. The most common haplotype (T-T-T) had a frequency of 0.448 in Alzheimer's disease and 0.434 in controls. APOE e4 did not appear as a confounder. The authors conclude that these genotypes are \"presently not useful as a biomarker for dementia\"."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "ABCB1",
+    "P-glycoprotein",
+    "genetic association",
+    "blood-brain barrier"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "ABCB1"
+    },
+    {
+      "type": "protein",
+      "name": "P-glycoprotein"
+    },
+    {
+      "type": "condition",
+      "name": "Dementia"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/16999857/"
+  },
+  "id": "DF000000077116",
+  "url": "https://deepfind.com/r/DF000000077116",
+  "content_hash": "sha256:4924700d176d9270904f1d89909c40ce154126c13fe28a655a4c960d34ab6115",
+  "field": "Medicine"
+}

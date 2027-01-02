@@ -1,0 +1,102 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Only one dose, 1 mg/kg, given just before each session rather than over weeks, so a longer course or another dose is not covered. The mice were male only and tested at 3 months, before plaques form in this line, so the result does not cover older animals with established pathology, as the authors themselves suggest. Memory was judged by a single probe trial 4 hours after training, so longer-term retention is untested. With 9 to 11 mice per behaviour group, and only 3 or 4 per group for cell proliferation, small effects cannot be ruled out, and the paper reports neither a measure of effect size nor a confidence interval for the drug comparison. Animal work does not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC3766554",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3766554/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "Effects of an alpha7 nicotinic receptor agonist and stress on spatial memory in an animal model of Alzheimer's disease.",
+      "authors": "Vicens P, Ribes D, Heredia L, Torrente M, Domingo JL",
+      "journal": "BioMed research international",
+      "year": "2013",
+      "doi": "10.1155/2013/952719",
+      "pmid": "24058919",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3 Results, first paragraph; retention results in the same section and the abstract",
+    "evidence_quote": "Moreover, there was no significant effect of drug treatment on the latency to escape the platform in any group."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2013"
+  },
+  "summary": "Controlled animal experiment: PNU-282987 at 1 mg/kg showed no statistically significant effect on water maze escape latency or on retention in 3 month old male APPswe and PSEN1 transgenic Alzheimer's model mice, 9 or 10 per group, though the authors read it as improved acquisition (published paper).",
+  "claim": "The selective alpha7 nicotinic acetylcholine receptor agonist PNU-282987, 1 mg/kg injected into the abdomen before each test session, improves spatial learning and memory in male B6C3-Tg (APPswe, PSEN1De9) 85dB/J mice aged 3 months. Learning is measured as escape latency in the Morris water maze over 5 days and memory as time in the target quadrant in a probe trial, against saline-treated transgenic mice.",
+  "tested_on": {
+    "description": "Male mice from Charles River, 38 wild type and 39 B6C3-Tg (APPswe, PSEN1De9) 85dB/J transgenic, which carry a chimeric amyloid precursor protein with the Swedish mutation and mutant human presenilin 1. They arrived at 2 months of age and were tested at 3 months, before the age of 6 to 7 months at which this line deposits amyloid beta and well before the cognitive impairment reported at 12 months. No female mice were used.",
+    "sample_size": 9,
+    "sample_unit": "mice in the transgenic drug group (9 to 11 mice in each of the eight groups)"
+  },
+  "method": {
+    "description": "Controlled animal experiment with eight groups, 9 to 11 mice each: wild type or transgenic, restraint stress or none, and PNU-282987 1 mg/kg or 0.9 percent saline, all injected into the abdomen just before the behavioural tests. Restraint stress was 30 minutes three times a day for 30 days, with 3 hours between sessions. Mice then ran the Morris water maze, 4 trials a day for 5 consecutive days with 60 seconds to find a hidden platform, followed 4 hours after the last trial by a 60 second probe trial without the platform. Escape latency, distance and swimming speed were tracked by video, and time in the target quadrant was compared with the mean time in the other three quadrants. Analysis was a three-way ANOVA of genotype by stress by drug with Tukey post hoc tests, Student t-tests for transgenic against matched wild type groups, and nonparametric tests for cell proliferation, with p below 0.05 counted as significant. In 3 or 4 mice per group, BrdU at 100 mg/kg a day for 2 days labelled new hippocampal cells, counted by stereology in the granular cell layer and hilus.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports no significant effect of drug treatment on escape latency in any group during the 5 acquisition days, and no significant effect of chronic stress on escape latency in either genotype. Saline-treated transgenic mice took significantly longer to reach the platform than matched wild type mice, both without stress, p = 0.015, and with stress, p = 0.038. In the probe trial there was a genotype by stress by drug interaction, F(3,13) = 4.679, p = 0.020, and wild type and transgenic mice given the drug differed in time in the target quadrant, t = 2.088, p = 0.044. Comparing the target quadrant with the other three quadrants, a preference emerged in stressed wild type mice, p = 0.025, drug-treated wild type mice, p = 0.011, and stressed wild type mice given the drug, p less than 0.001, but in no transgenic group and in no unstressed saline-treated wild type group. New cell proliferation showed no statistically significant differences between groups. The authors state in the abstract that no clear effects of the drug on acquisition in transgenic mice were detected, and that no changes were noted in transgenic mice on retention. In the discussion they say the drug removed the learning difference between transgenic and wild type mice, so that \"PNU is able to improve acquisition in transgenic mice\". They add that this should be more accurately evaluated, with a longer course of the drug or older animals."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "PNU-282987",
+    "alpha7 nicotinic acetylcholine receptor",
+    "Morris water maze",
+    "restraint stress",
+    "hippocampal neurogenesis",
+    "transgenic mice"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "PNU-282987"
+    },
+    {
+      "type": "protein",
+      "name": "alpha7 nicotinic acetylcholine receptor"
+    },
+    {
+      "type": "model",
+      "name": "B6C3-Tg (APPswe, PSEN1De9) 85dB/J mouse"
+    },
+    {
+      "type": "organism",
+      "name": "Mus musculus"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/24058919/"
+  },
+  "id": "DF000000081287",
+  "url": "https://deepfind.com/r/DF000000081287",
+  "content_hash": "sha256:36c1edb046ba7324054b33814f5d10b5541cb2a835ce7ce888223f5323fb06d7",
+  "field": "Medicine"
+}

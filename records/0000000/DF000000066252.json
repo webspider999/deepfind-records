@@ -1,0 +1,99 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result is for people with type 2 diabetes and overweight or obesity, most of them younger than 65 years at baseline. The authors say this is before significant amyloid accumulation occurs in most people, so an association later in life cannot be ruled out. Cognition was not assessed at baseline. The outcome was cognitive impairment of any cause, not confirmed Alzheimer's disease. Plasma pTau-217, which the authors call a better marker of brain amyloid, was not measured. The study does not test how well these markers support a diagnosis in people with symptoms."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC11803481",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11803481/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Alzheimer Disease Blood Biomarkers and Cognition Among Individuals With Diabetes and Overweight or Obesity.",
+      "doi": "10.1001/jamanetworkopen.2024.58149",
+      "pmid": "39913137"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, Results, Tables 2 and 3",
+    "evidence_quote": "Increasing baseline BBM levels were not associated with any cognitive composite z score."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025"
+  },
+  "summary": "Cohort study in US adults with type 2 diabetes and overweight or obesity: baseline plasma amyloid beta, pTau-181, GFAP and NfL were not significantly associated with cognition 8 to 12 years later, though rising GFAP and NfL were (758 people, published paper).",
+  "claim": "In adults with type 2 diabetes and overweight or obesity, a single baseline measurement of plasma amyloid beta 42/40 ratio, pTau-181, GFAP or NfL is associated with cognitive test scores and with mild cognitive impairment or probable dementia 8 to 12 years later.",
+  "tested_on": {
+    "description": "758 adults with type 2 diabetes and overweight or obesity from the Look AHEAD trial, recruited at 16 clinical sites in the US. Mean age at baseline 61.5 years, 55.9% women, mean body mass index 34.8. 297 were later judged to have cognitive impairment.",
+    "sample_size": 758,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cohort study in people from a finished randomised trial of an intensive lifestyle intervention against diabetes support and education. Plasma amyloid beta 40 and 42, pTau-181, GFAP and NfL were measured with Simoa assays at baseline and 8 to 12 years later. Mixed-effects models related them to a composite score of cognitive tests (z score, higher is better). Logistic regression related them to mild cognitive impairment or probable dementia as judged by a masked expert panel. Models were adjusted for trial arm, age, sex, race, education, APOE ε4, kidney function and other health factors.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that no baseline marker was significantly associated with the cognitive composite score: amyloid beta 42/40 ratio β = 0.047 (SE 0.032, P = .14), pTau-181 0.033 (0.031, P = .29), NfL -0.022 (0.035, P = .53), GFAP -0.016 (0.034, P = .64). Nor was any associated with mild cognitive impairment or probable dementia. Odds ratios (95% confidence interval) were 0.91 (0.77 to 1.07) for the ratio, 0.95 (0.81 to 1.12) for pTau-181, 1.16 (0.97 to 1.38) for NfL and 1.15 (0.97 to 1.38) for GFAP. Change over time gave a different picture for two markers: rising NfL (odds ratio 1.10, 1.03 to 1.18) and rising GFAP (1.25, 1.10 to 1.42) were associated with higher odds of impairment and with worse scores (P = .01 and P < .001), while change in the amyloid ratio (P = .88 for scores) and in pTau-181 (P = .31) was not. The authors conclude that increasing NfL and GFAP may be important biomarkers of cognitive change in this group."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "blood biomarkers",
+    "type 2 diabetes",
+    "obesity",
+    "cognitive decline",
+    "pTau-181",
+    "GFAP",
+    "neurofilament light"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "Amyloid beta 42/40 ratio in plasma"
+    },
+    {
+      "type": "protein",
+      "name": "Phosphorylated tau 181 in plasma"
+    },
+    {
+      "type": "protein",
+      "name": "Glial fibrillary acidic protein in plasma"
+    },
+    {
+      "type": "protein",
+      "name": "Neurofilament light chain in plasma"
+    },
+    {
+      "type": "condition",
+      "name": "Diabetes Mellitus, Type 2"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/39913137/"
+  },
+  "id": "DF000000066252",
+  "url": "https://deepfind.com/r/DF000000066252",
+  "content_hash": "sha256:de46da7b6f89e3a4b1d86c592cbdfb2af04430e4becc4c839849039703fdd010",
+  "field": "Medicine"
+}

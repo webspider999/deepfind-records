@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "There was no healthy control group, so the result does not show whether these cytokines differ between patients and healthy people. The comparison between amyloid groups was not adjusted for age, though the groups differed in age. The paper gives no confidence intervals for it, and the authors call the sample size limited. It covers nine cytokines at one time point in one clinic, not blood levels or change over time."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8186140",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186140/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Associations of cerebrospinal fluid amyloidogenic nanoplaques with cytokines in Alzheimer's disease.",
+      "authors": "Aksnes M, Aass HCD, Tiiman A, Edwin TH, Terenius L, Bogdanović N et al.",
+      "journal": "Translational neurodegeneration",
+      "year": "2021",
+      "doi": "10.1186/s40035-021-00244-3",
+      "pmid": "34099032",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, Cytokine levels between amyloid groups, and Table 2",
+    "evidence_quote": "There were no significant differences in the levels of cytokines or the detectability of the dichotomised markers between the amyloid groups (P > 0.05)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-06"
+  },
+  "summary": "In a cross-sectional study at a Norwegian memory clinic, none of nine inflammation proteins (cytokines) in spinal fluid differed significantly between 62 patients with and 49 without amyloid pathology, though three were lower or less often detectable with more amyloid-like clumps (published paper).",
+  "claim": "Cerebrospinal fluid levels of cytokines (eotaxin-1, G-CSF, IL-6, IL-7, IL-8, IP-10, MCP-1, MIP-1α and MIP-1β) differ between amyloid-positive and amyloid-negative memory clinic patients.",
+  "tested_on": {
+    "description": "111 patients assessed for cognitive complaints at the Oslo University Hospital Memory Clinic in Norway, from the NorCog registry: 62 amyloid-positive (mean age 67.8) and 49 amyloid-negative (mean age 61.4). They had subjective cognitive decline, mild cognitive impairment or dementia. Clinically, 89% of the amyloid-positive patients had Alzheimer's clinical syndrome and 84% of the amyloid-negative patients had other conditions.",
+    "sample_size": 111,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional comparison. Amyloid status came from spinal fluid amyloid beta 42, an amyloid PET scan, or both. Nine cytokines were measured in spinal fluid with a bead-based assay. Seven were compared as levels with Mann-Whitney tests. MIP-1β and IL-7 were below the measurable range in most samples, so they were compared as detectable or not. Clumps of amyloid-like protein in spinal fluid, called nanoplaques, were counted with a fluorescence method and related to the cytokines.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between amyloid-positive and amyloid-negative patients for any of the nine cytokines. P-values ran from 0.10 for MIP-1α to 0.79 for IL-7. Median IL-8, for example, was 20.66 pg/mL with amyloid and 20.58 without (P = 0.54). MIP-1β was detected in 29.03% and 32.65% (P = 0.68). The paper's main aim was to relate nanoplaques to the cytokines. Nanoplaque levels were higher with amyloid pathology (P = 0.02). More nanoplaques went with lower IL-8 (correlation -0.34, P = 0.007) and lower MIP-1α (-0.38, P = 0.001), also after adjustment for age, sex, cognition, APOE ε4, amyloid beta 42 and tau. Nanoplaque levels were also higher in patients without detectable MIP-1β (P = 0.01). The authors conclude that cytokine levels were not associated with amyloid status in this cohort. They suggest that most patients in both groups having abnormal tau or neurodegeneration markers could explain this."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "cytokines",
+    "neuroinflammation",
+    "cerebrospinal fluid",
+    "biomarker"
+  ],
+  "entities": [
+    {
+      "type": "protein",
+      "name": "cerebrospinal fluid cytokines (eotaxin-1, G-CSF, IL-6, IL-7, IL-8, IP-10, MCP-1, MIP-1α, MIP-1β)"
+    },
+    {
+      "type": "protein",
+      "name": "amyloid beta"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/34099032/"
+  },
+  "id": "DF000000101754",
+  "url": "https://deepfind.com/r/DF000000101754",
+  "content_hash": "sha256:d777e951443e808e08f18cc402d2be71a514402236ab5fd4b689572e6100b628",
+  "field": "Medicine"
+}

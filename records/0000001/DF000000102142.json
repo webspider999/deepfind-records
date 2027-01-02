@@ -1,0 +1,90 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors say the relatively small sample, with only 365 controls, may have led to the negative result, above all for rare variants. The study therefore does not rule out small effects or effects of single rare variants. It covers one Chinese population and clinically diagnosed patients from one hospital. Variants outside the coding regions were mostly not covered. The result says nothing against the known role of NOTCH3 in inherited small-vessel disease and vascular dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC8265940",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8265940/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "The role of NOTCH3 variants in Alzheimer's disease and subcortical vascular dementia in the Chinese population.",
+      "authors": "Guo L, Jiao B, Liao X, Xiao X, Zhang W, Yuan Z et al.",
+      "journal": "CNS neuroscience & therapeutics",
+      "year": "2021",
+      "doi": "10.1111/cns.13647",
+      "pmid": "33942994",
+      "article_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section 3.6, Association analysis between NOTCH3 variants and AD; Abstract, results and conclusion",
+    "evidence_quote": "No significant enrichment of NOTCH3 missense variants was detected in AD cases when compared to controls (10.2% vs 7.1%, p = 0.21)."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2021-08"
+  },
+  "summary": "In a Southern Han Chinese case-control study, common and rare coding variants of the gene NOTCH3 were not significantly associated with Alzheimer's disease (667 patients, 365 controls), and the authors say the small sample may explain this, above all for rare variants (published paper).",
+  "claim": "Common variants or rare missense variants in the coding regions of the NOTCH3 gene are associated with Alzheimer's disease in Southern Han Chinese people, compared with healthy older controls.",
+  "tested_on": {
+    "description": "667 people with clinically diagnosed probable Alzheimer's disease (78 familial and 589 sporadic cases, mean age 68.76) from one hospital in Changsha, China, and 365 healthy older controls (mean age 70.68). All were from the Southern Han Chinese population. A further 96 patients with subcortical vascular dementia were studied separately.",
+    "sample_size": 1032,
+    "sample_unit": "people (667 with Alzheimer's disease, 365 controls)"
+  },
+  "method": {
+    "description": "Case-control genetic association study. The coding parts of NOTCH3 and the neighbouring stretches were sequenced from blood DNA. Each of 53 common variants was compared between patients and controls by logistic regression, adjusted for sex, age and the APOE e4 risk variant. 53 rare missense variants, which change one building block of the protein, were pooled and tested together with a gene-based test (SKAT-O). Variants that cause CADASIL, an inherited small-vessel disease of the brain, were also looked for.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports that none of the 53 common variants was significantly associated with Alzheimer's disease after adjustment (p > 0.05 for each). Rare missense variants were found in 10.2% of patients and 7.1% of controls, not a statistically significant difference (p = 0.21). No pathogenic or likely pathogenic NOTCH3 variant was found in the patients with Alzheimer's disease. In contrast, 16 of the 96 patients with subcortical vascular dementia carried one. The authors conclude that their findings \"do not support the notion that NOTCH3 variation influences the risk of AD\", while earlier studies in people of European descent had reported an association. They ask for studies in larger groups.",
+    "p_value": 0.21
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "NOTCH3",
+    "genetic association",
+    "rare variants",
+    "Han Chinese"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "NOTCH3"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/33942994/"
+  },
+  "id": "DF000000102142",
+  "url": "https://deepfind.com/r/DF000000102142",
+  "content_hash": "sha256:ea2d0f096626c875f4a27871893acf0c92577eae4564a0646f6d080c7a88ec79",
+  "field": "Medicine"
+}

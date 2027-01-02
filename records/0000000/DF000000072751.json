@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors made no sample size calculation and say that small to moderate differences may have been missed. Melatonin onset was directly measured in only 9 of the 25 people analysed and estimated in the rest, and dim light at home could not be checked. Recording lasted five days. Patients were older and had more depressive symptoms, and the comparison was adjusted for age only. Sleep apnoea was not excluded by a sleep recording. The result does not cover people with Alzheimer's dementia."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13117372",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13117372/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Associations of Circadian Rhythms with Cognitive Performance in Patients with Amnestic Mild Cognitive Impairment (aMCI).",
+      "authors": "Kim SJ, Lee JH, Jang JW, Choi M, Suh IB",
+      "journal": "Journal of clinical medicine",
+      "year": "2026",
+      "doi": "10.3390/jcm15083023",
+      "pmid": "42074823",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section 3.3 and Table 3",
+    "evidence_quote": "Groups did not significantly differ in sleep–wake timing, RAR parameters and DLMO."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026-04"
+  },
+  "summary": "Small case-control study in Korea: sleep-wake timing, daily rest-activity rhythm and the time of the evening melatonin rise did not differ significantly between people with memory-related mild cognitive impairment, a possible early stage of Alzheimer's, and controls (39 people, published paper).",
+  "claim": "People with amnestic mild cognitive impairment have more disrupted circadian rhythms (sleep-wake timing, rest-activity rhythm and dim light melatonin onset) than cognitively normal older adults.",
+  "tested_on": {
+    "description": "18 people with amnestic mild cognitive impairment, meaning impairment that includes memory but is not dementia (mean age 76.56 years), and 21 cognitively normal controls (mean 70.43 years). They were recruited from a memory clinic and public dementia care centers in one province of the Republic of Korea. People with diagnosed or suspected sleep disorders were excluded.",
+    "sample_size": 39,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional case-control study. Participants wore an activity monitor on the wrist for five days and kept a sleep diary. From this came sleep times and three rhythm measures: stability between days, fragmentation within a day, and day-night contrast. Saliva was collected at home every hour over five hours around bedtime in dim light to find when melatonin rises. Groups were compared with adjustment for age. Links with cognitive test scores were explored with generalized linear models.",
+    "design": "case-control study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant group differences. This held for bedtime (p = 0.244), sleep onset (p = 0.503), wake time (p = 0.171) and midsleep time (p = 0.522) in 37 people. It also held, in 32 people with enough recording days, for stability between days (0.61 in patients, 0.56 in controls, p = 0.164), fragmentation (0.85 and 0.75, p = 0.496) and day-night contrast (p = 0.347). The melatonin rise came at a mean of 21:06 in 9 patients and 22:41 in 16 controls (p = 0.125). In exploratory analyses, greater stability between days was associated with better visuospatial memory (p = 0.027) and executive function (p = 0.049). Greater day-night contrast was associated with poorer verbal memory in patients (p = 0.010). These were not corrected for multiple tests. The authors conclude that there is no clear evidence of overt circadian disruption in these patients, but that this is not definitive evidence of preserved rhythms."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "amnestic mild cognitive impairment",
+    "circadian rhythm",
+    "rest-activity rhythm",
+    "melatonin",
+    "sleep timing",
+    "actigraphy"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Rest-activity rhythm"
+    },
+    {
+      "type": "other",
+      "name": "Dim light melatonin onset"
+    },
+    {
+      "type": "other",
+      "name": "Sleep-wake timing"
+    },
+    {
+      "type": "condition",
+      "name": "Amnestic mild cognitive impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42074823/"
+  },
+  "id": "DF000000072751",
+  "url": "https://deepfind.com/r/DF000000072751",
+  "content_hash": "sha256:02c8a2f096d2ce0a74af7c1762dc276d2be612f540a39041ca4f16ee84f9af18",
+  "field": "Medicine"
+}

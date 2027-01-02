@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The result covers children of about 6 to 11 years, each measure taken once. It does not cover change in brain growth over time, adolescence or adulthood. Memory was not tested. The authors say few children had the e2/e2 or e4/e4 genotype, so the study was likely underpowered for small effects of those genotypes. They state that power was sufficient for relatively small effects of the common genotypes and the polygenic scores. It says nothing against the link between these genes and Alzheimer's disease in old age."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC7018686",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7018686/",
+    "licence": "CC BY",
+    "original_labels": {
+      "title": "Genetic Burden for Late-Life Neurodegenerative Disease and Its Association With Early-Life Lipids, Brain, Behavior, and Cognition.",
+      "authors": "Lamballais S, Muetzel RL, Ikram MA, Tiemeier H, Vernooij MW, White T et al.",
+      "journal": "Frontiers in psychiatry",
+      "year": "2020",
+      "doi": "10.3389/fpsyt.2020.00033",
+      "pmid": "32116848",
+      "article_types": [
+        "Journal Article"
+      ],
+      "licence_checked_in": "OpenAlex (licence of the publisher's version)"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Discussion; also section Results and Abstract, results",
+    "evidence_quote": "None of the measures for genetic burden for AD, PD, or FTD were associated with childhood non-verbal IQ, educational attainment, internalizing behavior, global brain structure, or disease-specific regional brain structures."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2020"
+  },
+  "summary": "In a Dutch birth cohort, APOE genotype and polygenic risk for Alzheimer's disease had no statistically significant association with children's non-verbal IQ, school test score, internalising behaviour or brain structure on MRI at ages 6 to 11 (1,641 to 3,650 children per analysis, published paper).",
+  "claim": "Genetic risk for Alzheimer's disease, measured as APOE genotype or a polygenic risk score, is associated with non-verbal intelligence, educational attainment, internalising behaviour and brain structure in children aged about 6 to 11 years.",
+  "tested_on": {
+    "description": "Children from the general population in the Generation R birth cohort in Rotterdam, the Netherlands. 5,490 children had genetic data, 2,651 of European and 2,839 of non-European ancestry. In all, 19.1% had the APOE e3/e4 genotype and 1.6% had e4/e4."
+  },
+  "method": {
+    "description": "Cohort study. APOE genotype (e3/e3 as reference) and polygenic risk scores at several significance thresholds were related to later measures by linear regression. These were non-verbal IQ at about 6 years (3,650 children) and a national school test at 11 (1,641). At about 10 years they were the mother's report on the Child Behavior Checklist (1,859 to 1,867) and brain MRI (1,962 structural, 1,832 diffusion scans). Models were adjusted for age, sex, maternal education and 10 genetic ancestry components. P-values were corrected for multiple testing.",
+    "design": "cohort study"
+  },
+  "outcome": {
+    "description": "The published paper reports that neither APOE genotype nor any Alzheimer's polygenic score was significantly associated with non-verbal IQ at 6 years or the school test at 11 years (all corrected p > 0.05). The same held for total brain volume, spinal fluid volume and white matter measures, and for the anxious/depressed, withdrawn/depressed and internalising problem scales. Region-specific measures, such as those of the hippocampus and entorhinal cortex, were not associated either. Polygenic scores for Parkinson's disease and frontotemporal dementia were not associated with these measures either. Estimates were generally similar in children of European and non-European ancestry. APOE genotype was associated with blood lipids: compared with e3/e3, children with e3/e4 had higher LDL cholesterol (beta = 0.16, corrected p < 0.001) and those with e2/e3 had lower LDL cholesterol (beta = -0.57, corrected p < 0.001). Without correction for genetic ancestry, many more associations became significant, which the authors regard as false positives. They conclude that these genetic risks seem to become relevant only later in life."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "APOE",
+    "polygenic risk score",
+    "children",
+    "cognition",
+    "brain structure"
+  ],
+  "entities": [
+    {
+      "type": "gene",
+      "name": "APOE"
+    },
+    {
+      "type": "other",
+      "name": "polygenic risk score for Alzheimer's disease"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/32116848/"
+  },
+  "id": "DF000000096516",
+  "url": "https://deepfind.com/r/DF000000096516",
+  "content_hash": "sha256:5c14756e8dc96ebbd56733f270be99643f1c533c6806f250f779bbf573dbeff4",
+  "field": "Medicine"
+}

@@ -1,0 +1,101 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "Drug use and diagnosis were recorded at the same time, so the study does not show that statins cause Alzheimer's disease, nor which came first. The comparisons reported are not adjusted for age, sex or other illnesses. People came to geriatric clinics and may differ from the general older population. New cases over time, use starting in midlife and individual statins are not covered. The authors say that their results do not definitely show whether regular statin use changes memory and that further studies are necessary."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4224124",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4224124/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "Cognitive Impairment and Age-Related Vision Disorders: Their Possible Relationship and the Evaluation of the Use of Aspirin and Statins in a 65 Years-and-Over Sardinian Population.",
+      "authors": "Mandas A, Mereu RM, Catte O, Saba A, Serchisu L, Costaggiu D et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2014",
+      "doi": "10.3389/fnagi.2014.00309",
+      "pmid": "25426067",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, section Results, text after Table 4; Table 4",
+    "evidence_quote": "Compared to statin non-use, statin use alone was found to be significantly positively associated with all types of dementia considered by us, taken collectively, and also with Alzheimer’s disease."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2014"
+  },
+  "summary": "Cross-sectional study of Sardinian outpatients aged 65 and over: statin use was more common, not less, in people with Alzheimer's disease than in people without dementia, and aspirin use did not differ significantly (unadjusted comparison, published paper).",
+  "claim": "Use of statins, aspirin or both for at least 2 years is associated with lower odds of having Alzheimer's disease in outpatients aged 65 and over.",
+  "tested_on": {
+    "description": "Outpatients aged 65 to 100 seen at two geriatric clinics in Cagliari, Sardinia, between 2006 and 2013. The comparison covers 230 people with possible or probable Alzheimer's disease (NINCDS-ADRDA criteria) and 436 people without dementia, out of 1,168 examined.",
+    "sample_size": 666,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Observational study looking at drug use and diagnosis at the same time. Use of any statin for at least 2 years, and of aspirin (100 or 150 mg at least once a day) for 2 years, was taken from medical history and the drug boxes people brought along. Use was compared between people with Alzheimer's disease and people without dementia by chi-square test, with odds ratios. Other types of dementia and vision disorders were compared in the same way.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports statin use in 106 of 230 people with Alzheimer's disease and 148 of 436 people without dementia. Statin use was associated with higher, not lower, odds of Alzheimer's disease (odds ratio 1.7, 95% CI 1.2 to 2.3, P = 0.002). So was use of statins and aspirin together (odds ratio 1.6, 95% CI 1.1 to 2.5, P = 0.022). Aspirin use was not significantly associated with Alzheimer's disease (odds ratio 1.1, 95% CI 0.8 to 1.6, P = 0.473). For all types of dementia and mild cognitive impairment together, statin use and aspirin use were each associated with higher odds (both odds ratio 1.6, P = 0.0002). Among statin users, neither the type nor the dose of statin was significantly associated with a low score on a short cognitive test (P = 0.160 and P = 0.054). Statin type did differ between the types of dementia (P = 0.036), and the authors say that fat-soluble statins were more closely linked to Alzheimer's disease and mild cognitive impairment than to vascular dementia. The authors conclude that the two drugs do not appear to reduce the risk of Alzheimer's disease and may, on the contrary, favour its development.",
+    "p_value": 0.002,
+    "effect": {
+      "measure": "odds ratio for Alzheimer's disease, statin users compared with non-users (above 1 means more Alzheimer's disease among users)",
+      "value": 1.7,
+      "interval_low": 1.2,
+      "interval_high": 2.3,
+      "interval_level": 95
+    }
+  },
+  "failure_type": "opposite_result",
+  "failure_degree": "contradicted",
+  "failure_degree_by": "model:anthropic/claude-opus@5.6",
+  "counts_against_claim": "yes",
+  "tags": [
+    "Alzheimer's disease",
+    "dementia",
+    "statins",
+    "aspirin",
+    "observational study"
+  ],
+  "entities": [
+    {
+      "type": "drug",
+      "name": "statins"
+    },
+    {
+      "type": "drug",
+      "name": "aspirin"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25426067/"
+  },
+  "id": "DF000000083227",
+  "url": "https://deepfind.com/r/DF000000083227",
+  "content_hash": "sha256:e818481c042c8b28e72f32bd39963811c0705a6cc81f38f2bee43b23a3c54e7d",
+  "field": "Medicine"
+}

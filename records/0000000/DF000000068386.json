@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "With only 8 patients with Alzheimer's disease and two readers, the authors say that power was limited and that individual reader habits may have shaped the result. The readers had no training on CZT images, so it does not show how trained readers would do. The CZT scan always came second, which may have put it at a disadvantage. Diagnosis was clinical, without amyloid or tau markers, and the comparison group was younger and mixed. Computer-based analysis of the scans for diagnosis was not tested."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC12196972",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12196972/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "The Image Clarity Paradox: Higher CZT SPECT Contrast Does Not Always Translate to Diagnostic Accuracy for Alzheimer's Disease.",
+      "authors": "Nemoto K, Mathis BJ, Iwasaka A, Nakayama K, Kaneta T, Arai T",
+      "journal": "Tomography (Ann Arbor, Mich.)",
+      "year": "2025",
+      "doi": "10.3390/tomography11060061",
+      "pmid": "40560007",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, results; full text, section Results, 3.3 and Table 3",
+    "evidence_quote": "However, diagnostic accuracy for AD did not improve with CZT SPECT."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2025-05"
+  },
+  "summary": "Diagnostic study in Japan: brain blood flow scans with a newer CZT SPECT camera had higher contrast than conventional SPECT but did not diagnose Alzheimer's disease more accurately when read by two clinicians new to the technique (29 patients, 8 with Alzheimer's disease, published paper).",
+  "claim": "Cerebral blood flow SPECT with a cadmium-zinc-telluride (CZT) camera, read visually, diagnoses Alzheimer's disease more accurately than conventional SPECT in patients with suspected neurodegenerative disease.",
+  "tested_on": {
+    "description": "29 patients at the University of Tsukuba Hospital, Japan, mean age 60.9 years, 69% female. 8 had Alzheimer's disease by DSM-5 criteria and 21 had other conditions, such as mild cognitive impairment, mood disorders, frontotemporal lobar degeneration, Lewy body disease or vascular dementia.",
+    "sample_size": 29,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Single-group, open-label exploratory study. After one injection of 99mTc-ECD each patient was scanned first with a conventional camera (eCAM) and then with a CZT camera. A radiologist and a psychiatrist, both experienced with conventional SPECT but with little experience of CZT, scored all images independently without clinical information. Sensitivity, specificity and accuracy against the clinical diagnosis were compared by bootstrap resampling. Contrast between gray and white matter was compared with a paired t-test.",
+    "design": "diagnostic accuracy study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant difference between the two cameras in any diagnostic measure. Accuracy with CZT against conventional SPECT was 0.655 against 0.690 for the psychiatrist (p = 0.84; from Table 3, while the paper's text gives 0.690 with both cameras) and 0.552 against 0.655 for the radiologist (p = 0.27). Sensitivity was 0.625 against 0.750 for the psychiatrist and 0.875 with both cameras for the radiologist, whose specificity was 0.429 against 0.571 (p = 0.13). Contrast between gray and white matter was significantly higher with CZT (1.615 against 1.458, p < 0.001), but the signal-to-noise ratio was lower (4.79 against 5.28, p < 0.001). Agreement between the two readers was significantly worse with CZT (kappa -0.155 against 0.249, p = 0.02). The authors conclude that better image quality may not immediately translate into better diagnostic accuracy, and that readers need specific training."
+  },
+  "failure_type": "method_dead_end",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "SPECT",
+    "CZT detector",
+    "cerebral blood flow",
+    "diagnostic accuracy"
+  ],
+  "entities": [
+    {
+      "type": "method",
+      "name": "CZT SPECT"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/40560007/"
+  },
+  "id": "DF000000068386",
+  "url": "https://deepfind.com/r/DF000000068386",
+  "content_hash": "sha256:41a24b67d00405bb5e6dc547cd6845620712dad46a4377e539e9b59f1a05aa7e",
+  "field": "Medicine"
+}

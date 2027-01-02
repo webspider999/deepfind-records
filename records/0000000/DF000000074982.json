@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors state that the absence of an effect may be a type II error, since group sizes were kept small under the 3R principles and the effect size for the main ventricular comparison was small, Cohen's d = 0.254, so smaller impairments are not ruled out. Measurement ran for at most 182 minutes, which was not long enough for the contrast agent to wash out fully, and washout is a composite proxy rather than a direct measure of glymphatic clearance. Mice were anaesthetised with isoflurane, which can alter blood flow and glymphatic function, although both genotypes had the same protocol. Only female mice of one line were studied, at 6, 9 and 12 months, and the authors note that this model reflects hereditary amyloid overproduction rather than sporadic late-onset disease. Occludin could be measured only at the final time point. Being a study in mice, it does not show what happens in people."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-28",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus, version not recorded) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC13551768",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13551768/",
+    "licence": "CC BY 4.0",
+    "original_labels": {
+      "title": "No evidence of major integrative brain clearance impairment in an Alzheimer´s disease model of transgenic APPswe/PS1dE9 mice.",
+      "doi": "10.1186/s12987-026-00872-9",
+      "pmid": "42706570"
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus (version not recorded)",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Abstract, conclusion; full text, section Results, Fluorescent tracer experiments and GBCA-imaging experiments; Discussion",
+    "evidence_quote": "Our findings indicate that the APPswe/PS1dE9 mouse model does not exhibit evidence of major integrative brain clearance impairment, despite this being a hallmark of sporadic AD in humans."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2026"
+  },
+  "summary": "Controlled experiment in female APPswe/PS1dE9 mice, a transgenic amyloid model: tracer dispersion at 6 months and contrast agent washout on MRI at 9 and 12 months showed no statistically significant difference from wild-type littermates, despite plaques and microglial activation (published paper).",
+  "claim": "APPswe/PS1dE9 transgenic mice show impaired brain clearance compared with wild-type littermates, seen as slower and smaller dispersion of an injected fluorescent tracer at 6 months and as a longer washout of intravenous gadolinium contrast agent from ventricles and brain tissue at 9 and 12 months.",
+  "tested_on": {
+    "description": "Female APPswe/PS1dE9 mice on a C57BL6J by CH3 background, which carry mutant human amyloid precursor protein and presenilin 1, and their wild-type littermates, bred at Rostock University Medical Centre and studied at 6, 9 and 12 months of age. Female mice alone were used for comparability with the group's other studies. The tracer experiment used 12 mice of each genotype, in four groups of 3 by time of day and dispersion time, and the MRI experiment 9 of each genotype, with separate mice for the pathology staining.",
+    "sample_size": 18,
+    "sample_unit": "mice"
+  },
+  "method": {
+    "description": "Controlled animal experiment with two measures of clearance. First, 1 microlitre of fluorescent dye was injected into the hippocampus of 6-month-old mice at 6 am or 6 pm, and its spread through brain sections was measured 1 or 3 hours later as the percentage of tissue area above a fluorescence threshold. Second, gadoteric acid was given into a tail vein of mice anaesthetised with isoflurane, and 7 Tesla MRI followed signal in the lateral, third and fourth ventricles and in frontal cortex and hippocampus for up to 182 minutes, at 9 months and again in the same mice at 12 months. Rise and fall of signal were fitted to exponential decay constants, c1 for entry and c2 for washout. Amyloid plaques and activated microglia were counted in separate mice at 6, 9 and 12 months, and occludin protein was measured by western blot at 12 months. Comparisons used two-way analysis of variance with Sidak correction, mixed-effects models, Kruskal-Wallis and t-tests.",
+    "design": "controlled animal experiment"
+  },
+  "outcome": {
+    "description": "The published paper reports that transgenic mice had the expected pathology, with significantly more amyloid plaques than wild-type mice in cortex and hippocampus (effect of genotype p < 0.0001 for plaque number in both regions) and more activated microglia by 12 months. Despite this, dispersion of the fluorescent tracer showed no statistically significant difference between genotypes at any time of day or dispersion time. On MRI, washout of contrast agent from the third ventricle, fourth ventricle and lateral ventricles showed no significant effect of genotype or age (genotype p = 0.5805, 0.6022 and 0.1985). Washout from frontal cortex and hippocampus likewise showed no significant effect of genotype (p = 0.3299 and 0.4933) or age. Entry of contrast agent into cortex and hippocampus did rise significantly with age (p = 0.0344 and 0.0003), which the authors read as the known increase in barrier permeability with ageing. Occludin protein did not differ significantly between genotypes. One transgenic mouse died during the MRI session at 12 months. The authors conclude that this model shows no evidence of major integrative brain clearance impairment, and that this limits its use for studying clearance in late-onset Alzheimer's disease.",
+    "p_value": 0.5805
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "brain clearance",
+    "glymphatic system",
+    "APPswe/PS1dE9 mice",
+    "gadolinium-enhanced MRI",
+    "animal model validity",
+    "animal study"
+  ],
+  "entities": [
+    {
+      "type": "model",
+      "name": "APPswe/PS1dE9 mouse"
+    },
+    {
+      "type": "method",
+      "name": "gadolinium-based contrast agent washout MRI"
+    },
+    {
+      "type": "method",
+      "name": "intrahippocampal fluorescent tracer dispersion"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/42706570/"
+  },
+  "id": "DF000000074982",
+  "url": "https://deepfind.com/r/DF000000074982",
+  "content_hash": "sha256:bbff7801ef67d70928eae9004dd2e9a7e7021f8de2c168f5844ea11fedbc30d7",
+  "field": "Medicine"
+}

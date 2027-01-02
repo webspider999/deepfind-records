@@ -1,0 +1,92 @@
+{
+  "format_version": "0.1",
+  "version": 1,
+  "status": "active",
+  "record_licence": "CC-BY-4.0",
+  "transferability": {
+    "scope": "unknown",
+    "does_not_apply_when": "The authors call the null result unexpected and note that only 10% of the participants had severe atrophy. They say the sample was not large enough and that atrophy was only graded by eye, with no volume measured. Subtypes of mild cognitive impairment were not studied separately. The study looked at one time point, so it says nothing on cause or on who later develops Alzheimer's disease. It does not cover people who already have Alzheimer's dementia or ratings by relatives."
+  },
+  "confidence_tier": "published",
+  "source": {
+    "name": "PubMed Central",
+    "retrieved": "2026-12-24",
+    "changes": "Summary, claim, method, outcome and limits written by an AI model (Claude Opus 5.6) in its own words from the full text of the paper; numbers and quotes checked by code against that text; classification added by DeepFind.",
+    "record_id": "PMC4114211",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4114211/",
+    "licence": "CC BY 3.0",
+    "original_labels": {
+      "title": "Relationships between Personality Traits, Medial Temporal Lobe Atrophy, and White Matter Lesion in Subjects Suffering from Mild Cognitive Impairment.",
+      "authors": "Duron E, Vidal JS, Bounatiro S, Ben Ahmed S, Seux ML, Rigaud AS et al.",
+      "journal": "Frontiers in aging neuroscience",
+      "year": "2014",
+      "doi": "10.3389/fnagi.2014.00195",
+      "pmid": "25120483",
+      "article_types": [
+        "Journal Article"
+      ]
+    }
+  },
+  "origin": "mined",
+  "extraction": {
+    "model": "claude-opus-5-6",
+    "prompt_version": "alzheimers-source-map paper guide, 2026-12-24",
+    "evidence_location": "Full text, Discussion; numbers in Results, Tables 4, 5 and 6",
+    "evidence_quote": "The present study also revealed that MTL atrophy was not associated with scores of any of the personality traits."
+  },
+  "depositor": {
+    "kind": "import",
+    "name": "DeepFind"
+  },
+  "performed_by": "humans",
+  "dates": {
+    "added": "2027-01-02",
+    "result": "2014"
+  },
+  "summary": "In a cross-sectional MRI study of mild cognitive impairment, shrinkage of the medial temporal lobe, the brain's memory area, showed no statistically significant association with any of five personality traits after adjustment for age, sex and education (90 people, published paper).",
+  "claim": "In people with mild cognitive impairment, more severe atrophy of the medial temporal lobe on MRI is associated with personality trait scores, such as higher neuroticism and lower conscientiousness.",
+  "tested_on": {
+    "description": "90 people with mild cognitive impairment aged over 65 years (mean age 80.0 years, 62 women, mean MMSE score 27.0), recruited at a geriatric memory centre in 2013. All spoke French. 19 had no or light atrophy, 29 mild, 33 moderate and 9 severe.",
+    "sample_size": 90,
+    "sample_unit": "people"
+  },
+  "method": {
+    "description": "Cross-sectional observational study. Personality was scored by the participants themselves with the Big-Five Inventory (openness, conscientiousness, extraversion, agreeableness, neuroticism). Atrophy was graded by eye on MRI with the Scheltens scale. White matter lesions and lacunar strokes were also graded. Mixed models were adjusted for age, sex and education, and then also for the other MRI findings.",
+    "design": "cross-sectional study"
+  },
+  "outcome": {
+    "description": "The published paper reports no statistically significant association between medial temporal atrophy and any trait in the adjusted models. With adjustment for age, sex and education, the p-values for trend were 0.91 for neuroticism, 0.13 for conscientiousness, 0.36 for openness, 0.24 for extraversion and 0.85 for agreeableness. Moderate atrophy went with higher, not lower, conscientiousness than none or light atrophy (p = 0.05). Further adjustment for white matter lesions gave similar results (0.87 for neuroticism, 0.15 for conscientiousness). In the unadjusted comparison, openness did differ between atrophy grades (p < 0.05). Lacunar strokes were also not significantly associated with any trait. White matter lesions were: more severe subcortical lesions went with lower conscientiousness (p < 0.01) and higher neuroticism (p < 0.05) in the full model. The authors conclude that personality changes in this group are associated with white matter lesions rather than with medial temporal atrophy."
+  },
+  "failure_type": "null_result",
+  "counts_against_claim": "unclear",
+  "tags": [
+    "Alzheimer's disease",
+    "mild cognitive impairment",
+    "personality",
+    "medial temporal lobe atrophy",
+    "MRI",
+    "white matter lesions"
+  ],
+  "entities": [
+    {
+      "type": "other",
+      "name": "Medial temporal lobe atrophy and personality traits"
+    },
+    {
+      "type": "condition",
+      "name": "Mild Cognitive Impairment"
+    },
+    {
+      "type": "condition",
+      "name": "Alzheimer Disease",
+      "id": "MeSH:D000544"
+    }
+  ],
+  "links": {
+    "report": "https://pubmed.ncbi.nlm.nih.gov/25120483/"
+  },
+  "id": "DF000000082936",
+  "url": "https://deepfind.com/r/DF000000082936",
+  "content_hash": "sha256:e79f361376dae5fe748dae32b8012111cf28e5f19d2043ad16be1b1c7d03559a",
+  "field": "Medicine"
+}
